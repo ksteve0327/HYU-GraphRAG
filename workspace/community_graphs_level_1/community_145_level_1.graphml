@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN STRAKER">
+      <data key="d0">JOHN STRAKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">7</data>
+      <data key="d4">John Straker is a pivotal figure in a murder investigation connected to the infamous horse Silver Blaze. He is identified as the deceased whose body was discovered, marking him central to the ongoing inquiry. Descriptions reveal that Straker led a double life, engaging in illicit activities related to horse racing, which ultimately resulted in harm to horses for personal gain. He has been depicted as a man lacking in confidence and trustworthiness, reinforcing the notion that his character is c...</data>
+    </node>
+    <node id="SILVER BLAZE">
+      <data key="d0">SILVER BLAZE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Silver Blaze is a renowned racehorse owned by Colonel Ross, recognized for his impressive pedigree from the Somomy stock and celebrated for his brilliant racing record. As one of the favorites to win the prestigious Wessex Cup, Silver Blaze's reputation extends beyond his track performances. The racehorse became the focal point of a gripping mystery involving his unexplained disappearance and the murder of his trainer, John Straker. This incident is not only pivotal to the narrative surrounding...</data>
+    </node>
+    <node id="COLONEL ROSS">
+      <data key="d0">COLONEL ROSS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">9</data>
+      <data key="d4">Colonel Ross is a prominent character in the investigation concerning the mysterious disappearance of his racehorse, Silver Blaze, as well as the murder of John Straker, who was involved with the horse. As a well-known sportsman and owner of racehorses, Colonel Ross has a vested interest in the success and welfare of Silver Blaze, whose potential participation in the Cup raises concerns about public perception amidst the ongoing investigation.
+
+His involvement in the case is multifaceted. Colon...</data>
+    </node>
+    <node id="MASTER SILAS BROWN">
+      <data key="d0">MASTER SILAS BROWN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Master Silas Brown is a character described by Holmes as a bully, coward, and sneak, involved in dubious horse dealings.</data>
+    </node>
+    <node id="EDITH BAXTER">
+      <data key="d0">EDITH BAXTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Edith Baxter is the maid who carried supper to the stable-boy and encountered a mysterious stranger on her way.</data>
+    </node>
+    <node id="NED HUNTER">
+      <data key="d0">NED HUNTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Ned Hunter is the stable-boy who stayed on guard at King's Pyland training-stables during the night.</data>
+    </node>
+    <node id="CURRIED MUTTON">
+      <data key="d0">CURRIED MUTTON</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Curried mutton is the dish mentioned that played a crucial role in the investigation, serving as a medium for the opium that contributed to the crime.</data>
+    </node>
+    <node id="MILLINER">
+      <data key="d0">MILLINER</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The milliner is a business involved in selling fashionable hats and dresses, relevant to the investigation regarding John Straker's debts.</data>
+    </node>
+    <node id="SHEEP">
+      <data key="d0">SHEEP</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sheep are mentioned in context to the practice by John Straker for his illicit activities involving the horse Silver Blaze.</data>
+    </node>
+    <edge source="JOHN STRAKER" target="SILVER BLAZE">
+      <data key="d5">38.0</data>
+      <data key="d6">John Straker is a pivotal figure in the story surrounding the racehorse Silver Blaze. As the trainer of Silver Blaze, Straker was directly responsible for the horse's training and well-being, which places him at the center of various events related to the horse. His close association with Silver Blaze underscores his significant role in the circumstances that unfolded, particularly regarding the horse's death.
+
+Straker's actions, however, have raised serious ethical concerns. He attempted to in...</data>
+    </edge>
+    <edge source="JOHN STRAKER" target="COLONEL ROSS">
+      <data key="d5">2.0</data>
+      <data key="d6">John Straker is a key figure in the world of horse racing, notably serving Colonel Ross, who is the owner of the celebrated racehorse Silver Blaze. Straker's deep-rooted connection to Colonel Ross began in his earlier career, where he originally worked as Ross's jockey. His experience in this role not only provided him with valuable insights into the racing world but also established a strong professional rapport with Ross.
+
+After transitioning from a jockey to a trainer, John Straker took on t...</data>
+    </edge>
+    <edge source="JOHN STRAKER" target="MASTER SILAS BROWN">
+      <data key="d5">8.0</data>
+      <data key="d6">John Straker's murder is related to his interactions and dealings with Master Silas Brown</data>
+    </edge>
+    <edge source="JOHN STRAKER" target="CURRIED MUTTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Curried mutton is linked to John Straker's actions and is an important clue in the investigation of his murder</data>
+    </edge>
+    <edge source="JOHN STRAKER" target="NED HUNTER">
+      <data key="d5">6.0</data>
+      <data key="d6">Ned Hunter works under John Straker at King's Pyland, following his instructions as stable-boy</data>
+    </edge>
+    <edge source="JOHN STRAKER" target="MILLINER">
+      <data key="d5">5.0</data>
+      <data key="d6">John Straker was a customer of the milliner, indicating his financial struggles due to debts incurred for his lifestyle.</data>
+    </edge>
+    <edge source="JOHN STRAKER" target="SHEEP">
+      <data key="d5">1.0</data>
+      <data key="d6">John Straker practiced his technique of tendon-nicking on sheep prior to attempting it on Silver Blaze.</data>
+    </edge>
+    <edge source="SILVER BLAZE" target="COLONEL ROSS">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Ross is the owner of Silver Blaze, who is deeply invested in the horse's racing career</data>
+    </edge>
+    <edge source="SILVER BLAZE" target="EDITH BAXTER">
+      <data key="d5">5.0</data>
+      <data key="d6">Edith Baxter’s duties include serving the horses, including Silver Blaze, by bringing food to the stable</data>
+    </edge>
+    <edge source="COLONEL ROSS" target="MASTER SILAS BROWN">
+      <data key="d5">6.0</data>
+      <data key="d6">Silas Brown is a character tied to the colonel in a context of horse racing and possibly unethical behavior</data>
+    </edge>
+    <edge source="EDITH BAXTER" target="NED HUNTER">
+      <data key="d5">6.0</data>
+      <data key="d6">Edith Baxter brings supper to Ned Hunter, who is on guard at the stables</data>
+    </edge>
+  </graph>
+</graphml>

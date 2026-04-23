@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MENZIES">
+      <data key="d0">MENZIES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Menzies is a significant figure associated with the events surrounding the Crow Hill mine. He serves as the mine engineer, and is characterized as a bearded Scotchman, which adds a distinct personal detail to his identity. Unfortunately, Menzies becomes one of the victims in the tragic occurrences highlighted in this narrative. His fate is tied to the actions of Birdy Edwards, who struggles to save him during the crisis. Menzies' inability to be rescued underscores his tragic role in this story...</data>
+    </node>
+    <node id="CROW HILL">
+      <data key="d0">CROW HILL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Crow Hill is a prominent mining business managed by Josiah H. Dunn, known for maintaining order during times of unrest.</data>
+    </node>
+    <node id="JOSIAH H. DUNN">
+      <data key="d0">JOSIAH H. DUNN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Josiah H. Dunn is the New England manager of Crow Hill, noted for his energetic and disciplined leadership.</data>
+    </node>
+    <edge source="MENZIES" target="CROW HILL">
+      <data key="d5">16.0</data>
+      <data key="d6">Menzies was a pivotal figure in the operations at Crow Hill, serving as the mine engineer and playing a key role in the daily management and safety protocols within the mining environment. His expertise was essential in ensuring the efficient functioning of the mine. Unfortunately, Menzies lost his life during a violent incident at Crow Hill, which underscores the significant dangers that miners frequently encounter in their line of work. This tragic event not only highlights the risks associat...</data>
+    </edge>
+    <edge source="CROW HILL" target="JOSIAH H. DUNN">
+      <data key="d5">8.0</data>
+      <data key="d6">Josiah H. Dunn is the manager of Crow Hill, overseeing operations and responsible for its management practices</data>
+    </edge>
+  </graph>
+</graphml>

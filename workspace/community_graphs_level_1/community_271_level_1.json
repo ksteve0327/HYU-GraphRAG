@@ -1,0 +1,117 @@
+{
+  "community": 271,
+  "level": 1,
+  "parent": 33,
+  "size": 7,
+  "title": "Drama of Violet de Merville and Baron Gruner",
+  "summary": "This community revolves around the intricate relationships between Violet de Merville, her father General de Merville, and Baron Adelbert Gruner. The tension escalates due to Violet's engagement to Gruner being called off amidst her father's concerns regarding Gruner's character, showcasing dramatic interpersonal conflicts and the implications of their social standing.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "VIOLET DE MERVILLE",
+      "label": "VIOLET DE MERVILLE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Miss Violet de Merville is a prominent figure described as a young, rich, beautiful, and accomplished woman. She is the daughter of General de Merville and has garnered attention in her social circle. Recently, she was engaged to Baron Adelbert Gruner, which was a significant aspect of her life. However, her engagement has been called off, as mentioned in a news article, marking a pivotal turn in her narrative.\n\nIn addition to her personal relationships, Violet is portrayed as someone who posse..."
+    },
+    {
+      "id": "GENERAL DE MERVILLE",
+      "label": "GENERAL DE MERVILLE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "General de Merville is a soldier recognized for his military campaigns at Khyber. He is currently in a state of distress concerning his daughter, Violet, particularly regarding her involvement with Baron Gruner. Deeply concerned about the potential marriage between Violet and Gruner, General de Merville has taken proactive steps to safeguard his daughter's future. He has engaged the services of the renowned detective Sherlock Holmes in an effort to prevent this union, highlighting his serious a..."
+    },
+    {
+      "id": "BARON ADELBERT GRUNER",
+      "label": "BARON ADELBERT GRUNER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Baron Adelbert Gruner is depicted as a charismatic yet dangerous antagonist, known for his affability and cunning nature. His compelling personality masks a sinister past that includes involvement in murder, illustrating his complex character as both charming and potentially lethal. \n\nHis personal life reveals additional layers; he was engaged to Miss Violet de Merville, but this engagement has notably been called off, suggesting a disruption in his romantic pursuits. This change in his relatio..."
+    },
+    {
+      "id": "VIOLET",
+      "label": "VIOLET",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Violet is the daughter of General de Merville and the intended bride of Baron Gruner.</entity_description>"
+    },
+    {
+      "id": "LE BRUN",
+      "label": "LE BRUN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Le Brun was a French agent who investigated Baron Gruner's affairs and suffered consequences for doing so, reportedly beaten by Apaches and crippled for life.</entity_description>"
+    },
+    {
+      "id": "MONTMARTRE",
+      "label": "MONTMARTRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Montmartre is a district in France where Le Brun was attacked by the Apaches, leading to his injuries.</entity_description>"
+    },
+    {
+      "id": "KINGTON",
+      "label": "KINGTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kington is the location where Watson meets Baron Gruner, indicating the aristocratic and dangerous nature of their relationship.</entity_description>"
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARON ADELBERT GRUNER",
+      "target": "VIOLET",
+      "weight": 9.0,
+      "description": "Baron Gruner intends to marry Violet, despite presenting a dangerous persona and a past of violence.</relationship_description>"
+    },
+    {
+      "source": "BARON ADELBERT GRUNER",
+      "target": "GENERAL DE MERVILLE",
+      "weight": 8.0,
+      "description": "Baron Gruner is set to marry General de Merville's daughter, Violet, which creates tension between them.</relationship_description>"
+    },
+    {
+      "source": "LE BRUN",
+      "target": "BARON ADELBERT GRUNER",
+      "weight": 8.0,
+      "description": "Le Brun's investigation into Baron Gruner's affairs led to his violent downfall, indicating a dangerous relationship.</relationship_description>"
+    },
+    {
+      "source": "BARON ADELBERT GRUNER",
+      "target": "VIOLET DE MERVILLE",
+      "weight": 8.0,
+      "description": "Baron Adelbert Gruner was engaged to Violet de Merville, but their marriage was called off as reported in the Morning Post"
+    },
+    {
+      "source": "GENERAL DE MERVILLE",
+      "target": "VIOLET DE MERVILLE",
+      "weight": 7.0,
+      "description": "General de Merville is the father of Violet de Merville and is concerned about her relationship with Baron Gruner"
+    },
+    {
+      "source": "GENERAL DE MERVILLE",
+      "target": "VIOLET",
+      "weight": 7.0,
+      "description": "General de Merville is concerned for his daughter Violet's future and hires Sherlock Holmes to stop her marriage to Baron Gruner.</relationship_description>"
+    },
+    {
+      "source": "BARON ADELBERT GRUNER",
+      "target": "KINGTON",
+      "weight": 4.0,
+      "description": "Baron Gruner is encountered by Holmes in Kington, emphasizing the geographical context of his interactions and schemes.</relationship_description>"
+    },
+    {
+      "source": "LE BRUN",
+      "target": "MONTMARTRE",
+      "weight": 1.0,
+      "description": "Le Brun was beaten by Apaches in Montmartre while inquiring into Baron Gruner's affairs, signifying a harmful relationship with the location and the Baron.</relationship_description>"
+    }
+  ]
+}

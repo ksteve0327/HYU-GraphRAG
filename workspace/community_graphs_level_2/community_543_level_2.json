@@ -1,0 +1,35 @@
+{
+  "community": 543,
+  "level": 2,
+  "parent": 211,
+  "size": 2,
+  "title": "3D Bengal Fusiliers and Volunteer Corps in Agra",
+  "summary": "The community comprises two key military entities: the 3D Bengal Fusiliers and the Volunteer Corps. They collaborated during the defense of Agra against rebel forces during the great mutiny, highlighting their interdependent relationships and strategic significance in the historical context of this conflict.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "3D BENGAL FUSILIERS",
+      "label": "3D BENGAL FUSILIERS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The 3d Bengal Fusiliers were a British regiment involved in the defense during the great mutiny, stationed at Agra."
+    },
+    {
+      "id": "VOLUNTEER CORPS",
+      "label": "VOLUNTEER CORPS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The volunteer corps of clerks and merchants was formed in Agra to meet the rebel forces during the mutiny."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VOLUNTEER CORPS",
+      "target": "3D BENGAL FUSILIERS",
+      "weight": 7.0,
+      "description": "The volunteer corps worked alongside the 3d Bengal Fusiliers in the defense against the mutiny forces"
+    }
+  ]
+}

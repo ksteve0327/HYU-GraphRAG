@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JAMES WILDER">
+      <data key="d0">JAMES WILDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">6</data>
+      <data key="d4">James Wilder serves as the private secretary to the Duke, playing a pivotal role within the Duke's household. His demeanor is notably agitated, which attracts the attention of detectives Holmes and Watson during their investigation into various mysterious activities surrounding the Duke's affairs. Wilder is involved in confidential matters and possesses knowledge of significant conversations related to the case at hand.
+
+Throughout the unfolding situation, James Wilder reveals valuable informat...</data>
+    </node>
+    <node id="HOLDERNESE HALL">
+      <data key="d0">HOLDERNESE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">Holdernesse Hall is an Elizabethan estate located approximately ten miles by road from the central area, near Lower Gill Moor. The property is set against a backdrop of a desolate plain, with some small holdings owned by moor farmers in its vicinity. This historic location plays a pivotal role in the investigation led by renowned detectives Sherlock Holmes and Dr. John Watson, serving as the residence of the Duke. Within its confines, significant developments in the case unfold, making Holderne...</data>
+    </node>
+    <node id="MORASS">
+      <data key="d0">MORASS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The morass is described as a watercourse across the moor where the search for tracks may yield results.</data>
+    </node>
+    <node id="ANOTHER CYCLIST">
+      <data key="d0">ANOTHER CYCLIST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An unspecified cyclist mentioned in relation to the murder investigation, suggesting an alternative narrative.</data>
+    </node>
+    <node id="MACKLETON STATION">
+      <data key="d0">MACKLETON STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mackleton Station is a location where Holmes plans to send telegrams during his investigation</data>
+    </node>
+    <edge source="JAMES WILDER" target="HOLDERNESE HALL">
+      <data key="d5">5.0</data>
+      <data key="d6">James Wilder works at Holdernesse Hall as the Duke's secretary</data>
+    </edge>
+    <edge source="HOLDERNESE HALL" target="MORASS">
+      <data key="d5">1.0</data>
+      <data key="d6">The morass is positioned between the searchers at Holdernesse Hall, marking an important area for the investigation</data>
+    </edge>
+    <edge source="HOLDERNESE HALL" target="MACKLETON STATION">
+      <data key="d5">1.0</data>
+      <data key="d6">Holmes travels from Mackleton Station to Holdernesse Hall to conduct his investigation</data>
+    </edge>
+    <edge source="MORASS" target="ANOTHER CYCLIST">
+      <data key="d5">1.0</data>
+      <data key="d6">The mention of a cyclist in relation to a potential fall implies a significant inquiry into the murder</data>
+    </edge>
+  </graph>
+</graphml>

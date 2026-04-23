@@ -1,0 +1,35 @@
+{
+  "community": 83,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Investigation Community: Note and Key Characters",
+  "summary": "This community revolves around a significant note and key figures involved in an investigation concerning Mr. Garcia's death. The interaction between Holmes and Mr. Baynes, alongside the pivotal contents of the note, shape the dynamic of the investigation and the implications for understanding the case.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NOTE",
+      "label": "NOTE",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The entity known as \"NOTE\" refers to a significant written communication that has emerged within the context of an investigation. This note bears a number of important implications for the case at hand, particularly concerning the character Mr. Garcia and the enigmatic presence of a masked visitor. \n\nInitially, the note suggests the imminent arrival of a mysterious figure, indicating that this individual harbors matters of profound importance that require the attention of the renowned detective..."
+    },
+    {
+      "id": "MR. BAYNES",
+      "label": "MR. BAYNES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Baynes is a country inspector assisting Holmes and Gregson in the investigation of the murder case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. BAYNES",
+      "target": "NOTE",
+      "weight": 8.0,
+      "description": "Mr. Baynes discovered and presented the note found in the ashes, which is key evidence in the investigation."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN WATSON">
+      <data key="d0">JOHN WATSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">John H. Watson, M.D., is a pivotal character in Sir Arthur Conan Doyle's literary universe, specifically introduced in the novel "A Study in Scarlet." As a war veteran and a physician, Watson serves as the story's narrator, showcasing his perspective on the thrilling mysteries and adventures he shares with his companion, Sherlock Holmes. 
+
+Watson is characterized not only by his medical expertise but also by his deep camaraderie with Holmes. Recently married, he has resumed his civil practice i...</data>
+    </node>
+    <node id="MAIWAND">
+      <data key="d0">MAIWAND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Battle of Maiwand was a significant conflict during the Second Anglo-Afghan War in which John Watson participated.</data>
+    </node>
+    <node id="STAMFORD">
+      <data key="d0">STAMFORD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Stamford is a significant character in the narrative surrounding Sherlock Holmes, primarily known for his role in introducing Dr. John Watson to Sherlock Holmes, thus facilitating their renowned partnership in crime-solving. Stamford serves as a crucial link between the two iconic characters, having previously been a dresser under Dr. Watson at Bart's Hospital. His friendship with Watson enables him to assist in rekindling the acquaintance between Watson and Holmes, which ultimately leads to th...</data>
+    </node>
+    <node id="FIFTH NORTHUMBERLAND FUSILIERS">
+      <data key="d0">FIFTH NORTHUMBERLAND FUSILIERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Fifth Northumberland Fusiliers is a regiment of the British Army in which John Watson served as an Assistant Surgeon.</data>
+    </node>
+    <node id="PESHAWAR">
+      <data key="d0">PESHAWAR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Peshawar is the location of a base hospital where John Watson was sent after being wounded.</data>
+    </node>
+    <node id="ORONTES">
+      <data key="d0">ORONTES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">HMS Orontes is the troopship that transported John Watson back to England after his service in India.</data>
+    </node>
+    <node id="MURRAY">
+      <data key="d0">MURRAY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Murray is John Watson's orderly who saved him during the battle by carrying him to safety.</data>
+    </node>
+    <node id="MARCH 20, 1888">
+      <data key="d0">MARCH 20, 1888</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The date when John Watson was returning from a journey and felt a desire to see Holmes again after they had drifted apart due to Watson's marriage.</data>
+    </node>
+    <edge source="JOHN WATSON" target="FIFTH NORTHUMBERLAND FUSILIERS">
+      <data key="d5">8.0</data>
+      <data key="d6">John Watson served as an Assistant Surgeon in the Fifth Northumberland Fusiliers during the Second Afghan War.</data>
+    </edge>
+    <edge source="JOHN WATSON" target="MURRAY">
+      <data key="d5">8.0</data>
+      <data key="d6">Murray is John Watson's orderly who demonstrated courage by saving Watson during the Battle of Maiwand.</data>
+    </edge>
+    <edge source="JOHN WATSON" target="MAIWAND">
+      <data key="d5">7.0</data>
+      <data key="d6">John Watson participated in the Battle of Maiwand where he was wounded.</data>
+    </edge>
+    <edge source="JOHN WATSON" target="STAMFORD">
+      <data key="d5">6.0</data>
+      <data key="d6">Stamford is an old acquaintance of John Watson who reconnects with him in London and influences his future relationship with Sherlock Holmes.</data>
+    </edge>
+    <edge source="JOHN WATSON" target="ORONTES">
+      <data key="d5">1.0</data>
+      <data key="d6">The troopship Orontes was responsible for transporting John Watson from India back to England.</data>
+    </edge>
+    <edge source="JOHN WATSON" target="MARCH 20, 1888">
+      <data key="d5">1.0</data>
+      <data key="d6">On March 20, 1888, John Watson returned from his journey and felt compelled to see Sherlock Holmes, signaling their renewed connection.</data>
+    </edge>
+    <edge source="MAIWAND" target="PESHAWAR">
+      <data key="d5">6.0</data>
+      <data key="d6">Watson was sent to the base hospital in Peshawar following the injuries he sustained at the Battle of Maiwand.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOSMER ANGEL">
+      <data key="d0">HOSMER ANGEL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">5</data>
+      <data key="d4">Hosmer Angel is a central figure in a mystery narrative, primarily linked to the character of Mary Sutherland. He is described as a gentleman of medium height, approximately five feet seven inches tall, with a strong build, a sallow complexion, and black hair, notable for a slight infirmity of speech. He was last seen wearing a black frock-coat paired with gray trousers. His sudden disappearance has become the focal point of an investigation led by the narrator alongside the renowned detective ...</data>
+    </node>
+    <node id="ST. SAVIOUR'S">
+      <data key="d0">ST. SAVIOUR'S</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">St. Saviour's is the church near King's Cross where the wedding between the narrator and Hosmer Angel was arranged to take place.</data>
+    </node>
+    <node id="ST. PANCRAS HOTEL">
+      <data key="d0">ST. PANCRAS HOTEL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">St. Pancras Hotel is where the couple was supposed to have breakfast after their wedding.</data>
+    </node>
+    <node id="BALZAC">
+      <data key="d0">BALZAC</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Balzac is the author quoted by Hosmer Angel in his correspondence, which is noted for being a common point in the letters examined.</data>
+    </node>
+    <node id="BLACK FROCK-COAT">
+      <data key="d0">BLACK FROCK-COAT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The attire of black frock-coat faced with silk is described as what Hosmer Angel was wearing when last seen.</data>
+    </node>
+    <node id="TYPEWRITER LETTERS">
+      <data key="d0">TYPEWRITER LETTERS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The letters typewritten by the potential missing man, Hosmer Angel, which are being examined by Sherlock Holmes for unique characteristics in the investigation.</data>
+    </node>
+    <edge source="HOSMER ANGEL" target="ST. SAVIOUR'S">
+      <data key="d5">8.0</data>
+      <data key="d6">Hosmer Angel's wedding with the narrator was scheduled to occur at St. Saviour's</data>
+    </edge>
+    <edge source="HOSMER ANGEL" target="TYPEWRITER LETTERS">
+      <data key="d5">8.0</data>
+      <data key="d6">The typewriter letters are significant to the investigation as they are believed to come from Hosmer Angel, containing clues to his identity and disappearance.</data>
+    </edge>
+    <edge source="HOSMER ANGEL" target="ST. PANCRAS HOTEL">
+      <data key="d5">7.0</data>
+      <data key="d6">After the wedding at St. Saviour's, Hosmer Angel and the narrator were set to have breakfast at St. Pancras Hotel</data>
+    </edge>
+    <edge source="HOSMER ANGEL" target="BALZAC">
+      <data key="d5">4.0</data>
+      <data key="d6">Hosmer Angel quoted Balzac in his letters, indicating some familiarity with the author</data>
+    </edge>
+    <edge source="HOSMER ANGEL" target="BLACK FROCK-COAT">
+      <data key="d5">3.0</data>
+      <data key="d6">Hosmer Angel was last seen wearing a distinctive black frock-coat</data>
+    </edge>
+  </graph>
+</graphml>

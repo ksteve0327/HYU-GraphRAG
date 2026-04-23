@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. DREBBER">
+      <data key="d0">MR. DREBBER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Drebber, also known as Enoch J. Drebber, is a significant figure whose life and untimely death are shrouded in mystery. Described as a coarse and brutish man, he caused considerable distress to Mrs. Charpentier and her family during his time as a boarder at Charpentier's Boarding Establishment. His behavior likely contributed to an oppressive atmosphere for those around him.
+
+Following his departure from the boarding house, Mr. Drebber's body was discovered, prompting an investigation into ...</data>
+    </node>
+    <node id="CHARPENTIER'S BOARDING ESTABLISHMENT">
+      <data key="d0">CHARPENTIER'S BOARDING ESTABLISHMENT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Charpentier's Boarding Establishment is where Mr. Drebber stayed prior to his death</data>
+    </node>
+    <node id="CONTINENT">
+      <data key="d0">CONTINENT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The term "Continent" primarily refers to mainland Europe, a region that has been suggested by Holmes as a location for temporary safety. This designation implies a sense of refuge or shelter in times of distress. Additionally, the Continent is noted for its connection to specific characters in a narrative, such as Mr. Drebber and his secretary, who were traveling in this region before they arrived at a boarding house. Thus, the Continent serves not only as a geographical reference but also as a...</data>
+    </node>
+    <node id="COPENHAGEN">
+      <data key="d0">COPENHAGEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Copenhagen is the capital of Denmark where the events in the narrative unfold.</data>
+    </node>
+    <node id="CHARPENTIER">
+      <data key="d0">CHARPENTIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Charpentier is a sub-lieutenant in Her Majesty's navy involved in the investigation</data>
+    </node>
+    <edge source="MR. DREBBER" target="CHARPENTIER'S BOARDING ESTABLISHMENT">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Drebber was a boarder at Charpentier's Boarding Establishment prior to his mysterious death</data>
+    </edge>
+    <edge source="MR. DREBBER" target="COPENHAGEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Drebber and his secretary traveled from Copenhagen, which is indicated as their last location</data>
+    </edge>
+    <edge source="MR. DREBBER" target="CONTINENT">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Drebber was traveling on the continent prior to arriving at the boarding house</data>
+    </edge>
+    <edge source="CHARPENTIER'S BOARDING ESTABLISHMENT" target="CHARPENTIER">
+      <data key="d5">6.0</data>
+      <data key="d6">Charpentier is associated with the boarding establishment where Mr. Drebber stayed</data>
+    </edge>
+  </graph>
+</graphml>

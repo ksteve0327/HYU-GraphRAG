@@ -1,0 +1,35 @@
+{
+  "community": 626,
+  "level": 2,
+  "parent": 272,
+  "size": 2,
+  "title": "Joseph Openshaw and Coventry",
+  "summary": "This community focuses on Joseph Openshaw, a notable inventor and factory owner in Coventry. His contributions to the tire industry through the invention of the Openshaw unbreakable tire have shaped the local economy and brought attention to Coventry's industrial history.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "JOSEPH OPENSHAW",
+      "label": "JOSEPH OPENSHAW",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Joseph Openshaw is John's father who owned a factory in Coventry and patented the Openshaw unbreakable tire."
+    },
+    {
+      "id": "COVENTRY",
+      "label": "COVENTRY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Coventry is a city in England where Joseph Openshaw had a factory."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOSEPH OPENSHAW",
+      "target": "COVENTRY",
+      "weight": 7.0,
+      "description": "Joseph Openshaw owned a factory in Coventry, which he expanded due to success in bicycling"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "community": 518,
+  "level": 2,
+  "parent": 196,
+  "size": 3,
+  "title": "Crow Hill Mining Community",
+  "summary": "The Crow Hill Mining Community is centered around Crow Hill, managed by Josiah H. Dunn. The community encompasses key figures like Menzies, a mine engineer whose tragic fate highlights the dangers within the mining environment. The relationships between these entities illustrate issues of violence and safety pertaining to mining operations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MENZIES",
+      "label": "MENZIES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Menzies is a significant figure associated with the events surrounding the Crow Hill mine. He serves as the mine engineer, and is characterized as a bearded Scotchman, which adds a distinct personal detail to his identity. Unfortunately, Menzies becomes one of the victims in the tragic occurrences highlighted in this narrative. His fate is tied to the actions of Birdy Edwards, who struggles to save him during the crisis. Menzies' inability to be rescued underscores his tragic role in this story..."
+    },
+    {
+      "id": "CROW HILL",
+      "label": "CROW HILL",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Crow Hill is a prominent mining business managed by Josiah H. Dunn, known for maintaining order during times of unrest."
+    },
+    {
+      "id": "JOSIAH H. DUNN",
+      "label": "JOSIAH H. DUNN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Josiah H. Dunn is the New England manager of Crow Hill, noted for his energetic and disciplined leadership."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MENZIES",
+      "target": "CROW HILL",
+      "weight": 16.0,
+      "description": "Menzies was a pivotal figure in the operations at Crow Hill, serving as the mine engineer and playing a key role in the daily management and safety protocols within the mining environment. His expertise was essential in ensuring the efficient functioning of the mine. Unfortunately, Menzies lost his life during a violent incident at Crow Hill, which underscores the significant dangers that miners frequently encounter in their line of work. This tragic event not only highlights the risks associat..."
+    },
+    {
+      "source": "CROW HILL",
+      "target": "JOSIAH H. DUNN",
+      "weight": 8.0,
+      "description": "Josiah H. Dunn is the manager of Crow Hill, overseeing operations and responsible for its management practices"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "community": 385,
+  "level": 2,
+  "parent": 115,
+  "size": 6,
+  "title": "The Mysterious Case of Hosmer Angel",
+  "summary": "This community revolves around the enigmatic figure of Hosmer Angel and the relationships surrounding his disappearance. Key entities include St. Saviour's, the church of his intended marriage, and the St. Pancras Hotel where post-wedding activities were planned. The investigation led by the narrator and Sherlock Holmes adds layers of intrigue, highlighting themes of love, trust, and mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HOSMER ANGEL",
+      "label": "HOSMER ANGEL",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 5,
+      "description": "Hosmer Angel is a central figure in a mystery narrative, primarily linked to the character of Mary Sutherland. He is described as a gentleman of medium height, approximately five feet seven inches tall, with a strong build, a sallow complexion, and black hair, notable for a slight infirmity of speech. He was last seen wearing a black frock-coat paired with gray trousers. His sudden disappearance has become the focal point of an investigation led by the narrator alongside the renowned detective ..."
+    },
+    {
+      "id": "ST. SAVIOUR'S",
+      "label": "ST. SAVIOUR'S",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "St. Saviour's is the church near King's Cross where the wedding between the narrator and Hosmer Angel was arranged to take place."
+    },
+    {
+      "id": "ST. PANCRAS HOTEL",
+      "label": "ST. PANCRAS HOTEL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "St. Pancras Hotel is where the couple was supposed to have breakfast after their wedding."
+    },
+    {
+      "id": "BALZAC",
+      "label": "BALZAC",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Balzac is the author quoted by Hosmer Angel in his correspondence, which is noted for being a common point in the letters examined."
+    },
+    {
+      "id": "BLACK FROCK-COAT",
+      "label": "BLACK FROCK-COAT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The attire of black frock-coat faced with silk is described as what Hosmer Angel was wearing when last seen."
+    },
+    {
+      "id": "TYPEWRITER LETTERS",
+      "label": "TYPEWRITER LETTERS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The letters typewritten by the potential missing man, Hosmer Angel, which are being examined by Sherlock Holmes for unique characteristics in the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOSMER ANGEL",
+      "target": "ST. SAVIOUR'S",
+      "weight": 8.0,
+      "description": "Hosmer Angel's wedding with the narrator was scheduled to occur at St. Saviour's"
+    },
+    {
+      "source": "HOSMER ANGEL",
+      "target": "TYPEWRITER LETTERS",
+      "weight": 8.0,
+      "description": "The typewriter letters are significant to the investigation as they are believed to come from Hosmer Angel, containing clues to his identity and disappearance."
+    },
+    {
+      "source": "HOSMER ANGEL",
+      "target": "ST. PANCRAS HOTEL",
+      "weight": 7.0,
+      "description": "After the wedding at St. Saviour's, Hosmer Angel and the narrator were set to have breakfast at St. Pancras Hotel"
+    },
+    {
+      "source": "HOSMER ANGEL",
+      "target": "BALZAC",
+      "weight": 4.0,
+      "description": "Hosmer Angel quoted Balzac in his letters, indicating some familiarity with the author"
+    },
+    {
+      "source": "HOSMER ANGEL",
+      "target": "BLACK FROCK-COAT",
+      "weight": 3.0,
+      "description": "Hosmer Angel was last seen wearing a distinctive black frock-coat"
+    }
+  ]
+}

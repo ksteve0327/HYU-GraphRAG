@@ -1,0 +1,35 @@
+{
+  "community": 624,
+  "level": 2,
+  "parent": 270,
+  "size": 2,
+  "title": "Nancy Devoy's Love Triangle",
+  "summary": "The community is centered around Nancy Devoy, a pivotal figure in a romantic entanglement involving Henry Wood and James Barclay. This intricate relationship highlights the dynamics of love, familial expectations, and competing interests, potentially impacting the interactions and social standings of the involved parties.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "JAMES BARCLAY",
+      "label": "JAMES BARCLAY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "James Barclay is a sergeant in the same company as Henry Wood and is involved in a love triangle with Nancy Devoy."
+    },
+    {
+      "id": "NANCY DEVOY",
+      "label": "NANCY DEVOY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Nancy Devoy is the daughter of the color-sergeant and the love interest of both Henry Wood and James Barclay."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JAMES BARCLAY",
+      "target": "NANCY DEVOY",
+      "weight": 5.0,
+      "description": "James Barclay is interested in Nancy Devoy and is encouraged by her father to pursue her instead of Henry Wood."
+    }
+  ]
+}

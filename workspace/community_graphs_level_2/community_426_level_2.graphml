@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN TURNER">
+      <data key="d0">JOHN TURNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">John Turner is a significant figure in the murder case mentioned in the discussions led by Sherlock Holmes. He is identified as the suspected culprit, which positions him at the center of the investigation. In addition to his involvement in this criminal case, John Turner is also known as the largest landowner in Boscombe Valley. His wealth was initially acquired during his time in Australia, highlighting his background as a successful expatriate. Moreover, he has a daughter, which adds a perso...</data>
+    </node>
+    <node id="CIGAR">
+      <data key="d0">CIGAR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "CIGAR" pertains to a significant element in an investigative narrative, serving both as physical evidence and as a representation of character behavior. An Indian cigar found at the crime scene serves a crucial role by linking the suspect directly to the incident, indicating his presence at a pivotal moment in the investigation. This piece of evidence not only suggests the suspect's involvement but also confirms that he was present during key interactions crucial to the case.
+
+Addit...</data>
+    </node>
+    <node id="CLOAK">
+      <data key="d0">CLOAK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The cloak was an object that Old Turner dropped during his escape after an encounter with McCarthy.</data>
+    </node>
+    <edge source="JOHN TURNER" target="CLOAK">
+      <data key="d5">7.0</data>
+      <data key="d6">The grey cloak is identified as a crucial piece of evidence potentially connecting John Turner to the murder case</data>
+    </edge>
+    <edge source="JOHN TURNER" target="CIGAR">
+      <data key="d5">7.0</data>
+      <data key="d6">The Indian cigar links John Turner to the scene of the crime, implying his involvement</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,145 @@
+{
+  "community": 223,
+  "level": 1,
+  "parent": 23,
+  "size": 9,
+  "title": "Frankland, Laura Lyons, and the Moor Community",
+  "summary": "The community centers around Frankland, a complex character, and his daughter, Laura Lyons, both of whom are intertwined in the local dynamics involving a convict on the moor, legal disputes, and personal conflicts. Their interactions and relationships reveal significant insights into themes of familial obligation and societal engagement within their network.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "FRANKLAND",
+      "label": "FRANKLAND",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 5,
+      "description": "Frankland is a prominent character associated with Lafter Hall, playing a significant role in the personal and plot dynamics of the narrative. He is depicted as an old man with a cranky demeanor, notably characterized by his strained relationship with his daughter, Laura Lyons, whom he refuses to support. This complex father-daughter relationship adds depth to his character and highlights themes of familial obligation and conflict within the story.\n\nInterestingly, Frankland believes he possesse..."
+    },
+    {
+      "id": "LAURA LYONS",
+      "label": "LAURA LYONS",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 6,
+      "description": "Laura Lyons is a significant character in the investigation surrounding the mystery of Sir Charles Baskerville's death. She resides in Coombe Tracey and is believed to have a close connection with Stapleton, which makes her a potentially valuable source of information for Watson and Sherlock Holmes during their inquiry. As the daughter of Frankland, Laura has faced several personal challenges, particularly following her marriage to an artist, which led to a estrangement from her father who has ..."
+    },
+    {
+      "id": "CONVICT ON THE MOOR",
+      "label": "CONVICT ON THE MOOR",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The convict is a person of interest being discussed, suspected to be receiving food from a messenger."
+    },
+    {
+      "id": "BOY WITH A BUNDLE",
+      "label": "BOY WITH A BUNDLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A small urchin who is suspected of bringing food to the convict on the moor."
+    },
+    {
+      "id": "MIDDLETON'S PARK",
+      "label": "MIDDLETON'S PARK",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Middleton's park is a location where Frankland established a right of way."
+    },
+    {
+      "id": "COURT OF QUEEN'S BENCH",
+      "label": "COURT OF QUEEN'S BENCH",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Court of Queen's Bench is a legal institution where Frankland had previously won a case against Sir John Morland."
+    },
+    {
+      "id": "FERNWOORTHY",
+      "label": "FERNWOORTHY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fernworthy is a locality where people used to picnic, referenced in the context of Frankland's establishment of rights."
+    },
+    {
+      "id": "REGINA",
+      "label": "REGINA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Regina represents the legal authority or monarchy in the context of the case Frankland v. Regina."
+    },
+    {
+      "id": "MR. VANDELEUR",
+      "label": "MR. VANDELEUR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Vandeleur is identified as a person connected to Laura Lyons and suspected of deceiving her."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LAURA LYONS",
+      "target": "FRANKLAND",
+      "weight": 8.0,
+      "description": "Laura Lyons is the daughter of Frankland, creating a familial relationship."
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "LAURA LYONS",
+      "weight": 8.0,
+      "description": "Frankland's refusal to support his daughter has significantly impacted her life, showcasing an adversarial relationship."
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "MIDDLETON'S PARK",
+      "weight": 8.0,
+      "description": "Frankland established a right of way through Middleton's park"
+    },
+    {
+      "source": "BOY WITH A BUNDLE",
+      "target": "CONVICT ON THE MOOR",
+      "weight": 8.0,
+      "description": "The boy with a bundle is believed to be delivering food to the convict, indicating a connection between them."
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "REGINA",
+      "weight": 8.0,
+      "description": "Frankland v. Regina represents a legal case involving the location of Frankland and the legal authority of Regina"
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "CONVICT ON THE MOOR",
+      "weight": 7.0,
+      "description": "Frankland claims to know secrets about the convict's whereabouts and refuses to assist the police in capturing him."
+    },
+    {
+      "source": "MR. VANDELEUR",
+      "target": "LAURA LYONS",
+      "weight": 7.0,
+      "description": "Mr. Vandeleur is involved with Laura Lyons, having offered her marriage under false pretenses."
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "BOY WITH A BUNDLE",
+      "weight": 6.0,
+      "description": "Frankland observes the boy, thinking he has vital information about the convict and the boy's errand."
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "COURT OF QUEEN'S BENCH",
+      "weight": 5.0,
+      "description": "Frankland won a legal case at the Court of Queen's Bench"
+    },
+    {
+      "source": "FRANKLAND",
+      "target": "FERNWOORTHY",
+      "weight": 1.0,
+      "description": "Frankland's legal actions affected the rights of picnickers from Fernworthy"
+    }
+  ]
+}

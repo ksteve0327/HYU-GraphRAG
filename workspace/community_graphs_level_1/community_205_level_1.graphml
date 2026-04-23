@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LIVERPOOL">
+      <data key="d0">LIVERPOOL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">9</data>
+      <data key="d3">11</data>
+      <data key="d4">Liverpool is a city in England noted for its significant associations with Miss Cushing's family, particularly her sister Sarah's relations, highlighting important familial connections. The city serves as a backdrop for various events and investigations, notably featuring in the narrative surrounding Jim Browner, a steward suspected of criminal involvement. Browner's ties to Liverpool are further emphasized as it is a place where he was once close to Sarah Cushing and potentially sent a packet ...</data>
+    </node>
+    <node id="JIM BROWNER">
+      <data key="d0">JIM BROWNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Jim Browner is a complex individual notable for his connections and struggles. He is the brother-in-law of Miss Cushing, indicating a familial relationship that may influence personal dynamics, particularly considering his ongoing battle with alcohol issues. These struggles have reportedly affected his family relations, suggesting a strained environment as a result of his dependency.
+
+Professionally, Jim Browner serves as the steward of a boat in Liverpool, a role that places him in a maritime ...</data>
+    </node>
+    <node id="BARON ADELERT GRUNER">
+      <data key="d0">BARON ADELERT GRUNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Baron Adelbert Gruner is an individual with important financial business in the States and is engaged to Miss Violet de Merville.</data>
+    </node>
+    <node id="CUNARD BOAT RURITANIA">
+      <data key="d0">CUNARD BOAT RURITANIA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cunard boat Ruritania is a passenger ship that started from Liverpool carrying Baron Adelbert Gruner.</data>
+    </node>
+    <node id="LONDON LIBRARY">
+      <data key="d0">LONDON LIBRARY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The London Library is a resource center where the narrator consulted a sublibrarian for studies on Chinese pottery.</data>
+    </node>
+    <node id="MISS VIOLET DE MERVILLE">
+      <data key="d0">MISS VIOLET DE MERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Violet de Merville is the only daughter of a prominent family and is engaged to Baron Adelbert Gruner.</data>
+    </node>
+    <node id="MING DYNASTY">
+      <data key="d0">MING DYNASTY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Ming dynasty refers to the historical period noted for its exquisite pottery, including the delicate egg-shell pottery mentioned.</data>
+    </node>
+    <node id="YELLOW BOX">
+      <data key="d0">YELLOW BOX</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The yellow box is a significant item discovered during the investigation that contains peculiar contents, which are pertinent to the case.</data>
+    </node>
+    <edge source="LIVERPOOL" target="CUNARD BOAT RURITANIA">
+      <data key="d5">6.0</data>
+      <data key="d6">The Cunard boat Ruritania departs from Liverpool</data>
+    </edge>
+    <edge source="LIVERPOOL" target="JIM BROWNER">
+      <data key="d5">4.0</data>
+      <data key="d6">Jim Browner is associated with a boat from Liverpool, indicating a connection to the location</data>
+    </edge>
+    <edge source="JIM BROWNER" target="YELLOW BOX">
+      <data key="d5">1.0</data>
+      <data key="d6">Holmes suspects the contents of the yellow box could be related to Jim Browner's actions</data>
+    </edge>
+    <edge source="BARON ADELERT GRUNER" target="MISS VIOLET DE MERVILLE">
+      <data key="d5">8.0</data>
+      <data key="d6">Baron Adelbert Gruner is engaged to Miss Violet de Merville</data>
+    </edge>
+    <edge source="BARON ADELERT GRUNER" target="CUNARD BOAT RURITANIA">
+      <data key="d5">7.0</data>
+      <data key="d6">Baron Adelbert Gruner is a passenger on the Cunard boat Ruritania</data>
+    </edge>
+    <edge source="BARON ADELERT GRUNER" target="LONDON LIBRARY">
+      <data key="d5">4.0</data>
+      <data key="d6">Holmes arranges for Watson to interact with Baron Gruner, indicating the library's role in the narrative</data>
+    </edge>
+    <edge source="LONDON LIBRARY" target="MING DYNASTY">
+      <data key="d5">1.0</data>
+      <data key="d6">The London Library is where Watson learns about Ming dynasty pottery, linking it to the historical context</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. WATSON">
+      <data key="d0">DR. WATSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">48</data>
+      <data key="d3">44</data>
+      <data key="d4">Dr. John Watson is a pivotal character associated with Sherlock Holmes, serving as his close friend, confidant, and biographer. Frequently accompanying Holmes in his investigative endeavors, Watson acts as the narrator of many of their adventures, chronicling the events and providing insights into the cases they tackle. His relationship with Holmes is marked by loyalty and camaraderie, as Watson not only assists in various investigations but also provides vital support in discussions surroundin...</data>
+    </node>
+    <node id="MRS. HUDSON">
+      <data key="d0">MRS. HUDSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">12</data>
+      <data key="d4">Mrs. Hudson is a significant character in the Sherlock Holmes stories, primarily serving as the housekeeper and landlady for the famous detective Sherlock Holmes and his companion Dr. Watson at their residence on Baker Street. Her role extends beyond mere household duties; she acts as a servant, caretaker, and a source of support for both Holmes and Watson. 
+
+Throughout various narratives, Mrs. Hudson is depicted as responsible for maintaining the day-to-day operations of Holmes and Watson's ho...</data>
+    </node>
+    <node id="RECEPTION OF THE RING">
+      <data key="d0">RECEPTION OF THE RING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The event involves the discovery and handling of a wedding ring found on Brixton Road, which is crucial to the investigation.</data>
+    </node>
+    <node id="THE DEATH-CHAMBER">
+      <data key="d0">THE DEATH-CHAMBER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The strong-room where a murder took place and was suspected to be the death-chamber of the victims.</data>
+    </node>
+    <node id="THE CORRIDOR">
+      <data key="d0">THE CORRIDOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The corridor in Baskerville Hall is where Dr. Watson examines the room related to Barrymore's activities.</data>
+    </node>
+    <edge source="DR. WATSON" target="RECEPTION OF THE RING">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Watson becomes involved with the reception of the ring as part of the investigative process initiated by Holmes</data>
+    </edge>
+    <edge source="DR. WATSON" target="MRS. HUDSON">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Hudson also interacts with Dr. Watson, serving as the caretaker for both men</data>
+    </edge>
+    <edge source="DR. WATSON" target="THE DEATH-CHAMBER">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Watson assisted Sherlock Holmes in investigating the strong-room, which was suspected to be the death-chamber</data>
+    </edge>
+    <edge source="DR. WATSON" target="THE CORRIDOR">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Watson examines the corridor for clues related to Barrymore's suspicious movements</data>
+    </edge>
+  </graph>
+</graphml>

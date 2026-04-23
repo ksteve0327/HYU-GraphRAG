@@ -1,0 +1,83 @@
+{
+  "community": 678,
+  "level": 3,
+  "parent": 306,
+  "size": 5,
+  "title": "Norwood Disappearance Investigation",
+  "summary": "The Norwood Disappearance Investigation centers around Mr. Oldacre, the main victim, whose mysterious disappearance has raised complex questions about his life, his connections with Deep Dene House, and the roles of other key figures like Mrs. Lexington and Mr. McFarlane. This community is punctuated by intricate relationships that influence the ongoing investigation into Oldacre's case.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "OLDACRE",
+      "label": "OLDACRE",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Mr. Oldacre is the central figure in the Norwood Disappearance Case, where he is identified as the victim. The circumstances surrounding his disappearance, along with his belongings, are currently under investigation. Further complicating the narrative is the revelation that Oldacre led a double life, which suggests significant complexity in his character and circumstances. Additionally, he is intricately connected to various financial schemes that are part of the unfolding story related to his..."
+    },
+    {
+      "id": "DEEP DENE HOUSE",
+      "label": "DEEP DENE HOUSE",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Deep Dene House is a notable large modern villa situated in Norwood, playing a pivotal role in the inquiry surrounding the Norwood Disappearance Case. This residence is primarily recognized as the home of Jonas Oldacre and is located at the Sydenham end of the road that shares its name. The villa not only serves as a residential property but has also become a focal point for investigations related to the case, marking it as a significant scene of interest where various aspects of the inquiry ar..."
+    },
+    {
+      "id": "MRS. LEXINGTON",
+      "label": "MRS. LEXINGTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Mrs. Lexington is the housekeeper at Deep Dene House, a role that places her at the center of events concerning Mr. Oldacre's mysterious disappearance. Her position may grant her significant insight into the happenings within the house during this troubling time. Notably, Mrs. Lexington played a crucial role in the investigation by discovering a blood stain, which she promptly reported to the authorities. This discovery has drawn attention to her as a key figure in unraveling the circumstances ..."
+    },
+    {
+      "id": "MR. MCFARLANE",
+      "label": "MR. MCFARLANE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. McFarlane is a person associated with Deep Dene House, who was present at the time of the disappearance."
+    },
+    {
+      "id": "SAF",
+      "label": "SAF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The investigation into Mr. Oldacre's disappearance is marked by its examination of various pieces of evidence, including the contents of the safe at Deep Dene House."
+    }
+  ],
+  "edges": [
+    {
+      "source": "OLDACRE",
+      "target": "DEEP DENE HOUSE",
+      "weight": 8.0,
+      "description": "Mr. Oldacre is the victim associated with the events occurring at Deep Dene House, where the investigation is focused."
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "OLDACRE",
+      "weight": 7.0,
+      "description": "Mrs. Lexington is the housekeeper for Mr. Oldacre at Deep Dene House, which connects her to the case surrounding his disappearance."
+    },
+    {
+      "source": "SAF",
+      "target": "OLDACRE",
+      "weight": 6.0,
+      "description": "The investigation of the safe at Deep Dene House is directly related to seeking information about Mr. Oldacre's disappearance and potential motives behind it."
+    },
+    {
+      "source": "MR. MCFARLANE",
+      "target": "OLDACRE",
+      "weight": 5.0,
+      "description": "Mr. McFarlane is linked to the events surrounding Mr. Oldacre's disappearance, having entered Deep Dene House shortly before the incident."
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "DEEP DENE HOUSE",
+      "weight": 1.0,
+      "description": "Mrs. Lexington serves as housekeeper for Deep Dene House, making her an important witness in the investigation of events that occurred there."
+    }
+  ]
+}

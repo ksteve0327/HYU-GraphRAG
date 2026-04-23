@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRENDA TREGENNIS">
+      <data key="d0">BRENDA TREGENNIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Brenda Tregennis is a strikingly beautiful woman who elicits deep emotions from those around her, including Dr. Sterndale, who loves her and whose actions are significantly influenced by his feelings for her. Tragically, Brenda's life comes to a harrowing end when she is found dead in the sitting-room, her facial expression reflecting a look of horror. 
+
+In addition to her beauty, Brenda's familial ties are noteworthy; she is the sister of Mortimer Tregennis. Mortimer is enveloped in a cloud of...</data>
+    </node>
+    <node id="MR. MORTIMER TREGENNIS">
+      <data key="d0">MR. MORTIMER TREGENNIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Mortimer Tregennis is a deceased individual whose passing is notable due to the shared symptoms observed among several family members, which has significant implications for the ongoing investigation into the circumstances surrounding his death. Prior to his demise, Mr. Tregennis was characterized as an independent gentleman residing as a lodger at the vicarage. He was known for his reticent demeanor and an underlying sense of sadness that marked his interactions. These personal traits, com...</data>
+    </node>
+    <node id="GEORGE TREGENNIS">
+      <data key="d0">GEORGE TREGENNIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">George Tregennis is the elder brother of Mortimer Tregennis, and he played a significant role in the events surrounding a particular incident at Tredannick Wartha. On the night of the incident, George proposed a game of whist, which indicates his involvement in the activities taking place at the time. In addition to being Mortimer's elder brother, George is noted as the other brother in the Tregennis family, reinforcing the close familial ties that characterize their relationship. His presence ...</data>
+    </node>
+    <node id="MRS. PORTER">
+      <data key="d0">MRS. PORTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Porter is the elderly Cornish housekeeper who looked after the family and was present during the tragic event.</data>
+    </node>
+    <node id="ST. IVES">
+      <data key="d0">ST. IVES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">St. Ives is where Mrs. Porter intended to rejoin her family after the incident.</data>
+    </node>
+    <node id="OWEN">
+      <data key="d0">OWEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Owen is another brother of Brenda Tregennis who was among those affected by the traumatic event.</data>
+    </node>
+    <node id="DREADFUL ROOM">
+      <data key="d0">DREADFUL ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dreadful room refers to the location where Brenda Tregennis was found dead, marked by a sense of horror and tragedy.</data>
+    </node>
+    <node id="MRS. TREGENNIS">
+      <data key="d0">MRS. TREGENNIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Tregennis is the deceased sister of Mr. Mortimer Tregennis, who suffered a similar fate, appearing in the investigation.</data>
+    </node>
+    <edge source="BRENDA TREGENNIS" target="MR. MORTIMER TREGENNIS">
+      <data key="d5">9.0</data>
+      <data key="d6">Mortimer Tregennis is the brother of Brenda Tregennis, who tragically died during the incident</data>
+    </edge>
+    <edge source="BRENDA TREGENNIS" target="GEORGE TREGENNIS">
+      <data key="d5">7.0</data>
+      <data key="d6">George Tregennis is the brother of Brenda Tregennis, who died during the incident</data>
+    </edge>
+    <edge source="BRENDA TREGENNIS" target="MRS. PORTER">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Porter was the housekeeper who discovered Brenda Tregennis's body and was shocked at the sight.</data>
+    </edge>
+    <edge source="BRENDA TREGENNIS" target="OWEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Owen is a brother of Brenda Tregennis and similarly was affected by the tragic circumstances surrounding her death.</data>
+    </edge>
+    <edge source="MR. MORTIMER TREGENNIS" target="GEORGE TREGENNIS">
+      <data key="d5">8.0</data>
+      <data key="d6">Mortimer Tregennis is the brother of George Tregennis, both were present at Tredannick Wartha during the incident</data>
+    </edge>
+    <edge source="MR. MORTIMER TREGENNIS" target="MRS. TREGENNIS">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Mortimer Tregennis and Mrs. Tregennis are siblings, both afflicted with a mysterious illness leading to their deaths.</data>
+    </edge>
+    <edge source="MRS. PORTER" target="ST. IVES">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Porter intended to leave the house and rejoin her family in St. Ives after the traumatic event.</data>
+    </edge>
+    <edge source="MRS. PORTER" target="DREADFUL ROOM">
+      <data key="d5">1.0</data>
+      <data key="d6">Mrs. Porter was shocked when she saw the dreadful room where Brenda Tregennis was discovered.</data>
+    </edge>
+  </graph>
+</graphml>

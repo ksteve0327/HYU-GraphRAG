@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WILSON">
+      <data key="d0">WILSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">WILSON is a multifaceted character referenced in several distinct contexts. In one narrative, Mr. Wilson is depicted as a widower who operates a small business. He engages in discussions about an advertisement concerning the League of the Red-headed Men, suggesting his involvement in local commerce and community affairs.
+
+In another context, Wilson is highlighted as a notorious canary-trainer, a title that marks him as a figure of interest in the criminal underworld. He is apprehended by the fa...</data>
+    </node>
+    <node id="THE CREW">
+      <data key="d0">THE CREW</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">The crew aboard the ship were a set of ruffians specially picked for the job, and they were involved in the conspiracy.</data>
+    </node>
+    <node id="LEAGUE OF THE RED-HEADED MEN">
+      <data key="d0">LEAGUE OF THE RED-HEADED MEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The League of the Red-headed Men is an organization founded by Ezekiah Hopkins, providing jobs to men with genuine red hair.</data>
+    </node>
+    <node id="EZEKIAH HOPKINS">
+      <data key="d0">EZEKIAH HOPKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Ezekiah Hopkins was a wealthy American millionaire known for his philanthropic endeavors, particularly his establishment of the Red-headed League. Upon his passing, he left behind a substantial bequest that enabled the League to provide salaries to its members, specifically supporting individuals with red hair. The League, officially called the League of the Red-headed Men, was founded to create opportunities and financial assistance for red-headed men, reflecting Hopkins' unique mission to cat...</data>
+    </node>
+    <node id="POPE'S COURT">
+      <data key="d0">POPE'S COURT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Pope's Court is a notable location in London, primarily recognized as the site of the Red-headed League and the office where Jabez Wilson was employed. It became a vibrant hub for red-headed men, particularly following a job vacancy announcement by the League, which attracted many individuals with this distinctive hair color to the area. The influx of these red-headed men was a direct response to an advertisement that promised various opportunities, resulting in a bustling scene filled with lik...</data>
+    </node>
+    <node id="BILLIARD-MARKER">
+      <data key="d0">BILLIARD-MARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The billiard-marker is described as a man observed by Sherlock and Mycroft, who stopped opposite their window during their conversation.</data>
+    </node>
+    <node id="SPAULDING">
+      <data key="d0">SPAULDING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Vincent Spaulding is an employee of Mr. Wilson who has a particular interest in the League of the Red-headed Men and encourages Wilson to apply.</data>
+    </node>
+    <node id="THE CABIN">
+      <data key="d0">THE CABIN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The captain's cabin is where the final confrontation occurred leading to the captain's death.</data>
+    </node>
+    <node id="THE SHIP">
+      <data key="d0">THE SHIP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The ship serves as the setting for the events described, particularly the conspiracy and uprising.</data>
+    </node>
+    <node id="LEBANON, PENNSYLVANIA">
+      <data key="d0">LEBANON, PENNSYLVANIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lebanon is a location in the United States associated with Ezekiah Hopkins, who had a will that benefited the Red-headed League.</data>
+    </node>
+    <node id="LIEUTENANT MARTIN">
+      <data key="d0">LIEUTENANT MARTIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lieutenant Martin is one of the soldiers present during the uprising aboard the ship.</data>
+    </node>
+    <node id="THE CAPTAIN">
+      <data key="d0">THE CAPTAIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The captain of the ship was one of the individuals who opposed the conspiracy but ultimately fell victim to it.</data>
+    </node>
+    <node id="THE STATE-ROOM">
+      <data key="d0">THE STATE-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The state-room is the area adjacent to the captain's cabin where the prisoners gathered after taking control of the ship.</data>
+    </node>
+    <node id="MUSKETS">
+      <data key="d0">MUSKETS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The muskets were used during the uprising, representing a critical moment of conflict when the crew took action against the soldiers.</data>
+    </node>
+    <node id="THE BAY">
+      <data key="d0">THE BAY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bay is the body of water that the ship crossed during their journey prior to the uprising.</data>
+    </node>
+    <edge source="WILSON" target="THE CREW">
+      <data key="d5">8.0</data>
+      <data key="d6">Wilson leads and influences the crew in their conspiratorial activities against the ship's officers.</data>
+    </edge>
+    <edge source="WILSON" target="SPAULDING">
+      <data key="d5">7.0</data>
+      <data key="d6">Vincent Spaulding is employed by Mr. Wilson and encourages him to apply for the League of the Red-headed Men.</data>
+    </edge>
+    <edge source="WILSON" target="LEAGUE OF THE RED-HEADED MEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Wilson discusses the advertisement and considers applying for the job at the League of the Red-headed Men.</data>
+    </edge>
+    <edge source="WILSON" target="BILLIARD-MARKER">
+      <data key="d5">4.0</data>
+      <data key="d6">The billiard-marker and Wilson are both characters observed by Sherlock in the same context, indicating their presence in the same social setting</data>
+    </edge>
+    <edge source="WILSON" target="EZEKIAH HOPKINS">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Wilson learns about the League established by Ezekiah Hopkins, which is relevant to his potential job.</data>
+    </edge>
+    <edge source="THE CREW" target="THE CABIN">
+      <data key="d5">9.0</data>
+      <data key="d6">The cabin is where the final confrontation happened, resulting in the captain's death at the hands of the crew.</data>
+    </edge>
+    <edge source="THE CREW" target="THE CAPTAIN">
+      <data key="d5">7.0</data>
+      <data key="d6">The captain is in direct opposition to the crew's uprising, representing authority against rebellion.</data>
+    </edge>
+    <edge source="THE CREW" target="MUSKETS">
+      <data key="d5">7.0</data>
+      <data key="d6">The crew used muskets in their uprising against the captain and the soldiers.</data>
+    </edge>
+    <edge source="THE CREW" target="LIEUTENANT MARTIN">
+      <data key="d5">3.0</data>
+      <data key="d6">Lieutenant Martin is one of the soldiers facing off against the crew during the uprising, indicating a conflict relationship.</data>
+    </edge>
+    <edge source="THE CREW" target="THE SHIP">
+      <data key="d5">1.0</data>
+      <data key="d6">The ship serves as the platform for the rise of the conspiracy and actions taken by the crew.</data>
+    </edge>
+    <edge source="LEAGUE OF THE RED-HEADED MEN" target="EZEKIAH HOPKINS">
+      <data key="d5">8.0</data>
+      <data key="d6">Ezekiah Hopkins is the founder of the League of the Red-headed Men and established it to help red-headed men.</data>
+    </edge>
+    <edge source="LEAGUE OF THE RED-HEADED MEN" target="SPAULDING">
+      <data key="d5">5.0</data>
+      <data key="d6">Vincent Spaulding is interested in the League of the Red-headed Men and informs Mr. Wilson about it.</data>
+    </edge>
+    <edge source="LEAGUE OF THE RED-HEADED MEN" target="POPE'S COURT">
+      <data key="d5">1.0</data>
+      <data key="d6">Pope's Court had a significant number of red-headed individuals gathering to apply for positions at the League of the Red-headed Men, showing the advertisement's wide reach.</data>
+    </edge>
+    <edge source="EZEKIAH HOPKINS" target="LEBANON, PENNSYLVANIA">
+      <data key="d5">4.0</data>
+      <data key="d6">Lebanon, Pennsylvania is the hometown of Ezekiah Hopkins, the benefactor of the Red-headed League.</data>
+    </edge>
+    <edge source="THE CABIN" target="THE STATE-ROOM">
+      <data key="d5">4.0</data>
+      <data key="d6">The state-room is adjacent to the captain's cabin where significant events occurred during the uprising.</data>
+    </edge>
+    <edge source="THE SHIP" target="THE BAY">
+      <data key="d5">4.0</data>
+      <data key="d6">The ship traversed the Bay, providing geographic context to the narrative of the uprising.</data>
+    </edge>
+  </graph>
+</graphml>

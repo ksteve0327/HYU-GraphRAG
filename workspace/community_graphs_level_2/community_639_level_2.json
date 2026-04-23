@@ -1,0 +1,153 @@
+{
+  "community": 639,
+  "level": 2,
+  "parent": 282,
+  "size": 10,
+  "title": "Pursuit of the Aurora and Its Intrigue",
+  "summary": "The community centers around the pursuit of the Aurora, a significant steam launch tied to Mr. Smith, its owner who is currently missing. Key figures in this narrative include Jones, who is involved in the operation to apprehend the vessel, and locations like Greenwich that constitute crucial parts of the chase. The intertwining fates of these entities reveal a complex web of actions and motivations integral to the unfolding events.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "AURORA",
+      "label": "AURORA",
+      "type": "ORGANIZATION",
+      "degree": 18,
+      "frequency": 10,
+      "description": "Aurora is a significant vessel that plays a crucial role in the narrative concerning Holmes and his companions. This steam launch, owned by Mr. Mordecai Smith, is a fast clipper recognized for its distinctive black design with a white band, highlighting its trim structure. The Aurora, being one of the fastest launches on the Thames, is essential for maritime pursuits within the storyline.\n\nHolmes and his companions are actively pursuing the Aurora as part of their mission, indicating its import..."
+    },
+    {
+      "id": "SMITH",
+      "label": "SMITH",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Mr. Smith is currently missing and is the husband of Mrs. Smith. He operates a steam launch named The Aurora, which is noted for its speed, establishing his reputation as a skilled waterman. Mr. Smith plays a crucial role in a scheme devised by Holmes to capture him, reflecting a vindictive nature that underpins his actions and character. This combination of his disappearance, his ties to Mrs. Smith, and his involvement in Holmes's plans position Mr. Smith as a significant figure shrouded in in..."
+    },
+    {
+      "id": "JONES",
+      "label": "JONES",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Jones is a character participating in a police operation alongside Holmes. In this role, Jones is actively involved in the chase of the Aurora, observing and directing actions during the pursuit. His contributions to the operation are notable, as he works in tandem with Holmes, indicating a collaborative effort in addressing the challenges presented by the ongoing situation. Jones’s involvement emphasizes his role as a pivotal figure in the enforcement actions aimed at apprehending the Aurora, ..."
+    },
+    {
+      "id": "GREENWICH",
+      "label": "GREENWICH",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Greenwich is a notable location situated along the River Thames, recognized for its involvement in the pursuit of the mythical Aurora. This area serves as a significant backdrop in the context of searching for Mr. Smith and The Aurora, highlighting its importance in the narrative. The stories associated with Greenwich intertwine the allure of adventure with the mysteries surrounding the pursuit of the legendary Aurora, making it a key site for exploration and intrigue."
+    },
+    {
+      "id": "ENGINE ROOM",
+      "label": "ENGINE ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The engine room is a crucial part of the pursuing vessel, where commands and control are managed during the chase of the Aurora."
+    },
+    {
+      "id": "BLACKWALL",
+      "label": "BLACKWALL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Blackwall is another location along the Thames involved in the pursuit."
+    },
+    {
+      "id": "PLUMSTEAD MARSHES",
+      "label": "PLUMSTEAD MARSHES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Plumstead Marshes is a geographical area mentioned in the context of the chase."
+    },
+    {
+      "id": "WATER",
+      "label": "WATER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The entity \"WATER\" plays a pivotal role in a significant event characterized by a violent confrontation on the Thames River. In this thrilling sequence, the renowned detective Sherlock Holmes and his companion, Dr. John Watson, engage in a high-stakes pursuit of a man in a boat. The water of the Thames serves not only as the backdrop for this intense chase but also as a critical element emphasized throughout the event. The river's currents and surrounding environment add depth to the encounter,..."
+    },
+    {
+      "id": "OLD SMITH",
+      "label": "OLD SMITH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Old Smith is a character working in the engine-room of the pursuing vessel, contributing to the overall action of the chase."
+    },
+    {
+      "id": "ESMERALDA",
+      "label": "ESMERALDA",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Esmeralda is a vessel that is mentioned as being outward bound for the Brazils, suggesting its role in travel or cargo transport."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SMITH",
+      "target": "AURORA",
+      "weight": 14.0,
+      "description": "Mr. Smith owns and operates the steam launch named The Aurora. This vessel plays a significant role in Mr. Smith's activities, particularly as a means of escape. The Aurora is not just a boat to him; it serves as an essential asset in his undertakings, possibly indicating that Mr. Smith is involved in activities that require discretion or quick departures. His association with The Aurora highlights his reliance on this steam launch for navigating challenging situations. Through both ownership a..."
+    },
+    {
+      "source": "JONES",
+      "target": "AURORA",
+      "weight": 8.0,
+      "description": "Jones is also pursuing the Aurora alongside Holmes, showing collaboration in the event of the chase."
+    },
+    {
+      "source": "ENGINE ROOM",
+      "target": "AURORA",
+      "weight": 6.0,
+      "description": "The engine room is a part of the Aurora where the action takes place during the chase, linking the two directly."
+    },
+    {
+      "source": "OLD SMITH",
+      "target": "AURORA",
+      "weight": 6.0,
+      "description": "Old Smith's actions in the engine-room are directly related to the pursuit of the Aurora, indicating his involvement in the event."
+    },
+    {
+      "source": "GREENWICH",
+      "target": "AURORA",
+      "weight": 5.0,
+      "description": "The Aurora was pursued near Greenwich, which is a key geographic location in the narrative."
+    },
+    {
+      "source": "BLACKWALL",
+      "target": "AURORA",
+      "weight": 5.0,
+      "description": "The pursuit of the Aurora continues near Blackwall, marking it as a significant location in the event."
+    },
+    {
+      "source": "PLUMSTEAD MARSHES",
+      "target": "AURORA",
+      "weight": 5.0,
+      "description": "The Aurora's chase passes by the Plumstead Marshes, indicating its relevance in the event."
+    },
+    {
+      "source": "ESMERALDA",
+      "target": "AURORA",
+      "weight": 3.0,
+      "description": "The Esmeralda and Aurora are both vessels involved in maritime activities, indicating a potential interplay in logistics or transport."
+    },
+    {
+      "source": "SMITH",
+      "target": "GREENWICH",
+      "weight": 1.0,
+      "description": "Mr. Smith may have traveled down the river towards Greenwich"
+    },
+    {
+      "source": "WATER",
+      "target": "AURORA",
+      "weight": 1.0,
+      "description": "The presence of water is essential to the event of the chase, reflecting its environment and context."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "community": 386,
+  "level": 2,
+  "parent": 115,
+  "size": 3,
+  "title": "Westhouse & Marbank and the Sutherland Case",
+  "summary": "The community surrounding Westhouse & Marbank is characterized by its involvement in the case related to Miss Sutherland and James Windibank. This report outlines the connections between the entities, focusing on the investigative dynamics initiated by Sherlock Holmes that involve Westhouse & Marbank's critical information exchange and the manipulative relationships highlighted by the actions of James Windibank.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JAMES WINDIBANK",
+      "label": "JAMES WINDIBANK",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "James Windibank is a character characterized by his cold-blooded demeanor and suspected involvement in wrongful activities surrounding the case of Miss Sutherland, specifically concerning his stepdaughter, Mary Sutherland. As her stepfather, he displays a notable concern regarding the ongoing investigation led by the renowned detective Sherlock Holmes, suggesting that he is deeply invested in the matter at hand.\n\nWindibank's deceitful nature is highlighted by his actions to obstruct Mary’s pote..."
+    },
+    {
+      "id": "MISS SUTHERLAND",
+      "label": "MISS SUTHERLAND",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Miss Sutherland is a young lady embroiled in a complex situation involving Mr. Windibank, with whom she shares a complicated relationship. Central to her predicament is her stepfather's manipulative scheme designed to prevent her from marrying, thereby ensuring that she continues to receive financial support. This scheme reflects the controlling nature of her stepfather and adds layers to Miss Sutherland's circumstances, highlighting her struggles for autonomy and the impact of familial relatio..."
+    },
+    {
+      "id": "WESTHOUSE & MARBANK",
+      "label": "WESTHOUSE & MARBANK",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Westhouse & Marbank is a claret importing company situated on Fenchurch Street, noteworthy for its connection to the narrator's father, who is employed there. The firm plays a significant role in a broader investigation as it employs James Windibank, whose identity was verified through confirmation provided by the company. This dual relevance highlights Westhouse & Marbank not only as a business engaged in the importation of claret but also as an essential entity in an investigative context rel..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JAMES WINDIBANK",
+      "target": "MISS SUTHERLAND",
+      "weight": 8.0,
+      "description": "James Windibank, as the stepfather, plots against Miss Sutherland to prevent her from marrying, using deceit and disguise"
+    },
+    {
+      "source": "MISS SUTHERLAND",
+      "target": "JAMES WINDIBANK",
+      "weight": 8.0,
+      "description": "James Windibank is the stepfather of Miss Sutherland, who is suspected of wrongdoing towards her"
+    },
+    {
+      "source": "JAMES WINDIBANK",
+      "target": "WESTHOUSE & MARBANK",
+      "weight": 5.0,
+      "description": "James Windibank is an employee of Westhouse & Marbank, which confirmed his identity"
+    }
+  ]
+}

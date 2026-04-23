@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SALLY">
+      <data key="d0">SALLY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Sally is the daughter of Mrs. Sawyer, recently married, and has lost her wedding ring.</data>
+    </node>
+    <node id="MRS. SAWYER">
+      <data key="d0">MRS. SAWYER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Sawyer is an elderly woman who seeks the return of her daughter's lost wedding ring.</data>
+    </node>
+    <node id="UNION BOAT">
+      <data key="d0">UNION BOAT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Union Boat is a shipping company for which Sally's husband works as a steward.</data>
+    </node>
+    <node id="DUNCAN STREET">
+      <data key="d0">DUNCAN STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Duncan Street is identified as a significant location in the context of a case investigation, where a character traveled to gather information related to the investigation. Additionally, it is noted as the residence of Mrs. Sawyer, who lives on Duncan Street in Houndsditch. This dual significance highlights Duncan Street not only as a point of interest in the narrative of the case but also as a personal location connected to one of the characters involved, thereby enriching the context surround...</data>
+    </node>
+    <node id="MAYFIELD PLACE">
+      <data key="d0">MAYFIELD PLACE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mayfield Place is the address of Sally's lodgings in Peckham.</data>
+    </node>
+    <node id="PECKHAM">
+      <data key="d0">PECKHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Peckham is the location where Sally lives, as mentioned by Mrs. Sawyer.</data>
+    </node>
+    <node id="NUMBER 13">
+      <data key="d0">NUMBER 13</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Number 13 is an address in Houndsditch investigated by Sherlock Holmes as part of a case.</data>
+    </node>
+    <edge source="SALLY" target="MRS. SAWYER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mrs. Sawyer is the mother of Sally, who lost her wedding ring</data>
+    </edge>
+    <edge source="SALLY" target="UNION BOAT">
+      <data key="d5">6.0</data>
+      <data key="d6">Sally is married to Tom Dennis, who is a steward on the Union Boat</data>
+    </edge>
+    <edge source="SALLY" target="MAYFIELD PLACE">
+      <data key="d5">5.0</data>
+      <data key="d6">Sally lives at 3, Mayfield Place, Peckham</data>
+    </edge>
+    <edge source="SALLY" target="PECKHAM">
+      <data key="d5">1.0</data>
+      <data key="d6">Sally resides in Peckham, which is relevant to her story on the lost wedding ring</data>
+    </edge>
+    <edge source="MRS. SAWYER" target="UNION BOAT">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Sawyer's daughter Sally is married to Tom Dennis, who works on the Union Boat</data>
+    </edge>
+    <edge source="MRS. SAWYER" target="DUNCAN STREET">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Sawyer resides at 13, Duncan Street, Houndsditch</data>
+    </edge>
+    <edge source="DUNCAN STREET" target="NUMBER 13">
+      <data key="d5">5.0</data>
+      <data key="d6">Duncan Street is the destination the character mentioned while addressing the cab driver, leading to Number 13, which was significant in the investigation</data>
+    </edge>
+  </graph>
+</graphml>

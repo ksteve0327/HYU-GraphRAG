@@ -1,0 +1,49 @@
+{
+  "community": 550,
+  "level": 2,
+  "parent": 212,
+  "size": 3,
+  "title": "Agra Fort Treasure Community",
+  "summary": "The community centers around Agra Fort, which is linked to a treasure narrative involving escape plans to Rutland Island, with participation from an individual named Mahomet. This structure highlights the intertwining relationships of historical significance and adventure, emphasizing the stakes involved in the treasure discovery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "AGRA FORT",
+      "label": "AGRA FORT",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Agra Fort is a historically significant fort located in Agra, India. It is notable not only for its architectural grandeur but also for its crucial role in the context of a treasure that is purportedly hidden within its walls. The fort serves as the primary location in a narrative that revolves around the discovery of this treasure, emphasizing its importance both as a physical site and as a central plot element. Its heritage and historical connections enhance the allure of the treasure, making..."
+    },
+    {
+      "id": "RUTLAND ISLAND",
+      "label": "RUTLAND ISLAND",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Rutland Island is a notable location within the Andaman Islands, significant for its association with treasure hunting. It is mentioned specifically in the context of a yacht that was intended to be provisioned there for an escape following a treasure search. This highlights Rutland Island not only as a geographic point in the Andaman archipelago but also as a site of adventure and intrigue linked to treasure exploration. The island's strategic positioning within the Andaman Islands adds to its..."
+    },
+    {
+      "id": "MAHOMET",
+      "label": "MAHOMET",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mahomet is another individual who participated in the oath-taking concerning the treasure."
+    }
+  ],
+  "edges": [
+    {
+      "source": "AGRA FORT",
+      "target": "RUTLAND ISLAND",
+      "weight": 5.0,
+      "description": "The treasure hidden in the Agra Fort is connected to the plan for escape to Rutland Island"
+    },
+    {
+      "source": "MAHOMET",
+      "target": "AGRA FORT",
+      "weight": 1.0,
+      "description": "Mahomet is also involved in the agreements and plans regarding the treasure at the Agra Fort"
+    }
+  ]
+}

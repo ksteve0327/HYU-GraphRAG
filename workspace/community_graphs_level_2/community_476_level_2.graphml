@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MCPHERSON">
+      <data key="d0">MCPHERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">Fitzroy McPherson is a character central to a tragic narrative involving his untimely death. He is portrayed as a victim whose demise has specific characteristics that are currently under investigation. The analysis of these "death-mark characteristics" implies an examination of the circumstances surrounding his death, which adds depth to the understanding of his situation.
+
+The account indicates that McPherson's life was cut short after an encounter with the marine organism Cyanea capillata, a...</data>
+    </node>
+    <node id="PHERSON">
+      <data key="d0">PHERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Pherson seems to be a significant character in the context, involved in a crime discussion and has connections with other characters in the narrative.</data>
+    </node>
+    <node id="BURBERRY">
+      <data key="d0">BURBERRY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Burberry is a brand associated with the man's overcoat found on McPherson, indicating his attire at the time of the incident.</data>
+    </node>
+    <node id="CAT-O'-NINE-TAILS">
+      <data key="d0">CAT-O'-NINE-TAILS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cat-o'-nine-tails is mentioned in relation to the injuries inflicted, highlighting its significance in understanding the crime and potential weapon used.</data>
+    </node>
+    <edge source="MCPHERSON" target="PHERSON">
+      <data key="d5">8.0</data>
+      <data key="d6">Pherson discusses McPherson's case and his potential alibi, suggesting a relationship based on the investigation into the crime</data>
+    </edge>
+    <edge source="MCPHERSON" target="BURBERRY">
+      <data key="d5">3.0</data>
+      <data key="d6">McPherson was wearing a Burberry overcoat when found, indicating a detail about his appearance</data>
+    </edge>
+    <edge source="MCPHERSON" target="CAT-O'-NINE-TAILS">
+      <data key="d5">1.0</data>
+      <data key="d6">McPherson's injuries are compared to those inflicted by a cat-o'-nine-tails, linking the weapon conceptually to the crime</data>
+    </edge>
+  </graph>
+</graphml>

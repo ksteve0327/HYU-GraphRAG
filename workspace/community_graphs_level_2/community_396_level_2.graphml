@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HARGRAVE">
+      <data key="d0">HARGRAVE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">2</data>
+      <data key="d4">Hargrave is an American man implicated in a criminal incident in Tunbridge Wells. He is notably associated with a bicycle, which plays a significant role in the investigation surrounding his activities. In addition to the bicycle, Hargrave arrived at the scene carrying a valise that contained a shotgun, suggesting a serious nature to his involvement in the crime. As the details unfold, Hargrave's connection to these items raises questions about his intentions and the specifics of the investigat...</data>
+    </node>
+    <node id="SHOTGUN">
+      <data key="d0">SHOTGUN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The shotgun is a critical element in the case involving the murder of Mr. Douglas. It was the weapon used by Hargrave during the act of shooting. This particular shotgun played a significant role in the crime, and details about it contribute to the overall understanding of the circumstances surrounding Douglas's death. The weapon's presence at the crime scene provides key insights into the nature of the incident, highlighting its importance in the investigation into the murder.</data>
+    </node>
+    <node id="VALISE">
+      <data key="d0">VALISE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The valise is the bag carried by Hargrave which contained the shotgun used in the crime.</data>
+    </node>
+    <node id="EAGLE COMMERCIAL">
+      <data key="d0">EAGLE COMMERCIAL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Eagle Commercial is the hotel where Hargrave registered.</data>
+    </node>
+    <edge source="HARGRAVE" target="SHOTGUN">
+      <data key="d5">9.0</data>
+      <data key="d6">Hargrave used the shotgun as the weapon in the murder of Mr. Douglas</data>
+    </edge>
+    <edge source="HARGRAVE" target="VALISE">
+      <data key="d5">8.0</data>
+      <data key="d6">Hargrave carried the valise containing the shotgun to the crime scene</data>
+    </edge>
+    <edge source="HARGRAVE" target="EAGLE COMMERCIAL">
+      <data key="d5">5.0</data>
+      <data key="d6">Hargrave registered at the Eagle Commercial Hotel before the investigation unfolded</data>
+    </edge>
+  </graph>
+</graphml>

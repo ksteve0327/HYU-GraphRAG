@@ -1,0 +1,77 @@
+{
+  "community": 231,
+  "level": 1,
+  "parent": 25,
+  "size": 5,
+  "title": "The Shoscombe Community: Maid, Green Dragon, and Lady Beatrice",
+  "summary": "The Shoscombe Community is formed around key entities including the Maid, the Green Dragon inn, and Lady Beatrice. These entities are interlinked through their relationships and interactions, highlighting complex dynamics involving crime, familial issues, and investigative efforts led by prominent characters such as Sherlock Holmes and Dr. John Watson.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "GREEN DRAGON",
+      "label": "GREEN DRAGON",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 3,
+      "description": "The Green Dragon is an inn situated three miles away from Crendall, historically linked with the character of old Barnes. This establishment serves as a notable location in the narrative where the famous detective Sherlock Holmes and his companion Dr. John Watson can connect if necessary, indicating its significance in the story's unfolding. Additionally, the Green Dragon plays a part in the actions of Sir Robert, a character who is noted for having sent a dog he took from his sister to this ve..."
+    },
+    {
+      "id": "BEATRICE",
+      "label": "BEATRICE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Lady Beatrice is Sir Robert's sister, noted for her invalid state and for no longer being visited by her brother."
+    },
+    {
+      "id": "MAID",
+      "label": "MAID",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The maid serves as a significant character in the narrative surrounding Sir Robert, particularly in her role of assisting him with concerns related to his sister's circumstances. Her involvement is crucial not only in managing family matters but also in engaging with other characters, as evidenced by her dialogues with a man. During these conversations, the maid plays an important role in furthering the investigative efforts regarding the coronet, showcasing her active participation in the unfo..."
+    },
+    {
+      "id": "SHOSCOMBE",
+      "label": "SHOSCOMBE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Shoscombe is the location mentioned as the destination for Holmes and Watson, and it has a \"halt-on-demand\" station."
+    },
+    {
+      "id": "JOSIAH BARNES",
+      "label": "JOSIAH BARNES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Josiah Barnes is the innkeeper of the Green Dragon who interacts with Holmes and Watson about fishing and Sir Robert."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOSIAH BARNES",
+      "target": "GREEN DRAGON",
+      "weight": 7.0,
+      "description": "Josiah Barnes is the innkeeper of the Green Dragon, where Holmes and Watson are planning to stay"
+    },
+    {
+      "source": "SHOSCOMBE",
+      "target": "GREEN DRAGON",
+      "weight": 6.0,
+      "description": "The Green Dragon is located in Shoscombe, which is the destination for Holmes and Watson"
+    },
+    {
+      "source": "SHOSCOMBE",
+      "target": "BEATRICE",
+      "weight": 6.0,
+      "description": "Lady Beatrice's situation is central to the dynamics occurring at Shoscombe, highlighting her role within the household."
+    },
+    {
+      "source": "BEATRICE",
+      "target": "MAID",
+      "weight": 5.0,
+      "description": "The maid serves Lady Beatrice and is involved in the dynamics of the household, including potentially assisting Sir Robert."
+    }
+  ]
+}

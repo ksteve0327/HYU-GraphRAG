@@ -1,0 +1,793 @@
+{
+  "community": 43,
+  "level": 1,
+  "parent": 0,
+  "size": 48,
+  "title": "Norwood Community: Investigations Surrounding Jonas Oldacre and McFarlane",
+  "summary": "The Norwood community is defined by intricate relationships and essential figures involved in the investigations concerning the mysterious murder of Jonas Oldacre. Central to this narrative are prominent entities such as Detective Lestrade, John Hector McFarlane, and the affiliation with the Daily Telegraph, which plays a significant role in disseminating information about the events. The web of relationships reveals both personal stakes and professional investigations, leading to a complex understanding of the unfolding drama in Norwood.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "LESTRADE",
+      "label": "LESTRADE",
+      "type": "PERSON",
+      "degree": 44,
+      "frequency": 37,
+      "description": "Lestrade is a prominent detective inspector at Scotland Yard, known for his frequent collaborations with the famous detective Sherlock Holmes on various criminal investigations. He serves as a crucial figure in the narrative of many cases, often relying on Holmes' unique expertise to unravel complex mysteries. \n\nThroughout his role, Lestrade provides valuable insights and perspectives that help to guide the investigations. He is often depicted as a lean and pragmatic officer, who, despite his c..."
+    },
+    {
+      "id": "JONAS OLDACRE",
+      "label": "JONAS OLDACRE",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 6,
+      "description": "Jonas Oldacre is a significant figure entangled in a complex narrative surrounding his murder in Lower Norwood. At fifty-two years old, he is portrayed as a well-known builder who has accumulated considerable wealth throughout his life. Known for his eccentric and secretive nature, Oldacre was also involved in a suspicious fire incident, adding layers to his character and circumstances.\n\nAs a bachelor, Jonas Oldacre had recently visited John Hector McFarlane to discuss the important matter of h..."
+    },
+    {
+      "id": "NORWOOD",
+      "label": "NORWOOD",
+      "type": "GEO",
+      "degree": 11,
+      "frequency": 9,
+      "description": "Norwood is a significant location related to multiple key events and investigations central to the narrative. It is identified as a place that will be visited for an important meeting concerning various discussed events, indicating its importance in the overarching story. The area is notably referenced by Lestrade, who suggests it as a site for further investigation regarding a case, highlighting its relevance in a criminal context.\n\nNorwood is specifically linked to the case of a disappearance..."
+    },
+    {
+      "id": "FIRE",
+      "label": "FIRE",
+      "type": "EVENT",
+      "degree": 10,
+      "frequency": 7,
+      "description": "The entity \"FIRE\" encompasses a series of significant events that are intricately linked to various contexts and investigations, particularly surrounding the mysterious disappearance of Jonas Oldacre. \n\nInitially, a fire erupted at the timber-yard situated behind Oldacre’s home, which is crucial to understanding the circumstances surrounding his vanishing. This fire did not only lead to extensive damage, prompting the intervention of firefighters to extinguish the flames, but it also plays a pi..."
+    },
+    {
+      "id": "OLDACRE",
+      "label": "OLDACRE",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Mr. Oldacre is the central figure in the Norwood Disappearance Case, where he is identified as the victim. The circumstances surrounding his disappearance, along with his belongings, are currently under investigation. Further complicating the narrative is the revelation that Oldacre led a double life, which suggests significant complexity in his character and circumstances. Additionally, he is intricately connected to various financial schemes that are part of the unfolding story related to his..."
+    },
+    {
+      "id": "MCFARLANE",
+      "label": "MCFARLANE",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "John Hector McFarlane is a central figure embroiled in a complex narrative surrounding his involvement in the murder of Jonas Oldacre. Previously, McFarlane had a business relationship with Oldacre, which adds layers of intrigue and personal stakes to the case against him. His arrest has not only cast a shadow over his life but has also established him as a suspected perpetrator whose fate appears intricately linked to the manipulations and schemes of an antagonist within the storyline.\n\nThe ch..."
+    },
+    {
+      "id": "JONAS OLDARE",
+      "label": "JONAS OLDARE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Jonas Oldacre is a pivotal figure in a narrative involving themes of legacy and suspicion. He is depicted as a bachelor and a benefactor who had connections to the narrator's parents, indicating a historical presence in their lives. His involvement in a will and associated documents underscores his significance in the matters pertaining to his estate.\n\nIn addition to these personal attributes, Jonas Oldacre is also characterized as a deceased individual. His death has catalyzed a complex situat..."
+    },
+    {
+      "id": "DEEP DENE HOUSE",
+      "label": "DEEP DENE HOUSE",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Deep Dene House is a notable large modern villa situated in Norwood, playing a pivotal role in the inquiry surrounding the Norwood Disappearance Case. This residence is primarily recognized as the home of Jonas Oldacre and is located at the Sydenham end of the road that shares its name. The villa not only serves as a residential property but has also become a focal point for investigations related to the case, marking it as a significant scene of interest where various aspects of the inquiry ar..."
+    },
+    {
+      "id": "DAILY TELEGRAPH",
+      "label": "DAILY TELEGRAPH",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 5,
+      "description": "The Daily Telegraph is a prominent British newspaper known for its multifaceted role in various narrative developments and historical reporting. It is particularly noted for its involvement in publishing personal advertisements, which are integral to plot advancements in certain contexts. This role as a platform for personal communication is exemplified by its use in the storyline featuring Pierrot, who utilized the newspaper to communicate vital messages.\n\nIn addition to its function as a comm..."
+    },
+    {
+      "id": "CORNELIUS",
+      "label": "CORNELIUS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. Cornelius is a character involved in the narrative, suspected to be using an alias and linked to malicious financial activities."
+    },
+    {
+      "id": "JOHN MCFARLANE",
+      "label": "JOHN MCFARLANE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "John McFarlane is the individual accused of committing a crime in the Norwood Disappearance Case"
+    },
+    {
+      "id": "UNKNOWN ENGINEER",
+      "label": "UNKNOWN ENGINEER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The engineer is an unnamed hydraulic expert who lost his thumb during the strange events being investigated."
+    },
+    {
+      "id": "MRS. LEXINGTON",
+      "label": "MRS. LEXINGTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Mrs. Lexington is the housekeeper at Deep Dene House, a role that places her at the center of events concerning Mr. Oldacre's mysterious disappearance. Her position may grant her significant insight into the happenings within the house during this troubling time. Notably, Mrs. Lexington played a crucial role in the investigation by discovering a blood stain, which she promptly reported to the authorities. This discovery has drawn attention to her as a key figure in unraveling the circumstances ..."
+    },
+    {
+      "id": "THE RASCAL",
+      "label": "THE RASCAL",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The rascal is the unidentified criminal captured by Holmes, noted for his sallow face and violent demeanor."
+    },
+    {
+      "id": "JOHN HECTOR MCFARLANE",
+      "label": "JOHN HECTOR MCFARLANE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "John Hector McFarlane is depicted as a frantic young man who is navigating a precarious situation involving a potential murder charge. He is a young solicitor based in London, serving as a junior partner at the law firm Graham and McFarlane. McFarlane finds himself implicated in the murder of Jonas Oldacre, which drives him to seek the assistance of the renowned detective Sherlock Holmes. His desperation underscores the gravity of his predicament, as he endeavors to prove his innocence in a mur..."
+    },
+    {
+      "id": "GLOUCESTER ROAD STATION",
+      "label": "GLOUCESTER ROAD STATION",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Gloucester Road Station serves as a significant transport hub in the context of a planned operation involving notable characters from the world of detective fiction. It is the meeting point for Mycroft, Lestrade, and Sherlock Holmes, where they coordinate their efforts regarding an ongoing investigation. This station not only functions as a meeting location but also marks the commencement of Holmes's operations related to the case at hand. As such, Gloucester Road Station plays a crucial role i..."
+    },
+    {
+      "id": "NAPOLEON BUST",
+      "label": "NAPOLEON BUST",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The affair involving the bust of Napoleon led to the discovery of a murder and a series of investigative actions surrounding it."
+    },
+    {
+      "id": "WILL",
+      "label": "WILL",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The will details the distribution of Jonas Oldacre's estate and is significant to the narrator who is set to inherit."
+    },
+    {
+      "id": "BANK",
+      "label": "BANK",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The BANK is an important financial institution that plays a significant role in the context of an ongoing investigation. Its records are deemed critical, particularly concerning the cheques issued to an individual named Mr. Cornelius. These records may provide vital insights into financial activities and transactions linked to him.\n\nAdditionally, the BANK is identified as the location where a noble miser plans to conduct a financial transaction involving the moving of a plate. This action sugge..."
+    },
+    {
+      "id": "VENGEANCE PLAN",
+      "label": "VENGEANCE PLAN",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A plot involving a gentleman who desires revenge against Mr. McFarlane through a malevolent scheme."
+    },
+    {
+      "id": "MAFIA",
+      "label": "MAFIA",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Mafia is a covert organization recognized as a secret political society with a notorious involvement in organized crime activities. It operates through a network that enforces its mandates through violence, particularly murder. This ruthless enforcement mechanism underscores the Mafia's significant power and influence within the realms of crime and politics. Furthermore, recent investigations have brought the Mafia into focus as a potential link to ongoing crime cases, highlighting its recu..."
+    },
+    {
+      "id": "MACPHERSON",
+      "label": "MACPHERSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "MacPherson is a constable who was on duty at the crime scene and involved in the investigation."
+    },
+    {
+      "id": "PIETRO VENUCCI",
+      "label": "PIETRO VENUCCI",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Pietro Venucci is identified as one of the greatest cut-throats in London and is connected with the Mafia."
+    },
+    {
+      "id": "YOUNG WOMAN",
+      "label": "YOUNG WOMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The young woman is an unidentified character who mistakenly visited the crime scene and fainted upon seeing it."
+    },
+    {
+      "id": "THE ADVENTURE OF THE NORWOOD BUILDER",
+      "label": "THE ADVENTURE OF THE NORWOOD BUILDER",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Adventure of the Norwood Builder is a short story featuring Sherlock Holmes, centered around an alleged murder case."
+    },
+    {
+      "id": "ANERLEY ARMS",
+      "label": "ANERLEY ARMS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Anerley Arms is an inn where the narrator spent the night after failing to return home to Blackheath."
+    },
+    {
+      "id": "NIGHT CONSTABLE",
+      "label": "NIGHT CONSTABLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The night constable is a police officer who was on guard at the scene where the crime was committed."
+    },
+    {
+      "id": "PIERROT",
+      "label": "PIERROT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Pierrot is a character involved in covert communication, indicating important rendezvous through coded messages and advertisements."
+    },
+    {
+      "id": "LOWER NORWOOD",
+      "label": "LOWER NORWOOD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Lower Norwood is a suburb notable for being the residence of Jonas Oldacre and the site of the unsettling events surrounding his disappearance. This locality is intricately linked to the murder of Jonas Oldacre, which has drawn significant attention due to the mysterious circumstances surrounding the case. The incident of his murder specifically took place in Lower Norwood, marking the area as a focal point in the investigation into his disappearance and the subsequent events that unfolded. As ..."
+    },
+    {
+      "id": "MR. MCFARLANE",
+      "label": "MR. MCFARLANE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. McFarlane is a person associated with Deep Dene House, who was present at the time of the disappearance."
+    },
+    {
+      "id": "NICKEL",
+      "label": "NICKEL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Nickel is a substance that was discovered stored in large masses during the investigation of the fire."
+    },
+    {
+      "id": "SOLICITOR",
+      "label": "SOLICITOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A solicitor is a legal professional mentioned in the narrative who was likely involved in the processes surrounding the will and legal documents."
+    },
+    {
+      "id": "FIREMEN",
+      "label": "FIREMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The firemen responded to the fire at Deep Dene House and witnessed the aftermath, which is relevant to the investigation of Oldacre's disappearance."
+    },
+    {
+      "id": "SAF",
+      "label": "SAF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The investigation into Mr. Oldacre's disappearance is marked by its examination of various pieces of evidence, including the contents of the safe at Deep Dene House."
+    },
+    {
+      "id": "HIGH STREET STATION",
+      "label": "HIGH STREET STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The nearby location where Harding Brothers, the seller of the bust, is situated."
+    },
+    {
+      "id": "CAMPDEN HOUSE ROAD",
+      "label": "CAMPDEN HOUSE ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The location where the broken bust of Napoleon was found in the front garden of an empty house."
+    },
+    {
+      "id": "MOTHER OF THE SON",
+      "label": "MOTHER OF THE SON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mother of Jonas Oldacre’s heir expresses strong feelings about Oldacre and reveals her history with him."
+    },
+    {
+      "id": "SAFFRON HILL",
+      "label": "SAFFRON HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Saffron Hill is referenced as a location related to criminal activity, specifically tied to the case of Pietro Venucci."
+    },
+    {
+      "id": "LONDONS",
+      "label": "LONDONS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "London serves as the setting for the crime involving the murder and the Mafia's activities."
+    },
+    {
+      "id": "TIN",
+      "label": "TIN",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Tin is another substance found during the investigation, indicating the presence of material relevant to the engineer’s work."
+    },
+    {
+      "id": "IVY PLANT",
+      "label": "IVY PLANT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Ivy Plant is likely a local establishment where MacPherson went to get brandy."
+    },
+    {
+      "id": "GRAHAM AND MCFARLANE",
+      "label": "GRAHAM AND MCFARLANE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Graham and McFarlane is a law firm based in London where John Hector McFarlane works."
+    },
+    {
+      "id": "YOUNG CHARPENTIER",
+      "label": "YOUNG CHARPENTIER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Young Charpentier is mentioned as a potential suspect but ultimately ruled out in the context of the case."
+    },
+    {
+      "id": "HEREFORD ARMS",
+      "label": "HEREFORD ARMS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Hereford Arms is a hotel where Lestrade has arranged accommodations for the characters"
+    },
+    {
+      "id": "EYFORD STATION",
+      "label": "EYFORD STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Eyford Station is the location mentioned where characters witness a column of smoke from a fire."
+    },
+    {
+      "id": "DR. BECHER",
+      "label": "DR. BECHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Becher is an Englishman and a resident whose house is on fire, involved in the narrative as part of the investigation."
+    },
+    {
+      "id": "FIRE-ENGINES",
+      "label": "FIRE-ENGINES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fire-engines are the equipment used by firefighters to combat the blaze at Dr. Becher's house, representing the efforts to control the fire."
+    },
+    {
+      "id": "THE UNDERGROUND",
+      "label": "THE UNDERGROUND",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Underground refers to the London Underground railway system that plays a role in the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LOWER NORWOOD",
+      "target": "JONAS OLDACRE",
+      "weight": 15.0,
+      "description": "Jonas Oldacre was murdered in Lower Norwood, establishing a direct link between the victim and the location of the crime. The circumstances surrounding his death in Lower Norwood have drawn significant attention, emphasizing the area’s association with this tragic incident. This connection between Jonas Oldacre and Lower Norwood highlights not only the event itself but also potentially sets the stage for further investigation into the backdrop of the murder and its implications for the communit..."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "JONAS OLDACRE",
+      "weight": 13.0,
+      "description": "Inspector Lestrade is currently engaged in an investigation concerning the murder of Jonas Oldacre. In this context, Lestrade is interrogating Oldacre, who serves as a principal witness in the case. Despite being a witness, Oldacre is also significantly implicated in the murder that Lestrade is probing. This dual role places Oldacre at the center of the investigation, reflecting the complexities and challenges faced by Lestrade as he seeks to unravel the details surrounding the crime. As the in..."
+    },
+    {
+      "source": "JONAS OLDACRE",
+      "target": "DEEP DENE HOUSE",
+      "weight": 9.0,
+      "description": "Deep Dene House is the residence of Jonas Oldacre, where key events including the murder investigation are centered."
+    },
+    {
+      "source": "FIRE",
+      "target": "FIRE-ENGINES",
+      "weight": 9.0,
+      "description": "Fire-engines were dispatched to handle the fire incident at Dr. Becher's house, showing a relationship between the equipment and the event"
+    },
+    {
+      "source": "MCFARLANE",
+      "target": "JONAS OLDACRE",
+      "weight": 9.0,
+      "description": "Jonas Oldacre aims to frame McFarlane for a crime, creating conflict between the two"
+    },
+    {
+      "source": "JONAS OLDACRE",
+      "target": "JOHN HECTOR MCFARLANE",
+      "weight": 9.0,
+      "description": "John Hector McFarlane is accused of murdering Jonas Oldacre"
+    },
+    {
+      "source": "FIRE",
+      "target": "OLDACRE",
+      "weight": 9.0,
+      "description": "The fire at Deep Dene House is intimately connected to the circumstances of Mr. Oldacre's disappearance, with major implications for the investigation."
+    },
+    {
+      "source": "FIRE",
+      "target": "FIREMEN",
+      "weight": 9.0,
+      "description": "The firemen were directly involved in combating the fire that occurred, reflecting their role in the event"
+    },
+    {
+      "source": "JOHN HECTOR MCFARLANE",
+      "target": "JONAS OLDACRE",
+      "weight": 8.0,
+      "description": "John Hector McFarlane is implicated in the murder of Jonas Oldacre, as evidenced by the discovery of the walking-stick at the crime scene."
+    },
+    {
+      "source": "FIRE",
+      "target": "JONAS OLDACRE",
+      "weight": 8.0,
+      "description": "The fire incident in Lower Norwood is linked to the mysterious disappearance of Jonas Oldacre, suggesting foul play."
+    },
+    {
+      "source": "JONAS OLDACRE",
+      "target": "DAILY TELEGRAPH",
+      "weight": 8.0,
+      "description": "The Daily Telegraph published an article detailing the events and allegations surrounding Jonas Oldacre's disappearance and murder."
+    },
+    {
+      "source": "JONAS OLDACRE",
+      "target": "MCFARLANE",
+      "weight": 8.0,
+      "description": "Jonas Oldacre visited McFarlane to discuss his will, which tied their fates together before his murder"
+    },
+    {
+      "source": "JONAS OLDARE",
+      "target": "WILL",
+      "weight": 8.0,
+      "description": "Jonas Oldacre created a will which is central to the story and involves the narrator as a beneficiary."
+    },
+    {
+      "source": "UNKNOWN ENGINEER",
+      "target": "FIRE",
+      "weight": 8.0,
+      "description": "The engineer lost his thumb during the events surrounding the fire, which was central to the investigation"
+    },
+    {
+      "source": "NAPOLEON BUST",
+      "target": "LESTRADE",
+      "weight": 8.0,
+      "description": "The murder case centers around the Napoleon bust, which is key to the investigation that Lestrade is handling"
+    },
+    {
+      "source": "OLDACRE",
+      "target": "DEEP DENE HOUSE",
+      "weight": 8.0,
+      "description": "Mr. Oldacre is the victim associated with the events occurring at Deep Dene House, where the investigation is focused."
+    },
+    {
+      "source": "FIRE",
+      "target": "DEEP DENE HOUSE",
+      "weight": 8.0,
+      "description": "The fire occurred at Deep Dene House, leading to the investigation of both the building and the events that transpired there during the fire."
+    },
+    {
+      "source": "JOHN MCFARLANE",
+      "target": "NORWOOD",
+      "weight": 8.0,
+      "description": "John McFarlane is the key suspect in the crime that occurred in Norwood"
+    },
+    {
+      "source": "PIETRO VENUCCI",
+      "target": "MAFIA",
+      "weight": 8.0,
+      "description": "Pietro Venucci is a member of the Mafia and is involved in crime activities linked to this organization."
+    },
+    {
+      "source": "MCFARLANE",
+      "target": "JONAS OLDARE",
+      "weight": 8.0,
+      "description": "McFarlane is the beneficiary in Jonas Oldacre's will and was invited to his house to discuss the estate."
+    },
+    {
+      "source": "JONAS OLDACRE",
+      "target": "LOWER NORWOOD",
+      "weight": 7.0,
+      "description": "Jonas Oldacre is a prominent resident of Lower Norwood, where significant events in his life are taking place."
+    },
+    {
+      "source": "JONAS OLDARE",
+      "target": "MOTHER OF THE SON",
+      "weight": 7.0,
+      "description": "The mother has a personal history with Jonas Oldacre and her emotional responses give insight into her view on his character posthumously."
+    },
+    {
+      "source": "JONAS OLDARE",
+      "target": "ANERLEY ARMS",
+      "weight": 7.0,
+      "description": "Jonas Oldacre invited the narrator to discuss the terms of the will, which led the narrator to spend the night at the Anerley Arms instead of returning home."
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "OLDACRE",
+      "weight": 7.0,
+      "description": "Mrs. Lexington is the housekeeper for Mr. Oldacre at Deep Dene House, which connects her to the case surrounding his disappearance."
+    },
+    {
+      "source": "FIREMEN",
+      "target": "FIRE",
+      "weight": 7.0,
+      "description": "The firemen were involved in extinguishing the fire at Deep Dene House, witnessing first-hand its destruction and its implications for the investigation."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "MCFARLANE",
+      "weight": 7.0,
+      "description": "Lestrade investigates the case involving McFarlane, who is associated with a crime and potential hanging"
+    },
+    {
+      "source": "NORWOOD",
+      "target": "JONAS OLDACRE",
+      "weight": 7.0,
+      "description": "The murder of Jonas Oldacre occurred in Norwood, which is critical to the investigation"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "HEREFORD ARMS",
+      "weight": 7.0,
+      "description": "Lestrade arranged for the characters to stay at the Hereford Arms during their investigation"
+    },
+    {
+      "source": "DR. BECHER",
+      "target": "FIRE",
+      "weight": 7.0,
+      "description": "Dr. Becher's house is the location where the fire occurred, connecting him to the event of the fire"
+    },
+    {
+      "source": "THE ADVENTURE OF THE NORWOOD BUILDER",
+      "target": "JONAS OLDACRE",
+      "weight": 6.0,
+      "description": "The Adventure of the Norwood Builder revolves around the murder case of Jonas Oldacre"
+    },
+    {
+      "source": "MOTHER OF THE SON",
+      "target": "JONAS OLDARE",
+      "weight": 6.0,
+      "description": "The mother expresses deep bitterness and resentment towards Jonas Oldacre, indicative of their complicated relationship prior to his death."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "THE RASCAL",
+      "weight": 6.0,
+      "description": "Lestrade assists in taking the rascal into custody after Holmes captures him"
+    },
+    {
+      "source": "SAF",
+      "target": "OLDACRE",
+      "weight": 6.0,
+      "description": "The investigation of the safe at Deep Dene House is directly related to seeking information about Mr. Oldacre's disappearance and potential motives behind it."
+    },
+    {
+      "source": "CORNELIUS",
+      "target": "JOHN MCFARLANE",
+      "weight": 6.0,
+      "description": "Cornelius may have a crucial link to John McFarlane through the financial transactions being investigated"
+    },
+    {
+      "source": "NORWOOD",
+      "target": "JONAS OLDARE",
+      "weight": 6.0,
+      "description": "Jonas Oldacre resides in Norwood where he invited McFarlane to discuss his will."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "MACPHERSON",
+      "weight": 6.0,
+      "description": "Lestrade interrogates MacPherson regarding his actions during the investigation"
+    },
+    {
+      "source": "MCFARLANE",
+      "target": "LOWER NORWOOD",
+      "weight": 6.0,
+      "description": "McFarlane is connected to the case as he is accused of the murder that took place in Lower Norwood"
+    },
+    {
+      "source": "CAMPDEN HOUSE ROAD",
+      "target": "NAPOLEON BUST",
+      "weight": 6.0,
+      "description": "The Napoleon bust was discovered in fragments in the front garden of a house located on Campden House Road"
+    },
+    {
+      "source": "GLOUCESTER ROAD STATION",
+      "target": "THE UNDERGROUND",
+      "weight": 6.0,
+      "description": "Gloucester Road Station is part of the Underground system, relevant to underlining the investigation activities of Holmes."
+    },
+    {
+      "source": "DAILY TELEGRAPH",
+      "target": "PIERROT",
+      "weight": 6.0,
+      "description": "Pierrot uses the Daily Telegraph to place advertisements that are crucial for the operations and communications in the story"
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "NIGHT CONSTABLE",
+      "weight": 5.0,
+      "description": "Mrs. Lexington's findings prompted the night constable's involvement in the investigation, linking them through the evidence discovered"
+    },
+    {
+      "source": "BANK",
+      "target": "JOHN MCFARLANE",
+      "weight": 5.0,
+      "description": "The bank's records might provide insight into John McFarlane's financial dealings relevant to the case"
+    },
+    {
+      "source": "MCFARLANE",
+      "target": "VENGEANCE PLAN",
+      "weight": 5.0,
+      "description": "The desires of MCFARLANE are central to the malicious scheme and the motives behind it."
+    },
+    {
+      "source": "CORNELIUS",
+      "target": "VENGEANCE PLAN",
+      "weight": 5.0,
+      "description": "Mr. Cornelius is involved in the financial planning of the vengeance scheme, indicating a conspiracy."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "NIGHT CONSTABLE",
+      "weight": 5.0,
+      "description": "The night constable was assigned to guard the crime scene, indicating a connection to Lestrade’s investigation efforts"
+    },
+    {
+      "source": "MR. MCFARLANE",
+      "target": "OLDACRE",
+      "weight": 5.0,
+      "description": "Mr. McFarlane is linked to the events surrounding Mr. Oldacre's disappearance, having entered Deep Dene House shortly before the incident."
+    },
+    {
+      "source": "MACPHERSON",
+      "target": "YOUNG WOMAN",
+      "weight": 5.0,
+      "description": "MacPherson encountered the young woman at the house when she fainted after seeing the crime scene"
+    },
+    {
+      "source": "EYFORD STATION",
+      "target": "FIRE",
+      "weight": 5.0,
+      "description": "Eyford Station serves as the location where the fire at Dr. Becher's house is reported, creating a response from the characters"
+    },
+    {
+      "source": "JOHN HECTOR MCFARLANE",
+      "target": "GRAHAM AND MCFARLANE",
+      "weight": 5.0,
+      "description": "John Hector McFarlane works at Graham and McFarlane, which associates him with the legal implications of the murder case."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "GLOUCESTER ROAD STATION",
+      "weight": 5.0,
+      "description": "Lestrade meets Sherlock and Mycroft at Gloucester Road Station for an operation"
+    },
+    {
+      "source": "MCFARLANE",
+      "target": "CORNELIUS",
+      "weight": 4.0,
+      "description": "Mr. Cornelius is linked to the financial misconduct associated with Mr. McFarlane's situation."
+    },
+    {
+      "source": "LESTRADE",
+      "target": "NORWOOD",
+      "weight": 4.0,
+      "description": "Inspector Lestrade is present in Norwood during the investigation and the cry of 'Fire!'"
+    },
+    {
+      "source": "IVY PLANT",
+      "target": "MACPHERSON",
+      "weight": 4.0,
+      "description": "MacPherson went to the Ivy Plant to fetch brandy for the young woman after she fainted"
+    },
+    {
+      "source": "OLDACRE",
+      "target": "LESTRADE",
+      "weight": 4.0,
+      "description": "Lestrade may gather information about Oldacre's plans during the investigation."
+    },
+    {
+      "source": "SOLICITOR",
+      "target": "JONAS OLDACRE",
+      "weight": 4.0,
+      "description": "The solicitor is involved in legal matters concerning Jonas Oldacre, including the drafting of his will and potential implications after his death."
+    },
+    {
+      "source": "DEEP DENE HOUSE",
+      "target": "NORWOOD",
+      "weight": 4.0,
+      "description": "Deep Dene House is located in Norwood and is central to the ongoing investigatory activities of the detective."
+    },
+    {
+      "source": "THE RASCAL",
+      "target": "MAFIA",
+      "weight": 4.0,
+      "description": "The rascal is implied to be connected to the Mafia, based on Lestrade's theory regarding the case"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "YOUNG CHARPENTIER",
+      "weight": 3.0,
+      "description": "Lestrade investigates Young Charpentier but concludes he is not involved in the current affair"
+    },
+    {
+      "source": "OLDACRE",
+      "target": "CORNELIUS",
+      "weight": 3.0,
+      "description": "Oldacre's double life is tied to the financial dealings of Mr. Cornelius, indicating a connection in their actions."
+    },
+    {
+      "source": "NICKEL",
+      "target": "UNKNOWN ENGINEER",
+      "weight": 3.0,
+      "description": "Nickel was part of the material relevant to the work of the engineer who experienced the incident"
+    },
+    {
+      "source": "BANK",
+      "target": "CORNELIUS",
+      "weight": 1.0,
+      "description": "The bank holds financial records that are associated with significant transactions involving Mr. Cornelius"
+    },
+    {
+      "source": "PIETRO VENUCCI",
+      "target": "SAFFRON HILL",
+      "weight": 1.0,
+      "description": "Pietro Venucci is connected to criminal activities in Saffron Hill, indicating his presence in that area."
+    },
+    {
+      "source": "TIN",
+      "target": "UNKNOWN ENGINEER",
+      "weight": 1.0,
+      "description": "Tin was part of the material relevant to the work of the engineer who experienced the incident"
+    },
+    {
+      "source": "LONDONS",
+      "target": "PIETRO VENUCCI",
+      "weight": 1.0,
+      "description": "Pietro Venucci is a notorious criminal operating within London, highlighting his association with the city."
+    },
+    {
+      "source": "HIGH STREET STATION",
+      "target": "NAPOLEON BUST",
+      "weight": 1.0,
+      "description": "The seller of the Napoleon bust, Harding Brothers, is located two doors from High Street Station"
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "DEEP DENE HOUSE",
+      "weight": 1.0,
+      "description": "Mrs. Lexington serves as housekeeper for Deep Dene House, making her an important witness in the investigation of events that occurred there."
+    }
+  ]
+}

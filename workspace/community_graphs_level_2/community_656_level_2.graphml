@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MISS DUNBAR">
+      <data key="d0">MISS DUNBAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">22</data>
+      <data key="d3">9</data>
+      <data key="d4">Miss Dunbar is a beautiful young woman intricately tied to a serious criminal case involving Mr. Neil Gibson and the alleged murder of Mrs. Gibson. She is portrayed with a noble character and exerts a powerful influence over Mr. Gibson, which complicates the dynamics of the investigation. While some may question her relationships and their relevance to the case, her innocence is steadfastly asserted by her supporters, and she is viewed as an innocent victim ensnared in the tragic circumstances ...</data>
+    </node>
+    <node id="J. NEIL GIBSON">
+      <data key="d0">J. NEIL GIBSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">J. Neil Gibson is a powerful financial figure and the client of Sherlock Holmes, pleading for help regarding the wrongful accusations against Miss Dunbar.</data>
+    </node>
+    <node id="MR. JOYCE CUMMINGS">
+      <data key="d0">MR. JOYCE CUMMINGS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Joyce Cummings is a barrister entrusted with the defense of Miss Dunbar.</data>
+    </node>
+    <node id="THOR MERE">
+      <data key="d0">THOR MERE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Thor Mere is the body of water adjacent to Thor Bridge, where the deceased was found, making it significant to the investigation.</data>
+    </node>
+    <node id="GRAND OLD MANOR HOUSE">
+      <data key="d0">GRAND OLD MANOR HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The grand old manor house serves as the primary setting for the tragic events surrounding Miss Dunbar's case.</data>
+    </node>
+    <edge source="MISS DUNBAR" target="J. NEIL GIBSON">
+      <data key="d5">8.0</data>
+      <data key="d6">J. Neil Gibson is advocating for Miss Dunbar's innocence to Sherlock Holmes, thus showing his concern and involvement with her case.</data>
+    </edge>
+    <edge source="MISS DUNBAR" target="GRAND OLD MANOR HOUSE">
+      <data key="d5">7.0</data>
+      <data key="d6">The grand old manor house is where the events leading to Miss Dunbar's accusations and eventual tragedy took place.</data>
+    </edge>
+    <edge source="MISS DUNBAR" target="MR. JOYCE CUMMINGS">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Joyce Cummings is the barrister working to defend Miss Dunbar in her legal challenges</data>
+    </edge>
+    <edge source="MISS DUNBAR" target="THOR MERE">
+      <data key="d5">6.0</data>
+      <data key="d6">Thor Mere is closely associated with the circumstances of Miss Dunbar’s case, as it is where the body was located.</data>
+    </edge>
+  </graph>
+</graphml>

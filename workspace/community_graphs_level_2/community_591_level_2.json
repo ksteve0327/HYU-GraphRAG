@@ -1,0 +1,35 @@
+{
+  "community": 591,
+  "level": 2,
+  "parent": 232,
+  "size": 2,
+  "title": "Sir Robert's Gun-Room Community",
+  "summary": "This community centers around Sir Robert's gun-room, where significant discussions take place involving Sir Robert, Holmes, and Mrs. Norlett. The relationships among these key figures indicate a dynamic that could lead to important revelations and implications depending on the context of their discussions.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MRS. NORLETT",
+      "label": "MRS. NORLETT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mrs. Norlett, under her maiden name Evans, has been Sir Robert's sister's confidential maid."
+    },
+    {
+      "id": "THE GUN-ROOM",
+      "label": "THE GUN-ROOM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The gun-room is part of Sir Robert's house, where he takes Holmes and others to explain his situation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. NORLETT",
+      "target": "THE GUN-ROOM",
+      "weight": 1.0,
+      "description": "Mrs. Norlett is present in the gun-room as they discuss the situation regarding Sir Robert"
+    }
+  ]
+}

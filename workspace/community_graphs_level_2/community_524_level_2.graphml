@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ETTIE SHAFTER">
+      <data key="d0">ETTIE SHAFTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Ettie Shafter is a strikingly beautiful young woman, known for her deep affection for Jack McMurdo. She is the daughter of Jacob Shafter and manages the family boarding house, where she often interacts with various residents and guests. Despite her charm, Ettie faces significant pressure from her father regarding her romantic relationship with McMurdo, creating tension in her personal life.
+
+Ettie's love for Jack is profound, as they navigate the challenges and dangers that arise within their l...</data>
+    </node>
+    <node id="JACOB SHAFTER">
+      <data key="d0">JACOB SHAFTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Jacob Shafter is a local resident of Vermissa who operates a boarding house in the township. He is widely regarded as an honest individual, earning a reputation for his integrity within the community. Jacob is also noted for his kindness and support, particularly towards old acquaintances; he has extended his hospitality to McMurdo, allowing him to share meals at his house. This gesture reflects a level of friendship and a willingness to help others in need. Overall, Jacob Shafter is characteri...</data>
+    </node>
+    <edge source="ETTIE SHAFTER" target="JACOB SHAFTER">
+      <data key="d5">9.0</data>
+      <data key="d6">Ettie Shafter is the daughter of Jacob Shafter who runs the boarding house together with him.</data>
+    </edge>
+  </graph>
+</graphml>

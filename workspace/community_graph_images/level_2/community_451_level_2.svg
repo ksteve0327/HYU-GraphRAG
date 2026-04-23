@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Baron and Carlton Terrace Community</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 451 · Original size 7 · Nodes 7 · Edges 7</text>
+  <text x="82" y="160" class="summary">The community centers around Baron, who is involved in urgent military discussions at Carlton Terrace, a significant location for military strategy. The relationships and discussions among key entities indicate a complex web of military concerns that could ha...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="702.64" y1="624.55" x2="520.84" y2="260.10" stroke="rgba(148,163,184,0.42)" stroke-width="3.16" /><line x1="702.64" y1="624.55" x2="795.02" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="795.02" y1="180.00" x2="520.84" y2="260.10" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="702.64" y1="624.55" x2="1116.16" y2="990.97" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="702.64" y1="624.55" x2="556.29" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="702.64" y1="624.55" x2="90.00" y2="727.38" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="702.64" y1="624.55" x2="1710.00" y2="188.09" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>BARON | PERSON | degree 15 | The Baron is a complex character exhibiting a sense of urgency regarding the timing of events at Carlton Terrace. His actions and discussions are marked by a keen awareness of the critical nature of these events. As a guest of Von Bork, the Baron engages in conversations that delve into espionage and military affairs, indicating his involvement in significant geopolitical matters. The Baron&#x27;s character is further enriched by a transformative journey discussed in the context of a book that hol...</title><circle cx="702.64" cy="624.55" r="18.33" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ALTAMONT | PERSON | degree 3 | Altamont is characterized as a skilled motor expert, adept at using coded messages, which indicates his involvement in covert operations. His role suggests a level of secrecy and sophistication in communication, highlighting his expertise in navigating complex situations. Additionally, Altamont is connected to an associate of Von Bork, with whom he is mentioned in relation to an upcoming meeting focused on sharing crucial information. This association underscores his importance in the context o...</title><circle cx="795.02" cy="180.00" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CARLTON TERRACE | GEO | degree 2 | Carlton Terrace is a significant location associated with critical and time-sensitive operations. It serves as a venue for important military planning discussions, as noted by the Baron. The nature of its operations indicates that Carlton Terrace plays a pivotal role in strategic decision-making processes, likely involving high-level military personnel and advisors. This emphasis on urgency and strategic planning underscores the location&#x27;s importance in broader military contexts. Overall, Carlt...</title><circle cx="520.84" cy="260.10" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BELGIUM | GEO | degree 1 | Country mentioned as having a strong military treaty that protects its honor.</title><circle cx="90.00" cy="727.38" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JOHN BULL | PERSON | degree 1 | John Bull is a personification of England used in discussions about military readiness and decisions.</title><circle cx="1116.16" cy="990.97" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MUNITIONS | EVENT | degree 1 | Munitions storage is part of the military preparations that Von Bork discusses as lacking readiness in England.</title><circle cx="556.29" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>IRISH CIVIL WAR | EVENT | degree 1 | The Irish civil war is cited as a distraction for England as it deals with internal issues instead of military readiness.</title><circle cx="1710.00" cy="188.09" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="725.97" y="628.55" class="label">BARON</text><text x="813.94" y="184.00" class="label">ALTAMONT</text><text x="539.24" y="264.10" class="label">CARLTON TERRACE</text></g>
+</svg>

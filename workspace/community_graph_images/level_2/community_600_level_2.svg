@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Park Lane and the Adair Murder Mystery</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 600 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">This community is centered around Park Lane, a historically significant location in London, particularly known for the murder of Ronald Adair. The relationship between Adair, the servant, and the club contributes to the complex narrative of the mysterious eve...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1003.00" y1="854.95" x2="1710.00" y2="1149.79" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1018.06" y1="180.00" x2="1003.00" y2="854.95" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="90.00" y1="1210.00" x2="1003.00" y2="854.95" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>ADAIR | PERSON | degree 4 | Adair was a young man found dead in his room with no apparent motive for murder and significant amounts of cash present.</title><circle cx="1003.00" cy="854.95" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PARK LANE | GEO | degree 3 | Park Lane is a notable street located in London, primarily known for its historical significance due to the murder of the Honourable Ronald Adair. This tragic event, which took place on the thoroughfare, generated considerable public attention and speculation, reflecting the high-profile nature of the case. At the time of his death, Ronald Adair resided at the address 427 Park Lane, where he lived with his mother and sister. The murder itself took place within this context, adding a layer of i....</title><circle cx="1710.00" cy="1149.79" r="14.39" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SERVANT | PERSON | degree 1 | The servant heard Adair return home and later was involved in the discovery of his body when the door was found locked.</title><circle cx="1018.06" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CLUB | ORGANIZATION | degree 1 | The club is where Adair spent the evening before his death, leading to speculation about his activities such as gambling.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1021.92" y="858.95" class="label">ADAIR</text><text x="1729.39" y="1153.79" class="label">PARK LANE</text></g>
+</svg>

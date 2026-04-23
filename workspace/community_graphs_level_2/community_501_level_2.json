@@ -1,0 +1,69 @@
+{
+  "community": 501,
+  "level": 2,
+  "parent": 191,
+  "size": 4,
+  "title": "Vermissa: Community of Coal Miners and Unrest",
+  "summary": "Vermissa is a complex community characterized by its significant industrial presence in coal and iron mining. The town is marked by severe social challenges due to the activities of the Society of Freemen and the Scowrers, leading to unrest among miners who are often embroiled in violence and retaliatory actions against mine owners. The township's corruption and ineffective law enforcement further exacerbate the volatile environment.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "VERMISSA",
+      "label": "VERMISSA",
+      "type": "GEO",
+      "degree": 12,
+      "frequency": 9,
+      "description": "Vermissa is a complex and multifaceted district in the United States, characterized by its significant industrial presence, particularly in coal and iron mining within the nearby valleys. As the largest town along the mining line, it is populated primarily by miners, who often live in conditions described as mean and squalid, starkly contrasting with the town's industrial prosperity.\n\nDespite its economic base, Vermissa faces severe social challenges, primarily due to the activities of the Soci..."
+    },
+    {
+      "id": "SCOURERS",
+      "label": "SCOURERS",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Scowrers are known as a gang of murderers and are feared in the region"
+    },
+    {
+      "id": "JACK MCGINTY",
+      "label": "JACK MCGINTY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jack McGinty is the boss of the Union House, a saloon in Vermissa, whose reputation is well-known across the country"
+    },
+    {
+      "id": "COAL DISTRICTS",
+      "label": "COAL DISTRICTS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Coal districts refer to regions associated with coal production and mining, linked to Mr. Douglas's past."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VERMISSA",
+      "target": "SCOURERS",
+      "weight": 8.0,
+      "description": "The Scowrers, a notorious gang, are associated with criminal activities in Vermissa"
+    },
+    {
+      "source": "VERMISSA",
+      "target": "JACK MCGINTY",
+      "weight": 6.0,
+      "description": "Jack McGinty runs the Union House, a notable establishment in Vermissa"
+    },
+    {
+      "source": "VERMISSA",
+      "target": "COAL DISTRICTS",
+      "weight": 5.0,
+      "description": "Vermissa is known for its coal districts, which play a significant role in the socio-economic backdrop of the narrative"
+    },
+    {
+      "source": "JACK MCGINTY",
+      "target": "SCOURERS",
+      "weight": 1.0,
+      "description": "Jack McGinty is mentioned in connection with the Scowrers, which raises concerns among locals"
+    }
+  ]
+}

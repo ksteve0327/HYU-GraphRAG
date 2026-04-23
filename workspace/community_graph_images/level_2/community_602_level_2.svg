@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Brunton and the Unnamed House Mystery</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 602 · Original size 7 · Nodes 7 · Edges 7</text>
+  <text x="82" y="160" class="summary">This community revolves around the enigmatic figure of Brunton, the missing butler, and the Unnamed House, a significant setting marked by tension and a mysterious death. The interactions and relationships among Brunton, the house, and the associated entities...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="719.71" y1="852.37" x2="888.11" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="719.71" y1="852.37" x2="586.73" y2="535.36" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="719.71" y1="852.37" x2="1296.83" y2="875.01" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="719.71" y1="852.37" x2="253.61" y2="1069.75" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="719.71" y1="852.37" x2="90.00" y2="713.57" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="253.61" y1="1069.75" x2="586.73" y2="535.36" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1710.00" y1="180.00" x2="719.71" y2="852.37" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>BRUNTON | PERSON | degree 20 | Brunton is a key character in the narrative surrounding the Musgrave family and their enigmatic rituals. Serving as the family&#x27;s butler, he is portrayed as intelligent and charming, with a reputation reminiscent of a Don Juan, which adds complexity to his personality. His connection to the Musgrave Ritual, a mysterious and historically significant event, raises suspicions about his involvement in the unfolding drama within the household. Despite his charm and competence, Brunton faced disgrace....</title><circle cx="719.71" cy="852.37" r="20.43" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SERVANTS | PERSON | degree 7 | The servants play an essential role in Holmes&#x27;s residence, where they assist with matters related to visitors and household management. This group includes various staff members such as butlers, footmen, and maidservants, who are responsible for ensuring the smooth operation of the household. These servants are integral to maintaining daily tasks and accommodating the needs of both residents and guests. At High Gable, the staff&#x27;s responsibilities extend beyond routine duties; they are deeply e....</title><circle cx="586.73" cy="535.36" r="15.60" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BUREAU | GEO | degree 6 | The bureau is a significant piece of furniture that appears in multiple contexts related to Mr. Musgrave&#x27;s house and the narrator’s room. In the investigation of a murder, it plays a crucial role, serving as a location where key evidence may be found. Specifically, the bureau features both open drawers and a locked cupboard, suggesting that it holds important items that are relevant to the case. In Mr. Musgrave&#x27;s house, the bureau is particularly notable for containing family documents. The ch....</title><circle cx="90.00" cy="713.57" r="15.60" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JANET TREGELLIS | PERSON | degree 3 | Janet Tregellis is the daughter of the head game-keeper and has recently taken the interest of Brunton.</title><circle cx="253.61" cy="1069.75" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>UNNAMED HOUSE | GEO | degree 2 | The &quot;UNNAMED HOUSE&quot; serves as a critical setting marked by significant tension and negotiation, particularly highlighted during a pivotal confrontation. This house is not only a location for intense interactions but also possesses a darker history, as it contains the cellar where the body of Brunton was discovered. The dual role of the house as a site for both crucial exchanges and a burial ground contributes to its ominous atmosphere, underpinning the narrative with themes of conflict and myst...</title><circle cx="1296.83" cy="875.01" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DISGRACE | EVENT | degree 1 | The state of disrepute that Brunton finds himself in due to his actions concerning the family documents.</title><circle cx="888.11" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MISSING BUTLER | PERSON | degree 1 | Brunton is referred to as the missing butler, representing the central mystery of the narrative regarding his fate.</title><circle cx="1710.00" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="745.14" y="856.37" class="label">BRUNTON</text><text x="607.33" y="539.36" class="label">SERVANTS</text><text x="110.60" y="717.57" class="label">BUREAU</text><text x="272.01" y="1073.75" class="label">JANET TREGELLIS</text><text x="1315.23" y="879.01" class="label">UNNAMED HOUSE</text></g>
+</svg>

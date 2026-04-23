@@ -1,0 +1,105 @@
+{
+  "community": 41,
+  "level": 1,
+  "parent": 0,
+  "size": 7,
+  "title": "Sumatra and the Dynamics of Disease and Crime",
+  "summary": "The community centers around the island of Sumatra and its connection to characters involved in criminal activities and diseases, notably Culverton Smith, who resides on the island and is implicated in the murder of Victor Savage. This network highlights the intricate relationships between environmental issues, criminal investigations, and health concerns.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "CULVERTON SMITH",
+      "label": "CULVERTON SMITH",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 4,
+      "description": "Culverton Smith is a complex character known for his expertise in diseases, particularly unique knowledge acquired through personal experiences on his plantation in Sumatra, where he dealt with a specific outbreak. His background gives him a distinct edge, which has led to business dealings with the renowned detective Sherlock Holmes. Despite his scientific acumen, Smith's character is marked by moral ambiguity; he is described as a man of questionable ethics.\n\nIn the narrative, Smith becomes e..."
+    },
+    {
+      "id": "VICTOR SAVAGE",
+      "label": "VICTOR SAVAGE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Victor Savage is a deceased individual whose death is central to an ongoing investigation. He is noted for having exhibited symptoms similar to those currently experienced by another individual named Holmes. Savage's case has garnered attention as it may hold key insights into the circumstances surrounding his murder, which serves as a critical aspect of the investigation."
+    },
+    {
+      "id": "SUMATRA",
+      "label": "SUMATRA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Sumatra is an island located in Indonesia, known for its diverse ecology and significant agricultural activities. It has been notably referenced in literature, including the works surrounding the character Sherlock Holmes. In this context, Sumatra is characterized as the origin of a disease that Holmes suspects he has contracted. This literary association adds a layer of intrigue to the island's depiction, hinting at its connections to mystery and exploration.\n\nIn addition to its cultural repre..."
+    },
+    {
+      "id": "INSPECTOR MORTON",
+      "label": "INSPECTOR MORTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Inspector Morton is a police officer involved in the arrest of Culverton Smith for the murder of Victor Savage."
+    },
+    {
+      "id": "THE TRIAL",
+      "label": "THE TRIAL",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The trial is a legal process that involves the facts concerning the murder of Victor Savage and the actions of Culverton Smith."
+    },
+    {
+      "id": "13 LOWER BURKE STREET",
+      "label": "13 LOWER BURKE STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "13 Lower Burke Street is the address where Mr. Culverton Smith resides in London."
+    },
+    {
+      "id": "EASTERN DISEASES",
+      "label": "EASTERN DISEASES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Eastern diseases are mentioned as the potential cause of Sherlock Holmes's illness, with reference to his involvement with Chinese sailors."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CULVERTON SMITH",
+      "target": "VICTOR SAVAGE",
+      "weight": 9.0,
+      "description": "Culverton Smith is the suspected murderer of Victor Savage."
+    },
+    {
+      "source": "INSPECTOR MORTON",
+      "target": "CULVERTON SMITH",
+      "weight": 9.0,
+      "description": "Inspector Morton is arresting Culverton Smith for the murder of Victor Savage."
+    },
+    {
+      "source": "CULVERTON SMITH",
+      "target": "13 LOWER BURKE STREET",
+      "weight": 7.0,
+      "description": "Culverton Smith lives at 13 Lower Burke Street, which is relevant for locating him for assistance."
+    },
+    {
+      "source": "CULVERTON SMITH",
+      "target": "THE TRIAL",
+      "weight": 7.0,
+      "description": "Culverton Smith's actions and the murder of Victor Savage are central to the trial proceedings."
+    },
+    {
+      "source": "CULVERTON SMITH",
+      "target": "SUMATRA",
+      "weight": 5.0,
+      "description": "Culverton Smith is a resident of Sumatra and has studied the disease due to a personal outbreak on his plantation."
+    },
+    {
+      "source": "CULVERTON SMITH",
+      "target": "EASTERN DISEASES",
+      "weight": 1.0,
+      "description": "Culverton Smith's expertise in diseases, particularly Eastern ones, is relevant for diagnosing and treating Sherlock Holmes."
+    }
+  ]
+}

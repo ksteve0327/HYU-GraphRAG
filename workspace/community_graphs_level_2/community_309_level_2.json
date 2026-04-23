@@ -1,0 +1,125 @@
+{
+  "community": 309,
+  "level": 2,
+  "parent": 44,
+  "size": 8,
+  "title": "Black Gorgiano Investigation Community",
+  "summary": "The community centers around the investigation of Black Gorgiano's murder, involving key figures such as detective Gregson and the enigmatic Holmes. Their intertwined relationships reflect the complexities of crime investigation within Scotland Yard, showcasing a blend of professional collaboration and personal rivalry.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GREGSON",
+      "label": "GREGSON",
+      "type": "PERSON",
+      "degree": 18,
+      "frequency": 13,
+      "description": "Gregson is a prominent character and detective from Scotland Yard, intricately involved in several investigations throughout the story. He is depicted as a professional detective who plays a key role in examining various cases, including notable murders. Among these cases are the mysterious death of Van Jansen and the investigation related to Black Gorgiano. Gregson's relationship with Sherlock Holmes is significant; he often collaborates and engages alongside Holmes in solving crimes. However,..."
+    },
+    {
+      "id": "MAN",
+      "label": "MAN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "The entity in question is an unspecified man who exhibits contrasting characteristics based on different circumstances. Initially, he is depicted as a hardened adventurer, embodying resilience and a protective nature, particularly demonstrated in his relationship with a little girl. This man appears to take care of the girl, participating in her prayer, which suggests a nurturing and compassionate side, indicative of his ability to connect emotionally with others.\n\nHowever, this same man is als..."
+    },
+    {
+      "id": "MYSTERIOUS AFFAIR",
+      "label": "MYSTERIOUS AFFAIR",
+      "type": "EVENT",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The mysterious affair refers to the incident that led to the examination of the body found in the dining room."
+    },
+    {
+      "id": "BLACK GORGIANO",
+      "label": "BLACK GORGIANO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Black Gorgiano is a man found dead, notable for his enormous size and the violent nature of his murder"
+    },
+    {
+      "id": "BUZZARDS",
+      "label": "BUZZARDS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Buzzards are large brown birds that signify impending death, appearing ominously over the wanderers."
+    },
+    {
+      "id": "LITTLE GIRL",
+      "label": "LITTLE GIRL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The little girl is a cheerful child who wonders about the creation of the country and initiates a prayer."
+    },
+    {
+      "id": "DINING ROOM",
+      "label": "DINING ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dining room is the scene of the mysterious affair being investigated."
+    },
+    {
+      "id": "THE YARD",
+      "label": "THE YARD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Yard refers to Scotland Yard, the headquarters of the Metropolitan Police Service in London, suggesting a connection to law enforcement activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MAN",
+      "target": "MYSTERIOUS AFFAIR",
+      "weight": 9.0,
+      "description": "The man is directly involved in the mysterious affair as the deceased individual found in the dining room"
+    },
+    {
+      "source": "GREGSON",
+      "target": "BLACK GORGIANO",
+      "weight": 9.0,
+      "description": "Gregson is investigating the murder of Black Gorgiano, leading to their direct relation in the context of the case"
+    },
+    {
+      "source": "MYSTERIOUS AFFAIR",
+      "target": "DINING ROOM",
+      "weight": 8.0,
+      "description": "The mysterious affair occurred in the dining room, which is central to the investigation"
+    },
+    {
+      "source": "MAN",
+      "target": "GREGSON",
+      "weight": 7.0,
+      "description": "Gregson is investigating the case related to the man who has been found dead"
+    },
+    {
+      "source": "LITTLE GIRL",
+      "target": "MAN",
+      "weight": 7.0,
+      "description": "The man is the protector of the little girl, taking care of her during their journey and participating in prayer together."
+    },
+    {
+      "source": "GREGSON",
+      "target": "MYSTERIOUS AFFAIR",
+      "weight": 6.0,
+      "description": "Gregson is investigating the mysterious affair that took place in the dining room"
+    },
+    {
+      "source": "BUZZARDS",
+      "target": "MAN",
+      "weight": 3.0,
+      "description": "The man's awareness of the buzzards and their ominous presence suggests a connection to the themes of mortality and survival."
+    },
+    {
+      "source": "GREGSON",
+      "target": "THE YARD",
+      "weight": 1.0,
+      "description": "Gregson's character indicates a strong affiliation with The Yard as he handles the arrest and investigation of Gennaro."
+    }
+  ]
+}

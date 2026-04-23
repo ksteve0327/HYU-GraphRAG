@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CELLAR">
+      <data key="d0">CELLAR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">The CELLAR serves as a pivotal location within the narrative, intertwining various crucial events and themes. It is depicted as an underground space that plays multiple roles, predominantly as a site of intrigue and investigation.
+
+In one aspect, the CELLAR becomes a focal point for the unfolding drama, notably involving the capture of John Clay and significant discussions between Holmes and the detectives. This highlights its importance in the development of the plot and characterization, as i...</data>
+    </node>
+    <node id="COUNTY POLICE">
+      <data key="d0">COUNTY POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The county police are involved in the investigation of the disappearances of Brunton and Rachel Howells.</data>
+    </node>
+    <node id="LANTERN">
+      <data key="d0">LANTERN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The lantern was used to illuminate the dark cellar during the investigation, highlighting the area where Brunton was found.</data>
+    </node>
+    <node id="BRASS-BOUND WOODEN BOX">
+      <data key="d0">BRASS-BOUND WOODEN BOX</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A significant item found in the cellar, containing old coins and linking to the mystery surrounding Brunton's death.</data>
+    </node>
+    <edge source="CELLAR" target="BRASS-BOUND WOODEN BOX">
+      <data key="d5">8.0</data>
+      <data key="d6">The brass-bound wooden box was discovered in the cellar alongside Brunton's remains, contributing to the investigation</data>
+    </edge>
+    <edge source="CELLAR" target="LANTERN">
+      <data key="d5">7.0</data>
+      <data key="d6">The lantern was essential for illuminating the cellar during the investigation of Brunton's body</data>
+    </edge>
+    <edge source="CELLAR" target="COUNTY POLICE">
+      <data key="d5">6.0</data>
+      <data key="d6">The county police were present in the cellar to document the scene where Brunton's body was found</data>
+    </edge>
+  </graph>
+</graphml>

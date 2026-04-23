@@ -1,0 +1,69 @@
+{
+  "community": 444,
+  "level": 2,
+  "parent": 148,
+  "size": 4,
+  "title": "Murders and the Amoy River Stone",
+  "summary": "The community revolves around a series of murders and robberies linked to a valuable stone found in the Amoy River. This community represents a complex network of violent crimes that highlight the urgency for investigative actions due to the intertwined nature of these entities and the implications surrounding them.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MURDERS",
+      "label": "MURDERS",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The entity \"MURDERS\" refers to a series of violent crimes that are believed to be connected to a specific stone. This connection has sparked concern and intrigue due to the nature of the crimes and their implications. Holmes and Lestrade engage in discussions regarding these undetected murders, emphasizing the urgent need for thorough investigation. The implications of these events pose a challenge for the authorities, as the linkage to the stone adds an element of mystery that requires careful..."
+    },
+    {
+      "id": "STONE",
+      "label": "STONE",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The stone is a key object within the plot that the characters are trying to deceive others about and it has significant value."
+    },
+    {
+      "id": "AMOY RIVER",
+      "label": "AMOY RIVER",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Amoy River is a river located in southern China, known for its historical and geographical significance."
+    },
+    {
+      "id": "ROBBERIES",
+      "label": "ROBBERIES",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Robberies that occurred for the sake of the valuable stone reflect the criminal activities connected to it."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STONE",
+      "target": "AMOY RIVER",
+      "weight": 9.0,
+      "description": "The stone was found in the banks of the Amoy River, linking its existence to this geographical location"
+    },
+    {
+      "source": "AMOY RIVER",
+      "target": "MURDERS",
+      "weight": 6.0,
+      "description": "The Amoy River is the location where the stone, associated with two murders and other crimes, was found"
+    },
+    {
+      "source": "MURDERS",
+      "target": "ROBBERIES",
+      "weight": 5.0,
+      "description": "Both murders and robberies are events associated with the sinister history of a valuable stone"
+    },
+    {
+      "source": "AMOY RIVER",
+      "target": "ROBBERIES",
+      "weight": 1.0,
+      "description": "The Amoy River serves as a significant location connected to the robberies associated with the pursuit of the stone"
+    }
+  ]
+}

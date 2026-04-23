@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 352 - Stanley Hopkins and the Investigation Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 352 - Stanley Hopkins and the Investigation Community</h1>
+    <div class="meta">Level 2 · Community 352 · Original size 9 · Rendered nodes 9 · Rendered edges 8 · Rank 7.50</div>
+    <p class="summary">This community centers around Inspector Stanley Hopkins and his collaborative investigative efforts with Sherlock Holmes, particularly surrounding a pivotal murder case connected to various suspects and significant locations. Key entities such as the VIGIL, OUTHOUSE, and KEY emphasized their roles in the narrative&#x27;s complex web of relationships and investigative processes.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 352, "level": 2, "parent": 88, "size": 9, "title": "Stanley Hopkins and the Investigation Community", "summary": "This community centers around Inspector Stanley Hopkins and his collaborative investigative efforts with Sherlock Holmes, particularly surrounding a pivotal murder case connected to various suspects and significant locations. Key entities such as the VIGIL, OUTHOUSE, and KEY emphasized their roles in the narrative's complex web of relationships and investigative processes.", "rank": 7.5, "nodes": [{"id": "STANLEY HOPKINS", "label": "STANLEY HOPKINS", "type": "PERSON", "degree": 20, "frequency": 14, "description": "Inspector Stanley Hopkins is a young and aspiring police officer who frequently seeks the assistance and mentorship of the renowned detective Sherlock Holmes. With a cheerful disposition, he is in high spirits due to recent successes in his investigative pursuits. Stanley is actively involved in various high-profile cases, notably the investigation of Peter Carey's death, where he collaborates closely with Holmes to uncover key evidence and circumstances surrounding the deceased.\n\nThroughout th..."}, {"id": "KEY", "label": "KEY", "type": "EVENT", "degree": 5, "frequency": 5, "description": "The key in question is a Chubb's key that belongs to Professor Coram and plays a crucial role in the ongoing investigation surrounding mysterious activities at an estate linked to a character named Barrymore. This key is not merely a physical object but symbolizes the access it grants to important correspondence and personal papers, which are critical to understanding the professor's background and the events at hand.\n\nSpecifically, this key provides access to Professor Coram's private bureau, ..."}, {"id": "VIGIL", "label": "VIGIL", "type": "EVENT", "degree": 5, "frequency": 2, "description": "The term \"VIGIL\" encapsulates a critical phase in the investigative narrative of Holmes and Watson, characterized by a tense period of waiting. During this time, the duo remains stationed in a bedroom, fully immersed in their pursuit of uncovering the mysteries surrounding their case. This specific vigil reflects not only the internal anxiety experienced by the characters but also underscores a vital component of the investigative process.\n\nThe hours they spend in this state of anticipation are..."}, {"id": "OUTHOUSE", "label": "OUTHOUSE", "type": "GEO", "degree": 3, "frequency": 2, "description": "The \"OUTHOUSE\" serves as a pivotal setting in the narrative, particularly as the scene of a significant murder that propels the investigation conducted by the characters involved. Its role is central to the unfolding mystery, deeply intertwined with the plot's development and the search for answers surrounding the crime. Additionally, the presence of several small outhouses in the garden enhances the intrigue, adding layers to the mystery regarding the whereabouts of Godfrey Emsworth. These mul..."}, {"id": "CANADIAN PACIFIC RAILWAY", "label": "CANADIAN PACIFIC RAILWAY", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "Canadian Pacific Railway (C.P.R.) is likely a client involved in Stock Exchange securities transactions in the narrative."}, {"id": "J.H.N.", "label": "J.H.N.", "type": "PERSON", "degree": 2, "frequency": 1, "description": "J.H.N. refers to the initials of a broker potentially linked to the securities mentioned in the note-book."}, {"id": "CHATHAM ROAD", "label": "CHATHAM ROAD", "type": "GEO", "degree": 1, "frequency": 2, "description": "Chatham Road is an important location that plays a significant role in the unfolding mystery. It is noted as the area where children reported seeing a strange woman, which adds an element of intrigue and lends itself to the investigation being pursued. Additionally, Chatham Road serves as the main thoroughfare located near Yoxley Old Place, where a garden gate opens, linking it to the physical landscape of the narrative. This intersection of mysterious sightings and geographical significance ma..."}, {"id": "SOUTH AMERICAN CONCERNS", "label": "SOUTH AMERICAN CONCERNS", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Entities related to the Stock Exchange securities that are based in South America, involved in the investigation of suspicious activities linked to the murder."}, {"id": "BUSHES", "label": "BUSHES", "type": "GEO", "degree": 1, "frequency": 1, "description": "The bushes provide cover for the characters during their surveillance of the outhouse, indicating an important part of the physical environment."}], "edges": [{"source": "STANLEY HOPKINS", "target": "OUTHOUSE", "weight": 8.0, "description": "Stanley Hopkins is involved in investigating the outhouse, which is identified as the scene of the murder"}, {"source": "STANLEY HOPKINS", "target": "VIGIL", "weight": 8.0, "description": "Stanley Hopkins leads the vigil as part of the investigation into the murder scene"}, {"source": "STANLEY HOPKINS", "target": "KEY", "weight": 8.0, "description": "Stanley Hopkins uses the key to gain access to the outhouse where the crime occurred"}, {"source": "STANLEY HOPKINS", "target": "J.H.N.", "weight": 5.0, "description": "Stanley Hopkins is the investigator who seeks to solve the mystery related to the initials of J.H.N., potentially the murderer."}, {"source": "J.H.N.", "target": "CANADIAN PACIFIC RAILWAY", "weight": 4.0, "description": "The initials J.H.N. may indicate a broker connected with Canadian Pacific Railway's securities transactions."}, {"source": "STANLEY HOPKINS", "target": "CHATHAM ROAD", "weight": 3.0, "description": "Stanley Hopkins is looking into rumors connected to Chatham Road, indicating its relevance to the investigation"}, {"source": "SOUTH AMERICAN CONCERNS", "target": "CANADIAN PACIFIC RAILWAY", "weight": 1.0, "description": "South American concerns mentioned are likely dealing with securities tied to Canadian Pacific Railway."}, {"source": "BUSHES", "target": "VIGIL", "weight": 1.0, "description": "The bushes provide hiding cover for the characters during their vigil at the outhouse"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

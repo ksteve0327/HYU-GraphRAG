@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NORTHUMBERLAND AVENUE">
+      <data key="d0">NORTHUMBERLAND AVENUE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Northumberland Avenue is a prominent street located in London, recognized for its significant role in the city's hospitality and cultural landscape. It is particularly known for its close proximity to various hotels, making it a desirable location for visitors to the capital. The avenue provides convenient access to several key landmarks, enhancing its appeal among tourists and residents alike.
+
+Additionally, Northumberland Avenue is associated with Mr. Melas, who offers interpreting services p...</data>
+    </node>
+    <node id="FRANCIS H. MOULTON">
+      <data key="d0">FRANCIS H. MOULTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Francis H. Moulton is an American gentleman featured prominently in the narrative. His activities prior to the events described have stirred interest and raised questions related to an ongoing investigation. Moulton’s recent stay at a hotel in London adds a layer of intrigue, as he had departed just one day before the narrator's visit to the location. The timing of his exit, coupled with his previous dealings, positions him as a significant figure in the unfolding story.</data>
+    </node>
+    <edge source="NORTHUMBERLAND AVENUE" target="FRANCIS H. MOULTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Francis H. Moulton stayed at a hotel located on Northumberland Avenue before leaving for his next destination</data>
+    </edge>
+  </graph>
+</graphml>

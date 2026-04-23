@@ -1,0 +1,167 @@
+{
+  "community": 109,
+  "level": 1,
+  "parent": 5,
+  "size": 11,
+  "title": "Victor Trevor and Hudson's Escape Network",
+  "summary": "The community revolves around Victor Trevor, his father the governor, and Hudson, a complex character with a troubled past. Their interactions highlight the emotional strains within Victor's family due to Hudson's influence and potential secrets linking them together. The community is intertwined with geographical locations significant to their escape plans, including the African coast, Cape de Verds, and Sierra Leone.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HUDSON",
+      "label": "HUDSON",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 6,
+      "description": "Hudson is a multifaceted individual with a complex background that encompasses various roles and experiences. Formerly employed in domestic service, he had a troubled history while working as a gardener and later as a butler, where his behavior was marked by drunkenness and insubordination. Despite this aspect of his character, Hudson is also depicted as a sailor, an old acquaintance of Mr. Trevor, who reconnects after many years apart.\n\nHis maritime history is notably tumultuous; Hudson is ide..."
+    },
+    {
+      "id": "NORFOLK",
+      "label": "NORFOLK",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 6,
+      "description": "Norfolk is a historic county located in England, renowned for its scenic landscapes and rich cultural heritage. It is particularly significant in the context of several narratives involving key characters such as Hilton Cubitt and Victor Trevor. The county has been home to Hilton Cubitt's family for centuries, and it is where he returned after marrying Elsie Patrick. The events of their story, including strange occurrences surrounding Elsie, take place within this county, highlighting its impor..."
+    },
+    {
+      "id": "VICTOR",
+      "label": "VICTOR",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Victor is the son of Mr. Trevor, who is a governor. During a conversation where Holmes makes deductions, Victor is present and keenly observes his father's reactions. He exhibits a deep concern for his father's well-being, particularly regarding the influence exerted by Hudson on their household. This dual role as both a son and a governor's offspring highlights Victor's involvement in the dynamics of his family and the potential impact of external relationships on their lives. His observations..."
+    },
+    {
+      "id": "EVANS",
+      "label": "EVANS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Evans is a multifaceted individual with a complex background involving crime and transformation. Initially, he was a prisoner who underwent a significant identity change, altering his name and eventually achieving prosperity in the south of England. This reinvention of self appears to be a key aspect of his narrative, suggesting a desire to move beyond his past.\n\nIn addition to his transformation, Evans was involved in a counterfeiting operation, during which he claimed to have attempted to sho..."
+    },
+    {
+      "id": "GOVERNOR",
+      "label": "GOVERNOR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The governor is Victor's father, who has experienced a significant decline in health and morale due to the troubling influence of Hudson."
+    },
+    {
+      "id": "FORDERBRIDGE",
+      "label": "FORDERBRIDGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fordingbridge is the location from where a significant letter arrived, marking an important event in the narrative regarding the governor's state."
+    },
+    {
+      "id": "AFRICAN COAST",
+      "label": "AFRICAN COAST",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The African coast is a geographical location that the characters are considering for their escape route after their boat is cut loose."
+    },
+    {
+      "id": "CAPE DE VERDS",
+      "label": "CAPE DE VERDS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cape de Verds is an island group near the African continent, mentioned as a possible destination approximately five hundred miles away."
+    },
+    {
+      "id": "SIERRA LEONE",
+      "label": "SIERRA LEONE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sierra Leone is considered by the characters as a potential location to head towards during their escape."
+    },
+    {
+      "id": "HOTSPUR",
+      "label": "HOTSPUR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The brig Hotspur was the ship that rescued Hudson and Evans after the Gloria Scott disaster and was bound for Australia"
+    },
+    {
+      "id": "SAILOR",
+      "label": "SAILOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sailor mentioned was a man who recognized Hudson among the survivors and posed a threat"
+    }
+  ],
+  "edges": [
+    {
+      "source": "HUDSON",
+      "target": "GOVERNOR",
+      "weight": 9.0,
+      "description": "Hudson's presence and behavior have contributed to the governor's nervous breakdown and decline in health."
+    },
+    {
+      "source": "HOTSPUR",
+      "target": "HUDSON",
+      "weight": 9.0,
+      "description": "The brig Hotspur rescued Hudson and others after the Gloria Scott disaster"
+    },
+    {
+      "source": "VICTOR",
+      "target": "GOVERNOR",
+      "weight": 8.0,
+      "description": "Victor is the son of the governor, expressing concern for his father's troubled state due to Hudson's influence."
+    },
+    {
+      "source": "HUDSON",
+      "target": "NORFOLK",
+      "weight": 8.0,
+      "description": "Hudson worked at the governor's household in Norfolk, creating tension and problems."
+    },
+    {
+      "source": "VICTOR",
+      "target": "HUDSON",
+      "weight": 7.0,
+      "description": "Victor has had confrontations with Hudson regarding his treatment of his father, showcasing an antagonistic relationship."
+    },
+    {
+      "source": "HUDSON",
+      "target": "EVANS",
+      "weight": 7.0,
+      "description": "Hudson and Evans were both survivors of the Gloria Scott and traveled together to start a new life in Australia"
+    },
+    {
+      "source": "SAILOR",
+      "target": "HUDSON",
+      "weight": 6.0,
+      "description": "The sailor was involved in recognizing and threatening Hudson after the events on the Gloria Scott"
+    },
+    {
+      "source": "AFRICAN COAST",
+      "target": "HUDSON",
+      "weight": 5.0,
+      "description": "Hudson and his group are considering heading towards the African coast as part of their escape plan"
+    },
+    {
+      "source": "CAPE DE VERDS",
+      "target": "HUDSON",
+      "weight": 5.0,
+      "description": "Hudson and his group are considering the Cape de Verds as a possible location for their escape"
+    },
+    {
+      "source": "GOVERNOR",
+      "target": "FORDERBRIDGE",
+      "weight": 1.0,
+      "description": "The governor received a letter from Fordingbridge, implying a critical moment that affects his mental state and the unfolding events."
+    },
+    {
+      "source": "SIERRA LEONE",
+      "target": "HUDSON",
+      "weight": 1.0,
+      "description": "Hudson and his party are planning to head towards Sierra Leone during their escape from the Gloria Scott"
+    }
+  ]
+}

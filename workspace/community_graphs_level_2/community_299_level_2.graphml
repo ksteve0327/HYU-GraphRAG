@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LETTER">
+      <data key="d0">LETTER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">9</data>
+      <data key="d3">11</data>
+      <data key="d4">The entity "LETTER" encompasses various significant communications that play crucial roles in different narratives. 
+
+Firstly, a letter received by Mrs. St. Clair from Neville raises alarming questions regarding his status after his mysterious disappearance. This letter was intended to offer reassurance to his wife but was delayed in its delivery, subsequently heightening her anxiety during a troubling time. In another instance, Mrs. Hilton Cubitt writes a letter inviting Abe Slaney to a specif...</data>
+    </node>
+    <node id="BILLY">
+      <data key="d0">BILLY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">5</data>
+      <data key="d4">Billy is a minor yet pivotal character within Arthur Conan Doyle's Sherlock Holmes universe, particularly in the narratives directed by Mr. Holmes. Serving primarily as a helper in Holmes's investigations, Billy is deeply involved in the logistical aspects of these inquiries, keeping Holmes updated on suspects and various developments related to ongoing cases.
+
+Acting as a messenger, Billy is often tasked with delivering crucial information or summons during key moments in the stories. For inst...</data>
+    </node>
+    <edge source="LETTER" target="BILLY">
+      <data key="d5">7.0</data>
+      <data key="d6">Billy delivers the letter, which contains essential information for Sherlock Holmes regarding the case.</data>
+    </edge>
+  </graph>
+</graphml>

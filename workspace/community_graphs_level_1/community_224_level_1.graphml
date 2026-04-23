@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HUGO BASKERVILLE">
+      <data key="d0">HUGO BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">3</data>
+      <data key="d4">Hugo Baskerville is a character integral to the legendary tale of the Hound of the Baskervilles, known for embodying the legacy of tragedy that haunts his family. He is depicted as a figure shrouded in mystery and malevolence, becoming furious upon discovering that his captive has gone missing. This fury leads to a supernatural encounter on the desolate moors, where he meets a grim fate, ultimately found dead. Hugo Baskerville's actions and the subsequent events are crucial in establishing the ...</data>
+    </node>
+    <node id="RODGER BASKERVILLE">
+      <data key="d0">RODGER BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">Rodger Baskerville is the younger brother of Sir Charles Baskerville and the father of the main antagonist in the story.</data>
+    </node>
+    <node id="THE MAID">
+      <data key="d0">THE MAID</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">The Maid is a character who plays a significant yet brief role in the narrative. She is depicted as part of the household staff and is notably responsible for delivering a telegram, which suggests her position within the domestic environment of the story. However, her narrative arc takes a darker turn, as she becomes a victim of the ferocious rage of Hugo Baskerville. In a tense and harrowing sequence, she is pursued across the moors, underscoring the peril and terror she experiences. Ultimatel...</data>
+    </node>
+    <node id="HOUND OF THE BASKERVILLES">
+      <data key="d0">HOUND OF THE BASKERVILLES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">The "Hound of the Baskervilles" is a legendary creature rooted in folklore and literature, particularly associated with the character Sherlock Holmes, created by Sir Arthur Conan Doyle. This mythical hound is depicted as a supernatural entity that roams the desolate moors of Dartmoor, enveloping the area in an aura of danger and fear. Locals recount stories of its terrifying call, which contributes to the pervasive sense of dread surrounding the creature.
+
+At the heart of the tale is the myster...</data>
+    </node>
+    <node id="VANDELEUR">
+      <data key="d0">VANDELEUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Vandeleur is a character deeply intertwined with unusual incidents and a narrative that includes a mysterious moth from Yorkshire. This character also holds significance as a pseudonym used by Rodger Baskerville, who adopted the name after departing from South America. During this period, Baskerville, under the alias Vandeleur, was associated with questionable and disreputable activities. The dual nature of Vandeleur’s identity—both as a fictional character with unique experiences related to wi...</data>
+    </node>
+    <node id="JOHN BASKERVILLE">
+      <data key="d0">JOHN BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">John Baskerville is another son of Hugo Baskerville, who also listened to the tale of the hound along with his brother Rodger.</data>
+    </node>
+    <node id="SIR WILLIAM BASKERVILLE">
+      <data key="d0">SIR WILLIAM BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir William Baskerville was the Chairman of Committees of the House of Commons under Pitt and is part of the Baskerville family history.</data>
+    </node>
+    <node id="BAKRVILLE HALL">
+      <data key="d0">BAKRVILLE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The ancestral home associated with the Baskerville family, which is central to the legend of the Hound of the Baskervilles.</data>
+    </node>
+    <node id="ELIZABETH BASKERVILLE">
+      <data key="d0">ELIZABETH BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Elizabeth Baskerville is the sister of Rodger and John, mentioned in the context of the story that Hugo told his sons.</data>
+    </node>
+    <node id="HOUND OF HELL">
+      <data key="d0">HOUND OF HELL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hound of Hell is a supernatural entity associated with Hugo Baskerville, which is said to pursue the maid and causes great fear among the revellers.</data>
+    </node>
+    <node id="NIGHT SHEPHERD">
+      <data key="d0">NIGHT SHEPHERD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The night shepherd witnesses the chase between Hugo Baskerville and the maid, and describes the supernatural events to the revellers.</data>
+    </node>
+    <node id="THE MAIDEN">
+      <data key="d0">THE MAIDEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The unnamed maiden in the Baskerville legend is the daughter of a yeoman who was captured by Hugo Baskerville, triggering the events of the curse.</data>
+    </node>
+    <node id="HOUNDS">
+      <data key="d0">HOUNDS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hounds are the dogs that are released by Hugo Baskerville to track the maid down.</data>
+    </node>
+    <node id="BLACK MARE">
+      <data key="d0">BLACK MARE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hugo Baskerville's black mare is the horse he rides during his pursuit of the maid.</data>
+    </node>
+    <node id="THE GREAT REBELLION">
+      <data key="d0">THE GREAT REBELLION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Great Rebellion refers to a significant historical event during which Hugo Baskerville lived and is mentioned in relation to the Baskerville family's legend.</data>
+    </node>
+    <node id="DINING-HALL">
+      <data key="d0">DINING-HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dining-hall is the location where Hugo Baskerville became enraged after discovering the maid's escape.</data>
+    </node>
+    <node id="EVIL">
+      <data key="d0">EVIL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The concept of evil is invoked during the discussion of the hound and during their pursuit, symbolizing the fear stemming from the legend and the dark atmosphere of the night.</data>
+    </node>
+    <node id="REAR-ADMIRAL BASKERVILLE">
+      <data key="d0">REAR-ADMIRAL BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Rear-Admiral Baskerville served under Rodney in the West Indies and is a character portrayed in Historical legends.</data>
+    </node>
+    <node id="GREAT STONES">
+      <data key="d0">GREAT STONES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The great stones are ancient markers located on the moor where the maid is found dead and are remnants of a forgotten civilization.</data>
+    </node>
+    <node id="BERYL GARCIA">
+      <data key="d0">BERYL GARCIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Beryl Garcia is the wife of Rodger Baskerville and noted as one of the beauties of Costa Rica.</data>
+    </node>
+    <node id="FRASER">
+      <data key="d0">FRASER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fraser is a consumptive tutor who played a role in Rodger Baskerville's educational pursuits before his death.</data>
+    </node>
+    <node id="YORKSHIRE">
+      <data key="d0">YORKSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Yorkshire is a region in England where Rodger Baskerville attempted to establish a school before moving south.</data>
+    </node>
+    <edge source="HUGO BASKERVILLE" target="HOUND OF HELL">
+      <data key="d5">9.0</data>
+      <data key="d6">The Hound of Hell is associated with Hugo Baskerville and is witnessed during the chasing of the maid, marking a supernatural element of the narrative.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="THE MAIDEN">
+      <data key="d5">8.0</data>
+      <data key="d6">Hugo Baskerville kidnapped the maiden, leading to the conflict that is central to the legend of the Baskervilles.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="BLACK MARE">
+      <data key="d5">8.0</data>
+      <data key="d6">Hugo Baskerville rode his black mare during the pursuit of the maid across the moors.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="HOUND OF THE BASKERVILLES">
+      <data key="d5">8.0</data>
+      <data key="d6">Hugo Baskerville is the character associated with the legend of the Hound of the Baskervilles, driving the central mystery.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="THE MAID">
+      <data key="d5">7.0</data>
+      <data key="d6">Hugo Baskerville pursued the maid across the moors, driven by rage and desperation after losing her.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="HOUNDS">
+      <data key="d5">7.0</data>
+      <data key="d6">Hugo Baskerville commanded the hounds to track down the maid after she escaped.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="DINING-HALL">
+      <data key="d5">6.0</data>
+      <data key="d6">Hugo Baskerville's furious declaration took place in the dining-hall before he pursued the maid.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="JOHN BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Hugo is the father of John, who, alongside Rodger, listened to the tale of the hound.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="RODGER BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Hugo is the father of Rodger, who was told the family tale of the hound.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="NIGHT SHEPHERD">
+      <data key="d5">5.0</data>
+      <data key="d6">The night shepherd witnessed Hugo Baskerville during the chase and provided an account of the events to the revellers.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="THE GREAT REBELLION">
+      <data key="d5">4.0</data>
+      <data key="d6">Hugo Baskerville's actions and the curse are set against the backdrop of The Great Rebellion, indicating the historical context of his legend.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="SIR WILLIAM BASKERVILLE">
+      <data key="d5">1.0</data>
+      <data key="d6">Both Hugo and Sir William Baskerville belong to the same family, contributing to the Baskerville legacy.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="VANDELEUR">
+      <data key="d5">6.0</data>
+      <data key="d6">Rodger Baskerville was previously known by the name Vandeleur before he changed it to Stapleton.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="BERYL GARCIA">
+      <data key="d5">6.0</data>
+      <data key="d6">Rodger Baskerville married Beryl Garcia, establishing a familial connection in Costa Rica.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="FRASER">
+      <data key="d5">5.0</data>
+      <data key="d6">Fraser was a teacher to Rodger Baskerville, influencing his educational endeavors in England.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="ELIZABETH BASKERVILLE">
+      <data key="d5">4.0</data>
+      <data key="d6">Rodger and Elizabeth are siblings, sharing the same father, Hugo Baskerville.</data>
+    </edge>
+    <edge source="THE MAID" target="HOUND OF HELL">
+      <data key="d5">9.0</data>
+      <data key="d6">The Hound of Hell is said to have pursued the maid, causing her fear and eventual demise.</data>
+    </edge>
+    <edge source="THE MAID" target="GREAT STONES">
+      <data key="d5">8.0</data>
+      <data key="d6">The maid was found dead near the great stones after the chase and the supernatural confrontation.</data>
+    </edge>
+    <edge source="THE MAID" target="NIGHT SHEPHERD">
+      <data key="d5">1.0</data>
+      <data key="d6">The night shepherd saw the maid being pursued and described her plight to the revellers later.</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="BAKRVILLE HALL">
+      <data key="d5">9.0</data>
+      <data key="d6">Baskerville Hall is linked to the legend of the Hound of the Baskervilles, as it is the setting where the legend originates</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="EVIL">
+      <data key="d5">8.0</data>
+      <data key="d6">The concept of evil is tied to the legend of the Hound, emphasizing the terrifying presence they are dealing with</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="REAR-ADMIRAL BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Rear-Admiral Baskerville's historical character links to the legacy of the Baskerville family involved in the supernatural mystery.</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="SIR WILLIAM BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir William Baskerville is part of the family lineage affected by the events surrounding the Hound of the Baskervilles.</data>
+    </edge>
+    <edge source="VANDELEUR" target="YORKSHIRE">
+      <data key="d5">1.0</data>
+      <data key="d6">Vandeleur established a school in Yorkshire, marking his attempt to create a new life in England.</data>
+    </edge>
+    <edge source="JOHN BASKERVILLE" target="ELIZABETH BASKERVILLE">
+      <data key="d5">4.0</data>
+      <data key="d6">John and Elizabeth are siblings, with the same parentage as Rodger Baskerville.</data>
+    </edge>
+  </graph>
+</graphml>

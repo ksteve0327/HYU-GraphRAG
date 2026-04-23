@@ -1,0 +1,151 @@
+{
+  "community": 262,
+  "level": 1,
+  "parent": 30,
+  "size": 9,
+  "title": "Lady Brackenstall and Abbey Grange Investigation",
+  "summary": "The community surrounding Lady Brackenstall offers a complex narrative involving a notable burglary case that led to the tragic death of her husband, Sir Eustace Brackenstall. The relationships between the key entities, including Lady Brackenstall, the location Abbey Grange, and the associated evidence, highlight the multifaceted dynamics of the case, where accusations of deceit intertwine with victimhood.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LADY BRACKENSTALL",
+      "label": "LADY BRACKENSTALL",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 5,
+      "description": "Lady Brackenstall is a pivotal character in a notable case that has garnered considerable attention due to the accuracy of her narrative being called into question. In the aftermath of her husband's tragic death, Lady Brackenstall has found herself navigating a tumultuous emotional landscape, marked by previous mistreatment by her late employer. This history of adversity adds complexity to her character and her circumstances.\n\nAs the mistress of the household where a recent burglary occurred, L..."
+    },
+    {
+      "id": "BURGLARS",
+      "label": "BURGLARS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The burglars are the unidentified assailants involved in the attack on Lady Brackenstall, described as three men including an elderly one and younger individuals."
+    },
+    {
+      "id": "EVIDENCE",
+      "label": "EVIDENCE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 6,
+      "description": "\"EVIDENCE\" plays a crucial role in the investigation being conducted by Holmes and Hopkins, particularly in relation to the murder case involving Lady Brackenstall. It encompasses various properties and characteristics that are pivotal for understanding the case. The nature of evidence includes a wide range of facts, testimonies, and physical materials that are presented during a trial to substantiate the arguments made in legal proceedings.\n\nThroughout the investigation, \"EVIDENCE\" is repeated..."
+    },
+    {
+      "id": "SIR EUSTACE BRACKENSTALL",
+      "label": "SIR EUSTACE BRACKENSTALL",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Sir Eustace Brackenstall was one of the richest men in Kent who died after being attacked in his home."
+    },
+    {
+      "id": "ABBIE GRANGE",
+      "label": "ABBIE GRANGE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Abbey Grange is the location where a midnight tragedy was enacted, central to the unfolding case."
+    },
+    {
+      "id": "THERESA",
+      "label": "THERESA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Theresa is a multifaceted character involved in a narrative central to a significant incident. She serves as a nurse and also holds the position of maid to Lady Brackenstall. Her unique role in the household places her in close proximity to the events that unfold, allowing her to provide critical assistance during the incident that occurs in Lady Brackenstall's home.\n\nTheresa's relationship with her late employer is particularly complex, revealing layers of emotional depth and possible motives ..."
+    },
+    {
+      "id": "EUSTACE",
+      "label": "EUSTACE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Eustace is a character involved in a burglary incident, whose nature is revealed through the events described in the text."
+    },
+    {
+      "id": "SOUTH AUSTRALIA",
+      "label": "SOUTH AUSTRALIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "South Australia is a prominent region in Australia, recognized for its historical and cultural significance. It is particularly noted for its connection to shipping activities, specifically the Adelaide-Southampton line, which highlights the importance of this route in facilitating travel and trade. This shipping line plays a role in the narrative of individuals like Miss Fraser, who undertook journeys that link Australia with the United Kingdom.\n\nMoreover, South Australia holds a unique place ..."
+    },
+    {
+      "id": "WINE-GLASSES",
+      "label": "WINE-GLASSES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Wine-glasses are significant in the case as they hold clues about whether one or two people drank from them."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LADY BRACKENSTALL",
+      "target": "THERESA",
+      "weight": 11.0,
+      "description": "Lady Brackenstall is a character who finds herself in a state of distress, necessitating support during a challenging time, particularly related to an investigation. Within her household, she is assisted by Theresa, her dedicated maid. Theresa not only fulfills her duties in maintaining the household but also plays a crucial role in providing emotional and practical support to Lady Brackenstall during her moments of vulnerability. Through her presence and assistance, Theresa contributes to the ..."
+    },
+    {
+      "source": "LADY BRACKENSTALL",
+      "target": "SIR EUSTACE BRACKENSTALL",
+      "weight": 9.0,
+      "description": "Lady Brackenstall is the wife of Sir Eustace Brackenstall"
+    },
+    {
+      "source": "LADY BRACKENSTALL",
+      "target": "BURGLARS",
+      "weight": 9.0,
+      "description": "Lady Brackenstall is attacked by the burglars during the burglary at Abbey Grange, marking her as the victim in this incident."
+    },
+    {
+      "source": "BURGLARS",
+      "target": "EUSTACE",
+      "weight": 9.0,
+      "description": "Eustace is attacked and subsequently killed by the elderly burglar during the incident, highlighting the violence of the burglary event."
+    },
+    {
+      "source": "EVIDENCE",
+      "target": "LADY BRACKENSTALL",
+      "weight": 8.0,
+      "description": "The evidence is required to verify the truthfulness of Lady Brackenstall's story"
+    },
+    {
+      "source": "WINE-GLASSES",
+      "target": "LADY BRACKENSTALL",
+      "weight": 8.0,
+      "description": "The condition of the wine-glasses raises doubts regarding Lady Brackenstall's account of events"
+    },
+    {
+      "source": "LADY BRACKENSTALL",
+      "target": "ABBIE GRANGE",
+      "weight": 7.0,
+      "description": "Lady Brackenstall's story about the events at Abbey Grange is significant to the investigation"
+    },
+    {
+      "source": "THERESA",
+      "target": "LADY BRACKENSTALL",
+      "weight": 7.0,
+      "description": "Theresa's relationship with Lady Brackenstall is strained, with potential resentment, which may play into the case dynamics"
+    },
+    {
+      "source": "BURGLARS",
+      "target": "ABBIE GRANGE",
+      "weight": 6.0,
+      "description": "Burglars are suspected of being involved in the events that took place at Abbey Grange"
+    },
+    {
+      "source": "LADY BRACKENSTALL",
+      "target": "SOUTH AUSTRALIA",
+      "weight": 4.0,
+      "description": "Lady Brackenstall's upbringing in South Australia contributes to her difficulties in adapting to English life"
+    },
+    {
+      "source": "LADY BRACKENSTALL",
+      "target": "EUSTACE",
+      "weight": 4.0,
+      "description": "Lady Brackenstall's married relationship with Eustace is significant in the context of the narrative surrounding the burglary."
+    }
+  ]
+}

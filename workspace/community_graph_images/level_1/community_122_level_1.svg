@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Mystery Surrounding Mr. Douglas&#x27;s Death</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 122 · Original size 8 · Nodes 8 · Edges 7</text>
+  <text x="82" y="160" class="summary">This community encapsulates the central narrative elements involving Mr. Douglas&#x27;s mysterious death, focusing on key entities like the candle, window, garden, and the surrounding clues that contribute to the unfolding investigation. Each entity plays a vital ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1040.96" y1="703.85" x2="472.20" y2="667.50" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1040.96" y1="703.85" x2="917.14" y2="911.01" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1040.96" y1="703.85" x2="1124.89" y2="514.61" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1040.96" y1="703.85" x2="1710.00" y2="694.74" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="917.14" y1="911.01" x2="1151.97" y2="1057.40" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="917.14" y1="911.01" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1261.87" y1="180.00" x2="1124.89" y2="514.61" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>WINDOW | GEO | degree 19 | The &quot;WINDOW&quot; serves as a pivotal element within various narratives, playing crucial roles in mystery, observation, and escape. This long, diamond-paned window is suspected to have been the escape route of a murderer after committing a crime, underscoring its significance in investigations. Additionally, it adds to the atmosphere of a cottage where a mysterious face was spotted, heightening the sense of intrigue and tension in the story. Within the context of a tutor’s room that Sherlock Holmes....</title><circle cx="1040.96" cy="703.85" r="21.05" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GARDEN | GEO | degree 10 | The garden surrounding John Ferrier&#x27;s house plays a crucial role in the narrative, serving as a multifaceted setting for various significant events. Described as a small front garden enclosed by a fence and gate, it is an outdoor area that not only enhances the aesthetic of Ferrier&#x27;s home but also acts as a backdrop for key developments in the plot. Throughout the story, the garden is hinted at as a potential hiding place for Godfrey, suggesting that it may harbor secrets that are central to t....</title><circle cx="1124.89" cy="514.61" r="18.84" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CANDLE | EVENT | degree 7 | The &quot;CANDLE&quot; plays a multifaceted role in the narrative surrounding Mr. Douglas&#x27;s mysterious death, serving as both a practical source of illumination and a symbol of intrigue. During the unfolding events, several instances highlight the candle&#x27;s importance in establishing the atmosphere and aiding the investigation. At the time of the murder, a candle is described as burning on the table, setting a poignant scene that reflects the tension and gravity of the moment. It indicates not only the t....</title><circle cx="472.20" cy="667.50" r="17.80" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FOOTPRINT | GEO | degree 4 | The footprint left in the mud is a critical clue leading to the identification of the characters involved in the case.</title><circle cx="917.14" cy="911.01" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MUDDY DISC | GEO | degree 1 | The round muddy discs observed in the investigation are hints that suggest the presence of an ally in the room, pointing to recent activity.</title><circle cx="1151.97" cy="1057.40" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>A CANARY | PERSON | degree 1 | The canary is a bird that was kept in a cage in the window, which the unidentified creature aimed to reach.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BULLET MARK | EVENT | degree 1 | The bullet mark is a piece of evidence discovered on the window, indicating a potential shot that played a role in the investigation.</title><circle cx="1710.00" cy="694.74" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>YEW TREES | GEO | degree 1 | Ancient yew trees form decorations in the garden, contributing to the sinister atmosphere of the narrative.</title><circle cx="1261.87" cy="180.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1067.01" y="707.85" class="label">WINDOW</text><text x="1148.73" y="518.61" class="label">GARDEN</text><text x="495.00" y="671.50" class="label">CANDLE</text><text x="936.06" y="915.01" class="label">FOOTPRINT</text></g>
+</svg>

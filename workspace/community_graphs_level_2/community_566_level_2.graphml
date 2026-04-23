@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. BARRYMORE">
+      <data key="d0">MRS. BARRYMORE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Mrs. Barrymore is the wife of Barrymore, the butler, and is characterized by a heavy and respectable demeanor that suggests deeper, unspoken issues. She is deeply concerned about her brother, who is in a precarious situation, which adds to the emotional weight she carries. Signs of distress are evident in her appearance; she has swollen eyes, indicating that she may have been weeping for an undisclosed reason. This combination of her worries about her brother and her emotional state hints at a ...</data>
+    </node>
+    <node id="SEL D BARRYMORE">
+      <data key="d0">SEL D BARRYMORE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Selden is the escaped convict and brother of Mrs. Barrymore, who is starving on the moor and is the reason for the signals being sent.</data>
+    </node>
+    <edge source="MRS. BARRYMORE" target="SEL D BARRYMORE">
+      <data key="d5">8.0</data>
+      <data key="d6">Mrs. Barrymore is worried for her brother Selden, who is an escaped convict, showing familial ties and concern</data>
+    </edge>
+  </graph>
+</graphml>

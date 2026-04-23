@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CHICAGO">
+      <data key="d0">CHICAGO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">10</data>
+      <data key="d3">14</data>
+      <data key="d4">Chicago is a major city in Illinois, United States, known for its vast urban landscape and varied socioeconomic environment. It is a city deeply interconnected with the lives of several individuals, including John McMurdo, who originally worked there before embarking on broader travels. McMurdo's experiences in Chicago are marked by both achievement and conflict; he made connections to the local Freemen’s Society, a secret society in which he was initiated at Lodge 29, and contributed to activi...</data>
+    </node>
+    <node id="YOUNG TRAVELER">
+      <data key="d0">YOUNG TRAVELER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The young traveler is a fresh-complexioned Irishman, sociable in nature and recently arrived from Chicago, involved in mining.</data>
+    </node>
+    <node id="MINER">
+      <data key="d0">MINER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A worker in the coal and iron sector, identified by their grimed faces and safety lanterns, representing the local laboring class.</data>
+    </node>
+    <node id="WORKMEN">
+      <data key="d0">WORKMEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The workmen are hired to perform tasks related to the investigation, specifically diverting the stream of the moat.</data>
+    </node>
+    <node id="POLICEMEN">
+      <data key="d0">POLICEMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Uniformed officers appearing in the passenger car, likely responsible for maintaining order in the mining town.</data>
+    </node>
+    <node id="COLLIERIES">
+      <data key="d0">COLLIERIES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Collieries are mining sites where coal is extracted, playing a central role in the economy of the Vermissa district.</data>
+    </node>
+    <node id="PLANNING MILL">
+      <data key="d0">PLANNING MILL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The planing mill in Chicago is where McMurdo worked, representing his past industrial experience and the urban lifestyle he was part of.</data>
+    </node>
+    <edge source="CHICAGO" target="YOUNG TRAVELER">
+      <data key="d5">7.0</data>
+      <data key="d6">The young traveler is from Chicago, indicating his origin and potential experiences prior to his arrival in Vermissa district.</data>
+    </edge>
+    <edge source="CHICAGO" target="PLANNING MILL">
+      <data key="d5">6.0</data>
+      <data key="d6">The planing mill is a significant workplace in Chicago, highlighting the industrial aspect of the city where McMurdo had employment.</data>
+    </edge>
+    <edge source="YOUNG TRAVELER" target="MINER">
+      <data key="d5">5.0</data>
+      <data key="d6">The miner engages with the young traveler, indicating a direct interaction between workers in Vermissa district.</data>
+    </edge>
+    <edge source="YOUNG TRAVELER" target="WORKMEN">
+      <data key="d5">5.0</data>
+      <data key="d6">Workmen interact with the young traveler during his journey, indicating a social atmosphere within the passenger car.</data>
+    </edge>
+    <edge source="MINER" target="POLICEMEN">
+      <data key="d5">1.0</data>
+      <data key="d6">The policemen are monitoring the miners, showing a presence of law enforcement in the coal and iron mining area.</data>
+    </edge>
+    <edge source="MINER" target="COLLIERIES">
+      <data key="d5">1.0</data>
+      <data key="d6">Miners work in the collieries of the Vermissa district, demonstrating the labor force's connection to mining operations.</data>
+    </edge>
+  </graph>
+</graphml>

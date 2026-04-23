@@ -1,0 +1,143 @@
+{
+  "community": 179,
+  "level": 1,
+  "parent": 17,
+  "size": 8,
+  "title": "Fugitives in the Mountains: The Escape of John Ferrier and Family",
+  "summary": "This community centers around the key entities involved in the escape narrative of John Ferrier and his family, particularly focusing on Lucy, Jefferson Hope, and the treacherous mountains they navigate. Their relationships highlight themes of family loyalty, danger posed by the Mormon Prophet, and the strategic role of their escape route leading to Eagle Ravine.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LUCY",
+      "label": "LUCY",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 9,
+      "description": "Lucy is the adopted daughter of John Ferrier, a prominent figure who has garnered the attention of various suitors due to her youth and beauty.  As the daughter of John Ferrier, she is depicted as a character who embodies emotional ties and lost aspirations, often associated with the narratives of those who have crossed paths with her father's legacy. Despite her suitor's admiration, Lucy remains cognizant of the threats posed by opposing the Prophet, showcasing her concern for the dangers that..."
+    },
+    {
+      "id": "MORMON PROPHET",
+      "label": "MORMON PROPHET",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Prophet is a significant figure in the narrative, whose influence creates fear among characters, especially those opposed to him."
+    },
+    {
+      "id": "FERRIER",
+      "label": "FERRIER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Ferrier is a central character who plays the role of Lucy's father. He is depicted as a fugitive, suggesting that he is on the run from the law or other authorities. His background includes experiences in the Mormon faith, which he draws upon for guidance and authority in his difficult situation. As a protective figure, Ferrier is actively preparing for their escape, indicating a sense of urgency and determination to safeguard his daughter's future. This combination of being a father, a fugitiv..."
+    },
+    {
+      "id": "EAGLE RAVINE",
+      "label": "EAGLE RAVINE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Eagle Ravine is the location where Jefferson Hope has horses waiting for their escape."
+    },
+    {
+      "id": "MOUNTAINS",
+      "label": "MOUNTAINS",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The Mountains are a significant geographical feature that play a vital role in the narrative of the fugitives' escape, specifically impacting the characters Lucy, Ferrier, and Jefferson Hope. This daunting landscape is characterized by its challenging terrain, which the characters must navigate during their flight. The mountains, located near Douglas's claim in California, not only contribute to the physical challenges faced by the fugitives but are also intertwined with personal aspects of Dou..."
+    },
+    {
+      "id": "ELDER DREBBER",
+      "label": "ELDER DREBBER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Elder Drebber is one of the young Mormons looking to marry John Ferrier's daughter."
+    },
+    {
+      "id": "CARSON CITY",
+      "label": "CARSON CITY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Carson City is the destination they plan to reach through the mountains."
+    },
+    {
+      "id": "SCOTCH WOMAN",
+      "label": "SCOTCH WOMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Scotch woman was a faithful caretaker for Lucy, previously a servant to Effie and John Hebron"
+    }
+  ],
+  "edges": [
+    {
+      "source": "FERRIER",
+      "target": "LUCY",
+      "weight": 9.0,
+      "description": "Ferrier and Lucy are father and daughter, both accompanying Jefferson Hope during the escape"
+    },
+    {
+      "source": "LUCY",
+      "target": "FERRIER",
+      "weight": 8.0,
+      "description": "Lucy is the daughter of Ferrier who is escaping with him"
+    },
+    {
+      "source": "LUCY",
+      "target": "MORMON PROPHET",
+      "weight": 7.0,
+      "description": "Lucy expresses fear about the dangers faced by those who oppose the Prophet, indicating concern for her family's situation."
+    },
+    {
+      "source": "LUCY",
+      "target": "MOUNTAINS",
+      "weight": 7.0,
+      "description": "Lucy and her companions plan to escape through the mountains"
+    },
+    {
+      "source": "FERRIER",
+      "target": "MOUNTAINS",
+      "weight": 6.0,
+      "description": "Ferrier will travel through the mountains during the escape"
+    },
+    {
+      "source": "SCOTCH WOMAN",
+      "target": "LUCY",
+      "weight": 6.0,
+      "description": "The Scotch woman took care of Lucy during her time in America"
+    },
+    {
+      "source": "ELDER DREBBER",
+      "target": "LUCY",
+      "weight": 5.0,
+      "description": "Elder Drebber is one of the suitors for Lucy's hand, seeking approval from her father."
+    },
+    {
+      "source": "FERRIER",
+      "target": "EAGLE RAVINE",
+      "weight": 5.0,
+      "description": "Ferrier and his companions intend to reach Eagle Ravine where horses are waiting for their escape"
+    },
+    {
+      "source": "LUCY",
+      "target": "EAGLE RAVINE",
+      "weight": 5.0,
+      "description": "Lucy is traveling to Eagle Ravine as part of the escape plan"
+    },
+    {
+      "source": "ELDER DREBBER",
+      "target": "MORMON PROPHET",
+      "weight": 1.0,
+      "description": "Elder Drebber is also a follower of the Mormon Prophet, and his competition for Lucy's hand hints at the cultural context imposed by the Prophet’s influence."
+    },
+    {
+      "source": "EAGLE RAVINE",
+      "target": "CARSON CITY",
+      "weight": 1.0,
+      "description": "Eagle Ravine is the point from which they will travel towards Carson City"
+    }
+  ]
+}

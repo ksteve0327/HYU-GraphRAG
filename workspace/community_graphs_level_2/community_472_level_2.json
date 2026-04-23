@@ -1,0 +1,49 @@
+{
+  "community": 472,
+  "level": 2,
+  "parent": 171,
+  "size": 3,
+  "title": "Ian Murdoch and the McPherson Case Community",
+  "summary": "The community is centered around the interconnected dynamics of Ian Murdoch, Inspector Bardle, and the ongoing investigation related to the McPherson case. Key relationships highlight Murdoch's presence at significant moments, his personal struggles, and the potential legal implications he faces due to his interactions with law enforcement.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "IAN MURDOCH",
+      "label": "IAN MURDOCH",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 6,
+      "description": "Ian Murdoch is a complex character with multifaceted traits and roles in relation to others, particularly Maud Bellamy and the McPherson case. Initially perceived as an admirer of Maud Bellamy, his admiration turned into distance upon learning about her relationship with Fitzroy. This emotional detachment hints at his capacity for feeling but is also indicative of his troubling interpersonal dynamics.\n\nProfessionally, Ian serves as a mathematical coach, a role that showcases his expertise in ma..."
+    },
+    {
+      "id": "BARDLE",
+      "label": "BARDLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Inspector Bardle is a character from the Sussex Constabulary, troubled by the investigation of the McPherson case."
+    },
+    {
+      "id": "AGONY",
+      "label": "AGONY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The intense suffering experienced by Ian Murdoch is a critical event in the narrative, highlighting the physical consequences of the crime."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARDLE",
+      "target": "IAN MURDOCH",
+      "weight": 8.0,
+      "description": "Inspector Bardle is considering arresting Ian Murdoch in connection with the McPherson case"
+    },
+    {
+      "source": "IAN MURDOCH",
+      "target": "AGONY",
+      "weight": 1.0,
+      "description": "Ian Murdoch experiences agony, indicating a direct result of the events leading to this moment"
+    }
+  ]
+}

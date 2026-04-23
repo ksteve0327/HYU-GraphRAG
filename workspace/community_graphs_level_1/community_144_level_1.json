@@ -1,0 +1,97 @@
+{
+  "community": 144,
+  "level": 1,
+  "parent": 11,
+  "size": 6,
+  "title": "Fitzroy Simpson and the Straker Murder Case",
+  "summary": "This community centers around the intricate narrative involving Fitzroy Simpson, Inspector Gregory, and the mysterious murder of Straker amidst the backdrop of the disappearance of a racehorse. The relationships among these key entities highlight the complexities and tensions inherent in the investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "FITZROY SIMPSON",
+      "label": "FITZROY SIMPSON",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Fitzroy Simpson is a character prominently involved in the narrative surrounding the disappearance of Silver Blaze, a racehorse, and the consequent murder of John Straker. He is depicted as a man of excellent birth and education who has turned to book-making as his means of livelihood. Initially, he emerges as a suspect in this intriguing case, drawing the attention of investigators due to his potential connections to the events leading up to Straker’s death.\n\nSimpson's involvement is primarily..."
+    },
+    {
+      "id": "STRAYER",
+      "label": "STRAYER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Straker is the trainer involved in the incident, who was killed during a struggle."
+    },
+    {
+      "id": "INSPECTOR GREGORY",
+      "label": "INSPECTOR GREGORY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Inspector Gregory is a competent police officer recognized for his rising star status within the English detective service. He is tasked with investigating a complex case involving the disappearance of a horse alongside a murder investigation. His collaboration with renowned detective Sherlock Holmes highlights his skills and dedication to solving challenging cases. Gregory's investigative fervor and professionalism make him a valuable asset in the pursuit of justice, as he navigates the intric..."
+    },
+    {
+      "id": "STRAKER",
+      "label": "STRAKER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Straker is a victim who was murdered, in the context of a case involving a missing horse."
+    },
+    {
+      "id": "GYPSIES",
+      "label": "GYPSIES",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A group that encamped near the scene of the murder and is suspected to have a connection with the case."
+    },
+    {
+      "id": "KING'S PYLAND HORSES",
+      "label": "KING'S PYLAND HORSES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The King's Pyland horses are referenced by Fitzroy Simpson in his inquiry during the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STRAYER",
+      "target": "FITZROY SIMPSON",
+      "weight": 9.0,
+      "description": "Straker was killed during a struggle with Fitzroy Simpson, indicating a direct relationship between the two."
+    },
+    {
+      "source": "INSPECTOR GREGORY",
+      "target": "FITZROY SIMPSON",
+      "weight": 8.0,
+      "description": "Inspector Gregory has arrested Fitzroy Simpson under suspicion of murder and theft."
+    },
+    {
+      "source": "FITZROY SIMPSON",
+      "target": "INSPECTOR GREGORY",
+      "weight": 7.0,
+      "description": "Inspector Gregory is investigating Fitzroy Simpson for his involvement in the death of the trainer and the disappearance of the horse."
+    },
+    {
+      "source": "FITZROY SIMPSON",
+      "target": "STRAKER",
+      "weight": 7.0,
+      "description": "Fitzroy Simpson is a suspect in the murder case involving Straker."
+    },
+    {
+      "source": "FITZROY SIMPSON",
+      "target": "GYPSIES",
+      "weight": 5.0,
+      "description": "There is suspicion that Fitzroy Simpson might have had an agreement with the gypsies regarding the horse's disappearance."
+    },
+    {
+      "source": "FITZROY SIMPSON",
+      "target": "KING'S PYLAND HORSES",
+      "weight": 4.0,
+      "description": "Fitzroy Simpson was seeking information about the King's Pyland horses, showing his direct involvement in the case."
+    }
+  ]
+}

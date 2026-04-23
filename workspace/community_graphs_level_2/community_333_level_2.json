@@ -1,0 +1,35 @@
+{
+  "community": 333,
+  "level": 2,
+  "parent": 73,
+  "size": 2,
+  "title": "Amberley Case and Gas-Pipe Evidence",
+  "summary": "The community revolves around the individual Josiah Amberley, who is linked to serious criminal accusations, including a murder investigation, and the evidence piece known as the gas-pipe. The interconnectedness of Amberley's allegations and personal affairs with the gas-pipe highlights a complex narrative that could influence both legal and personal outcomes.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "AMBERLEY",
+      "label": "AMBERLEY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Amberley is a notable figure associated with a complex situation involving both criminal activities and personal conflicts. Described as a suspect in a murder case, Amberley is characterized as a miser, indicating a personality marked by extreme frugality and a lack of generosity. This aspect of his character may provide insight into his motives and potential interactions with others. \n\nIn a related context, Mr. Josiah Amberley emerges as a client seeking information about his wife and financia..."
+    },
+    {
+      "id": "GAS-PIPE",
+      "label": "GAS-PIPE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gas-pipe is a crucial piece of evidence in the strong-room suspected to be part of Amberley's crime.\""
+    }
+  ],
+  "edges": [
+    {
+      "source": "AMBERLEY",
+      "target": "GAS-PIPE",
+      "weight": 4.0,
+      "description": "Amberley is involved with the gas-pipe found in the strong-room, crucial to the investigation"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. MOULTON">
+      <data key="d0">MRS. MOULTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Moulton is the wife of Mr. Francis Hay Moulton, who has a history with Frank and discusses her past engagement to him.</data>
+    </node>
+    <node id="FRANCIS HAY MOULTON">
+      <data key="d0">FRANCIS HAY MOULTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Francis Hay Moulton is a gentleman present during the discussion about Lord St. Simon's grievances, introducing his wife to him.</data>
+    </node>
+    <edge source="MRS. MOULTON" target="FRANCIS HAY MOULTON">
+      <data key="d5">9.0</data>
+      <data key="d6">Francis Hay Moulton is married to Mrs. Moulton, clearly indicating a relationship of partnership</data>
+    </edge>
+  </graph>
+</graphml>

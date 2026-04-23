@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RODGER BASKERVILLE">
+      <data key="d0">RODGER BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">Rodger Baskerville is the younger brother of Sir Charles Baskerville and the father of the main antagonist in the story.</data>
+    </node>
+    <node id="VANDELEUR">
+      <data key="d0">VANDELEUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Vandeleur is a character deeply intertwined with unusual incidents and a narrative that includes a mysterious moth from Yorkshire. This character also holds significance as a pseudonym used by Rodger Baskerville, who adopted the name after departing from South America. During this period, Baskerville, under the alias Vandeleur, was associated with questionable and disreputable activities. The dual nature of Vandeleur’s identity—both as a fictional character with unique experiences related to wi...</data>
+    </node>
+    <node id="JOHN BASKERVILLE">
+      <data key="d0">JOHN BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">John Baskerville is another son of Hugo Baskerville, who also listened to the tale of the hound along with his brother Rodger.</data>
+    </node>
+    <node id="ELIZABETH BASKERVILLE">
+      <data key="d0">ELIZABETH BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Elizabeth Baskerville is the sister of Rodger and John, mentioned in the context of the story that Hugo told his sons.</data>
+    </node>
+    <node id="BERYL GARCIA">
+      <data key="d0">BERYL GARCIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Beryl Garcia is the wife of Rodger Baskerville and noted as one of the beauties of Costa Rica.</data>
+    </node>
+    <node id="FRASER">
+      <data key="d0">FRASER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fraser is a consumptive tutor who played a role in Rodger Baskerville's educational pursuits before his death.</data>
+    </node>
+    <node id="YORKSHIRE">
+      <data key="d0">YORKSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Yorkshire is a region in England where Rodger Baskerville attempted to establish a school before moving south.</data>
+    </node>
+    <edge source="RODGER BASKERVILLE" target="BERYL GARCIA">
+      <data key="d5">6.0</data>
+      <data key="d6">Rodger Baskerville married Beryl Garcia, establishing a familial connection in Costa Rica.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="VANDELEUR">
+      <data key="d5">6.0</data>
+      <data key="d6">Rodger Baskerville was previously known by the name Vandeleur before he changed it to Stapleton.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="FRASER">
+      <data key="d5">5.0</data>
+      <data key="d6">Fraser was a teacher to Rodger Baskerville, influencing his educational endeavors in England.</data>
+    </edge>
+    <edge source="RODGER BASKERVILLE" target="ELIZABETH BASKERVILLE">
+      <data key="d5">4.0</data>
+      <data key="d6">Rodger and Elizabeth are siblings, sharing the same father, Hugo Baskerville.</data>
+    </edge>
+    <edge source="VANDELEUR" target="YORKSHIRE">
+      <data key="d5">1.0</data>
+      <data key="d6">Vandeleur established a school in Yorkshire, marking his attempt to create a new life in England.</data>
+    </edge>
+    <edge source="JOHN BASKERVILLE" target="ELIZABETH BASKERVILLE">
+      <data key="d5">4.0</data>
+      <data key="d6">John and Elizabeth are siblings, with the same parentage as Rodger Baskerville.</data>
+    </edge>
+  </graph>
+</graphml>

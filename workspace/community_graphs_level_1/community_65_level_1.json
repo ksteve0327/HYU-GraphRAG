@@ -1,0 +1,35 @@
+{
+  "community": 65,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Mme. Montpensier and Mlle. Carere Murder Case Community",
+  "summary": "The community centers around the complex legal case involving Mme. Montpensier, who was defended by Sherlock Holmes against murder charges related to Mlle. Carere. The entities are interlinked through serious accusations and legal defenses, highlighting the intricate dynamics of criminal law and public perception in their intertwined narratives.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MME. MONTPENSIER",
+      "label": "MME. MONTPENSIER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mme. Montpensier is a character whom Sherlock Holmes defended against murder charges related to her step-daughter's case."
+    },
+    {
+      "id": "MLLE. CARERE",
+      "label": "MLLE. CARERE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mlle. Carere was at the center of the murder charge against Mme. Montpensier, later found alive in New York."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MME. MONTPENSIER",
+      "target": "MLLE. CARERE",
+      "weight": 7.0,
+      "description": "Mme. Montpensier defended against murder charges related to Mlle. Carere's case."
+    }
+  ]
+}

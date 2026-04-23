@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MURILLO">
+      <data key="d0">MURILLO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Murillo is involved in the murder of Garcia and is part of the conspiracy against him.</data>
+    </node>
+    <node id="NIHILISM">
+      <data key="d0">NIHILISM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Nihilism is referenced in relation to the motive behind the murders in Madrid, suggesting a philosophical underpinning to the violence.</data>
+    </node>
+    <node id="EDMONTON STREET">
+      <data key="d0">EDMONTON STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Edmonton Street is mentioned as a location that the conspirators used to throw off their pursuer during their escape.</data>
+    </node>
+    <node id="CURZON SQUARE">
+      <data key="d0">CURZON SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Curzon Square is the location the conspirators escaped to after throwing off their pursuer.</data>
+    </node>
+    <edge source="MURILLO" target="NIHILISM">
+      <data key="d5">6.0</data>
+      <data key="d6">Murillo’s actions can be ascribed to nihilistic motives, as suggested by the association of nihilism with the murders in Madrid.</data>
+    </edge>
+    <edge source="MURILLO" target="EDMONTON STREET">
+      <data key="d5">3.0</data>
+      <data key="d6">Murillo, as part of the conspiracy, used Edmonton Street as a means of escape.</data>
+    </edge>
+    <edge source="MURILLO" target="CURZON SQUARE">
+      <data key="d5">1.0</data>
+      <data key="d6">Murillo escaped to Curzon Square after eluding capture, highlighting a significant point in the conspirators’ flight.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,77 @@
+{
+  "community": 250,
+  "level": 1,
+  "parent": 28,
+  "size": 5,
+  "title": "Investigation of The Crime at The House",
+  "summary": "The community centers around an incident involving a young woman who fainted at the crime scene, primarily taking place in The House. The House is deeply intertwined with the investigation, which also includes significant elements such as The Old Elm and The Cellar, forming a complex network of relationships that highlight the historical and current relevance of the location and its features.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "THE HOUSE",
+      "label": "THE HOUSE",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The House is the central location of the crime and the focal point of the ongoing investigation. It serves as the residence where the significant events described in the text unfold. Notably, the House once featured an old elm tree, which has been mentioned in relation to its historical significance within the context of the narrative. The presence of this tree adds a layer of depth to the House’s background, suggesting that it has been a longstanding site of interest, potentially influencing t..."
+    },
+    {
+      "id": "THE OLD ELM",
+      "label": "THE OLD ELM",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The old elm tree was struck by lightning and recently cut down, which the conversation revolves around."
+    },
+    {
+      "id": "THE CRIME",
+      "label": "THE CRIME",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The crime refers to the incident under investigation, involving a young woman who fainted at the crime scene."
+    },
+    {
+      "id": "THE OAK",
+      "label": "THE OAK",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The oak is a tree referenced in relation to the old elm, which was measured for height in the investigation."
+    },
+    {
+      "id": "THE CELLAR",
+      "label": "THE CELLAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cellar is located under the house and is mentioned as being as old as the house itself."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE HOUSE",
+      "target": "THE CRIME",
+      "weight": 9.0,
+      "description": "The crime occurred in the house, making it a central location for the investigation"
+    },
+    {
+      "source": "THE HOUSE",
+      "target": "THE CELLAR",
+      "weight": 7.0,
+      "description": "The cellar is located under the old house, showing a physical relationship in the structure."
+    },
+    {
+      "source": "THE OLD ELM",
+      "target": "THE HOUSE",
+      "weight": 5.0,
+      "description": "The old elm was located on the lawn of the house, indicating a direct spatial relationship."
+    },
+    {
+      "source": "THE OLD ELM",
+      "target": "THE OAK",
+      "weight": 4.0,
+      "description": "The old elm was located almost midway between the oak and the house, indicating their geographical relationship."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 593,
+  "level": 2,
+  "parent": 237,
+  "size": 2,
+  "title": "The Lady and London Opticians",
+  "summary": "The community is centered around 'The Lady', who is under investigation concerning her visits to London Opticians for eyewear services. The relationship highlights the significance of these visits in an ongoing investigation, suggesting a deeper context involving her actions.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "THE LADY",
+      "label": "THE LADY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The lady is a subject of investigation as it revolves around her actions, specifically her visits to the optician."
+    },
+    {
+      "id": "LONDON OPTICIANS",
+      "label": "LONDON OPTICIANS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The London opticians are businesses in London where the lady visited to get her glasses fixed or replaced."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE LADY",
+      "target": "LONDON OPTICIANS",
+      "weight": 6.0,
+      "description": "The lady visited the London opticians for her glasses, which is crucial to the investigation being conducted by Holmes"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Impact of the Murder on Widow and Daughter</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 354 · Original size 5 · Nodes 5 · Edges 7</text>
+  <text x="82" y="160" class="summary">This community report focuses on the impact of the murder incident on key individuals, particularly the widow and her daughter. The entities are interrelated through familial bonds and the emotional turmoil resulting from the murder orchestrated by Black Pete...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="90.00" y1="1210.00" x2="981.47" y2="979.81" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="981.47" y1="979.81" x2="1710.00" y2="1051.07" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="981.47" y1="979.81" x2="1046.36" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="640.59" y1="656.26" x2="1046.36" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="90.00" y1="1210.00" x2="640.59" y2="656.26" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="640.59" y1="656.26" x2="1710.00" y2="1051.07" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="981.47" y1="979.81" x2="640.59" y2="656.26" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /></g>
+  <g><g><title>THE MURDER | EVENT | degree 6 | &quot;The Murder&quot; refers to a significant incident characterized by a death that triggers an investigation led by the acclaimed detective Sherlock Holmes, alongside other detectives. This murder serves as the pivotal event of the narrative, fundamentally influencing the actions and decisions of various characters within the story. Central to the plot is the killing of the discoverer of the Indian treasure, which not only propels the investigation forward but also introduces a layer of complexity to ...</title><circle cx="1710.00" cy="1051.07" r="15.60" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WIDOW | PERSON | degree 6 | The widow of the murdered man is portrayed as haggard and bearing the evidence of hardship over the years.</title><circle cx="981.47" cy="979.81" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DAUGHTER | PERSON | degree 4 | The daughter of the murdered man is described as a pale, fair-haired girl who expresses gladness about her father&#x27;s death.</title><circle cx="640.59" cy="656.26" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BLACK PETER CAREY | PERSON | degree 3 | Black Peter Carey is the murderer whose actions have caused a significant impact on the lives of others, particularly the widow and her daughter.</title><circle cx="90.00" cy="1210.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HARDSHIP | EVENT | degree 2 | Hardship represents the struggles faced by the widow due to her husband&#x27;s murder, indicating emotional and financial suffering.</title><circle cx="1046.36" cy="180.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1730.60" y="1055.07" class="label">THE MURDER</text><text x="1001.29" y="983.81" class="label">WIDOW</text><text x="659.51" y="660.26" class="label">DAUGHTER</text><text x="108.40" y="1214.00" class="label">BLACK PETER CAREY</text></g>
+</svg>

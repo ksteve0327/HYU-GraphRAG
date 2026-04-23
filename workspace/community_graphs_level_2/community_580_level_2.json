@@ -1,0 +1,89 @@
+{
+  "community": 580,
+  "level": 2,
+  "parent": 226,
+  "size": 5,
+  "title": "Investigation at The Myrtles: Carbon Monoxide Threat",
+  "summary": "This community report focuses on The Myrtles as a pivotal location where significant incidents including carbon monoxide poisoning arise, involving key characters such as Sherlock Holmes and Inspector Gregson. The interconnections among these entities highlight potential dangers and investigative actions underway.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "INSPECTOR GREGSON",
+      "label": "INSPECTOR GREGSON",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 4,
+      "description": "Inspector Gregson is a capable and energetic officer from Scotland Yard, known for his gallant approach to investigations. As a police inspector, he plays a crucial role in law enforcement, particularly in the ongoing investigation into the circumstances surrounding Mr. Garcia's death. Inspector Gregson's investigative skills have gained him recognition, making him a valuable collaborator with renowned detective Sherlock Holmes. In this specific case, Mycroft Holmes intends to reach out to Insp..."
+    },
+    {
+      "id": "MELAS",
+      "label": "MELAS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Melas is a character mentioned in relation to being terrorized and possibly in need of rescue in the story."
+    },
+    {
+      "id": "CARBON MONOXIDE POISONING",
+      "label": "CARBON MONOXIDE POISONING",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Carbon monoxide poisoning occurs when Holmes and the others encounter a dangerous atmosphere in the apartment."
+    },
+    {
+      "id": "POISONOUS EXHALATION",
+      "label": "POISONOUS EXHALATION",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Poisonous exhalation is an incident in the narrative that poses a danger to Holmes and the inspector when they investigate the apartment."
+    },
+    {
+      "id": "THE MYRTLES",
+      "label": "THE MYRTLES",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Myrtles is described as a large, dark house where important events in the narrative take place."
+    }
+  ],
+  "edges": [
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "CARBON MONOXIDE POISONING",
+      "weight": 8.0,
+      "description": "Gregson also faces the threat of carbon monoxide poisoning in the apartment"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "POISONOUS EXHALATION",
+      "weight": 8.0,
+      "description": "Inspector Gregson is present and affected by the poisonous exhalation during the investigation"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "THE MYRTLES",
+      "weight": 6.0,
+      "description": "Gregson is investigating events happening at The Myrtles"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "MELAS",
+      "weight": 6.0,
+      "description": "Gregson is part of the investigation involving Melas"
+    },
+    {
+      "source": "MELAS",
+      "target": "CARBON MONOXIDE POISONING",
+      "weight": 1.0,
+      "description": "Melas is indirectly involved as the incident poses a threat to him, prompting Holmes to act"
+    },
+    {
+      "source": "MELAS",
+      "target": "POISONOUS EXHALATION",
+      "weight": 1.0,
+      "description": "Melas is potentially in danger because of the poisonous exhalation in the apartment"
+    }
+  ]
+}

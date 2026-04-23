@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="FRANK">
+      <data key="d0">FRANK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Frank is a character intricately woven into the backstory of Mrs. Moulton, as he was once engaged to her. Following their engagement, Frank embarked on a journey to seek his fortune in various locations, demonstrating a spirit of adventure and ambition. However, his life took a dire turn when he was believed to have perished in an attack by Apache Indians at a miners' camp, leaving those who knew him to mourn his loss and speculate about his fate.
+
+Despite the uncertainty surrounding Frank, he ...</data>
+    </node>
+    <node id="MCGUIRE'S CAMP">
+      <data key="d0">MCGUIRE'S CAMP</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">McQuire's camp is the location where Mrs. Moulton and Frank met in '84, situated near the Rockies.</data>
+    </node>
+    <node id="APACHE INDIANS">
+      <data key="d0">APACHE INDIANS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Apache Indians are mentioned in the context of a newspaper story that affected Frank, indicating a past event involving danger to miners.</data>
+    </node>
+    <node id="MONTANA">
+      <data key="d0">MONTANA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Montana is a U.S. state where Frank was reported to have been before moving on prospecting to Arizona and then New Mexico.</data>
+    </node>
+    <node id="ARIZONA">
+      <data key="d0">ARIZONA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Arizona is a U.S. state where Frank went prospecting after being in Montana.</data>
+    </node>
+    <node id="NEW MEXICO">
+      <data key="d0">NEW MEXICO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">New Mexico is a U.S. state where Frank was reported to have been after Arizona.</data>
+    </node>
+    <node id="GORDON SQUARE">
+      <data key="d0">GORDON SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Gordon Square is the location where Frank had taken lodgings, marking the place of his reunion with the protagonist.</data>
+    </node>
+    <node id="PRISONER AMONG APACHES">
+      <data key="d0">PRISONER AMONG APACHES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Frank was a prisoner among the Apaches before escaping and traveling to find the protagonist.</data>
+    </node>
+    <edge source="FRANK" target="APACHE INDIANS">
+      <data key="d5">8.0</data>
+      <data key="d6">Frank's journey is closely tied to significant events involving the Apache Indians, a matter serious enough to warrant media coverage. During these tumultuous events, Frank's name was unfortunately mentioned among those who were killed in an attack attributed to the Apache Indians. This tragic incident highlights the intense and often violent interactions between Frank and the Apache, reflecting a broader historical context of conflict. The news reports surrounding these events illustrate the g...</data>
+    </edge>
+    <edge source="FRANK" target="GORDON SQUARE">
+      <data key="d5">8.0</data>
+      <data key="d6">Frank took lodgings in Gordon Square where he reunited with the protagonist</data>
+    </edge>
+    <edge source="FRANK" target="MCGUIRE'S CAMP">
+      <data key="d5">7.0</data>
+      <data key="d6">Frank is tied to McQuire's camp as the place where he and Mrs. Moulton initially met</data>
+    </edge>
+    <edge source="FRANK" target="MONTANA">
+      <data key="d5">5.0</data>
+      <data key="d6">Frank was in Montana at one point in his life while seeking his fortune</data>
+    </edge>
+    <edge source="FRANK" target="ARIZONA">
+      <data key="d5">5.0</data>
+      <data key="d6">Frank went prospecting in Arizona after being in Montana</data>
+    </edge>
+    <edge source="FRANK" target="NEW MEXICO">
+      <data key="d5">5.0</data>
+      <data key="d6">Frank was reported to have traveled to New Mexico after Arizona</data>
+    </edge>
+    <edge source="FRANK" target="PRISONER AMONG APACHES">
+      <data key="d5">1.0</data>
+      <data key="d6">Frank was once a prisoner among the Apaches before escaping and returning to the protagonist</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Coronet Theft Investigation Community</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 380 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community centers around the theft of a coronet, involving key entities such as the Banker, Arthur, and Mary Holder. These characters are interconnected through familial relationships and a shared involvement in the investigation, portrayed as a complex w...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1708.63" y1="824.50" x2="1247.42" y2="781.19" stroke="rgba(148,163,184,0.42)" stroke-width="3.87" /><line x1="661.46" y1="476.00" x2="1247.42" y2="781.19" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1247.42" y1="781.19" x2="761.67" y2="1060.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1527.99" y1="1210.00" x2="1247.42" y2="781.19" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1247.42" y1="781.19" x2="1710.00" y2="427.79" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="90.00" y1="180.00" x2="661.46" y2="476.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>ARTHUR | PERSON | degree 25 | Arthur is a multifaceted character prominently linked to the Holder and Pycroft families, currently entangled in various troubling situations. He is identified as Mary Holder&#x27;s cousin, and she firmly believes in his innocence amidst allegations of a crime leading to his imprisonment. Concurrently, Arthur is also recognized as Mr. Holder&#x27;s son, who has observed suspicious behavior related to a missing coronet, thus becoming a key figure in the ongoing investigation. In addition to his familial ....</title><circle cx="1247.42" cy="781.19" r="22.38" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BANKER | PERSON | degree 6 | The banker is a pivotal character who plays a significant role in a narrative centered around the theft of a coronet. He is depicted as a concerned individual, worried about the implications of the situation involving the stolen coronet. His anxiety is compounded by his familial connection, as he is the father of Arthur, a key figure in the investigation into the theft. This relationship adds a layer of complexity to the banker’s character, as he grapples with feelings of guilt regarding his so...</title><circle cx="1708.63" cy="824.50" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MARY HOLDER | PERSON | degree 4 | Mary Holder is the niece of Mr. Holder, who is concerned about the situation surrounding her cousin Arthur and believes in his innocence.</title><circle cx="661.46" cy="476.00" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DRESSING-ROOM | GEO | degree 3 | The dressing-room serves as a pivotal location in the narrative surrounding the theft, marked by significant interactions involving key characters, notably Mary and Arthur. This space is not just a physical area; it becomes a backdrop for the unfolding drama related to the theft incident. Additionally, the dressing-room is highlighted as a site of disturbance experienced by Sherlock Holmes, suggesting that it plays a crucial role in the investigation or events leading to the theft. Overall, the...</title><circle cx="761.67" cy="1060.73" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. HAYES | PERSON | degree 1 | Mrs. Hayes is a kind woman who takes care of Arthur while he is confined at the Fighting Cock.</title><circle cx="1527.99" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FRANCIS PROSPER | PERSON | degree 1 | Francis Prosper is the green-grocer who delivers vegetables and is mentioned as being present during the events leading to the accusation against Arthur.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LIFE-PRESERVER | EVENT | degree 1 | The life-preserver is a weapon mentioned in the narrative used by Sir George Burnwell during a confrontation.</title><circle cx="1710.00" cy="427.79" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1274.80" y="785.19" class="label">ARTHUR</text><text x="1728.85" y="828.50" class="label">BANKER</text><text x="680.38" y="480.00" class="label">MARY HOLDER</text><text x="780.59" y="1064.73" class="label">DRESSING-ROOM</text></g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HUGO OBERSTEIN">
+      <data key="d0">HUGO OBERSTEIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Hugo Oberstein is recognized as a person of interest within an ongoing investigation. Reports indicate that he was present in town on a Monday and has been residing at 13 Caulfield Gardens, Kensington. In addition to his status as a person of interest, Oberstein is described as an international agent. He has reportedly lived at the same address, 13 Caulfield Gardens, but has recently left London. This dual characterization underscores his significance in the investigation while highlighting his...</data>
+    </node>
+    <node id="CAULFIELD GARDENS">
+      <data key="d0">CAULFIELD GARDENS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Caulfield Gardens is notable for two distinct reasons. Firstly, it serves as a location where significant meetings are scheduled to occur, highlighting its importance as a venue for gatherings or discussions. This aspect underscores its relevance in a broader context, possibly within community or organizational frameworks.
+
+Secondly, Caulfield Gardens also refers to a specific row of houses located in London. This residential area is particularly significant as it was once the home of Hugo Ober...</data>
+    </node>
+    <edge source="HUGO OBERSTEIN" target="CAULFIELD GARDENS">
+      <data key="d5">7.0</data>
+      <data key="d6">Hugo Oberstein resided at Caulfield Gardens, which is relevant to the investigation of the body found on the train roof.</data>
+    </edge>
+  </graph>
+</graphml>

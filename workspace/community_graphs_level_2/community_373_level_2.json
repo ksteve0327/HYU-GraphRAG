@@ -1,0 +1,35 @@
+{
+  "community": 373,
+  "level": 2,
+  "parent": 106,
+  "size": 2,
+  "title": "Saxe-Coburg Square and the Red-Headed League",
+  "summary": "The community revolves around Saxe-Coburg Square and its significant association with the fictional Red-Headed League, a key element in a renowned mystery investigated by Sherlock Holmes. The square is notable for its connection to criminal activities and literary intrigue as it serves as a backdrop for key events involving the Red-Headed League.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "SAXE-COBURG SQUARE",
+      "label": "SAXE-COBURG SQUARE",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Saxe-Coburg Square is a small, somewhat neglected area situated in London, recognized for its connection to a notable tale involving a red-headed league, which references an intriguing case of crime and deception. This square is primarily identified as the location of Jabez Wilson's business, where significant events in the narrative unfold. Moreover, it serves as a critical point through which suspected thieves may maneuver during their attempted theft, highlighting its importance in the story..."
+    },
+    {
+      "id": "THE RED-HEADED LEAGUE",
+      "label": "THE RED-HEADED LEAGUE",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Red-Headed League is a fictional organization in a mystery that Sherlock Holmes investigates, which revolves around a curious case involving a client with red hair."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SAXE-COBURG SQUARE",
+      "target": "THE RED-HEADED LEAGUE",
+      "weight": 7.0,
+      "description": "Saxe-Coburg Square is the location significant to the story of the Red-Headed League and the corresponding investigation by Holmes."
+    }
+  ]
+}

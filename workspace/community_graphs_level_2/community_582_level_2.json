@@ -1,0 +1,63 @@
+{
+  "community": 582,
+  "level": 2,
+  "parent": 226,
+  "size": 4,
+  "title": "Investigation into Mr. Garcia's Murder",
+  "summary": "The community centers around the investigation of Mr. Garcia's murder, involving key entities such as Mr. Scott Eccles, the servant, Oxshott Common, and Mr. Garcia himself, who was found dead in a significant location. These entities and their relationships highlight a complex web of potential involvement and implications in the murder case.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MR. GARCIA",
+      "label": "MR. GARCIA",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Mr. Garcia is the deceased individual whose murder is currently under investigation. He was found dead on Oxshott Common, a discovery that has prompted a thorough police inquiry into the circumstances surrounding his death. The investigation seeks to uncover details about the events leading to Mr. Garcia's demise and any potential suspects involved in the case. His death has raised significant concerns within the community, as authorities work diligently to bring clarity to this tragic incident."
+    },
+    {
+      "id": "MR. SCOTT ECCLES",
+      "label": "MR. SCOTT ECCLES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Scott Eccles is a character involved in the investigation of Mr. Garcia's death, who was expected to meet him on the night of the incident."
+    },
+    {
+      "id": "THE SERVANT",
+      "label": "THE SERVANT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The servant associated with Mr. Garcia is suspected of involvement in the murder as he fled on the same night Mr. Garcia was killed."
+    },
+    {
+      "id": "OXSHOTT COMMON",
+      "label": "OXSHOTT COMMON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oxshott Common is a location where Mr. Garcia was found dead, described as a lonely area nearly a mile from his home."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. GARCIA",
+      "target": "OXSHOTT COMMON",
+      "weight": 17.0,
+      "description": "Mr. Garcia was discovered deceased on Oxshott Common, creating a prominent geographical connection to the ongoing murder investigation. The circumstances surrounding his death have drawn immediate attention to the location, as it serves as a pivotal site in understanding the events leading up to and including the tragic incident. The confirmation of Mr. Garcia’s body being found at Oxshott Common firmly establishes the area as a critical component of the murder case, underscoring its relevance ..."
+    },
+    {
+      "source": "MR. SCOTT ECCLES",
+      "target": "MR. GARCIA",
+      "weight": 8.0,
+      "description": "Mr. Scott Eccles had an appointment with Mr. Garcia on the night of his death, indicated by the letter found in Garcia's pocket."
+    },
+    {
+      "source": "THE SERVANT",
+      "target": "MR. GARCIA",
+      "weight": 7.0,
+      "description": "The servant's fleeing on the night of Mr. Garcia's murder suggests potential participation in the crime"
+    }
+  ]
+}

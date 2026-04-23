@@ -1,0 +1,35 @@
+{
+  "community": 326,
+  "level": 2,
+  "parent": 66,
+  "size": 2,
+  "title": "Mrs. Merrilow and South Brixton Community",
+  "summary": "The community centers around Mrs. Merrilow, a landlady in South Brixton, where her lodging house provides a setting for interpersonal dynamics, particularly with her lodger, Mrs. Ronder. This relationship is significant in understanding the social fabric and tensions within the household.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "MRS. MERRILOW",
+      "label": "MRS. MERRILOW",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Mrs. Merrilow is a notable character residing in South Brixton, where she serves as a landlady. She operates a modest establishment, described as a humble abode, which reflects her general demeanor and lifestyle. As a plump lady, she embodies a nurturing quality, often concerned about the well-being of her lodgers. Her primary worry seems to center around the potential loss of a valuable lodger, Mrs. Ronder, suggesting that Mrs. Ronder plays an important role not only in the dynamics of the hou..."
+    },
+    {
+      "id": "SOUTH BRIXTON",
+      "label": "SOUTH BRIXTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "South Brixton is the location where the story unfolds, specifically where Mrs. Merrilow's lodging house is situated."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. MERRILOW",
+      "target": "SOUTH BRIXTON",
+      "weight": 6.0,
+      "description": "Mrs. Merrilow's lodging house is located in South Brixton, which provides the geographical context for the story"
+    }
+  ]
+}

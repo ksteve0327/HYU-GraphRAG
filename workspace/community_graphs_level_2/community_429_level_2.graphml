@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TRELWANEY HOPE">
+      <data key="d0">TRELWANEY HOPE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Trelawney Hope is a notable figure characterized by his dual roles in both personal and professional spheres. He is the husband of Lady Hilda, and his response to a particular letter holds significant implications for their relationship, suggesting that their personal dynamic is fraught with potential conflict or tension. 
+
+In addition to his personal life, Mr. Trelawney Hope serves as the Right Honourable Secretary for European Affairs. In this capacity, he plays a critical role in "The Advent...</data>
+    </node>
+    <node id="PRIME MINISTER">
+      <data key="d0">PRIME MINISTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">4</data>
+      <data key="d4">The Prime Minister is a pivotal character in the narrative, acting as a political leader deeply involved in a pressing situation. He is portrayed as a figure of authority who provides counsel to other key characters, specifically advising Lord Bellinger and Trelawney Hope against informing the police about a missing document, suggesting a strategic approach to potentially sensitive matters. This underscores his awareness of the political implications of such revelations.
+
+Additionally, the Prim...</data>
+    </node>
+    <node id="LADY HILDA TRELAWNEY HOPE">
+      <data key="d0">LADY HILDA TRELAWNEY HOPE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Lady Hilda Trelawney Hope is a prominent figure linked to a scandal involving a significant letter. She is deeply concerned about the implications of this event for her life and her husband’s political career. As the lovely youngest daughter of the Duke of Belminster, her status adds weight to the circumstances surrounding the unfolding drama. The mysterious disappearance of a crucial paper has become a source of anxiety for Lady Hilda, further complicating her situation as she navigates the ch...</data>
+    </node>
+    <node id="LORD BELLINGER">
+      <data key="d0">LORD BELLINGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Lord Bellinger is a significant character in the narrative, recognized for his roles in both diplomatic matters and political leadership. He has served as the Premier of Britain twice, underscoring his prominence in the government and his involvement in critical decision-making processes. This stature positions him as a figure of considerable influence.
+
+In the story, Lord Bellinger finds himself in a predicament that compels him to seek the assistance of the renowned detective Sherlock Holmes....</data>
+    </node>
+    <node id="EUROPEAN AFFAIRS">
+      <data key="d0">EUROPEAN AFFAIRS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Secretary for European Affairs refers to a governmental department responsible for relations with other European nations, represented by Trelawney Hope in the story.</data>
+    </node>
+    <node id="DUKE OF BELMINSTER">
+      <data key="d0">DUKE OF BELMINSTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Duke of Belminster is the father of Lady Hilda Trelawney Hope, holding an influential position.</data>
+    </node>
+    <edge source="TRELWANEY HOPE" target="LADY HILDA TRELAWNEY HOPE">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Hilda is the wife of Trelwaney Hope, and their relationship is complicated by the events surrounding the letter.</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="LORD BELLINGER">
+      <data key="d5">7.0</data>
+      <data key="d6">Lord Bellinger and Trelawney Hope consulted Sherlock Holmes for assistance regarding the disappearance of an important document</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="EUROPEAN AFFAIRS">
+      <data key="d5">6.0</data>
+      <data key="d6">Trelawney Hope, as Secretary for European Affairs, brings urgency to the document's recovery due to its international significance</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="PRIME MINISTER">
+      <data key="d5">5.0</data>
+      <data key="d6">Trelawney Hope was acting on the advice of the Prime Minister concerning the missing document</data>
+    </edge>
+    <edge source="PRIME MINISTER" target="LORD BELLINGER">
+      <data key="d5">6.0</data>
+      <data key="d6">Lord Bellinger consulted the Prime Minister before turning to Sherlock Holmes for help</data>
+    </edge>
+    <edge source="LADY HILDA TRELAWNEY HOPE" target="DUKE OF BELMINSTER">
+      <data key="d5">6.0</data>
+      <data key="d6">Lady Hilda is the daughter of the Duke of Belminster, indicating familial ties and potential influence</data>
+    </edge>
+  </graph>
+</graphml>

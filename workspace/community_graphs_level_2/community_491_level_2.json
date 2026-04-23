@@ -1,0 +1,35 @@
+{
+  "community": 491,
+  "level": 2,
+  "parent": 186,
+  "size": 2,
+  "title": "Legacy of Alexander Hamilton Garrideb in Kansas",
+  "summary": "The community is centered around the legacy of Alexander Hamilton Garrideb, a notable figure in real estate whose will has created a unique situation that involves finding heirs carrying his surname. Kansas plays a crucial role as the legal backdrop for these developments. The relationship between Garrideb's estate and the individuals involved highlights significant aspects of inheritance law and familial connections.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "ALEXANDER HAMILTON GARRIDEB",
+      "label": "ALEXANDER HAMILTON GARRIDEB",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alexander Hamilton Garrideb is a deceased individual who made his fortune in real estate and established a will that requires three men with his name to inherit his wealth."
+    },
+    {
+      "id": "KANSAS",
+      "label": "KANSAS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kansas is a state in the United States where Alexander Hamilton Garrideb's will was filed and where significant events unfolded regarding his legacy."
+    }
+  ],
+  "edges": [
+    {
+      "source": "KANSAS",
+      "target": "ALEXANDER HAMILTON GARRIDEB",
+      "weight": 6.0,
+      "description": "Kansas is significant as the location where Alexander Hamilton Garrideb’s will was filed and is central to the legal matter regarding his estate."
+    }
+  ]
+}

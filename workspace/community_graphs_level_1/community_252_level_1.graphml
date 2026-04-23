@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RITUAL">
+      <data key="d0">RITUAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Ritual refers to the ceremonial context in which the significance of the coins and the crown are discussed.</data>
+    </node>
+    <node id="CHARLES THE FIRST">
+      <data key="d0">CHARLES THE FIRST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Charles the First was the king of England, from whose coins and relics the characters derive significance in their mystery.</data>
+    </node>
+    <node id="CHARLES THE SECOND">
+      <data key="d0">CHARLES THE SECOND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Charles the Second is the king who lived after the execution of Charles the First, with historical ties to the relic in the story.</data>
+    </node>
+    <node id="RELIC">
+      <data key="d0">RELIC</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The relic refers to the ancient crown of the kings of England, which holds historical significance and connection to Charles the First and Second.</data>
+    </node>
+    <node id="COINS">
+      <data key="d0">COINS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The coins of Charles the First discovered in the box symbolize the connection to historical events and the Ritual discussed.</data>
+    </node>
+    <edge source="RITUAL" target="CHARLES THE FIRST">
+      <data key="d5">5.0</data>
+      <data key="d6">The Ritual references the significance of Charles the First's coins indicating historical events</data>
+    </edge>
+    <edge source="RITUAL" target="CHARLES THE SECOND">
+      <data key="d5">5.0</data>
+      <data key="d6">The Ritual speaks of Charles the Second in relation to the significance of the royal crown and the broader historical narrative</data>
+    </edge>
+    <edge source="RITUAL" target="COINS">
+      <data key="d5">1.0</data>
+      <data key="d6">The coins are integral to the Ritual as they symbolize the historical connection to the events following the death of Charles the First</data>
+    </edge>
+    <edge source="CHARLES THE FIRST" target="RELIC">
+      <data key="d5">7.0</data>
+      <data key="d6">The relic is directly connected to the historical legacy of Charles the First, whose possessions were buried and referenced in the narrative</data>
+    </edge>
+    <edge source="CHARLES THE SECOND" target="RELIC">
+      <data key="d5">7.0</data>
+      <data key="d6">The relic holds significance in relation to Charles the Second, indicating continuity of royal lineage and history</data>
+    </edge>
+  </graph>
+</graphml>

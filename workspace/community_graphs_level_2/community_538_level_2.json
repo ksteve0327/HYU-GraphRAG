@@ -1,0 +1,91 @@
+{
+  "community": 538,
+  "level": 2,
+  "parent": 210,
+  "size": 6,
+  "title": "Athelney Jones and the Sholto Gang Investigation",
+  "summary": "The community centered around Athelney Jones, a detective inspector from Scotland Yard, encompasses several key entities involved in the investigation of criminal activities linked to the Sholto Gang. Notable interactions include Jones' arrest of Thaddeus Sholto and his coordination with law enforcement vessels, highlighting the complex web of relationships within this criminal investigation narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ATHELNEY JONES",
+      "label": "ATHELNEY JONES",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 10,
+      "description": "Athelney Jones is a prominent character and detective inspector hailing from Scotland Yard, recognized for his substantial role in various investigations. He is characterized as stout and burly, often seen in a gray suit, which contributes to his distinctive presence within the police force. Known for his energy and sagacity, Athelney Jones is a member of the detective police force who actively participates in solving intricate criminal cases.\n\nIn the context of the Upper Norwood tragedy, Athel..."
+    },
+    {
+      "id": "THE SHOLTO GANG",
+      "label": "THE SHOLTO GANG",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Sholto Gang is a group involved in the criminal activities that Athelney Jones and Sherlock Holmes are investigating."
+    },
+    {
+      "id": "POLICE-BOAT",
+      "label": "POLICE-BOAT",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The police-boat is a vessel used by law enforcement for operations on the water."
+    },
+    {
+      "id": "CRIMINAL CLASSES",
+      "label": "CRIMINAL CLASSES",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The criminal classes refer to groups of individuals involved in unlawful activities that Holmes often encounters in his work."
+    },
+    {
+      "id": "THADDEUS",
+      "label": "THADDEUS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Thaddeus is a friend of Holmes and Watson who has been arrested."
+    },
+    {
+      "id": "WESTMINSTER STAIRS",
+      "label": "WESTMINSTER STAIRS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Westminster Stairs is a location where the police-boat is to rendezvous."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ATHELNEY JONES",
+      "target": "THE SHOLTO GANG",
+      "weight": 6.0,
+      "description": "Athelney Jones is actively pursuing leads related to the Sholto Gang in the Norwood case."
+    },
+    {
+      "source": "ATHELNEY JONES",
+      "target": "POLICE-BOAT",
+      "weight": 6.0,
+      "description": "Athelney Jones is coordinating the use of a police-boat for an operation."
+    },
+    {
+      "source": "ATHELNEY JONES",
+      "target": "WESTMINSTER STAIRS",
+      "weight": 5.0,
+      "description": "Jones is sending instructions for the police-boat to be at Westminster Stairs."
+    },
+    {
+      "source": "ATHELNEY JONES",
+      "target": "CRIMINAL CLASSES",
+      "weight": 5.0,
+      "description": "Athelney Jones deals with the criminal classes while pursuing suspects and investigating cases."
+    },
+    {
+      "source": "THADDEUS",
+      "target": "ATHELNEY JONES",
+      "weight": 1.0,
+      "description": "Thaddeus was arrested by Athelney Jones during the investigation"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "community": 602,
+  "level": 2,
+  "parent": 248,
+  "size": 7,
+  "title": "Brunton and the Unnamed House Mystery",
+  "summary": "This community revolves around the enigmatic figure of Brunton, the missing butler, and the Unnamed House, a significant setting marked by tension and a mysterious death. The interactions and relationships among Brunton, the house, and the associated entities like the bureau and servants reveal a complex web of intrigue surrounding family secrets and past events that could have serious implications.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "BRUNTON",
+      "label": "BRUNTON",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 7,
+      "description": "Brunton is a key character in the narrative surrounding the Musgrave family and their enigmatic rituals. Serving as the family's butler, he is portrayed as intelligent and charming, with a reputation reminiscent of a Don Juan, which adds complexity to his personality. His connection to the Musgrave Ritual, a mysterious and historically significant event, raises suspicions about his involvement in the unfolding drama within the household.\n\nDespite his charm and competence, Brunton faced disgrace..."
+    },
+    {
+      "id": "SERVANTS",
+      "label": "SERVANTS",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The servants play an essential role in Holmes's residence, where they assist with matters related to visitors and household management. This group includes various staff members such as butlers, footmen, and maidservants, who are responsible for ensuring the smooth operation of the household. These servants are integral to maintaining daily tasks and accommodating the needs of both residents and guests.\n\nAt High Gable, the staff's responsibilities extend beyond routine duties; they are deeply e..."
+    },
+    {
+      "id": "BUREAU",
+      "label": "BUREAU",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 3,
+      "description": "The bureau is a significant piece of furniture that appears in multiple contexts related to Mr. Musgrave's house and the narrator’s room. In the investigation of a murder, it plays a crucial role, serving as a location where key evidence may be found. Specifically, the bureau features both open drawers and a locked cupboard, suggesting that it holds important items that are relevant to the case.\n\nIn Mr. Musgrave's house, the bureau is particularly notable for containing family documents. The ch..."
+    },
+    {
+      "id": "JANET TREGELLIS",
+      "label": "JANET TREGELLIS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Janet Tregellis is the daughter of the head game-keeper and has recently taken the interest of Brunton."
+    },
+    {
+      "id": "UNNAMED HOUSE",
+      "label": "UNNAMED HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The \"UNNAMED HOUSE\" serves as a critical setting marked by significant tension and negotiation, particularly highlighted during a pivotal confrontation. This house is not only a location for intense interactions but also possesses a darker history, as it contains the cellar where the body of Brunton was discovered. The dual role of the house as a site for both crucial exchanges and a burial ground contributes to its ominous atmosphere, underpinning the narrative with themes of conflict and myst..."
+    },
+    {
+      "id": "DISGRACE",
+      "label": "DISGRACE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The state of disrepute that Brunton finds himself in due to his actions concerning the family documents."
+    },
+    {
+      "id": "MISSING BUTLER",
+      "label": "MISSING BUTLER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Brunton is referred to as the missing butler, representing the central mystery of the narrative regarding his fate."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRUNTON",
+      "target": "DISGRACE",
+      "weight": 9.0,
+      "description": "Brunton's actions related to family documents directly caused his disgrace in front of Mr. Musgrave"
+    },
+    {
+      "source": "BRUNTON",
+      "target": "SERVANTS",
+      "weight": 8.0,
+      "description": "Brunton, the butler, plays a crucial role among the servants, being the longest-serving and a key figure in household management."
+    },
+    {
+      "source": "BRUNTON",
+      "target": "UNNAMED HOUSE",
+      "weight": 8.0,
+      "description": "Brunton worked in the unnamed house as a butler and his death occurred within its premises"
+    },
+    {
+      "source": "BRUNTON",
+      "target": "JANET TREGELLIS",
+      "weight": 7.0,
+      "description": "Brunton is romantically involved with Janet Tregellis after ending his engagement with Rachel Howells."
+    },
+    {
+      "source": "BRUNTON",
+      "target": "BUREAU",
+      "weight": 7.0,
+      "description": "Brunton accessed the bureau to take out family documents, which led to his findings being scrutinized"
+    },
+    {
+      "source": "JANET TREGELLIS",
+      "target": "SERVANTS",
+      "weight": 1.0,
+      "description": "Janet Tregellis is also part of the domestic staff at Hurlstone, positioned uniquely as the daughter of the head game-keeper."
+    },
+    {
+      "source": "MISSING BUTLER",
+      "target": "BRUNTON",
+      "weight": 1.0,
+      "description": "Brunton, as the missing butler, is central to the mystery that unfolds throughout the narrative"
+    }
+  ]
+}

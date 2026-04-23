@@ -1,0 +1,167 @@
+{
+  "community": 232,
+  "level": 1,
+  "parent": 25,
+  "size": 11,
+  "title": "Sir Robert and the Derby Community",
+  "summary": "The community centers around Sir Robert, a troubled baronet whose life is intertwined with the prestigious Derby horse racing event and is experiencing significant personal and financial turmoil. Key entities include the Derby, the horse Prince, and various locations significant to Sir Robert's narrative, including the stables, crypts, and his residence. The relationships among these entities reflect a web of desperation, ambition, and secrecy that shapes the ongoing story.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SIR ROBERT",
+      "label": "SIR ROBERT",
+      "type": "PERSON",
+      "degree": 25,
+      "frequency": 7,
+      "description": "Sir Robert is a baronet embroiled in a troubling situation that revolves around his sister and a horse racing event, specifically the Derby. Currently residing in London, he is facing significant challenges that include financial ruin, stemming from debts and the recent death of his sister. Despite his precarious circumstances, Sir Robert orchestrated a plan to temporarily conceal her death, suggesting desperation and a complex web of deceit.\n\nIn addition to these pressing issues, Sir Robert is..."
+    },
+    {
+      "id": "DERBY",
+      "label": "DERBY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 5,
+      "description": "The Derby is a prestigious horse racing event that holds significant importance in the context of Sir Robert's ambitions and actions. Known for attracting considerable attention and substantial betting, the Derby presents a platform where outcomes can have significant financial implications for all participants involved. Sir Robert has a horse entered in this high-stakes race, and it is labeled a \"dark horse,\" indicating that it may not be widely favored to win, yet possesses the potential to s..."
+    },
+    {
+      "id": "MRS. NORLETT",
+      "label": "MRS. NORLETT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mrs. Norlett, under her maiden name Evans, has been Sir Robert's sister's confidential maid."
+    },
+    {
+      "id": "CRYPTOGRAM",
+      "label": "CRYPTOGRAM",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The crypt is mentioned as a pivotal location related to a potential sinister event involving Sir Robert and Lady Beatrice."
+    },
+    {
+      "id": "THE GUN-ROOM",
+      "label": "THE GUN-ROOM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The gun-room is part of Sir Robert's house, where he takes Holmes and others to explain his situation."
+    },
+    {
+      "id": "PRINCE",
+      "label": "PRINCE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Prince is the horse that Sir Robert is betting on, believed to have great potential for winning the Derby."
+    },
+    {
+      "id": "STABLES",
+      "label": "STABLES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stables are where the horse, Prince, is kept, and where Sir Robert spends much of his time before the race."
+    },
+    {
+      "id": "HAUNTED CRYPT",
+      "label": "HAUNTED CRYPT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The haunted crypt is an old, mysterious structure associated with dark rumors, where Sir Robert has been seen at night."
+    },
+    {
+      "id": "OLD CHURCH",
+      "label": "OLD CHURCH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The old church is the location near the haunted crypt, associated with mysterious activity related to Sir Robert."
+    },
+    {
+      "id": "MR. NORLETT",
+      "label": "MR. NORLETT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Norlett is Sir Robert's husband and appears bewildered by the situation regarding his wife and Sir Robert."
+    },
+    {
+      "id": "THE COFFIN",
+      "label": "THE COFFIN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The leaden coffin discovered in the vault holds a body swathed in a sheet, central to the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR ROBERT",
+      "target": "DERBY",
+      "weight": 33.0,
+      "description": "Sir Robert is deeply invested in the Derby, a prestigious horse racing event, having entered a horse in the competition. This event is not just a casual occurrence for him; it has become central to his life and aspirations. Sir Robert is wagering all his resources on the Derby, which underscores the significance of this race to his current circumstances. His determination to succeed is fueled by a pressing need to improve his financial situation and achieve his social ambitions.\n\nThe stakes are..."
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "PRINCE",
+      "weight": 9.0,
+      "description": "Sir Robert has a deep obsession with the Prince, believing he can win the Derby"
+    },
+    {
+      "source": "CRYPTOGRAM",
+      "target": "SIR ROBERT",
+      "weight": 7.0,
+      "description": "Sir Robert's actions are connected to the crypt, suggesting it may hold secrets related to the narrative's tension."
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "HAUNTED CRYPT",
+      "weight": 6.0,
+      "description": "Sir Robert is seen visiting the haunted crypt at odd hours, raising concerns about his mental state"
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "OLD CHURCH",
+      "weight": 6.0,
+      "description": "Sir Robert frequently visits the old church crypt at night, suggesting a secretive or unusual activity"
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "THE COFFIN",
+      "weight": 6.0,
+      "description": "Sir Robert is involved in the situation surrounding the coffin found in the vault"
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "THE GUN-ROOM",
+      "weight": 5.0,
+      "description": "Sir Robert takes Holmes to the gun-room of his house to discuss the matter further"
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "MR. NORLETT",
+      "weight": 4.0,
+      "description": "Sir Robert brought Mr. Norlett to substantiate his story regarding the dark horse for the Derby"
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "MRS. NORLETT",
+      "weight": 4.0,
+      "description": "Sir Robert brought Mrs. Norlett to explain the true position regarding his affairs"
+    },
+    {
+      "source": "SIR ROBERT",
+      "target": "STABLES",
+      "weight": 1.0,
+      "description": "Sir Robert spends a lot of time at the stables, where he is focused solely on the Prince and the upcoming Derby"
+    },
+    {
+      "source": "MRS. NORLETT",
+      "target": "THE GUN-ROOM",
+      "weight": 1.0,
+      "description": "Mrs. Norlett is present in the gun-room as they discuss the situation regarding Sir Robert"
+    }
+  ]
+}

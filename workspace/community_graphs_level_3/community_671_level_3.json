@@ -1,0 +1,35 @@
+{
+  "community": 671,
+  "level": 3,
+  "parent": 298,
+  "size": 2,
+  "title": "Eventful Journey and Sherlock Holmes",
+  "summary": "This community encompasses the significant narrative event described as the 'Eventful Journey' and its connection to the pivotal date of 'Fifth of February, 1875'. The journey is integral to the storyline in relation to mystery and intrigue, specifically intertwining with investigations by Sherlock Holmes.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "EVENTFUL JOURNEY",
+      "label": "EVENTFUL JOURNEY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The eventful journey refers to the significant trip taken by the narrator, indicating important developments in the storyline related to mystery and intrigue."
+    },
+    {
+      "id": "FIFTH OF FEBRUARY, 1875",
+      "label": "FIFTH OF FEBRUARY, 1875",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "This date marks a pivotal moment in the story where significant events unfold, particularly in relation to the weather and the character's travels."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FIFTH OF FEBRUARY, 1875",
+      "target": "EVENTFUL JOURNEY",
+      "weight": 1.0,
+      "description": "The date of the fifth of February, 1875, is crucial in marking the beginning of the eventful journey in the storyline."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "community": 569,
+  "level": 2,
+  "parent": 222,
+  "size": 4,
+  "title": "Steve Dixie and Perkins Incident Community",
+  "summary": "The community centers around notable characters Steve Dixie and Perkins, exploring their connections through aggression and local crime narratives. The interactions amongst these figures, including the murder of Perkins and the aggressive nature of Dixie, highlight a web of tension within the community, framed by specific locations such as the Bull Ring and Holborn Bar.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "STEVE DIXIE",
+      "label": "STEVE DIXIE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Steve Dixie is a character described as a bruiser who confronts Sherlock Holmes, displaying intimidation and aggression."
+    },
+    {
+      "id": "PERKINS",
+      "label": "PERKINS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Perkins is a multifaceted character who plays several roles in relation to notable figures and events. He is primarily recognized as a groom sent by Barrymore to inform Dr. Mortimer about the death of Sir Charles. This task underscores Perkins's involvement in significant developments surrounding the death, connecting him to both Barrymore and Dr. Mortimer in a context of urgency and concern.\n\nIn addition to his role as a groom, Perkins also serves as a driver. In this capacity, he provides Dr...."
+    },
+    {
+      "id": "BULL RING",
+      "label": "BULL RING",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Bull Ring is referenced as a location in Birmingham where Steve Dixie was training."
+    },
+    {
+      "id": "HOLBORN BAR",
+      "label": "HOLBORN BAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Holborn Bar is a location mentioned where the killing of young Perkins occurred."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PERKINS",
+      "target": "STEVE DIXIE",
+      "weight": 7.0,
+      "description": "The discussion around Perkins' death implies a potential involvement of Steve Dixie in criminal activities affecting Perkins"
+    },
+    {
+      "source": "HOLBORN BAR",
+      "target": "PERKINS",
+      "weight": 6.0,
+      "description": "The Holborn Bar is the location associated with the killing of young Perkins, linking them together"
+    },
+    {
+      "source": "BULL RING",
+      "target": "STEVE DIXIE",
+      "weight": 1.0,
+      "description": "The Bull Ring is where Steve Dixie was training, indicating it as part of his background"
+    }
+  ]
+}

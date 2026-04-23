@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SOAMES">
+      <data key="d0">SOAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">6</data>
+      <data key="d4">Mr. Soames is a character deeply involved in a complex narrative surrounding suspicious events related to an examination at the University. He serves multiple roles in this context, primarily as a tutor who is anxious about the integrity of the examination process. His concerns are heightened by an incident involving tampered papers, which he brings to the attention of the famed detective Sherlock Holmes, presenting himself as a client seeking assistance in resolving the issue.
+
+In the course o...</data>
+    </node>
+    <node id="BANNISTER">
+      <data key="d0">BANNISTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Bannister is a servant in the employ of Mr. Soames, who plays a significant role in an intriguing incident involving both Soames and another individual named Gilchrist. As the investigation unfolds, Bannister becomes a person of interest, as he is suspected of possessing crucial knowledge that could illuminate the circumstances surrounding the incident in question. Sherlock Holmes, the renowned detective, takes it upon himself to question Bannister in an effort to uncover the truth about what t...</data>
+    </node>
+    <node id="ROOM">
+      <data key="d0">ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "ROOM" refers to the specific location that plays a pivotal role in the unfolding mystery investigated by Holmes. This room, belonging to Mr. Soames, is not only the scene of unusual occurrences but also serves as the crucial site where Blessington was discovered hanging. The investigation centers around this room, making it a key element in understanding the events that transpired, leading to the investigation's focus on the mysterious circumstances associated with Blessington's dea...</data>
+    </node>
+    <node id="THE OLD COLLEGE">
+      <data key="d0">THE OLD COLLEGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The old college is the setting of the investigation, which features a Gothic architecture and is associated with the tutoring of students.</data>
+    </node>
+    <node id="THE TUTOR'S ROOM">
+      <data key="d0">THE TUTOR'S ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The tutor's room is a specific location in the old college where the characters gather to discuss the situation.</data>
+    </node>
+    <edge source="SOAMES" target="BANNISTER">
+      <data key="d5">9.0</data>
+      <data key="d6">Bannister is a servant working for Mr. Soames and is currently being questioned by Soames regarding an incident involving a third party named Gilchrist. This questioning is part of the broader context of an investigation into unusual occurrences that have taken place in Soames's room. Given his role as a servant, Bannister is directly involved in this investigation, which suggests that his insights or knowledge may be crucial to understanding the situation surrounding Gilchrist and the peculiar...</data>
+    </edge>
+    <edge source="SOAMES" target="ROOM">
+      <data key="d5">8.0</data>
+      <data key="d6">The room is owned and inhabited by Mr. Soames, making him directly linked to the investigation occurring there.</data>
+    </edge>
+    <edge source="SOAMES" target="THE OLD COLLEGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Soames is guiding Holmes through the old college during the investigation</data>
+    </edge>
+    <edge source="SOAMES" target="THE TUTOR'S ROOM">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Soames leads Holmes into the tutor's room to further discuss the investigation</data>
+    </edge>
+    <edge source="BANNISTER" target="ROOM">
+      <data key="d5">7.0</data>
+      <data key="d6">Bannister, being the servant of Mr. Soames, is associated with the upkeep and security of the room under investigation.</data>
+    </edge>
+  </graph>
+</graphml>

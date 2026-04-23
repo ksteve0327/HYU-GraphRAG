@@ -1,0 +1,145 @@
+{
+  "community": 280,
+  "level": 1,
+  "parent": 35,
+  "size": 9,
+  "title": "England's Foreign Affairs: Treaty, Foreign Office, and Security Concerns",
+  "summary": "This community report focuses on England's Foreign Office, the Treaty involving naval strategies with Italy and France, and notable figures such as Lord Holdhurst and their interrelations. The impact of potential document theft highlights security vulnerabilities that threaten the diplomatic balance.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "FOREIGN OFFICE",
+      "label": "FOREIGN OFFICE",
+      "type": "ORGANIZATION",
+      "degree": 9,
+      "frequency": 5,
+      "description": "The Foreign Office is a critical government department in England, primarily responsible for managing the country's foreign affairs and treaties. It has recently come under scrutiny due to serious incidents involving the possible theft of important documents. Notably, the Foreign Office has been mentioned in connection to the theft of valuable papers, including a significant State document allegedly linked to an individual named Joseph Harrison. This incident raises questions regarding the secu..."
+    },
+    {
+      "id": "TREATY",
+      "label": "TREATY",
+      "type": "EVENT",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The treaty is a confidential document that plays a pivotal role in diplomatic relations, particularly concerning England's stance toward the Triple Alliance. It encompasses detailed naval strategies involving Italy and France, highlighting the intricate balance of power and military preparedness among these nations. This treaty is not merely a strategic outline; it stands at the heart of the narrative, making its preservation crucial to maintaining England's diplomatic interests. The potential ..."
+    },
+    {
+      "id": "LORD HOLDHURST",
+      "label": "LORD HOLDHURST",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Lord Holdhurst is a prominent figure in the political landscape of England, serving as a cabinet minister and a high-ranking official in the Foreign Office. As Percy Phelps's uncle, he plays a critical role in Phelps's life and career, offering him valuable connections and influence within society. Lord Holdhurst is characterized by his noble character and honorable record, which enhances his reputation as a significant conservative politician and a future premier of England.\n\nIn his capacity a..."
+    },
+    {
+      "id": "CHARLES STREET",
+      "label": "CHARLES STREET",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Charles Street is a notable location mentioned in several contexts, primarily related to significant events that have attracted attention. Firstly, it is referenced in connection with Mrs. Tangey's hurried departure, which was significant enough to draw the attention of a police constable, indicating that something urgent or suspicious occurred there. Secondly, Charles Street is also identified as a site relevant to events surrounding a theft, suggesting that it has been the backdrop for crimin..."
+    },
+    {
+      "id": "FRENCH EMBASSY",
+      "label": "FRENCH EMBASSY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The French Embassy has been identified as a significant location in relation to a diplomatic incident involving stolen documents. Joseph Harrison allegedly intended to sell these documents at the French Embassy, indicating a possible breach of security and diplomacy. Furthermore, the French Embassy is noted for its potential interest in the contents of a treaty relevant to the situation, highlighting its role in international diplomacy. This dual involvement underscores the embassy's function n..."
+    },
+    {
+      "id": "COMMISSIONAIRE",
+      "label": "COMMISSIONAIRE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A commissionaire who serves at the Foreign Office and assists in identifying a potential robbery."
+    },
+    {
+      "id": "THE CABINET",
+      "label": "THE CABINET",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Cabinet is a body of high-ranking officials in the government, typically consisting of the heads of government departments, which is involved in decision-making at the highest level."
+    },
+    {
+      "id": "MAY 23",
+      "label": "MAY 23",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The date of the crime involving the theft at the Foreign Office."
+    },
+    {
+      "id": "STATE DOCUMENT",
+      "label": "STATE DOCUMENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The state document is the valuable item that Joseph Harrison attempted to steal from the Foreign Office, which is central to the plot."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHARLES STREET",
+      "target": "FOREIGN OFFICE",
+      "weight": 13.0,
+      "description": "Charles Street is a significant location linked to events involving the Foreign Office. Notably, it is where a commissionaire observed a robbery being reported, indicating that the area is a site of criminal activity associated with the Foreign Office. This robbery suggests there is a serious security concern regarding the Foreign Office's operations or its exterior. In addition, Joseph Harrison is mentioned as having used the Charles Street entrance to gain access to the Foreign Office, implic..."
+    },
+    {
+      "source": "MAY 23",
+      "target": "CHARLES STREET",
+      "weight": 9.0,
+      "description": "The crime occurred on May 23 at the Foreign Office located on Charles Street."
+    },
+    {
+      "source": "STATE DOCUMENT",
+      "target": "FOREIGN OFFICE",
+      "weight": 9.0,
+      "description": "The state document was stolen from the Foreign Office by Joseph Harrison, making it integral to the narrative."
+    },
+    {
+      "source": "LORD HOLDHURST",
+      "target": "FOREIGN OFFICE",
+      "weight": 8.0,
+      "description": "Lord Holdhurst is the foreign minister and oversees the operations of the Foreign Office regarding international relationships and treaties"
+    },
+    {
+      "source": "FOREIGN OFFICE",
+      "target": "TREATY",
+      "weight": 8.0,
+      "description": "The treaty is a critical document likely handled by the Foreign Office, linking diplomatic interests."
+    },
+    {
+      "source": "LORD HOLDHURST",
+      "target": "TREATY",
+      "weight": 8.0,
+      "description": "Lord Holdhurst is responsible for the treaty and fears the implications of its details becoming public"
+    },
+    {
+      "source": "COMMISSIONAIRE",
+      "target": "FOREIGN OFFICE",
+      "weight": 7.0,
+      "description": "The commissionaire works at the Foreign Office where the robbery occurred."
+    },
+    {
+      "source": "FRENCH EMBASSY",
+      "target": "TREATY",
+      "weight": 6.0,
+      "description": "The French Embassy's interest in the treaty indicates its relevance to the diplomatic tensions involving England and Italy"
+    },
+    {
+      "source": "THE CABINET",
+      "target": "FOREIGN OFFICE",
+      "weight": 6.0,
+      "description": "The Cabinet oversees the Foreign Office and is involved in matters regarding the treaty's significance and its diplomatic implications."
+    },
+    {
+      "source": "TREATY",
+      "target": "FOREIGN OFFICE",
+      "weight": 1.0,
+      "description": "The Foreign Office is the entity responsible for the creation and management of the treaty between England and Italy"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR ROBERT">
+      <data key="d0">SIR ROBERT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">25</data>
+      <data key="d3">7</data>
+      <data key="d4">Sir Robert is a baronet embroiled in a troubling situation that revolves around his sister and a horse racing event, specifically the Derby. Currently residing in London, he is facing significant challenges that include financial ruin, stemming from debts and the recent death of his sister. Despite his precarious circumstances, Sir Robert orchestrated a plan to temporarily conceal her death, suggesting desperation and a complex web of deceit.
+
+In addition to these pressing issues, Sir Robert is...</data>
+    </node>
+    <node id="DERBY">
+      <data key="d0">DERBY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">5</data>
+      <data key="d4">The Derby is a prestigious horse racing event that holds significant importance in the context of Sir Robert's ambitions and actions. Known for attracting considerable attention and substantial betting, the Derby presents a platform where outcomes can have significant financial implications for all participants involved. Sir Robert has a horse entered in this high-stakes race, and it is labeled a "dark horse," indicating that it may not be widely favored to win, yet possesses the potential to s...</data>
+    </node>
+    <node id="MRS. NORLETT">
+      <data key="d0">MRS. NORLETT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Norlett, under her maiden name Evans, has been Sir Robert's sister's confidential maid.</data>
+    </node>
+    <node id="CRYPTOGRAM">
+      <data key="d0">CRYPTOGRAM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The crypt is mentioned as a pivotal location related to a potential sinister event involving Sir Robert and Lady Beatrice.</data>
+    </node>
+    <node id="THE GUN-ROOM">
+      <data key="d0">THE GUN-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The gun-room is part of Sir Robert's house, where he takes Holmes and others to explain his situation.</data>
+    </node>
+    <node id="PRINCE">
+      <data key="d0">PRINCE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Prince is the horse that Sir Robert is betting on, believed to have great potential for winning the Derby.</data>
+    </node>
+    <node id="STABLES">
+      <data key="d0">STABLES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stables are where the horse, Prince, is kept, and where Sir Robert spends much of his time before the race.</data>
+    </node>
+    <node id="HAUNTED CRYPT">
+      <data key="d0">HAUNTED CRYPT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The haunted crypt is an old, mysterious structure associated with dark rumors, where Sir Robert has been seen at night.</data>
+    </node>
+    <node id="OLD CHURCH">
+      <data key="d0">OLD CHURCH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The old church is the location near the haunted crypt, associated with mysterious activity related to Sir Robert.</data>
+    </node>
+    <node id="MR. NORLETT">
+      <data key="d0">MR. NORLETT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Norlett is Sir Robert's husband and appears bewildered by the situation regarding his wife and Sir Robert.</data>
+    </node>
+    <node id="THE COFFIN">
+      <data key="d0">THE COFFIN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The leaden coffin discovered in the vault holds a body swathed in a sheet, central to the investigation.</data>
+    </node>
+    <edge source="SIR ROBERT" target="DERBY">
+      <data key="d5">33.0</data>
+      <data key="d6">Sir Robert is deeply invested in the Derby, a prestigious horse racing event, having entered a horse in the competition. This event is not just a casual occurrence for him; it has become central to his life and aspirations. Sir Robert is wagering all his resources on the Derby, which underscores the significance of this race to his current circumstances. His determination to succeed is fueled by a pressing need to improve his financial situation and achieve his social ambitions.
+
+The stakes are...</data>
+    </edge>
+    <edge source="SIR ROBERT" target="PRINCE">
+      <data key="d5">9.0</data>
+      <data key="d6">Sir Robert has a deep obsession with the Prince, believing he can win the Derby</data>
+    </edge>
+    <edge source="SIR ROBERT" target="CRYPTOGRAM">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir Robert's actions are connected to the crypt, suggesting it may hold secrets related to the narrative's tension.</data>
+    </edge>
+    <edge source="SIR ROBERT" target="HAUNTED CRYPT">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir Robert is seen visiting the haunted crypt at odd hours, raising concerns about his mental state</data>
+    </edge>
+    <edge source="SIR ROBERT" target="OLD CHURCH">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir Robert frequently visits the old church crypt at night, suggesting a secretive or unusual activity</data>
+    </edge>
+    <edge source="SIR ROBERT" target="THE COFFIN">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir Robert is involved in the situation surrounding the coffin found in the vault</data>
+    </edge>
+    <edge source="SIR ROBERT" target="THE GUN-ROOM">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir Robert takes Holmes to the gun-room of his house to discuss the matter further</data>
+    </edge>
+    <edge source="SIR ROBERT" target="MR. NORLETT">
+      <data key="d5">4.0</data>
+      <data key="d6">Sir Robert brought Mr. Norlett to substantiate his story regarding the dark horse for the Derby</data>
+    </edge>
+    <edge source="SIR ROBERT" target="MRS. NORLETT">
+      <data key="d5">4.0</data>
+      <data key="d6">Sir Robert brought Mrs. Norlett to explain the true position regarding his affairs</data>
+    </edge>
+    <edge source="SIR ROBERT" target="STABLES">
+      <data key="d5">1.0</data>
+      <data key="d6">Sir Robert spends a lot of time at the stables, where he is focused solely on the Prince and the upcoming Derby</data>
+    </edge>
+    <edge source="MRS. NORLETT" target="THE GUN-ROOM">
+      <data key="d5">1.0</data>
+      <data key="d6">Mrs. Norlett is present in the gun-room as they discuss the situation regarding Sir Robert</data>
+    </edge>
+  </graph>
+</graphml>

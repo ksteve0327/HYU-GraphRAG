@@ -1,0 +1,63 @@
+{
+  "community": 471,
+  "level": 2,
+  "parent": 170,
+  "size": 4,
+  "title": "Midland Electrical Company and Key Individuals",
+  "summary": "This community report centers around key entities including Mr. Woodley, Mr. Carruthers, and the Midland Electrical Company. Their interrelations delineate a complex network with implications for both personal entanglements and business dealings, particularly in the context of Mr. Carruthers' financial interests and professional challenges.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MR. CARRUTHERS",
+      "label": "MR. CARRUTHERS",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Mr. Carruthers is a wealthy individual noted for his interest in the female protagonist of the narrative. He is affiliated with the Midland Electrical Company and plays a significant role in the story. In addition to his business pursuits, Mr. Carruthers is also the employer of the narrator, which situates him in a position of authority and influence. However, his professional life is marked by complications, as he is described as being involved in a strained situation with a client, suggesting..."
+    },
+    {
+      "id": "MR. WOODLEY",
+      "label": "MR. WOODLEY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mr. Woodley is a gentleman known for his red moustache and presence at the Hall, often described as odious and hideous."
+    },
+    {
+      "id": "MIDLAND ELECTRICAL COMPANY",
+      "label": "MIDLAND ELECTRICAL COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Midland Electrical Company is the employer of the female protagonist's fiancé, Cyril."
+    },
+    {
+      "id": "SOUTH AFRICAN GOLD SHARES",
+      "label": "SOUTH AFRICAN GOLD SHARES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "South African gold shares are mentioned as an interest of Mr. Carruthers, indicating his investment activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. CARRUTHERS",
+      "target": "MIDLAND ELECTRICAL COMPANY",
+      "weight": 6.0,
+      "description": "Mr. Carruthers takes an interest in the female protagonist and is connected to her fiancé who works at the Midland Electrical Company"
+    },
+    {
+      "source": "MR. WOODLEY",
+      "target": "MR. CARRUTHERS",
+      "weight": 3.0,
+      "description": "Mr. Woodley had a long talk with Mr. Carruthers, which seemed to have excited him afterwards"
+    },
+    {
+      "source": "MR. CARRUTHERS",
+      "target": "SOUTH AFRICAN GOLD SHARES",
+      "weight": 1.0,
+      "description": "Mr. Carruthers is deeply interested in South African gold shares, indicating his financial interests"
+    }
+  ]
+}

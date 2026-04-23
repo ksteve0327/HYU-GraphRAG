@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR GEORGE BURNWELL">
+      <data key="d0">SIR GEORGE BURNWELL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">6</data>
+      <data key="d4">Sir George Burnwell is a complex and unsavory character entwined in a narrative marked by ambition, intrigue, and moral ambiguity. He is embroiled in a struggle over a significant coronet, suggesting a desire for status or wealth, and has attempted to escape the repercussions of his actions. Burnwell has been a frequent visitor to Arthur, indicating a close relationship that may influence Arthur's circumstances. This connection points to Burnwell's active role within the social circle that enco...</data>
+    </node>
+    <node id="RECEIVER">
+      <data key="d0">RECEIVER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The receiver is a person mentioned regarding the location of the stolen gems that Sir George Burnwell had sold.</data>
+    </node>
+    <edge source="SIR GEORGE BURNWELL" target="RECEIVER">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir George Burnwell negotiated with the receiver of the stolen gems to sell them, indicating a financial relationship.</data>
+    </edge>
+  </graph>
+</graphml>

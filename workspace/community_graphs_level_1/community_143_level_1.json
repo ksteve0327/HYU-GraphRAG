@@ -1,0 +1,49 @@
+{
+  "community": 143,
+  "level": 1,
+  "parent": 11,
+  "size": 3,
+  "title": "Investigation into John Straker's Circumstances",
+  "summary": "The community centers around the investigation into the disappearance and subsequent death of John Straker. Key entities include Mrs. Straker, his wife who is deeply concerned about his wellbeing, Straker himself who is a character involved in the inquiry, and a tin box containing Straker’s belongings which are vital to the investigation. The relationships between these entities provide insight into the dynamics of the case and potential areas for further scrutiny.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MRS. STRAKER",
+      "label": "MRS. STRAKER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Mrs. Straker is the wife of John Straker, who has recently been reported deceased. She has expressed significant concern for her husband's safety following his failure to return home. Her anxiety regarding his whereabouts has drawn attention in the ongoing investigation into his disappearance and subsequent death. As the investigation unfolds, Mrs. Straker is recognized as a key figure, providing insight into her husband's life and the events leading up to his demise, which may be critical in u..."
+    },
+    {
+      "id": "STRKER",
+      "label": "STRKER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Straker is a character associated with an inquest and has served Colonel Ross."
+    },
+    {
+      "id": "TIN BOX",
+      "label": "TIN BOX",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The tin box is a container used to store Straker's belongings that were examined during the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. STRAKER",
+      "target": "STRKER",
+      "weight": 9.0,
+      "description": "Mrs. Straker is the wife of Straker, indicating a personal relationship"
+    },
+    {
+      "source": "TIN BOX",
+      "target": "STRKER",
+      "weight": 6.0,
+      "description": "The tin box contains items belonging to Straker, central to the inquiry during the investigation"
+    }
+  ]
+}

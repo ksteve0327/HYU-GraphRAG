@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JABEZ WILSON">
+      <data key="d0">JABEZ WILSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">6</data>
+      <data key="d4">Jabez Wilson is a notable character who plays a central role in the narrative surrounding the enigmatic Red-Headed League. He is depicted as a stout, florid-faced individual with distinctive red hair, which adds to his unique character profile. Wilson operates a small pawnbroking business in Coburg Square, where he finds himself drawn into an unusual predicament after responding to an advertisement for a vacancy with the Red-Headed League.
+
+Seeking assistance from the renowned detective Sherloc...</data>
+    </node>
+    <node id="RED-HEADED LEAGUE">
+      <data key="d0">RED-HEADED LEAGUE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">The Red-Headed League is a unique organization linked to a peculiar case being investigated by the famous detective Sherlock Holmes. It was established for the specific purpose of benefiting men with red hair, providing them with job opportunities that involved nominal services. The League was created following the bequest of Ezekiah Hopkins, who instituted it to offer salaries to individuals with this distinctive hair color.
+
+The Red-Headed League became notably associated with a prank involvi...</data>
+    </node>
+    <node id="SAXE-COBURG SQUARE">
+      <data key="d0">SAXE-COBURG SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Saxe-Coburg Square is a small, somewhat neglected area situated in London, recognized for its connection to a notable tale involving a red-headed league, which references an intriguing case of crime and deception. This square is primarily identified as the location of Jabez Wilson's business, where significant events in the narrative unfold. Moreover, it serves as a critical point through which suspected thieves may maneuver during their attempted theft, highlighting its importance in the story...</data>
+    </node>
+    <node id="DUNCAN ROSS">
+      <data key="d0">DUNCAN ROSS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">Duncan Ross is a central figure associated with the enigmatic Red-headed League, an organization featured in Sir Arthur Conan Doyle's Sherlock Holmes stories. Within this context, Duncan Ross serves multiple roles. He is mentioned as a name that is unfamiliar to Mr. Wilson when he consults others about the League, suggesting that his identity and the organization itself evoke curiosity and intrigue among those not well-acquainted with their operations.
+
+Additionally, Duncan Ross is identified a...</data>
+    </node>
+    <node id="THE RED-HEADED LEAGUE">
+      <data key="d0">THE RED-HEADED LEAGUE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Red-Headed League is a fictional organization in a mystery that Sherlock Holmes investigates, which revolves around a curious case involving a client with red hair.</data>
+    </node>
+    <node id="VINCENT SPAULDING">
+      <data key="d0">VINCENT SPAULDING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">Vincent Spaulding serves as the assistant to Jabez Wilson, a key character who supports Wilson's endeavors, particularly in relation to a job vacancy. He actively aids in the application process for a position with the League of the Red-headed Men. Demonstrating both initiative and ambition, Spaulding expresses his willingness to work for half wages, driven by a desire to learn the business and gain valuable experience. 
+
+In addition, Spaulding shows interest in the unique opportunity presented...</data>
+    </node>
+    <node id="THE LEAGUE">
+      <data key="d0">THE LEAGUE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The League is the organization for which Jabez Wilson is applying for a vacancy, involved in the propagation and spread of red-haired individuals.</data>
+    </node>
+    <node id="MORNING CHRONICLE">
+      <data key="d0">MORNING CHRONICLE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Morning Chronicle is a newspaper where the advertisement for the Red-headed League was published.</data>
+    </node>
+    <node id="OCTOBER 9, 1890">
+      <data key="d0">OCTOBER 9, 1890</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The date when the Red-headed League was officially dissolved, as stated on the notice that Jabez Wilson found.</data>
+    </node>
+    <node id="ENCYCLOPAEDIA BRITANNICA">
+      <data key="d0">ENCYCLOPAEDIA BRITANNICA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Encyclopaedia Britannica is the work that Jabez Wilson was hired to copy out while working for the Red-headed League.</data>
+    </node>
+    <node id="WILLIAM MORRIS">
+      <data key="d0">WILLIAM MORRIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">William Morris was a solicitor who vacated a room formerly used by Jabez Wilson for his business</data>
+    </node>
+    <edge source="JABEZ WILSON" target="RED-HEADED LEAGUE">
+      <data key="d5">26.0</data>
+      <data key="d6">Jabez Wilson is a character who becomes entangled in the peculiar circumstances surrounding the Red-Headed League, an organization that offers services to red-headed men. He approached the famous detective, Sherlock Holmes, seeking guidance on several strange events associated with this enigmatic league.
+
+Initially, Wilson was excited to apply for membership in the Red-Headed League, believing that his red hair qualified him for their unique opportunities. After joining the league, he was assig...</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="VINCENT SPAULDING">
+      <data key="d5">26.0</data>
+      <data key="d6">Vincent Spaulding serves as the assistant to Jabez Wilson, playing a significant role in his professional endeavors. He highlighted an advertisement related to the Red-headed League to Jabez, which ultimately led to Wilson securing a position there. Throughout Wilson's involvement with the Red-headed League, Spaulding provided encouragement and support, fostering Wilson's confidence during this period.
+
+Despite the inherent challenges that accompany their working relationship, Jabez Wilson hold...</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="DUNCAN ROSS">
+      <data key="d5">21.0</data>
+      <data key="d6">Jabez Wilson, a man known for his distinctive red hair, was evaluated by Duncan Ross for a job vacancy. This opportunity arose from an advertisement concerning the establishment known as the Red-headed League. The League, seemingly a peculiar organization, had posted an offer that attracted Jabez's attention due to its association with his unique hair color. Following his evaluation, Duncan Ross ultimately hired Jabez Wilson to work at the Red-headed League. The selection process highlighted Wi...</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="SAXE-COBURG SQUARE">
+      <data key="d5">14.0</data>
+      <data key="d6">Jabez Wilson is a notable figure whose business is situated in Saxe-Coburg Square, establishing a direct connection to this location. He operates a shop in the square, which serves as the backdrop for various events in his professional life. One significant incident is his search for assistance related to the mysterious organization known as the Red-headed League. 
+
+This connection to Saxe-Coburg Square emphasizes the importance of the area not only as the location of his business but also as a...</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="THE LEAGUE">
+      <data key="d5">8.0</data>
+      <data key="d6">Jabez Wilson is applying for a vacancy in The League and is considered a suitable candidate due to his red hair.</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="THE RED-HEADED LEAGUE">
+      <data key="d5">1.0</data>
+      <data key="d6">Jabez Wilson is the client central to the investigation of the Red-Headed League, directly linking him to its mysteries.</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="DUNCAN ROSS">
+      <data key="d5">13.0</data>
+      <data key="d6">Duncan Ross is a key figure associated with the Red-headed League, serving as the primary point of contact for individuals applying to the organization, as highlighted in the league's advertisement. He holds the position of manager within the Red-headed League, having employed Jabez Wilson, who is notably mentioned in relation to the league's activities. While Duncan Ross's role is primarily defined through his managerial responsibilities and as an applicant liaison, there remains some ambiguit...</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="MORNING CHRONICLE">
+      <data key="d5">6.0</data>
+      <data key="d6">The advertisement for the Red-headed League was published in The Morning Chronicle, making the paper integral to the League's operations.</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="OCTOBER 9, 1890">
+      <data key="d5">5.0</data>
+      <data key="d6">The Red-headed League was dissolved on October 9, 1890, making the date significant to its history</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="WILLIAM MORRIS">
+      <data key="d5">5.0</data>
+      <data key="d6">William Morris's connection to the Red-headed League is through his use of the room previously occupied by Jabez Wilson</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="ENCYCLOPAEDIA BRITANNICA">
+      <data key="d5">1.0</data>
+      <data key="d6">The Red-headed League engaged Jabez Wilson to copy out the Encyclopaedia Britannica</data>
+    </edge>
+    <edge source="SAXE-COBURG SQUARE" target="THE RED-HEADED LEAGUE">
+      <data key="d5">7.0</data>
+      <data key="d6">Saxe-Coburg Square is the location significant to the story of the Red-Headed League and the corresponding investigation by Holmes.</data>
+    </edge>
+    <edge source="DUNCAN ROSS" target="VINCENT SPAULDING">
+      <data key="d5">5.0</data>
+      <data key="d6">Duncan Ross interacts with Vincent Spaulding while filling the vacancy and seeking applicants.</data>
+    </edge>
+    <edge source="DUNCAN ROSS" target="THE LEAGUE">
+      <data key="d5">1.0</data>
+      <data key="d6">Duncan Ross is associated with The League, managing the hiring process to fill the vacancy.</data>
+    </edge>
+  </graph>
+</graphml>

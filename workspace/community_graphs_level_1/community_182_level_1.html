@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 182 - Jefferson Hope and the Nevada Mountains Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 182 - Jefferson Hope and the Nevada Mountains Community</h1>
+    <div class="meta">Level 1 · Community 182 · Original size 21 · Rendered nodes 21 · Rendered edges 26 · Rank 8.50</div>
+    <p class="summary">The community centers around Jefferson Hope, a fugitive driven by vengeance and love, intertwining with significant geographical features like the Nevada Mountains and key entities such as the Holy Four and the Chosen People. The relationships and narratives of these entities highlight a complex web of motivations, explorations, and conflicts within this community.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 182, "level": 1, "parent": 17, "size": 21, "title": "Jefferson Hope and the Nevada Mountains Community", "summary": "The community centers around Jefferson Hope, a fugitive driven by vengeance and love, intertwining with significant geographical features like the Nevada Mountains and key entities such as the Holy Four and the Chosen People. The relationships and narratives of these entities highlight a complex web of motivations, explorations, and conflicts within this community.", "rank": 8.5, "nodes": [{"id": "JEFFERSON HOPE", "label": "JEFFERSON HOPE", "type": "PERSON", "degree": 43, "frequency": 16, "description": "Jefferson Hope is a complex character deeply woven into a narrative of vengeance, tragedy, and love. A fugitive and a man of action, he seeks to protect his companions while leading their escape from perilous situations, particularly in the treacherous terrain of the Nevada Mountains, where he has extensive knowledge due to his background as a silver prospector. Hope is portrayed as a young hunter who is committed to safeguarding Lucy Ferrier, the woman he loves, while also assisting her father..."}, {"id": "OLD MAN", "label": "OLD MAN", "type": "PERSON", "degree": 5, "frequency": 1, "description": "The old man is a character who knows about Godfrey Emsworth’s circumstances and expresses distress regarding Godfrey's well-being."}, {"id": "COWPER", "label": "COWPER", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Cowper is a Mormon who recognizes Jefferson Hope and expresses concern for his safety due to a warrant against him from the Holy Four."}, {"id": "HOLY FOUR", "label": "HOLY FOUR", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "The Holy Four is a significant governing body within the Mormon community, tasked with issuing warrants and exerting considerable influence over the actions of its members. This authority is regarded as the highest within the community, as noted by Ferrier, who highlights its pivotal role in ensuring the protection and passage of its followers. The Holy Four's decisions and directives are seen as integral to maintaining order and guiding the moral and ethical conduct of the community, reinforci..."}, {"id": "RAVINES", "label": "RAVINES", "type": "GEO", "degree": 2, "frequency": 1, "description": "The ravines are geographical features that Jefferson Hope navigates through while trying to rejoin his companions, signifying the complexity of the terrain."}, {"id": "BEETLING CRAG", "label": "BEETLING CRAG", "type": "GEO", "degree": 2, "frequency": 1, "description": "The beetling crag is a specific geographical feature where Jefferson Hope and his companions sought shelter from the wind."}, {"id": "NEVADA MOUNTAINS", "label": "NEVADA MOUNTAINS", "type": "GEO", "degree": 2, "frequency": 2, "description": "The Nevada Mountains are a significant geographical feature located in the state of Nevada. They gain prominence in various narratives, particularly in relation to different individuals and historical contexts. In one such account, they are noted as a location associated with John Ferrier’s acquaintance, who travels to this mountainous region, highlighting its relevance to the characters and their journeys.\n\nAdditionally, the Nevada Mountains serve as a backdrop for Jefferson Hope and his compa..."}, {"id": "EAGLE CAÑON", "label": "EAGLE CAÑON", "type": "GEO", "degree": 1, "frequency": 2, "description": "Eagle Cañon is a significant location within the narrative involving Jefferson Hope, representing not only a key geographic setting but also a pivotal moment in his quest for revenge. This rugged location, situated in the mountains, serves as the launching point for Hope's journey as he seeks to confront those who have wronged him. The tumultuous and uneven terrain of Eagle Cañon creates a vivid backdrop for the unfolding drama, emphasizing the challenges faced by the characters involved.\n\nAt E..."}, {"id": "CARSON", "label": "CARSON", "type": "GEO", "degree": 1, "frequency": 2, "description": "Carson is a significant location within the narrative, serving as a refuge for characters seeking safety and a place to settle for the remainder of their lives. It is portrayed as a destination that embodies hope and the possibility of peace after turmoil. Additionally, Carson is specifically the location that Jefferson Hope aspires to reach in his quest for safety. This dual purpose highlights Carson as a pivotal point of convergence for the characters' desires, symbolizing not only a physical..."}, {"id": "SENTINELS", "label": "SENTINELS", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Sentinels refer to the guards or individuals monitoring the area during the escape."}, {"id": "DARK JAGGED PEAKS", "label": "DARK JAGGED PEAKS", "type": "GEO", "degree": 1, "frequency": 1, "description": "Dark jagged peaks are specific mountains that overlook the path taken by Jefferson Hope and his companions during their escape."}, {"id": "SILVER MINES", "label": "SILVER MINES", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Jefferson Hope's plans to work on silver mines are a central part of his endeavors and impact his relationship with Lucy."}, {"id": "BIGHORN", "label": "BIGHORN", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The big-horn is a creature Jefferson Hope aims to hunt, representing a significant moment in his struggle for survival."}, {"id": "FOOD", "label": "FOOD", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The act of fetching food represents an essential survival task during the characters' journey, reflecting their dire circumstances."}, {"id": "CÁNON", "label": "CÁNON", "type": "GEO", "degree": 1, "frequency": 1, "description": "The cañon is the location where Jefferson Hope's companions are waiting for him, connected to his silver prospecting venture."}, {"id": "CHOSEN PEOPLE", "label": "CHOSEN PEOPLE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Chosen People is the name of the group associated with the Church that experienced a schism."}, {"id": "FATHER OF DREBBER", "label": "FATHER OF DREBBER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The father of Drebber is indirectly referenced as the victim of Jefferson Hope’s vengeance."}, {"id": "DAUGHTER OF DREBBER", "label": "DAUGHTER OF DREBBER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The daughter of Drebber is indirectly referenced as the victim of Jefferson Hope’s vengeance."}, {"id": "MAGISTRATES", "label": "MAGISTRATES", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The magistrates are the legal authority responsible for overseeing Jefferson Hope's case and proceedings in court."}, {"id": "TRIBUNAL", "label": "TRIBUNAL", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The tribunal is the higher legal authority where Jefferson Hope was summoned for severe judgment."}, {"id": "CELL", "label": "CELL", "type": "GEO", "degree": 1, "frequency": 1, "description": "The cell is the holding location where Jefferson Hope was kept after his capture and where he ultimately died."}], "edges": [{"source": "JEFFERSON HOPE", "target": "BIGHORN", "weight": 9.0, "description": "Jefferson Hope's hunting of the big-horn signifies a crucial moment in his efforts to provide for his companions, connecting him directly to the event of the hunt"}, {"source": "JEFFERSON HOPE", "target": "CARSON", "weight": 8.0, "description": "Jefferson Hope is leading the escape with the goal of reaching Carson for safety"}, {"source": "SENTINELS", "target": "JEFFERSON HOPE", "weight": 8.0, "description": "Jefferson Hope and his group encounter Sentinels while trying to pass through the jurisdiction controlled by the Saints"}, {"source": "HOLY FOUR", "target": "JEFFERSON HOPE", "weight": 8.0, "description": "The Holy Four has issued a warrant against Jefferson Hope for assisting the Ferriers"}, {"source": "COWPER", "target": "JEFFERSON HOPE", "weight": 8.0, "description": "Cowper recognizes Jefferson Hope and warns him about the dangers he faces due to the warrant against him"}, {"source": "JEFFERSON HOPE", "target": "FOOD", "weight": 8.0, "description": "Jefferson Hope's retrieval of food is critical for the survival of the group, establishing him as the provider during their escape"}, {"source": "JEFFERSON HOPE", "target": "CELL", "weight": 7.0, "description": "Jefferson Hope was detained in the cell where he later died"}, {"source": "JEFFERSON HOPE", "target": "TRIBUNAL", "weight": 7.0, "description": "Jefferson Hope was summoned before the tribunal for strict justice following his capture"}, {"source": "JEFFERSON HOPE", "target": "HOLY FOUR", "weight": 7.0, "description": "Jefferson Hope referred to the Holy Four for permission to pass, indicating a respect for this authority during their escape"}, {"source": "JEFFERSON HOPE", "target": "FATHER OF DREBBER", "weight": 7.0, "description": "Jefferson Hope’s actions are motivated by the death of Drebber's father, whom he believes is responsible for his fiancée's death."}, {"source": "JEFFERSON HOPE", "target": "BEETLING CRAG", "weight": 7.0, "description": "Jefferson Hope and his companions sought shelter at the beetling crag during their journey, indicating its importance as a refuge"}, {"source": "JEFFERSON HOPE", "target": "COWPER", "weight": 6.0, "description": "Jefferson Hope approached Cowper to inquire about Lucy Ferrier's fate, indicating their previous relationship and the urgency of Hope's quest."}, {"source": "JEFFERSON HOPE", "target": "MAGISTRATES", "weight": 6.0, "description": "Jefferson Hope was to appear before the magistrates for his trial regarding the life he had taken"}, {"source": "JEFFERSON HOPE", "target": "RAVINES", "weight": 6.0, "description": "Jefferson Hope's navigation through the ravines underscores the perilous nature of his journey back to his companions"}, {"source": "JEFFERSON HOPE", "target": "OLD MAN", "weight": 6.0, "description": "The old man is waiting alongside Lucy for Jefferson Hope's return, indicating a connection through shared survival efforts"}, {"source": "JEFFERSON HOPE", "target": "CÁNON", "weight": 5.0, "description": "Jefferson Hope leaves to meet his companions waiting for him at the cañon"}, {"source": "JEFFERSON HOPE", "target": "NEVADA MOUNTAINS", "weight": 5.0, "description": "Jefferson Hope was prospecting for silver in the Nevada Mountains"}, {"source": "COWPER", "target": "HOLY FOUR", "weight": 4.0, "description": "Cowper acknowledges the authority of the Holy Four, indicating their power within the Mormon community"}, {"source": "OLD MAN", "target": "RAVINES", "weight": 1.0, "description": "The old man is likely affected by the conditions of the ravines as he awaits Jefferson Hope, emphasizing the challenges they face"}, {"source": "JEFFERSON HOPE", "target": "EAGLE CAÑON", "weight": 1.0, "description": "Jefferson Hope retraced his steps to Eagle Cañon, linking his journey of revenge to this geographical location."}, {"source": "DARK JAGGED PEAKS", "target": "JEFFERSON HOPE", "weight": 1.0, "description": "Jefferson Hope leads the group through a rugged pass defined by the Dark Jagged Peaks"}, {"source": "JEFFERSON HOPE", "target": "CHOSEN PEOPLE", "weight": 1.0, "description": "Jefferson Hope's conflict arises from the schism within the Chosen People, which involves Drebber and Stangerson"}, {"source": "EAGLE CAÑON", "target": "JEFFERSON HOPE", "weight": 1.0, "description": "Eagle Cañon is the location where Jefferson Hope found the horses for their escape"}, {"source": "JEFFERSON HOPE", "target": "DAUGHTER OF DREBBER", "weight": 1.0, "description": "Jefferson Hope’s quest for revenge is directly linked to the death of Drebber's daughter, whom he loved."}, {"source": "JEFFERSON HOPE", "target": "SENTINELS", "weight": 1.0, "description": "Jefferson Hope is aware of the sentinels while planning the escape"}, {"source": "JEFFERSON HOPE", "target": "SILVER MINES", "weight": 1.0, "description": "Jefferson Hope's plan to work on silver mines is directly tied to his returns to Lucy Ferrier"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

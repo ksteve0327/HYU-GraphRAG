@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BASKERVILLE HALL">
+      <data key="d0">BASKERVILLE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">28</data>
+      <data key="d3">22</data>
+      <data key="d4">Baskerville Hall is a large and ancient residence, notable for its gloomy atmosphere and a pervasive sense of foreboding that surrounds its rich history. Situated within a melancholy landscape, the estate features two thin towers that rise above the desolate moorland, marking it as the only sign of human presence in an otherwise remote setting. This ancestral home has been the residence of the Baskerville family for over five hundred years and is deeply intertwined with their lineage and tradit...</data>
+    </node>
+    <node id="STAFF">
+      <data key="d0">STAFF</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The staff refers to the household servants at Baskerville Hall, including Barrymore and his wife</data>
+    </node>
+    <node id="THE CURSE OF THE BASKERVILLES">
+      <data key="d0">THE CURSE OF THE BASKERVILLES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Curse of the Baskervilles refers to the legend and narrative connected to the Baskerville family, particularly surrounding the mysterious events leading to the death of Sir Charles Baskerville.</data>
+    </node>
+    <node id="THE GERMAN">
+      <data key="d0">THE GERMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The German is a character who is mentioned in the context of an inquiry but is not directly involved in the main events.</data>
+    </node>
+    <node id="IVY">
+      <data key="d0">IVY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Ivy is a plant growing on the walls of Baskerville Hall, contributing to the gothic atmosphere of the setting.</data>
+    </node>
+    <node id="CHIMING CLOCK">
+      <data key="d0">CHIMING CLOCK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The chiming clock signifies the passage of time within Baskerville Hall, marking the hours and adding to the eerie silence of the surroundings.</data>
+    </node>
+    <edge source="BASKERVILLE HALL" target="STAFF">
+      <data key="d5">8.0</data>
+      <data key="d6">The staff has been employed at Baskerville Hall for generations to maintain the household</data>
+    </edge>
+    <edge source="BASKERVILLE HALL" target="THE CURSE OF THE BASKERVILLES">
+      <data key="d5">6.0</data>
+      <data key="d6">Baskerville Hall is the setting for the events of The Curse of the Baskervilles, making it central to the family legend.</data>
+    </edge>
+    <edge source="BASKERVILLE HALL" target="IVY">
+      <data key="d5">6.0</data>
+      <data key="d6">The ivy growing on the walls of Baskerville Hall enhances the gothic and mysterious atmosphere of the location</data>
+    </edge>
+    <edge source="BASKERVILLE HALL" target="THE GERMAN">
+      <data key="d5">1.0</data>
+      <data key="d6">The German offers information about incidents that occur at Baskerville Hall, although he is not directly part of the investigation</data>
+    </edge>
+    <edge source="BASKERVILLE HALL" target="CHIMING CLOCK">
+      <data key="d5">1.0</data>
+      <data key="d6">The chiming clock contributes to the setting of Baskerville Hall by emphasizing the stillness and silence during the night</data>
+    </edge>
+  </graph>
+</graphml>

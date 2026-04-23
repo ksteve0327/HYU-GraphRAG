@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TONGA">
+      <data key="d0">TONGA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Tonga is a multifaceted character who plays a significant role in the narrative. He is depicted as a small and weak black fellow, known for his resourcefulness and loyalty. Throughout the story, Tonga brings with him various possessions, notably a long bamboo spear, which underscores his connection to his heritage as an Andaman Islander.
+
+In the plot, Tonga serves as a devoted companion to the narrator, aiding in his escape and becoming a faithful mate during their shared adventure. Despite his...</data>
+    </node>
+    <node id="SHOLTO">
+      <data key="d0">SHOLTO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Sholto is a person involved in a case that Athelney Jones has been investigating.</data>
+    </node>
+    <node id="OLD WHARF">
+      <data key="d0">OLD WHARF</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Old Wharf is a location mentioned for the planned escape, described as unguarded and crucial for the escape plan.</data>
+    </node>
+    <node id="FOUR">
+      <data key="d0">FOUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sign of the four refers to a group of characters related to the narrator's adventurous past and the treasure they sought.</data>
+    </node>
+    <edge source="TONGA" target="SHOLTO">
+      <data key="d5">6.0</data>
+      <data key="d6">Tonga was part of the adventure looking for Sholto and his treasure</data>
+    </edge>
+    <edge source="TONGA" target="OLD WHARF">
+      <data key="d5">5.0</data>
+      <data key="d6">Tonga is involved in the escape plan that centers around the Old Wharf for picking up the narrator</data>
+    </edge>
+    <edge source="SHOLTO" target="FOUR">
+      <data key="d5">1.0</data>
+      <data key="d6">The sign of the four is linked to their quest for Sholto's jewels</data>
+    </edge>
+  </graph>
+</graphml>

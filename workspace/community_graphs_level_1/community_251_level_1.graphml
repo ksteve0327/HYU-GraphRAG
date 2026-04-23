@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MUSGRAVE RITUAL">
+      <data key="d0">MUSGRAVE RITUAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">The Musgrave Ritual is an intricate family ceremony practiced by the Musgrave family, marking the transition to adulthood for each member. This ritual is distinctive for its series of questions and answers that the young Musgraves must navigate, emphasizing the importance of heritage and the passage of knowledge through generations.
+
+In addition to its familial significance, the Musgrave Ritual is also linked to a series of mysterious events that transpire at Hurlstone, the family estate. Speci...</data>
+    </node>
+    <node id="CROWN OF THE KINGS OF ENGLAND">
+      <data key="d0">CROWN OF THE KINGS OF ENGLAND</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The ancient crown is a historical artifact that symbolizes the monarchy of England, specifically associated with the royal Stuarts. It was once worn by the kings and is tied to the event of Charles II's eventual restoration.</data>
+    </node>
+    <node id="CHARLES II">
+      <data key="d0">CHARLES II</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Charles II was the king of England who was restored to the throne, associated with the historical significance of the crown and its connection to royal authority.</data>
+    </node>
+    <node id="STUARTS">
+      <data key="d0">STUARTS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Stuarts were a royal family dynasty that ruled England, directly connected to the monarchy and the crown's history.</data>
+    </node>
+    <edge source="MUSGRAVE RITUAL" target="CROWN OF THE KINGS OF ENGLAND">
+      <data key="d5">8.0</data>
+      <data key="d6">The Musgrave Ritual narratively connects to the crown as it outlines the history and significance of reclaiming the crown</data>
+    </edge>
+    <edge source="CROWN OF THE KINGS OF ENGLAND" target="CHARLES II">
+      <data key="d5">8.0</data>
+      <data key="d6">Charles II is directly related to the primary historical artifact, the crown, representing his monarchy and legitimacy</data>
+    </edge>
+    <edge source="CROWN OF THE KINGS OF ENGLAND" target="STUARTS">
+      <data key="d5">1.0</data>
+      <data key="d6">The Stuart dynasty is historically linked to the crown, with several Stuart kings having worn the crown</data>
+    </edge>
+    <edge source="CHARLES II" target="STUARTS">
+      <data key="d5">9.0</data>
+      <data key="d6">Charles II was a member of the royal Stuart family and represented the restoration of the Stuart monarchy</data>
+    </edge>
+  </graph>
+</graphml>

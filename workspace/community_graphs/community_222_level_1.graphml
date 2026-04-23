@@ -1,0 +1,329 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR HENRY BASKERVILLE">
+      <data key="d0">SIR HENRY BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">33</data>
+      <data key="d3">18</data>
+      <data key="d4">Sir Henry Baskerville is a young baronet and the central character in the narrative who embodies the conundrums connected to his ancestral estate and its ominous legacy. He arrives in London from Canada to claim his inheritance, following the mysterious death of his uncle, Sir Charles Baskerville, which sets the stage for a series of unsettling events tied to the Baskerville family. Sir Henry is characterized as alert and dark-eyed, illustrating his engaged and determined personality as he navi...</data>
+    </node>
+    <node id="DR. MORTIMER">
+      <data key="d0">DR. MORTIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">28</data>
+      <data key="d3">24</data>
+      <data key="d4">Dr. Mortimer is a prominent character in the narrative surrounding the mysterious events at Baskerville Hall, assisting Mr. Holmes and Sir Henry Baskerville in their investigation. He is introduced as a learned man and a local physician in Grimpen, Dartmoor, who was previously a house-surgeon at Charing Cross Hospital. Dr. Mortimer has a close relationship with the Baskerville family, having been a friend and medical attendant to Sir Charles Baskerville. His medical insight is invaluable, provi...</data>
+    </node>
+    <node id="BASKERVILLE">
+      <data key="d0">BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">1</data>
+      <data key="d4">Baskerville is an individual who is being closely followed and is central to the plot, hinting at mystery surrounding his character.</data>
+    </node>
+    <node id="NORTHUMBERLAND HOTEL">
+      <data key="d0">NORTHUMBERLAND HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">The Northumberland Hotel is a lodging establishment prominently associated with Sir Henry Baskerville, who is currently staying there during his time in London. This hotel serves as a significant location in the narrative concerning Sir Henry, particularly in the context of an investigation where it is highlighted as a site of interest. Prior to his journey to Devonshire, Sir Henry has chosen the Northumberland Hotel as his temporary residence, indicating its role not only as a place for accomm...</data>
+    </node>
+    <node id="STEVE DIXIE">
+      <data key="d0">STEVE DIXIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Steve Dixie is a character described as a bruiser who confronts Sherlock Holmes, displaying intimidation and aggression.</data>
+    </node>
+    <node id="PERKINS">
+      <data key="d0">PERKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Perkins is a multifaceted character who plays several roles in relation to notable figures and events. He is primarily recognized as a groom sent by Barrymore to inform Dr. Mortimer about the death of Sir Charles. This task underscores Perkins's involvement in significant developments surrounding the death, connecting him to both Barrymore and Dr. Mortimer in a context of urgency and concern.
+
+In addition to his role as a groom, Perkins also serves as a driver. In this capacity, he provides Dr....</data>
+    </node>
+    <node id="LONG DOWN">
+      <data key="d0">LONG DOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Long Down is a significant archaeological site where Dr. Mortimer is conducting excavations of a prehistoric barrow. This location has garnered attention due to the discovery of Neolithic remains, which hold considerable importance in understanding the historical context and events surrounding the area. The excavations being carried out by Dr. Mortimer aim to uncover valuable insights about the prehistoric era, making Long Down a key site for both research and historical relevance.</data>
+    </node>
+    <node id="MRS. OLDMORE">
+      <data key="d0">MRS. OLDMORE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Oldmore is an invalid lady who resides at the Northumberland Hotel. She is notably mentioned in connection with her husband, who was a former mayor, highlighting her ties to local history and stature. Although she primarily stays at the hotel when she is in town, her circumstances as an invalid indicate she may require assistance and support during her visits. Despite her health challenges, Mrs. Oldmore's presence at the hotel suggests she maintains a level of engagement with the community...</data>
+    </node>
+    <node id="LAFTER HALL">
+      <data key="d0">LAFTER HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Lafter Hall is a significant location referenced in the narrative concerning an ongoing investigation. It is the residence of Mr. Frankland, a local figure with notable connections to the area where Sir Charles Baskerville lived. This residence is situated approximately four miles south of the primary characters involved in the story. Mr. Frankland's role in the case is deemed crucial, as he is described as an unknown factor whose potential influence or insights might shed light on the unfoldin...</data>
+    </node>
+    <node id="WATERLOO STATION">
+      <data key="d0">WATERLOO STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Waterloo Station is a prominent railway and transport hub located in London, notable for its historical significance and high volume of commuter traffic. It serves as a key interchange for both railway and underground services, facilitating travel across the city and beyond. The station holds literary relevance as well, having been the last seen location of the iconic character Mr. Sherlock Holmes, as recounted by a cabman in Arthur Conan Doyle's stories. Furthermore, Waterloo Station acts as a...</data>
+    </node>
+    <node id="HOTEL">
+      <data key="d0">HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The HOTEL serves as a crucial setting in the narrative involving Sir Henry Baskerville, who is currently residing there while dealing with the troubling matter of his missing belongings. This establishment becomes pivotal not just for Sir Henry's personal challenges, but also in the broader context of an investigation led by Mr. Holmes. Holmes suspects that a significant message relevant to the case was composed at the hotel, suggesting it is a temporary but critical location for the writer. Th...</data>
+    </node>
+    <node id="MERIPIT HOUSE">
+      <data key="d0">MERIPIT HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Merripit House is a bleak moorland house that serves as a residence in the story, reflecting a melancholy atmosphere.</data>
+    </node>
+    <node id="DEVON">
+      <data key="d0">DEVON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Devon is a county in England, known for its countryside and significant to the Baskerville family's history.</data>
+    </node>
+    <node id="MR. FRANKLAND">
+      <data key="d0">MR. FRANKLAND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Frankland is a litigious individual residing at Lafter Hall. He is characterized as elderly and choleric, displaying a passionate interest in British law. Known for his tendency to engage in legal disputes, Mr. Frankland's litigious nature has earned him a reputation in the vicinity. He is also a neighbor of Sir Henry Baskerville and is regarded as an unpredictable element in the ongoing investigation. His familiarity with legal matters and his propensity for conflict may influence the dyna...</data>
+    </node>
+    <node id="BAKERVILLE HALL">
+      <data key="d0">BAKERVILLE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Baskerville Hall is the ancestral home of the Baskerville family, renowned for its significant historical and personal importance, particularly to Sir Henry Baskerville. This grand estate serves as both the residence of Sir Henry and a pivotal setting for crucial events in the ongoing investigation surrounding the mysterious circumstances tied to the family legacy. The hall embodies the rich heritage of the Baskerville lineage, while also acting as the backdrop against which critical developmen...</data>
+    </node>
+    <node id="DAMP GROUND">
+      <data key="d0">DAMP GROUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The event involves the evening conditions described as damp, affecting the behavior and decisions of characters like Sir Henry Baskerville when outdoors.</data>
+    </node>
+    <node id="ANONYMOUS SOURCE">
+      <data key="d0">ANONYMOUS SOURCE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The anonymous source is referred to as the sender of the warning message to Sir Henry Baskerville, urging him to keep away from the moor.</data>
+    </node>
+    <node id="FOULMIRE">
+      <data key="d0">FOULMIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Foulmire is a moorland farmhouse situated in the vicinity of significant investigation activities. This farmhouse is characterized by its rugged location along a rough moorland track, which serves as a route for Dr. Mortimer as he travels to the nearby Baskerville Hall. The farmhouse's setting within the moorland contributes to its distinctive rural appeal, situated amidst the dramatic landscape that is typical of the region. This location not only provides a backdrop for investigations but als...</data>
+    </node>
+    <node id="THEOPHILUS JOHNSON">
+      <data key="d0">THEOPHILUS JOHNSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Theophilus Johnson is a coal-owner and guest at the Northumberland Hotel.</data>
+    </node>
+    <node id="DO WE PROGRESS?">
+      <data key="d0">DO WE PROGRESS?</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Do We Progress? is an essay authored by Dr. Mortimer published in the Journal of Psychology in March 1883.</data>
+    </node>
+    <node id="SOME FREAKS OF ATAVISM">
+      <data key="d0">SOME FREAKS OF ATAVISM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Some Freaks of Atavism is an essay authored by Dr. Mortimer published in the Lancet in 1882.</data>
+    </node>
+    <node id="JACKSON PRIZE">
+      <data key="d0">JACKSON PRIZE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Jackson Prize is an award for Comparative Pathology won by Dr. Mortimer for his essay.</data>
+    </node>
+    <node id="COBS">
+      <data key="d0">COBS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cobs refer to the horses that were pulling the wagonette used by Sir Henry Baskerville and his companions during their journey.</data>
+    </node>
+    <node id="DEVONSCAPE">
+      <data key="d0">DEVONSCAPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Devon landscape is characterized by lush vegetation and rural environment that forms an important backdrop for the story.</data>
+    </node>
+    <node id="HOLBORN BAR">
+      <data key="d0">HOLBORN BAR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Holborn Bar is a location mentioned where the killing of young Perkins occurred.</data>
+    </node>
+    <node id="BULL RING">
+      <data key="d0">BULL RING</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bull Ring is referenced as a location in Birmingham where Steve Dixie was training.</data>
+    </node>
+    <node id="NEOLITHIC SKULL">
+      <data key="d0">NEOLITHIC SKULL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Neolithic skull is an ancient artifact discovered by Dr. Mortimer during his excavation at Long Down.</data>
+    </node>
+    <edge source="SIR HENRY BASKERVILLE" target="DR. MORTIMER">
+      <data key="d5">45.0</data>
+      <data key="d6">Dr. Mortimer plays a critical role in the investigation surrounding Sir Charles Baskerville's death and is deeply connected to Sir Henry Baskerville, the heir to the Baskerville estate. He initiates discussions regarding the Baskerville lineage, providing important historical context that informs the ongoing inquiries into the case. Dr. Mortimer informs Stapleton about Sir Henry's impending arrival, underscoring the connections between various figures involved in the investigation.
+
+Upon Sir He...</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="NORTHUMBERLAND HOTEL">
+      <data key="d5">12.0</data>
+      <data key="d6">Sir Henry Baskerville has arrived in London and has booked a room at the Northumberland Hotel. This hotel serves as a central location for the unfolding events surrounding his visit. During his stay, Sir Henry is waiting for the renowned detectives, Holmes and Watson, to assist him with his concerns. The Northumberland Hotel provides a convenient and strategic base for Sir Henry as he navigates the mysteries that await him in the city.</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="ANONYMOUS SOURCE">
+      <data key="d5">10.0</data>
+      <data key="d6">The anonymous source sent a warning message to Sir Henry Baskerville urging him to keep away from the moor</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="BAKERVILLE HALL">
+      <data key="d5">9.0</data>
+      <data key="d6">Baskerville Hall is the ancestral home of Sir Henry, which is central to the family's legacy and the investigation surrounding it</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="MERIPIT HOUSE">
+      <data key="d5">7.0</data>
+      <data key="d6">Merripit House serves as a residence for those involved in the storyline revolving around Sir Henry's mysteries</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="WATERLOO STATION">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir Henry is arriving at Waterloo Station, which is a significant location in the narrative.</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="HOTEL">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir Henry is currently a guest at the hotel where he is experiencing issues with his missing boot</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="DEVON">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir Henry Baskerville has a strong connection to Devon as it is his home county</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="MRS. OLDMORE">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir Henry has prior knowledge of Mrs. Oldmore due to her connections to Gloucester and past visits to the hotel</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir Henry Baskerville is part of the historical lineage connected to the Baskerville area</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="COBS">
+      <data key="d5">4.0</data>
+      <data key="d6">The cobs are the horses associated with Sir Henry's transportation during his return to Baskerville Hall</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="PERKINS">
+      <data key="d5">4.0</data>
+      <data key="d6">Perkins was suggested to be present to enhance safety for the Stapletons, showing Sir Henry's concern for their well-being</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="DAMP GROUND">
+      <data key="d5">3.0</data>
+      <data key="d6">Sir Henry remarks upon the conditions of the ground during his experiences in London, which relate to the humorous incident he describes to Holmes.</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="LONG DOWN">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. Mortimer is excavating a barrow located at Long Down, leading to his discovery of a prehistoric skull</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="NEOLITHIC SKULL">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Mortimer discovered the Neolithic skull during his excavation, which brings him great joy</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="PERKINS">
+      <data key="d5">6.0</data>
+      <data key="d6">Perkins provides Dr. Mortimer with information about Selden being on the loose, establishing a direct narrative link between them.</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="FOULMIRE">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Mortimer drives through the rough moorland track leading to Foulmire, indicating proximity and connection.</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Mortimer is closely associated with Baskerville, impacting the unfolding events in the narrative.</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="SOME FREAKS OF ATAVISM">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Mortimer authored the essay titled Some Freaks of Atavism</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="JACKSON PRIZE">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Mortimer has won the Jackson Prize for Comparative Pathology</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="MR. FRANKLAND">
+      <data key="d5">3.0</data>
+      <data key="d6">Mr. Frankland shows interest in Dr. Mortimer's excavation, highlighting his litigious nature and potential prosecution of Dr. Mortimer</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="DO WE PROGRESS?">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Mortimer authored the essay titled Do We Progress?</data>
+    </edge>
+    <edge source="BASKERVILLE" target="NORTHUMBERLAND HOTEL">
+      <data key="d5">8.0</data>
+      <data key="d6">Baskerville is staying at the Northumberland Hotel, which makes it a key location in the investigation surrounding him.</data>
+    </edge>
+    <edge source="NORTHUMBERLAND HOTEL" target="THEOPHILUS JOHNSON">
+      <data key="d5">5.0</data>
+      <data key="d6">Theophilus Johnson is a guest at the Northumberland Hotel</data>
+    </edge>
+    <edge source="NORTHUMBERLAND HOTEL" target="MRS. OLDMORE">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Oldmore is also a guest at the Northumberland Hotel</data>
+    </edge>
+    <edge source="STEVE DIXIE" target="PERKINS">
+      <data key="d5">7.0</data>
+      <data key="d6">The discussion around Perkins' death implies a potential involvement of Steve Dixie in criminal activities affecting Perkins</data>
+    </edge>
+    <edge source="STEVE DIXIE" target="BULL RING">
+      <data key="d5">1.0</data>
+      <data key="d6">The Bull Ring is where Steve Dixie was training, indicating it as part of his background</data>
+    </edge>
+    <edge source="PERKINS" target="HOLBORN BAR">
+      <data key="d5">6.0</data>
+      <data key="d6">The Holborn Bar is the location associated with the killing of young Perkins, linking them together</data>
+    </edge>
+    <edge source="MRS. OLDMORE" target="HOTEL">
+      <data key="d5">1.0</data>
+      <data key="d6">Mrs. Oldmore frequently visits the hotel when in town</data>
+    </edge>
+    <edge source="LAFTER HALL" target="MR. FRANKLAND">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Frankland lives at Lafter Hall, a location described in the narrative</data>
+    </edge>
+    <edge source="DEVON" target="DEVONSCAPE">
+      <data key="d5">1.0</data>
+      <data key="d6">The geographical area of Devon is characterized by its beautiful landscapes, which affect the events described in the narrative</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,603 @@
+{
+  "community": 221,
+  "level": 1,
+  "parent": 23,
+  "size": 34,
+  "title": "Princetown and Baskerville Mystery Community",
+  "summary": "The community surrounding Princetown involves significant entities linked to a series of criminal events, particularly focusing on the investigation of the mysterious circumstances surrounding Sir Charles Baskerville's death, the escape of convict Selden, and the various characters intertwined in this complex narrative. Key figures such as Sir Henry Baskerville and Barrymore play critical roles within this investigative context, marking Princetown as a focal point of concern and intrigue.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SIR HENRY",
+      "label": "SIR HENRY",
+      "type": "PERSON",
+      "degree": 47,
+      "frequency": 33,
+      "description": "Sir Henry is a prominent character and the new baronet of the Baskerville family, deeply embroiled in a complex web of mystery and danger associated with his ancestral home, Baskerville Hall. He returns to his estate filled with unease and a sense of foreboding, largely due to the infamous legend of the Hound of the Baskervilles, which has been intertwined with his family's legacy. Concerned for his safety, Sir Henry grapples with both supernatural fears and tangible threats from dangerous indi..."
+    },
+    {
+      "id": "MOOR",
+      "label": "MOOR",
+      "type": "GEO",
+      "degree": 29,
+      "frequency": 21,
+      "description": "The \"moor\" serves as a central and significant geographical feature in the narrative surrounding the events of the Baskerville family, embodying an atmosphere of desolation, mystery, and danger. It is characterized as a rugged, barren landscape, marked by fog and a sense of foreboding, where many crucial events unfold, such as supernatural sightings linked to the Baskerville demon and the tragic occurrences surrounding the deaths of characters like Sir Charles Baskerville and Selden.\n\nThis vast..."
+    },
+    {
+      "id": "BARRYMORE",
+      "label": "BARRYMORE",
+      "type": "PERSON",
+      "degree": 29,
+      "frequency": 17,
+      "description": "Barrymore is a significant character in the narrative surrounding Sir Charles Baskerville's mysterious death and the events that follow. He serves as the butler of Baskerville Hall, where he has dutifully served the Baskerville family, exhibiting a respectable demeanor characterized by his full black beard. In this role, Barrymore is responsible for overseeing the household and its functions, and he possesses considerable knowledge about the family's history and the estate itself.\n\nHis involvem..."
+    },
+    {
+      "id": "SELEN",
+      "label": "SELEN",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 5,
+      "description": "Selden is a pivotal character in the ongoing narrative, central to the investigation concerning a mysterious stranger and the death of Sir Charles. He is identified as an escaped convict from Princetown, which adds a layer of complexity to his portrayal. His death, which occurred on the moor, is reported to have significant implications for the case, making him a person of interest in the unfolding events. Additionally, Selden's connection to Sir Charles is emphasized, as he is mentioned in rel..."
+    },
+    {
+      "id": "THE MOOR",
+      "label": "THE MOOR",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "The Moor is a pivotal geographical area central to the narrative, particularly regarding the character Selden, who is believed to be in hiding there. This region is marked by its bleak, cold, and shelterless landscape, which adds an atmosphere of desolation and intrigue to the story. The harsh environment of the moor serves as both a physical setting and a metaphorical backdrop for significant thoughts and imaginings that arise during the investigation.\n\nThe danger posed by Selden's presence in..."
+    },
+    {
+      "id": "SELDEN",
+      "label": "SELDEN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Selden is a man with a notorious reputation as an escaped convict, widely recognized as the Notting Hill murderer. His violent past has instilled fear among the local populace, marking him as a public danger. Following his escape from Princetown, he became a figure of significant concern, drawing attention from law enforcement and the community alike.\n\nRecent events have culminated in Selden being found dead on the moor, with reports suggesting that he may have broken his neck. The circumstance..."
+    },
+    {
+      "id": "MRS. BARRYMORE",
+      "label": "MRS. BARRYMORE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mrs. Barrymore is the wife of Barrymore, the butler, and is characterized by a heavy and respectable demeanor that suggests deeper, unspoken issues. She is deeply concerned about her brother, who is in a precarious situation, which adds to the emotional weight she carries. Signs of distress are evident in her appearance; she has swollen eyes, indicating that she may have been weeping for an undisclosed reason. This combination of her worries about her brother and her emotional state hints at a ..."
+    },
+    {
+      "id": "CONVICT",
+      "label": "CONVICT",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The convict is a pivotal character within the narrative, playing a crucial role in the unfolding events. Initially, he is depicted as a figure being pursued by Sir Henry and another character, navigating through the expansive moor landscape in an attempt to escape. This pursuit establishes a tense atmosphere, heightening the stakes surrounding the convict's fate.\n\nHowever, the convict's significance extends beyond the immediate chase. He is also described as a deceased character whose death has..."
+    },
+    {
+      "id": "BARONET",
+      "label": "BARONET",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "The Baronet is a character woven into a narrative featuring themes of mystery and intrigue. He is involved in investigating a conspiracy linked to a mysterious signal that is transmitted at night, which adds an element of suspense to the storyline. The Baronet's noble status is reflective of the social dynamics present in the tale, highlighting the significance of class and position in the unfolding events.\n\nResiding in Baskerville Hall, the Baronet is characterized as an unnamed nobleman who p..."
+    },
+    {
+      "id": "UNKNOWN BROTHER",
+      "label": "UNKNOWN BROTHER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unnamed brother of the woman who opposes Sir Henry's attentions toward her, displaying anger and hostility during their encounter."
+    },
+    {
+      "id": "SEL D BARRYMORE",
+      "label": "SEL D BARRYMORE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Selden is the escaped convict and brother of Mrs. Barrymore, who is starving on the moor and is the reason for the signals being sent."
+    },
+    {
+      "id": "COUNTY",
+      "label": "COUNTY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The county serves as the geographical location where Sir Henry experiences his romantic dilemmas and interactions with the unknown woman and her brother."
+    },
+    {
+      "id": "UNKNOWN WOMAN",
+      "label": "UNKNOWN WOMAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unnamed woman is the object of Sir Henry's affections, evoking strong emotions from both Sir Henry and her brother."
+    },
+    {
+      "id": "PRINCETOWN",
+      "label": "PRINCETOWN",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Princetown is a significant location linked to various events, particularly concerning a missing convict. It serves as a critical point of interest in the investigation surrounding this incident. Authorities have been advised to notify the situation in Princetown, emphasizing its relevance in the case.\n\nAdditionally, Princetown is associated with Holmes, who has sent a report from this location regarding the ongoing investigation. This highlights Princetown's role not only as a geographical mar..."
+    },
+    {
+      "id": "NOTTING HILL CRIMINAL",
+      "label": "NOTTING HILL CRIMINAL",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Notting Hill criminal is an escaped convict causing concern among the local householders, representing a threat in the area."
+    },
+    {
+      "id": "STAPLETONS",
+      "label": "STAPLETONS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Stapletons are individuals referenced in the narrative, potentially linked to the unfolding events surrounding the mysteries and tensions present."
+    },
+    {
+      "id": "TOR",
+      "label": "TOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The tor is the jagged granite pinnacle mentioned in the text, playing a mysterious role in the narrative.\""
+    },
+    {
+      "id": "STONE HUTS",
+      "label": "STONE HUTS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stone huts on the moor serve as potential hiding places for the escaped convict, illustrating the rugged living conditions of the area."
+    },
+    {
+      "id": "CHAPTER XIII",
+      "label": "CHAPTER XIII",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Chapter XIII captures the ongoing investigation led by Holmes and Watson as they confront the details around Selden's death."
+    },
+    {
+      "id": "CLIFF",
+      "label": "CLIFF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cliff that overlooks the stone-strewn slope is where Sir Henry Baskerville's body was discovered."
+    },
+    {
+      "id": "GORSER BUSHES",
+      "label": "GORSER BUSHES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Gorse bushes outline the treacherous terrain of the moor surrounding the location of Sir Henry Baskerville's death."
+    },
+    {
+      "id": "BLACK TOR",
+      "label": "BLACK TOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Black Tor is a landmark on the moor mentioned as part of Frankland's observations."
+    },
+    {
+      "id": "STONE HUT",
+      "label": "STONE HUT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stone hut is a specific location among the old houses on the hillside where the mysterious stranger is believed to be hiding."
+    },
+    {
+      "id": "STRANGE CREATURE",
+      "label": "STRANGE CREATURE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The strange creature is an entity mentioned as possibly related to the mysterious occurrences on the moor, rumored to be a spectral hound."
+    },
+    {
+      "id": "CLEFT TOR",
+      "label": "CLEFT TOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cleft Tor is a geographical feature mentioned as the location where Selden may be hiding."
+    },
+    {
+      "id": "THE NIGHT",
+      "label": "THE NIGHT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The events described take place during a dark and windy night, creating a tense atmosphere for the characters involved."
+    },
+    {
+      "id": "BLACKNESS OF THE MOOR",
+      "label": "BLACKNESS OF THE MOOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The blackness of the moor is a geographical feature that adds to the eerie setting where Barrymore is seen acting suspiciously."
+    },
+    {
+      "id": "SOUTH AFRICAN GOLD",
+      "label": "SOUTH AFRICAN GOLD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "South African gold refers to the wealth that Sir Charles Baskerville received from South Africa, influencing the current state of Baskerville Hall."
+    },
+    {
+      "id": "FAMILY",
+      "label": "FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The family referred to is the Baskerville family who has lived in Baskerville Hall for five hundred years"
+    },
+    {
+      "id": "PEASANTS",
+      "label": "PEASANTS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The peasants refer to the local inhabitants who have folklore regarding the moor, including tales of the Hound of the Baskervilles."
+    },
+    {
+      "id": "OUTLYING FARMERS",
+      "label": "OUTLYING FARMERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The outlying farmers are local residents who feel relieved with the escape of the convict, representing community concerns about safety in the region."
+    },
+    {
+      "id": "NOTTING HILL",
+      "label": "NOTTING HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Notting Hill is a vibrant district located in London, known for its colorful streets, cultural diversity, and rich history. Within this area, Lower Burke Street is situated, contributing to the neighborhood’s unique character and local flavor. Notting Hill has gained wider recognition through its association with various cultural touchpoints, including the renowned Notting Hill Carnival and the famous film set in the district. \n\nHowever, Notting Hill also carries a more somber narrative, notabl..."
+    },
+    {
+      "id": "BOX-ROOM",
+      "label": "BOX-ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The box-room is a location within the setting where significant activities take place, influencing the dynamics between the characters."
+    },
+    {
+      "id": "LES HUGUENOTS",
+      "label": "LES HUGUENOTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Les Huguenots is an opera for which Watson and Henry plan to attend, signaling a desire to unwind after their stressful experiences."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARRYMORE",
+      "target": "SIR HENRY",
+      "weight": 32.0,
+      "description": "Barrymore serves as the butler of Baskerville Hall and plays a significant role in assisting Sir Henry in various matters related to the mysteries surrounding the estate and its past. Their relationship is primarily professional, marked by collaboration, as Barrymore provides valuable information to Sir Henry about the family portraits, augmenting their understanding of ancestral ties. \n\nIn a crucial moment, Barrymore affirms the truth concerning Selden's predicament, which alleviates Sir Henry..."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "MOOR",
+      "weight": 23.0,
+      "description": "Sir Henry is deeply engaged with the moor, a wild and treacherous landscape that serves as both a physical setting and a backdrop for his pursuits. He is currently navigating through the moor while actively chasing a convict, an endeavor that showcases his determination and courage. This pursuit illustrates Sir Henry's interaction with the moor's challenging terrain, which is often depicted as both alluring and perilous.\n\nHis connection to the moor extends beyond mere physical navigation; it al..."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "BARRYMORE",
+      "weight": 22.0,
+      "description": "Sir Henry and Dr. Watson are engaged in a clandestine investigation concerning Barrymore, who has been exhibiting suspicious behavior during the night. The two men suspect that Barrymore is involved in activities that warrant further scrutiny, prompting them to formulate a plan to secretly follow him. This initiative underscores their shared commitment to uncovering the truth behind Barrymore's enigmatic actions.\n\nAs tensions mount, Sir Henry takes a proactive approach by directly interrogating..."
+    },
+    {
+      "source": "MRS. BARRYMORE",
+      "target": "BARRYMORE",
+      "weight": 21.0,
+      "description": "Mrs. Barrymore is a pivotal character who expresses deep regret over her husband's situation and reveals her involvement in a conspiracy. As the wife of Barrymore, she resides in Baskerville Hall, a setting that serves as the backdrop for their domestic life. Their relationship is characterized by emotional complexity, influencing both characters' actions and decisions throughout the narrative. The depth of Mrs. Barrymore's feelings highlights the personal stakes involved in the events surround..."
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "SELEN",
+      "weight": 21.0,
+      "description": "In the narrative involving the characters Barrymore and Selden, the two individuals share a significant connection marked by Barrymore's assistance and support for Selden. Barrymore plays a pivotal role in facilitating Selden's escape, as he provides clothing that enables Selden to evade capture. This act establishes a bond of loyalty and trust between the two characters amidst a tense backdrop.\n\nAdditionally, Barrymore demonstrates his commitment to Selden's well-being by relaying critical inf..."
+    },
+    {
+      "source": "SELEN",
+      "target": "MOOR",
+      "weight": 17.0,
+      "description": "In the narrative involving SELEN and MOOR, significant events unfold that relate both to individual characters and the atmosphere of danger surrounding them. SELEN, an important figure in the story, highlights the presence of a stranger on the MOOR, which contributes to a sense of unease and tension within the plot. This revelation hints at potential threats and foreshadows future conflicts involving the characters.\n\nThe MOOR itself plays a crucial role as a setting where pivotal events transpi..."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "CONVICT",
+      "weight": 14.0,
+      "description": "Sir Henry is engaged in the pursuit of a convict, demonstrating his active role in the narrative alongside his companion, Watson. This pursuit signifies a direct relationship between Sir Henry's actions and the convict's character, indicating an intense focus on capturing or confronting the convict in their journey. Both Sir Henry and Watson's relentless chase highlights the significance of their actions within the storyline, driving the plot forward through their determination and commitment t..."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "SELDEN",
+      "weight": 13.0,
+      "description": "Sir Henry is a central figure within the context of a looming threat posed by Selden, who is perceived as a public danger. The discussions surrounding Sir Henry highlight his concerns regarding Selden's capture, suggesting that Selden represents a significant risk to both the public and Sir Henry himself. The timing of Sir Henry's return to Baskerville Hall is critical, as it coincides with the heightened danger associated with Selden's actions and presence. \n\nAs Sir Henry navigates the complex..."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "SELEN",
+      "weight": 9.0,
+      "description": "Sir Henry is determined to capture Selden due to the danger he poses to the community."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "THE MOOR",
+      "weight": 9.0,
+      "description": "Sir Henry decides to search the Moor to capture Selden, indicating his intent to address the threat posed by the convict."
+    },
+    {
+      "source": "THE MOOR",
+      "target": "SELEN",
+      "weight": 9.0,
+      "description": "Selden is hiding on the Moor, indicating his chosen area of refuge after escaping from prison."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "FAMILY",
+      "weight": 9.0,
+      "description": "Sir Henry is a member of the Baskerville family who has a long-standing history with Baskerville Hall"
+    },
+    {
+      "source": "NOTTING HILL CRIMINAL",
+      "target": "MOOR",
+      "weight": 9.0,
+      "description": "The Notting Hill criminal is believed to be hiding in the moor, posing a threat to the local residents"
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "MOOR",
+      "weight": 8.0,
+      "description": "Barrymore is a key character associated with the moor, expressing significant concern over its mysterious happenings that may impact Sir Henry Baskerville. As someone who is closely tied to the Baskerville estate, Barrymore's apprehensions highlight the dangers lurking within the moor's desolate landscape. He possesses insights into various unsettling occurrences, particularly those linked to an escaped convict, suggesting he has a deeper understanding of the threats that await Sir Henry. Barry..."
+    },
+    {
+      "source": "CONVICT",
+      "target": "MOOR",
+      "weight": 8.0,
+      "description": "The convict is fleeing across the moor, making the landscape integral to his escape"
+    },
+    {
+      "source": "SELDEN",
+      "target": "MOOR",
+      "weight": 8.0,
+      "description": "Selden's body was discovered on the moor, making this location integral to the event of his death."
+    },
+    {
+      "source": "SELEN",
+      "target": "PRINCETOWN",
+      "weight": 8.0,
+      "description": "Selden escaped from Princetown, making it a key location in the narrative"
+    },
+    {
+      "source": "MRS. BARRYMORE",
+      "target": "SEL D BARRYMORE",
+      "weight": 8.0,
+      "description": "Mrs. Barrymore is worried for her brother Selden, who is an escaped convict, showing familial ties and concern"
+    },
+    {
+      "source": "SELDEN",
+      "target": "NOTTING HILL",
+      "weight": 8.0,
+      "description": "Selden's identity as the Notting Hill murderer directly links his character to the place he committed his crimes."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "UNKNOWN WOMAN",
+      "weight": 8.0,
+      "description": "Sir Henry is in love with the unknown woman and wishes to marry her, expressing his feelings directly despite opposition from her brother."
+    },
+    {
+      "source": "OUTLYING FARMERS",
+      "target": "NOTTING HILL CRIMINAL",
+      "weight": 8.0,
+      "description": "The escape of the Notting Hill criminal has a direct impact on the safety concerns of the outlying farmers"
+    },
+    {
+      "source": "MOOR",
+      "target": "STRANGE CREATURE",
+      "weight": 7.0,
+      "description": "The moor is where rumors about the strange creature, a spectral hound, arise, indicating its presence in local lore."
+    },
+    {
+      "source": "UNKNOWN BROTHER",
+      "target": "SIR HENRY",
+      "weight": 7.0,
+      "description": "The unknown brother exhibits hostility towards Sir Henry for his romantic interest in his sister, which suggests a protective nature."
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "BARONET",
+      "weight": 7.0,
+      "description": "Barrymore is the butler serving the Baronet and is involved in a secretive matter concerning a signal he is sending at night"
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "SELDEN",
+      "weight": 7.0,
+      "description": "Barrymore advocates for Selden's safety and requests not to inform the police of his presence"
+    },
+    {
+      "source": "MOOR",
+      "target": "CLIFF",
+      "weight": 7.0,
+      "description": "The cliff is part of the geographical features of the moor where the murder took place."
+    },
+    {
+      "source": "NOTTING HILL CRIMINAL",
+      "target": "STONE HUTS",
+      "weight": 6.0,
+      "description": "The Notting Hill criminal could potentially hide in the stone huts, linking his actions to the geographic features of the area"
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "SEL D BARRYMORE",
+      "weight": 6.0,
+      "description": "Barrymore is indirectly involved in assisting Selden by holding a signal for him"
+    },
+    {
+      "source": "MOOR",
+      "target": "GORSER BUSHES",
+      "weight": 6.0,
+      "description": "Gorse bushes are found on the moor where Sir Henry Baskerville met his fate."
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "CONVICT",
+      "weight": 6.0,
+      "description": "Barrymore is suggested to have relevance to the convict's actions due to the potential private signal he may hold"
+    },
+    {
+      "source": "BARONET",
+      "target": "MOOR",
+      "weight": 5.0,
+      "description": "The baronet is involved with the mysteries that hover over the moor, particularly related to the family legend."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "TOR",
+      "weight": 5.0,
+      "description": "Sir Henry observes the figure on the tor while chasing the convict, highlighting the tor's significance in the narrative"
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "LES HUGUENOTS",
+      "weight": 5.0,
+      "description": "Sir Henry plans to attend the opera Les Huguenots with Dr. Watson, indicating a desire to engage in more normal and pleasant activities."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "STAPLETONS",
+      "weight": 5.0,
+      "description": "Sir Henry is familiar with the Stapletons, indicating a relationship based on shared knowledge of the events occurring in the story."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "MRS. BARRYMORE",
+      "weight": 5.0,
+      "description": "Sir Henry interacts with Mrs. Barrymore when she reveals her involvement in the situation, indicating her distress and the familial connection"
+    },
+    {
+      "source": "BOX-ROOM",
+      "target": "BARRYMORE",
+      "weight": 5.0,
+      "description": "Barrymore's presence in the box-room suggests a secretive behavior tied to the character's motivations in the storyline."
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "BLACKNESS OF THE MOOR",
+      "weight": 4.0,
+      "description": "Barrymore's actions in the midst of the blackness of the moor indicate a secretive and possibly ominous intent related to the geography."
+    },
+    {
+      "source": "SELEN",
+      "target": "SIR HENRY",
+      "weight": 4.0,
+      "description": "Selden's situation connects him to Sir Henry's circumstances as it involves an element of deception regarding identity and clothing"
+    },
+    {
+      "source": "PEASANTS",
+      "target": "MOOR",
+      "weight": 4.0,
+      "description": "The peasants have developed stories and beliefs about the phenomena of the moor, illustrating their connection to the land"
+    },
+    {
+      "source": "UNKNOWN BROTHER",
+      "target": "COUNTY",
+      "weight": 3.0,
+      "description": "The unknown brother also resides in the county, suggesting that he is involved in local societal dynamics concerning his sister and Sir Henry."
+    },
+    {
+      "source": "UNKNOWN WOMAN",
+      "target": "COUNTY",
+      "weight": 3.0,
+      "description": "The unknown woman is a resident of the county where the events surrounding her relationship with Sir Henry unfold."
+    },
+    {
+      "source": "CLEFT TOR",
+      "target": "SELEN",
+      "weight": 3.0,
+      "description": "Selden is believed to be hiding near Cleft Tor, making it a focal point for the search."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "CHAPTER XIII",
+      "weight": 1.0,
+      "description": "Chapter XIII provides key insights into Sir Henry's circumstances and ongoing investigation."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "SOUTH AFRICAN GOLD",
+      "weight": 1.0,
+      "description": "Sir Henry’s renovation efforts at Baskerville Hall have been financially supported by the wealth obtained from South African gold."
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "MRS. BARRYMORE",
+      "weight": 1.0,
+      "description": "Barrymore lies about the source of a sound heard during the night that suggests a connection between him and Mrs. Barrymore"
+    },
+    {
+      "source": "THE NIGHT",
+      "target": "SELEN",
+      "weight": 1.0,
+      "description": "The events of the night are critical as they involve the attempt to capture Selden while he is hiding."
+    },
+    {
+      "source": "BLACK TOR",
+      "target": "MOOR",
+      "weight": 1.0,
+      "description": "Black Tor is a prominent feature on the moor that Frankland uses for his observations about the boy and the convict."
+    },
+    {
+      "source": "STONE HUT",
+      "target": "MOOR",
+      "weight": 1.0,
+      "description": "The stone hut is located on the moor where a stranger is believed to be hiding"
+    },
+    {
+      "source": "UNKNOWN WOMAN",
+      "target": "UNKNOWN BROTHER",
+      "weight": 1.0,
+      "description": "The unknown woman is the sister of the unknown brother, indicating a familial relationship and the reason for the brother's protective behavior."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "PRINCETOWN",
+      "weight": 1.0,
+      "description": "Sir Henry intends to communicate with the people in Princetown regarding the missing convict"
+    },
+    {
+      "source": "CONVICT",
+      "target": "TOR",
+      "weight": 1.0,
+      "description": "The convict's escape takes him away from the tor, indicating the area is a part of his flight"
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "COUNTY",
+      "weight": 1.0,
+      "description": "Sir Henry is a baronet within the county and experiences personal conflict related to societal expectations and love interests there."
+    },
+    {
+      "source": "BARONET",
+      "target": "SEL D BARRYMORE",
+      "weight": 1.0,
+      "description": "The Baronet learns about the truth of Selden being the escaped convict that Mrs. Barrymore is trying to help"
+    }
+  ]
+}

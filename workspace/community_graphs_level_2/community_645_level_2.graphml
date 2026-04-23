@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CITY OF LONDON">
+      <data key="d0">CITY OF LONDON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">The City of London is recognized as a prominent financial district and serves as the operational base for Holder &amp; Stevenson, a notable firm within the area. Alexander Holder, associated with this entity, is a well-known figure in the City, indicating his significant presence and influence in the financial landscape. 
+
+In addition to its financial reputation, the City of London has also been the site of more serious incidents. Notably, there was a murder and robbery that involved Mawson &amp; Willi...</data>
+    </node>
+    <node id="MAWSON &amp; WILLIAMS">
+      <data key="d0">MAWSON &amp; WILLIAMS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Mawson &amp; Williams is a prominent financial house located in London, renowned for its dealings in significant securities and its wealth within the stock-broking sector. The firm is known to handle securities valued at over a million sterling, highlighting its substantial role in the financial market. Situated on Lombard Street, a renowned hub for banking and finance, Mawson &amp; Williams offers various services related to stock-broking.
+
+In addition to its reputable operations, Mawson &amp; Williams wa...</data>
+    </node>
+    <node id="HOLDER &amp; STEVENSON">
+      <data key="d0">HOLDER &amp; STEVENSON</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Holder &amp; Stevenson is the second-largest private banking concern in the City of London, co-founded by Alexander Holder.</data>
+    </node>
+    <edge source="CITY OF LONDON" target="MAWSON &amp; WILLIAMS">
+      <data key="d5">8.0</data>
+      <data key="d6">Mawson &amp; Williams is situated in the City of London, where the robbery and murder took place.</data>
+    </edge>
+    <edge source="CITY OF LONDON" target="HOLDER &amp; STEVENSON">
+      <data key="d5">8.0</data>
+      <data key="d6">Holder &amp; Stevenson conducts its banking operations in the City of London, establishing a geographic and operational relationship</data>
+    </edge>
+  </graph>
+</graphml>

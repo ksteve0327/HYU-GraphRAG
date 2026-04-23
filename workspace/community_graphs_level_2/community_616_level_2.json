@@ -1,0 +1,119 @@
+{
+  "community": 616,
+  "level": 2,
+  "parent": 267,
+  "size": 8,
+  "title": "Baron Gruner and His Associates",
+  "summary": "The community centers around Baron Gruner, a wealthy and enigmatic figure entangled in criminal activities, alongside his relationships and significant possessions. Entities within this community illustrate a network of personal connections, events, and themes of crime and wealth that surround Gruner's life, highlighting the complexities of his character and dealings.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "BARON GRUNER",
+      "label": "BARON GRUNER",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 5,
+      "description": "Baron Gruner is a wealthy and strikingly handsome Austrian man known for his charm and sophisticated demeanor. He possesses a significant collection of Chinese artifacts, showcasing a cultured side to his character. However, underneath this polished exterior lies a far more sinister persona. Gruner is depicted as a dangerous antagonist, heavily involved in shady speculations and criminal activities, marking him as a figure of dubious morality.\n\nHis connections extend into personal relationships..."
+    },
+    {
+      "id": "EVENT",
+      "label": "EVENT",
+      "type": "THE MEDERRANEAN YACHTING VOYAGE",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Mediterranean yachting voyage is an event where Baron Gruner and Violet de Merville met, leading to their romantic relationship."
+    },
+    {
+      "id": "ADELERT GRUNER",
+      "label": "ADELERT GRUNER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Adelbert Gruner is a man whose book titled 'Souls I have ruined' is mentioned in the text. He is characterized as precise and tidy in his ways."
+    },
+    {
+      "id": "SPLUGEN PASS",
+      "label": "SPLUGEN PASS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Splugen Pass is referenced as the location associated with a tragic incident involving Baron Gruner's wife."
+    },
+    {
+      "id": "KINGSTON",
+      "label": "KINGSTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kingston is a location near London, identified as the residence of Baron Gruner."
+    },
+    {
+      "id": "HURLINGHAM",
+      "label": "HURLINGHAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hurlingham is a location in London where Baron Gruner played polo."
+    },
+    {
+      "id": "SOUTH AFRICAN GOLD KING",
+      "label": "SOUTH AFRICAN GOLD KING",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The South African gold king is referred to as the builder of the Baron Gruner's estate, indicative of wealth during the boom."
+    },
+    {
+      "id": "CHINESE COLLECTION",
+      "label": "CHINESE COLLECTION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The collection of Chinese artifacts owned by Baron Gruner, including significant items like a Tang specimen."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARON GRUNER",
+      "target": "EVENT",
+      "weight": 8.0,
+      "description": "Baron Gruner met Violet de Merville during the Mediterranean yachting voyage, which led to their subsequent relationship"
+    },
+    {
+      "source": "SPLUGEN PASS",
+      "target": "BARON GRUNER",
+      "weight": 7.0,
+      "description": "The incident involving Baron Gruner's wife occurred at the Splugen Pass, tying him to a criminal past"
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "CHINESE COLLECTION",
+      "weight": 6.0,
+      "description": "Baron Gruner is known for owning a significant Chinese collection which includes the Tang specimen."
+    },
+    {
+      "source": "SOUTH AFRICAN GOLD KING",
+      "target": "BARON GRUNER",
+      "weight": 5.0,
+      "description": "The estate built by the South African gold king belongs to Baron Gruner, linking wealth to his status."
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "KINGSTON",
+      "weight": 4.0,
+      "description": "Baron Gruner resides in Kingston, which is relevant for Holmes's investigation"
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "HURLINGHAM",
+      "weight": 3.0,
+      "description": "Baron Gruner played polo at Hurlingham, indicating his affluent lifestyle"
+    },
+    {
+      "source": "ADELERT GRUNER",
+      "target": "BARON GRUNER",
+      "weight": 1.0,
+      "description": "A connection exists as both names reference the same individual, highlighting their role in different contexts within the text"
+    }
+  ]
+}

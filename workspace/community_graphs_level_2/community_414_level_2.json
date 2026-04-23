@@ -1,0 +1,35 @@
+{
+  "community": 414,
+  "level": 2,
+  "parent": 131,
+  "size": 2,
+  "title": "Mystery Room and Mr. Rucastle Community",
+  "summary": "This community centers around the mysterious locked room in Mr. Rucastle's house, involving key entities such as Mr. Rucastle and the Tollers, who may be implicated in suspicious activities associated with the room. The relationships highlight a web of secrecy and potential intrigue within the household dynamics.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MYSTERY ROOM",
+      "label": "MYSTERY ROOM",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The mystery room is a locked and barricaded room in Mr. Rucastle's house that the narrator is curious about, suggesting suspicious activities."
+    },
+    {
+      "id": "TOLLERS",
+      "label": "TOLLERS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tollers refers to the staff or family members that assist Mr. Rucastle in the household chores and duties."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TOLLERS",
+      "target": "MYSTERY ROOM",
+      "weight": 7.0,
+      "description": "The Tollers' activities around the mystery room imply their involvement in whatever is occurring inside it, suggesting secrecy and possible wrongdoing"
+    }
+  ]
+}

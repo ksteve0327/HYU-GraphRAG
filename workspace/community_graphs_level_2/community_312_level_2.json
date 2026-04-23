@@ -1,0 +1,35 @@
+{
+  "community": 312,
+  "level": 2,
+  "parent": 44,
+  "size": 2,
+  "title": "Northumberland Avenue and Francis H. Moulton",
+  "summary": "The community centers around Northumberland Avenue, a key thoroughfare in London known for its hospitality and cultural significance, and associated with Francis H. Moulton, a figure entangled in ongoing investigations. Their connection highlights the avenue's role not only in tourism but also in the intricate narratives involving notable individuals.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "NORTHUMBERLAND AVENUE",
+      "label": "NORTHUMBERLAND AVENUE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Northumberland Avenue is a prominent street located in London, recognized for its significant role in the city's hospitality and cultural landscape. It is particularly known for its close proximity to various hotels, making it a desirable location for visitors to the capital. The avenue provides convenient access to several key landmarks, enhancing its appeal among tourists and residents alike.\n\nAdditionally, Northumberland Avenue is associated with Mr. Melas, who offers interpreting services p..."
+    },
+    {
+      "id": "FRANCIS H. MOULTON",
+      "label": "FRANCIS H. MOULTON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Francis H. Moulton is an American gentleman featured prominently in the narrative. His activities prior to the events described have stirred interest and raised questions related to an ongoing investigation. Moulton’s recent stay at a hotel in London adds a layer of intrigue, as he had departed just one day before the narrator's visit to the location. The timing of his exit, coupled with his previous dealings, positions him as a significant figure in the unfolding story."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FRANCIS H. MOULTON",
+      "target": "NORTHUMBERLAND AVENUE",
+      "weight": 7.0,
+      "description": "Francis H. Moulton stayed at a hotel located on Northumberland Avenue before leaving for his next destination"
+    }
+  ]
+}

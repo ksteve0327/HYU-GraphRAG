@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. PERCY TREVELYAN">
+      <data key="d0">DR. PERCY TREVELYAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Percy Trevelyan is a medical professional who specializes in cataleptic attacks and provides consultations for patients regarding their health.</data>
+    </node>
+    <node id="RUSSIAN NOBLEMAN">
+      <data key="d0">RUSSIAN NOBLEMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">An elderly man described as a Russian nobleman, who is a patient seeking assistance for his health issues related to cataleptic attacks.</data>
+    </node>
+    <node id="CONSULTING-ROOM">
+      <data key="d0">CONSULTING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The consulting-room is the place where Dr. Percy Trevelyan conducts patient consultations, particularly important for his practice.</data>
+    </node>
+    <node id="CATALEPTIC ATTACKS">
+      <data key="d0">CATALEPTIC ATTACKS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cataleptic attacks are episodes experienced by the Russian nobleman, for which he seeks the expertise of Dr. Percy Trevelyan.</data>
+    </node>
+    <edge source="DR. PERCY TREVELYAN" target="CATALEPTIC ATTACKS">
+      <data key="d5">9.0</data>
+      <data key="d6">Dr. Percy Trevelyan specializes in treating patients suffering from cataleptic attacks, which is the medical issue of the Russian nobleman</data>
+    </edge>
+    <edge source="DR. PERCY TREVELYAN" target="RUSSIAN NOBLEMAN">
+      <data key="d5">8.0</data>
+      <data key="d6">The Russian nobleman is a patient seeking consultation from Dr. Percy Trevelyan for his cataleptic attacks, highlighting a doctor-patient relationship</data>
+    </edge>
+    <edge source="RUSSIAN NOBLEMAN" target="CONSULTING-ROOM">
+      <data key="d5">1.0</data>
+      <data key="d6">The Russian nobleman comes to the consulting-room for a medical consultation with Dr. Percy Trevelyan</data>
+    </edge>
+  </graph>
+</graphml>

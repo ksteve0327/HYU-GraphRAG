@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRUSSELS">
+      <data key="d0">BRUSSELS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Brussels is a city where Holmes and Watson spend two days before continuing their journey.</data>
+    </node>
+    <node id="STRASBURG">
+      <data key="d0">STRASBURG</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Strasburg is a city that Holmes and Watson travel to after departing from Brussels. During their time in Strasburg, the famous detective and his companion spend two days exploring the area before resuming their journey. The city's significance in their travels highlights its role as a stopover point in their larger adventure.</data>
+    </node>
+    <edge source="BRUSSELS" target="STRASBURG">
+      <data key="d5">1.0</data>
+      <data key="d6">Holmes and Watson move from Brussels to Strasburg</data>
+    </edge>
+  </graph>
+</graphml>

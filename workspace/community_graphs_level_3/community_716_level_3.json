@@ -1,0 +1,35 @@
+{
+  "community": 716,
+  "level": 3,
+  "parent": 577,
+  "size": 2,
+  "title": "Esher and the Oxshott Mystery",
+  "summary": "The community centers around the town of Esher, notably connected to the murder of Aloysius Garcia, with Wisteria Lodge and the Oxshott Mystery playing pivotal roles in this narrative. The entities are intricately linked through a significant investigation that sparked public interest and excitement.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ESHER",
+      "label": "ESHER",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Esher is a town located in Surrey, England, notable for its connection to the murder of Aloysius Garcia. During the investigation of this incident, the characters Holmes and Watson find themselves in Esher, which serves as a significant backdrop to the unfolding drama. The town is home to the Wisteria Lodge, a key location pertinent to the events surrounding the murder. In addition to its association with the investigation, Esher became the center of public interest and excitement following the..."
+    },
+    {
+      "id": "OXSHOTT MYSTERY",
+      "label": "OXSHOTT MYSTERY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Oxshott Mystery refers to the investigation and events surrounding the murder of Mr. Garcia at Wisteria Lodge, leading to the arrest of a supposed assassin."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ESHER",
+      "target": "OXSHOTT MYSTERY",
+      "weight": 1.0,
+      "description": "Great excitement was caused in Esher when the arrest in connection with the Oxshott Mystery was announced"
+    }
+  ]
+}

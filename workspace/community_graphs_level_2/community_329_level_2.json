@@ -1,0 +1,49 @@
+{
+  "community": 329,
+  "level": 2,
+  "parent": 68,
+  "size": 3,
+  "title": "Ferguson Family Dynamics and Caregiver Allegations",
+  "summary": "The report focuses on the intricate dynamics within the Ferguson family, highlighting the central figures of Mrs. Mason, a caregiver, and Jack, the child she cares for. Their relationships are complex, marked by nurturing roles intertwined with serious allegations, reflecting both care and conflict in the household.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "JACK",
+      "label": "JACK",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 7,
+      "description": "Jack is a complex character with multiple dimensions, primarily identified as the son of Ferguson and the offspring of Robert and Mrs. Ferguson. He is depicted as a young child, often seen playing near Mordecai Smith's house. Jack is described as a loving boy, harboring excitement to see his father despite his physical limitations, as he has a weak spine and is portrayed as a poor little inoffensive cripple. These physical challenges suggest that Jack has had to navigate a world that may not al..."
+    },
+    {
+      "id": "MRS. MASON",
+      "label": "MRS. MASON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Mrs. Mason is a central figure within the dynamics of the Ferguson family, primarily serving as a devoted caretaker for their baby. She is characterized as having a heart of gold, reflecting her gentle nature and dedication towards her caregiving role. Known for her trustworthy and nurturing demeanor, Mrs. Mason has earned the confidence of Robert Ferguson and his wife, who rely on her for the care of their child.\n\nIn addition to her caregiving duties, Mrs. Mason is actively informed about the ..."
+    },
+    {
+      "id": "CRYSTAL PALACE",
+      "label": "CRYSTAL PALACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Crystal Palace is a location near Norbury where Jack spent time reflecting on his thoughts."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. MASON",
+      "target": "JACK",
+      "weight": 16.0,
+      "description": "Mrs. Mason is described as a caregiver for Jack, indicating a responsibility towards him in a nursing capacity. This role suggests that she is involved in Jack's daily care and well-being. However, there is a contrasting aspect to her character as she experiences issues related to assault concerning her actions against her stepson, Jack. This duality presents a complex dynamic in their relationship, where Mrs. Mason fulfills a nurturing role while also facing serious allegations that cast a sha..."
+    },
+    {
+      "source": "JACK",
+      "target": "CRYSTAL PALACE",
+      "weight": 1.0,
+      "description": "Jack visited the Crystal Palace to think over the troubles in his relationship with Effie"
+    }
+  ]
+}

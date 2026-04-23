@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MYCROFT HOLMES">
+      <data key="d0">MYCROFT HOLMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">18</data>
+      <data key="d3">10</data>
+      <data key="d4">Mycroft Holmes is the elder brother of the renowned detective Sherlock Holmes, recognized for his extraordinary intellect and keen deductive abilities that are often said to surpass even those of Sherlock. He plays a significant role in various investigations, including notable cases such as that of Sophy Kratides. Mycroft's physical presence is described as larger and stouter, which complements his stature as a high-ranking official within the British government.
+
+Mycroft Holmes is not just a ...</data>
+    </node>
+    <node id="DIOGENES CLUB">
+      <data key="d0">DIOGENES CLUB</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">The Diogenes Club is a fictional gentlemen's club created by Arthur Conan Doyle, prominently featured in the Sherlock Holmes stories. Located in London, it serves as a favored retreat for Mycroft Holmes, Sherlock's older brother, and is known for attracting a clientele of high society and intellectuals. The club is characterized by its unusual membership, comprising predominantly unsociable men who value solitude and tranquility. 
+
+One of the defining features of the Diogenes Club is its strict...</data>
+    </node>
+    <node id="PALL MALL">
+      <data key="d0">PALL MALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Pall Mall is a significant street in London that serves as a backdrop for various events involving notable characters such as Sherlock Holmes, Mycroft Holmes, and others. It is where Mr. Latimer and Mr. Melas commenced their journey toward an undisclosed location, indicating its role as a starting point for critical narratives. Furthermore, Pall Mall is recognized as the residence of Mycroft Holmes, Sherlock's brother, making it a central location in their daily lives and interactions. Followin...</data>
+    </node>
+    <node id="GREEK LEGATION">
+      <data key="d0">GREEK LEGATION</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Greek Legation is a diplomatic entity inquiring about the missing Paul Kratides and Sophy.</data>
+    </node>
+    <node id="HANSOM">
+      <data key="d0">HANSOM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">HANSOM refers to a type of carriage that was commonly used for transportation during the period in which the Sherlock Holmes stories are set. Specifically, a hansom cab, which is a lightweight, two-wheeled vehicle drawn by a horse, is depicted as a mode of transport utilized by characters such as Dr. John Watson on busy days. The carriage is also noted in the context of Mycroft Holmes, who is mentioned passing Sherlock Holmes in one of these cabs. The hansom serves as a representation of the tr...</data>
+    </node>
+    <edge source="MYCROFT HOLMES" target="DIOGENES CLUB">
+      <data key="d5">21.0</data>
+      <data key="d6">Mycroft Holmes is a prominent figure in high society, well-known for his keen intelligence and extensive involvement in intelligence gathering. He is a regular member of the Diogenes Club, a gentleman's club characterized by its strict rules of silence and a preference for solitude among its members. This establishment serves as a haven for those who value privacy, making it an ideal venue for Mycroft, who often engages in discreet conversations and meetings. 
+
+At the Diogenes Club, Mycroft Hol...</data>
+    </edge>
+    <edge source="MYCROFT HOLMES" target="PALL MALL">
+      <data key="d5">6.0</data>
+      <data key="d6">Mycroft Holmes lodges in Pall Mall, signifying his residence and connection to the area</data>
+    </edge>
+    <edge source="MYCROFT HOLMES" target="GREEK LEGATION">
+      <data key="d5">1.0</data>
+      <data key="d6">The Greek Legation is involved in inquiries that Mycroft Holmes has made regarding the missing individuals</data>
+    </edge>
+    <edge source="MYCROFT HOLMES" target="HANSOM">
+      <data key="d5">1.0</data>
+      <data key="d6">Mycroft Holmes used a hansom to travel to and meet Sherlock Holmes</data>
+    </edge>
+  </graph>
+</graphml>

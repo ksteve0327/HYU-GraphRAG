@@ -1,0 +1,49 @@
+{
+  "community": 86,
+  "level": 1,
+  "parent": 2,
+  "size": 3,
+  "title": "Analysis of The Watch and Its Owners",
+  "summary": "This community report focuses on the relationships between the watch and its previous owners, notably the narrator's elder brother and an individual linked by the initials 'H. W.'. The dynamic between these entities reveals insights into the life and circumstances of the elder brother, as inferred by Holmes through careful analysis of the watch.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "NARRATOR'S ELDER BROTHER",
+      "label": "NARRATOR'S ELDER BROTHER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The elder brother of the narrator is inferred to have owned the watch and lived a troubled life."
+    },
+    {
+      "id": "WATCH",
+      "label": "WATCH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The watch serves as an object of analysis to deduce information about its previous owner."
+    },
+    {
+      "id": "H. W.",
+      "label": "H. W.",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The initials 'H. W.' on the watch suggest a connection to the family member of the narrator."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NARRATOR'S ELDER BROTHER",
+      "target": "WATCH",
+      "weight": 7.0,
+      "description": "The watch belonged to the narrator's elder brother, symbolizing his life and habits."
+    },
+    {
+      "source": "H. W.",
+      "target": "NARRATOR'S ELDER BROTHER",
+      "weight": 6.0,
+      "description": "The initials on the watch link it directly to the narrator's elder brother, indicating ownership."
+    }
+  ]
+}

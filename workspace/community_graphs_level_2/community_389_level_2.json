@@ -1,0 +1,49 @@
+{
+  "community": 389,
+  "level": 2,
+  "parent": 120,
+  "size": 3,
+  "title": "Sarah and Miss Cushing Family Dynamics",
+  "summary": "The community centers around the emotionally complex relationship between Sarah Cushing and her sister Miss S. Cushing, compounded by Sarah's deteriorating health. Their familial ties not only affect their personal dynamic but also relate to a perplexing package incident, hinting at deeper issues within their family structure.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SARAH CUSHING",
+      "label": "SARAH CUSHING",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 4,
+      "description": "Sarah Cushing is a pivotal figure in the narrator's life, whose complex relationship with the narrator is marked by intense emotional fluctuations. Initially, the narrator experienced feelings of love for Sarah; however, these feelings deteriorated into animosity when Sarah began to feel overshadowed by the narrator's wife, Mary. This shift reflects the emotional turmoil and jealousy that can arise in intertwined personal relationships.\n\nIn addition to the emotional narrative, there is a troubl..."
+    },
+    {
+      "id": "MISS S. CUSHING",
+      "label": "MISS S. CUSHING",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Miss S. Cushing is involved in the investigation and is related to the package in question, as her ear matches the ear found in the parcel."
+    },
+    {
+      "id": "ANATOMICAL JOURNAL",
+      "label": "ANATOMICAL JOURNAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Anthropological Journal published two monographs by the narrator on distinct anatomical features of the human ear."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS S. CUSHING",
+      "target": "SARAH CUSHING",
+      "weight": 8.0,
+      "description": "Miss S. Cushing and Sarah Cushing are sisters, which explains their familial connection and the potential for confusion regarding the package."
+    },
+    {
+      "source": "MISS S. CUSHING",
+      "target": "ANATOMICAL JOURNAL",
+      "weight": 1.0,
+      "description": "Miss S. Cushing's ear being inspected by the narrator connects her to the content published in the Anthropological Journal regarding ear anatomy."
+    }
+  ]
+}

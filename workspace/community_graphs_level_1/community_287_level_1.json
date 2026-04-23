@@ -1,0 +1,249 @@
+{
+  "community": 287,
+  "level": 1,
+  "parent": 37,
+  "size": 16,
+  "title": "The City of London: Financial Hub and Criminal Activity",
+  "summary": "The City of London serves as a prominent financial district while concurrently grappling with serious criminal activities, including notable incidents like the Brixton Mystery and the robbery at Mawson & Williams. The interconnectedness of entities like Holder & Stevenson, Mawson & Williams, and the City Police highlights the duality of the region, where economic prowess is tempered by challenges in law enforcement.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "CRIME",
+      "label": "CRIME",
+      "type": "EVENT",
+      "degree": 18,
+      "frequency": 11,
+      "description": "The entity \"CRIME\" encompasses a multitude of illicit activities, each presenting unique challenges and concerns for law enforcement in London. Central to these activities is a desperate robbery attempt that tragically resulted in the murder of a watchman and subsequently led to the capture of a suspect named Beddington. This event is a part of ongoing investigations that underscore the broader issue of crime involving significant wrongdoing, which detectives Holmes and Lestrade are diligently ..."
+    },
+    {
+      "id": "BRIXTON MYSTERY",
+      "label": "BRIXTON MYSTERY",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 1,
+      "description": "The Brixton Mystery refers to a notable criminal case that involved the murder of an individual with unusual circumstances, stirring public interest."
+    },
+    {
+      "id": "HUGH BOONE",
+      "label": "HUGH BOONE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Hugh Boone is a pivotal figure in a narrative that revolves around themes of disguise and deception. He is characterized as a professional beggar, notable for his disfigured face, which adds a layer of complexity to his role in the storyline. His connection to the investigation is significant, particularly concerning Neville St. Clair, a character whose disguise factors importantly into the unfolding events.\n\nBoone's status as a beggar positions him in a unique social context, one that is both ..."
+    },
+    {
+      "id": "MR. ST. CLAIR",
+      "label": "MR. ST. CLAIR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. St. Clair is the individual who was last seen before his mysterious disappearance, prompting a police investigation."
+    },
+    {
+      "id": "CITY OF LONDON",
+      "label": "CITY OF LONDON",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The City of London is recognized as a prominent financial district and serves as the operational base for Holder & Stevenson, a notable firm within the area. Alexander Holder, associated with this entity, is a well-known figure in the City, indicating his significant presence and influence in the financial landscape. \n\nIn addition to its financial reputation, the City of London has also been the site of more serious incidents. Notably, there was a murder and robbery that involved Mawson & Willi..."
+    },
+    {
+      "id": "MAWSON & WILLIAMS",
+      "label": "MAWSON & WILLIAMS",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Mawson & Williams is a prominent financial house located in London, renowned for its dealings in significant securities and its wealth within the stock-broking sector. The firm is known to handle securities valued at over a million sterling, highlighting its substantial role in the financial market. Situated on Lombard Street, a renowned hub for banking and finance, Mawson & Williams offers various services related to stock-broking.\n\nIn addition to its reputable operations, Mawson & Williams wa..."
+    },
+    {
+      "id": "SERGEANT TUSON",
+      "label": "SERGEANT TUSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Sergeant Tuson is a member of the City Police who pursued and arrested Beddington during the robbery."
+    },
+    {
+      "id": "BEDDINGTON",
+      "label": "BEDDINGTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Beddington is the infamous forger and cracksman who pretended to be Hall Pycroft to commit robbery."
+    },
+    {
+      "id": "CITY POLICE",
+      "label": "CITY POLICE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "City Police is responsible for law enforcement in the area and apprehended Beddington during the robbery attempt."
+    },
+    {
+      "id": "CRIPPLED WRETCH",
+      "label": "CRIPPLED WRETCH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The crippled wretch is a resident of the location where Mr. St. Clair was last seen and is a potential witness in the investigation."
+    },
+    {
+      "id": "HOLDER & STEVENSON",
+      "label": "HOLDER & STEVENSON",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Holder & Stevenson is the second-largest private banking concern in the City of London, co-founded by Alexander Holder."
+    },
+    {
+      "id": "CONSTABLE POLLACK",
+      "label": "CONSTABLE POLLACK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Constable Pollack assisted Sergeant Tuson in apprehending Beddington after the robbery."
+    },
+    {
+      "id": "BRITISH GOVERNMENT",
+      "label": "BRITISH GOVERNMENT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The British Government serves as the central governing body of the United Kingdom, tasked with maintaining law and order across the nation. This governmental structure plays a crucial role in managing national affairs, ensuring the safety and security of its citizens, and overseeing a wide array of operations, including defense strategies and international relations. \n\nIn addition to these responsibilities, the British Government is actively engaged in discussions concerning political refugees,..."
+    },
+    {
+      "id": "LIBERAL ADMINISTRATION",
+      "label": "LIBERAL ADMINISTRATION",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Liberal Administration refers to the government structure at the time of the Brixton Mystery, characterized by policies that may lead to increased crime rates."
+    },
+    {
+      "id": "VEHMGERICHT",
+      "label": "VEHMGERICHT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Vehmgericht refers to a historical German court known for extrajudicial vengeance, mentioned in relation to the motives for crime in the Brixton Mystery."
+    },
+    {
+      "id": "CARBONARI",
+      "label": "CARBONARI",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Carbonari were a secret society in Italy, referred to in the context of political refugees and possible motivations behind the crime."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BEDDINGTON",
+      "target": "CRIME",
+      "weight": 10.0,
+      "description": "Beddington committed the robbery attempt, resulting in murder and theft."
+    },
+    {
+      "source": "CRIME",
+      "target": "MR. ST. CLAIR",
+      "weight": 9.0,
+      "description": "The crime is directly related to Mr. St. Clair as he is the victim whose disappearance is under investigation."
+    },
+    {
+      "source": "MAWSON & WILLIAMS",
+      "target": "CITY OF LONDON",
+      "weight": 8.0,
+      "description": "Mawson & Williams is situated in the City of London, where the robbery and murder took place."
+    },
+    {
+      "source": "MR. ST. CLAIR",
+      "target": "HUGH BOONE",
+      "weight": 8.0,
+      "description": "Hugh Boone was the last person to see Mr. St. Clair, making him a significant suspect in the investigation of St. Clair's disappearance."
+    },
+    {
+      "source": "CRIME",
+      "target": "BRIXTON MYSTERY",
+      "weight": 8.0,
+      "description": "The crime is the central event that demonstrates the circumstances of the Brixton Mystery and reflects the tension in society"
+    },
+    {
+      "source": "HOLDER & STEVENSON",
+      "target": "CITY OF LONDON",
+      "weight": 8.0,
+      "description": "Holder & Stevenson conducts its banking operations in the City of London, establishing a geographic and operational relationship"
+    },
+    {
+      "source": "CONSTABLE POLLACK",
+      "target": "SERGEANT TUSON",
+      "weight": 8.0,
+      "description": "Constable Pollack assisted Sergeant Tuson in apprehending Beddington during the robbery."
+    },
+    {
+      "source": "BRITISH GOVERNMENT",
+      "target": "BRIXTON MYSTERY",
+      "weight": 7.0,
+      "description": "The Brixton Mystery raised concerns that prompted discussions regarding the responsibility of the British Government to maintain public safety and order"
+    },
+    {
+      "source": "SERGEANT TUSON",
+      "target": "CITY POLICE",
+      "weight": 7.0,
+      "description": "Sergeant Tuson is a member of the City Police, enforcing the law in their jurisdiction."
+    },
+    {
+      "source": "CITY POLICE",
+      "target": "CRIME",
+      "weight": 6.0,
+      "description": "The City Police responded to the crime and involved in arresting the perpetrator."
+    },
+    {
+      "source": "MAWSON & WILLIAMS",
+      "target": "CRIME",
+      "weight": 5.0,
+      "description": "Mawson & Williams was the target of the robbery that led to the crime."
+    },
+    {
+      "source": "CRIPPLED WRETCH",
+      "target": "MR. ST. CLAIR",
+      "weight": 5.0,
+      "description": "The crippled wretch was present at the location associated with Mr. St. Clair’s disappearance, potentially providing information about the event."
+    },
+    {
+      "source": "LIBERAL ADMINISTRATION",
+      "target": "BRIXTON MYSTERY",
+      "weight": 5.0,
+      "description": "The tension surrounding the Brixton Mystery is attributed to the effect of a Liberal Administration on crime rates, as discussed in media articles"
+    },
+    {
+      "source": "VEHMGERICHT",
+      "target": "BRIXTON MYSTERY",
+      "weight": 4.0,
+      "description": "The reference to the Vehmgericht highlights the idea of political motivations behind the crime occurring in the context of the Brixton Mystery"
+    },
+    {
+      "source": "SERGEANT TUSON",
+      "target": "CRIME",
+      "weight": 1.0,
+      "description": "Sergeant Tuson was instrumental in responding to the crime and arresting Beddington."
+    },
+    {
+      "source": "CARBONARI",
+      "target": "BRIXTON MYSTERY",
+      "weight": 1.0,
+      "description": "The mention of the Carbonari relates to potential political implications of the crime and ties the Brixton Mystery to historical political movements"
+    },
+    {
+      "source": "CRIME",
+      "target": "HUGH BOONE",
+      "weight": 1.0,
+      "description": "Hugh Boone's connection to the crime arises from him being the last person to see Mr. St. Clair before his disappearance."
+    },
+    {
+      "source": "HUGH BOONE",
+      "target": "CRIPPLED WRETCH",
+      "weight": 1.0,
+      "description": "Hugh Boone and the crippled wretch were both residents of the opium den, making it likely they had interactions relevant to the investigation."
+    }
+  ]
+}

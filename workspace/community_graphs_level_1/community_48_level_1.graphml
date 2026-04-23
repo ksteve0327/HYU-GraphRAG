@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="IRENE ADLER">
+      <data key="d0">IRENE ADLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">9</data>
+      <data key="d4">Irene Adler is a captivating and complex character from Arthur Conan Doyle's Sherlock Holmes stories. She is often described as a beautiful and talented woman, whose singing at concerts has garnered significant attention and influence, particularly from men, including Godfrey Norton, an English lawyer to whom she is recently married. Adler is recognized not only for her physical beauty but also for her remarkable intelligence, which makes her a formidable figure in the narratives in which she a...</data>
+    </node>
+    <node id="GODFREY NORTON">
+      <data key="d0">GODFREY NORTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Godfrey Norton is a bachelor set to marry Irene Adler at the Church of St. Monica. He is characterized as a dark, handsome, and dashing lawyer who frequently visits Irene, indicating a close and personal relationship between the two. His connection to Irene Adler is significant, particularly as he is mentioned in relation to a photograph that is sought by a client, underscoring his importance in the context of the ongoing investigation that revolves around Irene and the photograph in question. ...</data>
+    </node>
+    <node id="BRIONY LODGE">
+      <data key="d0">BRIONY LODGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">5</data>
+      <data key="d4">Briony Lodge is a bijou villa situated near Serpentine Avenue, a key location associated with significant events in the life of Irene Adler. It serves as the focal point of an investigation within the story, highlighting its importance in the unfolding narrative. The villa features a garden, adding to its charm as a residence.
+
+Briony Lodge is not only a picturesque house but also plays a pivotal role in various planned actions involving Miss Irene. The site becomes central to the quest for a v...</data>
+    </node>
+    <node id="KING OF BOHEMIA">
+      <data key="d0">KING OF BOHEMIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">5</data>
+      <data key="d4">The King of Bohemia is a prominent character in the world of Sherlock Holmes, specifically featured in one of Holmes's notable cases. He seeks the detective's assistance concerning a personal issue involving a photograph held by Irene Adler, a woman from his past. This photograph is of great significance to the King, as it poses a potential scandal that could affect his royal standing. 
+
+The relationship between the King of Bohemia and Irene Adler is complex; their past actions have significant...</data>
+    </node>
+    <node id="KING OF SCANDINAVIA">
+      <data key="d0">KING OF SCANDINAVIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The King of Scandinavia is a prominent royal figure known for his past interactions with the detective Sherlock Holmes. He has sought Holmes's expertise for delicate cases, indicating the stature and complexity of the matters he has encountered. In addition to his investigative associations, the King is also the father of Clotilde Lothman von Saxe-Meningen. His paternal role extends to actively participating in the arrangements for Clotilde's marriage, showcasing his involvement in royal family...</data>
+    </node>
+    <node id="PHOTOGRAPH">
+      <data key="d0">PHOTOGRAPH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">The "PHOTOGRAPH" described in the provided data holds multiple significant connotations and connections to different characters and narratives. This photograph, depicted as a full-length image of Jack's wife, is located in a cottage, suggesting an intimate link to mysteries that may surround the couple. Its presence in the cottage not only signifies personal ties but also indicates deeper implications tied to the story's unfolding events.
+
+Additionally, the photograph has broader ramifications,...</data>
+    </node>
+    <node id="JOHN">
+      <data key="d0">JOHN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">John is the coachman employed by Irene Adler, who assists her in following Sherlock Holmes.</data>
+    </node>
+    <node id="CLOTILDE LOTHMAN VON SAXE-MENINGEN">
+      <data key="d0">CLOTILDE LOTHMAN VON SAXE-MENINGEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Clotilde Lothman von Saxe-Meningen is the second daughter of the King of Scandinavia and is known for her strict family principles and delicacy.</data>
+    </node>
+    <node id="SERPENTINE AVENUE">
+      <data key="d0">SERPENTINE AVENUE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Serpentine Avenue is a notable street in London that serves as the backdrop for significant events in the investigations of the famous detective Sherlock Holmes. The avenue is characterized by its lively atmosphere, which enhances the unfolding drama of the stories set in this vibrant section of the city. Moreover, Serpentine Avenue is home to Briony Lodge, a location that connects to the wider geographical narrative of London and its illustrious history.
+
+In addition to its association with Br...</data>
+    </node>
+    <node id="CHURCH OF ST. MONICA">
+      <data key="d0">CHURCH OF ST. MONICA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Church of St. Monica, located on Edgeware Road, holds notable significance in the context of Irene Adler's narrative. This church is not only a physical location but also a pivotal site for a critical event involving Adler. It is here that an urgent marriage ceremony took place, specifically between Irene Adler and Godfrey Norton. The urgency of the ceremony underscores the importance of their union, marking a noteworthy moment in their relationship and highlighting the church's role in thi...</data>
+    </node>
+    <node id="CLERGYMAN">
+      <data key="d0">CLERGYMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The clergyman is the officiant at the marriage ceremony for Godfrey Norton and Irene Adler at the Church of St. Monica.</data>
+    </node>
+    <node id="SERPENTINE-MEWS">
+      <data key="d0">SERPENTINE-MEWS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Serpentine-mews is a location where Irene Adler lives and where locals discuss her beauty and impact on men.</data>
+    </node>
+    <node id="INNER TEMPLE">
+      <data key="d0">INNER TEMPLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Inner Temple is an association of barristers in England where Godfrey Norton is likely to work as a lawyer.</data>
+    </node>
+    <node id="TEMPLE">
+      <data key="d0">TEMPLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Temple is the location where Godfrey Norton drives back after leaving the Church of St. Monica.</data>
+    </node>
+    <node id="THE KING">
+      <data key="d0">THE KING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The King is a character referred to in context to the photograph, indicating a royal connection to the case Holmes is working on.</data>
+    </node>
+    <node id="NORTON">
+      <data key="d0">NORTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Norton is an English lawyer, married to Irene Adler, and carries implications for the King's concerns about Adler.</data>
+    </node>
+    <edge source="IRENE ADLER" target="BRIONY LODGE">
+      <data key="d5">18.0</data>
+      <data key="d6">Irene Adler is closely associated with Briony Lodge, her residence, which serves as a significant location for observations regarding her life and activities. At Briony Lodge, Adler is intricately involved in a complicated situation concerning the King of Scandinavia. This involvement highlights her importance and influence in matters of royal intrigue and personal affairs. Furthermore, it is noted that there are plans for Irene Adler to return from a drive, suggesting her active lifestyle and ...</data>
+    </edge>
+    <edge source="IRENE ADLER" target="KING OF BOHEMIA">
+      <data key="d5">18.0</data>
+      <data key="d6">Irene Adler is a prominent figure who possesses a significant photograph that has the potential to greatly impact the reputation and future of the King of Bohemia. This photograph is of critical importance to the King, as it could lead to a scandal if it were to be revealed. Therefore, he is eager to secure the photograph to protect himself from any adverse effects on his standing. Adler’s possession of this image places her in a position of power over the King, as it represents leverage agains...</data>
+    </edge>
+    <edge source="IRENE ADLER" target="GODFREY NORTON">
+      <data key="d5">9.0</data>
+      <data key="d6">Godfrey Norton and Irene Adler are getting married at the Church of St. Monica</data>
+    </edge>
+    <edge source="IRENE ADLER" target="SERPENTINE-MEWS">
+      <data key="d5">9.0</data>
+      <data key="d6">Irene Adler is a prominent resident of Serpentine-Mews, demonstrating her influence in that area</data>
+    </edge>
+    <edge source="IRENE ADLER" target="CHURCH OF ST. MONICA">
+      <data key="d5">8.0</data>
+      <data key="d6">Irene Adler is involved in a marriage ceremony taking place at the Church of St. Monica</data>
+    </edge>
+    <edge source="IRENE ADLER" target="KING OF SCANDINAVIA">
+      <data key="d5">7.0</data>
+      <data key="d6">Irene Adler poses a threat to the King's plans for Clotilde's marriage due to a compromising photograph.</data>
+    </edge>
+    <edge source="IRENE ADLER" target="NORTON">
+      <data key="d5">6.0</data>
+      <data key="d6">Irene Adler is married to Norton, which complicates the King's situation involving her</data>
+    </edge>
+    <edge source="IRENE ADLER" target="CLOTILDE LOTHMAN VON SAXE-MENINGEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Irene's actions regarding the photograph could directly impact Clotilde's upcoming betrothal.</data>
+    </edge>
+    <edge source="IRENE ADLER" target="JOHN">
+      <data key="d5">6.0</data>
+      <data key="d6">Irene Adler employs John, the coachman, as part of her plan to keep an eye on Sherlock Holmes and his activities</data>
+    </edge>
+    <edge source="IRENE ADLER" target="CLERGYMAN">
+      <data key="d5">1.0</data>
+      <data key="d6">The clergyman officiates the marriage between Irene Adler and Godfrey Norton, establishing a significant role</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="CHURCH OF ST. MONICA">
+      <data key="d5">15.0</data>
+      <data key="d6">Godfrey Norton is a key figure associated with a marriage ceremony being held at the Church of St. Monica. His sense of urgency to arrive at this location indicates its significance, particularly in relation to an event concerning Irene Adler. The Church of St. Monica serves as the backdrop for this crucial moment in Norton's life, highlighting its importance not only as a venue for the ceremony but also as a pivotal point in the unfolding narrative involving Adler. The combination of these ele...</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="BRIONY LODGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Godfrey Norton arrives at Briony Lodge, indicating his connection to both the location and to Irene Adler</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="CLERGYMAN">
+      <data key="d5">7.0</data>
+      <data key="d6">The clergyman officiates the marriage between Godfrey Norton and Irene Adler, establishing a significant role</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="TEMPLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Godfrey Norton goes back to the Temple after the marriage ceremony</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="THE KING">
+      <data key="d5">5.0</data>
+      <data key="d6">The King is indirectly connected to Godfrey Norton through the context of the photograph, suggesting a potential conflict or tension regarding the matter.</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="INNER TEMPLE">
+      <data key="d5">1.0</data>
+      <data key="d6">Godfrey Norton works as a lawyer in the Inner Temple, suggesting his professional background</data>
+    </edge>
+    <edge source="BRIONY LODGE" target="SERPENTINE AVENUE">
+      <data key="d5">8.0</data>
+      <data key="d6">Briony Lodge is a notable establishment situated on Serpentine Avenue, highlighting its specific geographical location within London. This connection emphasizes the importance of Serpentine Avenue as a thoroughfare linking the two entities. The position of Briony Lodge on this avenue illustrates its relevance to the local area and contributes to the identity of both the lodge and the avenue itself.</data>
+    </edge>
+    <edge source="BRIONY LODGE" target="KING OF BOHEMIA">
+      <data key="d5">7.0</data>
+      <data key="d6">The King of Bohemia visited Briony Lodge in pursuit of his interest in Irene Adler</data>
+    </edge>
+    <edge source="KING OF BOHEMIA" target="PHOTOGRAPH">
+      <data key="d5">10.0</data>
+      <data key="d6">The photograph is a critical element in the conflict between the King of Bohemia and Irene Adler, as it could damage his standing</data>
+    </edge>
+    <edge source="KING OF SCANDINAVIA" target="CLOTILDE LOTHMAN VON SAXE-MENINGEN">
+      <data key="d5">8.0</data>
+      <data key="d6">Clotilde is the daughter of the King of Scandinavia who is arranging her marriage.</data>
+    </edge>
+  </graph>
+</graphml>

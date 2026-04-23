@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="YOUNG MCFARLANE">
+      <data key="d0">YOUNG MCFARLANE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Young McFarlane is a suspect in a case under investigation, believed to have left a thumbprint at the crime scene.</data>
+    </node>
+    <node id="BLOOD STAIN">
+      <data key="d0">BLOOD STAIN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The blood stain is a critical piece of evidence that Holmes examines, indicating violent events associated with the murder case.</data>
+    </node>
+    <node id="HAT">
+      <data key="d0">HAT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The examination of the hat serves as an event where Holmes deduces various aspects of the unknown gentleman's life and character based on its condition and attributes.</data>
+    </node>
+    <node id="WALL">
+      <data key="d0">WALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The wall is the location where the blood stain was discovered, playing a significant role in the evidence presented in the investigation</data>
+    </node>
+    <edge source="YOUNG MCFARLANE" target="BLOOD STAIN">
+      <data key="d5">8.0</data>
+      <data key="d6">The blood stain is connected to Young McFarlane as it contains his thumbprint, suggesting his presence at the crime scene</data>
+    </edge>
+    <edge source="YOUNG MCFARLANE" target="HAT">
+      <data key="d5">1.0</data>
+      <data key="d6">Young McFarlane's interaction with the hat led to the imprint found on the wall, connecting him to the crime</data>
+    </edge>
+    <edge source="BLOOD STAIN" target="WALL">
+      <data key="d5">7.0</data>
+      <data key="d6">The blood stain found on the wall is the indicator of the crime scene that is under investigation</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,77 @@
+{
+  "community": 622,
+  "level": 2,
+  "parent": 269,
+  "size": 5,
+  "title": "Colonel Barclay and the Royal Munsters Community",
+  "summary": "This community is centered around Colonel Barclay, a former commander in the Royal Munsters regiment, and the investigation surrounding his mysterious death. The entities within this community, including the regiment itself and the villa where Colonel Barclay lived, highlight the interconnectedness of military service, personal tragedy, and ongoing legal scrutiny.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "COLONEL BARCLAY",
+      "label": "COLONEL BARCLAY",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Colonel Barclay, also known as Colonel James Barclay, was a prominent figure in a complex and mysterious incident that has sparked an ongoing investigation. He was the husband of Mrs. Barclay and was present during her return from a Guild meeting before his untimely death. Colonel Barclay served as a commander in the Royal Munsters regiment of the British army, where he was recognized for his bravery and dedication. His military career was marked by an ascent from the rank of private to colonel..."
+    },
+    {
+      "id": "ROYAL MUNSTERS",
+      "label": "ROYAL MUNSTERS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Royal Munsters is one of the most famous Irish regiments in the British army, known for its distinguished service during the Crimea and the Indian Mutiny."
+    },
+    {
+      "id": "LACHINE",
+      "label": "LACHINE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Lachine is a villa that serves as the residence of the Barclay family, specifically occupied by Colonel Barclay and his wife. This elegant property is situated half a mile from the northern camp at Aldershot, providing a private setting for the couple, who live there without children or resident visitors. The villa is notable for being the backdrop where significant events in their lives unfolded, highlighting its importance in the narrative of the Barclay family."
+    },
+    {
+      "id": "THE POLICEMAN",
+      "label": "THE POLICEMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The policeman was called to assist after the tragedy and was involved in examining the scene."
+    },
+    {
+      "id": "THE MEDICAL MAN",
+      "label": "THE MEDICAL MAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The medical man was summoned to the scene after Colonel Barclay was discovered dead."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COLONEL BARCLAY",
+      "target": "ROYAL MUNSTERS",
+      "weight": 9.0,
+      "description": "Colonel Barclay commanded the Royal Munsters regiment and was known for his dedication to his duties"
+    },
+    {
+      "source": "LACHINE",
+      "target": "COLONEL BARCLAY",
+      "weight": 8.0,
+      "description": "Colonel Barclay occupied the villa called Lachine, which served as their residence during his service at Aldershot"
+    },
+    {
+      "source": "THE POLICEMAN",
+      "target": "COLONEL BARCLAY",
+      "weight": 6.0,
+      "description": "The policeman examined Colonel Barclay's body after it was discovered"
+    },
+    {
+      "source": "THE MEDICAL MAN",
+      "target": "COLONEL BARCLAY",
+      "weight": 1.0,
+      "description": "The medical man was called to assess Colonel Barclay's condition after the incident"
+    }
+  ]
+}

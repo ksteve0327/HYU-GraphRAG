@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HUGO BASKERVILLE">
+      <data key="d0">HUGO BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">3</data>
+      <data key="d4">Hugo Baskerville is a character integral to the legendary tale of the Hound of the Baskervilles, known for embodying the legacy of tragedy that haunts his family. He is depicted as a figure shrouded in mystery and malevolence, becoming furious upon discovering that his captive has gone missing. This fury leads to a supernatural encounter on the desolate moors, where he meets a grim fate, ultimately found dead. Hugo Baskerville's actions and the subsequent events are crucial in establishing the ...</data>
+    </node>
+    <node id="THE MAIDEN">
+      <data key="d0">THE MAIDEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The unnamed maiden in the Baskerville legend is the daughter of a yeoman who was captured by Hugo Baskerville, triggering the events of the curse.</data>
+    </node>
+    <node id="NIGHT SHEPHERD">
+      <data key="d0">NIGHT SHEPHERD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The night shepherd witnesses the chase between Hugo Baskerville and the maid, and describes the supernatural events to the revellers.</data>
+    </node>
+    <node id="THE GREAT REBELLION">
+      <data key="d0">THE GREAT REBELLION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Great Rebellion refers to a significant historical event during which Hugo Baskerville lived and is mentioned in relation to the Baskerville family's legend.</data>
+    </node>
+    <node id="DINING-HALL">
+      <data key="d0">DINING-HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dining-hall is the location where Hugo Baskerville became enraged after discovering the maid's escape.</data>
+    </node>
+    <node id="BLACK MARE">
+      <data key="d0">BLACK MARE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hugo Baskerville's black mare is the horse he rides during his pursuit of the maid.</data>
+    </node>
+    <node id="HOUNDS">
+      <data key="d0">HOUNDS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hounds are the dogs that are released by Hugo Baskerville to track the maid down.</data>
+    </node>
+    <edge source="HUGO BASKERVILLE" target="THE MAIDEN">
+      <data key="d5">8.0</data>
+      <data key="d6">Hugo Baskerville kidnapped the maiden, leading to the conflict that is central to the legend of the Baskervilles.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="BLACK MARE">
+      <data key="d5">8.0</data>
+      <data key="d6">Hugo Baskerville rode his black mare during the pursuit of the maid across the moors.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="HOUNDS">
+      <data key="d5">7.0</data>
+      <data key="d6">Hugo Baskerville commanded the hounds to track down the maid after she escaped.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="DINING-HALL">
+      <data key="d5">6.0</data>
+      <data key="d6">Hugo Baskerville's furious declaration took place in the dining-hall before he pursued the maid.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="NIGHT SHEPHERD">
+      <data key="d5">5.0</data>
+      <data key="d6">The night shepherd witnessed Hugo Baskerville during the chase and provided an account of the events to the revellers.</data>
+    </edge>
+    <edge source="HUGO BASKERVILLE" target="THE GREAT REBELLION">
+      <data key="d5">4.0</data>
+      <data key="d6">Hugo Baskerville's actions and the curse are set against the backdrop of The Great Rebellion, indicating the historical context of his legend.</data>
+    </edge>
+  </graph>
+</graphml>

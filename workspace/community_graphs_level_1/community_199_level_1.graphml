@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE LODGE">
+      <data key="d0">THE LODGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The lodge is where William Kirwan lived with his mother and where he was suspected to have gone before meeting his fate.</data>
+    </node>
+    <node id="JOHN MCGURTY">
+      <data key="d0">JOHN MCGURTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Jack McMurdo is a man who gained popularity among his peers after being arrested and acquitted, known for his cheerful demeanor and readiness to engage in schemes.</data>
+    </node>
+    <node id="THE POLICE">
+      <data key="d0">THE POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The police serve as the primary law enforcement agency responsible for maintaining public order and enforcing the law. In a recent case, they took on the significant role of arresting an individual named McMurdo and his companions, an action that later attracted scrutiny and criticism during their subsequent trial. This incident highlights the challenges faced by law enforcement, as the police often find themselves in the spotlight for their decisions and the handling of various situations. 
+
+A...</data>
+    </node>
+    <node id="ETTIE SHAFTER">
+      <data key="d0">ETTIE SHAFTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Ettie Shafter is a strikingly beautiful young woman, known for her deep affection for Jack McMurdo. She is the daughter of Jacob Shafter and manages the family boarding house, where she often interacts with various residents and guests. Despite her charm, Ettie faces significant pressure from her father regarding her romantic relationship with McMurdo, creating tension in her personal life.
+
+Ettie's love for Jack is profound, as they navigate the challenges and dangers that arise within their l...</data>
+    </node>
+    <node id="THE TREASURE">
+      <data key="d0">THE TREASURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">"The Treasure" refers to a collection of gems and valuables that were discovered and taken by the Sikhs following their encounter with Achmet. This treasure is not only significant for its material value but also carries a narrative of intrigue, as it has been associated with a theft that has resulted in a murder mystery. The dual aspects of the treasure highlight its importance, with one facet focusing on its tangible riches and the other emphasizing the dark and suspenseful events that have u...</data>
+    </node>
+    <node id="THE MYSTERY">
+      <data key="d0">THE MYSTERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The mystery involves the circumstances surrounding the master of the house's death and the disappearance of the treasure.</data>
+    </node>
+    <node id="JACOB SHAFTER">
+      <data key="d0">JACOB SHAFTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Jacob Shafter is a local resident of Vermissa who operates a boarding house in the township. He is widely regarded as an honest individual, earning a reputation for his integrity within the community. Jacob is also noted for his kindness and support, particularly towards old acquaintances; he has extended his hospitality to McMurdo, allowing him to share meals at his house. This gesture reflects a level of friendship and a willingness to help others in need. Overall, Jacob Shafter is characteri...</data>
+    </node>
+    <node id="THE MAGISTRATE">
+      <data key="d0">THE MAGISTRATE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The magistrate is the official who presided over the trial and ultimately acquitted McMurdo and his companions.</data>
+    </node>
+    <node id="THE MASTER OF THE HOUSE">
+      <data key="d0">THE MASTER OF THE HOUSE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The master of the house is a deceased individual found by Holmes and Watson, who appears to have been murdered.</data>
+    </node>
+    <node id="COUNCILLOR MCGINTY">
+      <data key="d0">COUNCILLOR MCGINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Councillor McGinty is a high municipal official who provided evidence that supported McMurdo and his companions during their trial.</data>
+    </node>
+    <node id="THE INJURED MAN">
+      <data key="d0">THE INJURED MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The injured man is a victim of an attack who provided initial evidence against Jack McMurdo and his companions during their trial.</data>
+    </node>
+    <edge source="THE LODGE" target="JOHN MCGURTY">
+      <data key="d5">7.0</data>
+      <data key="d6">Jack McMurdo earned respect and popularity among the members of the lodge after his trial</data>
+    </edge>
+    <edge source="THE LODGE" target="ETTIE SHAFTER">
+      <data key="d5">3.0</data>
+      <data key="d6">Ettie Shafter's relationship with Jack McMurdo causes tension among lodge members, impacting her standing within the community</data>
+    </edge>
+    <edge source="JOHN MCGURTY" target="ETTIE SHAFTER">
+      <data key="d5">8.0</data>
+      <data key="d6">Jack McMurdo and Ettie Shafter are in a romantic relationship, which is complicated by Ettie's father's disapproval</data>
+    </edge>
+    <edge source="JOHN MCGURTY" target="THE INJURED MAN">
+      <data key="d5">7.0</data>
+      <data key="d6">The injured man accused Jack McMurdo and his companions of participating in the attack on him</data>
+    </edge>
+    <edge source="JOHN MCGURTY" target="COUNCILLOR MCGINTY">
+      <data key="d5">6.0</data>
+      <data key="d6">Councillor McGinty supported Jack McMurdo in court, helping to establish his alibi during the trial</data>
+    </edge>
+    <edge source="JOHN MCGURTY" target="THE POLICE">
+      <data key="d5">4.0</data>
+      <data key="d6">The police were responsible for the arrest of McMurdo, leading to his trial</data>
+    </edge>
+    <edge source="THE POLICE" target="THE MYSTERY">
+      <data key="d5">8.0</data>
+      <data key="d6">The police will be investigating the mystery of the master's death and the missing treasure.</data>
+    </edge>
+    <edge source="THE POLICE" target="THE MAGISTRATE">
+      <data key="d5">5.0</data>
+      <data key="d6">The police were criticized by the magistrate for their actions during the arrest and investigation of McMurdo and his companions</data>
+    </edge>
+    <edge source="ETTIE SHAFTER" target="JACOB SHAFTER">
+      <data key="d5">9.0</data>
+      <data key="d6">Ettie Shafter is the daughter of Jacob Shafter who runs the boarding house together with him.</data>
+    </edge>
+    <edge source="THE TREASURE" target="THE MYSTERY">
+      <data key="d5">9.0</data>
+      <data key="d6">The treasure's disappearance is a central element of the mystery, as it is directly related to the death of the master of the house.</data>
+    </edge>
+    <edge source="THE TREASURE" target="THE MASTER OF THE HOUSE">
+      <data key="d5">7.0</data>
+      <data key="d6">The master of the house is linked to the treasure as it was stolen around the same time of his death, indicating a motive for the murder.</data>
+    </edge>
+    <edge source="THE MAGISTRATE" target="THE INJURED MAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The injured man's testimony was presented to the magistrate during Jack McMurdo's trial</data>
+    </edge>
+    <edge source="THE MAGISTRATE" target="COUNCILLOR MCGINTY">
+      <data key="d5">5.0</data>
+      <data key="d6">Councillor McGinty provided evidence that influenced the magistrate's decision to acquit McMurdo and his companions</data>
+    </edge>
+  </graph>
+</graphml>

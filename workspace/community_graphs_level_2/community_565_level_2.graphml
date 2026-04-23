@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SELDEN">
+      <data key="d0">SELDEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Selden is a man with a notorious reputation as an escaped convict, widely recognized as the Notting Hill murderer. His violent past has instilled fear among the local populace, marking him as a public danger. Following his escape from Princetown, he became a figure of significant concern, drawing attention from law enforcement and the community alike.
+
+Recent events have culminated in Selden being found dead on the moor, with reports suggesting that he may have broken his neck. The circumstance...</data>
+    </node>
+    <node id="NOTTING HILL">
+      <data key="d0">NOTTING HILL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Notting Hill is a vibrant district located in London, known for its colorful streets, cultural diversity, and rich history. Within this area, Lower Burke Street is situated, contributing to the neighborhood’s unique character and local flavor. Notting Hill has gained wider recognition through its association with various cultural touchpoints, including the renowned Notting Hill Carnival and the famous film set in the district. 
+
+However, Notting Hill also carries a more somber narrative, notabl...</data>
+    </node>
+    <edge source="SELDEN" target="NOTTING HILL">
+      <data key="d5">8.0</data>
+      <data key="d6">Selden's identity as the Notting Hill murderer directly links his character to the place he committed his crimes.</data>
+    </edge>
+  </graph>
+</graphml>

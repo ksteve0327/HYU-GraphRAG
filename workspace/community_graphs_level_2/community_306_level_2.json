@@ -1,0 +1,207 @@
+{
+  "community": 306,
+  "level": 2,
+  "parent": 43,
+  "size": 13,
+  "title": "Norwood Disappearance Investigation Community",
+  "summary": "The Norwood Disappearance Investigation Community revolves around significant entities connected to the disappearance of Mr. Oldacre, with Deep Dene House being the focal point of investigations. Key figures include Mr. Oldacre, the victim; Mrs. Lexington, the housekeeper; and various incidents of fire that are paramount to understanding the complexities of the case. Relationships among these entities illustrate a complex web of interactions amid a high-profile inquiry.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "FIRE",
+      "label": "FIRE",
+      "type": "EVENT",
+      "degree": 10,
+      "frequency": 7,
+      "description": "The entity \"FIRE\" encompasses a series of significant events that are intricately linked to various contexts and investigations, particularly surrounding the mysterious disappearance of Jonas Oldacre. \n\nInitially, a fire erupted at the timber-yard situated behind Oldacre’s home, which is crucial to understanding the circumstances surrounding his vanishing. This fire did not only lead to extensive damage, prompting the intervention of firefighters to extinguish the flames, but it also plays a pi..."
+    },
+    {
+      "id": "OLDACRE",
+      "label": "OLDACRE",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Mr. Oldacre is the central figure in the Norwood Disappearance Case, where he is identified as the victim. The circumstances surrounding his disappearance, along with his belongings, are currently under investigation. Further complicating the narrative is the revelation that Oldacre led a double life, which suggests significant complexity in his character and circumstances. Additionally, he is intricately connected to various financial schemes that are part of the unfolding story related to his..."
+    },
+    {
+      "id": "DEEP DENE HOUSE",
+      "label": "DEEP DENE HOUSE",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Deep Dene House is a notable large modern villa situated in Norwood, playing a pivotal role in the inquiry surrounding the Norwood Disappearance Case. This residence is primarily recognized as the home of Jonas Oldacre and is located at the Sydenham end of the road that shares its name. The villa not only serves as a residential property but has also become a focal point for investigations related to the case, marking it as a significant scene of interest where various aspects of the inquiry ar..."
+    },
+    {
+      "id": "UNKNOWN ENGINEER",
+      "label": "UNKNOWN ENGINEER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The engineer is an unnamed hydraulic expert who lost his thumb during the strange events being investigated."
+    },
+    {
+      "id": "MRS. LEXINGTON",
+      "label": "MRS. LEXINGTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Mrs. Lexington is the housekeeper at Deep Dene House, a role that places her at the center of events concerning Mr. Oldacre's mysterious disappearance. Her position may grant her significant insight into the happenings within the house during this troubling time. Notably, Mrs. Lexington played a crucial role in the investigation by discovering a blood stain, which she promptly reported to the authorities. This discovery has drawn attention to her as a key figure in unraveling the circumstances ..."
+    },
+    {
+      "id": "EYFORD STATION",
+      "label": "EYFORD STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Eyford Station is the location mentioned where characters witness a column of smoke from a fire."
+    },
+    {
+      "id": "DR. BECHER",
+      "label": "DR. BECHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Becher is an Englishman and a resident whose house is on fire, involved in the narrative as part of the investigation."
+    },
+    {
+      "id": "FIRE-ENGINES",
+      "label": "FIRE-ENGINES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fire-engines are the equipment used by firefighters to combat the blaze at Dr. Becher's house, representing the efforts to control the fire."
+    },
+    {
+      "id": "NICKEL",
+      "label": "NICKEL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Nickel is a substance that was discovered stored in large masses during the investigation of the fire."
+    },
+    {
+      "id": "TIN",
+      "label": "TIN",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Tin is another substance found during the investigation, indicating the presence of material relevant to the engineer’s work."
+    },
+    {
+      "id": "MR. MCFARLANE",
+      "label": "MR. MCFARLANE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. McFarlane is a person associated with Deep Dene House, who was present at the time of the disappearance."
+    },
+    {
+      "id": "FIREMEN",
+      "label": "FIREMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The firemen responded to the fire at Deep Dene House and witnessed the aftermath, which is relevant to the investigation of Oldacre's disappearance."
+    },
+    {
+      "id": "SAF",
+      "label": "SAF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The investigation into Mr. Oldacre's disappearance is marked by its examination of various pieces of evidence, including the contents of the safe at Deep Dene House."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FIRE",
+      "target": "FIRE-ENGINES",
+      "weight": 9.0,
+      "description": "Fire-engines were dispatched to handle the fire incident at Dr. Becher's house, showing a relationship between the equipment and the event"
+    },
+    {
+      "source": "FIRE",
+      "target": "FIREMEN",
+      "weight": 9.0,
+      "description": "The firemen were directly involved in combating the fire that occurred, reflecting their role in the event"
+    },
+    {
+      "source": "FIRE",
+      "target": "OLDACRE",
+      "weight": 9.0,
+      "description": "The fire at Deep Dene House is intimately connected to the circumstances of Mr. Oldacre's disappearance, with major implications for the investigation."
+    },
+    {
+      "source": "UNKNOWN ENGINEER",
+      "target": "FIRE",
+      "weight": 8.0,
+      "description": "The engineer lost his thumb during the events surrounding the fire, which was central to the investigation"
+    },
+    {
+      "source": "OLDACRE",
+      "target": "DEEP DENE HOUSE",
+      "weight": 8.0,
+      "description": "Mr. Oldacre is the victim associated with the events occurring at Deep Dene House, where the investigation is focused."
+    },
+    {
+      "source": "FIRE",
+      "target": "DEEP DENE HOUSE",
+      "weight": 8.0,
+      "description": "The fire occurred at Deep Dene House, leading to the investigation of both the building and the events that transpired there during the fire."
+    },
+    {
+      "source": "DR. BECHER",
+      "target": "FIRE",
+      "weight": 7.0,
+      "description": "Dr. Becher's house is the location where the fire occurred, connecting him to the event of the fire"
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "OLDACRE",
+      "weight": 7.0,
+      "description": "Mrs. Lexington is the housekeeper for Mr. Oldacre at Deep Dene House, which connects her to the case surrounding his disappearance."
+    },
+    {
+      "source": "FIREMEN",
+      "target": "FIRE",
+      "weight": 7.0,
+      "description": "The firemen were involved in extinguishing the fire at Deep Dene House, witnessing first-hand its destruction and its implications for the investigation."
+    },
+    {
+      "source": "SAF",
+      "target": "OLDACRE",
+      "weight": 6.0,
+      "description": "The investigation of the safe at Deep Dene House is directly related to seeking information about Mr. Oldacre's disappearance and potential motives behind it."
+    },
+    {
+      "source": "EYFORD STATION",
+      "target": "FIRE",
+      "weight": 5.0,
+      "description": "Eyford Station serves as the location where the fire at Dr. Becher's house is reported, creating a response from the characters"
+    },
+    {
+      "source": "MR. MCFARLANE",
+      "target": "OLDACRE",
+      "weight": 5.0,
+      "description": "Mr. McFarlane is linked to the events surrounding Mr. Oldacre's disappearance, having entered Deep Dene House shortly before the incident."
+    },
+    {
+      "source": "NICKEL",
+      "target": "UNKNOWN ENGINEER",
+      "weight": 3.0,
+      "description": "Nickel was part of the material relevant to the work of the engineer who experienced the incident"
+    },
+    {
+      "source": "TIN",
+      "target": "UNKNOWN ENGINEER",
+      "weight": 1.0,
+      "description": "Tin was part of the material relevant to the work of the engineer who experienced the incident"
+    },
+    {
+      "source": "MRS. LEXINGTON",
+      "target": "DEEP DENE HOUSE",
+      "weight": 1.0,
+      "description": "Mrs. Lexington serves as housekeeper for Deep Dene House, making her an important witness in the investigation of events that occurred there."
+    }
+  ]
+}

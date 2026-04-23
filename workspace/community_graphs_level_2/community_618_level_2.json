@@ -1,0 +1,35 @@
+{
+  "community": 618,
+  "level": 2,
+  "parent": 267,
+  "size": 2,
+  "title": "Sir James Damery and the Carlton Club",
+  "summary": "The community centers around Sir James Damery, a respected figure known for facilitating delicate matters, and the Carlton Club, where he arranged a significant meeting with Sherlock Holmes. The interaction between these entities highlights the network of relationships that underscore their influence and the nature of communication within this community.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "SIR JAMES DAMERY",
+      "label": "SIR JAMES DAMERY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Sir James Damery is a character who is known for arranging delicate matters and is respected in society."
+    },
+    {
+      "id": "CARLTON CLUB",
+      "label": "CARLTON CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Carlton Club is a venue where Sir James Damery arranged a meeting with Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR JAMES DAMERY",
+      "target": "CARLTON CLUB",
+      "weight": 5.0,
+      "description": "Sir James Damery communicated with Sherlock Holmes through a note sent from the Carlton Club"
+    }
+  ]
+}

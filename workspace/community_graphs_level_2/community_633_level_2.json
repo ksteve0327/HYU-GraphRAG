@@ -1,0 +1,109 @@
+{
+  "community": 633,
+  "level": 2,
+  "parent": 276,
+  "size": 6,
+  "title": "Percy Phelps and the Investigation Dynamics",
+  "summary": "This report explores the intertwined lives of key characters in a narrative centered around Percy Phelps and his pursuit of resolution through Sherlock Holmes's investigative prowess. The community illustrates significant relationships, particularly regarding personal crises, familial connections, and a pivotal location, Briarbrae, in Woking, which serves as the backdrop for unfolding events.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "PERCY PHELPS",
+      "label": "PERCY PHELPS",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Percy Phelps is a character embroiled in a complex and mysterious situation, prompting him to seek the assistance of the detective Sherlock Holmes. He is depicted as being engaged to Miss Harrison, and it is clear that he is in a state of distress concerning an ongoing investigation that directly affects his personal and professional life.\n\nPhelps, who is well-connected and has secured a position at the Foreign Office, finds himself facing a significant personal crisis that has driven him to se..."
+    },
+    {
+      "id": "MISS HARRISON",
+      "label": "MISS HARRISON",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 8,
+      "description": "Miss Harrison is a significant character in the narrative surrounding the investigation led by Sherlock Holmes. She is identified as the sister of Joseph Harrison, and her concern for her brother and the unfolding mystery is evident throughout the events. During the investigation, Miss Harrison displays visible displeasure when asked to stay put, indicating her desire to be actively involved. \n\nShe is depicted as a thoughtful character, often found reading before retiring for the night, suggest..."
+    },
+    {
+      "id": "WOKING",
+      "label": "WOKING",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 8,
+      "description": "Woking is a town located in Surrey, England, that serves as a significant setting in the narrative. It is referenced multiple times as the site of various activities related to investigations, particularly those conducted by the character Sherlock Holmes. The town becomes crucial to the plot as Holmes travels there in connection with his inquiry into the theft of a treaty. During this investigation, Holmes opts to remain in Woking, indicating its importance to the development of the storyline a..."
+    },
+    {
+      "id": "ANNE",
+      "label": "ANNE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Annie is mentioned as a family member of the narrator, indicating concern for his well-being."
+    },
+    {
+      "id": "BRIARBARE",
+      "label": "BRIARBARE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Briarbrae is a prominent large detached house situated in Woking, recognized as the site of a significant meeting. It serves as the residence of Percy Phelps, who lives there and is known for penning a letter to Sherlock Holmes in which he requests the detective's assistance. This dwelling, central to the narrative, underscores its importance in both the physical and thematic landscapes of the story. With its strategic location and the events it hosts, Briarbrae plays a crucial role in the unfo..."
+    },
+    {
+      "id": "RHODODENDRONS",
+      "label": "RHODODENDRONS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The rhododendrons are a location where the narrator squatted and observed the events unfold."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PERCY PHELPS",
+      "target": "MISS HARRISON",
+      "weight": 9.0,
+      "description": "Percy Phelps is engaged to Miss Harrison, indicating a personal relationship based on their impending marriage"
+    },
+    {
+      "source": "PERCY PHELPS",
+      "target": "ANNE",
+      "weight": 9.0,
+      "description": "Percy Phelps expresses affection and concern for Annie, indicating they share a close personal relationship"
+    },
+    {
+      "source": "PERCY PHELPS",
+      "target": "WOKING",
+      "weight": 7.0,
+      "description": "Percy Phelps is involved in an ongoing investigation in Woking, a town that serves as the geographical backdrop for the case being examined by Holmes. His presence in Woking is significant, as his activities and commission are closely tied to the location, suggesting that the developments in the investigation are pertinent to both his role and the strategic unfolding of the case in this specific area."
+    },
+    {
+      "source": "PERCY PHELPS",
+      "target": "BRIARBARE",
+      "weight": 6.0,
+      "description": "Percy Phelps lives at Briarbrae in Woking, where he writes to Watson seeking Holmes's help"
+    },
+    {
+      "source": "WOKING",
+      "target": "BRIARBARE",
+      "weight": 6.0,
+      "description": "Briarbrae is located in Woking, suggesting a geographical relationship between the town and the house"
+    },
+    {
+      "source": "MISS HARRISON",
+      "target": "PERCY PHELPS",
+      "weight": 6.0,
+      "description": "Miss Harrison is concerned about the progress of the mystery investigation involving Percy Phelps."
+    },
+    {
+      "source": "ANNE",
+      "target": "MISS HARRISON",
+      "weight": 4.0,
+      "description": "Annie and Miss Harrison are both referenced in the same context, indicating they may have a familial relationship"
+    },
+    {
+      "source": "RHODODENDRONS",
+      "target": "MISS HARRISON",
+      "weight": 3.0,
+      "description": "The location of the rhododendrons is pivotal in observing Miss Harrison's activities"
+    }
+  ]
+}

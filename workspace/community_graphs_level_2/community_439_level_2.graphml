@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. LEON STERNDALE">
+      <data key="d0">DR. LEON STERNDALE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Dr. Leon Sterndale is a prominent African explorer and a notable doctor, renowned for his expertise in exploration and lion-hunting. He has gained significant recognition, characterized by his tall stature and distinctive appearance. In the context of a tragic event concerning the Tregennis family, Dr. Sterndale has become a central figure in an ongoing investigation associated with the killing of Mortimer Tregennis.
+
+Sterndale's involvement in this case is multi-faceted; not only is he implica...</data>
+    </node>
+    <node id="VICAR">
+      <data key="d0">VICAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">The Vicar serves as a significant character in the narrative, embodying the concerns and distress of his parish. He visits Sherlock Holmes to convey alarming news, indicating a malevolent presence that threatens the well-being of the community he oversees. This visit highlights the Vicar's role as a source of vital information, seeking Holmes' expertise to address the ominous situation.
+
+Furthermore, the Vicar has established a confidential relationship with Dr. Sterndale and Brenda, which sugg...</data>
+    </node>
+    <node id="BEAUCHAMP ARRIANCE">
+      <data key="d0">BEAUCHAMP ARRIANCE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Beauchamp Arriance is the remote location where Dr. Sterndale resides during his breaks from travel, highlighting his lifestyle choices.</data>
+    </node>
+    <node id="PARISH">
+      <data key="d0">PARISH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Parish is the local community that is experiencing disturbances attributed to sinister occurrences.</data>
+    </node>
+    <node id="RADIX PEDIS DIABOLI">
+      <data key="d0">RADIX PEDIS DIABOLI</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A preparation that Dr. Sterndale mentions, which is directly related to the act of killing. It signifies the tension and the stakes of the conversation.</data>
+    </node>
+    <edge source="DR. LEON STERNDALE" target="VICAR">
+      <data key="d5">6.0</data>
+      <data key="d6">The vicar was aware of the relationship between Sterndale and Brenda Tregennis, giving him insight into the emotional stakes involved.</data>
+    </edge>
+    <edge source="DR. LEON STERNDALE" target="BEAUCHAMP ARRIANCE">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Sterndale lives in Beauchamp Arriance, where he spends time away from his travels, indicating his seclusion and lifestyle.</data>
+    </edge>
+    <edge source="DR. LEON STERNDALE" target="RADIX PEDIS DIABOLI">
+      <data key="d5">1.0</data>
+      <data key="d6">Sterndale presents the packet labeled "Radix pedis diaboli" as part of the evidence leading to the accusation of murder against him.</data>
+    </edge>
+    <edge source="VICAR" target="PARISH">
+      <data key="d5">8.0</data>
+      <data key="d6">The Vicar represents the concerns of the Parish, claiming it is under threat by malevolent forces.</data>
+    </edge>
+  </graph>
+</graphml>

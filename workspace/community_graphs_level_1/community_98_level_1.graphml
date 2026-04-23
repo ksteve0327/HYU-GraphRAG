@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LONDON">
+      <data key="d0">LONDON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">81</data>
+      <data key="d3">107</data>
+      <data key="d4">**London: A Comprehensive Overview**
+
+London, the capital city of England and the United Kingdom, serves as a dynamic and multifaceted setting for numerous narratives. It is characterized by its historical significance, vibrant culture, and the intricate complexities of urban life. Throughout various stories, London is depicted as a bustling metropolis with crowded streets and a diverse populace, making it the backdrop for a variety of events, from criminal investigations to social encounters.
+...</data>
+    </node>
+    <node id="CADOGAN WEST">
+      <data key="d0">CADOGAN WEST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">6</data>
+      <data key="d4">Cadogan West is a character embroiled in a convoluted mystery that has piqued the interest of notable detectives Sherlock Holmes and Dr. Watson. He is identified as a junior clerk who took critical plans, which has led to suspicions regarding his involvement in several incidents of intrigue and potential espionage. On a Monday night, he was reportedly seen at Woolwich Station, raising further questions about his activities and intentions.
+
+Circumstances surrounding Cadogan West suggest that he ...</data>
+    </node>
+    <node id="SIR JAMES WALTER">
+      <data key="d0">SIR JAMES WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Sir James Walter is a prominent official whose contributions are crucial to a significant investigation involving stolen plans. He is best known as the head of the Submarine Department, where his expertise in government matters has earned him respect and recognition. As an individual with authority, he possessed keys to both the office and safe located in Woolwich, which holds critical importance in the case under scrutiny.
+
+Tragically, Sir James Walter's death serves as a pivotal element in th...</data>
+    </node>
+    <node id="FLEET STREET">
+      <data key="d0">FLEET STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">Fleet Street is a renowned street in London, distinguished for its rich historical connections to the newspaper industry, which has played a significant role in shaping the city's journalistic landscape. The street is emblematic of London's literary and media heritage, often celebrated in literature, including its depiction in Sir Arthur Conan Doyle's Sherlock Holmes stories, where it serves as part of Holmes's stroll through the city.
+
+In addition to its historical significance, Fleet Street a...</data>
+    </node>
+    <node id="WOOLWICH STATION">
+      <data key="d0">WOOLWICH STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Woolwich Station serves as a significant setting in the investigative narrative involving Holmes and Watson. It is the site where the famous duo arrives by train to pursue their inquiries related to a particular case. This location not only facilitates their journey but also plays a crucial role in the unfolding mystery. 
+
+Additionally, Woolwich Station holds importance due to an event that occurred there: the ticket clerk reported seeing Cadogan West on Monday night. This sighting is pertinent...</data>
+    </node>
+    <node id="BRUCE-PARTINGTON SUBMARINE">
+      <data key="d0">BRUCE-PARTINGTON SUBMARINE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">The Bruce-Partington submarine is a significant military engineering project developed by the government, recognized for its advanced technology and sophisticated design. This submarine has garnered attention due to the highly classified nature of its schematics, which are safeguarded to prevent unauthorized access. However, recent events have raised concerns, as plans for the Bruce-Partington submarine have reportedly gone missing. The disappearance of these plans poses a potential risk, as th...</data>
+    </node>
+    <node id="ADMIRALTY">
+      <data key="d0">ADMIRALTY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Admiralty serves as a pivotal authority in maritime matters and is referenced in connection with significant historical naval events. It is notably mentioned in relation to the Bruce-Partington submarine, where important drawings associated with the submarine are crucial to an ongoing investigation. This implies the Admiralty's role in not only military and naval operations but also in the preservation and analysis of related artifacts and information.
+
+Additionally, the Admiralty is linked...</data>
+    </node>
+    <node id="THE OFFICE">
+      <data key="d0">THE OFFICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The office is the government office from which important papers were stolen, and it was efficient before the incidents occurred.</data>
+    </node>
+    <node id="THEATRE">
+      <data key="d0">THEATRE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">The theatre serves as a significant event location within the narrative, primarily associated with the character Cadogan West. It is noted that Cadogan West had taken tickets for an evening at the theatre with his fiancée prior to his mysterious disappearance. This setting is not only a physical place but also represents a social event in the story, highlighting the planned outing that ultimately became intertwined with Cadogan West's unexpected involvement in the unfolding case.
+
+In addition t...</data>
+    </node>
+    <node id="LONG VACATION">
+      <data key="d0">LONG VACATION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The long vacation is the period during which the narrator works on experiments in organic chemistry.</data>
+    </node>
+    <node id="HAMSTEAD">
+      <data key="d0">HAMSTEAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hamstead is a location in London where Charles Augustus Milverton has his residence, Appledore Towers.</data>
+    </node>
+    <node id="PARLIAMENT">
+      <data key="d0">PARLIAMENT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Parliament is a legislative body that had recently concluded its session, impacting various activities in London.</data>
+    </node>
+    <node id="HEAD-KEEPER HUDSON">
+      <data key="d0">HEAD-KEEPER HUDSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Head-keeper Hudson is mentioned in the message related to the supply of game for London, indicating an occupation connected to preservation efforts.</data>
+    </node>
+    <node id="MR. SIDNEY JOHNSON">
+      <data key="d0">MR. SIDNEY JOHNSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Sidney Johnson is the senior clerk and draughtsman and a key figure involved in the handling of the plans.</data>
+    </node>
+    <node id="ALDGATE">
+      <data key="d0">ALDGATE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Aldgate is where the body of Cadogan West was found after it had been thrown out of the compartment.</data>
+    </node>
+    <node id="CHESTERFIELD">
+      <data key="d0">CHESTERFIELD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Chesterfield is a town where the prisoner's father worked as a schoolmaster, providing education to many.</data>
+    </node>
+    <node id="COLONEL VALENTINE">
+      <data key="d0">COLONEL VALENTINE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Valentine is the brother of Sir James Walter, characterized by his distress over his brother's death.</data>
+    </node>
+    <node id="SCANDAL">
+      <data key="d0">SCANDAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A scandal related to Sir James Walter is mentioned, which impacted his reputation and well-being.</data>
+    </node>
+    <node id="SYDNEY JOHNSON">
+      <data key="d0">SYDNEY JOHNSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Sidney Johnson is the senior clerk who expresses distress over the disorder at the office following the chief's death and the theft of papers.</data>
+    </node>
+    <node id="OCTOBER">
+      <data key="d0">OCTOBER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">October is the month described in the text as having close, rainy weather during which the events of the story unfold.</data>
+    </node>
+    <node id="VICTORIAN EPOCH">
+      <data key="d0">VICTORIAN EPOCH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Victorian epoch refers to the period of Queen Victoria's reign from 1837 to 1901, characterized by notable developments in arts, culture, and industry within the West End of London.</data>
+    </node>
+    <edge source="LONDON" target="CADOGAN WEST">
+      <data key="d5">17.0</data>
+      <data key="d6">Cadogan West is a central figure in a mysterious case that unfolded in London. His actions, which reportedly involved an attempt to sell stolen plans, were the catalyst that brought him to the city. This endeavor is significant as it led to suspicions surrounding his tragic demise. Cadogan West is suspected to have been murdered following his efforts to negotiate the sale of these plans, intensifying the intrigue surrounding his activities in London.
+
+The circumstances surrounding Cadogan West'...</data>
+    </edge>
+    <edge source="LONDON" target="FLEET STREET">
+      <data key="d5">8.0</data>
+      <data key="d6">Fleet Street is a significant area within London that is part of the bustling life observed by Holmes and Watson.</data>
+    </edge>
+    <edge source="LONDON" target="HAMSTEAD">
+      <data key="d5">6.0</data>
+      <data key="d6">Hamstead is a location within London, specifically the area where Appledore Towers is located</data>
+    </edge>
+    <edge source="LONDON" target="PARLIAMENT">
+      <data key="d5">6.0</data>
+      <data key="d6">The functioning of Parliament directly influences the activities and people in London.</data>
+    </edge>
+    <edge source="LONDON" target="WOOLWICH STATION">
+      <data key="d5">5.0</data>
+      <data key="d6">Woolwich Station is the departure point for West's journey to London, relevant in the timeline of the investigation.</data>
+    </edge>
+    <edge source="LONDON" target="OCTOBER">
+      <data key="d5">5.0</data>
+      <data key="d6">The events described in October are specifically set in London, linking the time to the geographic location.</data>
+    </edge>
+    <edge source="LONDON" target="VICTORIAN EPOCH">
+      <data key="d5">5.0</data>
+      <data key="d6">London was a prominent city during the Victorian epoch, significantly influencing its culture and architecture.</data>
+    </edge>
+    <edge source="LONDON" target="CHESTERFIELD">
+      <data key="d5">4.0</data>
+      <data key="d6">The prisoner transitioned from education in Chesterfield to a life of reporting and begging in London</data>
+    </edge>
+    <edge source="LONDON" target="SIR JAMES WALTER">
+      <data key="d5">1.0</data>
+      <data key="d6">Sir James Walter traveled from Woolwich to London, influencing the timeline related to the missing submarine plans</data>
+    </edge>
+    <edge source="LONDON" target="LONG VACATION">
+      <data key="d5">1.0</data>
+      <data key="d6">The long vacation is when the narrator is in London, reflecting his absence from Donnithorpe</data>
+    </edge>
+    <edge source="LONDON" target="HEAD-KEEPER HUDSON">
+      <data key="d5">1.0</data>
+      <data key="d6">Head-keeper Hudson is involved with the game supply that affects London, linking his role to the capital city</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="SIR JAMES WALTER">
+      <data key="d5">12.0</data>
+      <data key="d6">Sir James Walter is a significant figure in the investigation surrounding Cadogan West, who is suspected of involvement in murder. Walter possesses keys that grant access to important documents pertinent to the case, establishing a consequential link between him and the allegations facing West. The connection between Sir James Walter and Cadogan West underscores the complexities of the investigation, as both individuals are intertwined in the narrative of the case. Walter's access to crucial ev...</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="ALDGATE">
+      <data key="d5">9.0</data>
+      <data key="d6">Cadogan West's body was found in Aldgate, connecting him to the events surrounding the theft</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="BRUCE-PARTINGTON SUBMARINE">
+      <data key="d5">1.0</data>
+      <data key="d6">The importance of stolen drawings related to the Bruce-Partington submarine ties Cadogan West to the project and its potential implications.</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="WOOLWICH STATION">
+      <data key="d5">8.0</data>
+      <data key="d6">Cadogan West was seen at Woolwich Station on the night in question, indicating he was present at the scene relevant to the investigation.</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="THEATRE">
+      <data key="d5">7.0</data>
+      <data key="d6">Cadogan West was a notable individual who attended the theatre shortly before he went missing. He had purchased tickets for the theatre, indicating that he was looking forward to the event. Eyewitnesses reported seeing Cadogan West accompanied by his fiancée as they made their way to the theatre. This appearance marked the last confirmed sighting of him, suggesting that the theatre outing played a significant role in the timeline surrounding his disappearance. The circumstances of his vanishing...</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="ADMIRALTY">
+      <data key="d5">7.0</data>
+      <data key="d6">Cadogan West is suspected of having stolen papers related to the Bruce-Partington submarine project, which involves the Admiralty.</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="THE OFFICE">
+      <data key="d5">7.0</data>
+      <data key="d6">The situation regarding Cadogan West relates to the conditions at the office following the theft, indicating possible involvement in corruption or wrongdoing</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="MR. SIDNEY JOHNSON">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Sidney Johnson was responsible for locking up the plans that Cadogan West later took</data>
+    </edge>
+    <edge source="SIR JAMES WALTER" target="COLONEL VALENTINE">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Valentine is the brother of the deceased Sir James Walter, mourning his loss.</data>
+    </edge>
+    <edge source="SIR JAMES WALTER" target="SCANDAL">
+      <data key="d5">6.0</data>
+      <data key="d6">The scandal related to Sir James Walter is suggested to have contributed to his death.</data>
+    </edge>
+    <edge source="SIR JAMES WALTER" target="BRUCE-PARTINGTON SUBMARINE">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir James Walter is the guardian of the plans for the Bruce-Partington submarine</data>
+    </edge>
+    <edge source="BRUCE-PARTINGTON SUBMARINE" target="ADMIRALTY">
+      <data key="d5">9.0</data>
+      <data key="d6">The Bruce-Partington submarine project is directly overseen by the Admiralty, indicating a significant relationship with ongoing investigations.</data>
+    </edge>
+    <edge source="THE OFFICE" target="SYDNEY JOHNSON">
+      <data key="d5">7.0</data>
+      <data key="d6">Sidney Johnson is the senior clerk at the office, which has been thrown into disarray due to the events surrounding the chief's death and paper theft</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CARAVAN">
+      <data key="d0">CARAVAN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">The caravan consists of a great multitude seeking a new country, indicating a nomadic journey to the West.</data>
+    </node>
+    <node id="CARTS">
+      <data key="d0">CARTS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Carts are part of the caravan, indicating the logistical support for the movement of people and goods during their journey.</data>
+    </node>
+    <node id="HORSERIDERS">
+      <data key="d0">HORSERIDERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Horsemen are individuals riding horses in the caravan, indicating their role in the movement and transportation of the nomadic group.</data>
+    </node>
+    <node id="WOMEN">
+      <data key="d0">WOMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Women in the caravan are described as carrying burdens, indicating their involvement and hardships during the journey.</data>
+    </node>
+    <node id="WAGGONS">
+      <data key="d0">WAGGONS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The waggons refer to the vehicles used by the rescuers to transport John Ferrier and Lucy Ferrier, symbolizing a means of salvation during their journey.</data>
+    </node>
+    <edge source="CARAVAN" target="WAGGONS">
+      <data key="d5">8.0</data>
+      <data key="d6">Waggons are a fundamental part of the caravan, enabling transportation for the nomadic people.</data>
+    </edge>
+    <edge source="CARAVAN" target="CARTS">
+      <data key="d5">7.0</data>
+      <data key="d6">Carts serve as additional means of transport for the caravan, showcasing the scale of the journey.</data>
+    </edge>
+    <edge source="CARAVAN" target="HORSERIDERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Horse riders play a crucial role in guiding and protecting the caravan as they travel westward.</data>
+    </edge>
+    <edge source="CARAVAN" target="WOMEN">
+      <data key="d5">5.0</data>
+      <data key="d6">Women are a significant part of the caravan, contributing to the labor involved in the journey and family survival.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+{
+  "community": 244,
+  "level": 1,
+  "parent": 27,
+  "size": 2,
+  "title": "Oxford Community Insights",
+  "summary": "The community surrounding Oxford encompasses its renowned university, historical significance, and involvement in competitive athletics, particularly rugby. The key entities include the city of Oxford and the associated football match with the Light Blues, showcasing the impact of notable individuals and events on the community's fabric.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "OXFORD",
+      "label": "OXFORD",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Oxford is a historic city in England, renowned primarily for its prestigious university, which has played a significant role in shaping academic excellence and fostering notable figures throughout history. Among those educated in this esteemed institution is Sebastian Moran, who has gained recognition in his field.\n\nIn addition to its academic legacy, Oxford is also known for its vibrant sporting culture, particularly in rugby. The city has produced celebrated teams and athletes, including flie..."
+    },
+    {
+      "id": "FOOTBALL MATCH",
+      "label": "FOOTBALL MATCH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The football match referenced involves Oxford and the Light Blues, where Godfrey Staunton's absence was notably detrimental."
+    }
+  ],
+  "edges": [
+    {
+      "source": "OXFORD",
+      "target": "FOOTBALL MATCH",
+      "weight": 8.0,
+      "description": "Oxford played against the Light Blues in the significant football match impacted by Godfrey Staunton's absence."
+    }
+  ]
+}

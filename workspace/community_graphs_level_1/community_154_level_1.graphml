@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. TREVELYAN">
+      <data key="d0">DR. TREVELYAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">5</data>
+      <data key="d4">Dr. Trevelyan is a significant character involved in the investigation surrounding the mysterious death of Mr. Blessington. He is depicted as a physician who plays a critical role in the narrative by accompanying renowned detective Sherlock Holmes and Lanner to the crime scene to provide vital insights regarding the circumstances of Blessington's demise. Throughout the unfolding of the case, Dr. Trevelyan engages in discussions with Holmes, expressing his confusion regarding the perplexing even...</data>
+    </node>
+    <node id="MR. BLESSINGTON">
+      <data key="d0">MR. BLESSINGTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Blessington is a resident patient who demonstrates significant signs of anxiety, panic, and fear. His distress primarily stems from the unsettling discovery of unknown footprints in his room, which has heightened his feelings of intrusion and vulnerability. Concerned about the possibility of someone entering his personal space, Mr. Blessington actively seeks assistance from Sherlock Holmes, hoping to alleviate his fears and uncover the mystery behind the footprints. His situation highlights...</data>
+    </node>
+    <node id="WAITING-ROOM">
+      <data key="d0">WAITING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The waiting-room is where Dr. Trevelyan and Holmes encounter the aftermath of Blessington's death.</data>
+    </node>
+    <node id="CIGARS">
+      <data key="d0">CIGARS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The discovery of cigar ends in the fireplace becomes a clue during the investigation into Blessington's death.</data>
+    </node>
+    <node id="BLACK BOX">
+      <data key="d0">BLACK BOX</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The black box mentioned by Mr. Blessington symbolizes his wealth, which he fears losing due to the intrusion.</data>
+    </node>
+    <edge source="DR. TREVELYAN" target="MR. BLESSINGTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Dr. Trevelyan is there to assist Mr. Blessington, who is troubled by the intrusion into his rooms</data>
+    </edge>
+    <edge source="DR. TREVELYAN" target="WAITING-ROOM">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Trevelyan interacts with Holmes and Watson in the waiting-room where the investigation unfolds</data>
+    </edge>
+    <edge source="DR. TREVELYAN" target="CIGARS">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Trevelyan notes evidence of cigar smoking which may relate to the events leading to Blessington's death</data>
+    </edge>
+    <edge source="MR. BLESSINGTON" target="BLACK BOX">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Blessington emphasizes the importance of the black box, as it contains his life's savings and the intrusion threatens it</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CAPTAIN MARVIN">
+      <data key="d0">CAPTAIN MARVIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">5</data>
+      <data key="d4">Captain Marvin is a distinguished member of the Mine Police, functioning within the Mine Constabulary. He plays a pivotal role in maintaining public safety, particularly noted for his efforts in disarming a gang and capturing its members. His dedication to law enforcement is exemplified in his leadership role during the arrest of a notable suspect named McMurdo.
+
+Prior to his service with the Mine Police, Captain Marvin served as a police officer in Chicago, where he garnered experience and rec...</data>
+    </node>
+    <node id="MURDERERS">
+      <data key="d0">MURDERERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The three murderers are characters involved in the events surrounding the Brook Street Mystery.</data>
+    </node>
+    <node id="MINE POLICE">
+      <data key="d0">MINE POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Mine Police are law enforcement agents involved in maintaining order and apprehending criminals in the mining areas.</data>
+    </node>
+    <node id="MINE CONSTABULARY">
+      <data key="d0">MINE CONSTABULARY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Mine Constabulary is the police force operating in Vermissa, enforcing the law and dealing with crime.</data>
+    </node>
+    <edge source="CAPTAIN MARVIN" target="MINE POLICE">
+      <data key="d5">16.0</data>
+      <data key="d6">Captain Marvin is a prominent figure who commands the Mine Police, a specialized law enforcement group tasked with maintaining law and order in the township. Under his leadership, the Mine Police are actively involved in efforts to capture and apprehend gang members that threaten the safety and security of the community. Captain Marvin’s role is crucial as he not only oversees operations but also ensures the effective enforcement of the law within the township, demonstrating a commitment to pub...</data>
+    </edge>
+    <edge source="CAPTAIN MARVIN" target="MINE CONSTABULARY">
+      <data key="d5">1.0</data>
+      <data key="d6">Captain Marvin is a member of the Mine Constabulary, actively enforcing the law in Vermissa</data>
+    </edge>
+    <edge source="MURDERERS" target="MINE POLICE">
+      <data key="d5">9.0</data>
+      <data key="d6">The murderers are confronted by the Mine Police, who have come to apprehend them for their crimes</data>
+    </edge>
+  </graph>
+</graphml>

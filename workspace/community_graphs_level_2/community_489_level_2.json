@@ -1,0 +1,137 @@
+{
+  "community": 489,
+  "level": 2,
+  "parent": 184,
+  "size": 8,
+  "title": "The Mysterious Disappearance of Lady Frances Carfax",
+  "summary": "This report focuses on Lady Frances Carfax and her sudden disappearance, detailing the key entities involved, their interconnections, and the implications stemming from her situation. It highlights the roles of significant figures such as Miss Dobney, Dr. Shlessinger, and the Hotel National in Lausanne, revealing the complexities of Lady Frances's dramatic narrative.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "LADY FRANCES CARFAX",
+      "label": "LADY FRANCES CARFAX",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 6,
+      "description": "Lady Frances Carfax is a wealthy and beautiful woman known for her unique collection of old Spanish jewelry, which she carries at all times. Recently, she was staying at the Hotel National in Lausanne, where she mysteriously departed, prompting concern over her whereabouts. Her disappearance has sparked intrigue and worry, particularly as she has reportedly been taken by a man named Henry Peters. \n\nThere are indications that Lady Frances is currently on the run, showing signs of fear as she nav..."
+    },
+    {
+      "id": "MISS DOBNEY",
+      "label": "MISS DOBNEY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Miss Dobney is the former governess of Lady Frances Carfax, who has consulted Sherlock Holmes about her disappearance after not receiving letters for nearly five weeks."
+    },
+    {
+      "id": "DR. SHLESSINGER",
+      "label": "DR. SHLESSINGER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Dr. Shlessinger is a missionary from South America currently recovering from a disease. During this period, he has been accompanying Lady Frances Carfax on her journey. Their relationship began when Lady Frances made his acquaintance while staying in Baden. Throughout their travels together, Dr. Shlessinger has been a supportive presence for Lady Frances, contributing to her experiences during their time together."
+    },
+    {
+      "id": "HOTEL NATIONAL",
+      "label": "HOTEL NATIONAL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Hotel National is a prominent hotel situated in Lausanne, Switzerland. It is notably recognized as the residence of Lady Frances Carfax, who stayed there for several weeks and was well-liked during her time at the establishment. This hotel serves as a significant location in the narrative surrounding Lady Frances Carfax, as it is reported to be the last known place where she resided before her mysterious disappearance. The Hotel National, with its welcoming atmosphere and comfortable accommodat..."
+    },
+    {
+      "id": "EARL OF RUFTON",
+      "label": "EARL OF RUFTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Earl of Rufton is the deceased head of the family of Lady Frances Carfax, with the estates having been inherited through the male line, leaving her with limited means."
+    },
+    {
+      "id": "M. MOSER",
+      "label": "M. MOSER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "M. Moser is the well-known manager of the Hotel National, who provided information about Lady Frances's stay."
+    },
+    {
+      "id": "THE MANAGER",
+      "label": "THE MANAGER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The manager is a character who provides information about Lady Frances Carfax and discusses the suspicions surrounding her."
+    },
+    {
+      "id": "FIFTY POUNDS",
+      "label": "FIFTY POUNDS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fifty pounds was given by Lady Frances to Marie as a wedding present, indicating their relationship and Frances's generosity."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "HOTEL NATIONAL",
+      "weight": 17.0,
+      "description": "Lady Frances Carfax, a notable figure, was associated with the Hotel National in Lausanne, where she stayed for several weeks. This hotel became a significant location in the context of her disappearance, as it was the last place she was seen. The duration of her stay and the circumstances surrounding her final days at the Hotel National have made the establishment a focal point in the unfolding narrative of her mysterious vanishing. Thus, the Hotel National holds a prominent role in understand..."
+    },
+    {
+      "source": "DR. SHLESSINGER",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 12.0,
+      "description": "Dr. Shlessinger is an important figure in the life of Lady Frances Carfax, especially during her time of need. He offers her both protection and support, demonstrating his commitment to her well-being. In addition to his role as a protector, Dr. Shlessinger is also actively involved in the investigation concerning Lady Frances Carfax's whereabouts. His dual role underscores his dedication to ensuring her safety while also seeking to resolve the uncertainties surrounding her situation. Through h..."
+    },
+    {
+      "source": "MISS DOBNEY",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 8.0,
+      "description": "Miss Dobney, as Lady Frances's former governess, is concerned for her well-being after continuous letters went unanswered."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "MISS DOBNEY",
+      "weight": 8.0,
+      "description": "Lady Frances has a relationship with Miss Dobney as her former governess, who becomes concerned when she does not receive letters from her for five weeks."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "DR. SHLESSINGER",
+      "weight": 8.0,
+      "description": "Lady Frances Carfax is currently experiencing a difficult time and has received assistance from Dr. Shlessinger. During her period of distress, Dr. Shlessinger has been providing both care and companionship, highlighting the supportive relationship that has developed between them. Their connection began when Lady Frances made the acquaintance of Dr. Shlessinger while staying at Baden, where they likely forged a bond that led to her seeking his help during this challenging phase of her life. Dr...."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "EARL OF RUFTON",
+      "weight": 6.0,
+      "description": "Lady Frances is the sole survivor of the Earl of Rufton's family, which adds to the mystery of her disappearance due to her limited means and attachment to family heirlooms."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "M. MOSER",
+      "weight": 6.0,
+      "description": "M. Moser provided information about Lady Frances Carfax's stay at the Hotel National and her departure."
+    },
+    {
+      "source": "THE MANAGER",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 5.0,
+      "description": "The manager plays a role in connecting the suspicion surrounding Lady Frances's disappearance, indicating he is a witness to her circumstances."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "THE MANAGER",
+      "weight": 4.0,
+      "description": "The manager knows about Lady Frances's situation and has heard inquiries regarding her whereabouts from others."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "FIFTY POUNDS",
+      "weight": 1.0,
+      "description": "Lady Frances gave fifty pounds to Marie as a wedding gift which shows their close relationship despite the disturbances surrounding Frances."
+    }
+  ]
+}

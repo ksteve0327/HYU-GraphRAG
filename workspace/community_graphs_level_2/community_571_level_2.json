@@ -1,0 +1,35 @@
+{
+  "community": 571,
+  "level": 2,
+  "parent": 222,
+  "size": 2,
+  "title": "Lafter Hall and Mr. Frankland Community Report",
+  "summary": "The community centers around Lafter Hall and its resident, Mr. Frankland, who is notably linked to local investigations. Their relationship with Baskerville Hall suggests significant regional dynamics, with Mr. Frankland's behaviors and legal inclinations potentially impacting ongoing legal narratives in the area.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "LAFTER HALL",
+      "label": "LAFTER HALL",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Lafter Hall is a significant location referenced in the narrative concerning an ongoing investigation. It is the residence of Mr. Frankland, a local figure with notable connections to the area where Sir Charles Baskerville lived. This residence is situated approximately four miles south of the primary characters involved in the story. Mr. Frankland's role in the case is deemed crucial, as he is described as an unknown factor whose potential influence or insights might shed light on the unfoldin..."
+    },
+    {
+      "id": "MR. FRANKLAND",
+      "label": "MR. FRANKLAND",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Mr. Frankland is a litigious individual residing at Lafter Hall. He is characterized as elderly and choleric, displaying a passionate interest in British law. Known for his tendency to engage in legal disputes, Mr. Frankland's litigious nature has earned him a reputation in the vicinity. He is also a neighbor of Sir Henry Baskerville and is regarded as an unpredictable element in the ongoing investigation. His familiarity with legal matters and his propensity for conflict may influence the dyna..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. FRANKLAND",
+      "target": "LAFTER HALL",
+      "weight": 5.0,
+      "description": "Mr. Frankland lives at Lafter Hall, a location described in the narrative"
+    }
+  ]
+}

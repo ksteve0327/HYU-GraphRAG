@@ -1,0 +1,173 @@
+{
+  "community": 54,
+  "level": 1,
+  "parent": 0,
+  "size": 11,
+  "title": "Holmesian Network: Mycroft Holmes and Key Entities",
+  "summary": "The community centers around Mycroft Holmes and related entities, including the Diogenes Club, Pall Mall, and other characters associated with significant events in the Sherlock Holmes narratives. These connections underscore a complex web of relationships anchored in intelligence, social convention, and investigative pursuits.",
+  "rank": 8.2,
+  "nodes": [
+    {
+      "id": "MYCROFT HOLMES",
+      "label": "MYCROFT HOLMES",
+      "type": "PERSON",
+      "degree": 18,
+      "frequency": 10,
+      "description": "Mycroft Holmes is the elder brother of the renowned detective Sherlock Holmes, recognized for his extraordinary intellect and keen deductive abilities that are often said to surpass even those of Sherlock. He plays a significant role in various investigations, including notable cases such as that of Sophy Kratides. Mycroft's physical presence is described as larger and stouter, which complements his stature as a high-ranking official within the British government.\n\nMycroft Holmes is not just a ..."
+    },
+    {
+      "id": "ARTHUR CADOGAN WEST",
+      "label": "ARTHUR CADOGAN WEST",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Arthur Cadogan West was a twenty-seven-year-old clerk at Woolwich Arsenal who was found dead on the Underground."
+    },
+    {
+      "id": "ALDGATE STATION",
+      "label": "ALDGATE STATION",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Aldgate Station is a prominent location on the Underground system in London, known not only for its transport significance but also as a crucial site in a notable crime investigation. It gained attention when the body of Arthur Cadogan West was discovered alongside the Underground railroad. This incident transformed Aldgate Station into a pivotal crime scene, drawing investigative efforts and public interest. The discovery marked a significant moment in the ongoing investigations, intertwining ..."
+    },
+    {
+      "id": "DIOGENES CLUB",
+      "label": "DIOGENES CLUB",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 4,
+      "description": "The Diogenes Club is a fictional gentlemen's club created by Arthur Conan Doyle, prominently featured in the Sherlock Holmes stories. Located in London, it serves as a favored retreat for Mycroft Holmes, Sherlock's older brother, and is known for attracting a clientele of high society and intellectuals. The club is characterized by its unusual membership, comprising predominantly unsociable men who value solitude and tranquility. \n\nOne of the defining features of the Diogenes Club is its strict..."
+    },
+    {
+      "id": "PALL MALL",
+      "label": "PALL MALL",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Pall Mall is a significant street in London that serves as a backdrop for various events involving notable characters such as Sherlock Holmes, Mycroft Holmes, and others. It is where Mr. Latimer and Mr. Melas commenced their journey toward an undisclosed location, indicating its role as a starting point for critical narratives. Furthermore, Pall Mall is recognized as the residence of Mycroft Holmes, Sherlock's brother, making it a central location in their daily lives and interactions. Followin..."
+    },
+    {
+      "id": "WOOLWICH ARSENAL",
+      "label": "WOOLWICH ARSENAL",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Woolwich Arsenal is a significant government facility located in Britain, known for its historical and strategic importance in military operations. The establishment is primarily recognized for its role as a military facility responsible for the storage and management of military armaments and technical documentation related to naval warfare. It has served as a critical site for the development and maintenance of military assets, ensuring that the armed forces are equipped with the necessary re..."
+    },
+    {
+      "id": "MASON",
+      "label": "MASON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Mason is a criminal referenced in the investigations led by Sherlock Holmes, where the significance of a blood test is underscored as potentially decisive in his case. The narrative surrounding Mason also involves his role as a plate-layer responsible for the discovery of the body of Arthur Cadogan West at Aldgate Station. This dual reference to Mason highlights his connection to both criminal activities and a pivotal moment in a murder investigation, suggesting a complex character intertwined ..."
+    },
+    {
+      "id": "GREEK LEGATION",
+      "label": "GREEK LEGATION",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Greek Legation is a diplomatic entity inquiring about the missing Paul Kratides and Sophy."
+    },
+    {
+      "id": "HANSOM",
+      "label": "HANSOM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "HANSOM refers to a type of carriage that was commonly used for transportation during the period in which the Sherlock Holmes stories are set. Specifically, a hansom cab, which is a lightweight, two-wheeled vehicle drawn by a horse, is depicted as a mode of transport utilized by characters such as Dr. John Watson on busy days. The carriage is also noted in the context of Mycroft Holmes, who is mentioned passing Sherlock Holmes in one of these cabs. The hansom serves as a representation of the tr..."
+    },
+    {
+      "id": "WOOLWICH THEATRE",
+      "label": "WOOLWICH THEATRE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An entertainment venue in Woolwich where Arthur Cadogan West had tickets for an event on the evening of his death."
+    },
+    {
+      "id": "UNDERGROUND",
+      "label": "UNDERGROUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Underground is the transportation system where the body of Cadogan West was found, leading to the investigation of his death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MYCROFT HOLMES",
+      "target": "DIOGENES CLUB",
+      "weight": 21.0,
+      "description": "Mycroft Holmes is a prominent figure in high society, well-known for his keen intelligence and extensive involvement in intelligence gathering. He is a regular member of the Diogenes Club, a gentleman's club characterized by its strict rules of silence and a preference for solitude among its members. This establishment serves as a haven for those who value privacy, making it an ideal venue for Mycroft, who often engages in discreet conversations and meetings. \n\nAt the Diogenes Club, Mycroft Hol..."
+    },
+    {
+      "source": "ARTHUR CADOGAN WEST",
+      "target": "ALDGATE STATION",
+      "weight": 10.0,
+      "description": "Arthur Cadogan West's body was found at Aldgate Station, establishing a direct link to his death"
+    },
+    {
+      "source": "MYCROFT HOLMES",
+      "target": "ARTHUR CADOGAN WEST",
+      "weight": 10.0,
+      "description": "Mycroft Holmes is investigating the case of Arthur Cadogan West's death, indicating their connection"
+    },
+    {
+      "source": "ARTHUR CADOGAN WEST",
+      "target": "WOOLWICH ARSENAL",
+      "weight": 9.0,
+      "description": "Arthur Cadogan West was an employee at Woolwich Arsenal, connecting him to the organization"
+    },
+    {
+      "source": "MASON",
+      "target": "ARTHUR CADOGAN WEST",
+      "weight": 9.0,
+      "description": "Mason discovered the body of Arthur Cadogan West, establishing a direct connection"
+    },
+    {
+      "source": "WOOLWICH ARSENAL",
+      "target": "ARTHUR CADOGAN WEST",
+      "weight": 9.0,
+      "description": "The employment of Arthur Cadogan West at Woolwich Arsenal links him directly to this government organization"
+    },
+    {
+      "source": "MYCROFT HOLMES",
+      "target": "WOOLWICH ARSENAL",
+      "weight": 7.0,
+      "description": "Mycroft Holmes is involved in investigating the disappearance of technical papers related to the Woolwich Arsenal"
+    },
+    {
+      "source": "MYCROFT HOLMES",
+      "target": "PALL MALL",
+      "weight": 6.0,
+      "description": "Mycroft Holmes lodges in Pall Mall, signifying his residence and connection to the area"
+    },
+    {
+      "source": "GREEK LEGATION",
+      "target": "MYCROFT HOLMES",
+      "weight": 1.0,
+      "description": "The Greek Legation is involved in inquiries that Mycroft Holmes has made regarding the missing individuals"
+    },
+    {
+      "source": "MYCROFT HOLMES",
+      "target": "HANSOM",
+      "weight": 1.0,
+      "description": "Mycroft Holmes used a hansom to travel to and meet Sherlock Holmes"
+    },
+    {
+      "source": "ARTHUR CADOGAN WEST",
+      "target": "WOOLWICH THEATRE",
+      "weight": 1.0,
+      "description": "Arthur Cadogan West had tickets for a performance at Woolwich Theatre on the night of his disappearance"
+    },
+    {
+      "source": "UNDERGROUND",
+      "target": "ALDGATE STATION",
+      "weight": 1.0,
+      "description": "Aldgate Station is part of the Underground system, where the body was discovered, showing their interconnectedness"
+    }
+  ]
+}

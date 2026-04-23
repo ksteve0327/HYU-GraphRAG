@@ -1,0 +1,103 @@
+{
+  "community": 368,
+  "level": 2,
+  "parent": 105,
+  "size": 6,
+  "title": "Grecian Girl Kidnapping Incident",
+  "summary": "The community revolves around the significant incident involving the Grecian Girl, a wealthy young woman embroiled in a kidnapping narrative that affects multiple parties including Harold Latimer and the Grecian family. The relationships among these entities highlight the dynamics of influence and consequence central to the unfolding mystery.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "HAROLD LATIMER",
+      "label": "HAROLD LATIMER",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Harold Latimer is a young Englishman at the center of a troubling narrative involving a Greek girl. He is described as having persuaded her to leave her home country, suggesting a romantic or adventurous motive for their union. However, there are implications that his actions may have crossed into the realm of abduction, as he is also suspected of having carried off the girl, which raises questions about the nature of their relationship and the circumstances surrounding her departure.\n\nThe situ..."
+    },
+    {
+      "id": "GRECIAN GIRL",
+      "label": "GRECIAN GIRL",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The Grecian Girl is a pivotal character in the narrative, particularly concerning a significant incident that draws the attention of Holmes. She is depicted as a wealthy young woman who has become embroiled in a kidnapping case alongside her brother, making her central to the unfolding mystery. Holmes is convinced that her involvement may offer crucial insights into the situation, highlighting her importance not only as a victim but also as a potential source of information that could unravel t..."
+    },
+    {
+      "id": "WILSON KEMP",
+      "label": "WILSON KEMP",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Wilson Kemp is an associate of Harold Latimer, described as having a foul background and involved in the kidnapping of the Greek girl’s brother."
+    },
+    {
+      "id": "BUDAPEST",
+      "label": "BUDAPEST",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Budapest is the capital city of Hungary, where significant events relating to the story's conclusion occurred, including the deaths of two Englishmen."
+    },
+    {
+      "id": "GRECIAN FAMILY",
+      "label": "GRECIAN FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Grecian family is a wealthy family from which the Grecian girl originates, playing a role in the kidnapping narrative."
+    },
+    {
+      "id": "KIDNAPPING",
+      "label": "KIDNAPPING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The kidnapping refers to the abduction of the Greek Interpreter and the criminal activities surrounding it."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HAROLD LATIMER",
+      "target": "WILSON KEMP",
+      "weight": 8.0,
+      "description": "Harold Latimer and Wilson Kemp are accomplices in the kidnapping and coercion plot surrounding the Grecian girl and her brother"
+    },
+    {
+      "source": "GRECIAN GIRL",
+      "target": "HAROLD LATIMER",
+      "weight": 8.0,
+      "description": "The Grecian girl was persuaded by Harold Latimer to flee, which initiated the tragic chain of events"
+    },
+    {
+      "source": "GRECIAN GIRL",
+      "target": "WILSON KEMP",
+      "weight": 8.0,
+      "description": "The Grecian girl was held captive involving Wilson Kemp as one of the captors in the kidnapping scheme"
+    },
+    {
+      "source": "GRECIAN FAMILY",
+      "target": "HAROLD LATIMER",
+      "weight": 5.0,
+      "description": "Harold Latimer's actions with the Grecian girl affected her wealthy family's reputation and dynamics"
+    },
+    {
+      "source": "WILSON KEMP",
+      "target": "BUDAPEST",
+      "weight": 4.0,
+      "description": "Wilson Kemp was implicated in events leading to violence in Budapest where he and Latimer met their end"
+    },
+    {
+      "source": "HAROLD LATIMER",
+      "target": "BUDAPEST",
+      "weight": 1.0,
+      "description": "Harold Latimer's escapades led him to Budapest, where he faced fatal consequences"
+    },
+    {
+      "source": "KIDNAPPING",
+      "target": "HAROLD LATIMER",
+      "weight": 1.0,
+      "description": "The kidnapping event was orchestrated in part by Harold Latimer, who drove the plot forward"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 494,
+  "level": 2,
+  "parent": 187,
+  "size": 2,
+  "title": "New Forest and Southsea Community Insights",
+  "summary": "The community encapsulates notable locations, the New Forest and Southsea, both admired for their natural beauty and literary significance, particularly through the lens of writer Arthur Conan Doyle. The relationships highlight a personal connection between Doyle and these locations, emphasizing their cultural and environmental importance.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NEW FOREST",
+      "label": "NEW FOREST",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The New Forest is a national park located in southern England, distinguished by its stunning landscapes and diverse wildlife. It serves as a cherished destination for those seeking natural beauty and outdoor experiences. Its unique ecosystems include ancient woodlands, heathlands, and grasslands, which are home to various species of flora and fauna, attracting visitors year-round. The New Forest holds personal significance for many, including individuals like the narrator, who express a longing..."
+    },
+    {
+      "id": "SOUTHSEA",
+      "label": "SOUTHSEA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Southsea is a charming seaside resort located in England, well-regarded for its beautiful coastal scenery. It has been highlighted as a desired destination by a narrator, indicating its appeal as a vacation spot. Additionally, Southsea has been referenced by Doyle, suggesting that it holds significance in literary contexts as well. This combination of natural beauty and cultural references contributes to Southsea's reputation as a notable location, making it an attractive choice for visitors se..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NEW FOREST",
+      "target": "SOUTHSEA",
+      "weight": 4.0,
+      "description": "Both the New Forest and Southsea are places that Watson yearns to visit, indicating a desire for nature and relaxation"
+    }
+  ]
+}

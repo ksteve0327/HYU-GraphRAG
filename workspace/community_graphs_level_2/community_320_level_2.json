@@ -1,0 +1,35 @@
+{
+  "community": 320,
+  "level": 2,
+  "parent": 49,
+  "size": 2,
+  "title": "John Rance and the Murder Investigation",
+  "summary": "The community centers around John Rance, a constable involved in a significant murder investigation. His interactions with other characters, particularly Murcher, shape the dynamics of the investigation, highlighting the collaborative efforts in addressing the case.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "JOHN RANCE",
+      "label": "JOHN RANCE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "John Rance is a constable actively involved in a murder investigation. His role became prominent when he discovered a body linked to this case. Throughout the investigation, Rance has exhibited a mix of emotions, showing signs of astonishment and irritation, particularly during his interactions with Sherlock Holmes. His responses reflect the intensity of the situation and the complexities surrounding the investigation he is part of."
+    },
+    {
+      "id": "MURCHER",
+      "label": "MURCHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Murcher is a character referenced by John Rance as someone who is called to the scene after Rance blows his whistle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN RANCE",
+      "target": "MURCHER",
+      "weight": 5.0,
+      "description": "John Rance calls Murcher to assist him, indicating a working relationship as part of the police investigation"
+    }
+  ]
+}

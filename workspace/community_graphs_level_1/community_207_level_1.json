@@ -1,0 +1,69 @@
+{
+  "community": 207,
+  "level": 1,
+  "parent": 20,
+  "size": 4,
+  "title": "Reuben Hayes and Holdernesse Hall Community",
+  "summary": "This community centers around the complex relationships between Reuben Hayes, the Dook, and Holdernesse Hall. Reuben Hayes, a controversial figure with criminal allegations, interacts with the noble Dook residing at Holdernesse Hall, while historical ties to the Middle Ages enrich the narrative context of this community.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "REUBEN HAYES",
+      "label": "REUBEN HAYES",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Reuben Hayes is a multifaceted individual with a complex background, who has recently gained notoriety due to his involvement in a crime. He has been arrested in connection with a kidnapping plot, highlighting a significant turn in his life and character. This criminal association paints a picture of Hayes as someone engaged in serious wrongdoing, raising questions about his motivations and past decisions.\n\nIn addition to his criminal involvement, Reuben Hayes serves as the landlord associated ..."
+    },
+    {
+      "id": "HOLDERNESSE HALL",
+      "label": "HOLDERNESSE HALL",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Holdernesse Hall is a notable stately structure that serves as the residence of the Duke of Holdernesse. Positioned not far from the Priory School, it is significant both as a residence and as a location tied to local history and legends. \n\nThe hall has also gained historical interest due to an intriguing incident where shoes were reportedly discovered in the moat surrounding the estate. These artifacts are believed to have been used by marauding Barons, which contributes to the site's mystique..."
+    },
+    {
+      "id": "DOOK",
+      "label": "DOOK",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Dook is a young lord whose lost son Holmes and Watson are trying to find."
+    },
+    {
+      "id": "MIDDLE AGES",
+      "label": "MIDDLE AGES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Middle Ages is referred to as the historical period from which the marauding Barons of Holdernesse are said to originate."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DOOK",
+      "target": "HOLDERNESSE HALL",
+      "weight": 8.0,
+      "description": "The Dook lives in Holdernesse Hall, and Holmes is bringing news related to him there"
+    },
+    {
+      "source": "REUBEN HAYES",
+      "target": "HOLDERNESSE HALL",
+      "weight": 7.0,
+      "description": "Reuben Hayes offers assistance to Holmes for delivering news to the Dook at Holdernesse Hall"
+    },
+    {
+      "source": "REUBEN HAYES",
+      "target": "DOOK",
+      "weight": 7.0,
+      "description": "Reuben Hayes has a past with the Dook, as he was sacked by him"
+    },
+    {
+      "source": "HOLDERNESSE HALL",
+      "target": "MIDDLE AGES",
+      "weight": 1.0,
+      "description": "Holdernesse Hall is associated with the marauding Barons from the Middle Ages, linked through the historical context of the shoes found in the moat."
+    }
+  ]
+}

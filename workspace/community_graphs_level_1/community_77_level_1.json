@@ -1,0 +1,35 @@
+{
+  "community": 77,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Hugo Oberstein and Caulfield Gardens Investigation",
+  "summary": "The community centers around Hugo Oberstein, an international agent recognized as a person of interest in an ongoing investigation, with significant ties to Caulfield Gardens, his previous residence and a notable meeting location.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HUGO OBERSTEIN",
+      "label": "HUGO OBERSTEIN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Hugo Oberstein is recognized as a person of interest within an ongoing investigation. Reports indicate that he was present in town on a Monday and has been residing at 13 Caulfield Gardens, Kensington. In addition to his status as a person of interest, Oberstein is described as an international agent. He has reportedly lived at the same address, 13 Caulfield Gardens, but has recently left London. This dual characterization underscores his significance in the investigation while highlighting his..."
+    },
+    {
+      "id": "CAULFIELD GARDENS",
+      "label": "CAULFIELD GARDENS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Caulfield Gardens is notable for two distinct reasons. Firstly, it serves as a location where significant meetings are scheduled to occur, highlighting its importance as a venue for gatherings or discussions. This aspect underscores its relevance in a broader context, possibly within community or organizational frameworks.\n\nSecondly, Caulfield Gardens also refers to a specific row of houses located in London. This residential area is particularly significant as it was once the home of Hugo Ober..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HUGO OBERSTEIN",
+      "target": "CAULFIELD GARDENS",
+      "weight": 7.0,
+      "description": "Hugo Oberstein resided at Caulfield Gardens, which is relevant to the investigation of the body found on the train roof."
+    }
+  ]
+}

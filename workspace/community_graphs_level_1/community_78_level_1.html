@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 78 - Charles Augustus Milverton and the Blackmail Network</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 78 - Charles Augustus Milverton and the Blackmail Network</h1>
+    <div class="meta">Level 1 · Community 78 · Original size 16 · Rendered nodes 16 · Rendered edges 19 · Rank 8.00</div>
+    <p class="summary">The community centers around Charles Augustus Milverton, a notorious blackmailer in Victorian London, and his interactions with other key figures such as Lady Eva Brackwell, the Earl of Dovercourt, and Sherlock Holmes. These relationships are interwoven with themes of extortion, threats to reputation, and moral conflict, highlighting the intricate dynamics of crime and investigation in this narrative.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 78, "level": 1, "parent": 2, "size": 16, "title": "Charles Augustus Milverton and the Blackmail Network", "summary": "The community centers around Charles Augustus Milverton, a notorious blackmailer in Victorian London, and his interactions with other key figures such as Lady Eva Brackwell, the Earl of Dovercourt, and Sherlock Holmes. These relationships are interwoven with themes of extortion, threats to reputation, and moral conflict, highlighting the intricate dynamics of crime and investigation in this narrative.", "rank": 8.0, "nodes": [{"id": "MILVERTON", "label": "MILVERTON", "type": "PERSON", "degree": 17, "frequency": 6, "description": "Charles Milverton is a notorious character depicted in literature as one of the most dangerous men in London. He is primarily known for his proclivity towards blackmail, ruthlessly exploiting the secrets of individuals for financial gain. Milverton employs his collection of sensitive legal documents and letters to threaten and manipulate his victims, often targeting vulnerable individuals whose reputations are at stake.\n\nDescribed as a villain, Milverton embodies a comfortable yet indolent life..."}, {"id": "CHARLES AUGUSTUS MILVERTON", "label": "CHARLES AUGUSTUS MILVERTON", "type": "PERSON", "degree": 8, "frequency": 3, "description": "Charles Augustus Milverton is a notorious character from the literary works of Sir Arthur Conan Doyle, known primarily as an antagonist to the famous detective Sherlock Holmes. He is depicted as a man of fifty years, characterized by his large intellectual head, round plump face, and penetrating grey eyes. Milverton is primarily involved in the dark world of extortion and blackmail in London, employing cunning methods to extract money from wealthy individuals.\n\nHis criminal activities center ar..."}, {"id": "BIRMINGHAM", "label": "BIRMINGHAM", "type": "GEO", "degree": 7, "frequency": 7, "description": "Birmingham is a prominent city located in England, specifically within the United Kingdom, and serves as a significant setting for various events related to certain characters and plot developments. The city is featured in the narrative as a destination for a case undertaken by the characters, indicating its importance in the storyline. Additionally, Nathan Garrideb is advised to travel to Birmingham for business purposes, suggesting that the city is a hub for commercial activities and transact..."}, {"id": "LADY EVA", "label": "LADY EVA", "type": "PERSON", "degree": 7, "frequency": 2, "description": "Lady Eva is a prominent client for whom detectives Holmes and Watson are engaged in negotiations. She finds herself in a precarious situation concerning a number of letters that are critical to her. These letters, which are currently in the possession of the unscrupulous Milverton, pose a significant threat to her reputation and personal affairs. \n\nLady Eva's predicament is not merely about the letters; it is also intertwined with her prospects for marriage. The contents of the letters could je..."}, {"id": "HALL PYSCROFT", "label": "HALL PYSCROFT", "type": "PERSON", "degree": 6, "frequency": 1, "description": "Hall Pycroft is a young City man who previously worked at Coxon & Woodhouse's and is seeking employment at Mawson & Williams's stock-broking firm."}, {"id": "HAMPSTEAD", "label": "HAMPSTEAD", "type": "GEO", "degree": 5, "frequency": 6, "description": "Hampstead is a notable location in London that plays a significant role in a series of events involving intriguing characters and investigations. It is identified as the area where Milverton conducts his business, which draws the attention of Holmes and his companion as they travel to Hampstead to carry out their inquiry. The significance of Hampstead is further underscored by its connection to Hall Pycroft, who was living there during his job search. \n\nAdditionally, Hampstead is marked as the ..."}, {"id": "EARL OF DOVERCOURT", "label": "EARL OF DOVERCOURT", "type": "PERSON", "degree": 4, "frequency": 2, "description": "The Earl of Dovercourt is prominently known as the fiancé of Lady Eva Brackwell. He is characterized as a potential victim of blackmail orchestrated by Charles Augustus Milverton. This precarious situation arises due to ongoing negotiations concerning certain sensitive letters, which the Earl hopes to keep from Lady Eva, as their content could potentially jeopardize their engagement. The letters are pivotal in the dealings between Milverton and Sherlock Holmes, suggesting that they hold signifi..."}, {"id": "COXON & WOODHOUSE", "label": "COXON & WOODHOUSE", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "Coxon & Woodhouse was a stock-broking firm that employed Hall Pycroft prior to its bankruptcy. The firm was managed by an individual named Parker. As Hall Pycroft's previous employer, Coxon & Woodhouse played a significant role in his professional history before its eventual financial failure."}, {"id": "LADY EVA BRACKWELL", "label": "LADY EVA BRACKWELL", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Lady Eva Brackwell is described as the most beautiful debutante of the last season and is engaged to the Earl of Dovercourt."}, {"id": "NOTE-BOOK", "label": "NOTE-BOOK", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The note-book mentioned contains sensitive information that Milverton possesses and is central to the conflict involving Holmes and Milverton."}, {"id": "ARTHUR PINNER", "label": "ARTHUR PINNER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Arthur Pinner is a financial agent who approached Hall Pycroft with an unknown purpose."}, {"id": "WINTER", "label": "WINTER", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The events take place during a cold, frosty winter's evening, setting a gloomy atmosphere for the story."}, {"id": "ELECTION", "label": "ELECTION", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Although not explicitly detailed, the context hints that there may be a sense of timing related to Lady Eva's marriage and Milverton's demands, potentially tying to broader societal events."}, {"id": "BED-CHAMBER", "label": "BED-CHAMBER", "type": "GEO", "degree": 1, "frequency": 1, "description": "The bed-chamber is Milverton's private sleeping area, adjacent to the study, which poses a challenge for Holmes's investigation."}, {"id": "PAPER PACKETS", "label": "PAPER PACKETS", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The paper packets inside the safe are tied, sealed, and inscribed, possibly containing critical information relevant to the narrative."}, {"id": "LEGAL DOCUMENT", "label": "LEGAL DOCUMENT", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Milverton is reading a long legal document, which may be crucial to understanding his character and intentions."}], "edges": [{"source": "CHARLES AUGUSTUS MILVERTON", "target": "LADY EVA", "weight": 16.0, "description": "Charles Augustus Milverton and Lady Eva are entwined in a tense conflict fueled by Milverton's unscrupulous business practices. Milverton, a notorious blackmailer, threatens Lady Eva by stating that he possesses damaging letters that, if exposed, could jeopardize her reputation and future prospects, particularly concerning her relationship with the Earl. The stakes are high for Lady Eva, as the letters contain sensitive information that could severely impact her social standing and personal lif..."}, {"source": "MILVERTON", "target": "LADY EVA", "weight": 9.0, "description": "Milverton holds letters that can ruin Lady Eva, creating a significant conflict"}, {"source": "LADY EVA BRACKWELL", "target": "CHARLES AUGUSTUS MILVERTON", "weight": 9.0, "description": "Lady Eva Brackwell is the key victim of Charles Augustus Milverton's blackmail scheme"}, {"source": "EARL OF DOVERCOURT", "target": "CHARLES AUGUSTUS MILVERTON", "weight": 9.0, "description": "Charles Augustus Milverton holds compromising letters that could break the engagement of the Earl of Dovercourt to Lady Eva"}, {"source": "HALL PYSCROFT", "target": "COXON & WOODHOUSE", "weight": 8.0, "description": "Hall Pycroft worked at Coxon & Woodhouse until it went bankrupt"}, {"source": "LADY EVA BRACKWELL", "target": "EARL OF DOVERCOURT", "weight": 8.0, "description": "Lady Eva Brackwell is engaged to the Earl of Dovercourt, and her relationship is threatened by Milverton's blackmail"}, {"source": "HAMPSTEAD", "target": "MILVERTON", "weight": 8.0, "description": "The murder of Milverton occurred in Hampstead, making it a key location in the investigation"}, {"source": "LADY EVA", "target": "EARL OF DOVERCOURT", "weight": 7.0, "description": "Lady Eva is set to marry the Earl of Dovercourt, making the letters psychologically important to her and impacting their relationship"}, {"source": "LADY EVA", "target": "NOTE-BOOK", "weight": 7.0, "description": "Lady Eva's situation is directly related to the contents of the note-book held by Milverton, as it contains information that could ruin her"}, {"source": "HALL PYSCROFT", "target": "HAMPSTEAD", "weight": 6.0, "description": "Hall Pycroft resided in Hampstead while searching for a job"}, {"source": "MILVERTON", "target": "PAPER PACKETS", "weight": 6.0, "description": "Milverton is possibly reading or handling the paper packets that contain critical information"}, {"source": "MILVERTON", "target": "LEGAL DOCUMENT", "weight": 6.0, "description": "Milverton is engaged with a legal document that he is reading leisurely, which is relevant to his character"}, {"source": "MILVERTON", "target": "EARL OF DOVERCOURT", "weight": 6.0, "description": "Milverton’s possession of the letters poses a direct risk to the reputation and relationship of Lady Eva and the Earl of Dovercourt"}, {"source": "HALL PYSCROFT", "target": "BIRMINGHAM", "weight": 5.0, "description": "Hall Pycroft is traveling to Birmingham by train."}, {"source": "LADY EVA", "target": "ELECTION", "weight": 4.0, "description": "The significance of Lady Eva's letters ties her personal event (marriage) with larger societal events like an election or public sentiment"}, {"source": "CHARLES AUGUSTUS MILVERTON", "target": "WINTER", "weight": 1.0, "description": "The events of the story with Charles Augustus Milverton occur during winter, influencing the atmosphere and circumstances"}, {"source": "CHARLES AUGUSTUS MILVERTON", "target": "HAMPSTEAD", "weight": 1.0, "description": "Milverton's activities, including the extortion of letters, take place in Hampstead, linking him to the location"}, {"source": "ARTHUR PINNER", "target": "HALL PYSCROFT", "weight": 1.0, "description": "Arthur Pinner visited Hall Pycroft at his residence to discuss something related to financial matters"}, {"source": "MILVERTON", "target": "BED-CHAMBER", "weight": 1.0, "description": "The bed-chamber is located next to Milverton's study, impacting the plans Holmes has for retrieving the documents"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

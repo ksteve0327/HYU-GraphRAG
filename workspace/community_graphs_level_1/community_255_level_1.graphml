@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SERGIUS">
+      <data key="d0">SERGIUS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">Sergius is Anna's husband, a Russian who betrayed his wife and comrades for personal gain and has lived quietly in England since.</data>
+    </node>
+    <node id="ANNA">
+      <data key="d0">ANNA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Anna is a woman who reveals her story about her husband's betrayal and her efforts to clear the name of her friend, Alexis.</data>
+    </node>
+    <node id="ALEXIS">
+      <data key="d0">ALEXIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Alexis is portrayed as a noble and unselfish friend of Anna, demonstrating loyalty and integrity in his relationships. Despite his virtuous character, Alexis faces grave misfortune; he was wrongfully sent to Siberia as a consequence of betrayal by Sergius, which underscores the dramatic tensions within his storyline. His predicament highlights the themes of loyalty and betrayal in his life.
+
+Additionally, Alexis has another layer to his character, as his safety is interconnected with a crucial ...</data>
+    </node>
+    <node id="BROTHERHOOD">
+      <data key="d0">BROTHERHOOD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Brotherhood is the group of revolutionists to which Anna and Sergius belonged, and which would seek justice against Sergius for his betrayal.</data>
+    </node>
+    <node id="RUSSIA">
+      <data key="d0">RUSSIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Russia is the country where Anna and Sergius were involved in revolutionary activities and where Sergius betrayed Anna.</data>
+    </node>
+    <node id="SIBERIA">
+      <data key="d0">SIBERIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Siberia is where Alexis was sent as a convict and is currently working in a salt mine.</data>
+    </node>
+    <node id="PRIVATE DETECTIVE FIRM">
+      <data key="d0">PRIVATE DETECTIVE FIRM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The private detective firm hired by Anna to retrieve her diary and letters from her husband.</data>
+    </node>
+    <edge source="SERGIUS" target="ANNA">
+      <data key="d5">8.0</data>
+      <data key="d6">Anna is Sergius's wife, but she is revealing his betrayal and the pain he has caused her and others</data>
+    </edge>
+    <edge source="SERGIUS" target="ALEXIS">
+      <data key="d5">7.0</data>
+      <data key="d6">Sergius betrayed Alexis, which led to Alexis being wrongfully imprisoned in Siberia</data>
+    </edge>
+    <edge source="SERGIUS" target="BROTHERHOOD">
+      <data key="d5">7.0</data>
+      <data key="d6">Sergius betrayed the Brotherhood by confessing to save himself, putting his wife and comrades in danger</data>
+    </edge>
+    <edge source="SERGIUS" target="RUSSIA">
+      <data key="d5">6.0</data>
+      <data key="d6">Sergius's betrayal and actions during the revolution led to the imprisonment of Anna and Alexis in Russia</data>
+    </edge>
+    <edge source="SERGIUS" target="PRIVATE DETECTIVE FIRM">
+      <data key="d5">1.0</data>
+      <data key="d6">The private detective firm was engaged by Anna to infiltrate Sergius's house to retrieve the diary</data>
+    </edge>
+    <edge source="ANNA" target="ALEXIS">
+      <data key="d5">8.0</data>
+      <data key="d6">Anna seeks to retrieve the diary to clear Alexis's name and secure his release from Siberia</data>
+    </edge>
+    <edge source="ANNA" target="BROTHERHOOD">
+      <data key="d5">6.0</data>
+      <data key="d6">Anna was a member of the Brotherhood and her life was impacted by Sergius's betrayal of their ideals</data>
+    </edge>
+    <edge source="ALEXIS" target="SIBERIA">
+      <data key="d5">9.0</data>
+      <data key="d6">Alexis is imprisoned in Siberia due to Sergius's betrayal and is currently working there</data>
+    </edge>
+    <edge source="ALEXIS" target="BROTHERHOOD">
+      <data key="d5">1.0</data>
+      <data key="d6">Alexis was part of the Brotherhood and was wrongly punished due to Sergius's actions</data>
+    </edge>
+  </graph>
+</graphml>

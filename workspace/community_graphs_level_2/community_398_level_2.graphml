@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="INSPECTOR MACDONALD">
+      <data key="d0">INSPECTOR MACDONALD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">11</data>
+      <data key="d4">Inspector MacDonald is a young detective from Scotland Yard, tasked with leading significant murder investigations, including the high-profile case in Birlstone, which involves the murder of Douglas. He is a dedicated law enforcement officer who actively investigates the intricate connections between Moriarty and various recent crimes, showcasing his commitment to solving complex cases. As a police inspector, MacDonald not only plays a crucial role in the investigations but also works alongside...</data>
+    </node>
+    <node id="WHITE MASON">
+      <data key="d0">WHITE MASON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">9</data>
+      <data key="d4">White Mason is a significant character in the investigation surrounding the murder of Mr. Douglas. He plays a multifaceted role, providing critical insights into the actions of Hargrave and facilitating various aspects of the investigation alongside the famed detective, Sherlock Holmes. As a local officer and a personal friend of Inspector MacDonald, White Mason possesses detailed knowledge about the case and the surrounding environment. 
+
+In his interactions with Holmes, White Mason demonstrat...</data>
+    </node>
+    <node id="MR. MAC">
+      <data key="d0">MR. MAC</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Mac is a detective, often referenced in connection with his collaboration with the renowned detective Mr. Holmes, as they work together to understand and solve the case surrounding John Douglas. In the pursuit of this investigation, Mr. Mac showcases his expertise in detective work, highlighting his commitment to uncovering the truth.
+
+Additionally, Mr. Mac is associated with Inspector MacDonald, who exhibits disbelief and skepticism about the circumstances related to John Douglas. This per...</data>
+    </node>
+    <node id="MAJOR WHITE MASON">
+      <data key="d0">MAJOR WHITE MASON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Major White Mason is a local officer who notified Inspector MacDonald about the murder case and is a personal friend of MacDonald.</data>
+    </node>
+    <node id="INSPECTOR MACDONALD'S INVESTIGATION">
+      <data key="d0">INSPECTOR MACDONALD'S INVESTIGATION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The investigation led by Inspector MacDonald regarding the murder of John Douglas is a critical event covered in the narrative.</data>
+    </node>
+    <edge source="INSPECTOR MACDONALD" target="WHITE MASON">
+      <data key="d5">12.0</data>
+      <data key="d6">White Mason is actively involved in a collaborative investigation alongside Inspector MacDonald, focusing on a mysterious bicyclist connected to the case. As partners in this investigation, White Mason and Inspector MacDonald work closely together, sharing insights and strategies to unravel the complexities surrounding their inquiry. Their cooperation highlights a strong partnership in law enforcement, with White Mason playing a crucial role by offering valuable insights that aid Inspector MacD...</data>
+    </edge>
+    <edge source="INSPECTOR MACDONALD" target="MR. MAC">
+      <data key="d5">9.0</data>
+      <data key="d6">Inspector MacDonald is commonly referred to as Mr. Mac, indicating they are the same person involved in the investigation</data>
+    </edge>
+    <edge source="INSPECTOR MACDONALD" target="INSPECTOR MACDONALD'S INVESTIGATION">
+      <data key="d5">9.0</data>
+      <data key="d6">Inspector MacDonald is conducting an investigation into the murder case, which is a significant event.</data>
+    </edge>
+    <edge source="INSPECTOR MACDONALD" target="MAJOR WHITE MASON">
+      <data key="d5">7.0</data>
+      <data key="d6">Major White Mason notified Inspector MacDonald about the murder investigation</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="KILLER EVANS">
+      <data key="d0">KILLER EVANS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">3</data>
+      <data key="d4">Killer Evans is a complex character prominently associated with Prescott, having gained notoriety for his criminal activities. Infamously known for having shot Prescott, Killer Evans is recognized as a dangerous figure within criminal circles. He is infamous not only for his violent tendencies but also for his exceptional skill in counterfeiting, showcasing a multifaceted approach to his criminal endeavors.
+
+In addition to his violent acts, Killer Evans has a reputation for involvement in attem...</data>
+    </node>
+    <node id="PRESCOTT">
+      <data key="d0">PRESCOTT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Prescott is identified as a significant figure within the realm of crime, particularly as a counterfeiter associated with an illegal printing operation in London. His involvement in nefarious activities positions him as a notable player in the criminal underworld. This American criminal is intricately linked to a broader conspiracy, having connections to a dark man who was shot by Killer Evans, indicating his pivotal role in the unfolding events surrounding these illicit dealings. The incident ...</data>
+    </node>
+    <node id="PRINTING PRESS">
+      <data key="d0">PRINTING PRESS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A counterfeiter's printing press is discovered in the story, used to produce fake currency.</data>
+    </node>
+    <node id="RODGER PRESCOTT">
+      <data key="d0">RODGER PRESCOTT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Rodger Prescott is a deceased man shot by Killer Evans, identified as a forger and coiner in Chicago."</data>
+    </node>
+    <node id="PENITENTIARY">
+      <data key="d0">PENITENTIARY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The penitentiary refers to the prison from which Killer Evans escaped, highlighting his criminal record.</data>
+    </node>
+    <node id="NIGHT-CLUB">
+      <data key="d0">NIGHT-CLUB</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The night-club is the location where Killer Evans shot a man over cards, indicating his history of violence.</data>
+    </node>
+    <node id="THREE GARRIDEBS">
+      <data key="d0">THREE GARRIDEBS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The three Garridebs event refers to a significant incident involving Killer Evans and his counterfeiting invention.</data>
+    </node>
+    <edge source="KILLER EVANS" target="RODGER PRESCOTT">
+      <data key="d5">8.0</data>
+      <data key="d6">Killer Evans shot Rodger Prescott, connecting them through a historical violent incident</data>
+    </edge>
+    <edge source="KILLER EVANS" target="PENITENTIARY">
+      <data key="d5">8.0</data>
+      <data key="d6">Killer Evans escaped from the penitentiary, linking him to this significant aspect of his criminal history</data>
+    </edge>
+    <edge source="KILLER EVANS" target="PRESCOTT">
+      <data key="d5">8.0</data>
+      <data key="d6">Killer Evans is directly related to Prescott as he shot him, making him a crucial figure in the investigation</data>
+    </edge>
+    <edge source="KILLER EVANS" target="PRINTING PRESS">
+      <data key="d5">7.0</data>
+      <data key="d6">Killer Evans is associated with a printing press used for counterfeiting</data>
+    </edge>
+    <edge source="KILLER EVANS" target="NIGHT-CLUB">
+      <data key="d5">1.0</data>
+      <data key="d6">Killer Evans shot a man in the night-club, connecting him to violent incidents there</data>
+    </edge>
+    <edge source="KILLER EVANS" target="THREE GARRIDEBS">
+      <data key="d5">1.0</data>
+      <data key="d6">Killer Evans is involved in the significant event of the three Garridebs related to his counterfeiting activities</data>
+    </edge>
+    <edge source="PRESCOTT" target="PRINTING PRESS">
+      <data key="d5">1.0</data>
+      <data key="d6">Prescott is linked to the operation of the printing press as the creator of counterfeit notes</data>
+    </edge>
+  </graph>
+</graphml>

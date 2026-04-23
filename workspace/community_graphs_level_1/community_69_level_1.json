@@ -1,0 +1,131 @@
+{
+  "community": 69,
+  "level": 1,
+  "parent": 1,
+  "size": 8,
+  "title": "Grant and Effie Munro Dynamics",
+  "summary": "The community is centered around the complex relationships between Grant Munro, his wife Effie, and her past with John Hebron. The interactions reveal significant marital strains due to secrets and unresolved issues that deeply affect their dynamics, ultimately influencing their personal lives and emotional health.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "EFFIE",
+      "label": "EFFIE",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 6,
+      "description": "Effie is a complex character intertwined in the lives of various individuals, particularly her husband, Grant Munro, and the narrator, Jack. As Grant Munro's wife, Effie's relationship with him is marked by a lack of appreciation for his efforts to improve himself, as he feels she does not recognize him as a better man than she perceives. This disconnect suggests an underlying tension in their marriage. \n\nAdditionally, Effie harbors a mysterious secret from her past, which has further strained ..."
+    },
+    {
+      "id": "GRANT MUNRO",
+      "label": "GRANT MUNRO",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Grant Munro is a complex character who navigates various personal and familial challenges throughout his narrative. He is married to Effie, and their relationship takes center stage as he grapples with significant revelations, including the existence of Effie's child, Lucy. This news reveals a layer of family dynamics that complicates his understanding of his marriage and paternity.\n\nDespite the tensions arising from learning about Lucy, Grant demonstrates a caring disposition, particularly in ..."
+    },
+    {
+      "id": "MR. MUNRO",
+      "label": "MR. MUNRO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Munro is a hop merchant and Effie's husband who seeks help to understand the secret affecting their relationship."
+    },
+    {
+      "id": "JOHN HEBRON",
+      "label": "JOHN HEBRON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "John Hebron was a strikingly handsome and intelligent man of African descent who was married to the lady and passed away"
+    },
+    {
+      "id": "DOMESTIC AFFAIRS",
+      "label": "DOMESTIC AFFAIRS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Domestic affairs refer to personal issues within Grant Munro's marriage that he finds difficult to discuss."
+    },
+    {
+      "id": "HOP MERCHANT",
+      "label": "HOP MERCHANT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Munro is a hop merchant, indicating his profession and contributing to their economic stability."
+    },
+    {
+      "id": "MANTLE",
+      "label": "MANTLE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mantle is worn by Effie as she secretly leaves the house, suggesting it has a role in her mysterious nighttime actions."
+    },
+    {
+      "id": "BONNET",
+      "label": "BONNET",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bonnet is worn by Effie, contributing to her appearance when she is seen by the narrator during her nighttime exit."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GRANT MUNRO",
+      "target": "EFFIE",
+      "weight": 16.0,
+      "description": "Grant Munro is engaged in a conversation with his wife, Effie, about his character and their relationship. This dialogue reflects the dynamics of their marriage, indicating that their discussions may revolve around personal growth and mutual understanding. It is clear that Grant Munro is married to Effie, underscoring the significance of their partnership as they navigate the complexities of their relationship together."
+    },
+    {
+      "source": "EFFIE",
+      "target": "JOHN HEBRON",
+      "weight": 9.0,
+      "description": "Effie was married to John Hebron and they had a child together, Lucy"
+    },
+    {
+      "source": "MR. MUNRO",
+      "target": "EFFIE",
+      "weight": 8.0,
+      "description": "Mr. Munro is Effie's husband, and they are experiencing strain in their marriage due to a secret that she keeps from him."
+    },
+    {
+      "source": "EFFIE",
+      "target": "MANTLE",
+      "weight": 8.0,
+      "description": "Effie wears her mantle as she sneaks out of the house, indicating her intention to leave quietly"
+    },
+    {
+      "source": "EFFIE",
+      "target": "GRANT MUNRO",
+      "weight": 8.0,
+      "description": "Effie and Grant Munro are central figures in a narrative that explores personal conflict and hidden truths. Initially, Effie conceals the existence of her child from Grant Munro, creating a significant emotional tension between the two characters. This secret highlights Effie's protective instincts and her complicated feelings surrounding motherhood and her relationship with Grant. \n\nThe situation escalates when Grant discovers the truth about Effie's child, leading to a critical turning point ..."
+    },
+    {
+      "source": "EFFIE",
+      "target": "MR. MUNRO",
+      "weight": 7.0,
+      "description": "Effie loves Mr. Munro with her whole heart and soul, but a mysterious secret threatens their happiness."
+    },
+    {
+      "source": "EFFIE",
+      "target": "BONNET",
+      "weight": 6.0,
+      "description": "Effie's bonnet is part of her attire as she prepares to leave the house at a late hour"
+    },
+    {
+      "source": "GRANT MUNRO",
+      "target": "DOMESTIC AFFAIRS",
+      "weight": 1.0,
+      "description": "Grant Munro's visit to Holmes is about his domestic affairs"
+    },
+    {
+      "source": "MR. MUNRO",
+      "target": "HOP MERCHANT",
+      "weight": 1.0,
+      "description": "Mr. Munro's profession as a hop merchant is foundational to his identity and livelihood, impacting his relationship with Effie."
+    }
+  ]
+}

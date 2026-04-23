@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ALICE">
+      <data key="d0">ALICE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">6</data>
+      <data key="d4">Alice is a complex character intertwined in multiple narratives and familial relationships. She is described as the daughter of various influential figures, which shapes her identity and the circumstances surrounding her.
+
+In one account, Alice is portrayed as the innocent daughter of Mrs. Charpentier. In this context, she faced an unwelcome advance from Mr. Drebber, highlighting her vulnerability and the societal issues she encountered. Her involvement in discussions regarding Mr. Drebber sugg...</data>
+    </node>
+    <node id="OLD TURNER">
+      <data key="d0">OLD TURNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Turner is the narrator who confesses to his past actions related to McCarthy and his daughter Alice.</data>
+    </node>
+    <node id="MADAME CHARPENTIER">
+      <data key="d0">MADAME CHARPENTIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Madame Charpentier is a pivotal figure in the narrative surrounding the Brixton Mystery, serving as the landlady of a boarding-house where the victim of this case resided. Additionally, she is the mother of a girl who exhibited great distress following the death of Mr. Drebber, indicating her close familial ties to the emotional turmoil connected to the events that unfolded. As the proprietor of the boarding establishment, Madame Charpentier not only oversees the daily operations but also plays...</data>
+    </node>
+    <node id="MRS. CHARPENTIER">
+      <data key="d0">MRS. CHARPENTIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Charpentier is a prominent character depicted as a widow who manages a boarding house. She is characterized by her strong protective instincts, particularly toward her daughter, Alice, and her son, who serves in the Navy. The narrative unfolds around her son, who is embroiled in a mysterious case, and Mrs. Charpentier plays a vital role by sharing crucial information regarding his whereabouts. Her dual responsibilities as a caretaker of both her children and the boarding house illustrate h...</data>
+    </node>
+    <edge source="ALICE" target="MRS. CHARPENTIER">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. Charpentier is Alice's mother and is protective of her safety and well-being</data>
+    </edge>
+    <edge source="ALICE" target="MADAME CHARPENTIER">
+      <data key="d5">8.0</data>
+      <data key="d6">Madame Charpentier is the mother of Alice, who discussed Mr. Drebber's death with Gregson</data>
+    </edge>
+    <edge source="ALICE" target="OLD TURNER">
+      <data key="d5">8.0</data>
+      <data key="d6">Old Turner is Alice's father and is trying to protect her from James McCarthy</data>
+    </edge>
+  </graph>
+</graphml>

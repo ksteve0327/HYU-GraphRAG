@@ -1,0 +1,35 @@
+{
+  "community": 445,
+  "level": 2,
+  "parent": 150,
+  "size": 2,
+  "title": "Jewel Robbery Case: Ryder and Horner",
+  "summary": "The community centers around the jewel robbery case involving Ryder, who is accused of tampering with evidence and framing Horner for the crime. Their relationship culminates in legal proceedings that shift the focus onto Horner, leading to significant implications regarding false accusations and justice.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "RYDER",
+      "label": "RYDER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Ryder is a character involved in a jewel robbery case, accused of tampering with evidence and attempting to blame another man, Horner, for his crime."
+    },
+    {
+      "id": "HORNER",
+      "label": "HORNER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Horner is a plumber who has been falsely accused of a crime related to the jewel robbery and placed in court proceedings against him."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RYDER",
+      "target": "HORNER",
+      "weight": 8.0,
+      "description": "Ryder attempts to frame Horner for the jewel robbery, leading to Horner's arrest and the central conflict of the case."
+    }
+  ]
+}

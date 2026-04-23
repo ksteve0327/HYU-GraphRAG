@@ -1,0 +1,35 @@
+{
+  "community": 701,
+  "level": 3,
+  "parent": 556,
+  "size": 2,
+  "title": "Abandoned Mine and Miner's Cottages",
+  "summary": "The community is centered around the Abandoned Mine and the Cottages of the Miners, both of which are deeply interconnected in the narrative exploring Stapleton's actions. The locations provide critical context to the area's history and the deceitful operations of Stapleton.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "ABANDONED MINE",
+      "label": "ABANDONED MINE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The abandoned mine is a location in the narrative where clues regarding Stapleton's actions are discovered."
+    },
+    {
+      "id": "COTTAGES OF THE MINERS",
+      "label": "COTTAGES OF THE MINERS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cottages where miners once lived are found near the abandoned mine, adding context to the setting and history of the area."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COTTAGES OF THE MINERS",
+      "target": "ABANDONED MINE",
+      "weight": 1.0,
+      "description": "The cottages mark the location near the abandoned mine, adding to the history of the area connected to Stapleton."
+    }
+  ]
+}

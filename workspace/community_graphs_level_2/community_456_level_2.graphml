@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="AMERICAN">
+      <data key="d0">AMERICAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "AMERICAN" refers to an unspecified individual who has potentially played a significant role in influencing a woman's change of heart regarding a wedding. While precise details about this American remain undisclosed, the narrative suggests that this individual's presence or actions were impactful enough to alter her decision. Furthermore, there is an emphasis on the identity of this man, as he is distinctly characterized as an American within the context of the case. Despite the lack...</data>
+    </node>
+    <node id="STEINER">
+      <data key="d0">STEINER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Steiner is a man who has recently been arrested and is currently being held in Portsmouth jail. His arrest has drawn attention due to his designation as a significant figure, as indicated by Von Bork, a key individual involved in espionage activities. The mention of Steiner in connection with Von Bork highlights his importance within the context of espionage operations, suggesting that his activities may have had implications for intelligence and security matters. This connection has elicited a...</data>
+    </node>
+    <node id="HOLLIS">
+      <data key="d0">HOLLIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Hollis is a character depicted as a man who experienced madness under pressure, particularly in high-stress situations. His struggles with mental instability are emphasized through the challenges he faced while conducting espionage tasks. The narrative illustrates Hollis's deterioration as he grapples with the intense demands of his role, ultimately leading to a mental breakdown. This portrayal highlights the psychological toll that such high-stakes activities can impose on individuals, especia...</data>
+    </node>
+    <node id="CHECK">
+      <data key="d0">CHECK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The check is a financial document created by Von Bork as part of a transaction involving the release of a parcel, showcasing a business-related event.</data>
+    </node>
+    <node id="PORTSMOUTH JAIL">
+      <data key="d0">PORTSMOUTH JAIL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Portsmouth jail is the place where Steiner and his papers are currently held.</data>
+    </node>
+    <edge source="AMERICAN" target="CHECK">
+      <data key="d5">7.0</data>
+      <data key="d6">The American's demand for payment is tied to the check Von Bork writes, demonstrating a transactional relationship regarding a reward.</data>
+    </edge>
+    <edge source="AMERICAN" target="STEINER">
+      <data key="d5">6.0</data>
+      <data key="d6">The American discusses the fate of Steiner with Von Bork, indicating that he is concerned about his colleague's capture.</data>
+    </edge>
+    <edge source="STEINER" target="PORTSMOUTH JAIL">
+      <data key="d5">8.0</data>
+      <data key="d6">Steiner is currently imprisoned in Portsmouth Jail after being captured.</data>
+    </edge>
+    <edge source="STEINER" target="HOLLIS">
+      <data key="d5">5.0</data>
+      <data key="d6">Hollis refers to Steiner while discussing the implications of his capture with Von Bork, showing they are both involved in the same network.</data>
+    </edge>
+  </graph>
+</graphml>

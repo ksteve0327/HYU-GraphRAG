@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MCPHERSON">
+      <data key="d0">MCPHERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">Fitzroy McPherson is a character central to a tragic narrative involving his untimely death. He is portrayed as a victim whose demise has specific characteristics that are currently under investigation. The analysis of these "death-mark characteristics" implies an examination of the circumstances surrounding his death, which adds depth to the understanding of his situation.
+
+The account indicates that McPherson's life was cut short after an encounter with the marine organism Cyanea capillata, a...</data>
+    </node>
+    <node id="STACKHURST">
+      <data key="d0">STACKHURST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Stackhurst is a pivotal character who plays a significant role in the unfolding narrative surrounding the investigations led by the narrator. He is actively involved in uncovering the mystery of Mr. McPherson's death, demonstrating his commitment to the truth and the resolution of the case. Stackhurst collaborates closely with the narrator, sharing insights and engaging in discussions to piece together the circumstances that led to McPherson's demise.
+
+In addition to his investigative pursuits,...</data>
+    </node>
+    <node id="CYANEA CAPILLATA">
+      <data key="d0">CYANEA CAPILLATA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Cyanea capillata, commonly referred to as the Lion's Mane jellyfish, is a notable marine creature known for its distinctive appearance and the painful stings it can inflict upon those who encounter it. Often found in cooler waters, this jellyfish is most recognizable by its long, trailing tentacles that resemble the mane of a lion, hence its name. 
+
+The presence of Cyanea capillata in coastal areas can lead to serious health concerns for beachgoers, as its stings have been associated with signi...</data>
+    </node>
+    <node id="MURDOCH">
+      <data key="d0">MURDOCH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Murdoch is the man who, after being rescued from the beach, was recovering from terrible pain caused by an unknown creature.</data>
+    </node>
+    <node id="ANDERSON">
+      <data key="d0">ANDERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Anderson is another soldier who fought with Godfrey and was killed during the fight at Buffelsspruit.</data>
+    </node>
+    <node id="J. G. WOOD">
+      <data key="d0">J. G. WOOD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">J. G. Wood is a famous observer who wrote about dangerous marine life, specifically the Cyanea capillata, through personal experience of near death from its sting.</data>
+    </node>
+    <node id="SUDBURY">
+      <data key="d0">SUDBURY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Sudbury is one of the students who found the dead dog and provides information during the investigation.</data>
+    </node>
+    <node id="PHERSON">
+      <data key="d0">PHERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Pherson seems to be a significant character in the context, involved in a crime discussion and has connections with other characters in the narrative.</data>
+    </node>
+    <node id="BURBERRY">
+      <data key="d0">BURBERRY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Burberry is a brand associated with the man's overcoat found on McPherson, indicating his attire at the time of the incident.</data>
+    </node>
+    <node id="CAT-O'-NINE-TAILS">
+      <data key="d0">CAT-O'-NINE-TAILS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cat-o'-nine-tails is mentioned in relation to the injuries inflicted, highlighting its significance in understanding the crime and potential weapon used.</data>
+    </node>
+    <edge source="MCPHERSON" target="CYANEA CAPILLATA">
+      <data key="d5">9.0</data>
+      <data key="d6">McPherson encountered Cyanea capillata, resulting in his death, establishing a direct consequence of the creature's danger</data>
+    </edge>
+    <edge source="MCPHERSON" target="PHERSON">
+      <data key="d5">8.0</data>
+      <data key="d6">Pherson discusses McPherson's case and his potential alibi, suggesting a relationship based on the investigation into the crime</data>
+    </edge>
+    <edge source="MCPHERSON" target="STACKHURST">
+      <data key="d5">7.0</data>
+      <data key="d6">Stackhurst stood by McPherson's body, indicating a direct witness to the aftermath of the incident</data>
+    </edge>
+    <edge source="MCPHERSON" target="J. G. WOOD">
+      <data key="d5">5.0</data>
+      <data key="d6">J. G. Wood's writing about Cyanea capillata indirectly relates to McPherson’s death, as it provides context about the dangers of the creature</data>
+    </edge>
+    <edge source="MCPHERSON" target="BURBERRY">
+      <data key="d5">3.0</data>
+      <data key="d6">McPherson was wearing a Burberry overcoat when found, indicating a detail about his appearance</data>
+    </edge>
+    <edge source="MCPHERSON" target="CAT-O'-NINE-TAILS">
+      <data key="d5">1.0</data>
+      <data key="d6">McPherson's injuries are compared to those inflicted by a cat-o'-nine-tails, linking the weapon conceptually to the crime</data>
+    </edge>
+    <edge source="STACKHURST" target="MURDOCH">
+      <data key="d5">8.0</data>
+      <data key="d6">Stackhurst was involved in the rescue and care of Murdoch after he was found suffering on the beach</data>
+    </edge>
+    <edge source="STACKHURST" target="SUDBURY">
+      <data key="d5">7.0</data>
+      <data key="d6">Stackhurst called for Sudbury and Blount to gather insights about the dead dog they found</data>
+    </edge>
+    <edge source="STACKHURST" target="CYANEA CAPILLATA">
+      <data key="d5">6.0</data>
+      <data key="d6">Stackhurst was involved in the efforts to confront and eliminate the threat posed by Cyanea capillata</data>
+    </edge>
+    <edge source="STACKHURST" target="ANDERSON">
+      <data key="d5">5.0</data>
+      <data key="d6">Anderson collaborates with Stackhurst in the investigation of McPherson's death</data>
+    </edge>
+    <edge source="CYANEA CAPILLATA" target="MURDOCH">
+      <data key="d5">9.0</data>
+      <data key="d6">Murdoch was harmed by Cyanea capillata, which caused him immense pain leading up to his rescue</data>
+    </edge>
+    <edge source="CYANEA CAPILLATA" target="J. G. WOOD">
+      <data key="d5">8.0</data>
+      <data key="d6">J. G. Wood wrote about his encounter with Cyanea capillata, which nearly ended his life, highlighting the dangers of this jellyfish</data>
+    </edge>
+  </graph>
+</graphml>

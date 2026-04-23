@@ -1,0 +1,171 @@
+{
+  "community": 172,
+  "level": 1,
+  "parent": 16,
+  "size": 10,
+  "title": "Tragic Circumstances of Fitzroy McPherson",
+  "summary": "This report analyzes the community revolving around the tragic death of Fitzroy McPherson, which involves several key entities including Stackhurst, Anderson, and the marine organism Cyanea capillata. The interconnected relationships highlight a complex narrative of investigation and trauma, showcasing both human interactions and natural dangers.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MCPHERSON",
+      "label": "MCPHERSON",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "Fitzroy McPherson is a character central to a tragic narrative involving his untimely death. He is portrayed as a victim whose demise has specific characteristics that are currently under investigation. The analysis of these \"death-mark characteristics\" implies an examination of the circumstances surrounding his death, which adds depth to the understanding of his situation.\n\nThe account indicates that McPherson's life was cut short after an encounter with the marine organism Cyanea capillata, a..."
+    },
+    {
+      "id": "STACKHURST",
+      "label": "STACKHURST",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Stackhurst is a pivotal character who plays a significant role in the unfolding narrative surrounding the investigations led by the narrator. He is actively involved in uncovering the mystery of Mr. McPherson's death, demonstrating his commitment to the truth and the resolution of the case. Stackhurst collaborates closely with the narrator, sharing insights and engaging in discussions to piece together the circumstances that led to McPherson's demise.\n\nIn addition to his investigative pursuits,..."
+    },
+    {
+      "id": "CYANEA CAPILLATA",
+      "label": "CYANEA CAPILLATA",
+      "type": "EVENT",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Cyanea capillata, commonly referred to as the Lion's Mane jellyfish, is a notable marine creature known for its distinctive appearance and the painful stings it can inflict upon those who encounter it. Often found in cooler waters, this jellyfish is most recognizable by its long, trailing tentacles that resemble the mane of a lion, hence its name. \n\nThe presence of Cyanea capillata in coastal areas can lead to serious health concerns for beachgoers, as its stings have been associated with signi..."
+    },
+    {
+      "id": "MURDOCH",
+      "label": "MURDOCH",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Murdoch is the man who, after being rescued from the beach, was recovering from terrible pain caused by an unknown creature."
+    },
+    {
+      "id": "ANDERSON",
+      "label": "ANDERSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Anderson is another soldier who fought with Godfrey and was killed during the fight at Buffelsspruit."
+    },
+    {
+      "id": "J. G. WOOD",
+      "label": "J. G. WOOD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "J. G. Wood is a famous observer who wrote about dangerous marine life, specifically the Cyanea capillata, through personal experience of near death from its sting."
+    },
+    {
+      "id": "SUDBURY",
+      "label": "SUDBURY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Sudbury is one of the students who found the dead dog and provides information during the investigation."
+    },
+    {
+      "id": "PHERSON",
+      "label": "PHERSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Pherson seems to be a significant character in the context, involved in a crime discussion and has connections with other characters in the narrative."
+    },
+    {
+      "id": "BURBERRY",
+      "label": "BURBERRY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Burberry is a brand associated with the man's overcoat found on McPherson, indicating his attire at the time of the incident."
+    },
+    {
+      "id": "CAT-O'-NINE-TAILS",
+      "label": "CAT-O'-NINE-TAILS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cat-o'-nine-tails is mentioned in relation to the injuries inflicted, highlighting its significance in understanding the crime and potential weapon used."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CYANEA CAPILLATA",
+      "target": "MURDOCH",
+      "weight": 9.0,
+      "description": "Murdoch was harmed by Cyanea capillata, which caused him immense pain leading up to his rescue"
+    },
+    {
+      "source": "MCPHERSON",
+      "target": "CYANEA CAPILLATA",
+      "weight": 9.0,
+      "description": "McPherson encountered Cyanea capillata, resulting in his death, establishing a direct consequence of the creature's danger"
+    },
+    {
+      "source": "PHERSON",
+      "target": "MCPHERSON",
+      "weight": 8.0,
+      "description": "Pherson discusses McPherson's case and his potential alibi, suggesting a relationship based on the investigation into the crime"
+    },
+    {
+      "source": "MURDOCH",
+      "target": "STACKHURST",
+      "weight": 8.0,
+      "description": "Stackhurst assisted Murdoch when he was in a critical condition, showing their connection during the rescue event"
+    },
+    {
+      "source": "STACKHURST",
+      "target": "MURDOCH",
+      "weight": 8.0,
+      "description": "Stackhurst was involved in the rescue and care of Murdoch after he was found suffering on the beach"
+    },
+    {
+      "source": "J. G. WOOD",
+      "target": "CYANEA CAPILLATA",
+      "weight": 8.0,
+      "description": "J. G. Wood wrote about his encounter with Cyanea capillata, which nearly ended his life, highlighting the dangers of this jellyfish"
+    },
+    {
+      "source": "MCPHERSON",
+      "target": "STACKHURST",
+      "weight": 7.0,
+      "description": "Stackhurst stood by McPherson's body, indicating a direct witness to the aftermath of the incident"
+    },
+    {
+      "source": "STACKHURST",
+      "target": "SUDBURY",
+      "weight": 7.0,
+      "description": "Stackhurst called for Sudbury and Blount to gather insights about the dead dog they found"
+    },
+    {
+      "source": "STACKHURST",
+      "target": "CYANEA CAPILLATA",
+      "weight": 6.0,
+      "description": "Stackhurst was involved in the efforts to confront and eliminate the threat posed by Cyanea capillata"
+    },
+    {
+      "source": "ANDERSON",
+      "target": "STACKHURST",
+      "weight": 5.0,
+      "description": "Anderson collaborates with Stackhurst in the investigation of McPherson's death"
+    },
+    {
+      "source": "MCPHERSON",
+      "target": "J. G. WOOD",
+      "weight": 5.0,
+      "description": "J. G. Wood's writing about Cyanea capillata indirectly relates to McPherson’s death, as it provides context about the dangers of the creature"
+    },
+    {
+      "source": "MCPHERSON",
+      "target": "BURBERRY",
+      "weight": 3.0,
+      "description": "McPherson was wearing a Burberry overcoat when found, indicating a detail about his appearance"
+    },
+    {
+      "source": "MCPHERSON",
+      "target": "CAT-O'-NINE-TAILS",
+      "weight": 1.0,
+      "description": "McPherson's injuries are compared to those inflicted by a cat-o'-nine-tails, linking the weapon conceptually to the crime"
+    }
+  ]
+}

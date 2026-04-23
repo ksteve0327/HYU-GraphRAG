@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Hatherley Farm and the McCarthy-Turner Family Narrative</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 422 · Original size 8 · Nodes 8 · Edges 7</text>
+  <text x="82" y="160" class="summary">The community involves key entities such as Hatherley Farm, the Turner family, and James McCarthy, all interlinked through a narrative of benefaction, illness, and legal intrigue. Central to this community is Hatherley Farm, provided rent-free to McCarthy by ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1113.57" y1="687.59" x2="1324.63" y2="426.36" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1475.43" y1="1008.15" x2="1710.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1533.09" y1="180.00" x2="1324.63" y2="426.36" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1113.57" y1="687.59" x2="719.52" y2="883.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1113.57" y1="687.59" x2="1475.43" y2="1008.15" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="90.00" y1="1203.61" x2="719.52" y2="883.42" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1113.57" y1="687.59" x2="573.02" y2="218.74" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>TURNER | PERSON | degree 13 | TURNER refers to a family comprising Miss Turner, an anxious young woman deeply affected by her ill father and the legal troubles of her friend James McCarthy, and Mr. Turner, her elderly father, who is a benefactor and close friend to McCarthy. Mr. Turner is suffering from diabetes and is portrayed as a dying man. His deteriorating health weighs heavily on him, especially as he grapples with both his own illness and the ramifications of McCarthy&#x27;s situation. Despite his declining condition, Mr...</title><circle cx="1113.57" cy="687.59" r="17.80" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>VICTORIA | GEO | degree 5 | Victoria is a multifaceted entity that serves various purposes in different contexts, primarily identified as a location and a significant transportation hub. It is notably recognized in London as an area famous for its railway station, which connects numerous parts of the city and beyond, thus functioning as a critical transportation hub. The Victoria train station is referenced specifically as the departure point for notable characters, Holmes and Watson, as they travel to Lamberley, undersco...</title><circle cx="1475.43" cy="1008.15" r="16.30" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HATHERLEY FARM | GEO | degree 3 | Hatherley Farm is a property connected to Mr. Turner, who has provided it rent-free to James McCarthy as a gesture of benefaction. This arrangement reflects Mr. Turner&#x27;s generosity and support for McCarthy. The farm serves as a residence for James McCarthy and plays a significant role in the narrative surrounding his father&#x27;s death. It is noteworthy that Hatherley Farm is where a witness returned following a quarrel with his father, indicating its importance as a place of refuge or contemplatio...</title><circle cx="719.52" cy="883.42" r="14.39" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MC CARTHY&#x27;S FATHER | PERSON | degree 3 | The father of James McCarthy, who has been taken ill and is significant to the case.</title><circle cx="1324.63" cy="426.36" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BALLARAT | GEO | degree 2 | Ballarat is a town in Australia that is identified as the place relevant to the narrative involving McCarthy&#x27;s father and the suspected murderer.</title><circle cx="1710.00" cy="1210.00" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HEREFORDSHIRE | GEO | degree 1 | Herefordshire is the locality where the events surrounding James McCarthy&#x27;s father&#x27;s death took place and where the local paper reported the incident.</title><circle cx="90.00" cy="1203.61" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DR. WILLOWS | PERSON | degree 1 | Dr. Willows is a physician treating Miss Turner&#x27;s father, who is in poor condition.</title><circle cx="1533.09" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GOLD-MINES | EVENT | degree 1 | The gold-mines in Victoria are where Mr. Turner made his wealth.</title><circle cx="573.02" cy="218.74" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1136.37" y="691.59" class="label">TURNER</text><text x="1496.72" y="1012.15" class="label">VICTORIA</text><text x="738.91" y="887.42" class="label">HATHERLEY FARM</text><text x="1343.03" y="430.36" class="label">MC CARTHY&#x27;S FATHER</text></g>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRIXTON MYSTERY">
+      <data key="d0">BRIXTON MYSTERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">The Brixton Mystery refers to a notable criminal case that involved the murder of an individual with unusual circumstances, stirring public interest.</data>
+    </node>
+    <node id="BRITISH GOVERNMENT">
+      <data key="d0">BRITISH GOVERNMENT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The British Government serves as the central governing body of the United Kingdom, tasked with maintaining law and order across the nation. This governmental structure plays a crucial role in managing national affairs, ensuring the safety and security of its citizens, and overseeing a wide array of operations, including defense strategies and international relations. 
+
+In addition to these responsibilities, the British Government is actively engaged in discussions concerning political refugees,...</data>
+    </node>
+    <node id="LIBERAL ADMINISTRATION">
+      <data key="d0">LIBERAL ADMINISTRATION</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Liberal Administration refers to the government structure at the time of the Brixton Mystery, characterized by policies that may lead to increased crime rates.</data>
+    </node>
+    <node id="VEHMGERICHT">
+      <data key="d0">VEHMGERICHT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Vehmgericht refers to a historical German court known for extrajudicial vengeance, mentioned in relation to the motives for crime in the Brixton Mystery.</data>
+    </node>
+    <node id="CARBONARI">
+      <data key="d0">CARBONARI</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Carbonari were a secret society in Italy, referred to in the context of political refugees and possible motivations behind the crime.</data>
+    </node>
+    <edge source="BRIXTON MYSTERY" target="BRITISH GOVERNMENT">
+      <data key="d5">7.0</data>
+      <data key="d6">The Brixton Mystery raised concerns that prompted discussions regarding the responsibility of the British Government to maintain public safety and order</data>
+    </edge>
+    <edge source="BRIXTON MYSTERY" target="LIBERAL ADMINISTRATION">
+      <data key="d5">5.0</data>
+      <data key="d6">The tension surrounding the Brixton Mystery is attributed to the effect of a Liberal Administration on crime rates, as discussed in media articles</data>
+    </edge>
+    <edge source="BRIXTON MYSTERY" target="VEHMGERICHT">
+      <data key="d5">4.0</data>
+      <data key="d6">The reference to the Vehmgericht highlights the idea of political motivations behind the crime occurring in the context of the Brixton Mystery</data>
+    </edge>
+    <edge source="BRIXTON MYSTERY" target="CARBONARI">
+      <data key="d5">1.0</data>
+      <data key="d6">The mention of the Carbonari relates to potential political implications of the crime and ties the Brixton Mystery to historical political movements</data>
+    </edge>
+  </graph>
+</graphml>

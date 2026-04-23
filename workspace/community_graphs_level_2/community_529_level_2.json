@@ -1,0 +1,77 @@
+{
+  "community": 529,
+  "level": 2,
+  "parent": 200,
+  "size": 5,
+  "title": "The Scowrers and their Victims",
+  "summary": "The community centers around the violent activities of the Scowrers, a notorious murder society reputed for its sinister reputation and links to numerous murders. Key entities include both the Scowrers and various individuals identified as victims, illustrating the organization's pervasive influence within the community, which is characterized by fear and violence.",
+  "rank": 9.5,
+  "nodes": [
+    {
+      "id": "THE SCOWRERS",
+      "label": "THE SCOWRERS",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 1,
+      "description": "The Scowrers are described as a murder society associated with the Eminent Order of Freemen, known for its violent reputation and involvement in numerous murders."
+    },
+    {
+      "id": "VAN SHORST",
+      "label": "VAN SHORST",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Van Shorst is referenced as another individual allegedly murdered by the Scowrers, contributing to the group's sinister reputation."
+    },
+    {
+      "id": "NICHOLSON FAMILY",
+      "label": "NICHOLSON FAMILY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Nicholson family is referred to as victims of the Scowrers, highlighting the organization’s violent history."
+    },
+    {
+      "id": "OLD MR. HYAM",
+      "label": "OLD MR. HYAM",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Old Mr. Hyam is named among those who were allegedly murdered by the Scowrers, further emphasizing the group's violent past."
+    },
+    {
+      "id": "LITTLE BILLY JAMES",
+      "label": "LITTLE BILLY JAMES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Little Billy James is mentioned as a victim of the Scowrers, indicating that the organization has harmed members of the community."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VAN SHORST",
+      "target": "THE SCOWRERS",
+      "weight": 8.0,
+      "description": "Van Shorst is also cited as a victim of the murders linked to the Scowrers, indicating their violent actions"
+    },
+    {
+      "source": "NICHOLSON FAMILY",
+      "target": "THE SCOWRERS",
+      "weight": 8.0,
+      "description": "The Nicholson family is noted as another victim of the Scowrers, illustrating the organization’s ruthless reputation"
+    },
+    {
+      "source": "OLD MR. HYAM",
+      "target": "THE SCOWRERS",
+      "weight": 8.0,
+      "description": "Old Mr. Hyam is recognized as a victim associated with the violent actions of the Scowrers"
+    },
+    {
+      "source": "LITTLE BILLY JAMES",
+      "target": "THE SCOWRERS",
+      "weight": 1.0,
+      "description": "Little Billy James is identified as a victim of the Scowrers, adding to the narrative of fear surrounding the organization"
+    }
+  ]
+}

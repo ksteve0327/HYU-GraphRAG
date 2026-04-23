@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NORWOOD">
+      <data key="d0">NORWOOD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">11</data>
+      <data key="d3">9</data>
+      <data key="d4">Norwood is a significant location related to multiple key events and investigations central to the narrative. It is identified as a place that will be visited for an important meeting concerning various discussed events, indicating its importance in the overarching story. The area is notably referenced by Lestrade, who suggests it as a site for further investigation regarding a case, highlighting its relevance in a criminal context.
+
+Norwood is specifically linked to the case of a disappearance...</data>
+    </node>
+    <node id="JOHN MCFARLANE">
+      <data key="d0">JOHN MCFARLANE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">John McFarlane is the individual accused of committing a crime in the Norwood Disappearance Case</data>
+    </node>
+    <node id="CORNELIUS">
+      <data key="d0">CORNELIUS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Cornelius is a character involved in the narrative, suspected to be using an alias and linked to malicious financial activities.</data>
+    </node>
+    <node id="BANK">
+      <data key="d0">BANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The BANK is an important financial institution that plays a significant role in the context of an ongoing investigation. Its records are deemed critical, particularly concerning the cheques issued to an individual named Mr. Cornelius. These records may provide vital insights into financial activities and transactions linked to him.
+
+Additionally, the BANK is identified as the location where a noble miser plans to conduct a financial transaction involving the moving of a plate. This action sugge...</data>
+    </node>
+    <node id="VENGEANCE PLAN">
+      <data key="d0">VENGEANCE PLAN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A plot involving a gentleman who desires revenge against Mr. McFarlane through a malevolent scheme.</data>
+    </node>
+    <edge source="NORWOOD" target="JOHN MCFARLANE">
+      <data key="d5">8.0</data>
+      <data key="d6">John McFarlane is the key suspect in the crime that occurred in Norwood</data>
+    </edge>
+    <edge source="JOHN MCFARLANE" target="CORNELIUS">
+      <data key="d5">6.0</data>
+      <data key="d6">Cornelius may have a crucial link to John McFarlane through the financial transactions being investigated</data>
+    </edge>
+    <edge source="JOHN MCFARLANE" target="BANK">
+      <data key="d5">5.0</data>
+      <data key="d6">The bank's records might provide insight into John McFarlane's financial dealings relevant to the case</data>
+    </edge>
+    <edge source="CORNELIUS" target="VENGEANCE PLAN">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Cornelius is involved in the financial planning of the vengeance scheme, indicating a conspiracy.</data>
+    </edge>
+    <edge source="CORNELIUS" target="BANK">
+      <data key="d5">1.0</data>
+      <data key="d6">The bank holds financial records that are associated with significant transactions involving Mr. Cornelius</data>
+    </edge>
+  </graph>
+</graphml>

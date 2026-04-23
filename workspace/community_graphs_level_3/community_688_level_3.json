@@ -1,0 +1,35 @@
+{
+  "community": 688,
+  "level": 3,
+  "parent": 335,
+  "size": 2,
+  "title": "Steve and the Spencer John Crowd",
+  "summary": "The community centers around Steve, a prize-fighter connected to the Spencer John crowd, which indicates potential criminal activity related to an ongoing investigation involving Mrs. Maberley. The relationship between Steve and the Spencer John crowd highlights the risks and complexities within this community.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "STEVE",
+      "label": "STEVE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Steve is a negro prize-fighter who seems to have information regarding the proceedings tied to Mrs. Maberley's case."
+    },
+    {
+      "id": "SPENCER JOHN CROWD",
+      "label": "SPENCER JOHN CROWD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Spencer John crowd is a likely group related to Steve's employer, mentioned in the context of threats to Mrs. Maberley."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STEVE",
+      "target": "SPENCER JOHN CROWD",
+      "weight": 1.0,
+      "description": "Steve is associated with the Spencer John crowd, hinting at possible criminal activity or connections to the investigation."
+    }
+  ]
+}

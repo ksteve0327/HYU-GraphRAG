@@ -1,0 +1,35 @@
+{
+  "community": 672,
+  "level": 3,
+  "parent": 298,
+  "size": 2,
+  "title": "The Times and the Investigation of Sir Charles",
+  "summary": "The community comprises significant entities such as The Times newspaper and its leading article discussing economic implications, which are vital in the investigation led by Sherlock Holmes regarding the mysterious death of Sir Charles. The relationships among these entities emphasize the media's crucial role in providing information pertinent to the case, underscoring their influence within the narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "THE TIMES",
+      "label": "THE TIMES",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 3,
+      "description": "\"The Times\" is a well-respected newspaper known for its thorough reporting and distinct style of articles. It plays a significant role in the narrative surrounding the mysterious death of Sir Charles, as it is mentioned in relation to a warning article that has been clipped and is linked to the investigation. The newspaper serves as a crucial source of information, particularly when Sherlock Holmes employs its articles to deduce the origin of a critical message related to the case. Through its ..."
+    },
+    {
+      "id": "THE LEADING ARTICLE",
+      "label": "THE LEADING ARTICLE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The leading article from yesterday's Times discusses the implications of protective tariffs and economic conditions in the island referred to by Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE LEADING ARTICLE",
+      "target": "THE TIMES",
+      "weight": 1.0,
+      "description": "The leading article is a specific piece from The Times that discusses economic issues"
+    }
+  ]
+}

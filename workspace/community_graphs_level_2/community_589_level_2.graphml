@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GARCIA">
+      <data key="d0">GARCIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">Garcia is a central figure in a narrative marked by intrigue and betrayal. He is depicted as a character whose death serves as the catalyst for a significant investigation, indicating his involvement in a criminal enterprise. This suggests that Garcia may have been entangled in illicit activities that ultimately led to his demise.
+
+Adding depth to Garcia’s backstory, it is revealed that he is the son of the former highest dignitary in San Pedro. This connection to a position of power enhances t...</data>
+    </node>
+    <node id="SIGNORA VICTOR DURANDO">
+      <data key="d0">SIGNORA VICTOR DURANDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Signora Victor Durando is a woman who has sought vengeance against Juan Murillo for the murder of her husband and suffers deeply due to her loss.</data>
+    </node>
+    <node id="LOPEZ">
+      <data key="d0">LOPEZ</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Lopez is a significant character in the unfolding narrative involving a conspiracy against Garcia. He plays a crucial role in the decision-making and strategic planning of the conspirators who aim to execute a plot against Garcia. As the secretary of Juan Murillo, Lopez is intricately linked to the movements and intentions of his employer, providing him with insider knowledge that positions him as a pivotal figure in the conspiracy.
+
+In addition to his involvement in the machinations against Ga...</data>
+    </node>
+    <node id="JOSE">
+      <data key="d0">JOSE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jose is the servant who delivered a note in the plot involving Lopez and the others.</data>
+    </node>
+    <edge source="GARCIA" target="SIGNORA VICTOR DURANDO">
+      <data key="d5">6.0</data>
+      <data key="d6">Garcia and Signora Victor Durando are both driven by a desire for revenge against Juan Murillo</data>
+    </edge>
+    <edge source="GARCIA" target="LOPEZ">
+      <data key="d5">8.0</data>
+      <data key="d6">Lopez is involved in the plot against Garcia, culminating in Garcia's murder.</data>
+    </edge>
+    <edge source="SIGNORA VICTOR DURANDO" target="LOPEZ">
+      <data key="d5">5.0</data>
+      <data key="d6">Lopez suspects Signora Victor Durando of treachery while plotting against Juan Murillo</data>
+    </edge>
+    <edge source="LOPEZ" target="JOSE">
+      <data key="d5">5.0</data>
+      <data key="d6">Jose was used by Lopez to deliver messages related to the conspiracy against Garcia.</data>
+    </edge>
+  </graph>
+</graphml>

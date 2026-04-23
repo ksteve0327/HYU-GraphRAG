@@ -1,0 +1,125 @@
+{
+  "community": 331,
+  "level": 2,
+  "parent": 70,
+  "size": 8,
+  "title": "Leonardo and Eugenia's Tragic Love Story",
+  "summary": "The community revolves around the complex relationship between Leonardo and Eugenia Ronder, deeply intertwined with themes of love, betrayal, and tragedy. Leonardo, a talented acrobat, is romantically involved with Eugenia, who suffers from her abusive marriage. Their relationship leads to fatal consequences involving Eugenia’s husband and a circus accident, with key figures like constable Edmunds and clown Jimmy Griggs also playing significant roles.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LEONARDO",
+      "label": "LEONARDO",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Leonardo is a complex individual characterized by his multifaceted life and relationships. He is primarily known for his passionate love affair with Eugenia Ronder, which led to significant emotional turmoil for her, ultimately prompting discussions about his fate. This involvement in her life is marked not only by romance but also by darker undertones, as he is entangled in plans regarding the death of Eugenia's husband.\n\nIn addition to his tumultuous personal life, Leonardo is also portrayed ..."
+    },
+    {
+      "id": "CAMP",
+      "label": "CAMP",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The camp is the location where the tragic incident involving Ronder and Mrs. Ronder took place."
+    },
+    {
+      "id": "EUGENIA RONDER",
+      "label": "EUGENIA RONDER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Eugenia Ronder is a woman who suffered from the abusive relationship with her husband and is involved in a tragic love story with Leonardo."
+    },
+    {
+      "id": "CIRCUS",
+      "label": "CIRCUS",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A circus event that Sally attended the night before losing her wedding ring."
+    },
+    {
+      "id": "CAGE",
+      "label": "CAGE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The cage was where the lion was contained before it escaped and attacked Ronder and Mrs. Ronder."
+    },
+    {
+      "id": "EDMUNDS",
+      "label": "EDMUNDS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Edmunds is a young constable from Berkshire who was involved in the investigation of the incident."
+    },
+    {
+      "id": "JIMMY GRIGGS",
+      "label": "JIMMY GRIGGS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jimmy Griggs is the clown in Eugenia's show who tries to hold things together during difficult times."
+    },
+    {
+      "id": "MARGATE",
+      "label": "MARGATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Margate is the location where Leonardo was drowned while bathing."
+    }
+  ],
+  "edges": [
+    {
+      "source": "EUGENIA RONDER",
+      "target": "LEONARDO",
+      "weight": 8.0,
+      "description": "Eugenia Ronder and Leonardo share a deep, passionate love that leads them to plan the death of her abusive husband."
+    },
+    {
+      "source": "EUGENIA RONDER",
+      "target": "CAMP",
+      "weight": 7.0,
+      "description": "Eugenia Ronder is involved in the tragic events at the camp, including the death of her husband and the lion attack."
+    },
+    {
+      "source": "LEONARDO",
+      "target": "MARGATE",
+      "weight": 7.0,
+      "description": "Leonardo's fate was tragically sealed when he drowned in Margate"
+    },
+    {
+      "source": "LEONARDO",
+      "target": "CIRCUS",
+      "weight": 6.0,
+      "description": "Leonardo is part of the circus, which is an organization where performances and acts take place, including his acrobatics"
+    },
+    {
+      "source": "EDMUNDS",
+      "target": "CAMP",
+      "weight": 5.0,
+      "description": "Edmunds investigated the incident at the camp where Ronder and Mrs. Ronder were attacked"
+    },
+    {
+      "source": "LEONARDO",
+      "target": "CAMP",
+      "weight": 5.0,
+      "description": "Leonardo is present in the camp during the events leading up to the attack by the lion."
+    },
+    {
+      "source": "EDMUNDS",
+      "target": "CAGE",
+      "weight": 1.0,
+      "description": "Edmunds looked into how the lion got loose from the cage, which led to the attack"
+    },
+    {
+      "source": "EUGENIA RONDER",
+      "target": "JIMMY GRIGGS",
+      "weight": 1.0,
+      "description": "Eugenia Ronder and Jimmy Griggs are part of the same show, and Jimmy tries to support her in difficult times."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. PYCROFT">
+      <data key="d0">MR. PYCROFT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Pycroft is a character engaged in business dealings, impressed by an acquaintance's brother's judgment.</data>
+    </node>
+    <node id="PARIS">
+      <data key="d0">PARIS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Paris is a significant city intricately connected to several key individuals and events, particularly surrounding Juan Murillo. This city is noted for its association with Murillo's past, including a series of attempts to reach him, one of which involved an assassination attempt. The implications of these attempts highlight Paris as a pivotal backdrop in the narrative involving Murillo.
+
+Additionally, Paris is linked to Madame Henri Fournaye, who had recently returned from the city shortly befo...</data>
+    </node>
+    <node id="MR. HARRY PINNER">
+      <data key="d0">MR. HARRY PINNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Harry Pinner is Mr. Pycroft's employer who appreciates the work done by Mr. Pycroft.</data>
+    </node>
+    <node id="DAY'S MUSIC HALL">
+      <data key="d0">DAY'S MUSIC HALL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Day's Music Hall is a venue in Birmingham suggested to Mr. Pycroft for leisure activities amidst his work.</data>
+    </node>
+    <node id="DIRECTORY OF PARIS">
+      <data key="d0">DIRECTORY OF PARIS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The directory of Paris is a significant book that lists tradespeople, which is essential for Mr. Pycroft's task to identify hardware sellers.</data>
+    </node>
+    <edge source="MR. PYCROFT" target="MR. HARRY PINNER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Harry Pinner is Mr. Pycroft's employer, indicating a professional relationship.</data>
+    </edge>
+    <edge source="MR. PYCROFT" target="DIRECTORY OF PARIS">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Pycroft is tasked with using the directory of Paris to find hardware sellers, linking his responsibilities with the directory.</data>
+    </edge>
+    <edge source="MR. PYCROFT" target="PARIS">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Pycroft will be managing a depot in Paris, indicating a future professional responsibility.</data>
+    </edge>
+    <edge source="MR. PYCROFT" target="DAY'S MUSIC HALL">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Pycroft is advised to visit Day's Music Hall for relaxation, reflecting his work-life balance concerns.</data>
+    </edge>
+    <edge source="PARIS" target="MR. HARRY PINNER">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Harry Pinner tasks Mr. Pycroft to prepare for operations in Paris, linking their roles.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Criminal Investigation at Manor House and Surrounding Entities</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 128 · Original size 6 · Nodes 6 · Edges 5</text>
+  <text x="82" y="160" class="summary">The community centers around the Manor House, with key entities including the moat, a knife, dumb-bell, American boots, and a bundle of clothing. These entities are interconnected through evidence linked to a murder investigation involving Willoughby Smith, h...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="909.27" y1="374.78" x2="400.26" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="909.27" y1="374.78" x2="738.84" y2="680.49" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="738.84" y1="680.49" x2="90.00" y2="858.99" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1710.00" y1="195.02" x2="909.27" y2="374.78" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="738.84" y1="680.49" x2="1633.69" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>DUMB-BELL | EVENT | degree 5 | The dumb-bell is a significant piece of evidence in a murder investigation, linked to potential foul play. It was raised from the moat, highlighting its relevance to the case. In the context of this investigation, according to the detective Sherlock Holmes, the missing dumb-bell is considered crucial and needs to be meticulously traced to uncover its connections to the crime. The presence and disappearance of the dumb-bell underscore its importance in piecing together the circumstances surround...</title><circle cx="909.27" cy="374.78" r="14.82" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>KNIFE | EVENT | degree 3 | The entity in focus is the &quot;KNIFE,&quot; which plays a crucial role in the investigation surrounding the murder of Willoughby Smith. A long, deadly knife was discovered at a location some distance away from the victim&#x27;s body. This find is significant as it contributes to the examination of whether the fatal injuries might have been self-inflicted. The presence of the knife not only raises questions about the possibility of suicide but also indicates a higher level of violence and severity in the cir...</title><circle cx="1633.69" cy="1210.00" r="13.92" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MOAT | GEO | degree 3 | The &quot;MOAT&quot; refers to the water body that encircles the Manor House, serving multiple significant roles in the context of a criminal investigation. It acts as a physical barrier that complicates any potential escape routes, particularly in relation to a murder that has occurred in the vicinity. The moat is not merely a decorative feature; it is integral to understanding the suspicious activities that have been observed around the old house. Several reports have indicated that the area surround...</title><circle cx="400.26" cy="180.00" r="14.39" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BUNDLE | EVENT | degree 3 | The bundle extracted from the moat contains crucial evidence tied to the ongoing investigation and was intentionally hidden.</title><circle cx="738.84" cy="680.49" r="13.40" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>AMERICAN BOOTS | EVENT | degree 2 | A pair of American boots found among the evidence retrieved from the moat, suggesting the presence of an unknown individual.</title><circle cx="1710.00" cy="195.02" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CLOTHING | EVENT | degree 1 | A set of clothing retrieved from the bundle serves as key evidence, with particular features that suggest its significance to the case.</title><circle cx="90.00" cy="858.99" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="929.09" y="378.78" class="label">DUMB-BELL</text><text x="1652.61" y="1214.00" class="label">KNIFE</text><text x="419.65" y="184.00" class="label">MOAT</text><text x="757.24" y="684.49" class="label">BUNDLE</text></g>
+</svg>

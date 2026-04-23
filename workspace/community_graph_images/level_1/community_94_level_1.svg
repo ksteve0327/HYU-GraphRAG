@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Abe Slaney and Related Events in East Ruston</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 94 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community centers around Abe Slaney, who is implicated in criminal activities connected to a series of events in East Ruston, particularly involving the tragic incident with Charles Hilton Cubitt. Key entities in this narrative include Elridge&#x27;s Farm, Nor...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="902.77" y1="627.09" x2="710.05" y2="216.73" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="902.77" y1="627.09" x2="1096.04" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="902.77" y1="627.09" x2="691.79" y2="1160.08" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="902.77" y1="627.09" x2="1133.82" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="902.77" y1="627.09" x2="90.00" y2="492.84" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1710.00" y1="422.59" x2="902.77" y2="627.09" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>ABE SLANEY | PERSON | degree 16 | Abe Slaney is a complex character associated with various events and circumstances in the narrative surrounding Elrige&#x27;s Farm in East Ruston, Norfolk. He has been implicated in serious criminal activity, including the accusation of causing the death of Elsie&#x27;s husband. This involvement complicates his romantic history with Mrs. Hilton Cubitt, suggesting intertwined relationships that add to the dramatic tensions in the storyline. Further, Slaney is identified as an American from Chicago, descr....</title><circle cx="902.77" cy="627.09" r="18.84" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CANE | EVENT | degree 2 | The cane is a detail about Abe Slaney’s appearance, contributing to his characterization as a confident and aggressive individual.</title><circle cx="1710.00" cy="422.59" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHARLES HILTON CUBITT | PERSON | degree 2 | Charles Hilton Cubitt is Elsie&#x27;s husband who confronted Abe Slaney during a critical moment leading to a shooting incident.</title><circle cx="710.05" cy="216.73" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ELRIDGE&#x27;S | ORGANIZATION | degree 1 | Elridge&#x27;s is mentioned as a location associated with Abe Slaney, potentially where he may be found.</title><circle cx="90.00" cy="492.84" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NORWICH | GEO | degree 1 | Norwich is a city notable for its historical and judicial significance, particularly in relation to legal proceedings involving Abe Slaney. The city serves as the venue for the winter assizes, a court session during which Slaney was initially condemned to death. Additionally, Norwich is referenced in the context of transportation, specifically with a cab arriving to convey Slaney for his legal matters. This highlights the city’s role not only as a location for critical judicial events but also ...</title><circle cx="1133.82" cy="1210.00" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JOINT | ORGANIZATION | degree 1 | The Joint refers to a place where the secret of the dancing men was known, indicating a possibly illicit or criminal setting.</title><circle cx="691.79" cy="1160.08" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WINTER ASSIZES | EVENT | degree 1 | The winter assizes in Norwich were the legal proceedings where Abe Slaney was tried and sentenced.</title><circle cx="1096.04" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="926.61" y="631.09" class="label">ABE SLANEY</text></g>
+</svg>

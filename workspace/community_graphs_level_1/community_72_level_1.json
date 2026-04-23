@@ -1,0 +1,111 @@
+{
+  "community": 72,
+  "level": 1,
+  "parent": 1,
+  "size": 7,
+  "title": "The Sawyer Family and the Lost Wedding Ring",
+  "summary": "This community report revolves around the Sawyer family, focusing primarily on Mrs. Sawyer and her daughter, Sally, who recently lost her wedding ring. The community includes their relationships with the Union Boat company, Sally's residence in Peckham, and the significant locations involved in their story. The intertwined nature of these entities highlights the familial bond, ongoing concern for a lost item, and intersecting locations vital to the case.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "SALLY",
+      "label": "SALLY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Sally is the daughter of Mrs. Sawyer, recently married, and has lost her wedding ring."
+    },
+    {
+      "id": "MRS. SAWYER",
+      "label": "MRS. SAWYER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mrs. Sawyer is an elderly woman who seeks the return of her daughter's lost wedding ring."
+    },
+    {
+      "id": "UNION BOAT",
+      "label": "UNION BOAT",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Union Boat is a shipping company for which Sally's husband works as a steward."
+    },
+    {
+      "id": "DUNCAN STREET",
+      "label": "DUNCAN STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Duncan Street is identified as a significant location in the context of a case investigation, where a character traveled to gather information related to the investigation. Additionally, it is noted as the residence of Mrs. Sawyer, who lives on Duncan Street in Houndsditch. This dual significance highlights Duncan Street not only as a point of interest in the narrative of the case but also as a personal location connected to one of the characters involved, thereby enriching the context surround..."
+    },
+    {
+      "id": "MAYFIELD PLACE",
+      "label": "MAYFIELD PLACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mayfield Place is the address of Sally's lodgings in Peckham."
+    },
+    {
+      "id": "PECKHAM",
+      "label": "PECKHAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Peckham is the location where Sally lives, as mentioned by Mrs. Sawyer."
+    },
+    {
+      "id": "NUMBER 13",
+      "label": "NUMBER 13",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Number 13 is an address in Houndsditch investigated by Sherlock Holmes as part of a case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. SAWYER",
+      "target": "SALLY",
+      "weight": 8.0,
+      "description": "Mrs. Sawyer is the mother of Sally, who lost her wedding ring"
+    },
+    {
+      "source": "SALLY",
+      "target": "UNION BOAT",
+      "weight": 6.0,
+      "description": "Sally is married to Tom Dennis, who is a steward on the Union Boat"
+    },
+    {
+      "source": "MRS. SAWYER",
+      "target": "UNION BOAT",
+      "weight": 5.0,
+      "description": "Mrs. Sawyer's daughter Sally is married to Tom Dennis, who works on the Union Boat"
+    },
+    {
+      "source": "MRS. SAWYER",
+      "target": "DUNCAN STREET",
+      "weight": 5.0,
+      "description": "Mrs. Sawyer resides at 13, Duncan Street, Houndsditch"
+    },
+    {
+      "source": "SALLY",
+      "target": "MAYFIELD PLACE",
+      "weight": 5.0,
+      "description": "Sally lives at 3, Mayfield Place, Peckham"
+    },
+    {
+      "source": "DUNCAN STREET",
+      "target": "NUMBER 13",
+      "weight": 5.0,
+      "description": "Duncan Street is the destination the character mentioned while addressing the cab driver, leading to Number 13, which was significant in the investigation"
+    },
+    {
+      "source": "SALLY",
+      "target": "PECKHAM",
+      "weight": 1.0,
+      "description": "Sally resides in Peckham, which is relevant to her story on the lost wedding ring"
+    }
+  ]
+}

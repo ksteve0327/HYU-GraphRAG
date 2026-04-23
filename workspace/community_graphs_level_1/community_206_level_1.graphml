@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BICYCLE">
+      <data key="d0">BICYCLE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">The entity under discussion is "BICYCLE," which holds significant importance in a particular investigation. A notable feature of this bicycle is that it belonged to a German master, who utilized it in an effort to pursue a boy before ultimately meeting his death. This detail highlights not only the bike's linkage to a tragic event but also its role as a primary element in the surrounding circumstances.
+
+Moreover, the bicycle track further emphasizes its relevance in the investigation, serving a...</data>
+    </node>
+    <node id="BOY">
+      <data key="d0">BOY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">The boy is a significant character involved in a troubling situation, as his disappearance has sparked serious concern and led to an ongoing investigation. He is described as having a devoted nature, specifically identified as Jack, the son of Ferguson. His situation escalated when he fled from his bedroom, prompting immediate action from a German master who was in pursuit of him. This flight indicates that the boy may have been in distress or danger, possibly connected to a stranger mentioned ...</data>
+    </node>
+    <node id="GERMAN MASTER">
+      <data key="d0">GERMAN MASTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">The German master is the unfortunate victim who was killed while pursuing a boy.</data>
+    </node>
+    <node id="RAGGED SHAW">
+      <data key="d0">RAGGED SHAW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Ragged Shaw is a wooded area situated near the school where a significant event transpired involving James and his attempt to kidnap Lord Saltire. This location is crucial to the unfolding narrative, as it serves not only as the site of the attempted abduction but also as a point of interest during the investigation. Specifically, Ragged Shaw is described as a grove of trees located north of a nearby house, which has been marked on a map utilized in the inquiry.
+
+In the context of the investiga...</data>
+    </node>
+    <node id="DUKE'S LETTER">
+      <data key="d0">DUKE'S LETTER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The letter sent by the Duke to the boy on the day of his disappearance, which is inspected during the investigation.</data>
+    </node>
+    <node id="LOWER GILL MOOR">
+      <data key="d0">LOWER GILL MOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lower Gill Moor is a desolate, rolling moor extending for ten miles, intersected with paths and serving as a possible location for a search.</data>
+    </node>
+    <node id="SCHOOL">
+      <data key="d0">SCHOOL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The school serves as a significant location in the investigation concerning the disappearance of a missing boy. It is identified as a reference point from which the boy may have traveled during the events leading up to his disappearance. The institution is also noted to be the place of employment for a German master, indicating a connection between the school's staff and the case. Furthermore, it is suggested that the boy fled from this school, emphasizing its central role in understanding the ...</data>
+    </node>
+    <node id="HOLDERNESSE">
+      <data key="d0">HOLDERNESSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Holdernesse is a geographical location referenced in a narrative about tracking a missing person.</data>
+    </node>
+    <node id="CLOTTED BLOOD">
+      <data key="d0">CLOTTED BLOOD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Clotted blood was found on the path, indicating a violent struggle has occurred.</data>
+    </node>
+    <edge source="BICYCLE" target="GERMAN MASTER">
+      <data key="d5">9.0</data>
+      <data key="d6">The German master was riding his bicycle when he was attacked</data>
+    </edge>
+    <edge source="BICYCLE" target="RAGGED SHAW">
+      <data key="d5">6.0</data>
+      <data key="d6">The bicycle must have emerged from Ragged Shaw, indicating a potential point related to the investigation</data>
+    </edge>
+    <edge source="BICYCLE" target="HOLDERNESSE">
+      <data key="d5">1.0</data>
+      <data key="d6">Holdernesse is referenced in the context of the investigation involving the bicycle tracks</data>
+    </edge>
+    <edge source="BICYCLE" target="SCHOOL">
+      <data key="d5">1.0</data>
+      <data key="d6">The bicycle tracks suggest a path leading away from the school, indicating the last known movements of the missing boy</data>
+    </edge>
+    <edge source="BICYCLE" target="BOY">
+      <data key="d5">1.0</data>
+      <data key="d6">The boy's actions prompted the German master to use the bicycle in pursuit</data>
+    </edge>
+    <edge source="BOY" target="GERMAN MASTER">
+      <data key="d5">7.0</data>
+      <data key="d6">The German master was pursuing the boy when he met his death</data>
+    </edge>
+    <edge source="BOY" target="DUKE'S LETTER">
+      <data key="d5">5.0</data>
+      <data key="d6">The boy received a letter from the Duke, which is relevant to his case of disappearance.</data>
+    </edge>
+    <edge source="GERMAN MASTER" target="CLOTTED BLOOD">
+      <data key="d5">8.0</data>
+      <data key="d6">The clotted blood is evidence of the injury sustained by the German master during the pursuit</data>
+    </edge>
+    <edge source="GERMAN MASTER" target="SCHOOL">
+      <data key="d5">1.0</data>
+      <data key="d6">The German master was employed at the school</data>
+    </edge>
+    <edge source="RAGGED SHAW" target="LOWER GILL MOOR">
+      <data key="d5">5.0</data>
+      <data key="d6">The Ragged Shaw is nearby the Lower Gill Moor, both areas being investigated for clues</data>
+    </edge>
+  </graph>
+</graphml>

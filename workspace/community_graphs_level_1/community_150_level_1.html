@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 150 - The Countess of Morcar Jewel Theft Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 150 - The Countess of Morcar Jewel Theft Community</h1>
+    <div class="meta">Level 1 · Community 150 · Original size 10 · Rendered nodes 10 · Rendered edges 11 · Rank 8.50</div>
+    <p class="summary">This community is centered around the high-profile theft of the blue carbuncle, a valuable gemstone belonging to the Countess of Morcar. Key entities within this community include the Countess herself, the accused plumber John Horner, and James Ryder, who provided key testimony related to the incident. The relationships among these figures create a narrative of intrigue and legal proceedings, with the Hotel Cosmopolitan serving as the backdrop for this significant crime story.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 150, "level": 1, "parent": 12, "size": 10, "title": "The Countess of Morcar Jewel Theft Community", "summary": "This community is centered around the high-profile theft of the blue carbuncle, a valuable gemstone belonging to the Countess of Morcar. Key entities within this community include the Countess herself, the accused plumber John Horner, and James Ryder, who provided key testimony related to the incident. The relationships among these figures create a narrative of intrigue and legal proceedings, with the Hotel Cosmopolitan serving as the backdrop for this significant crime story.", "rank": 8.5, "nodes": [{"id": "COUNTESS OF MORCAR", "label": "COUNTESS OF MORCAR", "type": "PERSON", "degree": 6, "frequency": 3, "description": "The Countess of Morcar is a prominent figure known for her ownership of the blue carbuncle, a valuable gemstone that has become central to a significant jewel robbery plot. This illustrious gem, referred to as a blue stone, is of considerable worth, prompting the Countess to offer a substantial reward for its recovery. The theft of the blue carbuncle has highlighted her status as not only a victim of crime but also a person of wealth and influence in society. The events surrounding the robbery ..."}, {"id": "RYDER", "label": "RYDER", "type": "PERSON", "degree": 6, "frequency": 1, "description": "Ryder is a character involved in a jewel robbery case, accused of tampering with evidence and attempting to blame another man, Horner, for his crime."}, {"id": "JAMES RYDER", "label": "JAMES RYDER", "type": "PERSON", "degree": 5, "frequency": 2, "description": "James Ryder is the upper-attendant at the Hotel Cosmopolitan, where he plays a significant role in managing the operations and services of the establishment. In addition to his duties at the hotel, he has shown a keen interest in tracing some geese that were previously sold by Mrs. Oakshott. This personal pursuit indicates a curiosity and concern for the well-being of the animals, highlighting Ryder's multifaceted character beyond his professional responsibilities.\n\nFurthermore, Ryder's positio..."}, {"id": "JOHN HORNER", "label": "JOHN HORNER", "type": "PERSON", "degree": 4, "frequency": 2, "description": "John Horner is a 26-year-old plumber who has been accused of stealing a valuable gem known as the blue carbuncle from the jewel-case of the Countess of Morcar. The allegations against him center around this theft, which has drawn significant attention due to the prominence of the Countess and the value of the gem in question."}, {"id": "CATHERINE CUSACK", "label": "CATHERINE CUSACK", "type": "PERSON", "degree": 3, "frequency": 2, "description": "Catherine Cusack serves as the waiting-maid for the Countess of Morcar. In this capacity, she plays a significant role in the unfolding events surrounding a robbery. Specifically, she is instrumental in informing Ryder about a blue stone that is linked to the crime. Additionally, Catherine was present to witness the aftermath of the robbery, indicating her proximity to the incident and her potential insights into the details surrounding the event. Her observations and knowledge make her a key f..."}, {"id": "THE ASSIZES", "label": "THE ASSIZES", "type": "EVENT", "degree": 2, "frequency": 2, "description": "The Assizes refer to historical courts that were responsible for trying serious criminal cases, playing a significant role in the legal proceedings that follow investigations. These courts were instrumental in the judiciary system, serving as venues for the adjudication of significant offenses. In particular, The Assizes have been noted as the court proceedings to which the case of John Horner has been referred for further legal action. This indicates that John Horner's case will undergo seriou..."}, {"id": "HORNER", "label": "HORNER", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Horner is a plumber who has been falsely accused of a crime related to the jewel robbery and placed in court proceedings against him."}, {"id": "HOTEL COSMOPOLITAN", "label": "HOTEL COSMOPOLITAN", "type": "ORGANIZATION", "degree": 1, "frequency": 2, "description": "The Hotel Cosmopolitan is a notable hotel that gained attention due to the high-profile robbery involving the Countess of Morcar's jewel. Specifically, it was at this establishment where the Countess lost her valuable blue carbuncle. The incidents associated with the hotel highlight its association with significant criminal events, drawing interest from both the public and law enforcement. The Hotel Cosmopolitan serves as a backdrop for intriguing narratives surrounding loss and theft, cementin..."}, {"id": "BLUE CARBUNCLE", "label": "BLUE CARBUNCLE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The blue carbuncle is the stolen gem that belonged to the Countess of Morcar, central to the robbery case."}, {"id": "GAS-LIGHT", "label": "GAS-LIGHT", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The gas-light is a source of illumination in the market-place where the initial inquiry took place."}], "edges": [{"source": "JOHN HORNER", "target": "COUNTESS OF MORCAR", "weight": 16.0, "description": "John Horner is a character embroiled in a controversy involving the theft of a valuable gemstone known as the blue carbuncle. He faces accusations of having stolen this particular jewel from the jewel-case of the Countess of Morcar. The incident reportedly took place at the Hotel Cosmopolitan, where the Countess had been staying. The case highlights the tension and intrigue surrounding the Countess as a prominent figure connected to the theft, and John Horner is at the center of the allegations..."}, {"source": "RYDER", "target": "HORNER", "weight": 8.0, "description": "Ryder attempts to frame Horner for the jewel robbery, leading to Horner's arrest and the central conflict of the case."}, {"source": "JAMES RYDER", "target": "JOHN HORNER", "weight": 7.0, "description": "James Ryder provided evidence against John Horner regarding his presence at the scene of the crime"}, {"source": "RYDER", "target": "COUNTESS OF MORCAR", "weight": 7.0, "description": "Ryder's actions directly relate to the theft of the Countess's blue stone, which is a pivotal element in the narrative."}, {"source": "HOTEL COSMOPOLITAN", "target": "COUNTESS OF MORCAR", "weight": 6.0, "description": "The Hotel Cosmopolitan is the location where the Countess lost her blue carbuncle."}, {"source": "THE ASSIZES", "target": "JOHN HORNER", "weight": 6.0, "description": "The case against John Horner has been referred to the Assizes for further proceedings"}, {"source": "CATHERINE CUSACK", "target": "RYDER", "weight": 6.0, "description": "Catherine Cusack informs Ryder about the blue stone, triggering his involvement in the jewel theft plan."}, {"source": "CATHERINE CUSACK", "target": "JAMES RYDER", "weight": 5.0, "description": "Catherine Cusack witnessed the aftermath of the robbery after James Ryder raised the alarm"}, {"source": "COUNTESS OF MORCAR", "target": "CATHERINE CUSACK", "weight": 5.0, "description": "Catherine Cusack is employed by the Countess of Morcar, which ties her directly to the situation surrounding the stolen blue stone."}, {"source": "GAS-LIGHT", "target": "JAMES RYDER", "weight": 3.0, "description": "James Ryder was initially questioned under the light of the gas-light in the market-place"}, {"source": "BLUE CARBUNCLE", "target": "COUNTESS OF MORCAR", "weight": 1.0, "description": "The blue carbuncle is the gem that belonged to the Countess of Morcar and was stolen from her"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

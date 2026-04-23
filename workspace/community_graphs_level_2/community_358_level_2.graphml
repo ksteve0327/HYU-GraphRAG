@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR JAMES WALTER">
+      <data key="d0">SIR JAMES WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Sir James Walter is a prominent official whose contributions are crucial to a significant investigation involving stolen plans. He is best known as the head of the Submarine Department, where his expertise in government matters has earned him respect and recognition. As an individual with authority, he possessed keys to both the office and safe located in Woolwich, which holds critical importance in the case under scrutiny.
+
+Tragically, Sir James Walter's death serves as a pivotal element in th...</data>
+    </node>
+    <node id="BRUCE-PARTINGTON SUBMARINE">
+      <data key="d0">BRUCE-PARTINGTON SUBMARINE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">The Bruce-Partington submarine is a significant military engineering project developed by the government, recognized for its advanced technology and sophisticated design. This submarine has garnered attention due to the highly classified nature of its schematics, which are safeguarded to prevent unauthorized access. However, recent events have raised concerns, as plans for the Bruce-Partington submarine have reportedly gone missing. The disappearance of these plans poses a potential risk, as th...</data>
+    </node>
+    <node id="ADMIRALTY">
+      <data key="d0">ADMIRALTY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Admiralty serves as a pivotal authority in maritime matters and is referenced in connection with significant historical naval events. It is notably mentioned in relation to the Bruce-Partington submarine, where important drawings associated with the submarine are crucial to an ongoing investigation. This implies the Admiralty's role in not only military and naval operations but also in the preservation and analysis of related artifacts and information.
+
+Additionally, the Admiralty is linked...</data>
+    </node>
+    <node id="COLONEL VALENTINE">
+      <data key="d0">COLONEL VALENTINE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Valentine is the brother of Sir James Walter, characterized by his distress over his brother's death.</data>
+    </node>
+    <node id="SCANDAL">
+      <data key="d0">SCANDAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A scandal related to Sir James Walter is mentioned, which impacted his reputation and well-being.</data>
+    </node>
+    <edge source="SIR JAMES WALTER" target="COLONEL VALENTINE">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Valentine is the brother of the deceased Sir James Walter, mourning his loss.</data>
+    </edge>
+    <edge source="SIR JAMES WALTER" target="BRUCE-PARTINGTON SUBMARINE">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir James Walter is the guardian of the plans for the Bruce-Partington submarine</data>
+    </edge>
+    <edge source="SIR JAMES WALTER" target="SCANDAL">
+      <data key="d5">6.0</data>
+      <data key="d6">The scandal related to Sir James Walter is suggested to have contributed to his death.</data>
+    </edge>
+    <edge source="BRUCE-PARTINGTON SUBMARINE" target="ADMIRALTY">
+      <data key="d5">9.0</data>
+      <data key="d6">The Bruce-Partington submarine project is directly overseen by the Admiralty, indicating a significant relationship with ongoing investigations.</data>
+    </edge>
+  </graph>
+</graphml>

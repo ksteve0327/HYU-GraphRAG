@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PROFESSOR CORAM">
+      <data key="d0">PROFESSOR CORAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">17</data>
+      <data key="d3">6</data>
+      <data key="d4">Professor Coram is portrayed as an elderly and learned individual, residing in Yoxley Old Place, where he has become an invalid, often confined to bed. His character is depicted as a bookworm, deeply engaged in his scholarly pursuits. He is known for an unusual increase in food consumption, which suggests he may be caring for another person, reflecting a nurturing aspect of his personality.
+
+In the context of the narrative, Professor Coram's involvement becomes more complex as he is linked to a...</data>
+    </node>
+    <node id="THE WOMAN">
+      <data key="d0">THE WOMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">A woman who enters Professor Coram's room intending to retrieve documents, becomes a pivotal figure in the unfolding mystery.</data>
+    </node>
+    <node id="COPTIC MONASTERIES">
+      <data key="d0">COPTIC MONASTERIES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Coptic monasteries in Syria and Egypt are significant locations where documents were found for Professor Coram's analysis.</data>
+    </node>
+    <node id="HIGH BOOKCASE">
+      <data key="d0">HIGH BOOKCASE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The high bookcase in Professor Coram's room served as the hiding place for the woman before she revealed herself.</data>
+    </node>
+    <node id="SECOND SECRETARY">
+      <data key="d0">SECOND SECRETARY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The second secretary, Sergius, is an individual who worked for Professor Coram and reported to him about the woman he encountered.</data>
+    </node>
+    <edge source="PROFESSOR CORAM" target="COPTIC MONASTERIES">
+      <data key="d5">7.0</data>
+      <data key="d6">The documents found in the Coptic monasteries are critical to Professor Coram's scholarly work</data>
+    </edge>
+    <edge source="PROFESSOR CORAM" target="THE WOMAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The woman accuses Professor Coram of being aware of her entering his room and suggests he played a role in her escape.</data>
+    </edge>
+    <edge source="PROFESSOR CORAM" target="SECOND SECRETARY">
+      <data key="d5">6.0</data>
+      <data key="d6">The second secretary worked under Professor Coram, indicating a direct professional relationship</data>
+    </edge>
+    <edge source="THE WOMAN" target="HIGH BOOKCASE">
+      <data key="d5">8.0</data>
+      <data key="d6">The woman was hiding behind the high bookcase in Professor Coram's room until she was discovered.</data>
+    </edge>
+  </graph>
+</graphml>

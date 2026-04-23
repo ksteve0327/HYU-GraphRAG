@@ -1,0 +1,49 @@
+{
+  "community": 498,
+  "level": 2,
+  "parent": 189,
+  "size": 3,
+  "title": "Rev. Dr. Shlessinger and Associated Threats",
+  "summary": "This community centers around Rev. Dr. Shlessinger, a controversial figure linked to morally dubious activities and associated with a potential threat to Lady Frances. The relationship dynamics between Shlessinger, the pawnshop Bovington's, and the pendant suggest a complex network of suspicious activities that could present a significant public safety concern.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "REV. DR. SHLESSINGER",
+      "label": "REV. DR. SHLESSINGER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Rev. Dr. Shlessinger is a missionary characterized as a dangerous man under the alias Holy Peters, involved in morally dubious activities."
+    },
+    {
+      "id": "BOVINGTON'S",
+      "label": "BOVINGTON'S",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bovington's is a pawnbroker located in Westminster Road where relevant items, potentially related to the investigation, were pawned."
+    },
+    {
+      "id": "PENDANT",
+      "label": "PENDANT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The silver-and-brilliant pendant mentioned is an item of interest linked to the case, suggesting potential clues about Lady Frances's whereabouts."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BOVINGTON'S",
+      "target": "REV. DR. SHLESSINGER",
+      "weight": 6.0,
+      "description": "The pawning of the pendant at Bovington’s is directly related to Rev. Dr. Shlessinger's actions in the investigation"
+    },
+    {
+      "source": "PENDANT",
+      "target": "REV. DR. SHLESSINGER",
+      "weight": 1.0,
+      "description": "The pendant is tied to the investigation of Rev. Dr. Shlessinger, indicating a connection to his criminal activity"
+    }
+  ]
+}

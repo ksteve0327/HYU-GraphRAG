@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PHILIP GREEN">
+      <data key="d0">PHILIP GREEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Philip Green is a significant character within the narrative, portrayed as a fellow lodger in the hotel with a deep, intense love for Lady Frances Carfax. His affection for her is complicated by a troubled past, which adds depth to his character and motivations. Alongside his personal feelings, Philip is also involved in a criminal investigation concerning Lady Frances. He plays a crucial role as he reported a remark made by the undertaker's wife, which ultimately leads to a valuable clue in th...</data>
+    </node>
+    <node id="POULTNEY SQUARE">
+      <data key="d0">POULTNEY SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Poultney Square, located in Brixton, is notable for its association with significant occurrences related to a high-profile kidnapping case. This square has emerged as a focal point in the investigation surrounding the mysterious disappearance of Lady Frances Carfax. Within Poultney Square, there is a specific house that bears relevance to this case, linking it directly to the events and investigations concerning Lady Frances Carfax. The square serves as an important historical and investigative...</data>
+    </node>
+    <node id="HENRY PETERS">
+      <data key="d0">HENRY PETERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Henry Peters is a man who is described as having taken Lady Frances Carfax away from Baden and is depicted as potentially involved in her current disappearance.</data>
+    </node>
+    <node id="BRIXTON">
+      <data key="d0">BRIXTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Brixton is a notable district located in South London, recognized for its diverse cultural landscape and historical significance. It serves as a residential area, providing housing and community life for its residents. Brixton is also mentioned in literary contexts, such as in reference to a nursing home where a poor old friend of the renowned detective Sherlock Holmes was last heard of. This highlights Brixton's role not only as a residential community but also as a setting for poignant narrat...</data>
+    </node>
+    <node id="OUVRIER">
+      <data key="d0">OUVRIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A French worker who intervenes during the altercation between Philip Green and his assailant, helping to subdue the attacker.</data>
+    </node>
+    <node id="KENSINGTON ROAD">
+      <data key="d0">KENSINGTON ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Kennington Road is the street where a woman of interest was followed during an investigation.</data>
+    </node>
+    <node id="ADMIRED ADMIRAL">
+      <data key="d0">ADMIRED ADMIRAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The admired admiral is Philip Green's father, known for commanding in the Sea of Azof during the Crimean War.</data>
+    </node>
+    <node id="ADLAIDE">
+      <data key="d0">ADLAIDE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Adelaide is the location associated with Henry Peters, indicating where he is currently residing.</data>
+    </node>
+    <edge source="PHILIP GREEN" target="POULTNEY SQUARE">
+      <data key="d5">5.0</data>
+      <data key="d6">Philip Green is involved in a case that leads Holmes to focus on Poultney Square.</data>
+    </edge>
+    <edge source="PHILIP GREEN" target="BRIXTON">
+      <data key="d5">4.0</data>
+      <data key="d6">Philip Green's case regarding the kidnapping leads to significant discoveries in Brixton.</data>
+    </edge>
+    <edge source="PHILIP GREEN" target="OUVRIER">
+      <data key="d5">1.0</data>
+      <data key="d6">The Ouvrier helped Philip Green during his attack, showing a protective gesture</data>
+    </edge>
+    <edge source="PHILIP GREEN" target="ADMIRED ADMIRAL">
+      <data key="d5">1.0</data>
+      <data key="d6">Philip Green is the son of the admired admiral, tying him to historical naval significance connected to the Crimean War through his father.</data>
+    </edge>
+    <edge source="POULTNEY SQUARE" target="HENRY PETERS">
+      <data key="d5">6.0</data>
+      <data key="d6">The investigation brings Sherlock Holmes to the house located in Poultney Square, associated with Henry Peters</data>
+    </edge>
+    <edge source="POULTNEY SQUARE" target="BRIXTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Poultney Square is located in Brixton, where the investigation activity is centered.</data>
+    </edge>
+    <edge source="POULTNEY SQUARE" target="KENSINGTON ROAD">
+      <data key="d5">1.0</data>
+      <data key="d6">Events along Kennington Road are related to the investigation occurring at Poultney Square.</data>
+    </edge>
+    <edge source="HENRY PETERS" target="ADLAIDE">
+      <data key="d5">1.0</data>
+      <data key="d6">Henry Peters resides in Adelaide</data>
+    </edge>
+  </graph>
+</graphml>

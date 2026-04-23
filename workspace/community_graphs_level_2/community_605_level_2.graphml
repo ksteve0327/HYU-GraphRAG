@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WILLOUGHBY SMITH">
+      <data key="d0">WILLOUGHBY SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">5</data>
+      <data key="d4">Willoughby Smith is portrayed as a young man who is central to a tragic narrative involving a confrontation in a study and a subsequent shocking death. Initially described as a secretary working for Professor Coram, Smith's circumstances take a darker turn as he is taken from the professor, suggesting a connection to a significant and possibly tragic event—hinting at implications of a suicide. 
+
+The grim fate of Willoughby Smith unfolds when he is discovered dead, with a wound inflicted on his ...</data>
+    </node>
+    <node id="YOXLEY OLD PLACE">
+      <data key="d0">YOXLEY OLD PLACE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Yoxley Old Place is a significant country house located in Kent, notable for its connection to several key events and investigations. It was the residence of Professor Coram and the site of the murder of Willoughby Smith, marking it as a pivotal location in a gripping criminal case. The estate serves as the central focus of the Yoxley case, which is being meticulously investigated by the renowned detectives Sherlock Holmes and Dr. John Watson. 
+
+In addition to the murder, Yoxley Old Place is al...</data>
+    </node>
+    <node id="SUSAN TARLTON">
+      <data key="d0">SUSAN TARLTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Susan Tarlton is a maid at Yoxley Old Place who witnessed events leading up to the murder of Willoughby Smith.</data>
+    </node>
+    <node id="CHATHAM">
+      <data key="d0">CHATHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Chatham is a small station where Holmes and his companions travel to during their investigation.</data>
+    </node>
+    <node id="GOLDEN PINCE-NEZ">
+      <data key="d0">GOLDEN PINCE-NEZ</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A significant piece of evidence related to the murder of Willoughby Smith, found clasped in his dead hand, which helps deduce the characteristics of a potential suspect.</data>
+    </node>
+    <edge source="WILLOUGHBY SMITH" target="YOXLEY OLD PLACE">
+      <data key="d5">9.0</data>
+      <data key="d6">The murder of Willoughby Smith took place in Yoxley Old Place</data>
+    </edge>
+    <edge source="WILLOUGHBY SMITH" target="GOLDEN PINCE-NEZ">
+      <data key="d5">7.0</data>
+      <data key="d6">The golden pince-nez found in Willoughby Smith's hand is a critical piece of evidence that may identify his assailant.</data>
+    </edge>
+    <edge source="WILLOUGHBY SMITH" target="SUSAN TARLTON">
+      <data key="d5">6.0</data>
+      <data key="d6">Susan Tarlton was present in the house at the time of Willoughby Smith's murder and could hear events occurring</data>
+    </edge>
+    <edge source="YOXLEY OLD PLACE" target="CHATHAM">
+      <data key="d5">5.0</data>
+      <data key="d6">Chatham is the small station where Holmes arrives before proceeding to Yoxley Old Place in the investigation</data>
+    </edge>
+  </graph>
+</graphml>

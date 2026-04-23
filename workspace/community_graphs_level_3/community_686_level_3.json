@@ -1,0 +1,35 @@
+{
+  "community": 686,
+  "level": 3,
+  "parent": 335,
+  "size": 2,
+  "title": "Ross and Boscombe Valley Community Report",
+  "summary": "The community centers around Ross, a picturesque town in Herefordshire, England, and its relationship with the nearby Boscombe Valley. Ross serves as a significant location in legal proceedings, particularly concerning a murder case that ties back to events in Boscombe Valley. The connection between these two entities reveals a narrative intricacy involving legal and social implications.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "ROSS",
+      "label": "ROSS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Ross is a picturesque country town located in Herefordshire, England, notable for its charm and scenic surroundings. It serves as a significant location within a judicial context, where magistrates have referred a case to the next Assizes, indicating its role in legal proceedings. The town is situated not far from Boscombe Valley, adding to its geographic relevance within the region.\n\nIn the narrative concerning Ross, the characters arrive in this quaint town after their travels, marking it as ..."
+    },
+    {
+      "id": "BOSCOMBE VALLEY",
+      "label": "BOSCOMBE VALLEY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Boscombe Valley is a country district known for the Boscombe Pool where a mystery relating to a murder occurred."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ROSS",
+      "target": "BOSCOMBE VALLEY",
+      "weight": 1.0,
+      "description": "Ross is a nearby location that is referenced in the story related to the events in Boscombe Valley"
+    }
+  ]
+}

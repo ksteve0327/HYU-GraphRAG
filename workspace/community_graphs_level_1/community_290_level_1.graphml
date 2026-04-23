@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="EDUARDO LUCAS">
+      <data key="d0">EDUARDO LUCAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">4</data>
+      <data key="d4">Eduardo Lucas was a gentleman who led a complex life, straddling between two major cities—London and Paris. He resided at 16 Godolphin Street in Westminster, where he was known for his talents as an amateur tenor. Tragically, Eduardo's life came to a violent and untimely end in his home, marking his death as a homicide shrouded in mystery.
+
+His dual residency in London and Paris suggests that he may have engaged in activities or relationships in both cities that contributed to the complexities ...</data>
+    </node>
+    <node id="MADAME HENRI FOURNAYE">
+      <data key="d0">MADAME HENRI FOURNAYE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Madame Henri Fournaye is known for her excitable nature and has been reported as being insane after the death of her husband, Eduardo Lucas.</data>
+    </node>
+    <node id="GODOLPHIN STREET">
+      <data key="d0">GODOLPHIN STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">5</data>
+      <data key="d4">Godolphin Street is a notable location in Westminster, distinguished by its association with a series of significant events and characters. It is a secluded street that serves as a backdrop for both mundane social interactions and dramatic occurrences. Notably, it is the site where the murder of Eduardo Lucas took place, marking it as central to the investigation surrounding his death. Eduardo Lucas was tragically found stabbed on Godolphin Street, underscoring the street's darker implications ...</data>
+    </node>
+    <node id="WHITEHALL TERRACE">
+      <data key="d0">WHITEHALL TERRACE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Whitehall Terrace is a significant location situated near Godolphin Street, playing a pivotal role in an ongoing investigation. It is the site where Sherlock Holmes aims to address matters concerning a crucial paper that he has been tasked with recovering. This paper is of great importance, highlighting the high-stakes nature of British politics. Whitehall Terrace was also the place where Trelawney Hope concealed the important document, underscoring the implications that such a location holds w...</data>
+    </node>
+    <node id="LA ROTHIERE">
+      <data key="d0">LA ROTHIERE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">La Rothiere is another individual named by Holmes as one of the three capable of playing a bold game related to the events around Eduardo Lucas's murder.</data>
+    </node>
+    <node id="CHARING CROSS STATION">
+      <data key="d0">CHARING CROSS STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Charing Cross Station is a prominent train station located in London, notable for its historical and cultural significance. This station serves as a key transportation hub and is recognized for various events and references in literature and popular culture, including its association with Arthur Conan Doyle's detective stories. 
+
+In particular, Charing Cross Station is mentioned in relation to a placard that details an attack on the famous fictional detective Sherlock Holmes. This connection hi...</data>
+    </node>
+    <node id="POLICE-CONSULATE BARRETT">
+      <data key="d0">POLICE-CONSULATE BARRETT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Police-constable Barrett was the officer who discovered Eduardo Lucas's body after noticing the door was ajar.</data>
+    </node>
+    <node id="MRS. PRINGLE">
+      <data key="d0">MRS. PRINGLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Pringle is the elderly housekeeper of Eduardo Lucas who retires early; potentially relevant to the investigation.</data>
+    </node>
+    <node id="MITTON">
+      <data key="d0">MITTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mitton is the valet of Eduardo Lucas, who was out visiting a friend at the time of the murder.</data>
+    </node>
+    <node id="EUROPEAN CATASTROPHE">
+      <data key="d0">EUROPEAN CATASTROPHE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The potential European catastrophe refers to a larger concern hinted at by Holmes that involves tracing a significant document, linked to the overall investigation of Eduardo Lucas's murder.</data>
+    </node>
+    <edge source="EDUARDO LUCAS" target="GODOLPHIN STREET">
+      <data key="d5">19.0</data>
+      <data key="d6">Eduardo Lucas was murdered at his home located on Godolphin Street, an event that directly links him to this location. The circumstances surrounding his death highlight the significance of Godolphin Street as the scene of the crime. The information suggests that Lucas was not only a resident of the street but also that the location played a crucial role in the tragic events leading to his death. Both descriptions confirm the same fundamental fact: Eduardo</data>
+    </edge>
+    <edge source="EDUARDO LUCAS" target="POLICE-CONSULATE BARRETT">
+      <data key="d5">8.0</data>
+      <data key="d6">Police-constable Barrett discovered the body of Eduardo Lucas after checking the ajar door of his residence, linking him directly to the murder case.</data>
+    </edge>
+    <edge source="EDUARDO LUCAS" target="MADAME HENRI FOURNAYE">
+      <data key="d5">8.0</data>
+      <data key="d6">Eduardo Lucas and Madame Henri Fournaye were connected as husband and wife, with her actions potentially linked to his death.</data>
+    </edge>
+    <edge source="EDUARDO LUCAS" target="MRS. PRINGLE">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. Pringle was the housekeeper for Eduardo Lucas, potentially holding information or witnessing related to the murder.</data>
+    </edge>
+    <edge source="EDUARDO LUCAS" target="LA ROTHIERE">
+      <data key="d5">5.0</data>
+      <data key="d6">Eduardo Lucas is connected to La Rothiere as one of the potential suspects in his murder as identified by Holmes.</data>
+    </edge>
+    <edge source="EDUARDO LUCAS" target="MITTON">
+      <data key="d5">4.0</data>
+      <data key="d6">Mitton, the valet, was in a separate location during the time of the murder, which may provide an alibi or critical information regarding the incident.</data>
+    </edge>
+    <edge source="EDUARDO LUCAS" target="EUROPEAN CATASTROPHE">
+      <data key="d5">1.0</data>
+      <data key="d6">The investigation into Eduardo Lucas's murder is linked to concerns about a potential European catastrophe, as indicated by Holmes.</data>
+    </edge>
+    <edge source="MADAME HENRI FOURNAYE" target="GODOLPHIN STREET">
+      <data key="d5">7.0</data>
+      <data key="d6">Madame Henri Fournaye is implicated in the crime that occurred at Godolphin Street, where her husband was found dead.</data>
+    </edge>
+    <edge source="MADAME HENRI FOURNAYE" target="CHARING CROSS STATION">
+      <data key="d5">6.0</data>
+      <data key="d6">A woman resembling Madame Henri Fournaye drew attention at Charing Cross Station around the time following the crime, indicating her possible involvement or mental state.</data>
+    </edge>
+    <edge source="GODOLPHIN STREET" target="WHITEHALL TERRACE">
+      <data key="d5">5.0</data>
+      <data key="d6">Godolphin Street and Whitehall Terrace are geographically connected, with events regarding the investigation occurring near both</data>
+    </edge>
+  </graph>
+</graphml>

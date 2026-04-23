@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRASS BOX">
+      <data key="d0">BRASS BOX</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A mysterious box that the Colonel possesses, noted for its significance in the context of his will.</data>
+    </node>
+    <node id="PAPER">
+      <data key="d0">PAPER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The scrap of paper is a significant piece of evidence in the investigation, believed to hold crucial information related to the case.</data>
+    </node>
+    <node id="SUNDIAL">
+      <data key="d0">SUNDIAL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sundial is the location indicated for placing the brass box after securing the critical document.</data>
+    </node>
+    <edge source="BRASS BOX" target="PAPER">
+      <data key="d5">8.0</data>
+      <data key="d6">The paper is to be put into the brass box as part of safeguarding the vital information it contains.</data>
+    </edge>
+    <edge source="BRASS BOX" target="SUNDIAL">
+      <data key="d5">1.0</data>
+      <data key="d6">The brass box must be placed on the sundial as part of the instructions given by Holmes.</data>
+    </edge>
+  </graph>
+</graphml>

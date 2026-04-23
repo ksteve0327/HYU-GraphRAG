@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 318 - King of Bohemia and Irene Adler&#x27;s Intrigues</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 318 - King of Bohemia and Irene Adler&#x27;s Intrigues</h1>
+    <div class="meta">Level 2 · Community 318 · Original size 8 · Rendered nodes 8 · Rendered edges 8 · Rank 8.50</div>
+    <p class="summary">This community revolves around the complex relationships and events involving the King of Bohemia, Irene Adler, and Sherlock Holmes. Central to this narrative is a compromising photograph that intertwines personal and royal interests, illustrating a dramatic interplay of trust, betrayal, and societal implications.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 318, "level": 2, "parent": 48, "size": 8, "title": "King of Bohemia and Irene Adler's Intrigues", "summary": "This community revolves around the complex relationships and events involving the King of Bohemia, Irene Adler, and Sherlock Holmes. Central to this narrative is a compromising photograph that intertwines personal and royal interests, illustrating a dramatic interplay of trust, betrayal, and societal implications.", "rank": 8.5, "nodes": [{"id": "IRENE ADLER", "label": "IRENE ADLER", "type": "PERSON", "degree": 13, "frequency": 9, "description": "Irene Adler is a captivating and complex character from Arthur Conan Doyle's Sherlock Holmes stories. She is often described as a beautiful and talented woman, whose singing at concerts has garnered significant attention and influence, particularly from men, including Godfrey Norton, an English lawyer to whom she is recently married. Adler is recognized not only for her physical beauty but also for her remarkable intelligence, which makes her a formidable figure in the narratives in which she a..."}, {"id": "BRIONY LODGE", "label": "BRIONY LODGE", "type": "GEO", "degree": 7, "frequency": 5, "description": "Briony Lodge is a bijou villa situated near Serpentine Avenue, a key location associated with significant events in the life of Irene Adler. It serves as the focal point of an investigation within the story, highlighting its importance in the unfolding narrative. The villa features a garden, adding to its charm as a residence.\n\nBriony Lodge is not only a picturesque house but also plays a pivotal role in various planned actions involving Miss Irene. The site becomes central to the quest for a v..."}, {"id": "KING OF BOHEMIA", "label": "KING OF BOHEMIA", "type": "PERSON", "degree": 6, "frequency": 5, "description": "The King of Bohemia is a prominent character in the world of Sherlock Holmes, specifically featured in one of Holmes's notable cases. He seeks the detective's assistance concerning a personal issue involving a photograph held by Irene Adler, a woman from his past. This photograph is of great significance to the King, as it poses a potential scandal that could affect his royal standing. \n\nThe relationship between the King of Bohemia and Irene Adler is complex; their past actions have significant..."}, {"id": "PHOTOGRAPH", "label": "PHOTOGRAPH", "type": "EVENT", "degree": 3, "frequency": 4, "description": "The \"PHOTOGRAPH\" described in the provided data holds multiple significant connotations and connections to different characters and narratives. This photograph, depicted as a full-length image of Jack's wife, is located in a cottage, suggesting an intimate link to mysteries that may surround the couple. Its presence in the cottage not only signifies personal ties but also indicates deeper implications tied to the story's unfolding events.\n\nAdditionally, the photograph has broader ramifications,..."}, {"id": "JOHN", "label": "JOHN", "type": "PERSON", "degree": 3, "frequency": 1, "description": "John is the coachman employed by Irene Adler, who assists her in following Sherlock Holmes."}, {"id": "SERPENTINE AVENUE", "label": "SERPENTINE AVENUE", "type": "GEO", "degree": 2, "frequency": 3, "description": "Serpentine Avenue is a notable street in London that serves as the backdrop for significant events in the investigations of the famous detective Sherlock Holmes. The avenue is characterized by its lively atmosphere, which enhances the unfolding drama of the stories set in this vibrant section of the city. Moreover, Serpentine Avenue is home to Briony Lodge, a location that connects to the wider geographical narrative of London and its illustrious history.\n\nIn addition to its association with Br..."}, {"id": "SERPENTINE-MEWS", "label": "SERPENTINE-MEWS", "type": "GEO", "degree": 1, "frequency": 1, "description": "Serpentine-mews is a location where Irene Adler lives and where locals discuss her beauty and impact on men."}, {"id": "NORTON", "label": "NORTON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Norton is an English lawyer, married to Irene Adler, and carries implications for the King's concerns about Adler."}], "edges": [{"source": "IRENE ADLER", "target": "BRIONY LODGE", "weight": 18.0, "description": "Irene Adler is closely associated with Briony Lodge, her residence, which serves as a significant location for observations regarding her life and activities. At Briony Lodge, Adler is intricately involved in a complicated situation concerning the King of Scandinavia. This involvement highlights her importance and influence in matters of royal intrigue and personal affairs. Furthermore, it is noted that there are plans for Irene Adler to return from a drive, suggesting her active lifestyle and ..."}, {"source": "IRENE ADLER", "target": "KING OF BOHEMIA", "weight": 18.0, "description": "Irene Adler is a prominent figure who possesses a significant photograph that has the potential to greatly impact the reputation and future of the King of Bohemia. This photograph is of critical importance to the King, as it could lead to a scandal if it were to be revealed. Therefore, he is eager to secure the photograph to protect himself from any adverse effects on his standing. Adler’s possession of this image places her in a position of power over the King, as it represents leverage agains..."}, {"source": "PHOTOGRAPH", "target": "KING OF BOHEMIA", "weight": 10.0, "description": "The photograph is a critical element in the conflict between the King of Bohemia and Irene Adler, as it could damage his standing"}, {"source": "SERPENTINE-MEWS", "target": "IRENE ADLER", "weight": 9.0, "description": "Irene Adler is a prominent resident of Serpentine-Mews, demonstrating her influence in that area"}, {"source": "BRIONY LODGE", "target": "SERPENTINE AVENUE", "weight": 8.0, "description": "Briony Lodge is a notable establishment situated on Serpentine Avenue, highlighting its specific geographical location within London. This connection emphasizes the importance of Serpentine Avenue as a thoroughfare linking the two entities. The position of Briony Lodge on this avenue illustrates its relevance to the local area and contributes to the identity of both the lodge and the avenue itself."}, {"source": "KING OF BOHEMIA", "target": "BRIONY LODGE", "weight": 7.0, "description": "The King of Bohemia visited Briony Lodge in pursuit of his interest in Irene Adler"}, {"source": "IRENE ADLER", "target": "NORTON", "weight": 6.0, "description": "Irene Adler is married to Norton, which complicates the King's situation involving her"}, {"source": "IRENE ADLER", "target": "JOHN", "weight": 6.0, "description": "Irene Adler employs John, the coachman, as part of her plan to keep an eye on Sherlock Holmes and his activities"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. STERNDALE">
+      <data key="d0">DR. STERNDALE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Dr. Sterndale is a complex character known for both his physical prowess and deep moral convictions. He is depicted as a giant figure, embodying traits associated with a "lawless lion-hunter," suggesting a wild and untamed nature. His actions are driven by a fervent sense of justice, particularly concerning a grievous incident involving the Tregennis family, which has seemingly sparked his pursuit of retribution.
+
+Adding to his intriguing persona, Dr. Sterndale possesses the devil's-foot root, ...</data>
+    </node>
+    <node id="PLYMOUTH">
+      <data key="d0">PLYMOUTH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">Plymouth is a significant location mentioned in various contexts, primarily related to interactions and events involving prominent characters. It is noted that Mrs. Straker might have previously met Sherlock Holmes in Plymouth, indicating its relevance in the narrative as a place of past connections. Additionally, Dr. Sterndale references Plymouth as an intermediary stop on his journey before heading to Africa, which highlights its importance in the timeline of his travels and his return to the...</data>
+    </node>
+    <node id="DEVIL'S-FOOT ROOT">
+      <data key="d0">DEVIL'S-FOOT ROOT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Devil's-foot root is a toxic preparation used as an ordeal poison by medicine-men in West Africa, causing madness or death.</data>
+    </node>
+    <edge source="DR. STERNDALE" target="PLYMOUTH">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Sterndale received the pertinent telegram in Plymouth about the Tregennis family's situation.</data>
+    </edge>
+    <edge source="DR. STERNDALE" target="DEVIL'S-FOOT ROOT">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Sterndale possesses the devil's-foot root, which is central to the investigation surrounding the Tregennis family incident.</data>
+    </edge>
+  </graph>
+</graphml>

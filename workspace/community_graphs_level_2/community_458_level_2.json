@@ -1,0 +1,63 @@
+{
+  "community": 458,
+  "level": 2,
+  "parent": 165,
+  "size": 4,
+  "title": "Hatherley and His Quest for Justice",
+  "summary": "The community is centered around Hatherley, a character grappling with a severe injury who seeks the expertise of detective Sherlock Holmes. Various entities, such as Audley Court and the cabbie, play critical roles in facilitating the developments of Hatherley’s situation and the unfolding criminal narrative. The relationships between these entities indicate a complex web of interactions that are pivotal to the investigation at hand.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HATHERLEY",
+      "label": "HATHERLEY",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Hatherley is a significant character in the narrative, deeply intertwined with the unfolding events due to his personal stake in the situation. He possesses a history that allows him to recognize various locations based on his past experiences, particularly those related to criminal activities. This background adds depth to his character and informs his perspectives on the cases at hand.\n\nIn addition to his keen observational skills, Mr. Hatherley carries the burden of a severe injury, which di..."
+    },
+    {
+      "id": "AUDLEY COURT",
+      "label": "AUDLEY COURT",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Audley Court is a location recognized for its negative reputation, described as an unattractive locality marked by sordid dwellings. This description suggests that it is characterized by poor living conditions and a lack of appeal. Additionally, Audley Court serves as a point of interest for Constable John Rance, indicating that it may be a place of police activity or concern. While the area is largely seen in a negative light, the presence of a constable suggests that it is a site of law enfor..."
+    },
+    {
+      "id": "CABBIE",
+      "label": "CABBIE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The cabbie serves as the driver responsible for transporting Hatherley and the doctor to Baker Street for an important meeting with the renowned detective Sherlock Holmes. As the designated cabman, he plays a crucial role in the movement of key characters within the narrative. His presence is noted as he facilitates the journey, ensuring that Hatherley and the doctor reach their destination. This highlights the cabbie's position not just as a simple driver but as an integral part of the storyli..."
+    },
+    {
+      "id": "WOUND",
+      "label": "WOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wound is a severe injury Hatherley sustained, described as being where his thumb used to be, requiring medical attention."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HATHERLEY",
+      "target": "WOUND",
+      "weight": 8.0,
+      "description": "Hatherley’s wound is the central aspect of his distress and the reason for seeking help from Sherlock Holmes."
+    },
+    {
+      "source": "CABBIE",
+      "target": "AUDLEY COURT",
+      "weight": 1.0,
+      "description": "The cabman brought the characters to Audley Court"
+    },
+    {
+      "source": "CABBIE",
+      "target": "HATHERLEY",
+      "weight": 1.0,
+      "description": "The cabbie transports Hatherley to Baker Street for his meeting with Sherlock Holmes."
+    }
+  ]
+}

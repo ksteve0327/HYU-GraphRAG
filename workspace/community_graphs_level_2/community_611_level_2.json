@@ -1,0 +1,35 @@
+{
+  "community": 611,
+  "level": 2,
+  "parent": 258,
+  "size": 2,
+  "title": "Squire and Country Doctor Incident",
+  "summary": "This report analyzes the community surrounding the unfortunate shooting incident involving the squire, who was found dead in the study. The primary entities are the squire, the victim, and the country doctor, who is examining the death. Their relationships highlight the nature of the incident and its ramifications within the community.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "SQUIRE",
+      "label": "SQUIRE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The squire is the male victim found dead in the study, having been shot in the heart."
+    },
+    {
+      "id": "COUNTRY DOCTOR",
+      "label": "COUNTRY DOCTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The country doctor is a medical professional examining the victims of the shooting incident."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COUNTRY DOCTOR",
+      "target": "SQUIRE",
+      "weight": 8.0,
+      "description": "The country doctor is examining the body of the squire following the shooting to understand the cause of death"
+    }
+  ]
+}

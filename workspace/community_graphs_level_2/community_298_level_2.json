@@ -1,0 +1,1139 @@
+{
+  "community": 298,
+  "level": 2,
+  "parent": 40,
+  "size": 151,
+  "title": "Sherlock Holmes' Investigative Community",
+  "summary": "The community revolves around the iconic detective Sherlock Holmes and his close associate Dr. Watson, focusing on their collaborative detective work and interactions with various entities. The relationships between Holmes, Watson, and other supporting characters such as Mr. Smith, as well as numerous objects sheathed in intriguing narratives, showcase a complex web of investigations that typify Arthur Conan Doyle's literary universe.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SHERLOCK HOLMES",
+      "label": "SHERLOCK HOLMES",
+      "type": "PERSON",
+      "degree": 511,
+      "frequency": 246,
+      "description": "Sherlock Holmes is a legendary fictional detective created by Sir Arthur Conan Doyle, renowned for his exceptional observational powers, logical reasoning, and remarkable analytical skills. Residing at 221B Baker Street in London, Holmes is often accompanied by his close friend and chronicler, Dr. John Watson. His methodical approach enables him to tackle a wide range of mysteries, including missing persons, thefts, and complex murder investigations that frequently baffle local law enforcement...."
+    },
+    {
+      "id": "CHEMICAL LABORATORY",
+      "label": "CHEMICAL LABORATORY",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The \"CHEMICAL LABORATORY\" is a specialized facility located within the hospital, dedicated to the pursuit of scientific research and experimentation. This laboratory serves as a vital space for conducting various experiments, particularly those connected to forensic science, which is of great interest to Sherlock Holmes. Holmes frequently utilizes the resources available in the chemical laboratory to develop tests and analyze evidence pertinent to his investigations. The laboratory is thus an e..."
+    },
+    {
+      "id": "MR. SMITH",
+      "label": "MR. SMITH",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mr. Smith is a notable figure in the ongoing mystery being investigated. He is portrayed as a young man who plays a crucial role in the narrative. Initial encounters reveal that he is a visitor to Holmes, where he engages in discussions about an illness and expresses a willingness to assist in the matter at hand. His presence is significant, as he was also discovered lying on the floor, an action that raises questions and suggests a deeper involvement in the unfolding events surrounding the inv..."
+    },
+    {
+      "id": "DINING-ROOM",
+      "label": "DINING-ROOM",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The dining-room serves as an important setting in various narratives, notably in Baskerville Hall and Mrs. St. Clair's villa. In Baskerville Hall, the dining-room is characterized by its gloom and old-fashioned decor, reflecting a sense of antiquity and somberness. This atmosphere contributes to the overall ambiance of the hall, creating an impression of a place steeped in history and perhaps overshadowed by its past.\n\nIn contrast, the dining-room in Mrs. St. Clair's villa presents a different ..."
+    },
+    {
+      "id": "DRAWING-ROOM",
+      "label": "DRAWING-ROOM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The drawing-room is a location in Holmes's residence where he meets other characters and discusses investigations."
+    },
+    {
+      "id": "PITT STREET",
+      "label": "PITT STREET",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Pitt Street is where a murder occurred, and it is relevant to the investigation being conducted by Holmes and Lestrade."
+    },
+    {
+      "id": "PIPE",
+      "label": "PIPE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 3,
+      "description": "The entity \"PIPE\" plays a significant role in the narrative, contributing to character development and plot progression. It serves multiple purposes in the story, showcasing different aspects of the investigation and character interactions.\n\nFirstly, the act of Holmes shaking his pipe is a notable detail that reflects his thought process and demeanor during the investigation. This gesture suggests a moment of contemplation and focus, indicative of Holmes’s analytical nature. The shaking of the ..."
+    },
+    {
+      "id": "LONDON BRIDGE",
+      "label": "LONDON BRIDGE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "London Bridge is a significant geographical landmark located in proximity to Upper Swandam Lane, which is notable for housing an opium den. This location serves not only as a physical structure but also as a crucial point of transit within the broader narrative context. The bridge's mention as a transit point underscores its importance in the movement of people and goods, further highlighting its role in the social and economic dynamics of the area. Thus, London Bridge embodies both historical ..."
+    },
+    {
+      "id": "CHARING CROSS HOSPITAL",
+      "label": "CHARING CROSS HOSPITAL",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Charing Cross Hospital is a notable medical institution located in London, recognized for its historical significance and contributions to healthcare. The hospital has a rich background, including serving as a workplace for Dr. Mortimer, who was employed as a house-surgeon from 1882 to 1884. During his tenure, he gained valuable experience before moving on to establish a home following his marriage.\n\nAdditionally, Charing Cross Hospital gained further notoriety in popular culture as the treatme..."
+    },
+    {
+      "id": "OLD HOUSE",
+      "label": "OLD HOUSE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The old house where Helen and the narrator lived, which contributed to the mysterious atmosphere surrounding Helen's death."
+    },
+    {
+      "id": "NUMBER ONE",
+      "label": "NUMBER ONE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Number One is an enigmatic and unidentified individual who plays a crucial role in the unfolding mystery that captures the attention of the renowned detective Sherlock Holmes. As a central figure in the investigation, Number One's presence is felt through the traces they have left behind, which are integral to unraveling the complexities of the case at hand. The character remains unspecified, yet their involvement in the mysterious events forms the backbone of the narrative, leaving a lingering..."
+    },
+    {
+      "id": "WATERLOO",
+      "label": "WATERLOO",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Waterloo is a significant location in London, well-known for its train station, which serves as a crucial hub for travel and commuting. This station is not only a transportation center but also a focal point in various narratives. It features in stories where characters embark on their journeys, such as when one character plans to return home from this prominent station. Furthermore, Waterloo is highlighted as the site where notable characters, including Holmes, had supper and arranged meetings..."
+    },
+    {
+      "id": "UNKNOWN GENTLEMAN",
+      "label": "UNKNOWN GENTLEMAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unknown gentleman is a man whose lost hat is being examined for clues regarding his identity and circumstances."
+    },
+    {
+      "id": "THE TIMES",
+      "label": "THE TIMES",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 3,
+      "description": "\"The Times\" is a well-respected newspaper known for its thorough reporting and distinct style of articles. It plays a significant role in the narrative surrounding the mysterious death of Sir Charles, as it is mentioned in relation to a warning article that has been clipped and is linked to the investigation. The newspaper serves as a crucial source of information, particularly when Sherlock Holmes employs its articles to deduce the origin of a critical message related to the case. Through its ..."
+    },
+    {
+      "id": "PETERSON",
+      "label": "PETERSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Peterson is a commissionaire characterized by his notable actions on Christmas morning. On this particular day, he came across a lost hat and a goose, which he promptly brought to the attention of the famous detective Sherlock Holmes. Peterson's role is vital as he not only discovers these items but also serves as the messenger, delivering news about the lost goose to Holmes. His involvement illustrates his significance in the unfolding of the narrative, particularly in the context of Holmes's ..."
+    },
+    {
+      "id": "WILSON HARGREAVE",
+      "label": "WILSON HARGREAVE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Wilson Hargreave is a member of the New York Police Bureau who has information about Abe Slaney."
+    },
+    {
+      "id": "SELENS'S DEATH",
+      "label": "SELENS'S DEATH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Selden's death is a pivotal event that triggers investigation and concern among the characters involved, raising questions about safety and mystery."
+    },
+    {
+      "id": "INSPECTOR PATTERSON",
+      "label": "INSPECTOR PATTERSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Inspector Patterson is a police inspector who needs evidence to convict Moriarty's gang."
+    },
+    {
+      "id": "NOTES",
+      "label": "NOTES",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The evidence surrounding the investigation into Lady St. Simon's disappearance includes two critical notes associated with key individuals. The first note, discovered in the dress, is particularly vital as it implicates Flora Millar in the case, suggesting her involvement in the mysterious circumstances surrounding Lady St. Simon. This connection raises significant questions regarding Flora’s motives and actions leading up to the disappearance.\n\nAdditionally, there is a note attributed to Miss ..."
+    },
+    {
+      "id": "ALLEGED CRIME",
+      "label": "ALLEGED CRIME",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The alleged crime around which the investigation is centered, involving accusations against James"
+    },
+    {
+      "id": "WOOLWICH",
+      "label": "WOOLWICH",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Woolwich is a town located near London, notable for its historical connections and its relevance in various narratives. In one instance, it becomes a focal point in a mystery that Sherlock Holmes and his companion must explore, indicating its significance in the investigation they are undertaking. Furthermore, Woolwich serves as the departure point for Colonel Valentine Walter's brother, who testified about his journey from this location. This adds an additional layer of importance to Woolwich,..."
+    },
+    {
+      "id": "MINISTER",
+      "label": "MINISTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Great Minister is a significant figure involved in the investigation about the boy's disappearance."
+    },
+    {
+      "id": "YELLOW FACE",
+      "label": "YELLOW FACE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Yellow Face is a title of a story involving Holmes's investigation into a mysterious case that captures his attention, featuring themes of disguise and deception."
+    },
+    {
+      "id": "THE VALLEY OF FEAR",
+      "label": "THE VALLEY OF FEAR",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Valley of Fear is a detective novel by Arthur Conan Doyle, featuring the famous detective Sherlock Holmes as he solves a mystery involving a deadly criminal organization."
+    },
+    {
+      "id": "PAGE-BOY",
+      "label": "PAGE-BOY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The page-boy is a minor character in the story, who informs Holmes about the gentleman who was waiting for him."
+    },
+    {
+      "id": "THE ROYLOTTS OF STOKE MORAN",
+      "label": "THE ROYLOTTS OF STOKE MORAN",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A family in Surrey associated with unusual events described in the case investigated by Sherlock Holmes."
+    },
+    {
+      "id": "APOLLO IN APRIL 1883",
+      "label": "APOLLO IN APRIL 1883",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Events taking place in April 1883, when the case involving the Roylotts began."
+    },
+    {
+      "id": "EVENTFUL JOURNEY",
+      "label": "EVENTFUL JOURNEY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The eventful journey refers to the significant trip taken by the narrator, indicating important developments in the storyline related to mystery and intrigue."
+    },
+    {
+      "id": "WHITAKER'S ALMANAC",
+      "label": "WHITAKER'S ALMANAC",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Whitaker's Almanac is a common book referenced in the text, believed to contain useful information that aligns with the cipher message."
+    },
+    {
+      "id": "PORLOCK",
+      "label": "PORLOCK",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Porlock is a character referenced in The Valley of Fear, known for being a link to Moriarty and providing information to Sherlock Holmes, despite his elusive nature."
+    },
+    {
+      "id": "STOKE MORAN MANOR HOUSE",
+      "label": "STOKE MORAN MANOR HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Stoke Moran Manor House is the residence where significant events and potential dangers occur, as discussed by Holmes and Watson."
+    },
+    {
+      "id": "HOLLAND",
+      "label": "HOLLAND",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Holland is a notable entity referenced in various contexts. It is primarily identified as a location that the American intends to flee to for safety, indicating its perceived security or refuge. Additionally, Holland is recognized as a region linked to a ruling family associated with Sherlock Holmes. This connection is particularly significant as it highlights Holland's relationship with historical narratives surrounding Holmes' past services. \n\nFurther emphasizing this connection, Holland is i..."
+    },
+    {
+      "id": "UNKNOWN FRIEND",
+      "label": "UNKNOWN FRIEND",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The unknown friend is a mysterious figure who sends a letter to Miss Morstan, inviting her to a meeting, and claims to be able to provide justice for her."
+    },
+    {
+      "id": "ALDERSGATE",
+      "label": "ALDERSGATE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A location in London where Holmes and Watson travel to via the Underground."
+    },
+    {
+      "id": "BLOOD TEST",
+      "label": "BLOOD TEST",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The blood test developed by Sherlock Holmes serves as a significant medico-legal discovery for identifying blood stains."
+    },
+    {
+      "id": "221B BAKER STREET",
+      "label": "221B BAKER STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "221B Baker Street is the iconic fictional address of Sherlock Holmes, the famous detective created by Sir Arthur Conan Doyle. This notable location serves as both the residence and workplace of Holmes, featuring a sitting room and bedrooms that are frequently referenced in various stories. The address is central to many of Holmes' investigations and adventures, establishing it as a key setting within the detective's world.\n\nIn addition to being Holmes' home, 221B Baker Street is also portrayed ..."
+    },
+    {
+      "id": "NUMBER 3, LAURISTON GARDENS",
+      "label": "NUMBER 3, LAURISTON GARDENS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Number 3, Lauriston Gardens is a location associated with a mystery that Sherlock Holmes is looking into."
+    },
+    {
+      "id": "ODESSA",
+      "label": "ODESSA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Odessa is a city notable for its historical significance and connection to crime, particularly in relation to cases of poisoning. Within the realm of criminal records, Odessa has been referenced in various investigations, highlighting its intriguing past in law enforcement. Notably, this city serves as the backdrop for the infamous Trepoff murder case, which garnered considerable attention when the legendary detective Sherlock Holmes was summoned to investigate the circumstances surrounding the..."
+    },
+    {
+      "id": "COCAINE",
+      "label": "COCAINE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Cocaine is recognized as a stimulant that Sherlock Holmes utilizes to enhance his cognitive abilities, particularly when he engages in intensive mental work. This substance serves a dual purpose in his life; while it aids him in concentrating on complex cases, it also reflects his ongoing struggles with addiction. Holmes is characterized as alternating between various distractions, including cocaine, suggesting that his dependence on the drug is intertwined with his personality and lifestyle. T..."
+    },
+    {
+      "id": "KEY-HOLE",
+      "label": "KEY-HOLE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The key-hole through which Thaddeus Sholto views his brother Bartholomew is significant for revealing the alarming situation inside the locked chamber."
+    },
+    {
+      "id": "FRITZ VON WALDBAUM",
+      "label": "FRITZ VON WALDBAUM",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Fritz von Waldbaum is a well-known specialist based in Dantzig, mentioned as someone who previously investigated the case along with Holmes."
+    },
+    {
+      "id": "BRIARBAE",
+      "label": "BRIARBAE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Briarbrae is mentioned as a location where Sherlock Holmes found himself during the investigation."
+    },
+    {
+      "id": "DR. MOORE AGAR",
+      "label": "DR. MOORE AGAR",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dr. Moore Agar is a physician who advised Sherlock Holmes to rest due to concerns about his health."
+    },
+    {
+      "id": "VERNER",
+      "label": "VERNER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Verner is a young doctor who purchased Dr. Watson's Kensington practice and is a distant relation of Sherlock Holmes."
+    },
+    {
+      "id": "THE CEDARS",
+      "label": "THE CEDARS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Cedars is the residence of Mr. St. Clair, where Sherlock Holmes is staying for his inquiry."
+    },
+    {
+      "id": "HAGGARD MAN",
+      "label": "HAGGARD MAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The haggard man (a doctor) who comes to consult Holmes is a character introduced with a nervous demeanor and a pale appearance."
+    },
+    {
+      "id": "MULLER",
+      "label": "MULLER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Muller is a notable criminal mentioned by Sherlock Holmes, related to past cases where the blood test could have impacted the outcome."
+    },
+    {
+      "id": "TERRIER",
+      "label": "TERRIER",
+      "type": "ANIMAL",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The terrier is a dog that was brought to Sherlock Holmes to test the effect of a potentially poisonous substance found in pills.</entity_description>"
+    },
+    {
+      "id": "BAKER STREET ROOMS",
+      "label": "BAKER STREET ROOMS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The rooms on Baker Street are the residence and office of Sherlock Holmes, where many key interactions and deductions occur."
+    },
+    {
+      "id": "COLONEL JAMES MORIARTY",
+      "label": "COLONEL JAMES MORIARTY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Colonel James Moriarty is the antagonist in the Sherlock Holmes series, often referred to as Holmes's arch-enemy and representing a criminal mastermind."
+    },
+    {
+      "id": "GAS",
+      "label": "GAS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "GAS is referenced in a context that suggests it plays a dual role in a narrative involving crime and domestic issues. In one aspect, it is identified as a potentially concealed element related to a crime investigation, indicating that it holds significance in uncovering details surrounding the case being examined. This suggests that the presence or absence of gas may have criminal implications, making it a crucial piece in piecing together the events or circumstances linked to the investigation..."
+    },
+    {
+      "id": "MIDDLE-AGED MAN",
+      "label": "MIDDLE-AGED MAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The unknown gentleman is characterized as a middle-aged man who leads a sedentary life, inferred from the analysis of the hat."
+    },
+    {
+      "id": "FOUR-WHEELER",
+      "label": "FOUR-WHEELER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A four-wheeler is a type of vehicle that Holmes hailed to discuss the case with Ryder."
+    },
+    {
+      "id": "JOHN H. WATSON",
+      "label": "JOHN H. WATSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "John H. Watson is a character in the Sherlock Holmes stories, often acting as the narrator and Holmes's companion."
+    },
+    {
+      "id": "CAPTAIN PETER CAREY",
+      "label": "CAPTAIN PETER CAREY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Captain Peter Carey is the subject of an unusual case investigated by Sherlock Holmes concerning his death."
+    },
+    {
+      "id": "SIR WATSON",
+      "label": "SIR WATSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Watson is a close associate of Sherlock Holmes, providing assistance in investigations and often narrating their adventures."
+    },
+    {
+      "id": "TRINCOMALEE",
+      "label": "TRINCOMALEE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trincomalee is associated with the singular tragedy of the Atkinson brothers investigated by Sherlock Holmes."
+    },
+    {
+      "id": "VON BISCHOFF",
+      "label": "VON BISCHOFF",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Von Bischoff was a criminal mentioned by Sherlock Holmes, whose fate could have been altered had the blood test existed."
+    },
+    {
+      "id": "LESCADE",
+      "label": "LESCADE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lestrade is a professional known for assisting Sherlock Holmes, who is sending a telegram to inform him of his arrival."
+    },
+    {
+      "id": "LEXTRADE",
+      "label": "LEXTRADE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lestrade is a detective and associate of Sherlock Holmes, who respects Holmes's investigative work."
+    },
+    {
+      "id": "LITTLE RUSSIA",
+      "label": "LITTLE RUSSIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Little Russia is mentioned in relation to historical crimes, providing geographical and contextual relevance to the narrative of criminal events."
+    },
+    {
+      "id": "STUDY IN SCARLET",
+      "label": "STUDY IN SCARLET",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Study in Scarlet is the first novel featuring Sherlock Holmes, introducing the characters and his methods of deduction."
+    },
+    {
+      "id": "FRANCOIS LE VILLARD",
+      "label": "FRANCOIS LE VILLARD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Francois Le Villard is a French detective who recently gained prominence in the detective service and consulted Sherlock Holmes regarding a case"
+    },
+    {
+      "id": "NARBONNE",
+      "label": "NARBONNE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Narbonne is a city in France where Sherlock Holmes was engaged in a matter of supreme importance."
+    },
+    {
+      "id": "DIPLOMATIST",
+      "label": "DIPLOMATIST",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The diplomatist, presumably Percy Phelps, expresses concern about the investigation and displays emotional investment in the case."
+    },
+    {
+      "id": "CHARING CROSS HOTEL",
+      "label": "CHARING CROSS HOTEL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Charing Cross Hotel is where the meeting for finalizing the transaction is scheduled to take place."
+    },
+    {
+      "id": "POLDHU BAY",
+      "label": "POLDHU BAY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Poldhu Bay is a location in Cornwall where Holmes takes rest in a cottage."
+    },
+    {
+      "id": "RED BULL",
+      "label": "RED BULL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Red Bull is an inn near the main road where significant events surrounding the investigation take place."
+    },
+    {
+      "id": "SIR LESLIE OAKSHOTT",
+      "label": "SIR LESLIE OAKSHOTT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sir Leslie Oakshott is the famous surgeon who treated Sherlock Holmes following his assault and provided updates on his condition."
+    },
+    {
+      "id": "CARDINAL TOSCA",
+      "label": "CARDINAL TOSCA",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cardinal Tosca is involved in a significant case investigated by Sherlock Holmes, requested by the Pope."
+    },
+    {
+      "id": "LAWN",
+      "label": "LAWN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lawn is where Sherlock Holmes and the others walk to investigate the scene of the burglary."
+    },
+    {
+      "id": "WHISKY AND SODA",
+      "label": "WHISKY AND SODA",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A beverage shared by Sherlock Holmes and Watson during their discussions about the case, indicating their camaraderie."
+    },
+    {
+      "id": "MISS MINNIE WARRENDER",
+      "label": "MISS MINNIE WARRENDER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Miss Minnie Warrender appears in the context of Count Sylvius's past, with a complete life history documented by Sherlock Holmes."
+    },
+    {
+      "id": "POPLAR",
+      "label": "POPLAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Poplar is a location where Sherlock Holmes sent a telegram regarding the Sholto gang."
+    },
+    {
+      "id": "ROTHERHITHE",
+      "label": "ROTHERHITHE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rotherhithe is a district in London where Sherlock Holmes was working on a case that contributed to his illness."
+    },
+    {
+      "id": "EASTERN DIVAN",
+      "label": "EASTERN DIVAN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Eastern divan is an arrangement of pillows and cushions created by Sherlock Holmes, serving as his workspace for contemplation."
+    },
+    {
+      "id": "PARADOL CHAMBER",
+      "label": "PARADOL CHAMBER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Paradol Chamber refers to an adventure involving a curious organization mentioned by Arthur Conan Doyle in one of the Sherlock Holmes cases."
+    },
+    {
+      "id": "LYONS",
+      "label": "LYONS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lyons is a city in France where Sherlock Holmes was reported to be ill in the story."
+    },
+    {
+      "id": "HOTEL DULONG",
+      "label": "HOTEL DULONG",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hotel Dulong is the place in Lyons where Sherlock Holmes was staying while he was ill."
+    },
+    {
+      "id": "PAUL'S WHARF",
+      "label": "PAUL'S WHARF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Paul's Wharf is a location near the trap-door in the opium den where illicit activities occur, significant to Sherlock Holmes's investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "CHEMICAL LABORATORY",
+      "weight": 23.0,
+      "description": "Sherlock Holmes is a renowned detective who conducts experiments and engages in scientific inquiries within a chemical laboratory. This setting plays a significant role in his investigative work, as he utilizes the laboratory to gather evidence and enhance his understanding of various cases. Holmes' dedication to scientific methods is evident through his frequent visits and hands-on work in the chemical laboratory.\n\nHis experiments are not merely for academic interest; they are integral to his ..."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "MR. SMITH",
+      "weight": 16.0,
+      "description": "Sherlock Holmes is currently engaged in an active investigation concerning Mr. Smith. His primary goal is to gather crucial information related to the ongoing case that has garnered considerable attention. As part of this endeavor, Holmes is specifically focused on solving the mystery surrounding Mr. Smith, who has been discovered in a critical situation. The nature of this situation has heightened the urgency of Holmes' search, as the details surrounding Mr. Smith are essential to unraveling t..."
+    },
+    {
+      "source": "PETERSON",
+      "target": "SHERLOCK HOLMES",
+      "weight": 14.0,
+      "description": "Peterson, an individual who plays a key role in the investigation, presented a found hat and a goose to the renowned detective Sherlock Holmes. Seeking Holmes's expertise, Peterson aimed to identify the owner of these items. The hat and goose were not ordinary; they were connected to a larger mystery that had significant implications for a blue carbuncle, a precious gem that was notably lost. \n\nIn delivering the news about the goose to Holmes, Peterson inadvertently prompted a crucial revelatio..."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "BLOOD TEST",
+      "weight": 10.0,
+      "description": "Sherlock Holmes created the blood test as a revolutionary method for identifying blood stains at crime scenes"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "221B BAKER STREET",
+      "weight": 10.0,
+      "description": "Sherlock Holmes resides and works in 221B Baker Street"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "CHARING CROSS HOSPITAL",
+      "weight": 10.0,
+      "description": "Sherlock Holmes, the renowned detective, is familiar with Dr. Mortimer, who has a background at Charing Cross Hospital. This relationship influences their interactions, as Holmes uses his understanding of Dr. Mortimer’s medical expertise in their discussions. \n\nAdditionally, Sherlock Holmes has his own history with Charing Cross Hospital; he received treatment there following an attack that left him injured. This personal experience at the hospital could further enhance his appreciation for the..."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "PITT STREET",
+      "weight": 9.0,
+      "description": "Sherlock Holmes is investigating a murder that took place on Pitt Street"
+    },
+    {
+      "source": "DIPLOMATIST",
+      "target": "SHERLOCK HOLMES",
+      "weight": 9.0,
+      "description": "In the narrative involving Sherlock Holmes and the character known as the diplomatist, specifically Percy Phelps, there exists a significant interplay between the two figures within the plot. Holmes's investigation prominently features the diplomatist, underscoring a direct relationship that is central to the story's development. Percy Phelps is deeply engaged in the investigation, demonstrating both trust in Holmes's abilities and a palpable concern regarding the unfolding events. This connect..."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "SIR WATSON",
+      "weight": 9.0,
+      "description": "Sherlock Holmes and Dr. Watson are long-time associates, with Watson often assisting Holmes in his detective work and narrating their experiences"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "CHARING CROSS HOTEL",
+      "weight": 9.0,
+      "description": "Sherlock Holmes arranged a meeting at the Charing Cross Hotel to finalize the transaction regarding the missing plans"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "HOLLAND",
+      "weight": 9.0,
+      "description": "Sherlock Holmes, the renowned fictional detective created by Sir Arthur Conan Doyle, has an established history of providing his investigative services to various notable clients, including the reigning family of Holland. In his body of work, Holmes completed a successful mission for this royal family, showcasing his exceptional detective skills and ability to navigate complex cases. His involvement with the family reflects not only his reputation as a master sleuth but also his capacity to han..."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "ALLEGED CRIME",
+      "weight": 9.0,
+      "description": "Sherlock Holmes is investigating the alleged crime involving James"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "STUDY IN SCARLET",
+      "weight": 9.0,
+      "description": "Sherlock Holmes is first introduced in The Study in Scarlet, marking a significant milestone in detective fiction"
+    },
+    {
+      "source": "THE TIMES",
+      "target": "SHERLOCK HOLMES",
+      "weight": 9.0,
+      "description": "Holmes identifies the warning message as having originated from an article in The Times"
+    },
+    {
+      "source": "JOHN H. WATSON",
+      "target": "SHERLOCK HOLMES",
+      "weight": 9.0,
+      "description": "John H. Watson is the companion and chronicler of Sherlock Holmes's adventures and cases."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "LEXTRADE",
+      "weight": 9.0,
+      "description": "Sherlock Holmes collaborates with Lestrade, the detective, reflecting a partnership in solving cases"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "NUMBER 3, LAURISTON GARDENS",
+      "weight": 8.0,
+      "description": "Sherlock Holmes is investigating the mystery at Number 3, Lauriston Gardens"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "COLONEL JAMES MORIARTY",
+      "weight": 8.0,
+      "description": "Sherlock Holmes and Colonel James Moriarty have a recurring adversarial relationship, with Moriarty being Holmes's primary antagonist"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "MIDDLE-AGED MAN",
+      "weight": 8.0,
+      "description": "Holmes makes inferences about the middle-aged man based on the condition and features of the hat"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "UNKNOWN GENTLEMAN",
+      "weight": 8.0,
+      "description": "Sherlock Holmes is deducing the characteristics and circumstances of the unknown gentleman from the analysis of his hat"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "BAKER STREET ROOMS",
+      "weight": 8.0,
+      "description": "Sherlock Holmes's investigations primarily take place in his Baker Street rooms, establishing their importance to his character and the deductions he makes."
+    },
+    {
+      "source": "THE VALLEY OF FEAR",
+      "target": "SHERLOCK HOLMES",
+      "weight": 8.0,
+      "description": "The Valley of Fear is a narrative featuring Sherlock Holmes as he investigates a complex murder case."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "PARADOL CHAMBER",
+      "weight": 8.0,
+      "description": "Sherlock Holmes is involved in the adventure of the Paradol Chamber, showcasing his detective abilities"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "TERRIER",
+      "weight": 8.0,
+      "description": "Sherlock Holmes tests the pills on the terrier to observe the effects of the substance related to the investigation."
+    },
+    {
+      "source": "NOTES",
+      "target": "SHERLOCK HOLMES",
+      "weight": 8.0,
+      "description": "Holmes considers the note an important piece of evidence in his investigation into the disappearance of Lady St. Simon."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "FRANCOIS LE VILLARD",
+      "weight": 8.0,
+      "description": "Sherlock Holmes provided assistance to Francois Le Villard in solving a will-related case, showing a mentor-mentee relationship"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "INSPECTOR PATTERSON",
+      "weight": 8.0,
+      "description": "Sherlock Holmes provides instructions to Inspector Patterson about evidence for convicting Moriarty's gang."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "SELENS'S DEATH",
+      "weight": 8.0,
+      "description": "Holmes is directly involved in investigating Selden's death, making this incident a significant focus of his work."
+    },
+    {
+      "source": "SIR LESLIE OAKSHOTT",
+      "target": "SHERLOCK HOLMES",
+      "weight": 8.0,
+      "description": "Sir Leslie Oakshott provided critical medical care to Sherlock Holmes after the assault"
+    },
+    {
+      "source": "DRAWING-ROOM",
+      "target": "SHERLOCK HOLMES",
+      "weight": 7.0,
+      "description": "Sherlock Holmes enters the drawing-room to search for clues regarding the photograph after learning of Irene Adler's departure"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "THE ROYLOTTS OF STOKE MORAN",
+      "weight": 7.0,
+      "description": "Sherlock Holmes investigates unusual events related to the Roylotts of Stoke Moran"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "PORLOCK",
+      "weight": 7.0,
+      "description": "Porlock is connected to Sherlock Holmes as a source of information regarding Moriarty and his criminal activities."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "NUMBER ONE",
+      "weight": 7.0,
+      "description": "Sherlock Holmes is seeking to understand the mysterious character known as Number One, who is linked to the case."
+    },
+    {
+      "source": "WHITAKER'S ALMANAC",
+      "target": "SHERLOCK HOLMES",
+      "weight": 7.0,
+      "description": "Holmes utilizes Whitaker's Almanac as a potential source of information related to the cipher message"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "OLD HOUSE",
+      "weight": 7.0,
+      "description": "Sherlock Holmes conducts his investigation within the old house, making it a critical location for his deductions"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "HAGGARD MAN",
+      "weight": 7.0,
+      "description": "The haggard man visits Sherlock Holmes for consultation, indicating a professional relationship between them."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "STOKE MORAN MANOR HOUSE",
+      "weight": 7.0,
+      "description": "Sherlock Holmes investigates events occurring at Stoke Moran Manor House, where significant mysteries arise."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "THE CEDARS",
+      "weight": 7.0,
+      "description": "Sherlock Holmes is staying at The Cedars while he conducts his inquiry regarding Neville St. Clair."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "CAPTAIN PETER CAREY",
+      "weight": 7.0,
+      "description": "Sherlock Holmes investigates the death of Captain Peter Carey, making it a pivotal case in his career"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "CARDINAL TOSCA",
+      "weight": 7.0,
+      "description": "Holmes is requested to investigate the case concerning Cardinal Tosca, indicating a professional relationship"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "WHISKY AND SODA",
+      "weight": 7.0,
+      "description": "Sherlock Holmes and Watson discussed the details of the case while enjoying whisky and soda, showcasing their partnership."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "UNKNOWN FRIEND",
+      "weight": 7.0,
+      "description": "Sherlock Holmes is tasked with investigating the letter from the unknown friend on Miss Morstan's behalf"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "DINING-ROOM",
+      "weight": 7.0,
+      "description": "Sherlock Holmes and Dr. Watson enter the dining-room of Mrs. St. Clair for discussions regarding Neville"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "POPLAR",
+      "weight": 6.0,
+      "description": "Sherlock Holmes communicated with Athelney Jones from Poplar while working on the Sholto investigation."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "BRIARBAE",
+      "weight": 6.0,
+      "description": "Holmes clambered over the fence into the grounds at Briarbrae while carrying out his investigation, showing a direct connection to the location"
+    },
+    {
+      "source": "GAS",
+      "target": "SHERLOCK HOLMES",
+      "weight": 6.0,
+      "description": "Sherlock Holmes deduces the gas is not laid on in the suspect's house based on observations of hat stains."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "MISS MINNIE WARRENDER",
+      "weight": 6.0,
+      "description": "Sherlock Holmes knows detailed information about Miss Minnie Warrender's life history, implicating Count Sylvius in various past actions"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "LYONS",
+      "weight": 6.0,
+      "description": "Sherlock Holmes fell ill in Lyons, which is the city referred to in the text"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "HOTEL DULONG",
+      "weight": 6.0,
+      "description": "Sherlock Holmes was staying at Hotel Dulong during his illness in Lyons"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "POLDHU BAY",
+      "weight": 6.0,
+      "description": "Holmes takes rest at a cottage in Poldhu Bay, where he eventually faces the Cornish Horror"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "WILSON HARGREAVE",
+      "weight": 6.0,
+      "description": "Holmes reaches out to Hargreave to gather information about Slaney's criminal record."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "TRINCOMALEE",
+      "weight": 6.0,
+      "description": "Sherlock Holmes investigated the singular tragedy of the Atkinson brothers that occurred in Trincomalee."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "ODESSA",
+      "weight": 6.0,
+      "description": "Sherlock Holmes was involved in the investigation of the Trepoff murder case in Odessa."
+    },
+    {
+      "source": "APOLLO IN APRIL 1883",
+      "target": "SHERLOCK HOLMES",
+      "weight": 6.0,
+      "description": "The events of the investigation related to Sherlock Holmes occurred in April 1883"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "PAUL'S WHARF",
+      "weight": 6.0,
+      "description": "Sherlock Holmes indicates knowledge of illicit occurrences at Paul's Wharf, relating it to his investigation of Neville St. Clair."
+    },
+    {
+      "source": "PIPE",
+      "target": "SHERLOCK HOLMES",
+      "weight": 6.0,
+      "description": "Holmes utilizes the left-behind pipe as a clue to analyze and deduce information about its owner."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "COCAINE",
+      "weight": 6.0,
+      "description": "Sherlock Holmes alternates between using cocaine and pursuing his ambitions, showing his reliance on the substance as a coping mechanism."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "YELLOW FACE",
+      "weight": 6.0,
+      "description": "The Yellow Face is a case that Sherlock Holmes investigates, showcasing his detective skills and critical thinking."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "RED BULL",
+      "weight": 6.0,
+      "description": "Sherlock Holmes examines the Red Bull inn for potential sightings related to the boy's disappearance"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "MINISTER",
+      "weight": 6.0,
+      "description": "Sherlock Holmes is discussing the case of the boy's disappearance with the Minister"
+    },
+    {
+      "source": "LESCADE",
+      "target": "SHERLOCK HOLMES",
+      "weight": 6.0,
+      "description": "Lestrade is a professional associated with Sherlock Holmes, providing assistance in investigations."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "WATERLOO",
+      "weight": 6.0,
+      "description": "Holmes discussed his day and plans at the location of Waterloo, highlighting its significance in the narrative"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "NARBONNE",
+      "weight": 6.0,
+      "description": "Sherlock Holmes was engaged by the French government on a matter of supreme importance in Narbonne"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "KEY-HOLE",
+      "weight": 6.0,
+      "description": "Sherlock Holmes observes through the key-hole, which is essential to understanding the mystery surrounding Bartholomew Sholto."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "ROTHERHITHE",
+      "weight": 6.0,
+      "description": "Sherlock Holmes was working on a case in Rotherhithe, which is linked to his illness"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "EASTERN DIVAN",
+      "weight": 6.0,
+      "description": "Holmes constructs the Eastern divan in the double-bedded room to work on solving a case, demonstrating his method of investigation"
+    },
+    {
+      "source": "FRITZ VON WALDBAUM",
+      "target": "SHERLOCK HOLMES",
+      "weight": 6.0,
+      "description": "Fritz von Waldbaum collaborated with Sherlock Holmes in a case, showcasing the analytical methods typical of Holmes's investigations"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "LITTLE RUSSIA",
+      "weight": 5.0,
+      "description": "Sherlock Holmes references events in Little Russia as analogous incidents, indicating he draws parallels in his investigations"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "WOOLWICH",
+      "weight": 5.0,
+      "description": "Holmes plans to further investigate in Woolwich, indicating its importance to the case"
+    },
+    {
+      "source": "FOUR-WHEELER",
+      "target": "SHERLOCK HOLMES",
+      "weight": 5.0,
+      "description": "Sherlock Holmes used a four-wheeler to travel with Ryder for further discussions about the case"
+    },
+    {
+      "source": "EVENTFUL JOURNEY",
+      "target": "SHERLOCK HOLMES",
+      "weight": 5.0,
+      "description": "The eventful journey indicates a background story that will intertwine with the investigations made by Sherlock Holmes."
+    },
+    {
+      "source": "PAGE-BOY",
+      "target": "SHERLOCK HOLMES",
+      "weight": 5.0,
+      "description": "The page-boy communicates important information to Sherlock Holmes about a guest who was seeking him, illustrating his role in the household."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "ALDERSGATE",
+      "weight": 5.0,
+      "description": "Sherlock Holmes and Watson travel through Aldersgate as part of their investigation process, marking the significance of this location."
+    },
+    {
+      "source": "DR. MOORE AGAR",
+      "target": "SHERLOCK HOLMES",
+      "weight": 5.0,
+      "description": "Dr. Moore Agar advises Holmes to take a break for health reasons, which leads him to Cornwall"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "LONDON BRIDGE",
+      "weight": 5.0,
+      "description": "Holmes and the inspector are navigating through London Bridge to reach their destination"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "LAWN",
+      "weight": 5.0,
+      "description": "Sherlock Holmes inspects the lawn as part of his investigation into the burglary incident."
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "MULLER",
+      "weight": 5.0,
+      "description": "Sherlock Holmes cites Muller as part of past cases where the blood test's introduction would have been significant"
+    },
+    {
+      "source": "SHERLOCK HOLMES",
+      "target": "VON BISCHOFF",
+      "weight": 5.0,
+      "description": "Sherlock Holmes references Von Bischoff as a case that could have benefited from the blood test"
+    },
+    {
+      "source": "VERNER",
+      "target": "SHERLOCK HOLMES",
+      "weight": 5.0,
+      "description": "Verner is a distant relation of Sherlock Holmes who has impacted the narrative through his connection to Dr. Watson"
+    },
+    {
+      "source": "APOLLO IN APRIL 1883",
+      "target": "THE ROYLOTTS OF STOKE MORAN",
+      "weight": 1.0,
+      "description": "The unusual events related to the Roylotts occurred during the specified event period in April 1883"
+    },
+    {
+      "source": "PIPE",
+      "target": "PAGE-BOY",
+      "weight": 1.0,
+      "description": "The page-boy is indirectly related to the pipe as he is responsible for the interaction that led to it being presented to Holmes."
+    }
+  ]
+}

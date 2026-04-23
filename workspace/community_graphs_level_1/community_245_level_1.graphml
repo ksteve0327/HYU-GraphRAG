@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. ARMSTRONG">
+      <data key="d0">DR. ARMSTRONG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Dr. Armstrong is a significant character in the narrative, serving as a doctor who becomes deeply involved in the unfolding mystery surrounding Godfrey Staunton. His role is marked by a genuine concern for Staunton's well-being, reflecting a compassionate side to his character. As the story progresses, Dr. Armstrong's involvement intensifies, as he is not only concerned for Staunton's health but also entangled in the complexities of his disappearance.
+
+Additionally, Dr. Armstrong finds himself ...</data>
+    </node>
+    <node id="JEREMY DIXON">
+      <data key="d0">JEREMY DIXON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Jeremy Dixon is a contact at Trinity College who is referenced in a telegram related to the investigation.</data>
+    </node>
+    <node id="TRINITY COLLEGE">
+      <data key="d0">TRINITY COLLEGE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Trinity College is an educational institution where Jeremy Dixon is based and is connected to the investigation.</data>
+    </node>
+    <node id="COTTAGE IN THE FIELD">
+      <data key="d0">COTTAGE IN THE FIELD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cottage in the field is the final location Holmes and Watson investigate, indicating a conclusion to their pursuit of Dr. Armstrong.</data>
+    </node>
+    <node id="LONDON GENTLEMEN">
+      <data key="d0">LONDON GENTLEMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The term refers to Holmes and Watson, who are characterized as middle-aged gentlemen from London, involved in the ongoing investigation.</data>
+    </node>
+    <node id="MESSENGER">
+      <data key="d0">MESSENGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The messenger is an unnamed servant who is responsible for fetching help for Godfrey Staunton, acknowledged by Dr. Armstrong.</data>
+    </node>
+    <edge source="DR. ARMSTRONG" target="LONDON GENTLEMEN">
+      <data key="d5">9.0</data>
+      <data key="d6">Dr. Armstrong is the target of pursuit by the London gentlemen, namely Holmes and Watson.</data>
+    </edge>
+    <edge source="DR. ARMSTRONG" target="COTTAGE IN THE FIELD">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. Armstrong is connected to the cottage in the field as the final destination Holmes is chasing him toward.</data>
+    </edge>
+    <edge source="DR. ARMSTRONG" target="JEREMY DIXON">
+      <data key="d5">5.0</data>
+      <data key="d6">Jeremy Dixon is a contact that Dr. Armstrong communicates with for information regarding the investigation.</data>
+    </edge>
+    <edge source="DR. ARMSTRONG" target="MESSENGER">
+      <data key="d5">1.0</data>
+      <data key="d6">The messenger is referred to as an important figure in bringing help to Godfrey Staunton, noted by Dr. Armstrong.</data>
+    </edge>
+    <edge source="JEREMY DIXON" target="TRINITY COLLEGE">
+      <data key="d5">6.0</data>
+      <data key="d6">Jeremy Dixon is associated with Trinity College, where he works and can provide insight into the events surrounding Godfrey Staunton.</data>
+    </edge>
+  </graph>
+</graphml>

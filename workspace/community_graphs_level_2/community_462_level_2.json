@@ -1,0 +1,103 @@
+{
+  "community": 462,
+  "level": 2,
+  "parent": 166,
+  "size": 6,
+  "title": "Mr. James M. Dodd and Godfrey Emsworth Community",
+  "summary": "This community primarily revolves around Mr. James M. Dodd, a stockbroker seeking the help of Sherlock Holmes concerning his friend Godfrey Emsworth, who is facing mysterious circumstances. The interactions between these key characters are linked to their shared experiences during the Boer War, and the pivotal location of Tuxbury Old Park, which is tied to the ongoing investigation and storytelling.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GODFREY EMSWORTH",
+      "label": "GODFREY EMSWORTH",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Godfrey Emsworth is the only son of Colonel Emsworth, characterized by his military service alongside Mr. Dodd during the Boer War. This background reflects a connection to the tumultuous events of that era and suggests a bond formed through shared hardships. \n\nRecently, Godfrey Emsworth has been noted for his involvement in what are described as mysterious circumstances. These situations could potentially be linked to disreputable transactions that threaten the honor of his family, casting a s..."
+    },
+    {
+      "id": "MR. JAMES M. DODD",
+      "label": "MR. JAMES M. DODD",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Mr. James M. Dodd is portrayed as a stockbroker residing in Throgmorton Street, where he conducts his business activities. He is characterized as a client who seeks the assistance of the renowned detective Sherlock Holmes, indicating that he is involved in matters requiring careful investigative attention. Additionally, Mr. Dodd is depicted as a close friend of another individual named Godfrey, who is currently under investigation. Mr. Dodd's loyalty and concern are evident as he is determined ..."
+    },
+    {
+      "id": "TUXBURY OLD PARK",
+      "label": "TUXBURY OLD PARK",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Tuxbury Old Park is a significant location in the context of an ongoing investigation, marking it as a site of interest linked to a specific case. This area is notable for its association with Godfrey, who resides there. Tuxbury Old Park is described as inaccessible and is located near Bedford, adding to its mystery and allure. Furthermore, it plays a crucial role in an important incident discussed by Mr. Dodd with the renowned detective Sherlock Holmes, highlighting its relevance in the unfold..."
+    },
+    {
+      "id": "BOER WAR",
+      "label": "BOER WAR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Boer War is a conflict that took place between 1899 and 1902, which Mr. Dodd and Godfrey Emsworth participated in."
+    },
+    {
+      "id": "MIDDLESEX CORPS",
+      "label": "MIDDLESEX CORPS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Middlesex Corps is a regiment that Mr. James M. Dodd served in during the Boer War."
+    },
+    {
+      "id": "UNKNOWN STEAMER",
+      "label": "UNKNOWN STEAMER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ambiguous shipping company connected to Godfrey's voyage but not specifically named in the text."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. JAMES M. DODD",
+      "target": "GODFREY EMSWORTH",
+      "weight": 8.0,
+      "description": "Mr. James M. Dodd was friends with Godfrey Emsworth during their military service and is concerned about him"
+    },
+    {
+      "source": "GODFREY EMSWORTH",
+      "target": "BOER WAR",
+      "weight": 8.0,
+      "description": "Godfrey Emsworth fought in the Boer War, experiencing camaraderie and challenges alongside his friend Dodd"
+    },
+    {
+      "source": "MR. JAMES M. DODD",
+      "target": "TUXBURY OLD PARK",
+      "weight": 5.0,
+      "description": "James visits Tuxbury Old Park to investigate Godfrey's situation and gather more information."
+    },
+    {
+      "source": "TUXBURY OLD PARK",
+      "target": "GODFREY EMSWORTH",
+      "weight": 4.0,
+      "description": "Tuxbury Old Park is directly associated with Godfrey Emsworth's recent actions"
+    },
+    {
+      "source": "GODFREY EMSWORTH",
+      "target": "UNKNOWN STEAMER",
+      "weight": 3.0,
+      "description": "Godfrey is mentioned to have sailed on a steamer which is the unknown connection relating to his travels"
+    },
+    {
+      "source": "TUXBURY OLD PARK",
+      "target": "MR. JAMES M. DODD",
+      "weight": 1.0,
+      "description": "An important incident involving Mr. Dodd occurred at Tuxbury Old Park, prompting his visit to Sherlock Holmes"
+    },
+    {
+      "source": "MR. JAMES M. DODD",
+      "target": "MIDDLESEX CORPS",
+      "weight": 1.0,
+      "description": "Mr. James M. Dodd was a stockbroker from Throgmorton Street who served in the Middlesex Corps during the Boer War"
+    }
+  ]
+}

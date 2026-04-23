@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JUAN MURILLO">
+      <data key="d0">JUAN MURILLO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">Juan Murillo is a dictator who has been implicated in numerous murders and has escaped from justice, seeking revenge from those who oppose him.</data>
+    </node>
+    <node id="VICTOR DURANDO">
+      <data key="d0">VICTOR DURANDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Victor Durando was the San Pedro minister in London and the husband of Signora Victor Durando, who was murdered on orders from Juan Murillo.</data>
+    </node>
+    <node id="ROME">
+      <data key="d0">ROME</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Rome is another location where assailants may have traced Juan Murillo, indicating his movements across Europe.</data>
+    </node>
+    <edge source="JUAN MURILLO" target="VICTOR DURANDO">
+      <data key="d5">8.0</data>
+      <data key="d6">Juan Murillo had Victor Durando murdered to eliminate him as a rival, which deeply affected Signora Victor Durando</data>
+    </edge>
+    <edge source="JUAN MURILLO" target="ROME">
+      <data key="d5">1.0</data>
+      <data key="d6">Juan Murillo's activities included evasion in Rome, showing the international pursuit for justice against him</data>
+    </edge>
+  </graph>
+</graphml>

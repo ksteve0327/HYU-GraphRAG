@@ -1,0 +1,49 @@
+{
+  "community": 463,
+  "level": 2,
+  "parent": 168,
+  "size": 3,
+  "title": "Harpoon Incident and Characters",
+  "summary": "The community revolves around the harpoon incident involving Black Peter and Peter Carey. This narrative encompasses significant themes of violence and moral ambiguity, illustrated by the relationships among the key entities such as the harpoon, Black Peter, and Peter Carey, along with the tobacco-pouch, which serves as a potential clue in the unfolding story.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "BLACK PETER",
+      "label": "BLACK PETER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Black Peter is a character whose narrative is interwoven with the story of Peter Carey. He is portrayed as a man who had a significant confrontation with Peter Carey, which ultimately led to his death. The circumstances surrounding Black Peter's demise suggest that the narrator may have played a role in his killing, hinting at a complex relationship between the characters involved. The implications of this connection raise questions about responsibility and perception, as Black Peter's fatal en..."
+    },
+    {
+      "id": "HARPOON",
+      "label": "HARPOON",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The harpoon incident is a significant event that revolves around the use of a harpoon against the character known as Black Peter. This incident is marked by its dramatic nature, as the narrator employs the harpoon as the weapon of choice to confront and ultimately kill Peter Carey. The act of violence marks a pivotal moment in the crime scene, underscoring the intensity and severity of the situation. The harpoon serves not only as a means of infliction but also symbolizes the abrupt shift in th..."
+    },
+    {
+      "id": "TOBACCO-POUCH",
+      "label": "TOBACCO-POUCH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The tobacco-pouch found on the table in the hut could potentially hold clues related to the suspect or victim's habits."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HARPOON",
+      "target": "BLACK PETER",
+      "weight": 8.0,
+      "description": "The harpoon is the weapon used in the incident that resulted in Black Peter's death"
+    },
+    {
+      "source": "TOBACCO-POUCH",
+      "target": "HARPOON",
+      "weight": 3.0,
+      "description": "The tobacco-pouch and harpoon are both objects found in the hut, potentially linked to the murder."
+    }
+  ]
+}

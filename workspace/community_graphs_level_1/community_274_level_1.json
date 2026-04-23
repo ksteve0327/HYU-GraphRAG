@@ -1,0 +1,119 @@
+{
+  "community": 274,
+  "level": 1,
+  "parent": 35,
+  "size": 8,
+  "title": "Acton and Cunningham Burglary Investigation Community",
+  "summary": "This community centers around the significant burglary events involving key individuals such as Old Acton and the Cunningham family, alongside the investigation by Inspector Forrester and Sherlock Holmes. The relationships highlight a web of crime, investigation, and consequent societal implications stemming from these incidents.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "BURGLARY",
+      "label": "BURGLARY",
+      "type": "EVENT",
+      "degree": 18,
+      "frequency": 7,
+      "description": "The entity \"BURGLARY\" encompasses various incidents and themes related to theft, deceit, and the ensuing investigations. One notable occurrence involved a burglary at a diplomat's residence, characterized by a possible nocturnal break-in through a window. This event highlights the clandestine nature of such crimes, setting a tone of intrigue and tension.\n\nAdditionally, another significant burglary incident transpired at Mr. Acton's home, where an attempted theft not only involved plans to steal..."
+    },
+    {
+      "id": "CUNNINGHAM FAMILY",
+      "label": "CUNNINGHAM FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Cunningham family consists of the father and son who were involved in the attempted murder and the subsequent events regarding the burglary case."
+    },
+    {
+      "id": "KITCHEN DOOR",
+      "label": "KITCHEN DOOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The kitchen door is a point of entry in the house that may have been used by Arthur or the maid during the events leading to the accusation."
+    },
+    {
+      "id": "ACTON",
+      "label": "ACTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Old Acton is described as one of the county magnates whose house was broken into, leading to discussions about a local crime."
+    },
+    {
+      "id": "INSPECTOR FORRESTER",
+      "label": "INSPECTOR FORRESTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Inspector Forrester is the official investigating the murder of William Kirwan."
+    },
+    {
+      "id": "TRADES-PEOPLE DOOR",
+      "label": "TRADES-PEOPLE DOOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The side entrance for trades-people was locked at night, presenting another potential entry point for the burglar."
+    },
+    {
+      "id": "REWARD",
+      "label": "REWARD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A reward is offered for information about the burglar, playing a significant role in the investigation process."
+    },
+    {
+      "id": "ACTON'S",
+      "label": "ACTON'S",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Acton's residence is the location targeted during the burglary, which plays a significant role in the overall investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CUNNINGHAM FAMILY",
+      "target": "BURGLARY",
+      "weight": 9.0,
+      "description": "The Cunningham family was directly linked to the burglary incident; their involvement in criminal activity was central to the case"
+    },
+    {
+      "source": "ACTON'S",
+      "target": "BURGLARY",
+      "weight": 9.0,
+      "description": "The burglary aimed to access Mr. Acton's property, thus linking the event directly to the targeted location"
+    },
+    {
+      "source": "INSPECTOR FORRESTER",
+      "target": "BURGLARY",
+      "weight": 7.0,
+      "description": "Inspector Forrester is investigating the burglary incident which resulted in the murder"
+    },
+    {
+      "source": "KITCHEN DOOR",
+      "target": "CUNNINGHAM FAMILY",
+      "weight": 5.0,
+      "description": "The kitchen door marks the entry point related to the Cunningham family joining the investigation and the crucial events unfolding"
+    },
+    {
+      "source": "BURGLARY",
+      "target": "TRADES-PEOPLE DOOR",
+      "weight": 1.0,
+      "description": "The trades-people door is relevant as a potential access point for the burglary, indicating a detail in the investigation."
+    },
+    {
+      "source": "ACTON",
+      "target": "BURGLARY",
+      "weight": 1.0,
+      "description": "The burglary at Cunningham's estate resembles the recent burglary that occurred at Acton's estate"
+    },
+    {
+      "source": "BURGLARY",
+      "target": "REWARD",
+      "weight": 1.0,
+      "description": "The reward is linked to the burglary, representing a direct incentive for information regarding the crime"
+    }
+  ]
+}

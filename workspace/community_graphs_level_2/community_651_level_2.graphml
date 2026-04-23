@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MADAME HENRI FOURNAYE">
+      <data key="d0">MADAME HENRI FOURNAYE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Madame Henri Fournaye is known for her excitable nature and has been reported as being insane after the death of her husband, Eduardo Lucas.</data>
+    </node>
+    <node id="CHARING CROSS STATION">
+      <data key="d0">CHARING CROSS STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Charing Cross Station is a prominent train station located in London, notable for its historical and cultural significance. This station serves as a key transportation hub and is recognized for various events and references in literature and popular culture, including its association with Arthur Conan Doyle's detective stories. 
+
+In particular, Charing Cross Station is mentioned in relation to a placard that details an attack on the famous fictional detective Sherlock Holmes. This connection hi...</data>
+    </node>
+    <edge source="MADAME HENRI FOURNAYE" target="CHARING CROSS STATION">
+      <data key="d5">6.0</data>
+      <data key="d6">A woman resembling Madame Henri Fournaye drew attention at Charing Cross Station around the time following the crime, indicating her possible involvement or mental state.</data>
+    </edge>
+  </graph>
+</graphml>

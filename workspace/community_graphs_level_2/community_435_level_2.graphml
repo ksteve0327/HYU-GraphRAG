@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TREDANNICK WOLLAS">
+      <data key="d0">TREDANNICK WOLLAS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Tredannick Wollas is a hamlet located in Cornwall, England. It is notably associated with the significant events of "The Cornish Horror," a term that refers to a series of unsettling occurrences that unfolded in the area. Its geographical and cultural context contributes to the eerie reputation of the hamlet, making it a focal point for those interested in local folklore and narratives surrounding the supernatural. The events that transpired in Tredannick Wollas have drawn attention, shaping it...</data>
+    </node>
+    <node id="MR. ROUNDHAY">
+      <data key="d0">MR. ROUNDHAY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Roundhay is the vicar of Tredannick Wollas, known for his affable demeanor and extensive knowledge of local lore. His approachable nature and familiarity with the community make him a respected figure among the residents. In addition to his role as a cleric, Mr. Roundhay played a significant part in a critical investigation involving the Tregennis family. He was the one who sent a telegram to Dr. Sterndale, urging him to return and assist in the inquiry regarding the family's issues. This a...</data>
+    </node>
+    <edge source="TREDANNICK WOLLAS" target="MR. ROUNDHAY">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Roundhay serves as the vicar of Tredannick Wollas and is involved in local affairs</data>
+    </edge>
+  </graph>
+</graphml>

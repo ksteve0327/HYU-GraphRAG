@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOUSE">
+      <data key="d0">HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">16</data>
+      <data key="d3">10</data>
+      <data key="d4">The "HOUSE" mentioned in the narrative is an old, large, and labyrinthine structure that plays a crucial role in various significant events. It is characterized by its unique architectural features, including a serrated roof and numerous bristling chimneys. This rambling residence contains multiple rooms and outbuildings, making it an ideal haven for those wishing to hide, particularly Godfrey Emsworth, who is believed to be concealed within its confines.
+
+The house is central to a series of si...</data>
+    </node>
+    <node id="FOG">
+      <data key="d0">FOG</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">The fog is a dense and imminent presence that significantly impacts the surroundings, particularly affecting visibility and creating a sense of uncertainty. This geographical condition plays a crucial role in the narrative involving Holmes and Watson, as it threatens to obscure their path and complicate their situation. The thick fog not only adds an atmospheric element to the story but also serves as a critical factor in the events that unfold, particularly in relation to the theft and murder ...</data>
+    </node>
+    <node id="DRAWBRIDGE">
+      <data key="d0">DRAWBRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">The DRAWBRIDGE serves as a significant geographic and architectural feature of the Manor House, playing a critical role in the unfolding narrative surrounding a murder investigation. This drawbridge acts as an access point for various characters who navigate through the setting while seeking clues regarding the crime. It is not only a physical structure that facilitates movement across a certain divide but also a pivotal element in the plot, as characters pass over it while conducting their inq...</data>
+    </node>
+    <edge source="HOUSE" target="DRAWBRIDGE">
+      <data key="d5">8.0</data>
+      <data key="d6">The drawbridge is a critical structural feature of the house, affecting access for the murder and integrating its significance into the narrative</data>
+    </edge>
+    <edge source="HOUSE" target="FOG">
+      <data key="d5">7.0</data>
+      <data key="d6">The fog is rolling towards the house, slowly obscuring it and influencing the tension in the atmosphere</data>
+    </edge>
+  </graph>
+</graphml>

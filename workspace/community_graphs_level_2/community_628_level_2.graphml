@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN OPENSHAW">
+      <data key="d0">JOHN OPENSHAW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">18</data>
+      <data key="d3">5</data>
+      <data key="d4">John Openshaw is a young gentleman whose life tragically came to an end near Waterloo Bridge, where his death is suspected to have been an unfortunate accident while trying to catch a train. His untimely demise has brought to light a series of troubling events within his family that he had sought to address prior to his death. John had engaged the renowned detective Sherlock Holmes in hopes of unraveling these mysterious incidents that seemed to threaten his family’s well-being.
+
+Throughout the...</data>
+    </node>
+    <node id="K. K. K.">
+      <data key="d0">K. K. K.</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">K. K. K. is a mysterious figure mentioned as pursuing the family of John Openshaw.</data>
+    </node>
+    <node id="WATERLOO BRIDGE">
+      <data key="d0">WATERLOO BRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Waterloo Bridge is a location in London where John Openshaw was found deceased due to an unfortunate accident.</data>
+    </node>
+    <node id="MAJOR PRENDERGAST">
+      <data key="d0">MAJOR PRENDERGAST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Major Prendergast is an individual whom John Openshaw consulted about his troubles, leading him to seek the help of Sherlock Holmes.</data>
+    </node>
+    <node id="MARCH 1869">
+      <data key="d0">MARCH 1869</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A date referenced in a paper that contains significant entries regarding John Openshaw's uncle and possible clues about the family troubles.</data>
+    </node>
+    <node id="PIPS">
+      <data key="d0">PIPS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The term 'pips' is referenced in cryptic messages that are believed to be significant in understanding the danger surrounding John Openshaw's family.</data>
+    </node>
+    <node id="POLICE-CONSABLE COOK">
+      <data key="d0">POLICE-CONSABLE COOK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Police-Constable Cook was on duty near Waterloo Bridge and first responded to the cries for help before the tragic discovery of John Openshaw's body.</data>
+    </node>
+    <edge source="JOHN OPENSHAW" target="WATERLOO BRIDGE">
+      <data key="d5">8.0</data>
+      <data key="d6">John Openshaw tragically fell near Waterloo Bridge, leading to his accidental death there.</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="MARCH 1869">
+      <data key="d5">7.0</data>
+      <data key="d6">The paper dated March 1869 contains important notes linked to John Openshaw's family history and troubles</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="K. K. K.">
+      <data key="d5">7.0</data>
+      <data key="d6">John Openshaw is being pursued by the mysterious figure known as K. K. K.</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="MAJOR PRENDERGAST">
+      <data key="d5">5.0</data>
+      <data key="d6">Major Prendergast advised John Openshaw to seek help from Sherlock Holmes regarding his family troubles</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="PIPS">
+      <data key="d5">1.0</data>
+      <data key="d6">The mysterious messages involving pips are connected to the fears and events that John Openshaw is facing</data>
+    </edge>
+    <edge source="WATERLOO BRIDGE" target="POLICE-CONSABLE COOK">
+      <data key="d5">1.0</data>
+      <data key="d6">Police-Constable Cook was on duty near Waterloo Bridge when he responded to the incident involving John Openshaw.</data>
+    </edge>
+  </graph>
+</graphml>

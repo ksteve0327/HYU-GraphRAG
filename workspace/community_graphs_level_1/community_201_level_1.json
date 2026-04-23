@@ -1,0 +1,75 @@
+{
+  "community": 201,
+  "level": 1,
+  "parent": 20,
+  "size": 4,
+  "title": "Abduction Case of the Duke of Holdernesse",
+  "summary": "The community centers around the urgent abduction case involving the Duke of Holdernesse's son, with key entities including Dr. Thorneycroft Huxtable, the Duke himself, and the location of Mackleton. These entities are deeply interconnected through the distressing circumstances of the abduction, highlighting the personal and societal implications of the incident.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "DUKE OF HOLDERNESSE",
+      "label": "DUKE OF HOLDERNESSE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "The Duke of Holdernesse is a significant figure within the narratives involving Sherlock Holmes, serving as a notable client whose identity, while hinted at, remains undisclosed in the text. He is depicted as a prominent nobleman, previously a Cabinet Minister, indicating his high social standing and influence within society. The Duke's current situation is marked by distress, primarily due to the recent abduction of his son, for which he has offered a substantial reward to anyone who can provi..."
+    },
+    {
+      "id": "THORNEYCROFT HUXTABLE",
+      "label": "THORNEYCROFT HUXTABLE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Dr. Thorneycroft Huxtable is a visitor to Sherlock Holmes who appears to be in a state of distress and seeks Holmes's help regarding an urgent case involving an abduction."
+    },
+    {
+      "id": "MACKLETON",
+      "label": "MACKLETON",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Mackleton is a location situated in the North of England, identified as the site to which Dr. Huxtable has urgently summoned Sherlock Holmes for a critical matter. The significance of Mackleton is further highlighted by its proximity to the Priory School, although its specific role in the overarching context of the request remains minimal."
+    },
+    {
+      "id": "ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE",
+      "label": "ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event refers to the kidnapping of the Duke of Holdernesse's only son, causing distress and urgency for finding him."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE",
+      "target": "DUKE OF HOLDERNESSE",
+      "weight": 9.0,
+      "description": "The event is directly related to the Duke of Holdernesse as it involves his son"
+    },
+    {
+      "source": "THORNEYCROFT HUXTABLE",
+      "target": "DUKE OF HOLDERNESSE",
+      "weight": 8.0,
+      "description": "Dr. Huxtable is involved in a case concerning the abduction of the Duke of Holdernesse's son"
+    },
+    {
+      "source": "THORNEYCROFT HUXTABLE",
+      "target": "MACKLETON",
+      "weight": 7.0,
+      "description": "Dr. Huxtable is requesting Holmes to accompany him to Mackleton to discuss the abduction case"
+    },
+    {
+      "source": "DUKE OF HOLDERNESSE",
+      "target": "MACKLETON",
+      "weight": 6.0,
+      "description": "The Duke's son's abduction is the reason for Dr. Huxtable's urgency to travel to Mackleton and seek Sherlock Holmes's assistance"
+    },
+    {
+      "source": "ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE",
+      "target": "THORNEYCROFT HUXTABLE",
+      "weight": 1.0,
+      "description": "Dr. Huxtable is seeking help from Holmes regarding the abduction of the Duke's son"
+    }
+  ]
+}

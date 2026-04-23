@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BARON">
+      <data key="d0">BARON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">3</data>
+      <data key="d4">The Baron is a complex character exhibiting a sense of urgency regarding the timing of events at Carlton Terrace. His actions and discussions are marked by a keen awareness of the critical nature of these events. As a guest of Von Bork, the Baron engages in conversations that delve into espionage and military affairs, indicating his involvement in significant geopolitical matters. 
+
+The Baron's character is further enriched by a transformative journey discussed in the context of a book that hol...</data>
+    </node>
+    <node id="ALTAMONT">
+      <data key="d0">ALTAMONT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Altamont is characterized as a skilled motor expert, adept at using coded messages, which indicates his involvement in covert operations. His role suggests a level of secrecy and sophistication in communication, highlighting his expertise in navigating complex situations. Additionally, Altamont is connected to an associate of Von Bork, with whom he is mentioned in relation to an upcoming meeting focused on sharing crucial information. This association underscores his importance in the context o...</data>
+    </node>
+    <node id="CARLTON TERRACE">
+      <data key="d0">CARLTON TERRACE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Carlton Terrace is a significant location associated with critical and time-sensitive operations. It serves as a venue for important military planning discussions, as noted by the Baron. The nature of its operations indicates that Carlton Terrace plays a pivotal role in strategic decision-making processes, likely involving high-level military personnel and advisors. This emphasis on urgency and strategic planning underscores the location's importance in broader military contexts. Overall, Carlt...</data>
+    </node>
+    <node id="BELGIUM">
+      <data key="d0">BELGIUM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Country mentioned as having a strong military treaty that protects its honor.</data>
+    </node>
+    <node id="JOHN BULL">
+      <data key="d0">JOHN BULL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">John Bull is a personification of England used in discussions about military readiness and decisions.</data>
+    </node>
+    <node id="MUNITIONS">
+      <data key="d0">MUNITIONS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Munitions storage is part of the military preparations that Von Bork discusses as lacking readiness in England.</data>
+    </node>
+    <node id="IRISH CIVIL WAR">
+      <data key="d0">IRISH CIVIL WAR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Irish civil war is cited as a distraction for England as it deals with internal issues instead of military readiness.</data>
+    </node>
+    <edge source="BARON" target="CARLTON TERRACE">
+      <data key="d5">10.0</data>
+      <data key="d6">The Baron is actively engaged in urgent military planning discussions concerning Carlton Terrace, highlighting the location's significance in current operations. The conversations and activities around Carlton Terrace underscore the crucial role it plays in the Baron's strategic considerations. The alignment of the Baron's urgency with the operations at Carlton Terrace indicates that decisions made in this context are likely to have substantial implications for military initiatives. Thus, both ...</data>
+    </edge>
+    <edge source="BARON" target="ALTAMONT">
+      <data key="d5">8.0</data>
+      <data key="d6">The Baron discusses Altamont's reliability and pays him well for covert operations, indicating a working relationship centered around espionage.</data>
+    </edge>
+    <edge source="BARON" target="JOHN BULL">
+      <data key="d5">5.0</data>
+      <data key="d6">The Baron references John Bull while discussing the military situation and urgency concerning England's potential actions.</data>
+    </edge>
+    <edge source="BARON" target="MUNITIONS">
+      <data key="d5">5.0</data>
+      <data key="d6">The Baron discusses the lack of munitions preparation in England's military strategy with Von Bork.</data>
+    </edge>
+    <edge source="BARON" target="BELGIUM">
+      <data key="d5">4.0</data>
+      <data key="d6">The Baron discusses Belgium's military treaty and its implications regarding honor during the conversation with Von Bork.</data>
+    </edge>
+    <edge source="BARON" target="IRISH CIVIL WAR">
+      <data key="d5">1.0</data>
+      <data key="d6">The Baron mentions the Irish civil war as a significant issue that affects England’s focus on military readiness.</data>
+    </edge>
+    <edge source="ALTAMONT" target="CARLTON TERRACE">
+      <data key="d5">7.0</data>
+      <data key="d6">Altamont's role as a spy is connected to the operations taking place at Carlton Terrace, indicating he may be part of the plans operationalized there.</data>
+    </edge>
+  </graph>
+</graphml>

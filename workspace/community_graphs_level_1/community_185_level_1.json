@@ -1,0 +1,125 @@
+{
+  "community": 185,
+  "level": 1,
+  "parent": 18,
+  "size": 8,
+  "title": "Investigative Community Surrounding Lady Frances Carfax",
+  "summary": "This community centers around the intricate relationships and events concerning Lady Frances Carfax's disappearance. Key entities like Philip Green and Henry Peters have direct involvement in the case, while locations such as Poultney Square and Brixton provide the geographic context for related investigations. Their interconnected roles and historical ties create a complex narrative that highlights themes of love, loss, and crime.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "PHILIP GREEN",
+      "label": "PHILIP GREEN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Philip Green is a significant character within the narrative, portrayed as a fellow lodger in the hotel with a deep, intense love for Lady Frances Carfax. His affection for her is complicated by a troubled past, which adds depth to his character and motivations. Alongside his personal feelings, Philip is also involved in a criminal investigation concerning Lady Frances. He plays a crucial role as he reported a remark made by the undertaker's wife, which ultimately leads to a valuable clue in th..."
+    },
+    {
+      "id": "POULTNEY SQUARE",
+      "label": "POULTNEY SQUARE",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Poultney Square, located in Brixton, is notable for its association with significant occurrences related to a high-profile kidnapping case. This square has emerged as a focal point in the investigation surrounding the mysterious disappearance of Lady Frances Carfax. Within Poultney Square, there is a specific house that bears relevance to this case, linking it directly to the events and investigations concerning Lady Frances Carfax. The square serves as an important historical and investigative..."
+    },
+    {
+      "id": "HENRY PETERS",
+      "label": "HENRY PETERS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Henry Peters is a man who is described as having taken Lady Frances Carfax away from Baden and is depicted as potentially involved in her current disappearance."
+    },
+    {
+      "id": "BRIXTON",
+      "label": "BRIXTON",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Brixton is a notable district located in South London, recognized for its diverse cultural landscape and historical significance. It serves as a residential area, providing housing and community life for its residents. Brixton is also mentioned in literary contexts, such as in reference to a nursing home where a poor old friend of the renowned detective Sherlock Holmes was last heard of. This highlights Brixton's role not only as a residential community but also as a setting for poignant narrat..."
+    },
+    {
+      "id": "OUVRIER",
+      "label": "OUVRIER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A French worker who intervenes during the altercation between Philip Green and his assailant, helping to subdue the attacker."
+    },
+    {
+      "id": "KENSINGTON ROAD",
+      "label": "KENSINGTON ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kennington Road is the street where a woman of interest was followed during an investigation."
+    },
+    {
+      "id": "ADMIRED ADMIRAL",
+      "label": "ADMIRED ADMIRAL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The admired admiral is Philip Green's father, known for commanding in the Sea of Azof during the Crimean War."
+    },
+    {
+      "id": "ADLAIDE",
+      "label": "ADLAIDE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Adelaide is the location associated with Henry Peters, indicating where he is currently residing."
+    }
+  ],
+  "edges": [
+    {
+      "source": "POULTNEY SQUARE",
+      "target": "HENRY PETERS",
+      "weight": 6.0,
+      "description": "The investigation brings Sherlock Holmes to the house located in Poultney Square, associated with Henry Peters"
+    },
+    {
+      "source": "POULTNEY SQUARE",
+      "target": "BRIXTON",
+      "weight": 5.0,
+      "description": "Poultney Square is located in Brixton, where the investigation activity is centered."
+    },
+    {
+      "source": "PHILIP GREEN",
+      "target": "POULTNEY SQUARE",
+      "weight": 5.0,
+      "description": "Philip Green is involved in a case that leads Holmes to focus on Poultney Square."
+    },
+    {
+      "source": "PHILIP GREEN",
+      "target": "BRIXTON",
+      "weight": 4.0,
+      "description": "Philip Green's case regarding the kidnapping leads to significant discoveries in Brixton."
+    },
+    {
+      "source": "PHILIP GREEN",
+      "target": "OUVRIER",
+      "weight": 1.0,
+      "description": "The Ouvrier helped Philip Green during his attack, showing a protective gesture"
+    },
+    {
+      "source": "KENSINGTON ROAD",
+      "target": "POULTNEY SQUARE",
+      "weight": 1.0,
+      "description": "Events along Kennington Road are related to the investigation occurring at Poultney Square."
+    },
+    {
+      "source": "ADMIRED ADMIRAL",
+      "target": "PHILIP GREEN",
+      "weight": 1.0,
+      "description": "Philip Green is the son of the admired admiral, tying him to historical naval significance connected to the Crimean War through his father."
+    },
+    {
+      "source": "ADLAIDE",
+      "target": "HENRY PETERS",
+      "weight": 1.0,
+      "description": "Henry Peters resides in Adelaide"
+    }
+  ]
+}

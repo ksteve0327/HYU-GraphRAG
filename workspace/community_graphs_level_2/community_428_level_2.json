@@ -1,0 +1,109 @@
+{
+  "community": 428,
+  "level": 2,
+  "parent": 135,
+  "size": 6,
+  "title": "Political Community Addressing Missing State Document",
+  "summary": "This community involves key political figures concerned with the implications of a missing state document. Central entities include the Premier, European Secretary, Foreign Potentate, and members of the Cabinet, all of whom are interrelated through their involvement in addressing the potential ramifications of this issue on national security and colonial developments.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "EUROPEAN SECRETARY",
+      "label": "EUROPEAN SECRETARY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "The European Secretary is a prominent political figure with significant responsibilities pertaining to national security. Recently, the Secretary has expressed serious concerns over the loss of a crucial state document, highlighting the potential implications for national security and the need for immediate investigation. Despite this alarming situation, the European Secretary has also shown excitement regarding developments related to the ongoing incident, suggesting that there may be promisin..."
+    },
+    {
+      "id": "PREMIER",
+      "label": "PREMIER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "The Premier is a high-ranking official who plays a crucial role in leading government discussions, particularly in relation to pressing issues such as the missing document and the potential for war. This position holds significant authority and responsibility, especially as the Premier oversees various government operations. Recently, the Premier has expressed distress over the loss of a confidential letter, indicating that the situation is causing concern at the highest levels of government. F..."
+    },
+    {
+      "id": "CABINET",
+      "label": "CABINET",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Cabinet consists of senior officials who advise the Premier and are privy to state secrets, including the existence of a crucial letter."
+    },
+    {
+      "id": "STATE SECRET",
+      "label": "STATE SECRET",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The event pertains to the loss of a state secret that could have significant political ramifications and could provoke international tension."
+    },
+    {
+      "id": "FOREIGN POTENTATE",
+      "label": "FOREIGN POTENTATE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The foreign potentate is a political leader who has expressed concerns regarding colonial developments in England and authored the urgent letter that has gone missing."
+    },
+    {
+      "id": "TRELAWNEY HOPE",
+      "label": "TRELAWNEY HOPE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Trelawney Hope is an individual involved in the case who is distressed about the loss of a critical document."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PREMIER",
+      "target": "CABINET",
+      "weight": 9.0,
+      "description": "The Premier oversees the Cabinet, comprising members responsible for important state issues, including the management of confidential matters"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "CABINET",
+      "weight": 8.0,
+      "description": "The European Secretary is a member of the Cabinet, responsible for matters related to state secrets and public duty"
+    },
+    {
+      "source": "PREMIER",
+      "target": "STATE SECRET",
+      "weight": 7.0,
+      "description": "The Premier expresses concern over the potential consequences of the state secret's loss"
+    },
+    {
+      "source": "PREMIER",
+      "target": "TRELAWNEY HOPE",
+      "weight": 7.0,
+      "description": "The Premier is involved in the discussion regarding the consequences of the missing document, affecting Trelawney Hope"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "STATE SECRET",
+      "weight": 6.0,
+      "description": "The European Secretary is involved in the matter of the lost state secret and the potential fallout from its publication"
+    },
+    {
+      "source": "PREMIER",
+      "target": "FOREIGN POTENTATE",
+      "weight": 6.0,
+      "description": "The Premier is concerned about the implications of the letter written by the foreign potentate, highlighting the tension between countries"
+    },
+    {
+      "source": "CABINET",
+      "target": "STATE SECRET",
+      "weight": 1.0,
+      "description": "The Cabinet members were informed about the state secret and are responsible for maintaining its confidentiality"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "FOREIGN POTENTATE",
+      "weight": 1.0,
+      "description": "The European Secretary is working to understand the ramifications of the foreign potentate's letter, which could affect international relations"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 709 - Baskerville Community: Sir Henry and the Legacy of the Hound</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 709 - Baskerville Community: Sir Henry and the Legacy of the Hound</h1>
+    <div class="meta">Level 3 · Community 709 · Original size 9 · Rendered nodes 9 · Rendered edges 9 · Rank 7.50</div>
+    <p class="summary">The Baskerville community is centered around Sir Henry Baskerville, heir to Baskerville Hall, and is intertwined with the enigmatic legacy of his family, particularly the infamous legend of the Hound of the Baskervilles. Key relationships involving the Stapleton family, the moor, and the convict further complicate the narrative, creating a tapestry of mystery, danger, and personal conflict.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 709, "level": 3, "parent": 563, "size": 9, "title": "Baskerville Community: Sir Henry and the Legacy of the Hound", "summary": "The Baskerville community is centered around Sir Henry Baskerville, heir to Baskerville Hall, and is intertwined with the enigmatic legacy of his family, particularly the infamous legend of the Hound of the Baskervilles. Key relationships involving the Stapleton family, the moor, and the convict further complicate the narrative, creating a tapestry of mystery, danger, and personal conflict.", "rank": 7.5, "nodes": [{"id": "SIR HENRY", "label": "SIR HENRY", "type": "PERSON", "degree": 47, "frequency": 33, "description": "Sir Henry is a prominent character and the new baronet of the Baskerville family, deeply embroiled in a complex web of mystery and danger associated with his ancestral home, Baskerville Hall. He returns to his estate filled with unease and a sense of foreboding, largely due to the infamous legend of the Hound of the Baskervilles, which has been intertwined with his family's legacy. Concerned for his safety, Sir Henry grapples with both supernatural fears and tangible threats from dangerous indi..."}, {"id": "THE MOOR", "label": "THE MOOR", "type": "GEO", "degree": 7, "frequency": 4, "description": "The Moor is a pivotal geographical area central to the narrative, particularly regarding the character Selden, who is believed to be in hiding there. This region is marked by its bleak, cold, and shelterless landscape, which adds an atmosphere of desolation and intrigue to the story. The harsh environment of the moor serves as both a physical setting and a metaphorical backdrop for significant thoughts and imaginings that arise during the investigation.\n\nThe danger posed by Selden's presence in..."}, {"id": "CONVICT", "label": "CONVICT", "type": "PERSON", "degree": 5, "frequency": 2, "description": "The convict is a pivotal character within the narrative, playing a crucial role in the unfolding events. Initially, he is depicted as a figure being pursued by Sir Henry and another character, navigating through the expansive moor landscape in an attempt to escape. This pursuit establishes a tense atmosphere, heightening the stakes surrounding the convict's fate.\n\nHowever, the convict's significance extends beyond the immediate chase. He is also described as a deceased character whose death has..."}, {"id": "STAPLETONS", "label": "STAPLETONS", "type": "PERSON", "degree": 2, "frequency": 1, "description": "The Stapletons are individuals referenced in the narrative, potentially linked to the unfolding events surrounding the mysteries and tensions present."}, {"id": "TOR", "label": "TOR", "type": "GEO", "degree": 2, "frequency": 1, "description": "The tor is the jagged granite pinnacle mentioned in the text, playing a mysterious role in the narrative.\""}, {"id": "SOUTH AFRICAN GOLD", "label": "SOUTH AFRICAN GOLD", "type": "EVENT", "degree": 1, "frequency": 1, "description": "South African gold refers to the wealth that Sir Charles Baskerville received from South Africa, influencing the current state of Baskerville Hall."}, {"id": "FAMILY", "label": "FAMILY", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The family referred to is the Baskerville family who has lived in Baskerville Hall for five hundred years"}, {"id": "CHAPTER XIII", "label": "CHAPTER XIII", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Chapter XIII captures the ongoing investigation led by Holmes and Watson as they confront the details around Selden's death."}, {"id": "LES HUGUENOTS", "label": "LES HUGUENOTS", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Les Huguenots is an opera for which Watson and Henry plan to attend, signaling a desire to unwind after their stressful experiences."}], "edges": [{"source": "SIR HENRY", "target": "CONVICT", "weight": 14.0, "description": "Sir Henry is engaged in the pursuit of a convict, demonstrating his active role in the narrative alongside his companion, Watson. This pursuit signifies a direct relationship between Sir Henry's actions and the convict's character, indicating an intense focus on capturing or confronting the convict in their journey. Both Sir Henry and Watson's relentless chase highlights the significance of their actions within the storyline, driving the plot forward through their determination and commitment t..."}, {"source": "SIR HENRY", "target": "FAMILY", "weight": 9.0, "description": "Sir Henry is a member of the Baskerville family who has a long-standing history with Baskerville Hall"}, {"source": "SIR HENRY", "target": "THE MOOR", "weight": 9.0, "description": "Sir Henry decides to search the Moor to capture Selden, indicating his intent to address the threat posed by the convict."}, {"source": "SIR HENRY", "target": "STAPLETONS", "weight": 5.0, "description": "Sir Henry is familiar with the Stapletons, indicating a relationship based on shared knowledge of the events occurring in the story."}, {"source": "SIR HENRY", "target": "TOR", "weight": 5.0, "description": "Sir Henry observes the figure on the tor while chasing the convict, highlighting the tor's significance in the narrative"}, {"source": "SIR HENRY", "target": "LES HUGUENOTS", "weight": 5.0, "description": "Sir Henry plans to attend the opera Les Huguenots with Dr. Watson, indicating a desire to engage in more normal and pleasant activities."}, {"source": "SIR HENRY", "target": "SOUTH AFRICAN GOLD", "weight": 1.0, "description": "Sir Henry’s renovation efforts at Baskerville Hall have been financially supported by the wealth obtained from South African gold."}, {"source": "CONVICT", "target": "TOR", "weight": 1.0, "description": "The convict's escape takes him away from the tor, indicating the area is a part of his flight"}, {"source": "SIR HENRY", "target": "CHAPTER XIII", "weight": 1.0, "description": "Chapter XIII provides key insights into Sir Henry's circumstances and ongoing investigation."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

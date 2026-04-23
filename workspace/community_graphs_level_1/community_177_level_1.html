@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 177 - Mormon Church and Utah Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 177 - Mormon Church and Utah Community</h1>
+    <div class="meta">Level 1 · Community 177 · Original size 11 · Rendered nodes 11 · Rendered edges 12 · Rank 7.50</div>
+    <p class="summary">The Mormon Church is a religious community founded by Joseph Smith, with a pivotal historical connection to Utah, which they identified as their promised land. Key figures such as Brigham Young and significant locations like Nauvoo and Salt Lake City shape the complex relationships within this community, driving its historical narrative and cultural significance.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 177, "level": 1, "parent": 17, "size": 11, "title": "Mormon Church and Utah Community", "summary": "The Mormon Church is a religious community founded by Joseph Smith, with a pivotal historical connection to Utah, which they identified as their promised land. Key figures such as Brigham Young and significant locations like Nauvoo and Salt Lake City shape the complex relationships within this community, driving its historical narrative and cultural significance.", "rank": 7.5, "nodes": [{"id": "MORMONS", "label": "MORMONS", "type": "ORGANIZATION", "degree": 11, "frequency": 3, "description": "The Mormons, officially known as the Church of Jesus Christ of Latter-day Saints, are a religious group founded by Joseph Smith in the early 19th century. This community is recognized for its distinctive beliefs and practices, which include a strong emphasis on family, community living, and adherence to their customs, particularly regarding marriage. \n\nOne notable figure associated with the Mormons is John Ferrier, who, along with his companions, is part of this religious group. The Mormons pla..."}, {"id": "SALT LAKE CITY", "label": "SALT LAKE CITY", "type": "GEO", "degree": 6, "frequency": 7, "description": "Salt Lake City is a significant location in the narrative connected to key figures such as John Ferrier and Jefferson Hope. Situated in Utah, it is recognized as a major city from which various pursuits and events unfold.\n\nHistorically, Salt Lake City serves as the backdrop for John Ferrier, who rose to prominence as the richest farmer in the area, contributing to the city’s settlement and development. It is here that his wealth and influence were established, marking Salt Lake City as a pivota..."}, {"id": "BRIGHAM YOUNG", "label": "BRIGHAM YOUNG", "type": "PERSON", "degree": 4, "frequency": 2, "description": "Brigham Young was a prominent leader of the Mormon Church, often referred to as the chief of the Mormons. He succeeded Joseph Smith, the founder of the church, following Smith's assassination in 1844. Young is best known for his significant role in the migration of the Mormon community to Utah, where he played a crucial part in establishing Salt Lake City and promoting settlement in the region. His leadership not only provided a sense of direction for the nascent church after a tumultuous perio..."}, {"id": "UTAH", "label": "UTAH", "type": "GEO", "degree": 3, "frequency": 5, "description": "Utah is a state located in the western United States, recognized for its significant historical and cultural connections to the Mormon Church, also known as the LDS Church. The state is often referred to as the \"Land of the Saints,\" highlighting its role as a promised land for Mormons who migrated there in search of religious freedom. This migration reflects the broader narrative of the church’s history, including its establishment in the region following strife and societal pressures experienc..."}, {"id": "ILLINOIS", "label": "ILLINOIS", "type": "GEO", "degree": 2, "frequency": 2, "description": "Illinois is a state located in the United States, known for its diverse geography and rich history. It is home to the city of Nauvoo, which holds significance in various contexts, particularly within religious communities. The state is often considered a place where a sense of well-being and divine creation is appreciated, as illustrated by a belief expressed by a little girl who thinks God made the country well. This sentiment reflects a broader perspective on Illinois being a land of opportun..."}, {"id": "NAUVOO", "label": "NAUVOO", "type": "GEO", "degree": 2, "frequency": 1, "description": "Nauvoo is a city in Illinois where the Mormons founded their temple and sought refuge from violence."}, {"id": "JOSEPH SMITH", "label": "JOSEPH SMITH", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Joseph Smith is the founder of the Mormon religion, known for receiving revelations and establishing the church."}, {"id": "DANITE BAND", "label": "DANITE BAND", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "The Danite Band, also known as the Avenging Angels, is a secretive and feared organization within Utah associated with violence and retribution under the guise of religion."}, {"id": "MISSOURI", "label": "MISSOURI", "type": "GEO", "degree": 1, "frequency": 1, "description": "Missouri is a state in the United States mentioned by the little girl as another place made by God."}, {"id": "ZION", "label": "ZION", "type": "GEO", "degree": 1, "frequency": 1, "description": "Zion is a term used by Mormons to refer to the ideal, promised land where they planned to settle."}, {"id": "WILDERNESS", "label": "WILDERNESS", "type": "GEO", "degree": 1, "frequency": 1, "description": "The wilderness signifies the challenging environment the Mormons had to traverse during their journey to Zion."}], "edges": [{"source": "JOSEPH SMITH", "target": "MORMONS", "weight": 9.0, "description": "Joseph Smith is the founder and prophet of the Mormon Church, leading its formation"}, {"source": "BRIGHAM YOUNG", "target": "MORMONS", "weight": 8.0, "description": "Brigham Young is a leader of the Mormons who led them to the settlement in Utah"}, {"source": "BRIGHAM YOUNG", "target": "JOSEPH SMITH", "weight": 8.0, "description": "Brigham Young succeeded Joseph Smith as the leader of the Mormons after Smith's death"}, {"source": "WILDERNESS", "target": "MORMONS", "weight": 8.0, "description": "The Mormons traversed the wilderness as part of their difficult journey to reach Zion"}, {"source": "DANITE BAND", "target": "UTAH", "weight": 8.0, "description": "The Danite Band operates within Utah, striking fear into its residents through violent acts performed in the name of religion"}, {"source": "MORMONS", "target": "NAUVOO", "weight": 7.0, "description": "The Mormons were originally formed in Nauvoo, where they founded their temple and community"}, {"source": "MORMONS", "target": "SALT LAKE CITY", "weight": 7.0, "description": "The Mormons established the settlement in and around Salt Lake City, contributing to its development"}, {"source": "UTAH", "target": "MORMONS", "weight": 6.0, "description": "Utah is the destination where the Mormons settled, considered their promised land"}, {"source": "NAUVOO", "target": "ILLINOIS", "weight": 5.0, "description": "Nauvoo is a city located in Illinois"}, {"source": "ILLINOIS", "target": "MISSOURI", "weight": 4.0, "description": "Both Illinois and Missouri are mentioned by the little girl as states made by God, indicating her perception of them as nearby significant places."}, {"source": "ZION", "target": "MORMONS", "weight": 1.0, "description": "Zion represents the ultimate goal for Mormons, where they envisioned their community flourishing"}, {"source": "BRIGHAM YOUNG", "target": "DANITE BAND", "weight": 1.0, "description": "Brigham Young, being the chief of the Mormons, is indirectly connected to the activities of the Danite Band, as they operate under the same religious context"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

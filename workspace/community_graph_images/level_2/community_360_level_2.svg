@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">London: A Dynamic Urban Narrative</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 360 · Original size 9 · Nodes 9 · Edges 8</text>
+  <text x="82" y="160" class="summary">London serves as a focal point for various narratives involving crime, culture, and urban life, connecting notable entities such as Watson, Parliament, and local locations like Hamstead and Fleet Street. Each entity interrelates within the city’s bustling atm...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="621.00" y1="818.72" x2="999.49" y2="781.04" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="734.12" y1="518.18" x2="621.00" y2="818.72" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="187.50" y1="956.62" x2="621.00" y2="818.72" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="925.73" y1="1105.52" x2="621.00" y2="818.72" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="621.00" y1="818.72" x2="174.10" y2="659.49" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="451.16" y1="1210.00" x2="621.00" y2="818.72" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="1710.00" y1="734.25" x2="621.00" y2="818.72" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="90.00" y1="180.00" x2="621.00" y2="818.72" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>LONDON | GEO | degree 81 | **London: A Comprehensive Overview** London, the capital city of England and the United Kingdom, serves as a dynamic and multifaceted setting for numerous narratives. It is characterized by its historical significance, vibrant culture, and the intricate complexities of urban life. Throughout various stories, London is depicted as a bustling metropolis with crowded streets and a diverse populace, making it the backdrop for a variety of events, from criminal investigations to social encounters. ....</title><circle cx="621.00" cy="818.72" r="38.00" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FLEET STREET | GEO | degree 4 | Fleet Street is a renowned street in London, distinguished for its rich historical connections to the newspaper industry, which has played a significant role in shaping the city&#x27;s journalistic landscape. The street is emblematic of London&#x27;s literary and media heritage, often celebrated in literature, including its depiction in Sir Arthur Conan Doyle&#x27;s Sherlock Holmes stories, where it serves as part of Holmes&#x27;s stroll through the city. In addition to its historical significance, Fleet Street a....</title><circle cx="999.49" cy="781.04" r="15.22" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HAMSTEAD | GEO | degree 1 | Hamstead is a location in London where Charles Augustus Milverton has his residence, Appledore Towers.</title><circle cx="734.12" cy="518.18" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PARLIAMENT | ORGANIZATION | degree 1 | Parliament is a legislative body that had recently concluded its session, impacting various activities in London.</title><circle cx="187.50" cy="956.62" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OCTOBER | EVENT | degree 1 | October is the month described in the text as having close, rainy weather during which the events of the story unfold.</title><circle cx="925.73" cy="1105.52" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHESTERFIELD | GEO | degree 1 | Chesterfield is a town where the prisoner&#x27;s father worked as a schoolmaster, providing education to many.</title><circle cx="451.16" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HEAD-KEEPER HUDSON | PERSON | degree 1 | Head-keeper Hudson is mentioned in the message related to the supply of game for London, indicating an occupation connected to preservation efforts.</title><circle cx="1710.00" cy="734.25" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LONG VACATION | EVENT | degree 1 | The long vacation is the period during which the narrator works on experiments in organic chemistry.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>VICTORIAN EPOCH | EVENT | degree 1 | The Victorian epoch refers to the period of Queen Victoria&#x27;s reign from 1837 to 1901, characterized by notable developments in arts, culture, and industry within the West End of London.</title><circle cx="174.10" cy="659.49" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="664.00" y="822.72" class="label">LONDON</text><text x="1019.71" y="785.04" class="label">FLEET STREET</text></g>
+</svg>

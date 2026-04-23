@@ -1,0 +1,77 @@
+{
+  "community": 474,
+  "level": 2,
+  "parent": 171,
+  "size": 5,
+  "title": "The McPherson Investigation Community",
+  "summary": "This community centers around the investigation of Mr. McPherson's death, involving key entities including Mr. Bellamy, the Sussex Constabulary, and Miss Bellamy. Their relationships highlight significant tensions and the ongoing inquiry's impact on local affairs.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MC PHERSON",
+      "label": "MC PHERSON",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "McPherson is a pivotal character whose enigmatic death serves as the focal point of an investigation led by Inspector Bardle. As the victim, McPherson was discovered deceased, sparking inquiries into the circumstances surrounding his demise. Notably, he had engaged in correspondence with Miss Maud Bellamy shortly before his death, indicating a relationship that was likely significant to understanding the events leading up to the tragedy. Furthermore, it is revealed that Mr. McPherson had exhibi..."
+    },
+    {
+      "id": "SUSSEX CONSTABULARY",
+      "label": "SUSSEX CONSTABULARY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Sussex Constabulary is a law enforcement agency that serves as the local police for Sussex. This organization is notably involved in significant criminal investigations and responses to local incidents. One of the key cases it has been associated with is the investigation into the McPherson case, which underscores its role in addressing high-profile and sensitive matters.\n\nIn addition to its investigative responsibilities, the Sussex Constabulary is also tasked with responding to emergency ..."
+    },
+    {
+      "id": "BELLAMY",
+      "label": "BELLAMY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Bellamy is a middle-aged man with a flaming red beard and plays a protective role over his daughter Maud."
+    },
+    {
+      "id": "BATHING-POOL",
+      "label": "BATHING-POOL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bathing-pool is a location used by students and associated with McPherson's death."
+    },
+    {
+      "id": "MISS BELLAMY",
+      "label": "MISS BELLAMY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Miss Bellamy is mentioned as someone who might have had attention from McPherson, which could have led to tension between Murdoch and McPherson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SUSSEX CONSTABULARY",
+      "target": "MC PHERSON",
+      "weight": 9.0,
+      "description": "The Sussex Constabulary is investigating the murder case related to McPherson"
+    },
+    {
+      "source": "BELLAMY",
+      "target": "MC PHERSON",
+      "weight": 8.0,
+      "description": "Mr. Bellamy expresses strong feelings against Mr. McPherson regarding the latter's attentions to Maud, showing a protective relationship"
+    },
+    {
+      "source": "MISS BELLAMY",
+      "target": "MC PHERSON",
+      "weight": 5.0,
+      "description": "Miss Bellamy's interactions with McPherson may have contributed to the tensions between him and Ian Murdoch"
+    },
+    {
+      "source": "BATHING-POOL",
+      "target": "MC PHERSON",
+      "weight": 1.0,
+      "description": "The bathing-pool is relevant to McPherson's death as it was the intended site for his bathing"
+    }
+  ]
+}

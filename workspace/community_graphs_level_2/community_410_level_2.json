@@ -1,0 +1,35 @@
+{
+  "community": 410,
+  "level": 2,
+  "parent": 130,
+  "size": 2,
+  "title": "Concern for Miss Hunter",
+  "summary": "The community revolves around the interactions between Mrs. Rucastle and Jephro concerning Miss Hunter and a man on the road. This relationship signifies a central concern that may indicate deeper social dynamics at play.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "MRS. RUCCASTLE",
+      "label": "MRS. RUCCASTLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mrs. Rucastle is a character who shows concern for Miss Hunter and instructs actions regarding the man on the road."
+    },
+    {
+      "id": "JEPHRO",
+      "label": "JEPHRO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jephro is a character who interacts with Mrs. Rucastle and inquires about the man on the road."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JEPHRO",
+      "target": "MRS. RUCCASTLE",
+      "weight": 6.0,
+      "description": "Jephro inquired about the man on the road at the request of Mrs. Rucastle"
+    }
+  ]
+}

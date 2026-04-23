@@ -1,0 +1,117 @@
+{
+  "community": 175,
+  "level": 1,
+  "parent": 16,
+  "size": 7,
+  "title": "Josiah Amberley and The Haven Investigation",
+  "summary": "The community centers around Josiah Amberley, a character embroiled in a personal crisis due to his wife's betrayal, and The Haven, his residence that plays a significant role in the ongoing investigation. Key entities include Dr. Ray Ernest, who shares a connection through chess and has a complicated relationship with Amberley's wife, and Lewisham, the geographical backdrop for these events.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOSIAH AMBERLEY",
+      "label": "JOSIAH AMBERLEY",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "Josiah Amberley is a central character characterized by his miserly nature, unsettling demeanor, and eccentric personality. He is a retired colourman, known for his exacting standards and harsh treatment, particularly towards his wife. His reputation in the local community reflects these traits, as he is viewed as a man who is difficult to please and often displays a cold attitude. \n\nAmberley finds himself in a predicament that drives him to seek the help of the famous detective Sherlock Holmes..."
+    },
+    {
+      "id": "THE HAVEN",
+      "label": "THE HAVEN",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The Haven is a multifaceted location that plays a significant role in the investigation involving Mr. Bellamy. It encompasses various descriptions and characteristics that highlight its relevance and significance.\n\nPrimarily, The Haven is described as a modern house located in Fulworth, featuring a distinct corner tower and a slate roof. This modern architecture is associated with Ian Murdoch, suggesting that it may hold particular importance to him or his story within the investigation.\n\nIn co..."
+    },
+    {
+      "id": "LEWISHAM",
+      "label": "LEWISHAM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Lewisham is a district that plays a significant role in the narrative involving Josiah Amberley. It is notably mentioned as the location where Sherlock Holmes anticipates meeting with Amberley. This area serves as a backdrop for key events concerning Amberley's personal crisis, underscoring its importance in the storyline. The prominence of Lewisham highlights not only its geographical significance but also its relevance to the unfolding drama related to Amberley's character and circumstances."
+    },
+    {
+      "id": "DR. RAY ERNEST",
+      "label": "DR. RAY ERNEST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Dr. Ray Ernest is a multifaceted character who navigates the complexities of both medical practice and personal relationships. He is portrayed as a young doctor with a passion for chess, reflecting his strategic thinking and analytical skills. His professional life takes a turn when his family becomes concerned about some mysterious activities, prompting them to engage an investigator. This suggests that Dr. Ray Ernest's life may involve elements of intrigue or suspicion, possibly linked to his..."
+    },
+    {
+      "id": "CHESS",
+      "label": "CHESS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Chess is the hobby that both Josiah Amberley and Dr. Ray Ernest share, which plays a background role in their interaction."
+    },
+    {
+      "id": "BRICKFALL AND AMBERLEY",
+      "label": "BRICKFALL AND AMBERLEY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Brickfall and Amberley is a business that Josiah Amberley was a junior partner of, specializing in artistic materials."
+    },
+    {
+      "id": "DR. ERNEST",
+      "label": "DR. ERNEST",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Ernest is a young, unmarried doctor who is rumored to have played chess with Amberley and possibly engaged in flirtations with his wife."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOSIAH AMBERLEY",
+      "target": "DR. ERNEST",
+      "weight": 7.0,
+      "description": "Dr. Ernest played chess with Josiah Amberley and is suspected of having an inappropriate relationship with Amberley's wife"
+    },
+    {
+      "source": "JOSIAH AMBERLEY",
+      "target": "DR. RAY ERNEST",
+      "weight": 6.0,
+      "description": "Dr. Ray Ernest had an affair with Mrs. Amberley, leading to Josiah Amberley's distress and the need for Holmes's help."
+    },
+    {
+      "source": "JOSIAH AMBERLEY",
+      "target": "BRICKFALL AND AMBERLEY",
+      "weight": 5.0,
+      "description": "Josiah Amberley is a former junior partner at Brickfall and Amberley, a manufacturer of artistic materials."
+    },
+    {
+      "source": "JOSIAH AMBERLEY",
+      "target": "THE HAVEN",
+      "weight": 4.0,
+      "description": "The Haven is Josiah Amberley's residence, which reflects his status and lifestyle before his current troubles."
+    },
+    {
+      "source": "JOSIAH AMBERLEY",
+      "target": "LEWISHAM",
+      "weight": 3.0,
+      "description": "Josiah Amberley lives in Lewisham, where the events of his personal crisis unfold."
+    },
+    {
+      "source": "JOSIAH AMBERLEY",
+      "target": "CHESS",
+      "weight": 3.0,
+      "description": "Josiah Amberley has a hobby of chess, which connects him to Dr. Ray Ernest, highlighting their relationship over the game."
+    },
+    {
+      "source": "LEWISHAM",
+      "target": "THE HAVEN",
+      "weight": 1.0,
+      "description": "The Haven is located in Lewisham, indicating the geographical significance of the house to Josiah Amberley's story."
+    },
+    {
+      "source": "DR. RAY ERNEST",
+      "target": "CHESS",
+      "weight": 1.0,
+      "description": "Dr. Ray Ernest shares a mutual interest in chess with Josiah Amberley, which facilitates his relationship with Mrs. Amberley."
+    }
+  ]
+}

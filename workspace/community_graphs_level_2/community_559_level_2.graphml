@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MORTIMER">
+      <data key="d0">MORTIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">Dr. Mortimer is a multifaceted character linked to the narrative of Sir Arthur Conan Doyle's "The Hound of the Baskervilles." He is depicted as a practical and resourceful individual actively engaged in the investigation alongside Sherlock Holmes and Sir Henry Baskerville. His involvement indicates a significant role in uncovering the enigmatic events surrounding the Baskerville estate.
+
+In his professional capacity, Mortimer is also the gardener at Yoxley Old Place and is characterized as an A...</data>
+    </node>
+    <node id="LOCAL POLICE">
+      <data key="d0">LOCAL POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The local police play a critical role in maintaining safety and order within the community. Recently, they were called to investigate a burglary that occurred at Abbey Grange, where the incident had been reported, prompting a swift response to assess the situation and gather evidence. In addition to this burglary case, the local police were also summoned to look into the circumstances surrounding the death of Willoughby Smith, indicating their involvement in diverse investigative activities wit...</data>
+    </node>
+    <edge source="MORTIMER" target="LOCAL POLICE">
+      <data key="d5">5.0</data>
+      <data key="d6">Mortimer was sent to fetch the local police to report the incident involving Willoughby Smith.</data>
+    </edge>
+  </graph>
+</graphml>

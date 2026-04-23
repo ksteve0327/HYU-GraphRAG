@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HILTON SOAMES">
+      <data key="d0">HILTON SOAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Hilton Soames is a tutor and lecturer at the College of St. Luke's, who seeks Sherlock Holmes's help regarding a scandal at the college.</data>
+    </node>
+    <node id="COLLEGE OF ST. LUKE'S">
+      <data key="d0">COLLEGE OF ST. LUKE'S</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The College of St. Luke's is an educational institution where Hilton Soames works and where a significant incident related to an examination has occurred.</data>
+    </node>
+    <node id="FORTESCUE SCHOLARSHIP">
+      <data key="d0">FORTESCUE SCHOLARSHIP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Fortescue Scholarship is a competitive examination event with strict confidentiality regarding its papers, which are intended to be kept secret to avoid unfair advantage.</data>
+    </node>
+    <node id="THUCYDIDES">
+      <data key="d0">THUCYDIDES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Thucydides is an ancient Greek historian whose work is used in the examination for the Fortescue Scholarship, specifically in a passage that candidates need to translate.</data>
+    </node>
+    <node id="UNIVERSITY TOWN">
+      <data key="d0">UNIVERSITY TOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The narrative mentions a university town where Sherlock Holmes and the narrator spend time, though the specific name is not provided.</data>
+    </node>
+    <edge source="HILTON SOAMES" target="COLLEGE OF ST. LUKE'S">
+      <data key="d5">8.0</data>
+      <data key="d6">Hilton Soames is a lecturer at the College of St. Luke's, thus relating him to the institution where the scandal occurred</data>
+    </edge>
+    <edge source="COLLEGE OF ST. LUKE'S" target="FORTESCUE SCHOLARSHIP">
+      <data key="d5">8.0</data>
+      <data key="d6">The Fortescue Scholarship is an examination held at the College of St. Luke's, connecting the event to the institution</data>
+    </edge>
+    <edge source="COLLEGE OF ST. LUKE'S" target="UNIVERSITY TOWN">
+      <data key="d5">1.0</data>
+      <data key="d6">The College of St. Luke's is located in the university town where the events of the narrative take place</data>
+    </edge>
+    <edge source="FORTESCUE SCHOLARSHIP" target="THUCYDIDES">
+      <data key="d5">1.0</data>
+      <data key="d6">Thucydides's work is part of the examination content for the Fortescue Scholarship</data>
+    </edge>
+  </graph>
+</graphml>

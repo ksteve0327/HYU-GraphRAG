@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JONAS OLDARE">
+      <data key="d0">JONAS OLDARE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Jonas Oldacre is a pivotal figure in a narrative involving themes of legacy and suspicion. He is depicted as a bachelor and a benefactor who had connections to the narrator's parents, indicating a historical presence in their lives. His involvement in a will and associated documents underscores his significance in the matters pertaining to his estate.
+
+In addition to these personal attributes, Jonas Oldacre is also characterized as a deceased individual. His death has catalyzed a complex situat...</data>
+    </node>
+    <node id="WILL">
+      <data key="d0">WILL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The will details the distribution of Jonas Oldacre's estate and is significant to the narrator who is set to inherit.</data>
+    </node>
+    <node id="ANERLEY ARMS">
+      <data key="d0">ANERLEY ARMS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Anerley Arms is an inn where the narrator spent the night after failing to return home to Blackheath.</data>
+    </node>
+    <node id="MOTHER OF THE SON">
+      <data key="d0">MOTHER OF THE SON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The mother of Jonas Oldacre’s heir expresses strong feelings about Oldacre and reveals her history with him.</data>
+    </node>
+    <edge source="JONAS OLDARE" target="WILL">
+      <data key="d5">8.0</data>
+      <data key="d6">Jonas Oldacre created a will which is central to the story and involves the narrator as a beneficiary.</data>
+    </edge>
+    <edge source="JONAS OLDARE" target="ANERLEY ARMS">
+      <data key="d5">7.0</data>
+      <data key="d6">Jonas Oldacre invited the narrator to discuss the terms of the will, which led the narrator to spend the night at the Anerley Arms instead of returning home.</data>
+    </edge>
+    <edge source="JONAS OLDARE" target="MOTHER OF THE SON">
+      <data key="d5">6.0</data>
+      <data key="d6">The mother expresses deep bitterness and resentment towards Jonas Oldacre, indicative of their complicated relationship prior to his death.</data>
+    </edge>
+  </graph>
+</graphml>

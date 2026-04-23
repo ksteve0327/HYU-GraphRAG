@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN OPENSHAW">
+      <data key="d0">JOHN OPENSHAW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">18</data>
+      <data key="d3">5</data>
+      <data key="d4">John Openshaw is a young gentleman whose life tragically came to an end near Waterloo Bridge, where his death is suspected to have been an unfortunate accident while trying to catch a train. His untimely demise has brought to light a series of troubling events within his family that he had sought to address prior to his death. John had engaged the renowned detective Sherlock Holmes in hopes of unraveling these mysterious incidents that seemed to threaten his family’s well-being.
+
+Throughout the...</data>
+    </node>
+    <node id="LONE STAR">
+      <data key="d0">LONE STAR</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The Lone Star is a barque, a type of sailing ship, with American origins, involved in a mystery connected to criminal activities.</data>
+    </node>
+    <node id="BRASS BOX">
+      <data key="d0">BRASS BOX</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A mysterious box that the Colonel possesses, noted for its significance in the context of his will.</data>
+    </node>
+    <node id="PAPER">
+      <data key="d0">PAPER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The scrap of paper is a significant piece of evidence in the investigation, believed to hold crucial information related to the case.</data>
+    </node>
+    <node id="K. K. K.">
+      <data key="d0">K. K. K.</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">K. K. K. is a mysterious figure mentioned as pursuing the family of John Openshaw.</data>
+    </node>
+    <node id="JOSEPH OPENSHAW">
+      <data key="d0">JOSEPH OPENSHAW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Joseph Openshaw is John's father who owned a factory in Coventry and patented the Openshaw unbreakable tire.</data>
+    </node>
+    <node id="WATERLOO BRIDGE">
+      <data key="d0">WATERLOO BRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Waterloo Bridge is a location in London where John Openshaw was found deceased due to an unfortunate accident.</data>
+    </node>
+    <node id="JAMES CALHOUN">
+      <data key="d0">JAMES CALHOUN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Captain James Calhoun is the leader of a gang involved in criminal activities, specifically connected to the case of young Openshaw.</data>
+    </node>
+    <node id="SAVANNAH">
+      <data key="d0">SAVANNAH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Savannah is a city located in Georgia, USA, known for its rich historical heritage, which includes a variety of well-preserved buildings and picturesque coastal landscapes. This charming city holds the distinction of being the birthplace of the barque Lone Star, a notable vessel in maritime history. In addition to its cultural and historical significance, Savannah is currently in the spotlight due to a murder charge that is under investigation, reflecting ongoing developments in the local legal...</data>
+    </node>
+    <node id="MAJOR PRENDERGAST">
+      <data key="d0">MAJOR PRENDERGAST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Major Prendergast is an individual whom John Openshaw consulted about his troubles, leading him to seek the help of Sherlock Holmes.</data>
+    </node>
+    <node id="MARCH 1869">
+      <data key="d0">MARCH 1869</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A date referenced in a paper that contains significant entries regarding John Openshaw's uncle and possible clues about the family troubles.</data>
+    </node>
+    <node id="PIPS">
+      <data key="d0">PIPS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The term 'pips' is referenced in cryptic messages that are believed to be significant in understanding the danger surrounding John Openshaw's family.</data>
+    </node>
+    <node id="POLICE-CONSABLE COOK">
+      <data key="d0">POLICE-CONSABLE COOK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Police-Constable Cook was on duty near Waterloo Bridge and first responded to the cries for help before the tragic discovery of John Openshaw's body.</data>
+    </node>
+    <node id="COVENTRY">
+      <data key="d0">COVENTRY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Coventry is a city in England where Joseph Openshaw had a factory.</data>
+    </node>
+    <node id="FINS">
+      <data key="d0">FINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fins refers to individuals from Finland, mentioned as part of the crew on the ship alongside the native-born Americans.</data>
+    </node>
+    <node id="GERMANS">
+      <data key="d0">GERMANS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Germans refers to individuals from Germany, noted as members of the ship's crew with the Americans.</data>
+    </node>
+    <node id="SUNDIAL">
+      <data key="d0">SUNDIAL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sundial is the location indicated for placing the brass box after securing the critical document.</data>
+    </node>
+    <edge source="JOHN OPENSHAW" target="PAPER">
+      <data key="d5">9.0</data>
+      <data key="d6">John Openshaw is advised to place the important paper into the brass box to avoid danger.</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="JOSEPH OPENSHAW">
+      <data key="d5">9.0</data>
+      <data key="d6">John Openshaw is the son of Joseph Openshaw</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="SAVANNAH">
+      <data key="d5">8.0</data>
+      <data key="d6">John Openshaw's murder is linked to the investigation happening in Savannah</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="WATERLOO BRIDGE">
+      <data key="d5">8.0</data>
+      <data key="d6">John Openshaw tragically fell near Waterloo Bridge, leading to his accidental death there.</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="MARCH 1869">
+      <data key="d5">7.0</data>
+      <data key="d6">The paper dated March 1869 contains important notes linked to John Openshaw's family history and troubles</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="K. K. K.">
+      <data key="d5">7.0</data>
+      <data key="d6">John Openshaw is being pursued by the mysterious figure known as K. K. K.</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="MAJOR PRENDERGAST">
+      <data key="d5">5.0</data>
+      <data key="d6">Major Prendergast advised John Openshaw to seek help from Sherlock Holmes regarding his family troubles</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="LONE STAR">
+      <data key="d5">1.0</data>
+      <data key="d6">The murder of John Openshaw is indirectly related to the Lone Star, which possibly held those wanted for this crime</data>
+    </edge>
+    <edge source="JOHN OPENSHAW" target="PIPS">
+      <data key="d5">1.0</data>
+      <data key="d6">The mysterious messages involving pips are connected to the fears and events that John Openshaw is facing</data>
+    </edge>
+    <edge source="LONE STAR" target="SAVANNAH">
+      <data key="d5">11.0</data>
+      <data key="d6">The Lone Star and Savannah are linked through a significant ongoing murder investigation that is capturing attention in the region. The barque Lone Star, which is currently en route to Savannah, Georgia, serves as a crucial point of connection between the entity and the city. As a vessel operating in these waters, the Lone Star's activities are inherently tied to the events unfolding in Savannah, suggesting that the outcomes of the investigation may have implications for its operational base. T...</data>
+    </edge>
+    <edge source="LONE STAR" target="JAMES CALHOUN">
+      <data key="d5">6.0</data>
+      <data key="d6">James Calhoun is associated with the barque Lone Star, as the captain navigating the ship, linking him to the maritime activities described in the investigation.</data>
+    </edge>
+    <edge source="LONE STAR" target="FINS">
+      <data key="d5">3.0</data>
+      <data key="d6">The Fins are part of the ship's crew, which relates them to the events unfolding aboard the Lone Star</data>
+    </edge>
+    <edge source="LONE STAR" target="GERMANS">
+      <data key="d5">1.0</data>
+      <data key="d6">The Germans are also part of the ship's crew on the Lone Star, tying them to the events discussed</data>
+    </edge>
+    <edge source="BRASS BOX" target="PAPER">
+      <data key="d5">8.0</data>
+      <data key="d6">The paper is to be put into the brass box as part of safeguarding the vital information it contains.</data>
+    </edge>
+    <edge source="BRASS BOX" target="SUNDIAL">
+      <data key="d5">1.0</data>
+      <data key="d6">The brass box must be placed on the sundial as part of the instructions given by Holmes.</data>
+    </edge>
+    <edge source="JOSEPH OPENSHAW" target="COVENTRY">
+      <data key="d5">7.0</data>
+      <data key="d6">Joseph Openshaw owned a factory in Coventry, which he expanded due to success in bicycling</data>
+    </edge>
+    <edge source="WATERLOO BRIDGE" target="POLICE-CONSABLE COOK">
+      <data key="d5">1.0</data>
+      <data key="d6">Police-Constable Cook was on duty near Waterloo Bridge when he responded to the incident involving John Openshaw.</data>
+    </edge>
+  </graph>
+</graphml>

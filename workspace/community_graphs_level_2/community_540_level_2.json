@@ -1,0 +1,63 @@
+{
+  "community": 540,
+  "level": 2,
+  "parent": 210,
+  "size": 4,
+  "title": "Sholto and the Sign of the Four",
+  "summary": "This community centers around Mr. Sholto, Tonga, and the Old Wharf, highlighting various interactions and relationships embedded within their shared narrative. The story's tension arises from the investigation led by Athelney Jones into Sholto's affairs, the critical role of Tonga in the escape plans, and the overarching significance of the 'Sign of the Four', which ties the characters’ fates together.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "TONGA",
+      "label": "TONGA",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Tonga is a multifaceted character who plays a significant role in the narrative. He is depicted as a small and weak black fellow, known for his resourcefulness and loyalty. Throughout the story, Tonga brings with him various possessions, notably a long bamboo spear, which underscores his connection to his heritage as an Andaman Islander.\n\nIn the plot, Tonga serves as a devoted companion to the narrator, aiding in his escape and becoming a faithful mate during their shared adventure. Despite his..."
+    },
+    {
+      "id": "SHOLTO",
+      "label": "SHOLTO",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. Sholto is a person involved in a case that Athelney Jones has been investigating."
+    },
+    {
+      "id": "OLD WHARF",
+      "label": "OLD WHARF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Old Wharf is a location mentioned for the planned escape, described as unguarded and crucial for the escape plan."
+    },
+    {
+      "id": "FOUR",
+      "label": "FOUR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sign of the four refers to a group of characters related to the narrator's adventurous past and the treasure they sought."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TONGA",
+      "target": "SHOLTO",
+      "weight": 6.0,
+      "description": "Tonga was part of the adventure looking for Sholto and his treasure"
+    },
+    {
+      "source": "TONGA",
+      "target": "OLD WHARF",
+      "weight": 5.0,
+      "description": "Tonga is involved in the escape plan that centers around the Old Wharf for picking up the narrator"
+    },
+    {
+      "source": "FOUR",
+      "target": "SHOLTO",
+      "weight": 1.0,
+      "description": "The sign of the four is linked to their quest for Sholto's jewels"
+    }
+  ]
+}

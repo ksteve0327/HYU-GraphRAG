@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="KITCHEN">
+      <data key="d0">KITCHEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">4</data>
+      <data key="d4">The kitchen serves as a vital space within Thaddeus Sholto's home and is intricately linked to key events and discoveries. As a specific room in the house, it is where meals are traditionally prepared, showcasing its role as a central hub in residential life. Notably, within the context of Wisteria Lodge, the kitchen becomes a focal point for significant discoveries, indicating its importance beyond mere culinary use. 
+
+During the investigation following a burglary incident, the layout of the r...</data>
+    </node>
+    <node id="WALTERS">
+      <data key="d0">WALTERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Walters is a police-constable who experiences fear while on duty at Wisteria Lodge.</data>
+    </node>
+    <edge source="KITCHEN" target="WALTERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Walters indicates the kitchen as the location where significant items were found, relating him to this area.</data>
+    </edge>
+  </graph>
+</graphml>

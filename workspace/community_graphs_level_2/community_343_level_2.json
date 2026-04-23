@@ -1,0 +1,91 @@
+{
+  "community": 343,
+  "level": 2,
+  "parent": 80,
+  "size": 6,
+  "title": "Gilchrist and College Athletic Community",
+  "summary": "This community centers around Gilchrist, a student involved in a cheating incident at his college, connected with athletic teams such as Rugby and Cricket, which he plays for. The impact of his actions is significant, influencing the dynamics of his small community of student-athletes as they face scrutiny amidst the investigation into academic integrity.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "GILCHRIST",
+      "label": "GILCHRIST",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 4,
+      "description": "Gilchrist is a student involved in a significant incident at college, where he was caught cheating on an exam. This incident has drawn attention as he was preparing to leave for a commission in the Rhodesian Police in South Africa. Despite this cheating incident, Gilchrist is known as a fine scholar and athlete, which adds depth to his character beyond the current controversy. He is one of three students residing in the college, suggesting that he is part of a small community where interactions..."
+    },
+    {
+      "id": "RUGBY TEAM",
+      "label": "RUGBY TEAM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Rugby team represents the college where Gilchrist plays and is associated with athletic competition."
+    },
+    {
+      "id": "CRICKET TEAM",
+      "label": "CRICKET TEAM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Cricket team also represents the college where Gilchrist participates in sports."
+    },
+    {
+      "id": "RHODESIAN POLICE",
+      "label": "RHODESIAN POLICE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Rhodesian Police was an authority in South Africa that Gilchrist intended to join."
+    },
+    {
+      "id": "ATHLETIC GROUNDS",
+      "label": "ATHLETIC GROUNDS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The athletic grounds are where Gilchrist practiced long-distance jumping, which led to his involvement in the incident."
+    },
+    {
+      "id": "PRACTICING THE JUMP",
+      "label": "PRACTICING THE JUMP",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Practicing the jump refers to the activity Gilchrist was engaged in at the athletic grounds prior to the incident of cheating."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GILCHRIST",
+      "target": "RUGBY TEAM",
+      "weight": 7.0,
+      "description": "Gilchrist is a player on the Rugby team representing the University."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "CRICKET TEAM",
+      "weight": 7.0,
+      "description": "Gilchrist also participates in the Cricket team along with his representation in Rugby."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "RHODESIAN POLICE",
+      "weight": 5.0,
+      "description": "Gilchrist applied to join the Rhodesian Police before being caught cheating"
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "ATHLETIC GROUNDS",
+      "weight": 3.0,
+      "description": "Gilchrist practiced at the athletic grounds where he prepared for the long jump"
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "PRACTICING THE JUMP",
+      "weight": 1.0,
+      "description": "Gilchrist's activity of practicing the jump directly relates to the evidence found during the investigation"
+    }
+  ]
+}

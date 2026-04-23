@@ -1,0 +1,91 @@
+{
+  "community": 316,
+  "level": 2,
+  "parent": 48,
+  "size": 6,
+  "title": "Godfrey Norton and the Church of St. Monica",
+  "summary": "The community involves Godfrey Norton, who is engaged to Irene Adler, and the Church of St. Monica, where their urgent marriage ceremony takes place. The relationships among these entities highlight key personal and narrative elements that underscore the significance of the marriage and the parties involved.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "GODFREY NORTON",
+      "label": "GODFREY NORTON",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Godfrey Norton is a bachelor set to marry Irene Adler at the Church of St. Monica. He is characterized as a dark, handsome, and dashing lawyer who frequently visits Irene, indicating a close and personal relationship between the two. His connection to Irene Adler is significant, particularly as he is mentioned in relation to a photograph that is sought by a client, underscoring his importance in the context of the ongoing investigation that revolves around Irene and the photograph in question. ..."
+    },
+    {
+      "id": "CHURCH OF ST. MONICA",
+      "label": "CHURCH OF ST. MONICA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Church of St. Monica, located on Edgeware Road, holds notable significance in the context of Irene Adler's narrative. This church is not only a physical location but also a pivotal site for a critical event involving Adler. It is here that an urgent marriage ceremony took place, specifically between Irene Adler and Godfrey Norton. The urgency of the ceremony underscores the importance of their union, marking a noteworthy moment in their relationship and highlighting the church's role in thi..."
+    },
+    {
+      "id": "CLERGYMAN",
+      "label": "CLERGYMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The clergyman is the officiant at the marriage ceremony for Godfrey Norton and Irene Adler at the Church of St. Monica."
+    },
+    {
+      "id": "INNER TEMPLE",
+      "label": "INNER TEMPLE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Inner Temple is an association of barristers in England where Godfrey Norton is likely to work as a lawyer."
+    },
+    {
+      "id": "TEMPLE",
+      "label": "TEMPLE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Temple is the location where Godfrey Norton drives back after leaving the Church of St. Monica."
+    },
+    {
+      "id": "THE KING",
+      "label": "THE KING",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The King is a character referred to in context to the photograph, indicating a royal connection to the case Holmes is working on."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GODFREY NORTON",
+      "target": "CHURCH OF ST. MONICA",
+      "weight": 15.0,
+      "description": "Godfrey Norton is a key figure associated with a marriage ceremony being held at the Church of St. Monica. His sense of urgency to arrive at this location indicates its significance, particularly in relation to an event concerning Irene Adler. The Church of St. Monica serves as the backdrop for this crucial moment in Norton's life, highlighting its importance not only as a venue for the ceremony but also as a pivotal point in the unfolding narrative involving Adler. The combination of these ele..."
+    },
+    {
+      "source": "CLERGYMAN",
+      "target": "GODFREY NORTON",
+      "weight": 7.0,
+      "description": "The clergyman officiates the marriage between Godfrey Norton and Irene Adler, establishing a significant role"
+    },
+    {
+      "source": "GODFREY NORTON",
+      "target": "TEMPLE",
+      "weight": 5.0,
+      "description": "Godfrey Norton goes back to the Temple after the marriage ceremony"
+    },
+    {
+      "source": "THE KING",
+      "target": "GODFREY NORTON",
+      "weight": 5.0,
+      "description": "The King is indirectly connected to Godfrey Norton through the context of the photograph, suggesting a potential conflict or tension regarding the matter."
+    },
+    {
+      "source": "GODFREY NORTON",
+      "target": "INNER TEMPLE",
+      "weight": 1.0,
+      "description": "Godfrey Norton works as a lawyer in the Inner Temple, suggesting his professional background"
+    }
+  ]
+}

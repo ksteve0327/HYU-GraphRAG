@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LADY ST. SIMON">
+      <data key="d0">LADY ST. SIMON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">3</data>
+      <data key="d4">Lady St. Simon is a prominent figure who has garnered attention due to her recent disappearance. She is described as the bride who returned from her wedding, exhibiting agitation and a strong sense of independence in her actions. This behavior has raised concerns after her mysterious vanishing, leading to suspicions that she may have been lured away by Flora Millar, a person of interest in the case.
+
+As the wife of Lord St. Simon, her disappearance is particularly alarming, as it disrupts not o...</data>
+    </node>
+    <node id="WEDDING-DRESS">
+      <data key="d0">WEDDING-DRESS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The wedding dress found by Lestrade relates to Lady St. Simon and serves as a crucial piece of evidence in the investigation.</data>
+    </node>
+    <node id="LUNCH">
+      <data key="d0">LUNCH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Lunch is a notable aspect within the context of Holmes and Rance's narrative. It is specifically highlighted as a planned activity following their conversation and investigations, suggesting that it serves as a point of continuation in their pursuit of understanding the circumstances surrounding their case. The act of sharing lunch implies a moment of respite and collaboration, where ideas and observations can be exchanged in a more relaxed setting.
+
+Additionally, lunch is intertwined with the ...</data>
+    </node>
+    <node id="SERPENTINE">
+      <data key="d0">SERPENTINE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Serpentine is a lake in Hyde Park, London, where Lestrade has been searching for evidence related to Lady St. Simon's disappearance.</data>
+    </node>
+    <node id="TRAFAALGAR SQUARE">
+      <data key="d0">TRAFAALGAR SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Trafalgar Square is a public square in London that Sherlock Holmes jokingly mentions as a location to search for Lady St. Simon's body.</data>
+    </node>
+    <node id="WEDDING-RING">
+      <data key="d0">WEDDING-RING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The wedding ring found among Lady St. Simon's belongings is a key piece of evidence connected to the mystery of her disappearance</data>
+    </node>
+    <node id="ROOM 8">
+      <data key="d0">ROOM 8</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Room 8 is a location mentioned in the hotel bill that was found, which could provide context to Lady St. Simon's disappearance.</data>
+    </node>
+    <node id="COCKTAIL">
+      <data key="d0">COCKTAIL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cocktail is listed in the itemized hotel bill that may link to events surrounding Lady St. Simon’s last known movements.</data>
+    </node>
+    <edge source="LADY ST. SIMON" target="SERPENTINE">
+      <data key="d5">9.0</data>
+      <data key="d6">The Serpentine is the location where Lestrade is searching for evidence related to the disappearance of Lady St. Simon</data>
+    </edge>
+    <edge source="LADY ST. SIMON" target="WEDDING-DRESS">
+      <data key="d5">8.0</data>
+      <data key="d6">The wedding dress is a significant piece of evidence related to Lady St. Simon's disappearance, indicating a link to her case</data>
+    </edge>
+    <edge source="LADY ST. SIMON" target="ROOM 8">
+      <data key="d5">6.0</data>
+      <data key="d6">Room 8 is associated with Lady St. Simon in the context of her potential whereabouts and activities before her disappearance.</data>
+    </edge>
+    <edge source="LADY ST. SIMON" target="COCKTAIL">
+      <data key="d5">5.0</data>
+      <data key="d6">The cocktail mentioned in the hotel bill could be related to Lady St. Simon's last activities, which might hold clues to her whereabouts.</data>
+    </edge>
+    <edge source="LADY ST. SIMON" target="TRAFAALGAR SQUARE">
+      <data key="d5">3.0</data>
+      <data key="d6">Sherlock Holmes mentions Trafalgar Square while discussing the search for Lady St. Simon, indicating locations connected to her case</data>
+    </edge>
+    <edge source="LADY ST. SIMON" target="WEDDING-RING">
+      <data key="d5">1.0</data>
+      <data key="d6">The wedding ring found is a piece of evidence related to Lady St. Simon and reflects her marital status</data>
+    </edge>
+    <edge source="LADY ST. SIMON" target="LUNCH">
+      <data key="d5">1.0</data>
+      <data key="d6">Lunch referenced in the hotel bill could provide insight into the timeline concerning Lady St. Simon's disappearance.</data>
+    </edge>
+  </graph>
+</graphml>

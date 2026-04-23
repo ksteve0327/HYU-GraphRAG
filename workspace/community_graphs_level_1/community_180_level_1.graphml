@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NEBRASKA">
+      <data key="d0">NEBRASKA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Nebraska is a state in the Midwestern United States, characterized by its flat landscapes and agricultural activity.</data>
+    </node>
+    <node id="PAWNEES">
+      <data key="d0">PAWNEES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Pawnees are a Native American tribe historically situated in Nebraska, renowned for their rich cultural heritage. They have a long-standing history that reflects their deep-rooted traditions and customs. Throughout their past, the Pawnees have been significant players in the narratives of explorers and travelers who journeyed through their lands. These travelers often mentioned the Pawnees in their accounts, highlighting the tribe's presence and influence in the region.
+
+The tribe's history...</data>
+    </node>
+    <node id="BLACKFEET">
+      <data key="d0">BLACKFEET</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Blackfeet are a Native American tribe primarily located in northern Montana, known for their traditional way of life and history.</data>
+    </node>
+    <edge source="NEBRASKA" target="PAWNEES">
+      <data key="d5">7.0</data>
+      <data key="d6">The Pawnees are native to Nebraska and have a strong historical and cultural connection to the land</data>
+    </edge>
+    <edge source="NEBRASKA" target="BLACKFEET">
+      <data key="d5">3.0</data>
+      <data key="d6">The Blackfeet historically traversed areas that include parts of Nebraska as they moved between hunting grounds</data>
+    </edge>
+  </graph>
+</graphml>

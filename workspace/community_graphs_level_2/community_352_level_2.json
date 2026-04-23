@@ -1,0 +1,133 @@
+{
+  "community": 352,
+  "level": 2,
+  "parent": 88,
+  "size": 9,
+  "title": "Stanley Hopkins and the Investigation Community",
+  "summary": "This community centers around Inspector Stanley Hopkins and his collaborative investigative efforts with Sherlock Holmes, particularly surrounding a pivotal murder case connected to various suspects and significant locations. Key entities such as the VIGIL, OUTHOUSE, and KEY emphasized their roles in the narrative's complex web of relationships and investigative processes.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "STANLEY HOPKINS",
+      "label": "STANLEY HOPKINS",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 14,
+      "description": "Inspector Stanley Hopkins is a young and aspiring police officer who frequently seeks the assistance and mentorship of the renowned detective Sherlock Holmes. With a cheerful disposition, he is in high spirits due to recent successes in his investigative pursuits. Stanley is actively involved in various high-profile cases, notably the investigation of Peter Carey's death, where he collaborates closely with Holmes to uncover key evidence and circumstances surrounding the deceased.\n\nThroughout th..."
+    },
+    {
+      "id": "KEY",
+      "label": "KEY",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 5,
+      "description": "The key in question is a Chubb's key that belongs to Professor Coram and plays a crucial role in the ongoing investigation surrounding mysterious activities at an estate linked to a character named Barrymore. This key is not merely a physical object but symbolizes the access it grants to important correspondence and personal papers, which are critical to understanding the professor's background and the events at hand.\n\nSpecifically, this key provides access to Professor Coram's private bureau, ..."
+    },
+    {
+      "id": "VIGIL",
+      "label": "VIGIL",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The term \"VIGIL\" encapsulates a critical phase in the investigative narrative of Holmes and Watson, characterized by a tense period of waiting. During this time, the duo remains stationed in a bedroom, fully immersed in their pursuit of uncovering the mysteries surrounding their case. This specific vigil reflects not only the internal anxiety experienced by the characters but also underscores a vital component of the investigative process.\n\nThe hours they spend in this state of anticipation are..."
+    },
+    {
+      "id": "OUTHOUSE",
+      "label": "OUTHOUSE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The \"OUTHOUSE\" serves as a pivotal setting in the narrative, particularly as the scene of a significant murder that propels the investigation conducted by the characters involved. Its role is central to the unfolding mystery, deeply intertwined with the plot's development and the search for answers surrounding the crime. Additionally, the presence of several small outhouses in the garden enhances the intrigue, adding layers to the mystery regarding the whereabouts of Godfrey Emsworth. These mul..."
+    },
+    {
+      "id": "CANADIAN PACIFIC RAILWAY",
+      "label": "CANADIAN PACIFIC RAILWAY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Canadian Pacific Railway (C.P.R.) is likely a client involved in Stock Exchange securities transactions in the narrative."
+    },
+    {
+      "id": "J.H.N.",
+      "label": "J.H.N.",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "J.H.N. refers to the initials of a broker potentially linked to the securities mentioned in the note-book."
+    },
+    {
+      "id": "CHATHAM ROAD",
+      "label": "CHATHAM ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Chatham Road is an important location that plays a significant role in the unfolding mystery. It is noted as the area where children reported seeing a strange woman, which adds an element of intrigue and lends itself to the investigation being pursued. Additionally, Chatham Road serves as the main thoroughfare located near Yoxley Old Place, where a garden gate opens, linking it to the physical landscape of the narrative. This intersection of mysterious sightings and geographical significance ma..."
+    },
+    {
+      "id": "SOUTH AMERICAN CONCERNS",
+      "label": "SOUTH AMERICAN CONCERNS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Entities related to the Stock Exchange securities that are based in South America, involved in the investigation of suspicious activities linked to the murder."
+    },
+    {
+      "id": "BUSHES",
+      "label": "BUSHES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bushes provide cover for the characters during their surveillance of the outhouse, indicating an important part of the physical environment."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STANLEY HOPKINS",
+      "target": "OUTHOUSE",
+      "weight": 8.0,
+      "description": "Stanley Hopkins is involved in investigating the outhouse, which is identified as the scene of the murder"
+    },
+    {
+      "source": "STANLEY HOPKINS",
+      "target": "VIGIL",
+      "weight": 8.0,
+      "description": "Stanley Hopkins leads the vigil as part of the investigation into the murder scene"
+    },
+    {
+      "source": "STANLEY HOPKINS",
+      "target": "KEY",
+      "weight": 8.0,
+      "description": "Stanley Hopkins uses the key to gain access to the outhouse where the crime occurred"
+    },
+    {
+      "source": "STANLEY HOPKINS",
+      "target": "J.H.N.",
+      "weight": 5.0,
+      "description": "Stanley Hopkins is the investigator who seeks to solve the mystery related to the initials of J.H.N., potentially the murderer."
+    },
+    {
+      "source": "J.H.N.",
+      "target": "CANADIAN PACIFIC RAILWAY",
+      "weight": 4.0,
+      "description": "The initials J.H.N. may indicate a broker connected with Canadian Pacific Railway's securities transactions."
+    },
+    {
+      "source": "STANLEY HOPKINS",
+      "target": "CHATHAM ROAD",
+      "weight": 3.0,
+      "description": "Stanley Hopkins is looking into rumors connected to Chatham Road, indicating its relevance to the investigation"
+    },
+    {
+      "source": "SOUTH AMERICAN CONCERNS",
+      "target": "CANADIAN PACIFIC RAILWAY",
+      "weight": 1.0,
+      "description": "South American concerns mentioned are likely dealing with securities tied to Canadian Pacific Railway."
+    },
+    {
+      "source": "BUSHES",
+      "target": "VIGIL",
+      "weight": 1.0,
+      "description": "The bushes provide hiding cover for the characters during their vigil at the outhouse"
+    }
+  ]
+}

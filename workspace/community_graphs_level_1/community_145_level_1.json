@@ -1,0 +1,163 @@
+{
+  "community": 145,
+  "level": 1,
+  "parent": 11,
+  "size": 9,
+  "title": "Silver Blaze and John Straker Investigation",
+  "summary": "This community centers around the investigation of John Straker's murder and the mysterious disappearance of the racehorse Silver Blaze. Key entities include Colonel Ross, the horse's owner, and other associated individuals who are deeply intertwined in a narrative that signifies the dark side of horse racing.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "JOHN STRAKER",
+      "label": "JOHN STRAKER",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 7,
+      "description": "John Straker is a pivotal figure in a murder investigation connected to the infamous horse Silver Blaze. He is identified as the deceased whose body was discovered, marking him central to the ongoing inquiry. Descriptions reveal that Straker led a double life, engaging in illicit activities related to horse racing, which ultimately resulted in harm to horses for personal gain. He has been depicted as a man lacking in confidence and trustworthiness, reinforcing the notion that his character is c..."
+    },
+    {
+      "id": "SILVER BLAZE",
+      "label": "SILVER BLAZE",
+      "type": "EVENT",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Silver Blaze is a renowned racehorse owned by Colonel Ross, recognized for his impressive pedigree from the Somomy stock and celebrated for his brilliant racing record. As one of the favorites to win the prestigious Wessex Cup, Silver Blaze's reputation extends beyond his track performances. The racehorse became the focal point of a gripping mystery involving his unexplained disappearance and the murder of his trainer, John Straker. This incident is not only pivotal to the narrative surrounding..."
+    },
+    {
+      "id": "COLONEL ROSS",
+      "label": "COLONEL ROSS",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 9,
+      "description": "Colonel Ross is a prominent character in the investigation concerning the mysterious disappearance of his racehorse, Silver Blaze, as well as the murder of John Straker, who was involved with the horse. As a well-known sportsman and owner of racehorses, Colonel Ross has a vested interest in the success and welfare of Silver Blaze, whose potential participation in the Cup raises concerns about public perception amidst the ongoing investigation.\n\nHis involvement in the case is multifaceted. Colon..."
+    },
+    {
+      "id": "MASTER SILAS BROWN",
+      "label": "MASTER SILAS BROWN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Master Silas Brown is a character described by Holmes as a bully, coward, and sneak, involved in dubious horse dealings."
+    },
+    {
+      "id": "EDITH BAXTER",
+      "label": "EDITH BAXTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Edith Baxter is the maid who carried supper to the stable-boy and encountered a mysterious stranger on her way."
+    },
+    {
+      "id": "NED HUNTER",
+      "label": "NED HUNTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Ned Hunter is the stable-boy who stayed on guard at King's Pyland training-stables during the night."
+    },
+    {
+      "id": "CURRIED MUTTON",
+      "label": "CURRIED MUTTON",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Curried mutton is the dish mentioned that played a crucial role in the investigation, serving as a medium for the opium that contributed to the crime."
+    },
+    {
+      "id": "MILLINER",
+      "label": "MILLINER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The milliner is a business involved in selling fashionable hats and dresses, relevant to the investigation regarding John Straker's debts."
+    },
+    {
+      "id": "SHEEP",
+      "label": "SHEEP",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sheep are mentioned in context to the practice by John Straker for his illicit activities involving the horse Silver Blaze."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN STRAKER",
+      "target": "SILVER BLAZE",
+      "weight": 38.0,
+      "description": "John Straker is a pivotal figure in the story surrounding the racehorse Silver Blaze. As the trainer of Silver Blaze, Straker was directly responsible for the horse's training and well-being, which places him at the center of various events related to the horse. His close association with Silver Blaze underscores his significant role in the circumstances that unfolded, particularly regarding the horse's death.\n\nStraker's actions, however, have raised serious ethical concerns. He attempted to in..."
+    },
+    {
+      "source": "COLONEL ROSS",
+      "target": "SILVER BLAZE",
+      "weight": 27.0,
+      "description": "Colonel Ross is the owner of Silver Blaze, a horse that is competing in the prestigious Wessex Cup. He has a deep personal stake in the welfare of Silver Blaze, particularly as it pertains to the ongoing investigation involving John Straker, who is connected to a crime that has raised suspicions surrounding the horse. Colonel Ross is concerned not only with the immediate well-being of Silver Blaze but also with unraveling the mystery of the horse's potential involvement in the criminal activiti..."
+    },
+    {
+      "source": "COLONEL ROSS",
+      "target": "JOHN STRAKER",
+      "weight": 20.0,
+      "description": "Colonel Ross is actively involved in the investigation regarding the murder of John Straker, who was a key figure in the events surrounding the racehorse Silver Blaze. His engagement in this case is not merely professional; he is emotionally invested in the fallout from Straker's actions and their implications. Straker's involvement with Silver Blaze has raised many questions, particularly concerning his suspicious behavior leading up to his demise. As the investigation unfolds, Colonel Ross se..."
+    },
+    {
+      "source": "SILVER BLAZE",
+      "target": "COLONEL ROSS",
+      "weight": 8.0,
+      "description": "Colonel Ross is the owner of Silver Blaze, who is deeply invested in the horse's racing career"
+    },
+    {
+      "source": "JOHN STRAKER",
+      "target": "MASTER SILAS BROWN",
+      "weight": 8.0,
+      "description": "John Straker's murder is related to his interactions and dealings with Master Silas Brown"
+    },
+    {
+      "source": "CURRIED MUTTON",
+      "target": "JOHN STRAKER",
+      "weight": 7.0,
+      "description": "Curried mutton is linked to John Straker's actions and is an important clue in the investigation of his murder"
+    },
+    {
+      "source": "EDITH BAXTER",
+      "target": "NED HUNTER",
+      "weight": 6.0,
+      "description": "Edith Baxter brings supper to Ned Hunter, who is on guard at the stables"
+    },
+    {
+      "source": "NED HUNTER",
+      "target": "JOHN STRAKER",
+      "weight": 6.0,
+      "description": "Ned Hunter works under John Straker at King's Pyland, following his instructions as stable-boy"
+    },
+    {
+      "source": "MASTER SILAS BROWN",
+      "target": "COLONEL ROSS",
+      "weight": 6.0,
+      "description": "Silas Brown is a character tied to the colonel in a context of horse racing and possibly unethical behavior"
+    },
+    {
+      "source": "EDITH BAXTER",
+      "target": "SILVER BLAZE",
+      "weight": 5.0,
+      "description": "Edith Baxter’s duties include serving the horses, including Silver Blaze, by bringing food to the stable"
+    },
+    {
+      "source": "JOHN STRAKER",
+      "target": "MILLINER",
+      "weight": 5.0,
+      "description": "John Straker was a customer of the milliner, indicating his financial struggles due to debts incurred for his lifestyle."
+    },
+    {
+      "source": "JOHN STRAKER",
+      "target": "COLONEL ROSS",
+      "weight": 2.0,
+      "description": "John Straker is a key figure in the world of horse racing, notably serving Colonel Ross, who is the owner of the celebrated racehorse Silver Blaze. Straker's deep-rooted connection to Colonel Ross began in his earlier career, where he originally worked as Ross's jockey. His experience in this role not only provided him with valuable insights into the racing world but also established a strong professional rapport with Ross.\n\nAfter transitioning from a jockey to a trainer, John Straker took on t..."
+    },
+    {
+      "source": "JOHN STRAKER",
+      "target": "SHEEP",
+      "weight": 1.0,
+      "description": "John Straker practiced his technique of tendon-nicking on sheep prior to attempting it on Silver Blaze."
+    }
+  ]
+}

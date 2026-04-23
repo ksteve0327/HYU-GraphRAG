@@ -1,0 +1,83 @@
+{
+  "community": 606,
+  "level": 2,
+  "parent": 254,
+  "size": 5,
+  "title": "Professor Coram and the Mystery Surrounding Coptic Documents",
+  "summary": "This community revolves around Professor Coram, an elderly scholar deeply engaged in the analysis of Coptic documents. His associations with notable figures such as the Woman and the Second Secretary highlight a narrative characterized by care, mystery, and suspicion, intertwined with the significance of the Coptic monasteries where crucial documents are sourced.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PROFESSOR CORAM",
+      "label": "PROFESSOR CORAM",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 6,
+      "description": "Professor Coram is portrayed as an elderly and learned individual, residing in Yoxley Old Place, where he has become an invalid, often confined to bed. His character is depicted as a bookworm, deeply engaged in his scholarly pursuits. He is known for an unusual increase in food consumption, which suggests he may be caring for another person, reflecting a nurturing aspect of his personality.\n\nIn the context of the narrative, Professor Coram's involvement becomes more complex as he is linked to a..."
+    },
+    {
+      "id": "THE WOMAN",
+      "label": "THE WOMAN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "A woman who enters Professor Coram's room intending to retrieve documents, becomes a pivotal figure in the unfolding mystery."
+    },
+    {
+      "id": "COPTIC MONASTERIES",
+      "label": "COPTIC MONASTERIES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Coptic monasteries in Syria and Egypt are significant locations where documents were found for Professor Coram's analysis."
+    },
+    {
+      "id": "HIGH BOOKCASE",
+      "label": "HIGH BOOKCASE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The high bookcase in Professor Coram's room served as the hiding place for the woman before she revealed herself."
+    },
+    {
+      "id": "SECOND SECRETARY",
+      "label": "SECOND SECRETARY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The second secretary, Sergius, is an individual who worked for Professor Coram and reported to him about the woman he encountered."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE WOMAN",
+      "target": "HIGH BOOKCASE",
+      "weight": 8.0,
+      "description": "The woman was hiding behind the high bookcase in Professor Coram's room until she was discovered."
+    },
+    {
+      "source": "PROFESSOR CORAM",
+      "target": "COPTIC MONASTERIES",
+      "weight": 7.0,
+      "description": "Professor Coram is conducting research based on documents found in the Coptic monasteries of Syria and Egypt"
+    },
+    {
+      "source": "COPTIC MONASTERIES",
+      "target": "PROFESSOR CORAM",
+      "weight": 7.0,
+      "description": "The documents found in the Coptic monasteries are critical to Professor Coram's scholarly work"
+    },
+    {
+      "source": "THE WOMAN",
+      "target": "PROFESSOR CORAM",
+      "weight": 6.0,
+      "description": "The woman accuses Professor Coram of being aware of her entering his room and suggests he played a role in her escape."
+    },
+    {
+      "source": "SECOND SECRETARY",
+      "target": "PROFESSOR CORAM",
+      "weight": 6.0,
+      "description": "The second secretary worked under Professor Coram, indicating a direct professional relationship"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BEACH">
+      <data key="d0">BEACH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The beach serves as a pivotal location in the narrative surrounding the dog that was found dead and the significant events that unfold there. It is not only the site of tragic discovery but also a place of contemplation and investigation, where reflections on the circumstances surrounding the incident take place. Furthermore, the beach is the specific setting for McPherson's incident, marking it as a crucial area in the story where key moments transpire. Thus, the beach embodies both a scene of...</data>
+    </node>
+    <node id="LAGOON">
+      <data key="d0">LAGOON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The lagoon is a body of water notable for its geographical significance and recreational potential. Specifically, it is where McPherson intended to bathe, indicating that the lagoon serves as a destination for leisure and possibly relaxation amid natural surroundings. This particular lagoon is situated strategically between McPherson and distant figures on the beach, suggesting that it is a visible landmark that contributes to the scenic coastal landscape.
+
+Additionally, the lagoon exists as a ...</data>
+    </node>
+    <edge source="BEACH" target="LAGOON">
+      <data key="d5">5.0</data>
+      <data key="d6">The lagoon is part of the beach's geographical features, closely related to McPherson's location</data>
+    </edge>
+  </graph>
+</graphml>

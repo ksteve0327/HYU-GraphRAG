@@ -1,0 +1,77 @@
+{
+  "community": 409,
+  "level": 2,
+  "parent": 130,
+  "size": 5,
+  "title": "Rucastle Household Dynamics",
+  "summary": "The Rucastle household is marked by a complex interplay of control and intimidation led by Mr. Rucastle, with significant influence from other household members like Tollar and Mrs. Rucastle. The presence of the mastiff further emphasizes the threatening atmosphere within the household, while the wine-cellar symbolizes security and secrecy pertinent to the narrative.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MR. RUCASLTE",
+      "label": "MR. RUCASLTE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. Rucastle is a character in the narrative who exhibits a menacing demeanor towards the protagonist, exhibiting control over the household and possessing a pet mastiff used as a threat."
+    },
+    {
+      "id": "TOLAR",
+      "label": "TOLAR",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Toller is a servant in the Rucastle household, described as being heavily intoxicated during the events."
+    },
+    {
+      "id": "MASTIFF",
+      "label": "MASTIFF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mastiff is a threatening dog owned by Mr. Rucastle, which symbolizes danger for Miss Hunter."
+    },
+    {
+      "id": "MRS. RUCASLTE",
+      "label": "MRS. RUCASLTE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Rucastle is the wife of Mr. Rucastle, who is mentioned in the context of the household dynamics and her absence during the story."
+    },
+    {
+      "id": "WINE-CELLAR",
+      "label": "WINE-CELLAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wine-cellar is a location within the Rucastle household that is mentioned as having a good strong lock, indicating its significance and security."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. RUCASLTE",
+      "target": "MR. RUCASLTE",
+      "weight": 6.0,
+      "description": "Mr. and Mrs. Rucastle share a marital relationship, suggesting collaboration in managing the household"
+    },
+    {
+      "source": "TOLAR",
+      "target": "MR. RUCASLTE",
+      "weight": 4.0,
+      "description": "Toller is a servant in the Rucastle household, indicating a relationship of employment and subservience"
+    },
+    {
+      "source": "TOLAR",
+      "target": "MASTIFF",
+      "weight": 1.0,
+      "description": "Toller is the only one with influence over the mastiff, and his drunken state suggests a precarious situation for Miss Hunter"
+    },
+    {
+      "source": "MR. RUCASLTE",
+      "target": "WINE-CELLAR",
+      "weight": 1.0,
+      "description": "Mr. Rucastle owns the wine-cellar in his house, which is described as secure and relevant to the plot"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Bennett and the Unfolding Mystery</text>
+  <text x="82" y="128" class="subtitle">Level 3 · Community 694 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community centers around Mr. Bennett, his fiancée Edith Presbury, and their relationship with a professor involved in a mysterious situation linked to a langur monkey. Bennett&#x27;s dual role as a medical assistant and researcher places him at the heart of th...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="601.44" x2="1009.22" y2="541.91" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1009.22" y1="541.91" x2="651.11" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1009.22" y1="541.91" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>BENNETT | PERSON | degree 12 | Bennett is a multifaceted character deeply intertwined in a narrative involving a professor, Sherlock Holmes, and various events of intrigue and concern. He holds a medical degree, which enables him to assist in treating the professor&#x27;s injuries and raises his alarm about the secrecy surrounding the incident that has afflicted the professor. This concern reflects his medical background and commitment to ensuring the professor&#x27;s well-being amidst troubling circumstances. In addition to his medi....</title><circle cx="1009.22" cy="541.91" r="18.84" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>EDITH PRESBURY | PERSON | degree 3 | Edith Presbury is Mr. Bennett&#x27;s fiancée, deeply worried about her father&#x27;s wellbeing and seeking help from Holmes.</title><circle cx="1710.00" cy="601.44" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LANGUR | PERSON | degree 3 | Langur is referred to as a great black-faced monkey of the Himalayan slopes, mentioned by Bennett as an important specimen in their conversation about rejuvenation.</title><circle cx="651.11" cy="180.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SEPTEMBER 4TH | EVENT | degree 2 | The date when Mr. Bennett observed the professor crawling down the passage in a terrifying manner.</title><circle cx="90.00" cy="1210.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1033.05" y="545.91" class="label">BENNETT</text><text x="1728.40" y="605.44" class="label">EDITH PRESBURY</text><text x="669.51" y="184.00" class="label">LANGUR</text></g>
+</svg>

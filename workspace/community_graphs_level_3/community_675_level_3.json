@@ -1,0 +1,35 @@
+{
+  "community": 675,
+  "level": 3,
+  "parent": 301,
+  "size": 2,
+  "title": "Gloucester Road Station and The Underground",
+  "summary": "The community is centered around Gloucester Road Station, a significant transport hub in a detective fiction narrative involving characters like Mycroft, Lestrade, and Sherlock Holmes. The station serves as a crucial meeting point for these characters as they coordinate their investigation. The Underground system is interconnected, facilitating their movement and operations related to the case.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "GLOUCESTER ROAD STATION",
+      "label": "GLOUCESTER ROAD STATION",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Gloucester Road Station serves as a significant transport hub in the context of a planned operation involving notable characters from the world of detective fiction. It is the meeting point for Mycroft, Lestrade, and Sherlock Holmes, where they coordinate their efforts regarding an ongoing investigation. This station not only functions as a meeting location but also marks the commencement of Holmes's operations related to the case at hand. As such, Gloucester Road Station plays a crucial role i..."
+    },
+    {
+      "id": "THE UNDERGROUND",
+      "label": "THE UNDERGROUND",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Underground refers to the London Underground railway system that plays a role in the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GLOUCESTER ROAD STATION",
+      "target": "THE UNDERGROUND",
+      "weight": 6.0,
+      "description": "Gloucester Road Station is part of the Underground system, relevant to underlining the investigation activities of Holmes."
+    }
+  ]
+}

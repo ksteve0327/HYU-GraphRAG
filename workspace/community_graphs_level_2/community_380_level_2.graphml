@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ARTHUR">
+      <data key="d0">ARTHUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">25</data>
+      <data key="d3">12</data>
+      <data key="d4">Arthur is a multifaceted character prominently linked to the Holder and Pycroft families, currently entangled in various troubling situations. He is identified as Mary Holder's cousin, and she firmly believes in his innocence amidst allegations of a crime leading to his imprisonment. Concurrently, Arthur is also recognized as Mr. Holder's son, who has observed suspicious behavior related to a missing coronet, thus becoming a key figure in the ongoing investigation.
+
+In addition to his familial ...</data>
+    </node>
+    <node id="BANKER">
+      <data key="d0">BANKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">The banker is a pivotal character who plays a significant role in a narrative centered around the theft of a coronet. He is depicted as a concerned individual, worried about the implications of the situation involving the stolen coronet. His anxiety is compounded by his familial connection, as he is the father of Arthur, a key figure in the investigation into the theft. This relationship adds a layer of complexity to the banker’s character, as he grapples with feelings of guilt regarding his so...</data>
+    </node>
+    <node id="MARY HOLDER">
+      <data key="d0">MARY HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Mary Holder is the niece of Mr. Holder, who is concerned about the situation surrounding her cousin Arthur and believes in his innocence.</data>
+    </node>
+    <node id="DRESSING-ROOM">
+      <data key="d0">DRESSING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The dressing-room serves as a pivotal location in the narrative surrounding the theft, marked by significant interactions involving key characters, notably Mary and Arthur. This space is not just a physical area; it becomes a backdrop for the unfolding drama related to the theft incident. Additionally, the dressing-room is highlighted as a site of disturbance experienced by Sherlock Holmes, suggesting that it plays a crucial role in the investigation or events leading to the theft. Overall, the...</data>
+    </node>
+    <node id="MRS. HAYES">
+      <data key="d0">MRS. HAYES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Hayes is a kind woman who takes care of Arthur while he is confined at the Fighting Cock.</data>
+    </node>
+    <node id="FRANCIS PROSPER">
+      <data key="d0">FRANCIS PROSPER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Francis Prosper is the green-grocer who delivers vegetables and is mentioned as being present during the events leading to the accusation against Arthur.</data>
+    </node>
+    <node id="LIFE-PRESERVER">
+      <data key="d0">LIFE-PRESERVER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The life-preserver is a weapon mentioned in the narrative used by Sir George Burnwell during a confrontation.</data>
+    </node>
+    <edge source="ARTHUR" target="BANKER">
+      <data key="d5">15.0</data>
+      <data key="d6">The banker experiences a deep sense of guilt over having accused his son, Arthur, highlighting the complex and emotional nature of their familial relationship. This tension suggests that the banker is invested in Arthur's well-being and is troubled by his son's actions and circumstances surrounding a valuable coronet. The banker’s concern for Arthur indicates a protective instinct, as he grapples with his accusations and the implications they may have on their relationship. This emotional turmo...</data>
+    </edge>
+    <edge source="ARTHUR" target="MARY HOLDER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mary Holder believes her cousin Arthur is innocent of the crime he is accused of, indicating a strong relationship of familial support</data>
+    </edge>
+    <edge source="ARTHUR" target="DRESSING-ROOM">
+      <data key="d5">7.0</data>
+      <data key="d6">Arthur discovers Mary's secretive behavior in the dressing-room which leads to his investigation</data>
+    </edge>
+    <edge source="ARTHUR" target="MRS. HAYES">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. Hayes cares for Arthur while he is held in the Fighting Cock</data>
+    </edge>
+    <edge source="ARTHUR" target="LIFE-PRESERVER">
+      <data key="d5">6.0</data>
+      <data key="d6">Arthur is involved in a confrontation with Sir George Burnwell during which the life-preserver was drawn, showing a direct connection to the event.</data>
+    </edge>
+    <edge source="MARY HOLDER" target="FRANCIS PROSPER">
+      <data key="d5">5.0</data>
+      <data key="d6">Mary Holder is aware of Francis Prosper, who may have witnessed crucial events related to the theft</data>
+    </edge>
+  </graph>
+</graphml>

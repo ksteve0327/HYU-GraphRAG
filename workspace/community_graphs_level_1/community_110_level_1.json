@@ -1,0 +1,139 @@
+{
+  "community": 110,
+  "level": 1,
+  "parent": 5,
+  "size": 9,
+  "title": "Trevor Community and Key Entities",
+  "summary": "The community surrounding Mr. Trevor reveals intricate relationships among key figures such as Victor Trevor, Dr. Fordham, and elements that symbolize their historical and emotional struggles. The interactions highlight themes of trust, betrayal, health crises, and familial legacy, all shaping the depth and complexity of their narratives.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "TREVOR",
+      "label": "TREVOR",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 5,
+      "description": "Mr. Trevor is a complex character marked by suspicion, concern for secrets, and emotional turmoil. Throughout the accounts, he displays a notable wariness towards the narrator, often preoccupied with the preservation of confidential matters. This characteristic is highlighted in his interactions, particularly after a conversation with Holmes, where his cordial demeanor is juxtaposed with an underlying sense of distrust. \n\nAdditionally, Mr. Trevor is depicted as a young man who bears the weight ..."
+    },
+    {
+      "id": "BEDDOES",
+      "label": "BEDDOES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Beddoes is a significant figure connected to Trevor and his family history. He is described as a person who received an invitation from Trevor's father to hunt on his preserves every autumn, establishing a bond with the Trevor family. This connection highlights Beddoes' longstanding relationship with the Trevors and suggests he has been a part of their narrative for some time.\n\nIn addition to his ties to the Trevor family, Beddoes is also associated with a more mysterious aspect of their story,..."
+    },
+    {
+      "id": "DR. FORDHAM",
+      "label": "DR. FORDHAM",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Doctor who attended to Victor Trevor's father during his illness following the shocking news delivered by a letter."
+    },
+    {
+      "id": "STROKE",
+      "label": "STROKE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The stroke suffered by Trevor's father as a result of the shocking news in the letter, representing a critical medical condition triggered by emotional distress."
+    },
+    {
+      "id": "BILLIARD-ROOM",
+      "label": "BILLIARD-ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The billiard-room is a notable location in Hurlstone, primarily associated with Reginald Musgrave, who visited this space to retrieve a novel. This room serves not only as a functional area for leisure activities but also highlights the social dynamics present in the narrative. It is also a setting within Mr. Trevor's residence, where he invites Sherlock Holmes and Victor for a cigar, reinforcing its role as a space of relaxation and social engagement. Thus, the billiard-room operates as both a..."
+    },
+    {
+      "id": "NORTH",
+      "label": "NORTH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The North is referred to as the region where the narrator travels back to assist Mr. Trevor."
+    },
+    {
+      "id": "FORDINGBRIDGE",
+      "label": "FORDINGBRIDGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fordingbridge is the location from which a crucial letter arrived, instigating a series of distressing events for Victor Trevor."
+    },
+    {
+      "id": "JAPANESE CABINET",
+      "label": "JAPANESE CABINET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Japanese cabinet serves as a vital element in the narrative, functioning both as a piece of furniture and a repository of important documents. Specifically, it is a location where Trevor's father meticulously stored significant papers associated with his past. Within this cabinet, the papers not only hold historical relevance but also serve as a crucial clue that helps propel the storyline forward. The dual role of the Japanese cabinet as a storage space and a narrative device underscores i..."
+    },
+    {
+      "id": "TERAI",
+      "label": "TERAI",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Terai is mentioned as a location where Trevor moved to engage in tea planting"
+    }
+  ],
+  "edges": [
+    {
+      "source": "TREVOR",
+      "target": "BEDDOES",
+      "weight": 13.0,
+      "description": "Trevor and Beddoes share a significant connection that is rooted in their past and intertwined with the figure of Hudson. Multiple descriptions highlight that Beddoes is linked to Trevor's history, particularly regarding Trevor's challenges. The suggested implication is that Beddoes may play a role in the problems Trevor is currently facing.\n\nFurthermore, both Mr. Trevor and Mr. Beddoes have established ties through Hudson, a mutual acquaintance who is familiar with both individuals. This conne..."
+    },
+    {
+      "source": "TREVOR",
+      "target": "NORTH",
+      "weight": 7.0,
+      "description": "The narrator travels North to assist Mr. Trevor after being called for help"
+    },
+    {
+      "source": "TREVOR",
+      "target": "FORDINGBRIDGE",
+      "weight": 7.0,
+      "description": "Trevor's father received a distressing letter bearing the Fordingbridge post-mark that had severe implications for Trevor and led to his father's illness."
+    },
+    {
+      "source": "DR. FORDHAM",
+      "target": "STROKE",
+      "weight": 7.0,
+      "description": "Dr. Fordham treated Trevor's father following his stroke, indicating a significant medical event directly impacting the family."
+    },
+    {
+      "source": "TREVOR",
+      "target": "DR. FORDHAM",
+      "weight": 6.0,
+      "description": "Dr. Fordham attended to Trevor's father, indicating a professional relationship in the context of a medical emergency following the traumatic events."
+    },
+    {
+      "source": "TREVOR",
+      "target": "BILLIARD-ROOM",
+      "weight": 5.0,
+      "description": "Mr. Trevor invites Holmes and Victor to the billiard-room after discussing sensitive topics, suggesting a transition from tension to a more relaxed social setting."
+    },
+    {
+      "source": "TREVOR",
+      "target": "JAPANESE CABINET",
+      "weight": 5.0,
+      "description": "The Japanese cabinet holds significant historical and personal relevance to Trevor. This cabinet is not merely a piece of furniture; it contains important papers and documents that could provide crucial insights into Trevor's current crisis. The contents of the cabinet are intertwined with another facet of Trevor’s life, suggesting that understanding these documents may illuminate the causes or background of his troubles. \n\nFurthermore, it is revealed that Trevor’s father stored vital documents..."
+    },
+    {
+      "source": "TREVOR",
+      "target": "STROKE",
+      "weight": 1.0,
+      "description": "The stroke of Trevor's father represents a critical point of distress for Trevor, intertwining the emotional threads of Trevor's narrative with his father's health."
+    },
+    {
+      "source": "TREVOR",
+      "target": "TERAI",
+      "weight": 1.0,
+      "description": "Trevor moved to the Terai to engage in tea planting after hearing Hudson's story"
+    }
+  ]
+}

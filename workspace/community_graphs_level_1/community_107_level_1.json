@@ -1,0 +1,117 @@
+{
+  "community": 107,
+  "level": 1,
+  "parent": 4,
+  "size": 7,
+  "title": "The Consultation Community",
+  "summary": "This community is centered around a doctor conducting consultations, particularly focusing on an older patient suffering from mysterious attacks. The relationships among key entities highlight concerns for the patient's health and the interactions within the medical environment of the consulting-room, waiting-room, and laboratory.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "THE DOCTOR",
+      "label": "THE DOCTOR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The doctor came to see a sick prisoner and inadvertently triggered the uprising by discovering hidden weapons."
+    },
+    {
+      "id": "THE PATIENT",
+      "label": "THE PATIENT",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The patient is an older gentleman suffering from mysterious attacks, whose son is very concerned about his health."
+    },
+    {
+      "id": "THE WAITING-ROOM",
+      "label": "THE WAITING-ROOM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The waiting-room is the location where patients are kept before their medical consultation and where the son originally waited."
+    },
+    {
+      "id": "THE CONSULTING-ROOM",
+      "label": "THE CONSULTING-ROOM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The consulting-room is where the doctor conducts consultations with patients."
+    },
+    {
+      "id": "THE SON",
+      "label": "THE SON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The son is deeply anxious for his father's health and preferred to wait outside during the consultation."
+    },
+    {
+      "id": "THE ATTACKS",
+      "label": "THE ATTACKS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The attacks are the mysterious episodes experienced by the patient that cause him to lose consciousness and awareness temporarily."
+    },
+    {
+      "id": "THE LABORATORY",
+      "label": "THE LABORATORY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The laboratory is a facility where medical tools and substances, such as nitrite of amyl, are stored for use in treating patients."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE PATIENT",
+      "target": "THE SON",
+      "weight": 9.0,
+      "description": "The son is the child of the patient and displays extreme concern regarding his father's health and well-being."
+    },
+    {
+      "source": "THE PATIENT",
+      "target": "THE ATTACKS",
+      "weight": 8.0,
+      "description": "The attacks are symptoms experienced by the patient, leading to consultations for treatment."
+    },
+    {
+      "source": "THE PATIENT",
+      "target": "THE DOCTOR",
+      "weight": 7.0,
+      "description": "The patient consults with the doctor regarding his mysterious health issues, discussing symptoms and treatments during appointments."
+    },
+    {
+      "source": "THE DOCTOR",
+      "target": "THE CONSULTING-ROOM",
+      "weight": 6.0,
+      "description": "The consulting-room is where the doctor sees and treats patients, including discussions about their health and symptoms."
+    },
+    {
+      "source": "THE SON",
+      "target": "THE WAITING-ROOM",
+      "weight": 5.0,
+      "description": "The son waited in the waiting-room while his father was in consultation with the doctor."
+    },
+    {
+      "source": "THE DOCTOR",
+      "target": "THE LABORATORY",
+      "weight": 5.0,
+      "description": "The doctor retrieves medical supplies from the laboratory to use for treating patients during consultations."
+    },
+    {
+      "source": "THE PATIENT",
+      "target": "THE WAITING-ROOM",
+      "weight": 3.0,
+      "description": "The patient originated from the waiting-room before entering the consulting-room."
+    },
+    {
+      "source": "THE WAITING-ROOM",
+      "target": "THE CONSULTING-ROOM",
+      "weight": 1.0,
+      "description": "The waiting-room serves as the transitional space before patients are brought into the consulting-room for their appointments."
+    }
+  ]
+}

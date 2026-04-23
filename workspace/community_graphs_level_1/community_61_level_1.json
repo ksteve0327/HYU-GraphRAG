@@ -1,0 +1,77 @@
+{
+  "community": 61,
+  "level": 1,
+  "parent": 0,
+  "size": 5,
+  "title": "Community of College of St. Luke's and Fortescue Scholarship",
+  "summary": "The community revolves around the College of St. Luke's, which serves as the educational institution where significant events related to the Fortescue Scholarship and the associated scandal involving Hilton Soames are unfolding. The interconnected relationships among key entities illustrate the potential ramifications of the examination incident and its relevance to academic integrity.",
+  "rank": 6.7,
+  "nodes": [
+    {
+      "id": "HILTON SOAMES",
+      "label": "HILTON SOAMES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Hilton Soames is a tutor and lecturer at the College of St. Luke's, who seeks Sherlock Holmes's help regarding a scandal at the college."
+    },
+    {
+      "id": "COLLEGE OF ST. LUKE'S",
+      "label": "COLLEGE OF ST. LUKE'S",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The College of St. Luke's is an educational institution where Hilton Soames works and where a significant incident related to an examination has occurred."
+    },
+    {
+      "id": "FORTESCUE SCHOLARSHIP",
+      "label": "FORTESCUE SCHOLARSHIP",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Fortescue Scholarship is a competitive examination event with strict confidentiality regarding its papers, which are intended to be kept secret to avoid unfair advantage."
+    },
+    {
+      "id": "THUCYDIDES",
+      "label": "THUCYDIDES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Thucydides is an ancient Greek historian whose work is used in the examination for the Fortescue Scholarship, specifically in a passage that candidates need to translate."
+    },
+    {
+      "id": "UNIVERSITY TOWN",
+      "label": "UNIVERSITY TOWN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The narrative mentions a university town where Sherlock Holmes and the narrator spend time, though the specific name is not provided."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HILTON SOAMES",
+      "target": "COLLEGE OF ST. LUKE'S",
+      "weight": 8.0,
+      "description": "Hilton Soames is a lecturer at the College of St. Luke's, thus relating him to the institution where the scandal occurred"
+    },
+    {
+      "source": "FORTESCUE SCHOLARSHIP",
+      "target": "COLLEGE OF ST. LUKE'S",
+      "weight": 8.0,
+      "description": "The Fortescue Scholarship is an examination held at the College of St. Luke's, connecting the event to the institution"
+    },
+    {
+      "source": "THUCYDIDES",
+      "target": "FORTESCUE SCHOLARSHIP",
+      "weight": 1.0,
+      "description": "Thucydides's work is part of the examination content for the Fortescue Scholarship"
+    },
+    {
+      "source": "UNIVERSITY TOWN",
+      "target": "COLLEGE OF ST. LUKE'S",
+      "weight": 1.0,
+      "description": "The College of St. Luke's is located in the university town where the events of the narrative take place"
+    }
+  ]
+}

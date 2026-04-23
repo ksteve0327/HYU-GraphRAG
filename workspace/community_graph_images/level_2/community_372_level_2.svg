@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Red-Headed League Community</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 372 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">The Red-Headed League is a unique organization linked to an intriguing case investigated by Sherlock Holmes. It was established to provide job opportunities for men with red hair, but it faced a short-lived existence. Key entities include the Morning Chronicl...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="444.84" x2="1179.59" y2="676.90" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1179.59" y1="676.90" x2="875.80" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1404.34" y1="1210.00" x2="1179.59" y2="676.90" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1179.59" y1="676.90" x2="90.00" y2="1155.45" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>RED-HEADED LEAGUE | ORGANIZATION | degree 10 | The Red-Headed League is a unique organization linked to a peculiar case being investigated by the famous detective Sherlock Holmes. It was established for the specific purpose of benefiting men with red hair, providing them with job opportunities that involved nominal services. The League was created following the bequest of Ezekiah Hopkins, who instituted it to offer salaries to individuals with this distinctive hair color. The Red-Headed League became notably associated with a prank involvi....</title><circle cx="1179.59" cy="676.90" r="17.23" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MORNING CHRONICLE | ORGANIZATION | degree 1 | The Morning Chronicle is a newspaper where the advertisement for the Red-headed League was published.</title><circle cx="1710.00" cy="444.84" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OCTOBER 9, 1890 | EVENT | degree 1 | The date when the Red-headed League was officially dissolved, as stated on the notice that Jabez Wilson found.</title><circle cx="875.80" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ENCYCLOPAEDIA BRITANNICA | EVENT | degree 1 | The Encyclopaedia Britannica is the work that Jabez Wilson was hired to copy out while working for the Red-headed League.</title><circle cx="90.00" cy="1155.45" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WILLIAM MORRIS | PERSON | degree 1 | William Morris was a solicitor who vacated a room formerly used by Jabez Wilson for his business</title><circle cx="1404.34" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1201.82" y="680.90" class="label">RED-HEADED LEAGUE</text></g>
+</svg>

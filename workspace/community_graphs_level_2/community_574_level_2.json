@@ -1,0 +1,105 @@
+{
+  "community": 574,
+  "level": 2,
+  "parent": 224,
+  "size": 7,
+  "title": "The Baskerville Legend Community",
+  "summary": "The community surrounding the Baskerville legend centers on key figures such as Hugo Baskerville, the maiden, the night shepherd, and associated locations that define the narrative of the curse affecting the Baskerville lineage. The entities are interconnected through events of tragedy, kidnapping, and supernatural occurrences that shape the haunting legacy of the Hound of the Baskervilles.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "HUGO BASKERVILLE",
+      "label": "HUGO BASKERVILLE",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 3,
+      "description": "Hugo Baskerville is a character integral to the legendary tale of the Hound of the Baskervilles, known for embodying the legacy of tragedy that haunts his family. He is depicted as a figure shrouded in mystery and malevolence, becoming furious upon discovering that his captive has gone missing. This fury leads to a supernatural encounter on the desolate moors, where he meets a grim fate, ultimately found dead. Hugo Baskerville's actions and the subsequent events are crucial in establishing the ..."
+    },
+    {
+      "id": "THE MAIDEN",
+      "label": "THE MAIDEN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The unnamed maiden in the Baskerville legend is the daughter of a yeoman who was captured by Hugo Baskerville, triggering the events of the curse."
+    },
+    {
+      "id": "NIGHT SHEPHERD",
+      "label": "NIGHT SHEPHERD",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The night shepherd witnesses the chase between Hugo Baskerville and the maid, and describes the supernatural events to the revellers."
+    },
+    {
+      "id": "THE GREAT REBELLION",
+      "label": "THE GREAT REBELLION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Great Rebellion refers to a significant historical event during which Hugo Baskerville lived and is mentioned in relation to the Baskerville family's legend."
+    },
+    {
+      "id": "DINING-HALL",
+      "label": "DINING-HALL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dining-hall is the location where Hugo Baskerville became enraged after discovering the maid's escape."
+    },
+    {
+      "id": "BLACK MARE",
+      "label": "BLACK MARE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hugo Baskerville's black mare is the horse he rides during his pursuit of the maid."
+    },
+    {
+      "id": "HOUNDS",
+      "label": "HOUNDS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hounds are the dogs that are released by Hugo Baskerville to track the maid down."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HUGO BASKERVILLE",
+      "target": "THE MAIDEN",
+      "weight": 8.0,
+      "description": "Hugo Baskerville kidnapped the maiden, leading to the conflict that is central to the legend of the Baskervilles."
+    },
+    {
+      "source": "HUGO BASKERVILLE",
+      "target": "BLACK MARE",
+      "weight": 8.0,
+      "description": "Hugo Baskerville rode his black mare during the pursuit of the maid across the moors."
+    },
+    {
+      "source": "HUGO BASKERVILLE",
+      "target": "HOUNDS",
+      "weight": 7.0,
+      "description": "Hugo Baskerville commanded the hounds to track down the maid after she escaped."
+    },
+    {
+      "source": "HUGO BASKERVILLE",
+      "target": "DINING-HALL",
+      "weight": 6.0,
+      "description": "Hugo Baskerville's furious declaration took place in the dining-hall before he pursued the maid."
+    },
+    {
+      "source": "NIGHT SHEPHERD",
+      "target": "HUGO BASKERVILLE",
+      "weight": 5.0,
+      "description": "The night shepherd witnessed Hugo Baskerville during the chase and provided an account of the events to the revellers."
+    },
+    {
+      "source": "HUGO BASKERVILLE",
+      "target": "THE GREAT REBELLION",
+      "weight": 4.0,
+      "description": "Hugo Baskerville's actions and the curse are set against the backdrop of The Great Rebellion, indicating the historical context of his legend."
+    }
+  ]
+}

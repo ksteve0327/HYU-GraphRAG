@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ELSIE">
+      <data key="d0">ELSIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Elsie is a woman entangled in a tumultuous past marked by fear and unexpected connections. She has recently experienced a fainting episode, triggered by a mysterious paper, which has left her living in a state of terror. This incident appears to rekindle unsettling memories or emotions associated with her past.
+
+Elsie is notably linked to Abe Slaney, a man with whom she shares a significant, though complicated, history. They were once engaged, but Elsie chose to marry an Englishman in an effort...</data>
+    </node>
+    <node id="UNKNOWN FOLK">
+      <data key="d0">UNKNOWN FOLK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The group referred to as unknown folk who seem to pose a threat to Elsie and Hilton Cubitt.</data>
+    </node>
+    <node id="PATRICK">
+      <data key="d0">PATRICK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Patrick is Elsie's father who was the boss of a gang in Chicago and invented a code used by the gang.</data>
+    </node>
+    <edge source="ELSIE" target="PATRICK">
+      <data key="d5">5.0</data>
+      <data key="d6">Patrick is the father of Elsie and was involved in a criminal gang, influencing her upbringing and choices.</data>
+    </edge>
+    <edge source="ELSIE" target="UNKNOWN FOLK">
+      <data key="d5">1.0</data>
+      <data key="d6">The unknown folk are believed to be a potential threat to Elsie, causing her distress.</data>
+    </edge>
+  </graph>
+</graphml>

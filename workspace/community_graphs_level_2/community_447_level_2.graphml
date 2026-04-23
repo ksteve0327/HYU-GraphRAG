@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JAMES RYDER">
+      <data key="d0">JAMES RYDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">James Ryder is the upper-attendant at the Hotel Cosmopolitan, where he plays a significant role in managing the operations and services of the establishment. In addition to his duties at the hotel, he has shown a keen interest in tracing some geese that were previously sold by Mrs. Oakshott. This personal pursuit indicates a curiosity and concern for the well-being of the animals, highlighting Ryder's multifaceted character beyond his professional responsibilities.
+
+Furthermore, Ryder's positio...</data>
+    </node>
+    <node id="CATHERINE CUSACK">
+      <data key="d0">CATHERINE CUSACK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Catherine Cusack serves as the waiting-maid for the Countess of Morcar. In this capacity, she plays a significant role in the unfolding events surrounding a robbery. Specifically, she is instrumental in informing Ryder about a blue stone that is linked to the crime. Additionally, Catherine was present to witness the aftermath of the robbery, indicating her proximity to the incident and her potential insights into the details surrounding the event. Her observations and knowledge make her a key f...</data>
+    </node>
+    <node id="GAS-LIGHT">
+      <data key="d0">GAS-LIGHT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gas-light is a source of illumination in the market-place where the initial inquiry took place.</data>
+    </node>
+    <edge source="JAMES RYDER" target="CATHERINE CUSACK">
+      <data key="d5">5.0</data>
+      <data key="d6">Catherine Cusack witnessed the aftermath of the robbery after James Ryder raised the alarm</data>
+    </edge>
+    <edge source="JAMES RYDER" target="GAS-LIGHT">
+      <data key="d5">3.0</data>
+      <data key="d6">James Ryder was initially questioned under the light of the gas-light in the market-place</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HIGH GABLE">
+      <data key="d0">HIGH GABLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">High Gable is a notable old Jacobean grange located near the site of the tragic events involving a character named Garcia. The house is distinctive for its curious inhabitants and serves as the residence of Henderson and his household. This English country house is marked by a large staff and intricate family dynamics, which contribute to its unique atmosphere.
+
+Moreover, High Gable plays a central role in a legal case surrounding the murder of Garcia, indicating its significance beyond just be...</data>
+    </node>
+    <node id="MR. HENDERSON">
+      <data key="d0">MR. HENDERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Henderson is the owner of High Gable, a property characterized by its curious nature, suggesting that he is a man likely involved in unusual adventures. His interests and activities remain somewhat enigmatic, indicating that he may engage in pursuits that others might find unconventional. Furthermore, Mr. Henderson's name appears in a telegram that hints at a potential connection to events or activities surrounding Wisteria Lodge. This suggests that he may have relevance in a broader contex...</data>
+    </node>
+    <node id="MR. LUCAS">
+      <data key="d0">MR. LUCAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Lucas is described as Henderson's wily and suave secretary, potentially linked to the mysteries surrounding Garcia's death.</data>
+    </node>
+    <node id="GUILDHORD ASSIZES">
+      <data key="d0">GUILDHORD ASSIZES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Guildford Assizes is the legal event mentioned where the case regarding the conspiracy and murder may be tried.</data>
+    </node>
+    <edge source="HIGH GABLE" target="MR. HENDERSON">
+      <data key="d5">9.0</data>
+      <data key="d6">Mr. Henderson is the owner of High Gable, which is central to the investigation and linked to Garcia's death.</data>
+    </edge>
+    <edge source="HIGH GABLE" target="GUILDHORD ASSIZES">
+      <data key="d5">7.0</data>
+      <data key="d6">The legal proceedings concerning the events surrounding Garcia will take place at the Guildford Assizes involving the tenants of High Gable.</data>
+    </edge>
+    <edge source="HIGH GABLE" target="MR. LUCAS">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Lucas, being part of the High Gable household, is likely involved in the mysteries linked to the case surrounding Garcia's death.</data>
+    </edge>
+    <edge source="MR. HENDERSON" target="MR. LUCAS">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Lucas is closely associated with Mr. Henderson, indicating a potential collaboration in dealings at High Gable.</data>
+    </edge>
+  </graph>
+</graphml>

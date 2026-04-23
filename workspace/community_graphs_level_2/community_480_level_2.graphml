@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LUCY FERRIER">
+      <data key="d0">LUCY FERRIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">7</data>
+      <data key="d4">Lucy Ferrier is a pivotal character in the narrative, recognized primarily as the adopted daughter of John Ferrier. Initially, she is introduced as a little girl who, along with John, is rescued by a group known as the killing team of travelers. Following this rescue, John Ferrier adopts her, leading to a close and significant bond between them.
+
+As she grows, Lucy Ferrier is depicted as a frank and wholesome individual who captures the affections of Jefferson Hope, another key figure in the st...</data>
+    </node>
+    <node id="JEFFERSON HOPES">
+      <data key="d0">JEFFERSON HOPES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Jefferson Hopes is a young man who is familiar with John Ferrier and expresses concern for Lucy Ferrier’s safety during a cattle incident.</data>
+    </node>
+    <node id="LOOKING FOR A RING">
+      <data key="d0">LOOKING FOR A RING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The event of searching for Lucy's ring is a significant plot point that represents memory and loss.</data>
+    </node>
+    <node id="YOUNG STANGERSON">
+      <data key="d0">YOUNG STANGERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Young Stangerson is a rival suitor of Lucy Ferrier who shot her father, indicating a claim to her.</data>
+    </node>
+    <edge source="LUCY FERRIER" target="JEFFERSON HOPES">
+      <data key="d5">7.0</data>
+      <data key="d6">Jefferson Hopes expresses concern for Lucy Ferrier's safety and knows her father, John Ferrier</data>
+    </edge>
+    <edge source="LUCY FERRIER" target="LOOKING FOR A RING">
+      <data key="d5">7.0</data>
+      <data key="d6">The search for Lucy's ring represents the speaker's desperation and connection to Lucy's memory.</data>
+    </edge>
+    <edge source="LUCY FERRIER" target="YOUNG STANGERSON">
+      <data key="d5">5.0</data>
+      <data key="d6">Young Stangerson attempted to claim Lucy Ferrier due to his involvement in her father's death</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,91 @@
+{
+  "community": 542,
+  "level": 2,
+  "parent": 210,
+  "size": 6,
+  "title": "Bartholomew Sholto and the Mysterious Crime at Upper Norwood",
+  "summary": "This community revolves around the figure of Bartholomew Sholto, his tragic death, and its implications in the context of a mysterious crime. The relationships with his family, particularly with Major John Sholto and Lal Rao, the Indian butler, highlight the tensions and intrigue surrounding the investigation and discovery of the treasure linked to Bartholomew. The role of moonlight symbolizes the dark atmosphere of the events and adds to the narrative’s mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BARTHOLOMEW SHOLTO",
+      "label": "BARTHOLOMEW SHOLTO",
+      "type": "PERSON",
+      "degree": 18,
+      "frequency": 5,
+      "description": "Bartholomew Sholto is a significant character linked to the narrative surrounding a mysterious crime and treasure. He is the twin brother of Thaddeus Sholto and the son of Major John Sholto. In the unfolding events, Bartholomew becomes central to the mystery, evidenced by a chilling portrayal of his face seen through a key-hole, suggesting his pivotal role.\n\nBartholomew is closely associated with Jonathan Small, further entwining him in the criminal activities that occur within the plot. His co..."
+    },
+    {
+      "id": "MAJOR JOHN SHOLTO",
+      "label": "MAJOR JOHN SHOLTO",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Major John Sholto, a retired officer of the Indian army, lived in Pondicherry Lodge and had a considerable sum of money and valuable curiosities upon his return from India."
+    },
+    {
+      "id": "LAL RAO",
+      "label": "LAL RAO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Lal Rao is an Indian butler who was arrested in connection with the investigation of Bartholomew Sholto's death."
+    },
+    {
+      "id": "MOONLIGHT",
+      "label": "MOONLIGHT",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Moonlight plays a crucial role in the atmosphere of the scene involving Hilton Cubitt. It provides illumination that allows Cubitt to observe a shadowy figure, enhancing the sense of mystery and intrigue. The soft glow of the moonlight streaming into the room adds a dramatic effect at a critical moment, intensifying the unfolding events. This illumination not only highlights the fear and tension in the environment but also serves to focus the attention on the emotional and psychological stakes ..."
+    },
+    {
+      "id": "INDIAN ARMY",
+      "label": "INDIAN ARMY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Indian Army is the military force of India, from which Major John Sholto retired after serving as a major."
+    },
+    {
+      "id": "MYSTERIOUS BUSINESS AT UPPER NORWOOD",
+      "label": "MYSTERIOUS BUSINESS AT UPPER NORWOOD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The event refers to the investigation and discovery of Bartholomew Sholto's death, which was reported in the newspaper."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MAJOR JOHN SHOLTO",
+      "target": "BARTHOLOMEW SHOLTO",
+      "weight": 9.0,
+      "description": "Major John Sholto is the father of Bartholomew Sholto, raising him alongside his brother."
+    },
+    {
+      "source": "MAJOR JOHN SHOLTO",
+      "target": "INDIAN ARMY",
+      "weight": 6.0,
+      "description": "Major John Sholto served as a major in the Indian Army before retiring to Upper Norwood."
+    },
+    {
+      "source": "LAL RAO",
+      "target": "BARTHOLOMEW SHOLTO",
+      "weight": 5.0,
+      "description": "Lal Rao was arrested as part of the investigation surrounding Bartholomew Sholto's death"
+    },
+    {
+      "source": "MOONLIGHT",
+      "target": "BARTHOLOMEW SHOLTO",
+      "weight": 1.0,
+      "description": "The ominous presence of moonlight enhances the eerie atmosphere surrounding the discovery of Bartholomew Sholto's condition, highlighting the dramatic setting."
+    },
+    {
+      "source": "MYSTERIOUS BUSINESS AT UPPER NORWOOD",
+      "target": "BARTHOLOMEW SHOLTO",
+      "weight": 1.0,
+      "description": "The investigation into Bartholomew Sholto's death forms the crux of the \"Mysterious Business at Upper Norwood\""
+    }
+  ]
+}

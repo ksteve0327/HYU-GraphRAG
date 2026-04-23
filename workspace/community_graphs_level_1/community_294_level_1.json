@@ -1,0 +1,131 @@
+{
+  "community": 294,
+  "level": 1,
+  "parent": 39,
+  "size": 8,
+  "title": "Violet Hunter and Westaway's Employment Network",
+  "summary": "The community revolves around Violet Hunter's search for employment as a governess, with significant interactions involving Westaway's agency, Miss Stoper, and a Mystery Gentleman who offers her a job. Key relationships highlight the employment dynamics and support structures available to women seeking work in this narrative.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "VIOLET HUNTER",
+      "label": "VIOLET HUNTER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Violet Hunter is a young lady currently in search of employment as a governess. She has recently lost her previous position due to the relocation of her employer, Colonel Spence Munro. In her pursuit of a new role, Violet has received an offer for a new position as a governess. To ensure that she is making the right decision, she seeks the advice of the renowned detective Sherlock Holmes regarding her situation. This indicates her desire to secure a stable future and highlights her proactive ap..."
+    },
+    {
+      "id": "WESTAWAY'S",
+      "label": "WESTAWAY'S",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Westaway's is a well-known agency for governesses located in the West End, where Violet Hunter sought employment."
+    },
+    {
+      "id": "MISS STOPER",
+      "label": "MISS STOPER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Miss Stoper is the manager of Westaway's agency, where she plays a crucial role in assisting women seeking employment. As the manageress, she is responsible for overseeing the agency's operations and is actively involved in consulting with job-seeking ladies. Her position indicates that she not only manages the administrative aspects of the agency but also engages directly with clients, providing guidance and support during their job search process. The narrator of the story visits this agency ..."
+    },
+    {
+      "id": "MYSTERY GENTLEMAN",
+      "label": "MYSTERY GENTLEMAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A stout, smiling gentleman at Westaway's who is enthusiastic about hiring Violet Hunter as a governess."
+    },
+    {
+      "id": "COLONEL SPENCE MUNRO",
+      "label": "COLONEL SPENCE MUNRO",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Colonel Spence Munro is a military officer who previously employed Violet Hunter as a governess before moving to Halifax, Nova Scotia."
+    },
+    {
+      "id": "MONTAGUE PLACE",
+      "label": "MONTAGUE PLACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Montague Place is the location from which a letter was sent to Sherlock Holmes, concerning a governess's job offer to Violet Hunter."
+    },
+    {
+      "id": "HALIFAX",
+      "label": "HALIFAX",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Halifax is a city in Nova Scotia, Canada, where Colonel Spence Munro moved along with his children."
+    },
+    {
+      "id": "OFFER",
+      "label": "OFFER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The offer made by the Mystery Gentleman to hire Violet Hunter at a salary of £100 a year, which she considers too good to be true."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VIOLET HUNTER",
+      "target": "WESTAWAY'S",
+      "weight": 8.0,
+      "description": "Violet Hunter is seeking employment through the governess agency, Westaway's"
+    },
+    {
+      "source": "VIOLET HUNTER",
+      "target": "COLONEL SPENCE MUNRO",
+      "weight": 7.0,
+      "description": "Violet Hunter was previously employed as a governess by Colonel Spence Munro before he relocated to Halifax"
+    },
+    {
+      "source": "COLONEL SPENCE MUNRO",
+      "target": "HALIFAX",
+      "weight": 5.0,
+      "description": "Colonel Spence Munro moved to Halifax, Nova Scotia, taking his children with him"
+    },
+    {
+      "source": "MYSTERY GENTLEMAN",
+      "target": "WESTAWAY'S",
+      "weight": 5.0,
+      "description": "The Mystery Gentleman is a client or representative involved in the hiring process at Westaway's"
+    },
+    {
+      "source": "WESTAWAY'S",
+      "target": "MISS STOPER",
+      "weight": 4.0,
+      "description": "Miss Stoper manages the governess agency, Westaway's, where Violet Hunter is seeking employment"
+    },
+    {
+      "source": "VIOLET HUNTER",
+      "target": "MISS STOPER",
+      "weight": 3.0,
+      "description": "Violet Hunter interacts with Miss Stoper while seeking employment opportunities at Westaway's"
+    },
+    {
+      "source": "VIOLET HUNTER",
+      "target": "MONTAGUE PLACE",
+      "weight": 1.0,
+      "description": "The letter sent by Violet Hunter was dated from Montague Place, linking her directly to that location."
+    },
+    {
+      "source": "VIOLET HUNTER",
+      "target": "MYSTERY GENTLEMAN",
+      "weight": 1.0,
+      "description": "The Mystery Gentleman expresses interest in hiring Violet Hunter at Westaway's"
+    },
+    {
+      "source": "MYSTERY GENTLEMAN",
+      "target": "OFFER",
+      "weight": 1.0,
+      "description": "The Mystery Gentleman made an offer to Violet Hunter to hire her as a governess with a salary of £100 a year"
+    }
+  ]
+}

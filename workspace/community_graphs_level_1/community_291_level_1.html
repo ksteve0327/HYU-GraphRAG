@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 291 - The Case of Miss Dunbar and Thor Bridge</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 291 - The Case of Miss Dunbar and Thor Bridge</h1>
+    <div class="meta">Level 1 · Community 291 · Original size 24 · Rendered nodes 24 · Rendered edges 37 · Rank 7.50</div>
+    <p class="summary">The community centers around a complex murder investigation involving Miss Dunbar, Mr. Gibson, and the tragic events leading to Mrs. Gibson&#x27;s death, particularly near the notable site, Thor Bridge. Their intertwined relationships and the significant influences of various characters orchestrate an intricate narrative of innocence, jealousy, and crime.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 291, "level": 1, "parent": 39, "size": 24, "title": "The Case of Miss Dunbar and Thor Bridge", "summary": "The community centers around a complex murder investigation involving Miss Dunbar, Mr. Gibson, and the tragic events leading to Mrs. Gibson's death, particularly near the notable site, Thor Bridge. Their intertwined relationships and the significant influences of various characters orchestrate an intricate narrative of innocence, jealousy, and crime.", "rank": 7.5, "nodes": [{"id": "MISS DUNBAR", "label": "MISS DUNBAR", "type": "PERSON", "degree": 22, "frequency": 9, "description": "Miss Dunbar is a beautiful young woman intricately tied to a serious criminal case involving Mr. Neil Gibson and the alleged murder of Mrs. Gibson. She is portrayed with a noble character and exerts a powerful influence over Mr. Gibson, which complicates the dynamics of the investigation. While some may question her relationships and their relevance to the case, her innocence is steadfastly asserted by her supporters, and she is viewed as an innocent victim ensnared in the tragic circumstances ..."}, {"id": "MR. GIBSON", "label": "MR. GIBSON", "type": "PERSON", "degree": 12, "frequency": 4, "description": "Mr. Gibson is depicted as a complex character intertwined with various emotional and interpersonal dynamics. He is introduced as Mrs. Gibson's husband, which establishes his role in the domestic sphere. Portrayed as a strong and self-contained man, he is characterized by a deep concern regarding a significant event that is likely impacting his family.\n\nIn the discussions surrounding a case with Sherlock Holmes, Mr. Gibson emerges as a millionaire whose emotionally intense personality manifests ..."}, {"id": "THOR BRIDGE", "label": "THOR BRIDGE", "type": "GEO", "degree": 8, "frequency": 3, "description": "Thor Bridge is a site of notable significance due to its association with key events in both Miss Dunbar's case and Mrs. Gibson's death. The location became particularly relevant during the investigation of Miss Dunbar, where a tragic incident unfolded, prompting a thorough examination of the circumstances surrounding her demise. Additionally, Thor Bridge was tied to the events leading up to Mrs. Gibson's death, marking it as a focal point in the respective murder investigations. This connectio..."}, {"id": "MRS. GIBSON", "label": "MRS. GIBSON", "type": "PERSON", "degree": 8, "frequency": 2, "description": "Mrs. Gibson is the central figure in a case that has garnered significant attention due to the circumstances surrounding her death. Her demise acts as the catalyst for an ongoing investigation that delves into the events leading to her untimely end. The investigation closely ties her to both Neil Gibson and Miss Dunbar, suggesting that their relationships or interactions may be pivotal in uncovering the truth about what transpired.\n\nThe particulars of Mrs. Gibson's death are shrouded in mystery..."}, {"id": "NEIL GIBSON", "label": "NEIL GIBSON", "type": "PERSON", "degree": 8, "frequency": 3, "description": "Neil Gibson is a multifaceted character embroiled in a complex narrative marked by allegations and public perception. Accused of a crime, he is suspected of harboring harmful intentions towards his wife, prompting scrutiny regarding his possible involvement in nefarious activities. This serious accusation paints Gibson in a dubious light, raising questions about his moral character and intentions.\n\nBeyond the personal turmoil, Neil Gibson is portrayed as a millionaire with substantial success i..."}, {"id": "THE PROBLEM OF THOR BRIDGE", "label": "THE PROBLEM OF THOR BRIDGE", "type": "EVENT", "degree": 4, "frequency": 1, "description": "The Problem of Thor Bridge is a narrative in which Sherlock Holmes investigates the tragic end of Neil Gibson's wife."}, {"id": "GOLD KING", "label": "GOLD KING", "type": "PERSON", "degree": 4, "frequency": 2, "description": "The Gold King is a wealthy individual deeply engaged in large-scale business affairs that significantly impact both communities and nations. Recognizing the influence of others on his actions, he navigates a complex landscape of relationships, balancing various interests and responsibilities inherent in his position. \n\nAdditionally, the Gold King's personal life is characterized by intricate dynamics, particularly concerning his interactions with family members. He has a wife and a governess, s..."}, {"id": "PISTOL", "label": "PISTOL", "type": "ORGANIZATION", "degree": 3, "frequency": 1, "description": "The pistol found in Miss Dunbar's room is a crucial piece of evidence related to the investigation of Mrs. Gibson's death."}, {"id": "GAME-KEEPER", "label": "GAME-KEEPER", "type": "PERSON", "degree": 2, "frequency": 1, "description": "The game-keeper discovered the body of the deceased woman near Thor Bridge, playing a role in the investigation by providing witnesses' accounts."}, {"id": "MARLOW BATES", "label": "MARLOW BATES", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Marlow Bates is the nervous manager of Mr. Gibson's estate, who expresses concern about his employer's character and intentions."}, {"id": "J. NEIL GIBSON", "label": "J. NEIL GIBSON", "type": "PERSON", "degree": 2, "frequency": 1, "description": "J. Neil Gibson is a powerful financial figure and the client of Sherlock Holmes, pleading for help regarding the wrongful accusations against Miss Dunbar."}, {"id": "MR. JOYCE CUMMINGS", "label": "MR. JOYCE CUMMINGS", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Mr. Joyce Cummings is a barrister entrusted with the defense of Miss Dunbar."}, {"id": "BRIDGE", "label": "BRIDGE", "type": "GEO", "degree": 2, "frequency": 3, "description": "The bridge plays a pivotal role in the context of the Thor Bridge mystery, serving as a crucial setting for key events within the case. It is identified as a significant meeting point for the characters Miss Dunbar and Mrs. Gibson, where they engage with each other relevant to the unfolding narrative. Additionally, this bridge is directly tied to the timeline of the murder, as it is revealed that it was raised by six during critical moments when a suspect might have escaped. \n\nThis setting not ..."}, {"id": "THOR MERE", "label": "THOR MERE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Thor Mere is the body of water adjacent to Thor Bridge, where the deceased was found, making it significant to the investigation."}, {"id": "GRAND OLD MANOR HOUSE", "label": "GRAND OLD MANOR HOUSE", "type": "GEO", "degree": 1, "frequency": 1, "description": "The grand old manor house serves as the primary setting for the tragic events surrounding Miss Dunbar's case."}, {"id": "CHARITIES", "label": "CHARITIES", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Public charities are mentioned as a facade that Mr. Gibson uses to cover his private misdeeds."}, {"id": "THE GOLD KING", "label": "THE GOLD KING", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The Gold King is a wealthy character, presumably involved in a scandal or conflict, characterized by his outbursts and complex emotions."}, {"id": "BATES", "label": "BATES", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Bates is a character mentioned in relation to Mr. Gibson, suggesting he may have provided relevant information about Gibson's relationships."}, {"id": "THE ACCUSED WOMAN", "label": "THE ACCUSED WOMAN", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The accused woman is the subject of the case being investigated and is connected to the emotions and relationships discussed."}, {"id": "ISADORA PERSANO", "label": "ISADORA PERSANO", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Isadora Persano is a well-known journalist and duelist featured in the unfinished cases recounted by John H. Watson."}, {"id": "MARIA PINTO", "label": "MARIA PINTO", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Maria Pinto is the wife of the Gold King, originally from Brazil and the daughter of a government official in Manaos."}, {"id": "MISS GRACE DUNBAR", "label": "MISS GRACE DUNBAR", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Miss Grace Dunbar is the governess to the Gold King's two children who becomes the object of the Gold King's affection."}, {"id": "STONE BRIDGE", "label": "STONE BRIDGE", "type": "GEO", "degree": 1, "frequency": 1, "description": "The stone bridge is a notable geographical feature at Thor Place, where significant events of the investigation occurred, including the location of Mrs. Gibson's body."}, {"id": "ALICIA", "label": "ALICIA", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The cutter Alicia is a ship that mysteriously sailed into a patch of mist and was never heard from again."}], "edges": [{"source": "NEIL GIBSON", "target": "MISS DUNBAR", "weight": 14.0, "description": "Neil Gibson is currently engaged in efforts to clear the name of Miss Dunbar, firmly asserting her innocence in a matter that has drawn attention. His motivations concerning Miss Dunbar are pivotal to the ongoing investigation, indicating that their relationship may be complex. As Gibson works to exonerate Dunbar, the nuances of their connection could play a significant role in how their interactions are perceived and analyzed within the context of the investigation. This suggests a depth to hi..."}, {"source": "MISS DUNBAR", "target": "MR. GIBSON", "weight": 13.0, "description": "Miss Dunbar and Mr. Gibson share a complex relationship that significantly impacts Mr. Gibson's actions and decisions. Miss Dunbar wields considerable influence over him, suggesting that her interactions and opinions play a crucial role in shaping his behavior. Moreover, Miss Dunbar is aware of Mr. Gibson's concerns regarding Mrs. Gibson, indicating that their interactions are not solely personal but are also influenced by external circumstances involving third parties. \n\nDespite the evident in..."}, {"source": "THE GOLD KING", "target": "MR. GIBSON", "weight": 10.0, "description": "The Gold King and Mr. Gibson are likely the same person; Mr. Gibson's identity as a millionaire is reinforced by his title as \"The Gold King\""}, {"source": "MRS. GIBSON", "target": "PISTOL", "weight": 9.0, "description": "The pistol is directly linked to Mrs. Gibson's tragic death, serving as a piece of evidence in the case"}, {"source": "MRS. GIBSON", "target": "THOR BRIDGE", "weight": 9.0, "description": "Mrs. Gibson's death occurred at Thor Bridge, making it a key location in the case"}, {"source": "GOLD KING", "target": "MARIA PINTO", "weight": 8.0, "description": "The Gold King was in love with Maria Pinto, whom he married while gold-hunting in Brazil"}, {"source": "MRS. GIBSON", "target": "NEIL GIBSON", "weight": 8.0, "description": "Mrs. Gibson's relationship with Neil Gibson is central to the investigation, as he is suspected of having a motive for her death"}, {"source": "J. NEIL GIBSON", "target": "MISS DUNBAR", "weight": 8.0, "description": "J. Neil Gibson is advocating for Miss Dunbar's innocence to Sherlock Holmes, thus showing his concern and involvement with her case."}, {"source": "MISS DUNBAR", "target": "PISTOL", "weight": 8.0, "description": "The pistol was found among Miss Dunbar's belongings, indicating a possible implication in the investigation of Mrs. Gibson's death"}, {"source": "MISS DUNBAR", "target": "MRS. GIBSON", "weight": 8.0, "description": "Miss Dunbar was in contact with Mrs. Gibson and was present at Thor Bridge on the night of her death"}, {"source": "GOLD KING", "target": "MISS DUNBAR", "weight": 7.0, "description": "The Gold King feels a powerful influence from Miss Dunbar which leads to complex feelings of jealousy from his wife"}, {"source": "MRS. GIBSON", "target": "MR. GIBSON", "weight": 7.0, "description": "Mrs. Gibson is the wife of Mr. Gibson, whose relationship is affected by her tragic death"}, {"source": "MRS. GIBSON", "target": "STONE BRIDGE", "weight": 7.0, "description": "Mrs. Gibson's body was discovered near the stone bridge at Thor Place, marking a key location in the investigation"}, {"source": "MISS DUNBAR", "target": "MR. JOYCE CUMMINGS", "weight": 7.0, "description": "Mr. Joyce Cummings is the barrister working to defend Miss Dunbar in her legal challenges"}, {"source": "GOLD KING", "target": "MISS GRACE DUNBAR", "weight": 7.0, "description": "The Gold King developed passionate feelings for Miss Grace Dunbar, his children's governess"}, {"source": "MISS DUNBAR", "target": "THOR BRIDGE", "weight": 7.0, "description": "Miss Dunbar is a key figure in the Thor Bridge case, ultimately becoming a victim within the plot"}, {"source": "MARIA PINTO", "target": "GOLD KING", "weight": 7.0, "description": "Maria Pinto remains devoted to the Gold King despite their differences"}, {"source": "NEIL GIBSON", "target": "THE PROBLEM OF THOR BRIDGE", "weight": 7.0, "description": "Neil Gibson is central to the events described in 'The Problem of Thor Bridge', particularly regarding the tragic end of his wife."}, {"source": "MARLOW BATES", "target": "MR. GIBSON", "weight": 7.0, "description": "Marlow Bates is the manager of Mr. Gibson's estate and expresses strong negative feelings towards him"}, {"source": "GRAND OLD MANOR HOUSE", "target": "MISS DUNBAR", "weight": 7.0, "description": "The grand old manor house is where the events leading to Miss Dunbar's accusations and eventual tragedy took place."}, {"source": "THOR BRIDGE", "target": "MISS DUNBAR", "weight": 7.0, "description": "The case surrounding the murder of Miss Dunbar is intricately linked to Thor Bridge, a location that plays a crucial role in the investigation. It is suspected that the murder of Miss Dunbar occurred in proximity to Thor Bridge, establishing a direct connection between the site and the crime. Additionally, Thor Bridge was a significant location where Miss Dunbar was present during various key events related to the criminal case, further emphasizing its importance in the narrative of her murder...."}, {"source": "BRIDGE", "target": "THOR BRIDGE", "weight": 7.0, "description": "The bridge serves as the geographical location of the events in the Thor Bridge case, making it a focal point of the investigation"}, {"source": "MRS. GIBSON", "target": "MISS DUNBAR", "weight": 6.0, "description": "Miss Dunbar's note directly pertains to Mrs. Gibson and the events leading to the tragedy, indicating an intimate connection within the case"}, {"source": "MARLOW BATES", "target": "NEIL GIBSON", "weight": 6.0, "description": "Marlow Bates directly criticizes Neil Gibson's character, indicating a conflict regarding his treatment of others"}, {"source": "MR. JOYCE CUMMINGS", "target": "MR. GIBSON", "weight": 6.0, "description": "Mr. Joyce Cummings is working to defend Miss Dunbar against the charges related to Mr. Gibson's wife"}, {"source": "GAME-KEEPER", "target": "THOR BRIDGE", "weight": 6.0, "description": "The game-keeper found the deceased at Thor Bridge, making him a key witness in the murder investigation."}, {"source": "THOR MERE", "target": "MISS DUNBAR", "weight": 6.0, "description": "Thor Mere is closely associated with the circumstances of Miss Dunbar’s case, as it is where the body was located."}, {"source": "BRIDGE", "target": "MISS DUNBAR", "weight": 5.0, "description": "Miss Dunbar had an appointment to meet Mrs. Gibson at the bridge, linking her to the case"}, {"source": "BATES", "target": "MR. GIBSON", "weight": 5.0, "description": "Bates has informed about Mr. Gibson's relationships, implying an indirect connection in the context of the investigation"}, {"source": "ISADORA PERSANO", "target": "THE PROBLEM OF THOR BRIDGE", "weight": 5.0, "description": "Isadora Persano is one of the cases referenced in the context of mysterious problems outlined in 'The Problem of Thor Bridge'."}, {"source": "MR. GIBSON", "target": "CHARITIES", "weight": 1.0, "description": "Mr. Gibson uses public charities as a screen to mask his private iniquities, indicating a deceptive relationship"}, {"source": "MR. GIBSON", "target": "MISS DUNBAR", "weight": 1.0, "description": "Mr. Gibson has a significant relationship with Miss Dunbar, as her innocence is tied to his claims and the investigation"}, {"source": "THE ACCUSED WOMAN", "target": "MR. GIBSON", "weight": 1.0, "description": "Mr. Gibson has complex feelings regarding the accused woman, which are pivotal to the case being examined"}, {"source": "GAME-KEEPER", "target": "MISS DUNBAR", "weight": 1.0, "description": "The game-keeper's involvement in discovering the body is directly tied to Miss Dunbar's ongoing case as a victim of the tragedy."}, {"source": "MISS GRACE DUNBAR", "target": "GOLD KING", "weight": 1.0, "description": "Miss Grace Dunbar is a significant figure in the Gold King's life as he expresses a desire to marry her"}, {"source": "MR. GIBSON", "target": "THOR BRIDGE", "weight": 1.0, "description": "Mr. Gibson returned to Thor Bridge after his wife's tragic incident"}, {"source": "ALICIA", "target": "THE PROBLEM OF THOR BRIDGE", "weight": 1.0, "description": "The mystery surrounding the cutter Alicia is one of the unresolved cases included in 'The Problem of Thor Bridge'."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

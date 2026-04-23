@@ -1,0 +1,35 @@
+{
+  "community": 435,
+  "level": 2,
+  "parent": 139,
+  "size": 2,
+  "title": "Tredannick Wollas Community Overview",
+  "summary": "The community surrounding Tredannick Wollas comprises the hamlet itself and its notable vicar, Mr. Roundhay. With a historical context tied to the unsettling events known as 'The Cornish Horror', this hamlet is an integral part of Cornwall's cultural tapestry. The relationship between Tredannick Wollas and Mr. Roundhay highlights the social dynamics at play within this small community.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "TREDANNICK WOLLAS",
+      "label": "TREDANNICK WOLLAS",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Tredannick Wollas is a hamlet located in Cornwall, England. It is notably associated with the significant events of \"The Cornish Horror,\" a term that refers to a series of unsettling occurrences that unfolded in the area. Its geographical and cultural context contributes to the eerie reputation of the hamlet, making it a focal point for those interested in local folklore and narratives surrounding the supernatural. The events that transpired in Tredannick Wollas have drawn attention, shaping it..."
+    },
+    {
+      "id": "MR. ROUNDHAY",
+      "label": "MR. ROUNDHAY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Mr. Roundhay is the vicar of Tredannick Wollas, known for his affable demeanor and extensive knowledge of local lore. His approachable nature and familiarity with the community make him a respected figure among the residents. In addition to his role as a cleric, Mr. Roundhay played a significant part in a critical investigation involving the Tregennis family. He was the one who sent a telegram to Dr. Sterndale, urging him to return and assist in the inquiry regarding the family's issues. This a..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. ROUNDHAY",
+      "target": "TREDANNICK WOLLAS",
+      "weight": 7.0,
+      "description": "Mr. Roundhay serves as the vicar of Tredannick Wollas and is involved in local affairs"
+    }
+  ]
+}

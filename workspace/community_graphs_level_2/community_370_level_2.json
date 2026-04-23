@@ -1,0 +1,35 @@
+{
+  "community": 370,
+  "level": 2,
+  "parent": 105,
+  "size": 2,
+  "title": "Greek Interpreter and Kidnapping Incident",
+  "summary": "This community revolves around the Greek Interpreter, a pivotal character in a kidnapping plot involving the Englishmen and Harold Latimer. The Greek Interpreter's role as a translator emphasizes the stakes of the situation, while the Englishmen's threats and eventual kidnapping highlight the serious nature of the criminal activities at hand.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GREEK INTERPRETER",
+      "label": "GREEK INTERPRETER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Greek Interpreter is a character who acted as a translator in a high-stakes kidnapping situation, pivotal in revealing the criminal plot."
+    },
+    {
+      "id": "ENGLISHMEN",
+      "label": "ENGLISHMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Englishmen are unidentified characters who were responsible for the threats and kidnapping of the Greek Interpreter and his associate."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ENGLISHMEN",
+      "target": "GREEK INTERPRETER",
+      "weight": 9.0,
+      "description": "The Englishmen threatened the Greek Interpreter, and took him captive, playing a central role in the kidnapping plot"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "community": 124,
+  "level": 1,
+  "parent": 8,
+  "size": 13,
+  "title": "Birlstone Murder Investigation Community",
+  "summary": "The community is centered around the investigation of the murder of John Douglas, involving key entities such as Mr. Mac, Inspector MacDonald, and significant evidence like the shotgun used in the crime. The relationships between these entities illustrate a collaborative effort to solve the case, highlighting the investigative dynamics and the involvement of various law enforcement characters.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "INSPECTOR MACDONALD",
+      "label": "INSPECTOR MACDONALD",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 11,
+      "description": "Inspector MacDonald is a young detective from Scotland Yard, tasked with leading significant murder investigations, including the high-profile case in Birlstone, which involves the murder of Douglas. He is a dedicated law enforcement officer who actively investigates the intricate connections between Moriarty and various recent crimes, showcasing his commitment to solving complex cases. As a police inspector, MacDonald not only plays a crucial role in the investigations but also works alongside..."
+    },
+    {
+      "id": "HARGRAVE",
+      "label": "HARGRAVE",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 2,
+      "description": "Hargrave is an American man implicated in a criminal incident in Tunbridge Wells. He is notably associated with a bicycle, which plays a significant role in the investigation surrounding his activities. In addition to the bicycle, Hargrave arrived at the scene carrying a valise that contained a shotgun, suggesting a serious nature to his involvement in the crime. As the details unfold, Hargrave's connection to these items raises questions about his intentions and the specifics of the investigat..."
+    },
+    {
+      "id": "MACDONALD",
+      "label": "MACDONALD",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Inspector MacDonald is a significant character involved in the investigation of the Birlstone Mystery, known for his firm opinions and insights regarding the evidence presented in the case. He plays an essential role in discussing the circumstances surrounding the death of Mr. Douglas, where he considers the possibilities of both suicide and murder. Throughout the investigation, MacDonald exhibits a level of frustration with the situation and with Sherlock Holmes’s methods, indicating a complex..."
+    },
+    {
+      "id": "WHITE MASON",
+      "label": "WHITE MASON",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 9,
+      "description": "White Mason is a significant character in the investigation surrounding the murder of Mr. Douglas. He plays a multifaceted role, providing critical insights into the actions of Hargrave and facilitating various aspects of the investigation alongside the famed detective, Sherlock Holmes. As a local officer and a personal friend of Inspector MacDonald, White Mason possesses detailed knowledge about the case and the surrounding environment. \n\nIn his interactions with Holmes, White Mason demonstrat..."
+    },
+    {
+      "id": "SERGEANT WILSON",
+      "label": "SERGEANT WILSON",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Sergeant Wilson is a prominent figure in the ongoing murder case, identified as a tall, formal, and melancholic man. He serves a crucial role as the local police officer responsible for managing the murder investigation. In his capacity, he holds vigil in the room of Fate, where he is accessible for inquiries from White Mason, indicating his involvement in the broader context of the case.\n\nWilson possesses all the relevant facts concerning the murder case prior to the arrival of the detectives,..."
+    },
+    {
+      "id": "MR. MAC",
+      "label": "MR. MAC",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mr. Mac is a detective, often referenced in connection with his collaboration with the renowned detective Mr. Holmes, as they work together to understand and solve the case surrounding John Douglas. In the pursuit of this investigation, Mr. Mac showcases his expertise in detective work, highlighting his commitment to uncovering the truth.\n\nAdditionally, Mr. Mac is associated with Inspector MacDonald, who exhibits disbelief and skepticism about the circumstances related to John Douglas. This per..."
+    },
+    {
+      "id": "CEIL BARKER",
+      "label": "CEIL BARKER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Cecil Barker is a visitor at the Manor House who discovered the murder and alerted the police."
+    },
+    {
+      "id": "SHOTGUN",
+      "label": "SHOTGUN",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The shotgun is a critical element in the case involving the murder of Mr. Douglas. It was the weapon used by Hargrave during the act of shooting. This particular shotgun played a significant role in the crime, and details about it contribute to the overall understanding of the circumstances surrounding Douglas's death. The weapon's presence at the crime scene provides key insights into the nature of the incident, highlighting its importance in the investigation into the murder."
+    },
+    {
+      "id": "VALISE",
+      "label": "VALISE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The valise is the bag carried by Hargrave which contained the shotgun used in the crime."
+    },
+    {
+      "id": "LONDON DETECTIVE",
+      "label": "LONDON DETECTIVE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A representative of law enforcement from London who is involved in the investigation alongside Holmes."
+    },
+    {
+      "id": "MAJOR WHITE MASON",
+      "label": "MAJOR WHITE MASON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Major White Mason is a local officer who notified Inspector MacDonald about the murder case and is a personal friend of MacDonald."
+    },
+    {
+      "id": "INSPECTOR MACDONALD'S INVESTIGATION",
+      "label": "INSPECTOR MACDONALD'S INVESTIGATION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The investigation led by Inspector MacDonald regarding the murder of John Douglas is a critical event covered in the narrative."
+    },
+    {
+      "id": "EAGLE COMMERCIAL",
+      "label": "EAGLE COMMERCIAL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Eagle Commercial is the hotel where Hargrave registered."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WHITE MASON",
+      "target": "INSPECTOR MACDONALD",
+      "weight": 12.0,
+      "description": "White Mason is actively involved in a collaborative investigation alongside Inspector MacDonald, focusing on a mysterious bicyclist connected to the case. As partners in this investigation, White Mason and Inspector MacDonald work closely together, sharing insights and strategies to unravel the complexities surrounding their inquiry. Their cooperation highlights a strong partnership in law enforcement, with White Mason playing a crucial role by offering valuable insights that aid Inspector MacD..."
+    },
+    {
+      "source": "INSPECTOR MACDONALD",
+      "target": "MR. MAC",
+      "weight": 9.0,
+      "description": "Inspector MacDonald is commonly referred to as Mr. Mac, indicating they are the same person involved in the investigation"
+    },
+    {
+      "source": "INSPECTOR MACDONALD",
+      "target": "INSPECTOR MACDONALD'S INVESTIGATION",
+      "weight": 9.0,
+      "description": "Inspector MacDonald is conducting an investigation into the murder case, which is a significant event."
+    },
+    {
+      "source": "HARGRAVE",
+      "target": "SHOTGUN",
+      "weight": 9.0,
+      "description": "Hargrave used the shotgun as the weapon in the murder of Mr. Douglas"
+    },
+    {
+      "source": "SERGEANT WILSON",
+      "target": "CEIL BARKER",
+      "weight": 8.0,
+      "description": "Sergeant Wilson is responding to Cecil Barker's report of the murder"
+    },
+    {
+      "source": "HARGRAVE",
+      "target": "VALISE",
+      "weight": 8.0,
+      "description": "Hargrave carried the valise containing the shotgun to the crime scene"
+    },
+    {
+      "source": "MAJOR WHITE MASON",
+      "target": "INSPECTOR MACDONALD",
+      "weight": 7.0,
+      "description": "Major White Mason notified Inspector MacDonald about the murder investigation"
+    },
+    {
+      "source": "SERGEANT WILSON",
+      "target": "WHITE MASON",
+      "weight": 7.0,
+      "description": "Sergeant Wilson called White Mason from Scotland Yard to assist with the murder case in Birlstone."
+    },
+    {
+      "source": "MACDONALD",
+      "target": "HARGRAVE",
+      "weight": 7.0,
+      "description": "MacDonald is investigating Hargrave and his actions surrounding the murder of Mr. Douglas"
+    },
+    {
+      "source": "LONDON DETECTIVE",
+      "target": "MACDONALD",
+      "weight": 6.0,
+      "description": "The London Detective and MacDonald are both participating in the investigation led by Holmes."
+    },
+    {
+      "source": "SERGEANT WILSON",
+      "target": "MACDONALD",
+      "weight": 5.0,
+      "description": "Sergeant Wilson has provided relevant facts to Inspector MacDonald about the case"
+    },
+    {
+      "source": "HARGRAVE",
+      "target": "EAGLE COMMERCIAL",
+      "weight": 5.0,
+      "description": "Hargrave registered at the Eagle Commercial Hotel before the investigation unfolded"
+    },
+    {
+      "source": "WHITE MASON",
+      "target": "HARGRAVE",
+      "weight": 5.0,
+      "description": "White Mason expresses suspicion regarding Hargrave's actions in connection to the crime"
+    },
+    {
+      "source": "WHITE MASON",
+      "target": "MACDONALD",
+      "weight": 4.0,
+      "description": "White Mason provides details and opinions to Inspector MacDonald regarding the events of the case"
+    },
+    {
+      "source": "MACDONALD",
+      "target": "WHITE MASON",
+      "weight": 4.0,
+      "description": "Inspector MacDonald is engaged in conversation with White Mason about the murder case"
+    },
+    {
+      "source": "HARGRAVE",
+      "target": "INSPECTOR MACDONALD",
+      "weight": 1.0,
+      "description": "Inspector MacDonald is seeking to identify Hargrave as part of his investigation"
+    }
+  ]
+}

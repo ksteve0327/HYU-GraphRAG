@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MURDER">
+      <data key="d0">MURDER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">41</data>
+      <data key="d3">27</data>
+      <data key="d4">The entity "MURDER" serves as a central and recurring theme within a series of investigations highlighted in the descriptions. Notably, a murder was committed on the doorstep of Horace Harker, which sets into motion a series of events leading to deeper inquiries. The narrative explores several significant murders, including the shooting of Hilton Cubitt and the death of Young Cadogan West, both of which carry implications regarding potential guilt among various characters involved.
+
+The afterma...</data>
+    </node>
+    <node id="PILLS">
+      <data key="d0">PILLS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The pills are substances that were analyzed by Sherlock Holmes to determine their nature and relevance to the murder case of Joseph Stangerson.&lt;/entity_description&gt;</data>
+    </node>
+    <node id="DEAD MAN">
+      <data key="d0">DEAD MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The unidentified individual who was murdered near Mr. Harker's residence, characterized by a gash in his throat.</data>
+    </node>
+    <node id="RACHE">
+      <data key="d0">RACHE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">RACHE refers to the German word for "revenge," which plays a crucial role in the ongoing murder investigation. The significance of the term is heightened as it was inscribed at the crime scene, written in blood-red letters. This particular detail suggests that revenge is a potential motive behind the murder, offering investigators a poignant clue that may guide their inquiry into the circumstances surrounding the crime. The presence of such a powerful word, coupled with its visual representatio...</data>
+    </node>
+    <node id="SILVER">
+      <data key="d0">SILVER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stolen silver serves as the focus of the investigation and is central to the discussions between Holmes and Hopkins.</data>
+    </node>
+    <node id="SCENE OF THE MURDER">
+      <data key="d0">SCENE OF THE MURDER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The scene of the murder is described as a long, low stone house located in Forest Row, where key events regarding the case unfold.</data>
+    </node>
+    <node id="SHEATH-KNIFE">
+      <data key="d0">SHEATH-KNIFE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sheath-knife is a significant object found at the murder scene, identified by Mrs. Carey as belonging to her husband.</data>
+    </node>
+    <node id="NEIGHBOURING HOTEL">
+      <data key="d0">NEIGHBOURING HOTEL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A nearby hotel where the young man fled after committing the murder, it plays a role in the timeline of events following the crime.</data>
+    </node>
+    <edge source="MURDER" target="DEAD MAN">
+      <data key="d5">9.0</data>
+      <data key="d6">The dead man was found as a result of the murder that needs to be investigated further</data>
+    </edge>
+    <edge source="MURDER" target="SHEATH-KNIFE">
+      <data key="d5">8.0</data>
+      <data key="d6">The sheath-knife is directly associated with the murder, found at the scene where the victim was located.</data>
+    </edge>
+    <edge source="MURDER" target="RACHE">
+      <data key="d5">1.0</data>
+      <data key="d6">The word 'Rache' written at the crime scene suggests a motive of revenge linked to the murder case</data>
+    </edge>
+    <edge source="MURDER" target="PILLS">
+      <data key="d5">1.0</data>
+      <data key="d6">The analysis of the pills relates directly to understanding the murder of Joseph Stangerson and identifying the killer.</data>
+    </edge>
+    <edge source="MURDER" target="SILVER">
+      <data key="d5">1.0</data>
+      <data key="d6">The stolen silver is associated with the murder because it is part of the ongoing investigation into the gang's activities.</data>
+    </edge>
+    <edge source="MURDER" target="SCENE OF THE MURDER">
+      <data key="d5">1.0</data>
+      <data key="d6">The scene of the murder is where the actual crime occurred, pivotal to the investigation by Holmes and Hopkins.</data>
+    </edge>
+    <edge source="MURDER" target="NEIGHBOURING HOTEL">
+      <data key="d5">1.0</data>
+      <data key="d6">The young man fled to the neighboring hotel after committing the murder, establishing a sequence of events linked to the crime.</data>
+    </edge>
+  </graph>
+</graphml>

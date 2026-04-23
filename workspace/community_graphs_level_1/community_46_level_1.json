@@ -1,0 +1,147 @@
+{
+  "community": 46,
+  "level": 1,
+  "parent": 0,
+  "size": 10,
+  "title": "Van Jansen Investigation Community",
+  "summary": "The community centered around the investigation involving Van Jansen encompasses notable figures such as Sherlock Holmes, Lestrade, and Horace Harker, alongside critical evidence items including stolen busts, blood-red letters, and personal belongings of Van Jansen. The interconnected relationships and investigations suggest a complex narrative surrounding a historically significant murder case.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LESRADE",
+      "label": "LESRADE",
+      "type": "PERSON",
+      "degree": 19,
+      "frequency": 8,
+      "description": "Lestrade is a prominent character in the Sherlock Holmes universe, serving as a detective at Scotland Yard. He is frequently depicted as working alongside Sherlock Holmes, leveraging Holmes' exceptional deductive skills to aid in solving various cases. Often characterized as a quintessential police inspector, Lestrade embodies both skepticism and curiosity, particularly in complex investigations where he seeks to uncover the truth.\n\nIn several cases, including the notable Norwood Disappearance ..."
+    },
+    {
+      "id": "VAN JANSEN",
+      "label": "VAN JANSEN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Van Jansen is a notable character referenced in the works of Sherlock Holmes, tied to a previous murder case that captured the attention of the famed detective. The association with Holmes indicates that Van Jansen was involved in a significant investigation, although the details of his involvement and the nature of the murder remain unspecified in the available descriptions. \n\nAdditionally, Van Jansen is identified as a deceased individual connected to a mysterious case that took place in 1934..."
+    },
+    {
+      "id": "HORACE HARKER",
+      "label": "HORACE HARKER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Horace Harker is a character centrally involved in the investigation of a murder that took place on his property, specifically at his residence located at 131 Pitt Street. As the owner of the house, Harker emerged as a potentially key witness in the ongoing investigation surrounding this incident. His connection to the scene of the crime underscores the significant role he may play in unraveling the details and circumstances leading up to the murder."
+    },
+    {
+      "id": "BUSTS",
+      "label": "BUSTS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The busts refer to stolen items that are central to the investigation being conducted by Holmes and Lestrade."
+    },
+    {
+      "id": "E. J. DREBBER",
+      "label": "E. J. DREBBER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "E. J. Drebber is a person mentioned whose name appears on letters found in the pockets of the deceased Van Jansen."
+    },
+    {
+      "id": "CENTRAL PRESS SYNDICATE",
+      "label": "CENTRAL PRESS SYNDICATE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Central Press Syndicate is a fictional news organization that plays a notable role in the context of Horace Harker's article. This entity is linked directly to Harker, suggesting its involvement in media or press reporting, particularly concerning a series of incidents referred to as the bust incidents. The references underscore the Central Press Syndicate's fictional nature while highlighting its function within the narrative as a source of information or commentary related to the reportin..."
+    },
+    {
+      "id": "GUION STEAMSHIP COMPANY",
+      "label": "GUION STEAMSHIP COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Guion Steamship Company is a business that sent letters to E. J. Drebber and Joseph Stangerson regarding the sailing of their boats from Liverpool."
+    },
+    {
+      "id": "BLOOD-RED LETTERS",
+      "label": "BLOOD-RED LETTERS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The discovery of the blood-red letters scrawled on the wall is a significant event in the investigation, indicating a potential clue related to the murder."
+    },
+    {
+      "id": "ALBERT CHAIN",
+      "label": "ALBERT CHAIN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gold Albert chain is an item found among Van Jansen's belongings that may relate to his identity or background."
+    },
+    {
+      "id": "GOLD WATCH",
+      "label": "GOLD WATCH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gold watch discovered in Van Jansen's pockets is another item that could provide insights into his life or circumstances before death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HORACE HARKER",
+      "target": "CENTRAL PRESS SYNDICATE",
+      "weight": 10.0,
+      "description": "Horace Harker is a writer affiliated with the Central Press Syndicate, a media organization that appears to be investigating recent events. His work, particularly an article he has authored, has garnered attention from the Central Press Syndicate, indicating its relevance to ongoing inquiries. The nature of Harker's investigation or the specific events under scrutiny remains unspecified, but his connection with the Central Press Syndicate highlights his role in the dissemination of information ..."
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "LESRADE",
+      "weight": 7.0,
+      "description": "Lestrade is also involved in the investigation of Van Jansen's death, indicating a professional relationship between the two"
+    },
+    {
+      "source": "GUION STEAMSHIP COMPANY",
+      "target": "VAN JANSEN",
+      "weight": 7.0,
+      "description": "Letters from the Guion Steamship Company were found in Van Jansen's pockets, indicating he was likely a customer or had some business with them"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "BLOOD-RED LETTERS",
+      "weight": 6.0,
+      "description": "The blood-red letters may relate to the circumstances surrounding Van Jansen’s death, suggesting they are evidence in the investigation"
+    },
+    {
+      "source": "LESRADE",
+      "target": "HORACE HARKER",
+      "weight": 5.0,
+      "description": "Lestrade is directly engaging with Horace Harker related to the investigation of the busts, indicating their collaboration in addressing the case."
+    },
+    {
+      "source": "LESRADE",
+      "target": "BUSTS",
+      "weight": 5.0,
+      "description": "Lestrade is concerned with the theft of the busts and believes he has made significant progress in the investigation."
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "E. J. DREBBER",
+      "weight": 5.0,
+      "description": "Van Jansen had items belonging to E. J. Drebber, indicating a connection possibly through correspondence or business"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "ALBERT CHAIN",
+      "weight": 4.0,
+      "description": "The Albert chain found with Van Jansen may belong to him, indicating aspects of his identity"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "GOLD WATCH",
+      "weight": 1.0,
+      "description": "The gold watch found in the possession of Van Jansen is significant as it belonged to him, potentially hinting at his lifestyle"
+    }
+  ]
+}

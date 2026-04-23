@@ -1,0 +1,35 @@
+{
+  "community": 670,
+  "level": 3,
+  "parent": 298,
+  "size": 2,
+  "title": "Fritz von Waldbaum and Dantzig Community Analysis",
+  "summary": "The community centers around the expert involvement of Fritz von Waldbaum based in Dantzig, who is recognized for his collaboration with Sherlock Holmes in related investigations. The intricate relationship between Waldbaum and Dantzig suggests a deeper connection in terms of professional expertise in various cases associated with this location.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "FRITZ VON WALDBAUM",
+      "label": "FRITZ VON WALDBAUM",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Fritz von Waldbaum is a well-known specialist based in Dantzig, mentioned as someone who previously investigated the case along with Holmes."
+    },
+    {
+      "id": "DANTZIG",
+      "label": "DANTZIG",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dantzig is a place referenced in relation to Fritz von Waldbaum, suggesting a connection to the case discussed in the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FRITZ VON WALDBAUM",
+      "target": "DANTZIG",
+      "weight": 1.0,
+      "description": "Fritz von Waldbaum is associated with Dantzig, which is relevant to his professional expertise and the cases he has worked on"
+    }
+  ]
+}

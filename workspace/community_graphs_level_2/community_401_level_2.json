@@ -1,0 +1,35 @@
+{
+  "community": 401,
+  "level": 2,
+  "parent": 127,
+  "size": 2,
+  "title": "Birlstone Manor House and the Cipher Mystery",
+  "summary": "This community centers around the Birlstone Manor House and the encoded message known as the Cipher. The entities are intricately linked through the narrative involving a murder investigation of Mr. Douglas, with significant implications for the mystery and its resolution.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BIRLSTONE MANOR HOUSE",
+      "label": "BIRLSTONE MANOR HOUSE",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Birlstone Manor House is a fictional location situated in the picturesque Sussex region, prominently featured in a narrative involving the legendary detective Sherlock Holmes. This manor serves as a pivotal setting within the story, particularly as the residence of a key character named Douglas. \n\nThe house becomes integral to the unfolding mystery, as it is the site where a murder occurs, thereby elevating its significance in the plot. Notably, Birlstone Manor House is also the location from w..."
+    },
+    {
+      "id": "CIPHER",
+      "label": "CIPHER",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The cipher is an encoded message deciphered by Holmes and Watson that hints at danger concerning Douglas."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CIPHER",
+      "target": "BIRLSTONE MANOR HOUSE",
+      "weight": 6.0,
+      "description": "The cipher reveals crucial information about the murder at Birlstone Manor House, connecting the event with the location."
+    }
+  ]
+}

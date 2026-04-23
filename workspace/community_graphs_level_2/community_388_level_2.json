@@ -1,0 +1,49 @@
+{
+  "community": 388,
+  "level": 2,
+  "parent": 115,
+  "size": 3,
+  "title": "Mr. Hosmer Angel and Social Connections",
+  "summary": "This community centers around Mr. Hosmer Angel and key locations and events that define his social and professional life in London. The relationships between Mr. Angel, Leadenhall Street, and the Gasfitters' Ball highlight his role in the commercial landscape and his personal connections, suggesting a blend of social and professional spheres.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "MR. HOSMER ANGEL",
+      "label": "MR. HOSMER ANGEL",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mr. Hosmer Angel is an acquaintance of the speaker, with whom she has a romantic engagement."
+    },
+    {
+      "id": "LEADENHALL STREET",
+      "label": "LEADENHALL STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Leadenhall Street is a notable location in London, recognized for its association with Mr. Hosmer Angel. It is described as a place where Mr. Angel was employed, serving as a cashier. This street is significant in the context of Mr. Angel's professional life, highlighting his role in the bustling financial and commercial landscape of London. Through its connection to Mr. Angel, Leadenhall Street not only serves as a geographical marker but also as a pivotal setting in the narrative surrounding ..."
+    },
+    {
+      "id": "GASFITTERS' BALL",
+      "label": "GASFITTERS' BALL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Gasfitters' Ball is an event where the speaker met Mr. Hosmer Angel."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. HOSMER ANGEL",
+      "target": "GASFITTERS' BALL",
+      "weight": 8.0,
+      "description": "The speaker met Mr. Hosmer Angel at the Gasfitters' Ball, marking the start of their relationship"
+    },
+    {
+      "source": "MR. HOSMER ANGEL",
+      "target": "LEADENHALL STREET",
+      "weight": 7.0,
+      "description": "Mr. Hosmer Angel works as a cashier on Leadenhall Street, defining his occupation"
+    }
+  ]
+}

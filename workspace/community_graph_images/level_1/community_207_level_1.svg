@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Reuben Hayes and Holdernesse Hall Community</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 207 · Original size 4 · Nodes 4 · Edges 4</text>
+  <text x="82" y="160" class="summary">This community centers around the complex relationships between Reuben Hayes, the Dook, and Holdernesse Hall. Reuben Hayes, a controversial figure with criminal allegations, interacts with the noble Dook residing at Holdernesse Hall, while historical ties to ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1611.54" y1="180.00" x2="1093.17" y2="470.35" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="90.00" y1="207.21" x2="1093.17" y2="470.35" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="90.00" y1="207.21" x2="1611.54" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1093.17" y1="470.35" x2="1710.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>REUBEN HAYES | PERSON | degree 8 | Reuben Hayes is a multifaceted individual with a complex background, who has recently gained notoriety due to his involvement in a crime. He has been arrested in connection with a kidnapping plot, highlighting a significant turn in his life and character. This criminal association paints a picture of Hayes as someone engaged in serious wrongdoing, raising questions about his motivations and past decisions. In addition to his criminal involvement, Reuben Hayes serves as the landlord associated ....</title><circle cx="90.00" cy="207.21" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HOLDERNESSE HALL | GEO | degree 4 | Holdernesse Hall is a notable stately structure that serves as the residence of the Duke of Holdernesse. Positioned not far from the Priory School, it is significant both as a residence and as a location tied to local history and legends. The hall has also gained historical interest due to an intriguing incident where shoes were reportedly discovered in the moat surrounding the estate. These artifacts are believed to have been used by marauding Barons, which contributes to the site&#x27;s mystique...</title><circle cx="1093.17" cy="470.35" r="14.82" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DOOK | PERSON | degree 3 | The Dook is a young lord whose lost son Holmes and Watson are trying to find.</title><circle cx="1611.54" cy="180.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MIDDLE AGES | EVENT | degree 1 | The Middle Ages is referred to as the historical period from which the marauding Barons of Holdernesse are said to originate.</title><circle cx="1710.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="111.30" y="211.21" class="label">REUBEN HAYES</text><text x="1112.99" y="474.35" class="label">HOLDERNESSE HALL</text><text x="1629.94" y="184.00" class="label">DOOK</text></g>
+</svg>

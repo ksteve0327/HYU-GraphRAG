@@ -1,0 +1,63 @@
+{
+  "community": 190,
+  "level": 1,
+  "parent": 18,
+  "size": 4,
+  "title": "Montpellier, Marie Devine and Credit Lyonnais",
+  "summary": "The community of Montpellier is highlighted by its historical significance and connections to notable figures and financial activities. The prominent entities include Montpellier itself, Credit Lyonnais, and key individuals such as Marie Devine and her fiancé Jules Vibart. Interrelations among these entities reveal aspects of crime narrative and financial secrecy, underscoring their relevance in the context of criminal history.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MARIE DEVINE",
+      "label": "MARIE DEVINE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Marie Devine is the maid of Lady Frances Carfax and was popular at the hotel; she is engaged to one of the head waiters."
+    },
+    {
+      "id": "MONTPELLIER",
+      "label": "MONTPELLIER",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Montpellier is a city notable for its historical significance and intriguing connections to criminal cases. It serves as a pivotal location where a check was cashed, specifically linked to Marie Devine, the maid of Lady Frances. This incident underscores the city's role in personal and social narratives of the past. Additionally, Montpellier has been referenced in accounts of criminal history, particularly in relation to poison cases, marking its place in the annals of crime. These elements con..."
+    },
+    {
+      "id": "CREDIT LYONNAIS",
+      "label": "CREDIT LYONNAIS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Credit Lyonnais is a financial institution associated with various banking activities. Notably, it was involved in a transaction where a check from Miss Marie Devine was cashed in Montpellier. This indicates the bank's operations in facilitating personal banking services and handling customer transactions. Additionally, there are implications that Credit Lyonnais could be a location where Moriarty, a character typically associated with maintaining a low profile regarding his finances, might be ..."
+    },
+    {
+      "id": "JULES VIBART",
+      "label": "JULES VIBART",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jules Vibart is the fiancé of Marie Devine, the maid of Lady Frances Carfax, and he has insights about her sudden departure."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MONTPELLIER",
+      "target": "MARIE DEVINE",
+      "weight": 6.0,
+      "description": "Montpellier is where Marie Devine's address is located and where her check was cashed."
+    },
+    {
+      "source": "MARIE DEVINE",
+      "target": "CREDIT LYONNAIS",
+      "weight": 5.0,
+      "description": "A check from Marie Devine was cashed at Credit Lyonnais in Montpellier."
+    },
+    {
+      "source": "MARIE DEVINE",
+      "target": "JULES VIBART",
+      "weight": 4.0,
+      "description": "Marie Devine is engaged to Jules Vibart, who has knowledge about her relationship with Lady Frances."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "community": 311,
+  "level": 2,
+  "parent": 44,
+  "size": 7,
+  "title": "Croydon Community and the Investigation of Miss Cushing",
+  "summary": "The community comprises key entities involved in a disturbing investigation centered around Miss Cushing, particularly notable for her connection with Mr. Lestrade from Scotland Yard and the unsettling parcel she received. The intertwined relationships among these entities highlight a complex network affected by crime, personal dynamics, and geographic locations relevant to the unfolding narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MISS CUSHING",
+      "label": "MISS CUSHING",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Miss Cushing is a central character in the narrative, characterized by her relationships and family dynamics, particularly notable in her interactions with Holmes. She embodies a placid demeanor and resides in Croydon, leading a quiet and retired life. Despite her tranquil existence, she has found herself embroiled in a police investigation. This involvement is particularly alarming as it stems from her receiving a mysterious parcel containing cut-off ears, an unsettling incident that she attri..."
+    },
+    {
+      "id": "MR. LESTRADE",
+      "label": "MR. LESTRADE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Mr. Lestrade is a notable detective from Scotland Yard, recognized for his frequent consultations with the renowned detective Sherlock Holmes. He serves as an officer engaged in multiple high-profile investigations, including a peculiar case involving a parcel sent to a woman named Susan Cushing. Additionally, Mr. Lestrade plays a significant role in the investigation surrounding Mr. Drebber's case, highlighting his involvement in notable criminal inquiries.\n\nAs an acquaintance of Sherlock Holm..."
+    },
+    {
+      "id": "CROYDON",
+      "label": "CROYDON",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 6,
+      "description": "Croydon is a town located in South London, UK, notable for its community engagement and as a significant backdrop for various personal stories. The town served as a residence for Miss Cushing and her sister Sarah before their separation, highlighting a shared history between the two. After facing difficulties in making a living in Liverpool, Sarah moved to Croydon, demonstrating the town's role as a place of refuge and new beginnings.\n\nIn addition to its importance in personal narratives, Croyd..."
+    },
+    {
+      "id": "SARAH",
+      "label": "SARAH",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Sarah is depicted as a multifaceted individual with varying relationships and circumstances. She is identified as the sister of both Mary and Miss Cushing, suggesting a family connection that is central to her identity. Sarah's role in her community includes operating a house that she rents out as lodgings specifically to sailors, including a character named Alec Fairbairn. This aspect of her life indicates that she is engaged in a form of hospitality or accommodation that caters to transient i..."
+    },
+    {
+      "id": "SUSAN CUSHING",
+      "label": "SUSAN CUSHING",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Susan Cushing is a maiden lady living at Cross Street, Croydon who became the victim of a disturbing practical joke involving a gruesome parcel.</code>"
+    },
+    {
+      "id": "BELFAST",
+      "label": "BELFAST",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Belfast is a city located in Northern Ireland, known for its rich history and significance in various narratives. In a particular context, it is identified as the origin point from which a character sent a packet, suggesting a role in a story that involves communication or the dispatch of items. Furthermore, Belfast is mentioned specifically as the location from where a parcel containing human ears was sent, implying a more dark or sinister narrative element. This dual mention highlights the ci..."
+    },
+    {
+      "id": "CROSS STREET",
+      "label": "CROSS STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cross Street is the specific location in Croydon where Susan Cushing resides."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. LESTRADE",
+      "target": "SUSAN CUSHING",
+      "weight": 9.0,
+      "description": "Mr. Lestrade is investigating the case involving Susan Cushing and the parcel she received."
+    },
+    {
+      "source": "SUSAN CUSHING",
+      "target": "BELFAST",
+      "weight": 8.0,
+      "description": "Susan Cushing received a disturbing parcel sent from Belfast containing human ears, leading to a police investigation."
+    },
+    {
+      "source": "MISS CUSHING",
+      "target": "SARAH",
+      "weight": 8.0,
+      "description": "Miss Cushing is Sarah's sister, and they had a strained relationship which led to them parting ways while living together."
+    },
+    {
+      "source": "SUSAN CUSHING",
+      "target": "CROYDON",
+      "weight": 7.0,
+      "description": "Susan Cushing lives in Croydon where the parcel was delivered."
+    },
+    {
+      "source": "MR. LESTRADE",
+      "target": "BELFAST",
+      "weight": 6.0,
+      "description": "Mr. Lestrade has wired the Belfast post-office as part of the investigation into the parcel's sender."
+    },
+    {
+      "source": "MR. LESTRADE",
+      "target": "CROYDON",
+      "weight": 6.0,
+      "description": "Mr. Lestrade's investigation leads him to Croydon, where Susan Cushing resides and received the parcel."
+    },
+    {
+      "source": "CROSS STREET",
+      "target": "CROYDON",
+      "weight": 5.0,
+      "description": "Cross Street is located within the town of Croydon, where the events of the investigation take place."
+    },
+    {
+      "source": "SARAH",
+      "target": "CROYDON",
+      "weight": 5.0,
+      "description": "Sarah moved to Croydon after leaving Liverpool due to financial difficulties"
+    },
+    {
+      "source": "CROYDON",
+      "target": "MISS CUSHING",
+      "weight": 1.0,
+      "description": "Miss Cushing lives in Croydon, which serves as the location for the investigation."
+    },
+    {
+      "source": "MISS CUSHING",
+      "target": "CROYDON",
+      "weight": 1.0,
+      "description": "Miss Cushing mentions living in Croydon with her sister Sarah, indicating a shared past location and familial interactions."
+    }
+  ]
+}

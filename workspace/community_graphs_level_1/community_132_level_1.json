@@ -1,0 +1,391 @@
+{
+  "community": 132,
+  "level": 1,
+  "parent": 9,
+  "size": 24,
+  "title": "The Mystery of Lady St. Simon",
+  "summary": "The community centers around Lord St. Simon's investigation into the mysterious disappearance of his wife, Lady St. Simon, amid complex social dynamics involving notable figures from the aristocracy, including Miss Hatty Doran and Flora Millar. This web of relationships highlights issues of scandal, reputation, and the pursuit of truth in Victorian society.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LORD ST. SIMON",
+      "label": "LORD ST. SIMON",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 7,
+      "description": "Lord St. Simon is a nobleman in England and a client of the renowned detective Sherlock Holmes. He is primarily concerned about the mysterious disappearance of his wife, which has prompted him to seek Holmes' expertise in resolving this troubling situation. As a gentleman caught in a scandalous marriage, Lord St. Simon finds himself at the center of an investigation that not only threatens his personal life but also his family's reputation.\n\nDespite his noble status, Lord St. Simon is portrayed..."
+    },
+    {
+      "id": "LADY ST. SIMON",
+      "label": "LADY ST. SIMON",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 3,
+      "description": "Lady St. Simon is a prominent figure who has garnered attention due to her recent disappearance. She is described as the bride who returned from her wedding, exhibiting agitation and a strong sense of independence in her actions. This behavior has raised concerns after her mysterious vanishing, leading to suspicions that she may have been lured away by Flora Millar, a person of interest in the case.\n\nAs the wife of Lord St. Simon, her disappearance is particularly alarming, as it disrupts not o..."
+    },
+    {
+      "id": "LORD ROBERT ST. SIMON",
+      "label": "LORD ROBERT ST. SIMON",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Lord Robert St. Simon is the bridegroom who is mentioned throughout the text."
+    },
+    {
+      "id": "MISS HATTY DORAN",
+      "label": "MISS HATTY DORAN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Miss Hatty Doran is described as the bride of Lord St. Simon who disappeared, and whose character and background are being investigated by Holmes."
+    },
+    {
+      "id": "LORD BACKWATER",
+      "label": "LORD BACKWATER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Lord Backwater is a distinguished nobleman known for his connections to various notable events and individuals. He is referenced in correspondence with Lord St. Simon, where he cites the reliability and discretion of the famed detective Sherlock Holmes, indicating a trust in Holmes’ abilities to manage sensitive matters.\n\nIn addition to his noble pursuits, Lord Backwater is the proprietor of the Mapleton training establishment, a facility that serves as a competitor to the renowned King's Pylan..."
+    },
+    {
+      "id": "LADY",
+      "label": "LADY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "The entity referred to as \"LADY\" is a significant character within the narrative, characterized by her captivating beauty and emotional complexity. She is described as a proud woman with striking physical attributes, suggesting a strong presence that influences those around her. The narrative portrays her as a central figure whose actions and decisions have considerable implications for the storyline.\n\nImportantly, the lady has never set foot in America, yet she is suspected of harboring a conn..."
+    },
+    {
+      "id": "FLORA MILLAR",
+      "label": "FLORA MILLAR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Flora Millar is a notable figure who has recently garnered attention due to several troubling incidents surrounding her, particularly at a wedding event where she caused a significant disturbance that led to her arrest. Her behavior at this occasion has raised questions about her character and complicity in other more serious matters.\n\nIn addition to her disruptive actions, Flora Millar has also been implicated in the mysterious disappearance of Lady St. Simon. This connection is primarily base..."
+    },
+    {
+      "id": "WEDDING-DRESS",
+      "label": "WEDDING-DRESS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The wedding dress found by Lestrade relates to Lady St. Simon and serves as a crucial piece of evidence in the investigation."
+    },
+    {
+      "id": "CONFIDENTIAL MAID",
+      "label": "CONFIDENTIAL MAID",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The confidential maid is mentioned as someone consulted by the lady, indicating her role in the storyline surrounding the wedding."
+    },
+    {
+      "id": "SAN FRANCISCO",
+      "label": "SAN FRANCISCO",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "San Francisco is a vibrant city in California that serves as a significant backdrop for various personal relationships and events involving key characters. Notably, it is the location where Lord St. Simon and Miss Hatty Doran first met, marking the beginning of their relationship. Additionally, San Francisco is the residence of Aloysius Doran, further connecting the Doran family to the city's social fabric.\n\nThe city also plays a pivotal role in the life of Mrs. Moulton. It is here that her fat..."
+    },
+    {
+      "id": "WEDDING CEREMONY",
+      "label": "WEDDING CEREMONY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The wedding ceremony is the formal event that the lady is willing to undergo but later repents, causing confusion in the narrative."
+    },
+    {
+      "id": "LUNCH",
+      "label": "LUNCH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Lunch is a notable aspect within the context of Holmes and Rance's narrative. It is specifically highlighted as a planned activity following their conversation and investigations, suggesting that it serves as a point of continuation in their pursuit of understanding the circumstances surrounding their case. The act of sharing lunch implies a moment of respite and collaboration, where ideas and observations can be exchanged in a more relaxed setting.\n\nAdditionally, lunch is intertwined with the ..."
+    },
+    {
+      "id": "COCKTAIL",
+      "label": "COCKTAIL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cocktail is listed in the itemized hotel bill that may link to events surrounding Lady St. Simon’s last known movements."
+    },
+    {
+      "id": "ROOM 8",
+      "label": "ROOM 8",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Room 8 is a location mentioned in the hotel bill that was found, which could provide context to Lady St. Simon's disappearance."
+    },
+    {
+      "id": "WEDDING-RING",
+      "label": "WEDDING-RING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wedding ring found among Lady St. Simon's belongings is a key piece of evidence connected to the mystery of her disappearance"
+    },
+    {
+      "id": "PACIFIC SLOPE",
+      "label": "PACIFIC SLOPE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Pacific Slope refers to a region associated with significant wealth and mining, where Miss Hatty Doran’s father made his fortune."
+    },
+    {
+      "id": "TRAFAALGAR SQUARE",
+      "label": "TRAFAALGAR SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trafalgar Square is a public square in London that Sherlock Holmes jokingly mentions as a location to search for Lady St. Simon's body."
+    },
+    {
+      "id": "SERPENTINE",
+      "label": "SERPENTINE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Serpentine is a lake in Hyde Park, London, where Lestrade has been searching for evidence related to Lady St. Simon's disappearance."
+    },
+    {
+      "id": "LADY ALICIA WHITTINGTON",
+      "label": "LADY ALICIA WHITTINGTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lady Alicia Whittington was present at the wedding ceremony."
+    },
+    {
+      "id": "LADY CLARA ST. SIMON",
+      "label": "LADY CLARA ST. SIMON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lady Clara St. Simon is the sister of the bridegroom who attended the wedding."
+    },
+    {
+      "id": "LORD EUSTACE",
+      "label": "LORD EUSTACE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lord Eustace attended the wedding ceremony as a family member of the bridegroom."
+    },
+    {
+      "id": "DUCHESS OF BALMORAL",
+      "label": "DUCHESS OF BALMORAL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Duchess of Balmoral was one of the few attendees at the wedding ceremony."
+    },
+    {
+      "id": "GROSVENOR MANSIONS",
+      "label": "GROSVENOR MANSIONS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Grosvenor Mansions is the residence from which Lord St. Simon wrote to Sherlock Holmes about his case concerning a painful event related to his wedding.\""
+    },
+    {
+      "id": "MANUSCRIPT",
+      "label": "MANUSCRIPT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The manuscript is an object of contention that is mentioned in the context of the criminal activities being discussed by Holmes and the lady."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LADY ST. SIMON",
+      "target": "LORD ST. SIMON",
+      "weight": 19.0,
+      "description": "Lady St. Simon is the wife of Lord St. Simon and plays a crucial role in the ongoing investigation surrounding her mysterious disappearance. Following their wedding, she has notably experienced agitation, which may be linked to the circumstances of her vanishing. The case revolves around the tense dynamics of their marriage and the events leading up to her disappearance, placing significant focus on her relationship with Lord St. Simon. As the investigation unfolds, the details of her life and ..."
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "LADY ST. SIMON",
+      "weight": 10.0,
+      "description": "Lord St. Simon is married to Lady St. Simon, and they returned from their wedding together"
+    },
+    {
+      "source": "FLORA MILLAR",
+      "target": "LADY ST. SIMON",
+      "weight": 9.0,
+      "description": "Flora Millar is significantly implicated in the disappearance of Lady St. Simon, as evidenced by findings associated with a dress related to Lady St. Simon. Reports indicate that Flora and Lady St. Simon shared a strained and antagonistic relationship, which appeared to escalate during a notable incident at a wedding. This disturbance suggests a deeper conflict between the two women, potentially providing a motive for Flora's involvement in Lady St. Simon's mysterious disappearance. Overall, th..."
+    },
+    {
+      "source": "SERPENTINE",
+      "target": "LADY ST. SIMON",
+      "weight": 9.0,
+      "description": "The Serpentine is the location where Lestrade is searching for evidence related to the disappearance of Lady St. Simon"
+    },
+    {
+      "source": "MISS HATTY DORAN",
+      "target": "LORD ST. SIMON",
+      "weight": 9.0,
+      "description": "Miss Hatty Doran is the wife of Lord St. Simon, whose disappearance prompts the investigation"
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "LADY",
+      "weight": 8.0,
+      "description": "Lord St. Simon's relationship with the lady is critical, as it involves personal affairs at the center of the narrative."
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "WEDDING-DRESS",
+      "weight": 8.0,
+      "description": "The wedding dress is a significant piece of evidence related to Lady St. Simon's disappearance, indicating a link to her case"
+    },
+    {
+      "source": "LADY",
+      "target": "CONFIDENTIAL MAID",
+      "weight": 7.0,
+      "description": "The lady consulted her confidential maid regarding her feelings and decisions about the wedding, indicating a close relationship."
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "MISS HATTY DORAN",
+      "weight": 7.0,
+      "description": "Lord St. Simon was engaged to Miss Hatty Doran, knowing her well before their marriage"
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "WEDDING-DRESS",
+      "weight": 7.0,
+      "description": "The wedding dress associated with his wife, Lady St. Simon, is a crucial piece of evidence concerning Lord St. Simon's investigation"
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "WEDDING CEREMONY",
+      "weight": 6.0,
+      "description": "Lord St. Simon's rigid attitude plays a significant role in the events surrounding the wedding ceremony."
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "ROOM 8",
+      "weight": 6.0,
+      "description": "Room 8 is associated with Lady St. Simon in the context of her potential whereabouts and activities before her disappearance."
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "FLORA MILLAR",
+      "weight": 6.0,
+      "description": "Lord St. Simon had a friendly and complicated relationship with Flora Millar, who was upset about his marriage"
+    },
+    {
+      "source": "FLORA MILLAR",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 6.0,
+      "description": "Flora Millar has a past with Lord Robert St. Simon, causing tension at the wedding"
+    },
+    {
+      "source": "FLORA MILLAR",
+      "target": "LORD ST. SIMON",
+      "weight": 6.0,
+      "description": "Flora Millar is described as having a strong past connection with Lord St. Simon, leading to jealousy regarding his marriage"
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "COCKTAIL",
+      "weight": 5.0,
+      "description": "The cocktail mentioned in the hotel bill could be related to Lady St. Simon's last activities, which might hold clues to her whereabouts."
+    },
+    {
+      "source": "CONFIDENTIAL MAID",
+      "target": "LORD ST. SIMON",
+      "weight": 5.0,
+      "description": "The maid's role may intersect with Lord St. Simon's relationship with the lady, indirectly affecting his actions."
+    },
+    {
+      "source": "GROSVENOR MANSIONS",
+      "target": "LORD ST. SIMON",
+      "weight": 5.0,
+      "description": "Lord St. Simon wrote his letter to Sherlock Holmes from Grosvenor Mansions"
+    },
+    {
+      "source": "LORD BACKWATER",
+      "target": "LORD ST. SIMON",
+      "weight": 5.0,
+      "description": "Lord Backwater refers Lord St. Simon to Sherlock Holmes, thus facilitating the connection between them"
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "FLORA MILLAR",
+      "weight": 5.0,
+      "description": "Lady St. Simon was seen walking with Flora Millar, who had previously expressed jealousy towards her"
+    },
+    {
+      "source": "MISS HATTY DORAN",
+      "target": "SAN FRANCISCO",
+      "weight": 5.0,
+      "description": "Miss Hatty Doran met Lord St. Simon in San Francisco, which is pivotal to their romantic storyline"
+    },
+    {
+      "source": "MISS HATTY DORAN",
+      "target": "PACIFIC SLOPE",
+      "weight": 4.0,
+      "description": "Miss Hatty Doran's family wealth came from mining on the Pacific Slope, which shaped her background and her father's significance"
+    },
+    {
+      "source": "LORD EUSTACE",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Lord Eustace is a brother of the bridegroom linking him to Lord Robert St. Simon"
+    },
+    {
+      "source": "LORD BACKWATER",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Lord Backwater was present at the wedding as a guest, being connected to the family"
+    },
+    {
+      "source": "DUCHESS OF BALMORAL",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Duchess of Balmoral also attended the wedding, being part of the social circle surrounding Lord Robert"
+    },
+    {
+      "source": "LADY ALICIA WHITTINGTON",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Lady Alicia is related by marriage to Lord Robert St. Simon and attended the wedding"
+    },
+    {
+      "source": "TRAFAALGAR SQUARE",
+      "target": "LADY ST. SIMON",
+      "weight": 3.0,
+      "description": "Sherlock Holmes mentions Trafalgar Square while discussing the search for Lady St. Simon, indicating locations connected to her case"
+    },
+    {
+      "source": "WEDDING-RING",
+      "target": "LADY ST. SIMON",
+      "weight": 1.0,
+      "description": "The wedding ring found is a piece of evidence related to Lady St. Simon and reflects her marital status"
+    },
+    {
+      "source": "LADY CLARA ST. SIMON",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 1.0,
+      "description": "Lady Clara is the sibling of Lord Robert St. Simon, connected by family relations"
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "LUNCH",
+      "weight": 1.0,
+      "description": "Lunch referenced in the hotel bill could provide insight into the timeline concerning Lady St. Simon's disappearance."
+    },
+    {
+      "source": "MANUSCRIPT",
+      "target": "LADY",
+      "weight": 1.0,
+      "description": "The manuscript is significant to the lady's actions and deceptions, suggesting a relationship of possession and conflict"
+    }
+  ]
+}

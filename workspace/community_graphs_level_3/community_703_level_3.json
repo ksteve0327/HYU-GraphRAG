@@ -1,0 +1,35 @@
+{
+  "community": 703,
+  "level": 3,
+  "parent": 556,
+  "size": 2,
+  "title": "Schoolmaster and Entomology Community",
+  "summary": "This community centers around the Schoolmaster, whose complex history and interests are intertwined with the field of entomology. The relationships between the Schoolmaster and other entities highlight potential connections to dubious actions and significant professional themes.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "SCHOOLMASTER",
+      "label": "SCHOOLMASTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The schoolmaster is described as having a history that contributed to his disappearance with his wife, linking him to the main narrative."
+    },
+    {
+      "id": "ENTOMOLOGY",
+      "label": "ENTOMOLOGY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The field of entomology is relevant to the schoolmaster's character, indicating his profession and interests."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SCHOOLMASTER",
+      "target": "ENTOMOLOGY",
+      "weight": 1.0,
+      "description": "The schoolmaster was devoted to entomology, denoting his profession and interests"
+    }
+  ]
+}

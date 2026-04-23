@@ -1,0 +1,69 @@
+{
+  "community": 452,
+  "level": 2,
+  "parent": 162,
+  "size": 4,
+  "title": "Castalotte and the Red Circle Conflict",
+  "summary": "The community is centered around Gennaro Castalotte, who faces retaliation from the Red Circle, a notorious Neapolitan secret society. This community highlights the tensions resulting from Castalotte's refusal to comply with the Red Circle's demands and their subsequent criminal actions, including targeted violence.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "RED CIRCLE",
+      "label": "RED CIRCLE",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The Red Circle is a Neapolitan secret society that Gennaro was once a member of, known for its oaths, secrets, and involvement in criminal activities including blackmail and murder."
+    },
+    {
+      "id": "CASTALOTTE",
+      "label": "CASTALOTTE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Castalotte is a dear friend of Gennaro and his wife who was targeted by the Red Circle for refusing to yield to threats and exposing them to the police."
+    },
+    {
+      "id": "EXPLOSION PLAN",
+      "label": "EXPLOSION PLAN",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The planned explosion of Castalotte's house as a punishment sanctioned by the Red Circle for his refusal to submit to threats."
+    },
+    {
+      "id": "ALLEGATIONS OF BLACKMAIL",
+      "label": "ALLEGATIONS OF BLACKMAIL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The allegations of blackmail against the rich Italians made by the Red Circle, which included threats of violence for financial gain."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RED CIRCLE",
+      "target": "ALLEGATIONS OF BLACKMAIL",
+      "weight": 7.0,
+      "description": "The Red Circle was involved in the allegations of blackmail against rich Italians as part of their criminal operations"
+    },
+    {
+      "source": "CASTALOTTE",
+      "target": "RED CIRCLE",
+      "weight": 6.0,
+      "description": "Castalotte was targeted by the Red Circle for his refusal to comply with their demands"
+    },
+    {
+      "source": "CASTALOTTE",
+      "target": "EXPLOSION PLAN",
+      "weight": 6.0,
+      "description": "Castalotte was the intended target of an explosion plan as part of the Red Circle's retaliation against his actions"
+    },
+    {
+      "source": "RED CIRCLE",
+      "target": "EXPLOSION PLAN",
+      "weight": 1.0,
+      "description": "The explosion plan was a violent action decided by the Red Circle to instill fear and punishment"
+    }
+  ]
+}

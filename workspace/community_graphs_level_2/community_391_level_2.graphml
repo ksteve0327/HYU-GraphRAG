@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MAY DAY">
+      <data key="d0">MAY DAY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">The "May Day" is a significant vessel that not only serves as a means of transportation but also plays a crucial role in the unfolding of various events related to maritime activities and personal connections. It is primarily known as a ship that operates across the Thames, ferrying individuals, including several key figures involved in an investigation. Among those associated with the "May Day" is Jim Browner, who is notably linked to the ship and whose life events are intricately woven into i...</data>
+    </node>
+    <node id="BROWNER">
+      <data key="d0">BROWNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Browner was the husband of one of the sisters and was involved in the events leading to the tragedy discussed in the parcel.</data>
+    </node>
+    <node id="WALLINGTON">
+      <data key="d0">WALLINGTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Wallington is a significant location in the ongoing investigation involving Miss Sarah Cushing. It is here that the investigation team aims to visit Miss Cushing to gather crucial information regarding a particular package linked to the case they are pursuing. Additionally, Wallington is notable for being the residence of Sarah, Miss Cushing's sister, which adds a layer to the narrative surrounding their family dynamics. This connection between the two sisters and the location of Wallington is ...</data>
+    </node>
+    <edge source="MAY DAY" target="BROWNER">
+      <data key="d5">6.0</data>
+      <data key="d6">Browner is presumed to have taken the May Day steamer after the incidents involving his wife, indicating a direct connection to the event.</data>
+    </edge>
+    <edge source="BROWNER" target="WALLINGTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Browner's connection to Wallington is through the investigation that involves his wife and her family, suggesting potential legal implications related to the case.</data>
+    </edge>
+  </graph>
+</graphml>

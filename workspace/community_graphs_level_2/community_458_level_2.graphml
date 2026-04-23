@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HATHERLEY">
+      <data key="d0">HATHERLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">Hatherley is a significant character in the narrative, deeply intertwined with the unfolding events due to his personal stake in the situation. He possesses a history that allows him to recognize various locations based on his past experiences, particularly those related to criminal activities. This background adds depth to his character and informs his perspectives on the cases at hand.
+
+In addition to his keen observational skills, Mr. Hatherley carries the burden of a severe injury, which di...</data>
+    </node>
+    <node id="AUDLEY COURT">
+      <data key="d0">AUDLEY COURT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Audley Court is a location recognized for its negative reputation, described as an unattractive locality marked by sordid dwellings. This description suggests that it is characterized by poor living conditions and a lack of appeal. Additionally, Audley Court serves as a point of interest for Constable John Rance, indicating that it may be a place of police activity or concern. While the area is largely seen in a negative light, the presence of a constable suggests that it is a site of law enfor...</data>
+    </node>
+    <node id="CABBIE">
+      <data key="d0">CABBIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The cabbie serves as the driver responsible for transporting Hatherley and the doctor to Baker Street for an important meeting with the renowned detective Sherlock Holmes. As the designated cabman, he plays a crucial role in the movement of key characters within the narrative. His presence is noted as he facilitates the journey, ensuring that Hatherley and the doctor reach their destination. This highlights the cabbie's position not just as a simple driver but as an integral part of the storyli...</data>
+    </node>
+    <node id="WOUND">
+      <data key="d0">WOUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The wound is a severe injury Hatherley sustained, described as being where his thumb used to be, requiring medical attention.</data>
+    </node>
+    <edge source="HATHERLEY" target="WOUND">
+      <data key="d5">8.0</data>
+      <data key="d6">Hatherley’s wound is the central aspect of his distress and the reason for seeking help from Sherlock Holmes.</data>
+    </edge>
+    <edge source="HATHERLEY" target="CABBIE">
+      <data key="d5">1.0</data>
+      <data key="d6">The cabbie transports Hatherley to Baker Street for his meeting with Sherlock Holmes.</data>
+    </edge>
+    <edge source="AUDLEY COURT" target="CABBIE">
+      <data key="d5">1.0</data>
+      <data key="d6">The cabman brought the characters to Audley Court</data>
+    </edge>
+  </graph>
+</graphml>

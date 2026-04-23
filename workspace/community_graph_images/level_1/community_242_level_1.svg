@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Dr. Leslie Armstrong and the Investigative Community</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 242 · Original size 5 · Nodes 5 · Edges 6</text>
+  <text x="82" y="160" class="summary">This report explores the intricate relationships surrounding Dr. Leslie Armstrong amidst a narrative involving mysterious occurrences, telegrams, and an inhospitable town. The key entities, including Dr. Armstrong, telegrams, and the linked locations, signify...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1203.58" y1="776.11" x2="1710.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1203.58" y1="776.11" x2="109.12" y2="648.97" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="90.00" y1="180.00" x2="109.12" y2="648.97" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1203.58" y1="776.11" x2="1680.79" y2="271.63" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1203.58" y1="776.11" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1680.79" y1="271.63" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>TELEGRAM | EVENT | degree 11 | Telegram is a form of communication that plays a vital role in the unfolding narrative, serving various characters and plotlines in significant ways. One notable instance is a telegram sent by Godfrey Staunton before his mysterious disappearance, indicating that he was in a precarious situation, hinting at danger. This specific telegram becomes a crucial clue in Sherlock Holmes&#x27;s investigation regarding Godfrey&#x27;s whereabouts, further entwining the telegrams with the overarching mystery. Holmes....</title><circle cx="1710.00" cy="1210.00" r="20.22" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DR. LESLIE ARMSTRONG | PERSON | degree 9 | Dr. Leslie Armstrong is a multifaceted individual serving as a lecturer and consultant within the medical school at a university. He is renowned for his vibrant energy and distinctive character, which makes him a notable presence in academic circles. Dr. Armstrong is recognized for his innovative thinking across various branches of science, positioning him as a prominent figure in the medical community. In addition to his academic pursuits, Dr. Armstrong is embroiled in enigmatic activities th....</title><circle cx="1203.58" cy="776.11" r="16.62" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE INN | GEO | degree 3 | The inn opposite Dr. Armstrong&#x27;s house serves as the accommodation for Watson and Holmes during their investigation.</title><circle cx="90.00" cy="180.00" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE TOWN | GEO | degree 2 | The town is described as inhospitable, where the events surrounding Dr. Armstrong&#x27;s actions are taking place.</title><circle cx="109.12" cy="648.97" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE DOCTOR&#x27;S HOUSE | GEO | degree 2 | The doctor&#x27;s house is where Holmes and Watson confront Dr. Armstrong and is significant in their investigation.</title><circle cx="1680.79" cy="271.63" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1735.22" y="1214.00" class="label">TELEGRAM</text><text x="1225.20" y="780.11" class="label">DR. LESLIE ARMSTRONG</text><text x="108.40" y="184.00" class="label">THE INN</text></g>
+</svg>

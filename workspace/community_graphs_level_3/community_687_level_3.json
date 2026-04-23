@@ -1,0 +1,35 @@
+{
+  "community": 687,
+  "level": 3,
+  "parent": 335,
+  "size": 2,
+  "title": "Warning Signals in the Danger Network",
+  "summary": "This community centers around the concept of danger signals, particularly through the entities 'Danger Signal' and 'Danger', which involve warnings about impending threats. The relationships highlight an investigative effort by the entity 'Holmes' to decode these signals, emphasizing the urgency and seriousness of the cautions being communicated.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "DANGER SIGNAL",
+      "label": "DANGER SIGNAL",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The danger signal is a coded message communicated by a shadowy figure warning of imminent peril."
+    },
+    {
+      "id": "DANGER",
+      "label": "DANGER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Danger is a recurring theme throughout the exchange, indicated by signals and messages aimed to warn of potential threats to the woman."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DANGER",
+      "target": "DANGER SIGNAL",
+      "weight": 1.0,
+      "description": "The danger signal conveys messages about imminent danger, hence they are directly related"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. SOAMES">
+      <data key="d0">MR. SOAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Soames is involved in a situation regarding Mr. Gilchrist's son and is key to resolving the issue at hand.</data>
+    </node>
+    <node id="SIR JABEZ GILCHRIST">
+      <data key="d0">SIR JABEZ GILCHRIST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir Jabez Gilchrist is an individual referenced in the context of a past relationship and has had a significant influence on the life of the speaker.</data>
+    </node>
+    <node id="BREAKFAST">
+      <data key="d0">BREAKFAST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The breakfast is an event that signifies the conclusion of the problem at hand and a return to normalcy for Holmes and Watson.</data>
+    </node>
+    <node id="RHODESIA">
+      <data key="d0">RHODESIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Rhodesia is referenced as a place where the future of the young protagonist is envisioned to be bright after overcoming challenges.</data>
+    </node>
+    <edge source="MR. SOAMES" target="SIR JABEZ GILCHRIST">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Soames was involved in a situation concerning the legacy of Sir Jabez Gilchrist and his son</data>
+    </edge>
+    <edge source="MR. SOAMES" target="MR. SOAMES">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Soames expresses frustration and urgency in ensuring the examination goes ahead smoothly despite security concerns</data>
+    </edge>
+    <edge source="MR. SOAMES" target="RHODESIA">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Soames is linked to the speaker’s hopes for a positive future, which is anticipated in Rhodesia</data>
+    </edge>
+    <edge source="MR. SOAMES" target="BREAKFAST">
+      <data key="d5">4.0</data>
+      <data key="d6">The breakfast marks a pivotal moment after solving the problem involving Mr. Soames</data>
+    </edge>
+    <edge source="SIR JABEZ GILCHRIST" target="RHODESIA">
+      <data key="d5">5.0</data>
+      <data key="d6">The legacy of Sir Jabez Gilchrist influences the prospects for the speaker’s companion in Rhodesia</data>
+    </edge>
+    <edge source="SIR JABEZ GILCHRIST" target="BREAKFAST">
+      <data key="d5">1.0</data>
+      <data key="d6">Breakfast signifies a return to normalcy after discussing the legacy of Sir Jabez Gilchrist</data>
+    </edge>
+  </graph>
+</graphml>

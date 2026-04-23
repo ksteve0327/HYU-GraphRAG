@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CADOGAN WEST">
+      <data key="d0">CADOGAN WEST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">6</data>
+      <data key="d4">Cadogan West is a character embroiled in a convoluted mystery that has piqued the interest of notable detectives Sherlock Holmes and Dr. Watson. He is identified as a junior clerk who took critical plans, which has led to suspicions regarding his involvement in several incidents of intrigue and potential espionage. On a Monday night, he was reportedly seen at Woolwich Station, raising further questions about his activities and intentions.
+
+Circumstances surrounding Cadogan West suggest that he ...</data>
+    </node>
+    <node id="WOOLWICH STATION">
+      <data key="d0">WOOLWICH STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Woolwich Station serves as a significant setting in the investigative narrative involving Holmes and Watson. It is the site where the famous duo arrives by train to pursue their inquiries related to a particular case. This location not only facilitates their journey but also plays a crucial role in the unfolding mystery. 
+
+Additionally, Woolwich Station holds importance due to an event that occurred there: the ticket clerk reported seeing Cadogan West on Monday night. This sighting is pertinent...</data>
+    </node>
+    <node id="THEATRE">
+      <data key="d0">THEATRE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">The theatre serves as a significant event location within the narrative, primarily associated with the character Cadogan West. It is noted that Cadogan West had taken tickets for an evening at the theatre with his fiancée prior to his mysterious disappearance. This setting is not only a physical place but also represents a social event in the story, highlighting the planned outing that ultimately became intertwined with Cadogan West's unexpected involvement in the unfolding case.
+
+In addition t...</data>
+    </node>
+    <node id="MR. SIDNEY JOHNSON">
+      <data key="d0">MR. SIDNEY JOHNSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Sidney Johnson is the senior clerk and draughtsman and a key figure involved in the handling of the plans.</data>
+    </node>
+    <node id="ALDGATE">
+      <data key="d0">ALDGATE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Aldgate is where the body of Cadogan West was found after it had been thrown out of the compartment.</data>
+    </node>
+    <edge source="CADOGAN WEST" target="ALDGATE">
+      <data key="d5">9.0</data>
+      <data key="d6">Cadogan West's body was found in Aldgate, connecting him to the events surrounding the theft</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="WOOLWICH STATION">
+      <data key="d5">8.0</data>
+      <data key="d6">Cadogan West was seen at Woolwich Station on the night in question, indicating he was present at the scene relevant to the investigation.</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="THEATRE">
+      <data key="d5">7.0</data>
+      <data key="d6">Cadogan West was a notable individual who attended the theatre shortly before he went missing. He had purchased tickets for the theatre, indicating that he was looking forward to the event. Eyewitnesses reported seeing Cadogan West accompanied by his fiancée as they made their way to the theatre. This appearance marked the last confirmed sighting of him, suggesting that the theatre outing played a significant role in the timeline surrounding his disappearance. The circumstances of his vanishing...</data>
+    </edge>
+    <edge source="CADOGAN WEST" target="MR. SIDNEY JOHNSON">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Sidney Johnson was responsible for locking up the plans that Cadogan West later took</data>
+    </edge>
+  </graph>
+</graphml>

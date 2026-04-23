@@ -1,0 +1,35 @@
+{
+  "community": 566,
+  "level": 2,
+  "parent": 221,
+  "size": 2,
+  "title": "The Barrymore Family and Selden's Escape",
+  "summary": "The community centers around Mrs. Barrymore, her husband Barrymore, and her brother Selden D. Barrymore. With emotional connections deeply woven into familial ties and the precarious situation of an escaped convict, this community reflects significant personal stakes and complex relationships that impact all involved.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MRS. BARRYMORE",
+      "label": "MRS. BARRYMORE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mrs. Barrymore is the wife of Barrymore, the butler, and is characterized by a heavy and respectable demeanor that suggests deeper, unspoken issues. She is deeply concerned about her brother, who is in a precarious situation, which adds to the emotional weight she carries. Signs of distress are evident in her appearance; she has swollen eyes, indicating that she may have been weeping for an undisclosed reason. This combination of her worries about her brother and her emotional state hints at a ..."
+    },
+    {
+      "id": "SEL D BARRYMORE",
+      "label": "SEL D BARRYMORE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Selden is the escaped convict and brother of Mrs. Barrymore, who is starving on the moor and is the reason for the signals being sent."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. BARRYMORE",
+      "target": "SEL D BARRYMORE",
+      "weight": 8.0,
+      "description": "Mrs. Barrymore is worried for her brother Selden, who is an escaped convict, showing familial ties and concern"
+    }
+  ]
+}

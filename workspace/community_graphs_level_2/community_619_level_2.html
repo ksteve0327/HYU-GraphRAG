@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 619 - Colonel and His Entourage</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 619 - Colonel and His Entourage</h1>
+    <div class="meta">Level 2 · Community 619 · Original size 11 · Rendered nodes 11 · Rendered edges 10 · Rank 7.50</div>
+    <p class="summary">The community revolves around Colonel Barclay and key elements that contribute to the investigation surrounding his mysterious death. Key entities include the Colonel, Major Murphy, Jane Stewart, and a horse intricately tied to the murder case, all of which are interlinked through a series of crucial relationships and evidence that impact the narrative significantly.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 619, "level": 2, "parent": 268, "size": 11, "title": "Colonel and His Entourage", "summary": "The community revolves around Colonel Barclay and key elements that contribute to the investigation surrounding his mysterious death. Key entities include the Colonel, Major Murphy, Jane Stewart, and a horse intricately tied to the murder case, all of which are interlinked through a series of crucial relationships and evidence that impact the narrative significantly.", "rank": 7.5, "nodes": [{"id": "COLONEL", "label": "COLONEL", "type": "PERSON", "degree": 26, "frequency": 9, "description": "The title \"Colonel\" is attributed to multiple figures within a narrative context, each embodying different roles and attributes. \n\nFirstly, Elias Openshaw is identified as Colonel during his military service in Jackson's army and later under Hood during the American Civil War. His rank reflects a significant position within the military hierarchy of the time. Additionally, the title of Colonel is held by Sir James Damery, signifying both a military rank and a notable level of social standing, i..."}, {"id": "MAJOR MURPHY", "label": "MAJOR MURPHY", "type": "PERSON", "degree": 3, "frequency": 3, "description": "Major Murphy is a character associated with the investigation involving Sherlock Holmes and the circumstances surrounding the death of Colonel Barclay. He is portrayed as a fellow officer serving in the Royal Munsters, highlighting a sense of camaraderie among the officers. Major Murphy plays a significant role in the narrative, as he not only interacts with Sherlock Holmes but also provides valuable insights into Colonel Barclay's character and family life, suggesting that he has a personal co..."}, {"id": "HORSE", "label": "HORSE", "type": "EVENT", "degree": 2, "frequency": 2, "description": "The horse is a crucial element in the ongoing investigation related to the murder of Straker. This particular horse has gone missing and is intricately tied to the case, suggesting that it played a significant role in the events surrounding the murder. Furthermore, physical evidence suggests that the horse had three old shoes and one new shoe on its off fore leg. This detail indicates that the horse was likely involved in transporting vital evidence or individuals away from the crime scene. The..."}, {"id": "CLAPHAM JUNCTION", "label": "CLAPHAM JUNCTION", "type": "GEO", "degree": 2, "frequency": 3, "description": "Clapham Junction is a significant railway station located in London, renowned for its extensive and busy transport links that connect various parts of the city. It serves as a vital hub in the London rail network, making it one of the busiest stations in the UK. In the context of an investigation, Clapham Junction also relates to the conclusion of the events discussed, suggesting a pivotal role in the narrative. Furthermore, within the storyline, the protagonist is specifically advised to walk ..."}, {"id": "JANE STEWART", "label": "JANE STEWART", "type": "PERSON", "degree": 2, "frequency": 2, "description": "Jane Stewart is a housemaid who played a significant role in the events surrounding the Colonel's death. On the night of this tragic incident, she was present in the household and has vivid recollections of the circumstances leading up to the fatal confrontation. Notably, Jane remembers overhearing a quarrel, which suggests that she was privy to the tensions that unfolded prior to the Colonel's demise.\n\nAdditionally, Jane Stewart served tea to Mrs. Barclay just moments before the altercation, p..."}, {"id": "DOOR-KEY", "label": "DOOR-KEY", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The missing door-key is a crucial aspect of the investigation, as its disappearance suggests that a third party may have entered the room where the murder took place."}, {"id": "BACK OF HIS HEAD", "label": "BACK OF HIS HEAD", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The location of the wound on the Colonel's head is significant in determining the circumstances of his death, which involved a blow from behind."}, {"id": "FORWARDING ADDRESS", "label": "FORWARDING ADDRESS", "type": "GEO", "degree": 1, "frequency": 1, "description": "The letter received by the Colonel has a postmark from Pondicherry, India, indicating its place of origin."}, {"id": "MARCH 1883", "label": "MARCH 1883", "type": "EVENT", "degree": 1, "frequency": 1, "description": "A specific time when the Colonel received a letter containing orange pips, marking an important moment in the story."}, {"id": "FORDHAM", "label": "FORDHAM", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Fordham is a lawyer summoned by the Colonel to assist with his will."}, {"id": "UNNAMED ESTATE", "label": "UNNAMED ESTATE", "type": "ORG", "degree": 1, "frequency": 1, "description": "The estate referred to by the Colonel in his will which he leaves to his brother."}], "edges": [{"source": "COLONEL", "target": "DOOR-KEY", "weight": 8.0, "description": "The missing door-key indicates that someone other than the Colonel or Mrs. Barclay was involved in the incident, linking these two elements in the investigation"}, {"source": "COLONEL", "target": "FORDHAM", "weight": 8.0, "description": "The Colonel has Fordham, the lawyer, prepare his will, establishing a legal relationship"}, {"source": "COLONEL", "target": "FORWARDING ADDRESS", "weight": 7.0, "description": "The Colonel received a letter from Pondicherry, indicating a connection with the geographical location mentioned"}, {"source": "COLONEL", "target": "CLAPHAM JUNCTION", "weight": 6.0, "description": "The Colonel references Clapham Junction, indicating a connection to the transportation situation in their discussion."}, {"source": "JANE STEWART", "target": "COLONEL", "weight": 6.0, "description": "Jane Stewart is aware of the Colonel's domestic issues and the quarrel, linking her to the circumstances of his death"}, {"source": "COLONEL", "target": "MARCH 1883", "weight": 6.0, "description": "The letter was received in March 1883, marking a timeline for the Colonel's experiences"}, {"source": "COLONEL", "target": "HORSE", "weight": 5.0, "description": "The Colonel inquires about the horse's whereabouts after it bolted, indicating a concern for the animal's well-being in the context of the story."}, {"source": "MAJOR MURPHY", "target": "COLONEL", "weight": 5.0, "description": "Major Murphy requested Watson's help in investigating the Colonel's mysterious death, indicating a professional relationship"}, {"source": "COLONEL", "target": "BACK OF HIS HEAD", "weight": 1.0, "description": "The Colonel suffered an injury to the back of his head, indicating specific circumstances regarding the murder and the nature of the attack"}, {"source": "COLONEL", "target": "UNNAMED ESTATE", "weight": 1.0, "description": "The Colonel leaves his unnamed estate to his brother as part of his will"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "community": 583,
+  "level": 2,
+  "parent": 227,
+  "size": 4,
+  "title": "High Gable and the Mystery of Garcia",
+  "summary": "This community centers around High Gable and its key entities, including Mr. Henderson and Mr. Lucas, who are entangled in a complex legal case surrounding the mysterious death of Garcia. The relationships among these entities reveal intricate connections to the legal proceedings at Guildford Assizes and hint at a broader context involving Wisteria Lodge. The potential impact of this community stems from its ties to crime and legal intrigue.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "HIGH GABLE",
+      "label": "HIGH GABLE",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 4,
+      "description": "High Gable is a notable old Jacobean grange located near the site of the tragic events involving a character named Garcia. The house is distinctive for its curious inhabitants and serves as the residence of Henderson and his household. This English country house is marked by a large staff and intricate family dynamics, which contribute to its unique atmosphere.\n\nMoreover, High Gable plays a central role in a legal case surrounding the murder of Garcia, indicating its significance beyond just be..."
+    },
+    {
+      "id": "MR. HENDERSON",
+      "label": "MR. HENDERSON",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mr. Henderson is the owner of High Gable, a property characterized by its curious nature, suggesting that he is a man likely involved in unusual adventures. His interests and activities remain somewhat enigmatic, indicating that he may engage in pursuits that others might find unconventional. Furthermore, Mr. Henderson's name appears in a telegram that hints at a potential connection to events or activities surrounding Wisteria Lodge. This suggests that he may have relevance in a broader contex..."
+    },
+    {
+      "id": "MR. LUCAS",
+      "label": "MR. LUCAS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Lucas is described as Henderson's wily and suave secretary, potentially linked to the mysteries surrounding Garcia's death."
+    },
+    {
+      "id": "GUILDHORD ASSIZES",
+      "label": "GUILDHORD ASSIZES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Guildford Assizes is the legal event mentioned where the case regarding the conspiracy and murder may be tried."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. HENDERSON",
+      "target": "HIGH GABLE",
+      "weight": 9.0,
+      "description": "Mr. Henderson is the owner of High Gable, which is central to the investigation and linked to Garcia's death."
+    },
+    {
+      "source": "HIGH GABLE",
+      "target": "GUILDHORD ASSIZES",
+      "weight": 7.0,
+      "description": "The legal proceedings concerning the events surrounding Garcia will take place at the Guildford Assizes involving the tenants of High Gable."
+    },
+    {
+      "source": "MR. LUCAS",
+      "target": "MR. HENDERSON",
+      "weight": 6.0,
+      "description": "Mr. Lucas is closely associated with Mr. Henderson, indicating a potential collaboration in dealings at High Gable."
+    },
+    {
+      "source": "HIGH GABLE",
+      "target": "MR. LUCAS",
+      "weight": 1.0,
+      "description": "Mr. Lucas, being part of the High Gable household, is likely involved in the mysteries linked to the case surrounding Garcia's death."
+    }
+  ]
+}

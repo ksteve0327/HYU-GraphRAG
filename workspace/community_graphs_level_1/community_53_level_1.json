@@ -1,0 +1,35 @@
+{
+  "community": 53,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Sandeford and Devine's Napoleon",
+  "summary": "This community revolves around Mr. Sandeford, a notable customer of Harding Brothers, and his interest in the sculpture known as Devine's Napoleon. Their interaction highlights the blend of art commerce and historic narratives, particularly through Sandeford's discussions with the literary figure Sherlock Holmes regarding the bust's potential sale.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "SANDERFORD",
+      "label": "SANDERFORD",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "SANDERFORD, also referred to as Mr. Sandeford, is a customer associated with Harding Brothers, a sales establishment known for dealing in various art pieces. Notably, Mr. Sandeford is recognized for having purchased a bust, as indicated by the sales records maintained by the company. He hails from Reading, a town known for its rich historical context, which adds depth to his character and interests.\n\nIn addition to his purchasing activity, Mr. Sandeford engages in dialogue with the renowned det..."
+    },
+    {
+      "id": "DEVINE'S NAPOLEON",
+      "label": "DEVINE'S NAPOLEON",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Devine's Napoleon is a sculpture that is sought after for its historic and artistic value."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SANDERFORD",
+      "target": "DEVINE'S NAPOLEON",
+      "weight": 6.0,
+      "description": "Mr. Sandeford holds a bust of Devine's Napoleon and seeks to sell it to Sherlock Holmes"
+    }
+  ]
+}

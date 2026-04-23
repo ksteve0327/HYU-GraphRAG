@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR JAMES">
+      <data key="d0">SIR JAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">Sir James is portrayed as a gentleman who plays a significant role in assisting Sherlock Holmes and Dr. John Watson. He arrives in their vicinity to contribute to the unfolding narrative, keen to learn about the events that have transpired. His involvement is marked by a critical situation surrounding stolen plans, which highlights his importance in the intricate web of relationships and events that comprise the story. He is noted to have left for London, armed with a key to a safe that may hol...</data>
+    </node>
+    <node id="COLONEL VALENTINE WALTER">
+      <data key="d0">COLONEL VALENTINE WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Colonel Valentine Walter is a character who plays a potentially significant role in the overarching plot, particularly highlighted during the climactic moments of an investigation. He is depicted as a figure entwined in the narrative's central conflict, adding depth to the unfolding story. Moreover, Colonel Walter is established as the brother of Sir James, which provides an important familial connection that may influence character dynamics and plot development. Sir James's acknowledgment of h...</data>
+    </node>
+    <node id="ADMIRAL SINCLAIR">
+      <data key="d0">ADMIRAL SINCLAIR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Admiral Sinclair is a respected and significant naval officer known for his associations with notable figures, particularly Mycroft Holmes. He has a distinguished reputation in maritime affairs and plays a crucial role in important government discussions. One of his notable actions includes receiving Sir James at his residence situated in Barclay Square, further illustrating his stature and influence within both naval and political circles. His position not only highlights his prominence in mil...</data>
+    </node>
+    <node id="BROUGHAM">
+      <data key="d0">BROUGHAM</data>
+      <data key="d1">ORG</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The brougham is a carriage that Sir James uses to leave quickly after receiving sensitive information</data>
+    </node>
+    <node id="SUBMARINE DEPARTMENT">
+      <data key="d0">SUBMARINE DEPARTMENT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Submarine Department is a governmental body related to maritime activities, connected to Colonel Valentine Walter.</data>
+    </node>
+    <edge source="SIR JAMES" target="COLONEL VALENTINE WALTER">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Walter testified to his brother Sir James's departure from Woolwich</data>
+    </edge>
+    <edge source="SIR JAMES" target="ADMIRAL SINCLAIR">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir James was at Admiral Sinclair's house when the incident regarding the stolen plans occurred</data>
+    </edge>
+    <edge source="SIR JAMES" target="BROUGHAM">
+      <data key="d5">1.0</data>
+      <data key="d6">Sir James uses the brougham to depart swiftly after discussing the situation, indicating urgency</data>
+    </edge>
+    <edge source="COLONEL VALENTINE WALTER" target="SUBMARINE DEPARTMENT">
+      <data key="d5">1.0</data>
+      <data key="d6">Colonel Walter is associated with the Submarine Department, indicating his governmental position related to naval affairs</data>
+    </edge>
+  </graph>
+</graphml>

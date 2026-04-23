@@ -1,0 +1,153 @@
+{
+  "community": 277,
+  "level": 1,
+  "parent": 35,
+  "size": 10,
+  "title": "Kensington Community and the Black Pearl of the Borgias",
+  "summary": "The Kensington community is characterized by its historical significance, personal narratives, and its connection to criminal activities involving a notorious figure named Beppo and the mysterious black pearl of the Borgias. Key entities include notable locations like the Dacre Hotel, individuals like the Prince of Colonna, and businesses such as Gelder & Co., all contributing to the richness of the story surrounding the pearl's theft and recovery.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "GELDER & CO.",
+      "label": "GELDER & CO.",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Gelder & Co. is a notable entity involved in the sculpture and bust manufacturing industry. Prior to his engagement in criminal activities, Beppo was involved in sculpting work at Gelder & Co., indicating the company’s role in the artistic community and its connection to individuals skilled in the craft of sculpture. \n\nThe company is recognized not only as a manufacturer but also as a reputable source for purchasing various statues, which highlights its prominence in the sculpture market. Speci..."
+    },
+    {
+      "id": "KENSINGTON",
+      "label": "KENSINGTON",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 6,
+      "description": "Kensington is a prominent district in London, situated near Notting Hill and known for its rich history and vibrant community. This area is characterized by its residential neighborhoods and significant landmarks, making it a notable location in the city. \n\nMr. Latimer mentions Kensington as a desired destination for Mr. Melas, highlighting its appeal as a place of interest. Kensington is also connected to various local enterprises, including Morse Hudson and the Harding Brothers, indicating it..."
+    },
+    {
+      "id": "BLACK PEARL OF THE BORGIAS",
+      "label": "BLACK PEARL OF THE BORGIAS",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The famous black pearl of the Borgias is a highly valuable jewel that was lost and later recovered through investigative efforts."
+    },
+    {
+      "id": "BEPPO",
+      "label": "BEPPO",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Beppo is a notorious figure within the Italian community, recognized for his tumultuous past as a skilled sculptor who eventually turned to a life of crime. Initially celebrated for his craftsmanship, Beppo's trajectory took a dark turn when he became embroiled in illegal activities. He is notably involved in a case where he cleverly concealed a black pearl within a bust of Napoleon, attempting to evade capture by law enforcement. This act demonstrates not only his artistic skills but also his ..."
+    },
+    {
+      "id": "STEPNEY",
+      "label": "STEPNEY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Stepney is a notable location that serves as the operational base for Gelder & Co., a company engaged in the production and trade of statues and potentially other artifacts. The entity, Gelder & Co., plays a significant role in the industry, focusing on the creation of various artistic works that may include both decorative and functional pieces. This involvement in the production and trade highlights Stepney's relevance as a center for artistic craftsmanship and commerce, with Gelder & Co. con..."
+    },
+    {
+      "id": "PRINCE OF COLONNA",
+      "label": "PRINCE OF COLONNA",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Prince of Colonna is an individual associated with the black pearl, from which it was reported lost at the Dacre Hotel."
+    },
+    {
+      "id": "DACRE HOTEL",
+      "label": "DACRE HOTEL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Dacre Hotel is the location where the black pearl of the Borgias was originally lost."
+    },
+    {
+      "id": "HARKER'S",
+      "label": "HARKER'S",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Harker's refers to a retail establishment where one of the busts containing the pearl was purchased or sold."
+    },
+    {
+      "id": "NAPOLEON BUSTS",
+      "label": "NAPOLEON BUSTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The six busts of Napoleon were manufactured by Gelder & Co. and played a crucial role in the hiding and recovery of the black pearl."
+    },
+    {
+      "id": "BOOK COLLECTOR",
+      "label": "BOOK COLLECTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The elderly deformed man encountered by the narrator is identified as a book collector, known for carrying rare and precious volumes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BEPPO",
+      "target": "GELDER & CO.",
+      "weight": 10.0,
+      "description": "Beppo was an artist who worked at Gelder & Co., a company known for its sculptural creations. During his time there, he specialized in sculpting, focusing on the production of busts. His craftsmanship was likely pivotal to the artistic output of Gelder & Co., showcasing his talent in this particular medium. \n\nFurthermore, Beppo's involvement with the busts produced by Gelder & Co. is significant, as it ties directly into his actions concerning a pearl he was hiding. This suggests that his artis..."
+    },
+    {
+      "source": "PRINCE OF COLONNA",
+      "target": "BLACK PEARL OF THE BORGIAS",
+      "weight": 8.0,
+      "description": "The black pearl of the Borgias belonged to the Prince of Colonna, making him directly connected to the investigations surrounding its theft"
+    },
+    {
+      "source": "BEPPO",
+      "target": "BLACK PEARL OF THE BORGIAS",
+      "weight": 8.0,
+      "description": "Beppo concealed the black pearl in one of the Napoleon busts to hide it from the police, making him pivotal to the story"
+    },
+    {
+      "source": "BEPPO",
+      "target": "KENSINGTON",
+      "weight": 7.0,
+      "description": "Beppo was involved in a violent incident that is referred to as the Kensington Outrage."
+    },
+    {
+      "source": "GELDER & CO.",
+      "target": "BLACK PEARL OF THE BORGIAS",
+      "weight": 7.0,
+      "description": "Gelder & Co. created the busts of Napoleon that hid the black pearl, linking them to the events surrounding its recovery"
+    },
+    {
+      "source": "DACRE HOTEL",
+      "target": "BLACK PEARL OF THE BORGIAS",
+      "weight": 6.0,
+      "description": "The black pearl was lost at the Dacre Hotel, indicating a significant location in the pearl's history"
+    },
+    {
+      "source": "GELDER & CO.",
+      "target": "STEPNEY",
+      "weight": 5.0,
+      "description": "Gelder & Co. is located in Stepney, indicating the geographic context for its operations."
+    },
+    {
+      "source": "HARKER'S",
+      "target": "GELDER & CO.",
+      "weight": 4.0,
+      "description": "Harker's purchased busts produced by Gelder & Co., linking them through the distribution of the product"
+    },
+    {
+      "source": "BEPPO",
+      "target": "NAPOLEON BUSTS",
+      "weight": 1.0,
+      "description": "Beppo concealed the pearl within one of the Napoleon busts, which were critical to its eventual recovery"
+    },
+    {
+      "source": "BOOK COLLECTOR",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "description": "The book collector encounters the narrator in Kensington after the latter's observations of the mystery"
+    }
+  ]
+}

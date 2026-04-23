@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOSPITAL">
+      <data key="d0">HOSPITAL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Charing Cross Hospital is a reputable medical institution located in London, known for its contributions to healthcare and medical training. It is notable for being the place where Dr. Mortimer, a character associated with the hospital, received his medical training. In addition to its educational roles, Charing Cross Hospital plays a significant part in the narrative context, serving as a setting within the storyline. The hospital is closely linked with the laboratory where Sherlock Holmes, th...</data>
+    </node>
+    <node id="YOUNG STAMFORD">
+      <data key="d0">YOUNG STAMFORD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Young Stamford is a character who is familiar with Sherlock Holmes and discusses him with the narrator.</data>
+    </node>
+    <edge source="HOSPITAL" target="YOUNG STAMFORD">
+      <data key="d5">6.0</data>
+      <data key="d6">Young Stamford is acquainted with Holmes through their interactions at the hospital</data>
+    </edge>
+  </graph>
+</graphml>

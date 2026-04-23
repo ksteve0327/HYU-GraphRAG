@@ -1,0 +1,35 @@
+{
+  "community": 288,
+  "level": 1,
+  "parent": 37,
+  "size": 2,
+  "title": "Robbery at Mawson & Williams Incident Overview",
+  "summary": "The community revolves around the robbery event at Mawson & Williams, which resulted in a murder and led to significant law enforcement actions. The Evening Standard played a key role in reporting on the incident and its aftermath, highlighting the impact of crime in the City of London.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ROBBERY AT MAWSON & WILLIAMS",
+      "label": "ROBBERY AT MAWSON & WILLIAMS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "This event refers to a desperate robbery attempt at Mawson & Williams which led to a murder and the arrest of a criminal."
+    },
+    {
+      "id": "EVENING STANDARD",
+      "label": "EVENING STANDARD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Evening Standard is a London newspaper that reported on the crime and robbery attempt at Mawson & Williams."
+    }
+  ],
+  "edges": [
+    {
+      "source": "EVENING STANDARD",
+      "target": "ROBBERY AT MAWSON & WILLIAMS",
+      "weight": 9.0,
+      "description": "The Evening Standard reported on the robbery event at Mawson & Williams, covering the incident and its aftermath."
+    }
+  ]
+}

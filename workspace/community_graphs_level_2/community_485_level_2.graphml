@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BLOOD">
+      <data key="d0">BLOOD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">6</data>
+      <data key="d4">The entity "BLOOD" is explored in various significant contexts, reflecting both its literal and metaphorical implications in crime and investigation narratives. 
+
+Drawing blood encompasses both emotional and narrative weight, serving as a powerful symbol throughout the descriptions. Notably, blood found in a zinc pail under the sink is critical to an investigation, hinting at foul play that necessitates further inquiry. Furthermore, the presence of blood from a mother and child starkly highligh...</data>
+    </node>
+    <node id="THE BODY">
+      <data key="d0">THE BODY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The body refers to the unfortunate baronet whose death is central to the investigation carried out by Sherlock Holmes</data>
+    </node>
+    <node id="HANDKERCHIEF">
+      <data key="d0">HANDKERCHIEF</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The handkerchief is used by the narrator in an attempt to stop the bleeding from their wounded thumb following an injury.</data>
+    </node>
+    <edge source="BLOOD" target="THE BODY">
+      <data key="d5">9.0</data>
+      <data key="d6">The blood found on the chair is directly related to the body of the deceased Sir, providing evidence in the case</data>
+    </edge>
+    <edge source="BLOOD" target="HANDKERCHIEF">
+      <data key="d5">6.0</data>
+      <data key="d6">The handkerchief was used to help control the bleeding from the wound on the narrator's hand</data>
+    </edge>
+  </graph>
+</graphml>

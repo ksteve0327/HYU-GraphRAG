@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 208 - Captain Morstan and the Treasure Mystery</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 208 - Captain Morstan and the Treasure Mystery</h1>
+    <div class="meta">Level 1 · Community 208 · Original size 26 · Rendered nodes 26 · Rendered edges 30 · Rank 8.00</div>
+    <p class="summary">The community centers around Captain Morstan and pivotal characters involved in the mystery of his disappearance and the treasure linked to him. Key entities include Mary Morstan, Major Sholto, and other associates who interconnect through relationships steeped in intrigue and the pursuit of truth regarding Captain Morstan’s fate.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 208, "level": 1, "parent": 21, "size": 26, "title": "Captain Morstan and the Treasure Mystery", "summary": "The community centers around Captain Morstan and pivotal characters involved in the mystery of his disappearance and the treasure linked to him. Key entities include Mary Morstan, Major Sholto, and other associates who interconnect through relationships steeped in intrigue and the pursuit of truth regarding Captain Morstan’s fate.", "rank": 8.0, "nodes": [{"id": "CAPTAIN MORSTAN", "label": "CAPTAIN MORSTAN", "type": "PERSON", "degree": 22, "frequency": 7, "description": "Captain Morstan is a pivotal character in the narrative, primarily known as the father of Mary Morstan. He served as an officer in an Indian regiment and mysteriously vanished in London in December 1878. His disappearance is shrouded in intrigue and is a central element of the story, as it leads to various conflicts, notably over treasure and suspicions of murder. \n\nCaptain Morstan’s death, while it initially remains ambiguous, triggers a chain of events that profoundly impacts the lives of sev..."}, {"id": "MAJOR SHOLTO", "label": "MAJOR SHOLTO", "type": "PERSON", "degree": 21, "frequency": 6, "description": "Major Sholto is a significant character intertwined with the plot surrounding the treasure associated with Captain Morstan's demise. He holds a crucial role in the story, as his actions and past experiences are deeply linked to the central themes of treasure and tragedy. Sholto, a military officer, is depicted as having a troubled history, particularly involving Jonathan Small, who emerges as a key player in the narrative surrounding the hidden treasure.\n\nHaving traveled to India with the inten..."}, {"id": "MISS MORSTAN", "label": "MISS MORSTAN", "type": "PERSON", "degree": 18, "frequency": 11, "description": "Miss Morstan is a significant character intertwined with mystery and emotional depth in the narrative. As the daughter of Captain Morstan, she seeks assistance from Sherlock Holmes concerning the strange circumstances surrounding her father's death and the subsequent treasure linked to him. Her quest for truth becomes a source of emotional tension, not only drawing Holmes and others into her plight but also revealing the deep implications of her father's legacy.\n\nThroughout the story, Miss Mors..."}, {"id": "MARY MORSTAN", "label": "MARY MORSTAN", "type": "PERSON", "degree": 7, "frequency": 3, "description": "Mary Morstan is a character intricately woven into the narratives associated with Sherlock Holmes. She is depicted as a young woman with a sweet face, characterized by her small and dainty frame, which complements her sympathetic nature. Mary seeks the assistance of Sherlock Holmes in relation to the mysterious disappearance of her father, Captain Morstan. Since her father's vanishing, she has been receiving a peculiar annual gift of pearls, raising questions about their origin and connection t..."}, {"id": "CAMBERWELL", "label": "CAMBERWELL", "type": "GEO", "degree": 6, "frequency": 7, "description": "Camberwell is a significant district located in London, known for its various connections to key events and characters within a narrative framework. Notably, it serves as the residence of the narrator, specifically highlighting Lyon Place, which gives geographical context to their living situation. Additionally, Camberwell plays a pivotal role in the investigations undertaken by various characters, including Dr. John Watson, who visited this area to update certain ladies on the lack of progress..."}, {"id": "LANGHAM HOTEL", "label": "LANGHAM HOTEL", "type": "ORGANIZATION", "degree": 5, "frequency": 4, "description": "The Langham Hotel is a prestigious establishment located in London, recognized for its luxurious accommodations and notable clientele. The hotel serves as a significant setting within various narratives, particularly those involving key characters and events.\n\nIn the context of the storyline, it is noted that Mr. Green, specifically Philip Green, is currently staying at the Langham Hotel. His presence at this venue is tied to important meetings focused on Lady Frances. Additionally, the hotel h..."}, {"id": "MRS. CECIL FORRESTER", "label": "MRS. CECIL FORRESTER", "type": "PERSON", "degree": 4, "frequency": 6, "description": "Mrs. Cecil Forrester is a middle-aged and graceful woman who plays a significant role as a character in the narrative. She is presented as an honored friend and guardian of Miss Morstan, demonstrating a motherly affection towards her. Mrs. Forrester's home is of particular interest within the storyline, suggesting her social status and connection to the unfolding events.\n\nIn addition to her relationship with Miss Morstan, Mrs. Cecil Forrester is also portrayed as an employer of Mary Morstan, in..."}, {"id": "LAL CHOWDAR", "label": "LAL CHOWDAR", "type": "PERSON", "degree": 4, "frequency": 2, "description": "Lal Chowdar is depicted as a steadfast and loyal servant in the narrative, celebrated for his unwavering dedication and helpfulness, especially in critical circumstances surrounding a death. His character is primarily associated with Major John Sholto, who is referenced as deceased during the course of the story. Chowdar's loyalty is particularly highlighted in moments of crisis, illustrating his commitment not just to Major Sholto, but also to the narrator. This sense of fidelity and reliabili..."}, {"id": "LYCEUM THEATRE", "label": "LYCEUM THEATRE", "type": "ORGANIZATION", "degree": 3, "frequency": 2, "description": "The Lyceum Theatre is a prominent performance venue located in London, known for attracting large crowds for various forms of entertainment. Within the context of a narrative, it serves as an important location where significant events unfold. The theatre is also mentioned as the site for an upcoming meeting, as referenced in a letter received by the character Miss Morstan. This dual significance of the Lyceum Theatre underscores its role not only as a cultural hub for performances but also as ..."}, {"id": "INDIAN TREASURE", "label": "INDIAN TREASURE", "type": "EVENT", "degree": 3, "frequency": 1, "description": "The Indian treasure refers to the mysterious wealth that plays a central role in the plot, being linked to Captain Morstan and a series of tragic events."}, {"id": "34TH BOMBAY INFANTRY", "label": "34TH BOMBAY INFANTRY", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "The 34th Bombay Infantry is a historical military unit associated with key figures such as Major Sholto and Captain Morstan. Major Sholto, a significant leader within the regiment, has a notable connection to the unit's history. The regiment is also linked to Captain Morstan, suggesting a shared service background between the two men. This connection implies that the 34th Bombay Infantry may play a critical role in the context of Morstan's mysterious disappearance. Both Major Sholto and Captain..."}, {"id": "DR. SOMERTON", "label": "DR. SOMERTON", "type": "PERSON", "degree": 2, "frequency": 2, "description": "Dr. Somerton is a notable character, primarily recognized as the surgeon in the Andaman settlement. He is distinguished for his medical expertise and his role within the community. Recently, Dr. Somerton encountered a significant health concern, as he fell ill with a fever, which prompted an important interaction with the narrator of the story. This episode highlights not only his vulnerabilities but also the depth of his character. Additionally, he is known for engaging in card games, suggesti..."}, {"id": "THE SIGN OF THE FOUR", "label": "THE SIGN OF THE FOUR", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The Sign of the Four is a mysterious phrase associated with the events surrounding the treasure and the death of Captain Morstan.\""}, {"id": "LA RAO", "label": "LA RAO", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Lal Rao is a butler associated with Major Sholto's household and has a questionable character according to Mrs. Bernstone."}, {"id": "PRISON-OFFICIALS", "label": "PRISON-OFFICIALS", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Prison-officials are responsible for overseeing the operations and management of the penal settlement."}, {"id": "LIEUTENANT BROMLEY BROWN", "label": "LIEUTENANT BROMLEY BROWN", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Lieutenant Bromley Brown is an officer who participates in the card games with Major Sholto and Captain Morstan."}, {"id": "FOUR ASSOCIATES", "label": "FOUR ASSOCIATES", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The four associates refer to Jonathan Small's accomplices in the treasure plot, whose identities are not detailed but are integral to the story."}, {"id": "VAUXHALL BRIDGE", "label": "VAUXHALL BRIDGE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Vauxhall Bridge is a location in London where a significant part of the narrative takes place, particularly concerning the transfer of valuable items."}, {"id": "DEATH-BED", "label": "DEATH-BED", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The death-bed refers to the critical moment when Major Sholto is nearing death, creating urgency for Jonathan Small regarding the treasure."}, {"id": "UPPER NORWORD", "label": "UPPER NORWORD", "type": "GEO", "degree": 1, "frequency": 1, "description": "Upper Norword is a location mentioned in relation to Major Sholto."}, {"id": "APRIL 28, 1882", "label": "APRIL 28, 1882", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The date Major Sholto died, which is significant in the investigation of Captain Morstan's disappearance."}, {"id": "JULY 7", "label": "JULY 7", "type": "EVENT", "degree": 1, "frequency": 1, "description": "July 7 is the date mentioned in the letter received by Miss Morstan, which is significant for the planned meeting."}, {"id": "LUGGAGE", "label": "LUGGAGE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The luggage belonging to Captain Morstan remained at the Langham Hotel, containing personal items and curios from the Andaman Islands, which are integral to the investigation."}, {"id": "TIMES", "label": "TIMES", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Times is a newspaper in which an advertisement seeking Mary Morstan’s whereabouts was published about six years after her father's disappearance."}, {"id": "UPPER NORWOOD", "label": "UPPER NORWOOD", "type": "GEO", "degree": 1, "frequency": 3, "description": "Upper Norwood is a notable location associated with Major John Sholto, a retired officer of the 34th Bombay Infantry. After his time in the Indian army, Major Sholto took up residence in Upper Norwood. This area is significant not only for its connection to Major Sholto but also as the site of Pondicherry Lodge, further cementing its importance in the context of the narrative surrounding Sholto. As a close friend of Captain Morstan, Major Sholto may hold critical information regarding Captain M..."}, {"id": "HIDDEN TREASURE", "label": "HIDDEN TREASURE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Hidden treasure refers to a significant amount of wealth in jewels and pearls that is mentioned by the narrator."}], "edges": [{"source": "MAJOR SHOLTO", "target": "CAPTAIN MORSTAN", "weight": 30.0, "description": "Major Sholto and Captain Morstan share a deep and significant friendship, often described as bosom friends who are frequently seen together. Their relationship is closely tied to a shared history and a unique involvement in a scheme aimed at locating and dividing hidden treasure. This treasure is connected to their past, particularly to events associated with the Indian treasure that has shaped their lives and destinies.\n\nAs a brother officer to Captain Morstan, Major Sholto possesses insights ..."}, {"source": "MISS MORSTAN", "target": "CAPTAIN MORSTAN", "weight": 18.0, "description": "Miss Morstan is the daughter of Captain Morstan, and her father's death has a profound influence on her life and emotional well-being. The absence of Captain Morstan not only affects Miss Morstan's personal circumstances but also plays a critical role in the overarching narrative. His actions and their repercussions are pivotal to the story, intertwining with Miss Morstan's character development and her journey throughout the plot. Together, their relationship shapes the emotional landscape of ..."}, {"source": "MRS. CECIL FORRESTER", "target": "MISS MORSTAN", "weight": 14.0, "description": "Mrs. Cecil Forrester and Miss Morstan share a close and affectionate relationship, as evidenced by the context of their living arrangements and social interactions. Mrs. Forrester serves as Miss Morstan's guardian, which suggests a protective and nurturing role in her life. Their bond is characterized by a familial warmth, with Mrs. Forrester displaying motherly affection towards Miss Morstan, indicative of a strong personal connection between them.\n\nThe relationship is further reinforced throu..."}, {"source": "INDIAN TREASURE", "target": "CAPTAIN MORSTAN", "weight": 10.0, "description": "The Indian treasure is directly linked to Captain Morstan's death and the subsequent investigation surrounding it"}, {"source": "MARY MORSTAN", "target": "CAPTAIN MORSTAN", "weight": 9.0, "description": "Mary Morstan is the daughter of Captain Morstan, whose disappearance is central to her case"}, {"source": "LAL CHOWDAR", "target": "CAPTAIN MORSTAN", "weight": 8.0, "description": "Lal Chowdar witnessed the quarrel between the narrator and Captain Morstan and offered to help conceal the body"}, {"source": "MAJOR SHOLTO", "target": "34TH BOMBAY INFANTRY", "weight": 7.0, "description": "Major Sholto served in the 34th Bombay Infantry, indicating his military background"}, {"source": "CAPTAIN MORSTAN", "target": "LANGHAM HOTEL", "weight": 7.0, "description": "Captain Morstan last stayed at the Langham Hotel before his mysterious disappearance"}, {"source": "DR. SOMERTON", "target": "MAJOR SHOLTO", "weight": 7.0, "description": "Dr. Somerton and Major Sholto are both involved in social activities such as card games in the Andamans"}, {"source": "MAJOR SHOLTO", "target": "FOUR ASSOCIATES", "weight": 7.0, "description": "Major Sholto's actions and decisions are influenced by the threat posed by Jonathan Small and his four associates, reflecting the tension between them."}, {"source": "CAPTAIN MORSTAN", "target": "LUGGAGE", "weight": 7.0, "description": "Captain Morstan's luggage remained at the Langham Hotel after his disappearance, containing potential clues"}, {"source": "MISS MORSTAN", "target": "INDIAN TREASURE", "weight": 6.0, "description": "Miss Morstan is involved in the events surrounding the Indian treasure, further complicating her situation"}, {"source": "MISS MORSTAN", "target": "LYCEUM THEATRE", "weight": 6.0, "description": "Miss Morstan leads her companions, including Holmes, to the Lyceum Theatre for an important meeting"}, {"source": "MISS MORSTAN", "target": "MAJOR SHOLTO", "weight": 6.0, "description": "Miss Morstan is the daughter of Captain Morstan, who had a close relationship with Major Sholto"}, {"source": "MARY MORSTAN", "target": "TIMES", "weight": 6.0, "description": "Mary Morstan's advertisement published in the Times was a direct response to the request for her address following her father’s disappearance"}, {"source": "CAPTAIN MORSTAN", "target": "34TH BOMBAY INFANTRY", "weight": 6.0, "description": "Captain Morstan was an officer in the 34th Bombay Infantry, linking him to the regiment and potential witnesses"}, {"source": "LA RAO", "target": "MAJOR SHOLTO", "weight": 5.0, "description": "Lal Rao serves as the butler in Major Sholto’s household, indicating a relationship of employment and service."}, {"source": "MRS. CECIL FORRESTER", "target": "MARY MORSTAN", "weight": 5.0, "description": "Mary Morstan has a professional relationship with Mrs. Cecil Forrester, who previously sought Holmes's help"}, {"source": "CAPTAIN MORSTAN", "target": "LIEUTENANT BROMLEY BROWN", "weight": 5.0, "description": "Captain Morstan and Lieutenant Bromley Brown are involved in the same social group of officers in the Andamans"}, {"source": "LYCEUM THEATRE", "target": "MISS MORSTAN", "weight": 5.0, "description": "The meeting concerning the mystery is planned to take place at the Lyceum Theatre, where Miss Morstan is invited to go"}, {"source": "MAJOR SHOLTO", "target": "UPPER NORWORD", "weight": 5.0, "description": "Major Sholto is linked to Upper Norword as a resident and was a notable figure there"}, {"source": "CAPTAIN MORSTAN", "target": "UPPER NORWOOD", "weight": 5.0, "description": "Captain Morstan was friends with Major Sholto, who resides in Upper Norwood, suggesting a connection to his case"}, {"source": "VAUXHALL BRIDGE", "target": "MISS MORSTAN", "weight": 4.0, "description": "Miss Morstan's connection to Vauxhall Bridge comes through the context of social gatherings, highlighting significant locations in their interactions."}, {"source": "MAJOR SHOLTO", "target": "PRISON-OFFICIALS", "weight": 4.0, "description": "Major Sholto interacts with prison officials, discussing matters related to the life in the settlement"}, {"source": "CAMBERWELL", "target": "MISS MORSTAN", "weight": 4.0, "description": "Miss Morstan is located in Camberwell where discussions concerning Mr. Sholto take place"}, {"source": "MAJOR SHOLTO", "target": "APRIL 28, 1882", "weight": 1.0, "description": "Major Sholto died on this date, a key event in the mystery"}, {"source": "DEATH-BED", "target": "MAJOR SHOLTO", "weight": 1.0, "description": "The concept of the death-bed is significant as it represents a turning point for Major Sholto in his dealings with Jonathan Small."}, {"source": "JULY 7", "target": "MISS MORSTAN", "weight": 1.0, "description": "The letter that Miss Morstan received is dated July 7, indicating when the events related to the mystery are relevant"}, {"source": "CAPTAIN MORSTAN", "target": "THE SIGN OF THE FOUR", "weight": 1.0, "description": "Captain Morstan's mysterious death and the phrase 'The Sign of the Four' are central to the unfolding mystery"}, {"source": "HIDDEN TREASURE", "target": "MAJOR SHOLTO", "weight": 1.0, "description": "The narrator discusses the hidden treasure with Major Sholto, seeking advice on its rightful ownership"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

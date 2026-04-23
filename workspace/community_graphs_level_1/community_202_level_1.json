@@ -1,0 +1,105 @@
+{
+  "community": 202,
+  "level": 1,
+  "parent": 20,
+  "size": 7,
+  "title": "The Priory School Investigation Community",
+  "summary": "This community revolves around the Priory School and the intertwined fates of key figures involved in an ongoing investigation linked to crime and personal vendettas. The central figures are James, a suspect entangled in this investigation, Heidegger, whose mysterious death propels the narrative, and Miss Turner, who believes in James's innocence and navigates complicated personal dynamics.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JAMES",
+      "label": "JAMES",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "James is a complex character embroiled in a significant investigation concerning a crime. His actions and relationships reveal a multi-dimensional personality. Primarily, he is accused of being involved in a crime that is central to the investigation, yet he is defended by Miss Turner, indicating that he may not be entirely culpable. Furthermore, the Duke, who references James, acknowledges his involvement in the case yet makes a distinction that James is not responsible for a murder connected ..."
+    },
+    {
+      "id": "PRIORY SCHOOL",
+      "label": "PRIORY SCHOOL",
+      "type": "ORGANIZATION",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The Priory School is a preparatory school in England founded and run by Dr. Thorneycroft Huxtable, known for its exclusive and elite education."
+    },
+    {
+      "id": "HEIDEGGER",
+      "label": "HEIDEGGER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Heidegger is depicted as a German master at the Priory School, who mysteriously went missing alongside Lord Saltire. This disappearance raises questions and generates intrigue within the narrative, as it creates a backdrop of uncertainty and tension. The situation escalates when Heidegger's dead body is ultimately discovered, marking a crucial turning point in the storyline. This event has a significant impact on the ongoing circumstances and greatly influences the actions of another key charac..."
+    },
+    {
+      "id": "POLICEMAN",
+      "label": "POLICEMAN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 5,
+      "description": "The \"POLICEMAN\" entity refers to various law enforcement officials involved in the investigation surrounding a significant incident, particularly the disappearance of a young boy. Key descriptions highlight the role of a country constable who was actively monitoring the road at the time of the boy's disappearance. This constable claimed to have seen nothing suspicious during the night in question, suggesting either a lack of unusual activity or possibly an oversight during the event.\n\nIn the co..."
+    },
+    {
+      "id": "MISS TURNER",
+      "label": "MISS TURNER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Miss Turner is a young woman who plays a significant role in the dynamics surrounding James and his current predicament. She is deeply concerned about James and strongly believes in his innocence, indicating a supportive and empathetic nature. This concern for James may stem from a close relationship or a strong moral stance regarding justice.\n\nFurthermore, Miss Turner is the daughter of Mr. Turner, which positions her within a family context that may impact her actions and decisions. Her invol..."
+    },
+    {
+      "id": "DR. THORNEYCROFT HUXTABLE",
+      "label": "DR. THORNEYCROFT HUXTABLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dr. Thorneycroft Huxtable is the founder and principal of the Priory School, and is noted for his work 'Huxtable's Sidelights on Horace'."
+    },
+    {
+      "id": "JAMES' FATHER",
+      "label": "JAMES' FATHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "James' father had disagreements regarding James's relationship with Miss Turner"
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. THORNEYCROFT HUXTABLE",
+      "target": "PRIORY SCHOOL",
+      "weight": 9.0,
+      "description": "Dr. Thorneycroft Huxtable is the founder and principal of the Priory School, overseeing its operations and student welfare."
+    },
+    {
+      "source": "JAMES",
+      "target": "HEIDEGGER",
+      "weight": 9.0,
+      "description": "James is implicated in the events surrounding Heidegger's death, which drives the plot forward"
+    },
+    {
+      "source": "MISS TURNER",
+      "target": "JAMES",
+      "weight": 8.0,
+      "description": "Miss Turner is defending James and believes he is innocent of the charges against him"
+    },
+    {
+      "source": "POLICEMAN",
+      "target": "PRIORY SCHOOL",
+      "weight": 7.0,
+      "description": "The policeman's testimony is related to the happenings around the Priory School on the night of the disappearance"
+    },
+    {
+      "source": "HEIDEGGER",
+      "target": "PRIORY SCHOOL",
+      "weight": 5.0,
+      "description": "Heidegger is a master at the Priory School, teaching students and supervising their education while also being part of the institution's staff."
+    },
+    {
+      "source": "JAMES",
+      "target": "JAMES' FATHER",
+      "weight": 1.0,
+      "description": "James had disagreements with his father regarding his relationship with Miss Turner"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 141,
+  "level": 1,
+  "parent": 11,
+  "size": 2,
+  "title": "Horse Care Community at the Wessex Cup",
+  "summary": "This community centers around Hunter, a stable-boy managing two significant racehorses, Silver Blaze and Bayard, who are both participants in the Wessex Cup. The relationships established between Hunter and these horses indicate a highly interconnected dynamic that can influence their performance in the competition.",
+  "rank": 5.5,
+  "nodes": [
+    {
+      "id": "HUNTER",
+      "label": "HUNTER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Hunter is the stable-boy responsible for overseeing the horses, who encountered a stranger at the stables."
+    },
+    {
+      "id": "BAYARD",
+      "label": "BAYARD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bayard is another horse entered in the Wessex Cup, potentially favorable in the race."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HUNTER",
+      "target": "BAYARD",
+      "weight": 8.0,
+      "description": "Hunter also looks after Bayard, another horse competing in the Wessex Cup"
+    }
+  ]
+}

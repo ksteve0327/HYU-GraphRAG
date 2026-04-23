@@ -1,0 +1,145 @@
+{
+  "community": 598,
+  "level": 2,
+  "parent": 241,
+  "size": 9,
+  "title": "Godfrey Staunton's Disappearance and Related Entities",
+  "summary": "The community centers around the mysterious disappearance of Godfrey Staunton, a notable athlete. Key figures include his uncle, Lord Mount-James, and associated individuals such as Dr. Leslie Armstrong and Sherlock Holmes, who are both involved in investigating the case. The relationships among these entities shed light on the various dimensions of this unfolding mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GODFREY STAUNTON",
+      "label": "GODFREY STAUNTON",
+      "type": "PERSON",
+      "degree": 18,
+      "frequency": 8,
+      "description": "Godfrey Staunton is a young and talented athlete, recognized as a key player for both Overton's rugby team and the Cambridge Rugger team. His contributions to the sport are invaluable, and he is celebrated for his participation in five international matches, underscoring his skill and commitment to rugby.\n\nHowever, Godfrey's life has been marked by personal tragedy, as he is deeply grieving the recent death of his wife, who was also the daughter of his landlady. This loss has profoundly affecte..."
+    },
+    {
+      "id": "LORD MOUNT-JAMES",
+      "label": "LORD MOUNT-JAMES",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Lord Mount-James is identified as Godfrey Staunton's nearest relative and uncle. He is recognized as one of the wealthiest men in England, although he has notably never provided any financial support to Godfrey. Lord Mount-James is characterized as a noble miser, reflecting his reluctance to share his wealth or assist his nephew in any substantial way. Despite his wealth, he has not been forthcoming with useful information regarding Godfrey's circumstances, especially concerning Godfrey's myste..."
+    },
+    {
+      "id": "STRAND",
+      "label": "STRAND",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Strand is a prominent thoroughfare located in London, known for its vibrant atmosphere and significant role in the city’s social life. It serves as a bustling hub where characters such as Sherlock Holmes and Dr. John Watson observe the daily activities of city dwellers, capturing the essence of London life. Additionally, The Strand is also notable as it represents a specific direction taken by Godfrey Staunton and a rough-looking man after they departed from Bentley's hotel, indicating its ..."
+    },
+    {
+      "id": "UNKNOWN BEARDED MAN",
+      "label": "UNKNOWN BEARDED MAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A mysterious bearded man who visited Godfrey Staunton and seemed agitated, potentially linked to his disappearance."
+    },
+    {
+      "id": "DETECTIVE AGENCY",
+      "label": "DETECTIVE AGENCY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The private detective agency that Sherlock Holmes is associated with, which is engaged in investigating Godfrey Staunton's disappearance."
+    },
+    {
+      "id": "TELEGRAPH OFFICE",
+      "label": "TELEGRAPH OFFICE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The telegraph office is the location from which Godfrey Staunton sent his telegram and played a crucial role in his communication prior to his disappearance."
+    },
+    {
+      "id": "VARSITY FOOTBALL MATCH",
+      "label": "VARSITY FOOTBALL MATCH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Varsity football match is a significant event mentioned in connection with Godfrey Staunton's disappearance."
+    },
+    {
+      "id": "THE CARRIAGE",
+      "label": "THE CARRIAGE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The carriage is used by Dr. Armstrong for his journeys, serving as a crucial element in the investigation of a possible connection to Godfrey Staunton's disappearance."
+    },
+    {
+      "id": "DROWNING SOUND",
+      "label": "DROWNING SOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The drowning sound is described as a disturbing noise of despair that signals the emotional turmoil in the scene before the discovery of the body."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LORD MOUNT-JAMES",
+      "target": "GODFREY STAUNTON",
+      "weight": 13.0,
+      "description": "Lord Mount-James is a significant figure in the life of Godfrey Staunton, serving as both his noble ancestor and uncle. As a member of the aristocracy, Lord Mount-James's status and inheritance are intricately linked to Godfrey's decisions, particularly in regard to his marriage. There is a concern that Godfrey's choice of spouse could jeopardize the stability of Lord Mount-James’s inheritance, highlighting the pressures and expectations that accompany their familial ties.\n\nIn addition to these..."
+    },
+    {
+      "source": "DETECTIVE AGENCY",
+      "target": "GODFREY STAUNTON",
+      "weight": 8.0,
+      "description": "The detective agency, through Sherlock Holmes, is tasked with investigating the disappearance of Godfrey Staunton"
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "UNKNOWN BEARDED MAN",
+      "weight": 7.0,
+      "description": "The bearded man visited Godfrey Staunton just before his disappearance, suggesting a connection between them"
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "TELEGRAPH OFFICE",
+      "weight": 7.0,
+      "description": "Godfrey Staunton sent a telegram from the telegraph office, indicating its significance in the investigation"
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "STRAND",
+      "weight": 6.0,
+      "description": "Godfrey Staunton and the rough-looking man were seen leaving in the direction of the Strand after Godfrey read a note."
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "DROWNING SOUND",
+      "weight": 5.0,
+      "description": "The drowning sound of misery is associated with Godfrey Staunton's overwhelming grief upon finding his wife deceased."
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "THE CARRIAGE",
+      "weight": 4.0,
+      "description": "The carriage is utilized by Dr. Armstrong, who seems to be involved in activities relating to Godfrey Staunton's disappearance"
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "LORD MOUNT-JAMES",
+      "weight": 3.0,
+      "description": "Godfrey Staunton is the heir of Lord Mount-James, who is his uncle but has never provided him with money."
+    },
+    {
+      "source": "LORD MOUNT-JAMES",
+      "target": "DETECTIVE AGENCY",
+      "weight": 1.0,
+      "description": "Lord Mount-James seeks the detective agency's assistance in finding his nephew Godfrey, indicating a connection through concern for family"
+    },
+    {
+      "source": "GODFREY STAUNTON",
+      "target": "VARSITY FOOTBALL MATCH",
+      "weight": 1.0,
+      "description": "Godfrey Staunton's disappearance is tied to the timing of the upcoming Varsity football match, suggesting urgency in resolving his case."
+    }
+  ]
+}

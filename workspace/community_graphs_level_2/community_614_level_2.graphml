@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ISADORA KLEIN">
+      <data key="d0">ISADORA KLEIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Isadora Klein is a celebrated beauty and widow of a sugar king, known for her adventurous life and relationships.</data>
+    </node>
+    <node id="GROSVENOR SQUARE">
+      <data key="d0">GROSVENOR SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Grosvenor Square is a prominent location situated in central London. It serves as a significant site where Holmes intends to confront Isadora Klein, indicating its relevance in a narrative involving tension and strategic encounters. Additionally, Grosvenor Square is connected to an inquiry concerning a furniture van, which is intertwined with the unfolding events related to a wedding. This dual mention highlights the square's importance not only as a backdrop for key confrontations but also as ...</data>
+    </node>
+    <node id="PERNAMBUCO">
+      <data key="d0">PERNAMBUCO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Pernambuco is a region in Brazil known for its historical significance and connection to Isadora Klein's ancestry.</data>
+    </node>
+    <edge source="ISADORA KLEIN" target="GROSVENOR SQUARE">
+      <data key="d5">5.0</data>
+      <data key="d6">Grosvenor Square is the location where Holmes plans to confront Isadora, linking the place to her actions and reputation.</data>
+    </edge>
+    <edge source="ISADORA KLEIN" target="PERNAMBUCO">
+      <data key="d5">1.0</data>
+      <data key="d6">Isadora Klein's heritage from Pernambuco connects her cultural background to her character and actions, illustrating her historical ties.</data>
+    </edge>
+  </graph>
+</graphml>

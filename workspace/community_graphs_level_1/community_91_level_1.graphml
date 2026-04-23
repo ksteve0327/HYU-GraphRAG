@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOUSEHOLD">
+      <data key="d0">HOUSEHOLD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">The household refers to the residence of Dr. Roylott, which includes peculiar pets and practices contributing to the mystery.</data>
+    </node>
+    <node id="NIGHT-BIRD">
+      <data key="d0">NIGHT-BIRD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The night-bird refers to the sounds from the outside that serve as a backdrop to the tense waiting scene in the household.</data>
+    </node>
+    <node id="CHEETAH">
+      <data key="d0">CHEETAH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A pet of Dr. Roylott's household, the cheetah contributes to the eerie atmosphere and mystery surrounding the investigation.</data>
+    </node>
+    <node id="BURNING OIL">
+      <data key="d0">BURNING OIL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A significant odor indicating that someone in Dr. Roylott's household is engaging in some activity, stirring curiosity and tension.</data>
+    </node>
+    <node id="PARISH CLOCK">
+      <data key="d0">PARISH CLOCK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The clock that signals the passage of time during Holmes and Watson's vigil, reinforcing the atmospheric tension of their waiting.</data>
+    </node>
+    <edge source="HOUSEHOLD" target="CHEETAH">
+      <data key="d5">5.0</data>
+      <data key="d6">The cheetah is a significant and notable feature of Dr. Roylott's household, contributing to its peculiar environment.</data>
+    </edge>
+    <edge source="HOUSEHOLD" target="BURNING OIL">
+      <data key="d5">5.0</data>
+      <data key="d6">The smell of burning oil is linked to events occurring within Dr. Roylott's household, suggesting activity that is connected to their investigation.</data>
+    </edge>
+    <edge source="HOUSEHOLD" target="NIGHT-BIRD">
+      <data key="d5">1.0</data>
+      <data key="d6">The sounds of the night-bird enhance the atmosphere around the household during the investigation, linking them chronologically.</data>
+    </edge>
+    <edge source="HOUSEHOLD" target="PARISH CLOCK">
+      <data key="d5">1.0</data>
+      <data key="d6">The tolling of the parish clock sets the timing of the vigil and events related to the mystery, marking the passage of time within the household context.</data>
+    </edge>
+  </graph>
+</graphml>

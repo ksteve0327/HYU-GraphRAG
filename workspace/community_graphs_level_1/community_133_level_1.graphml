@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JAMES MCCARTHY">
+      <data key="d0">JAMES MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">4</data>
+      <data key="d4">James McCarthy is a young man at the center of a contentious narrative, accused of his father's murder under dubious circumstances. He is the only son of the deceased Mr. McCarthy, having provided evidence regarding his father's death, stating that he returned from Bristol on the day of the incident. His situation is further complicated by the presence of Miss Turner, who firmly believes in his innocence, suggesting that there may be more to the story than what appears on the surface.
+
+However,...</data>
+    </node>
+    <node id="TURNER">
+      <data key="d0">TURNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">3</data>
+      <data key="d4">TURNER refers to a family comprising Miss Turner, an anxious young woman deeply affected by her ill father and the legal troubles of her friend James McCarthy, and Mr. Turner, her elderly father, who is a benefactor and close friend to McCarthy. Mr. Turner is suffering from diabetes and is portrayed as a dying man. His deteriorating health weighs heavily on him, especially as he grapples with both his own illness and the ramifications of McCarthy's situation. Despite his declining condition, Mr...</data>
+    </node>
+    <node id="ALICE">
+      <data key="d0">ALICE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">6</data>
+      <data key="d4">Alice is a complex character intertwined in multiple narratives and familial relationships. She is described as the daughter of various influential figures, which shapes her identity and the circumstances surrounding her.
+
+In one account, Alice is portrayed as the innocent daughter of Mrs. Charpentier. In this context, she faced an unwelcome advance from Mr. Drebber, highlighting her vulnerability and the societal issues she encountered. Her involvement in discussions regarding Mr. Drebber sugg...</data>
+    </node>
+    <node id="OLD TURNER">
+      <data key="d0">OLD TURNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Turner is the narrator who confesses to his past actions related to McCarthy and his daughter Alice.</data>
+    </node>
+    <node id="VICTORIA">
+      <data key="d0">VICTORIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">6</data>
+      <data key="d4">Victoria is a multifaceted entity that serves various purposes in different contexts, primarily identified as a location and a significant transportation hub. It is notably recognized in London as an area famous for its railway station, which connects numerous parts of the city and beyond, thus functioning as a critical transportation hub. The Victoria train station is referenced specifically as the departure point for notable characters, Holmes and Watson, as they travel to Lamberley, undersco...</data>
+    </node>
+    <node id="MR. MCCARTHY">
+      <data key="d0">MR. MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. McCarthy is a character involved in a complex narrative, where his actions and fate are pivotal to the unfolding story. Initially, he is depicted as a supportive individual who endorsed the marriage between James and Miss Turner, indicating his positive influence and desire for the couple's happiness. This portrayal suggests that Mr. McCarthy values personal relationships and may have had a vested interest in fostering connections that promote joy and unity.
+
+However, a stark contrast emerg...</data>
+    </node>
+    <node id="MC CARTHY">
+      <data key="d0">MC CARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">McCarthy is a deceased individual characterized by Turner as a "devil incarnate," suggesting he had a profoundly negative impact on Turner's life. This description implies that McCarthy's actions or influence during his lifetime may have been detrimental, contributing to a lasting negative perception from Turner, who appears to carry significant emotional weight regarding this relationship.
+
+In a separate context, a young McCarthy is involved in a troubling case concerning his father's death. A...</data>
+    </node>
+    <node id="INQUEST">
+      <data key="d0">INQUEST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">5</data>
+      <data key="d4">The entity "INQUEST" refers to a series of formal investigations into various deaths, highlighting the legal procedures in place to assess the circumstances surrounding these events. One inquest is particularly focused on the death of Mr. McPherson, which has been adjourned pending further evidence, indicating that the investigation is ongoing and that there are still unanswered questions. 
+
+Additionally, the inquest acts as a critical legal proceeding where a coroner's jury evaluated the circu...</data>
+    </node>
+    <node id="MADAME CHARPENTIER">
+      <data key="d0">MADAME CHARPENTIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Madame Charpentier is a pivotal figure in the narrative surrounding the Brixton Mystery, serving as the landlady of a boarding-house where the victim of this case resided. Additionally, she is the mother of a girl who exhibited great distress following the death of Mr. Drebber, indicating her close familial ties to the emotional turmoil connected to the events that unfolded. As the proprietor of the boarding establishment, Madame Charpentier not only oversees the daily operations but also plays...</data>
+    </node>
+    <node id="MC CARTHY'S FATHER">
+      <data key="d0">MC CARTHY'S FATHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The father of James McCarthy, who has been taken ill and is significant to the case.</data>
+    </node>
+    <node id="DECEASED">
+      <data key="d0">DECEASED</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The deceased is James McCarthy's father, whose death is the central subject of the investigation and testimonies.</data>
+    </node>
+    <node id="HATHERLEY FARM">
+      <data key="d0">HATHERLEY FARM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Hatherley Farm is a property connected to Mr. Turner, who has provided it rent-free to James McCarthy as a gesture of benefaction. This arrangement reflects Mr. Turner's generosity and support for McCarthy. The farm serves as a residence for James McCarthy and plays a significant role in the narrative surrounding his father's death. It is noteworthy that Hatherley Farm is where a witness returned following a quarrel with his father, indicating its importance as a place of refuge or contemplatio...</data>
+    </node>
+    <node id="ASSIZES">
+      <data key="d0">ASSIZES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Assizes is a court proceeding where James McCarthy was tried for his actions.</data>
+    </node>
+    <node id="WILLIAM CROWDER">
+      <data key="d0">WILLIAM CROWDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">William Crowder is a game-keeper who played a pivotal role as a witness in the events leading up to the murder involving Mr. McCarthy. He specifically observed James McCarthy on the day of the incident, providing vital testimony regarding the circumstances surrounding the case. Crowder's observations and statements are essential components of the investigation, contributing to the clarity of the timeline and actions of those involved. His firsthand accounts serve as a critical foundation for un...</data>
+    </node>
+    <node id="PATIENT MORAN">
+      <data key="d0">PATIENT MORAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Patience Moran is a 14-year-old girl who witnessed Mr. McCarthy and his son arguing before the incident.</data>
+    </node>
+    <node id="BALLARAT">
+      <data key="d0">BALLARAT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Ballarat is a town in Australia that is identified as the place relevant to the narrative involving McCarthy's father and the suspected murderer.</data>
+    </node>
+    <node id="BALLARAT GANG">
+      <data key="d0">BALLARAT GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Ballarat Gang is a notorious group of highway robbers that Turner was a part of in the past, known for robbing gold convoys.</data>
+    </node>
+    <node id="GOLD CONVOY">
+      <data key="d0">GOLD CONVOY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The gold convoy was an event where gold was being transported and was ambushed by Turner and the Ballarat Gang, leading to violence and theft.</data>
+    </node>
+    <node id="MRS. CHARPENTIER">
+      <data key="d0">MRS. CHARPENTIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Charpentier is a prominent character depicted as a widow who manages a boarding house. She is characterized by her strong protective instincts, particularly toward her daughter, Alice, and her son, who serves in the Navy. The narrative unfolds around her son, who is embroiled in a mysterious case, and Mrs. Charpentier plays a vital role by sharing crucial information regarding his whereabouts. Her dual responsibilities as a caretaker of both her children and the boarding house illustrate h...</data>
+    </node>
+    <node id="HEREFORDSHIRE">
+      <data key="d0">HEREFORDSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Herefordshire is the locality where the events surrounding James McCarthy's father's death took place and where the local paper reported the incident.</data>
+    </node>
+    <node id="DR. WILLOWS">
+      <data key="d0">DR. WILLOWS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Willows is a physician treating Miss Turner's father, who is in poor condition.</data>
+    </node>
+    <node id="GOLD-MINES">
+      <data key="d0">GOLD-MINES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gold-mines in Victoria are where Mr. Turner made his wealth.</data>
+    </node>
+    <node id="RUBY LODGE">
+      <data key="d0">RUBY LODGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The lodge is where the investigation takes place and is pertinent to the case as it may provide insights into the events that unfolded.</data>
+    </node>
+    <edge source="JAMES MCCARTHY" target="ASSIZES">
+      <data key="d5">13.0</data>
+      <data key="d6">James McCarthy was involved in notable legal proceedings that culminated in his case being referred to the Assizes for trial. This referral indicates the seriousness and importance of the case within the judicial system. Ultimately, James McCarthy was acquitted at the Assizes, suggesting a favorable outcome for him following the legal matters he faced. The combination of these events highlights the significant legal context surrounding James McCarthy and his experience with the Assizes.</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="WILLIAM CROWDER">
+      <data key="d5">10.0</data>
+      <data key="d6">William Crowder testified regarding events surrounding the death of James McCarthy's father. On the day of Mr. McCarthy’s passing, William Crowder reported witnessing James McCarthy shortly after he observed Mr. McCarthy walking alone. This suggests that William was present during crucial moments and may have valuable insight related to the circumstances of Mr. McCarthy's death.</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="MC CARTHY'S FATHER">
+      <data key="d5">10.0</data>
+      <data key="d6">James is the son of the ill father</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="OLD TURNER">
+      <data key="d5">9.0</data>
+      <data key="d6">Old Turner has a conflict with James McCarthy over the safety and future of Alice</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="DECEASED">
+      <data key="d5">9.0</data>
+      <data key="d6">James McCarthy is the only son of the deceased, who was involved in the investigation regarding his father's death</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="MR. MCCARTHY">
+      <data key="d5">8.0</data>
+      <data key="d6">James McCarthy is the son of Mr. McCarthy and is involved in the altercation that resulted in Mr. McCarthy's death</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="TURNER">
+      <data key="d5">7.0</data>
+      <data key="d6">Miss Turner believes in James McCarthy's innocence and seeks to help him</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="ALICE">
+      <data key="d5">7.0</data>
+      <data key="d6">James McCarthy wants to marry Alice for her inheritance</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="PATIENT MORAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Patience Moran saw James McCarthy and Mr. McCarthy quarrelling, indicating a direct involvement in the events leading to the murder</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="HATHERLEY FARM">
+      <data key="d5">7.0</data>
+      <data key="d6">James McCarthy lived at Hatherley Farm, and his actions concerning his father's death started from there</data>
+    </edge>
+    <edge source="TURNER" target="MC CARTHY">
+      <data key="d5">8.0</data>
+      <data key="d6">Turner has a deep-seated connection to McCarthy, as he was involved in a robbery led by the Ballarat Gang where McCarthy was the wagon-driver.</data>
+    </edge>
+    <edge source="TURNER" target="MC CARTHY'S FATHER">
+      <data key="d5">8.0</data>
+      <data key="d6">Miss Turner is concerned for her father, who is ill, showing a familial bond</data>
+    </edge>
+    <edge source="TURNER" target="ALICE">
+      <data key="d5">7.0</data>
+      <data key="d6">Turner expresses concern for Alice's well-being, wishing to spare her from the shock of potential arrests related to McCarthy's case.</data>
+    </edge>
+    <edge source="TURNER" target="HATHERLEY FARM">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Turner provided Hatherley Farm rent-free to McCarthy, showcasing his kindness</data>
+    </edge>
+    <edge source="TURNER" target="VICTORIA">
+      <data key="d5">4.0</data>
+      <data key="d6">Turner's reference to old times in Victoria ties her to the location and its history</data>
+    </edge>
+    <edge source="TURNER" target="GOLD-MINES">
+      <data key="d5">1.0</data>
+      <data key="d6">Turner mentions the gold-mines where Mr. Turner gained his wealth, linking to her family's history</data>
+    </edge>
+    <edge source="TURNER" target="BALLARAT GANG">
+      <data key="d5">1.0</data>
+      <data key="d6">Turner was a member of the Ballarat Gang, indicating a historical connection to the organization.</data>
+    </edge>
+    <edge source="ALICE" target="MRS. CHARPENTIER">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. Charpentier is Alice's mother and is protective of her safety and well-being</data>
+    </edge>
+    <edge source="ALICE" target="OLD TURNER">
+      <data key="d5">8.0</data>
+      <data key="d6">Old Turner is Alice's father and is trying to protect her from James McCarthy</data>
+    </edge>
+    <edge source="ALICE" target="MADAME CHARPENTIER">
+      <data key="d5">8.0</data>
+      <data key="d6">Madame Charpentier is the mother of Alice, who discussed Mr. Drebber's death with Gregson</data>
+    </edge>
+    <edge source="VICTORIA" target="BALLARAT">
+      <data key="d5">7.0</data>
+      <data key="d6">Ballarat is located within Victoria, signifying a geographical connection</data>
+    </edge>
+    <edge source="MR. MCCARTHY" target="ASSIZES">
+      <data key="d5">8.0</data>
+      <data key="d6">The death of Mr. McCarthy is the central event leading to the court case, making it directly correlated with the Assizes</data>
+    </edge>
+    <edge source="MR. MCCARTHY" target="PATIENT MORAN">
+      <data key="d5">5.0</data>
+      <data key="d6">Patience Moran witnessed Mr. McCarthy arguing with his son just before Mr. McCarthy was found dead</data>
+    </edge>
+    <edge source="MC CARTHY" target="GOLD CONVOY">
+      <data key="d5">8.0</data>
+      <data key="d6">McCarthy was involved as the wagon-driver during the robbery of the gold convoy by the Ballarat Gang.</data>
+    </edge>
+    <edge source="MC CARTHY" target="RUBY LODGE">
+      <data key="d5">1.0</data>
+      <data key="d6">The events surrounding McCarthy's father took place in and near the Ruby Lodge, linking the two entities directly to the case's context.</data>
+    </edge>
+    <edge source="INQUEST" target="DECEASED">
+      <data key="d5">8.0</data>
+      <data key="d6">The inquest was held to examine the circumstances of the deceased's death</data>
+    </edge>
+    <edge source="MC CARTHY'S FATHER" target="DR. WILLOWS">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Willows is treating James McCarthy's father, who is very ill</data>
+    </edge>
+    <edge source="HATHERLEY FARM" target="HEREFORDSHIRE">
+      <data key="d5">1.0</data>
+      <data key="d6">Hatherley Farm is located within Herefordshire, the region where the incident occurred</data>
+    </edge>
+    <edge source="BALLARAT GANG" target="GOLD CONVOY">
+      <data key="d5">9.0</data>
+      <data key="d6">The Ballarat Gang was responsible for robbing the gold convoy, directly linking the organization to the criminal event.</data>
+    </edge>
+  </graph>
+</graphml>

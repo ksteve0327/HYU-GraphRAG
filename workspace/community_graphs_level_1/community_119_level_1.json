@@ -1,0 +1,139 @@
+{
+  "community": 119,
+  "level": 1,
+  "parent": 7,
+  "size": 9,
+  "title": "The Man and His Journey",
+  "summary": "The community centers around The Man, a central figure who navigates a desolate landscape alongside a little girl while dealing with the hardships of survival. The relationships with other entities such as companions who have perished during their journey highlight the theme of loss and resilience. Additionally, connections to financial inheritance through family ties introduce layers of intrigue and complexity to their narrative.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "THE MAN",
+      "label": "THE MAN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "The Man is depicted as a central figure in two distinct yet interconnected narratives. In one scenario, he navigates a desolate landscape while caring for a little girl, highlighting his role as a guardian amidst adversity. This portrayal emphasizes their challenging journey, suggesting themes of survival, protection, and the emotional bond between them as they face the hardships of their barren environment.\n\nIn another context, The Man engages with Hall Pycroft in the course of an investigatio..."
+    },
+    {
+      "id": "NED",
+      "label": "NED",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Ned is the uncle of the speaker and the person who left the inheritance."
+    },
+    {
+      "id": "MOTHER",
+      "label": "MOTHER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The speaker's mother is referenced as someone who benefits from the financial arrangements made by Mr. Windibank."
+    },
+    {
+      "id": "THE LITTLE GIRL",
+      "label": "THE LITTLE GIRL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A five-year-old girl who is traveling with the man and is worried about her mother and their lack of water and food."
+    },
+    {
+      "id": "AUCKLAND",
+      "label": "AUCKLAND",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Auckland is a city located in New Zealand, notable for its geographical significance and association with personal narratives. It is mentioned as a location related to the inheritance of the speaker, indicating its importance in familial connections and heritage. Additionally, Auckland is highlighted as the residence of Mary Sutherland's uncle, further establishing its relevance in personal histories. Through these descriptions, Auckland emerges not only as a vibrant urban center but also as a ..."
+    },
+    {
+      "id": "MR. BENDER",
+      "label": "MR. BENDER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "One of the individuals who succumbed during the harsh conditions of the journey."
+    },
+    {
+      "id": "INDIAN PETE",
+      "label": "INDIAN PETE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Another person who did not survive during the journey with the man and the little girl."
+    },
+    {
+      "id": "MRS. MCGREGOR",
+      "label": "MRS. MCGREGOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "One of the companions of the man and little girl who passed away during their travels."
+    },
+    {
+      "id": "JOHNNY HONES",
+      "label": "JOHNNY HONES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Another individual who died during the difficult trek alongside the man and the little girl."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE MAN",
+      "target": "MOTHER",
+      "weight": 7.0,
+      "description": "The man informs the little girl that her mother has passed away during their journey."
+    },
+    {
+      "source": "NED",
+      "target": "AUCKLAND",
+      "weight": 7.0,
+      "description": "Ned left an inheritance to the speaker in Auckland, New Zealand"
+    },
+    {
+      "source": "THE LITTLE GIRL",
+      "target": "MOTHER",
+      "weight": 6.0,
+      "description": "The little girl is worried about her mother, who is missing and feared dead."
+    },
+    {
+      "source": "THE MAN",
+      "target": "MR. BENDER",
+      "weight": 5.0,
+      "description": "Mr. Bender was a fellow traveler who died in the same difficult conditions as the man and little girl."
+    },
+    {
+      "source": "THE MAN",
+      "target": "INDIAN PETE",
+      "weight": 5.0,
+      "description": "Indian Pete was another companion who died on the journey."
+    },
+    {
+      "source": "THE MAN",
+      "target": "MRS. MCGREGOR",
+      "weight": 5.0,
+      "description": "Mrs. McGregor, another travel companion, also passed away during their travels."
+    },
+    {
+      "source": "MOTHER",
+      "target": "NED",
+      "weight": 4.0,
+      "description": "The speaker's mother has a connection to Ned through the inheritance left to the speaker"
+    },
+    {
+      "source": "THE MAN",
+      "target": "THE LITTLE GIRL",
+      "weight": 1.0,
+      "description": "The man is taking care of the little girl while they are in a desperate situation on their journey."
+    },
+    {
+      "source": "THE MAN",
+      "target": "JOHNNY HONES",
+      "weight": 1.0,
+      "description": "Johnny Hones was a traveler who succumbed to the harsh conditions along with the others."
+    }
+  ]
+}

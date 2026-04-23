@@ -1,0 +1,77 @@
+{
+  "community": 398,
+  "level": 2,
+  "parent": 124,
+  "size": 5,
+  "title": "Investigation Community Surrounding John Douglas Murder",
+  "summary": "The community focuses on the investigation into the murder of John Douglas, primarily involving detectives and officers such as Mr. Mac, Inspector MacDonald, and White Mason. Their collaborative relationships underline the complexity of the case, with each entity contributing critical insights to the shared goal of uncovering the truth behind the murder.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "INSPECTOR MACDONALD",
+      "label": "INSPECTOR MACDONALD",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 11,
+      "description": "Inspector MacDonald is a young detective from Scotland Yard, tasked with leading significant murder investigations, including the high-profile case in Birlstone, which involves the murder of Douglas. He is a dedicated law enforcement officer who actively investigates the intricate connections between Moriarty and various recent crimes, showcasing his commitment to solving complex cases. As a police inspector, MacDonald not only plays a crucial role in the investigations but also works alongside..."
+    },
+    {
+      "id": "WHITE MASON",
+      "label": "WHITE MASON",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 9,
+      "description": "White Mason is a significant character in the investigation surrounding the murder of Mr. Douglas. He plays a multifaceted role, providing critical insights into the actions of Hargrave and facilitating various aspects of the investigation alongside the famed detective, Sherlock Holmes. As a local officer and a personal friend of Inspector MacDonald, White Mason possesses detailed knowledge about the case and the surrounding environment. \n\nIn his interactions with Holmes, White Mason demonstrat..."
+    },
+    {
+      "id": "MR. MAC",
+      "label": "MR. MAC",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mr. Mac is a detective, often referenced in connection with his collaboration with the renowned detective Mr. Holmes, as they work together to understand and solve the case surrounding John Douglas. In the pursuit of this investigation, Mr. Mac showcases his expertise in detective work, highlighting his commitment to uncovering the truth.\n\nAdditionally, Mr. Mac is associated with Inspector MacDonald, who exhibits disbelief and skepticism about the circumstances related to John Douglas. This per..."
+    },
+    {
+      "id": "MAJOR WHITE MASON",
+      "label": "MAJOR WHITE MASON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Major White Mason is a local officer who notified Inspector MacDonald about the murder case and is a personal friend of MacDonald."
+    },
+    {
+      "id": "INSPECTOR MACDONALD'S INVESTIGATION",
+      "label": "INSPECTOR MACDONALD'S INVESTIGATION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The investigation led by Inspector MacDonald regarding the murder of John Douglas is a critical event covered in the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WHITE MASON",
+      "target": "INSPECTOR MACDONALD",
+      "weight": 12.0,
+      "description": "White Mason is actively involved in a collaborative investigation alongside Inspector MacDonald, focusing on a mysterious bicyclist connected to the case. As partners in this investigation, White Mason and Inspector MacDonald work closely together, sharing insights and strategies to unravel the complexities surrounding their inquiry. Their cooperation highlights a strong partnership in law enforcement, with White Mason playing a crucial role by offering valuable insights that aid Inspector MacD..."
+    },
+    {
+      "source": "INSPECTOR MACDONALD",
+      "target": "MR. MAC",
+      "weight": 9.0,
+      "description": "Inspector MacDonald is commonly referred to as Mr. Mac, indicating they are the same person involved in the investigation"
+    },
+    {
+      "source": "INSPECTOR MACDONALD",
+      "target": "INSPECTOR MACDONALD'S INVESTIGATION",
+      "weight": 9.0,
+      "description": "Inspector MacDonald is conducting an investigation into the murder case, which is a significant event."
+    },
+    {
+      "source": "MAJOR WHITE MASON",
+      "target": "INSPECTOR MACDONALD",
+      "weight": 7.0,
+      "description": "Major White Mason notified Inspector MacDonald about the murder investigation"
+    }
+  ]
+}

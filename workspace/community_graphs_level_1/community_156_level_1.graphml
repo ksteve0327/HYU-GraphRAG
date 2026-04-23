@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PERCY TREVELYAN">
+      <data key="d0">PERCY TREVELYAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Doctor Percy Trevelyan is a medical professional with a postgraduate monograph on nervous lesions, who lives at 403 Brook Street and has a strong interest in nervous diseases.</data>
+    </node>
+    <node id="BROOK STREET">
+      <data key="d0">BROOK STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Brook Street serves as a significant location in various incidents, notably as the residence of Mr. Blessington, where an intrusion occurs. This street is also home to Doctor Percy Trevelyan, who has experienced unusual occurrences prompting him to consult with Sherlock Holmes for guidance. Thus, Brook Street is intertwined with critical events related to both Blessington and Trevelyan, making it a focal point for suspenseful and mysterious developments in their narratives. The various occurren...</data>
+    </node>
+    <node id="KING'S COLLEGE HOSPITAL">
+      <data key="d0">KING'S COLLEGE HOSPITAL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">King's College Hospital in London is where Percy Trevelyan occupied a minor position and conducted research into the pathology of catalepsy.</data>
+    </node>
+    <node id="BRUCE PINKERTON PRIZE AND MEDAL">
+      <data key="d0">BRUCE PINKERTON PRIZE AND MEDAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bruce Pinkerton Prize and Medal is an accolade awarded to Percy Trevelyan for his monograph on nervous lesions, signifying his recognition in the field of medicine.</data>
+    </node>
+    <node id="CAVENDISH SQUARE">
+      <data key="d0">CAVENDISH SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cavendish Square is an area in London known for its expensive rents and locations where specialists practice medicine.</data>
+    </node>
+    <edge source="PERCY TREVELYAN" target="BROOK STREET">
+      <data key="d5">8.0</data>
+      <data key="d6">Percy Trevelyan lives at Brook Street, which has become the center of his recent inexplicable events, prompting him to seek help</data>
+    </edge>
+    <edge source="PERCY TREVELYAN" target="KING'S COLLEGE HOSPITAL">
+      <data key="d5">7.0</data>
+      <data key="d6">Percy Trevelyan worked at King's College Hospital, which played a significant role in his medical career and research pursuits</data>
+    </edge>
+    <edge source="PERCY TREVELYAN" target="BRUCE PINKERTON PRIZE AND MEDAL">
+      <data key="d5">6.0</data>
+      <data key="d6">Percy Trevelyan received the Bruce Pinkerton Prize and Medal, highlighting his achievements in medical research</data>
+    </edge>
+    <edge source="PERCY TREVELYAN" target="CAVENDISH SQUARE">
+      <data key="d5">1.0</data>
+      <data key="d6">Cavendish Square is mentioned as a location where Percy Trevelyan would need to start his practice, outlining the economic challenges he faced</data>
+    </edge>
+  </graph>
+</graphml>

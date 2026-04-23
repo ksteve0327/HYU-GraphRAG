@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Pinkerton&#x27;s Agency and Birdy Edwards</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 516 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community is centered around Pinkerton&#x27;s, a significant private detective agency, and its operative Birdy Edwards, who is engaged in infiltrating a criminal organization known as the Scowrers. The interrelationships among the key entities reveal a network...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="793.71" y1="552.38" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.16" /><line x1="793.71" y1="552.38" x2="698.30" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="793.71" y1="552.38" x2="1710.00" y2="255.31" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /></g>
+  <g><g><title>BIRDY EDWARDS | PERSON | degree 14 | Birdy Edwards is a prominent detective affiliated with the Pinkerton agency, widely recognized for gathering incriminating evidence in a particular valley. As an esteemed operative within the agency, he has a reputation for handling serious cases with skill and determination. Edwards holds a critical role in investigations concerning the Scowrers, a criminal organization deeply woven into the fabric of the region&#x27;s illicit activities. His pursuit of justice has positioned him as a key figure in...</title><circle cx="793.71" cy="552.38" r="19.08" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PINKERTON | ORGANIZATION | degree 3 | Pinkerton is a prominent private detective agency and security company renowned for its extensive range of investigative and security services. Established with a deep-rooted focus on law enforcement and criminal investigation, Pinkerton has played a vital role in tracking down criminals and safeguarding businesses from various threats. The organization has built a reputation over the years as a trusted provider of security solutions, adept at addressing complex security challenges and ensuring...</title><circle cx="1710.00" cy="255.31" r="13.92" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PINKERTON&#x27;S | ORGANIZATION | degree 2 | Pinkerton&#x27;s is a renowned private detective agency recognized for its effective investigations and formidable presence in various legal matters. Established as a prominent investigative force, the agency has garnered respect and fear alike, especially from groups like the Society of Freemen, who are wary of Pinkerton&#x27;s relentless pursuit of justice and their capacity to uncover wrongdoing. In this context, Birdy Edwards serves as an operative for Pinkerton&#x27;s, engaged in the critical task of i...</title><circle cx="90.00" cy="180.00" r="13.92" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>STEVE WILSON | PERSON | degree 2 | Steve Wilson is the alias used by Birdy Edwards while he is secretly conducting his investigations.</title><circle cx="698.30" cy="1210.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="817.79" y="556.38" class="label">BIRDY EDWARDS</text><text x="1728.92" y="259.31" class="label">PINKERTON</text><text x="108.92" y="184.00" class="label">PINKERTON&#x27;S</text></g>
+</svg>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COLONEL BARCLAY">
+      <data key="d0">COLONEL BARCLAY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">Colonel Barclay, also known as Colonel James Barclay, was a prominent figure in a complex and mysterious incident that has sparked an ongoing investigation. He was the husband of Mrs. Barclay and was present during her return from a Guild meeting before his untimely death. Colonel Barclay served as a commander in the Royal Munsters regiment of the British army, where he was recognized for his bravery and dedication. His military career was marked by an ascent from the rank of private to colonel...</data>
+    </node>
+    <node id="ROYAL MUNSTERS">
+      <data key="d0">ROYAL MUNSTERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Royal Munsters is one of the most famous Irish regiments in the British army, known for its distinguished service during the Crimea and the Indian Mutiny.</data>
+    </node>
+    <node id="LACHINE">
+      <data key="d0">LACHINE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Lachine is a villa that serves as the residence of the Barclay family, specifically occupied by Colonel Barclay and his wife. This elegant property is situated half a mile from the northern camp at Aldershot, providing a private setting for the couple, who live there without children or resident visitors. The villa is notable for being the backdrop where significant events in their lives unfolded, highlighting its importance in the narrative of the Barclay family.</data>
+    </node>
+    <node id="THE POLICEMAN">
+      <data key="d0">THE POLICEMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The policeman was called to assist after the tragedy and was involved in examining the scene.</data>
+    </node>
+    <node id="THE MEDICAL MAN">
+      <data key="d0">THE MEDICAL MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The medical man was summoned to the scene after Colonel Barclay was discovered dead.</data>
+    </node>
+    <edge source="COLONEL BARCLAY" target="ROYAL MUNSTERS">
+      <data key="d5">9.0</data>
+      <data key="d6">Colonel Barclay commanded the Royal Munsters regiment and was known for his dedication to his duties</data>
+    </edge>
+    <edge source="COLONEL BARCLAY" target="LACHINE">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Barclay occupied the villa called Lachine, which served as their residence during his service at Aldershot</data>
+    </edge>
+    <edge source="COLONEL BARCLAY" target="THE POLICEMAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The policeman examined Colonel Barclay's body after it was discovered</data>
+    </edge>
+    <edge source="COLONEL BARCLAY" target="THE MEDICAL MAN">
+      <data key="d5">1.0</data>
+      <data key="d6">The medical man was called to assess Colonel Barclay's condition after the incident</data>
+    </edge>
+  </graph>
+</graphml>

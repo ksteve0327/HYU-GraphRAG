@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MCCARTHY">
+      <data key="d0">MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">2</data>
+      <data key="d4">McCarthy is a central character within a narrative that unfolds around a complex father-son relationship and a mysterious murder case. The story involves Young McCarthy, who plays a significant role in the investigation surrounding the murder. While he is a suspect in the case, he is portrayed as innocent in the eyes of Holmes, a character who seems to take on the role of detective or investigator.
+
+Holmes's belief in Young McCarthy's innocence adds depth to the narrative, indicating that there...</data>
+    </node>
+    <node id="POOL">
+      <data key="d0">POOL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The "POOL" serves as a crucial meeting point within the narrative, specifically between the characters Old Turner and James McCarthy. This location is significant not only for their discussions regarding the unfolding situation involving Alice but also as the site of a pivotal interview. It is here that McCarthy's father engaged with the potential murderer, making the pool a central element in the exploration of the story's themes and conflicts. The interactions that occur at the pool highlight...</data>
+    </node>
+    <node id="BRISTOL">
+      <data key="d0">BRISTOL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Bristol is a city that plays a significant role in the context of McCarthy's story. It is noted as the location where McCarthy's son was believed to be, indicating a personal connection to the city. Furthermore, Bristol serves as the home of McCarthy's barmaid wife, highlighting its importance in McCarthy's life. Notably, he spent the last three days there prior to the initiation of the investigation. This suggests that Bristol is not only a geographical setting but also a crucial backdrop for ...</data>
+    </node>
+    <node id="AUSTRALIA">
+      <data key="d0">AUSTRALIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Australia is mentioned as the homeland associated with the cry 'Cooee!', indicating a cultural background.</data>
+    </node>
+    <edge source="MCCARTHY" target="BRISTOL">
+      <data key="d5">8.0</data>
+      <data key="d6">McCarthy recently spent three days in Bristol with his barmaid wife, an event that is considered significant to the ongoing investigation. Additionally, it is believed that McCarthy's son is also in Bristol, further connecting the family through both their familial ties and their shared location. This would suggest that the presence of McCarthy and his family in Bristol might be more than coincidental, potentially providing crucial context to the investigation being conducted.</data>
+    </edge>
+    <edge source="MCCARTHY" target="POOL">
+      <data key="d5">5.0</data>
+      <data key="d6">The pool is a significant location relating to the narrative about McCarthy's father and the murder investigation</data>
+    </edge>
+    <edge source="MCCARTHY" target="AUSTRALIA">
+      <data key="d5">4.0</data>
+      <data key="d6">The cry 'Cooee!' from McCarthy's father connects him to Australian culture</data>
+    </edge>
+  </graph>
+</graphml>

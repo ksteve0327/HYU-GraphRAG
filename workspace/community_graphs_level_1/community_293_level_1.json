@@ -1,0 +1,159 @@
+{
+  "community": 293,
+  "level": 1,
+  "parent": 39,
+  "size": 10,
+  "title": "Winchester Community and the Neil Gibson Investigation",
+  "summary": "The community of Winchester is centered around key figures and locations linked to the ongoing investigation involving Mr. Neil Gibson and his potential violent tendencies. Significant entities include the Black Swan Hotel, Thor Place, and local law enforcement, specifically Sergeant Coventry. The interconnectedness of these entities and the alarming occurrences within the narrative shape the dynamics of community interactions and security concerns.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MR. NEIL GIBSON",
+      "label": "MR. NEIL GIBSON",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 3,
+      "description": "Mr. Neil Gibson is a significant figure deeply intertwined with the ongoing narrative surrounding the case and Miss Dunbar. He is a millionaire who is notably recognized for his violent tendencies, which raises concerns about his character and intentions. Furthermore, he possesses an extensive collection of firearms, underscoring a potentially menacing aspect to his persona.\n\nIn addition to his financial status and controversial disposition, Mr. Neil Gibson"
+    },
+    {
+      "id": "WINCHESTER",
+      "label": "WINCHESTER",
+      "type": "GEO",
+      "degree": 9,
+      "frequency": 12,
+      "description": "Winchester is a historic city situated in Hampshire, England. It serves as a notable location for several significant events and narratives, particularly those involving the famed detective Sherlock Holmes. The city is where the Assizes for the case involving Neil Gibson are held, underscoring its judicial importance. Additionally, Miss Hunter is asked to travel to Winchester for a job, indicating its relevance as a center for employment and assistance.\n\nGeographically, Winchester is located ap..."
+    },
+    {
+      "id": "SERGEANT COVENTRY",
+      "label": "SERGEANT COVENTRY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Sergeant Coventry is a local police officer based in Winchester, recognized for his role in investigating an ongoing affair. He is characterized as knowledgeable, which contributes to his reputation within the community. However, his approach is also seen as secretive, suggesting that he may withhold information or insights regarding the investigation. In addition to conducting inquiries, Sergeant Coventry serves as a guide in the case, helping to navigate the complexities of the investigation ..."
+    },
+    {
+      "id": "THOR PLACE",
+      "label": "THOR PLACE",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Thor Place is the Hampshire estate owned by Mr. Neil Gibson, which has become a focal point in an ongoing investigation. This grand estate is characterized by its distinct architectural styles and notable grounds, both of which hold relevance to the case being explored. As the investigation progresses, important developments are anticipated to unfold at this location.\n\nThe narrative surrounding Thor Place deepens as it serves as the destination for renowned detective Sherlock Holmes and his com..."
+    },
+    {
+      "id": "ALARM",
+      "label": "ALARM",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The term \"ALARM\" encompasses multiple significant events relating to various tragic occurrences and critical discoveries. First and foremost, it references the immediate reaction following the discovery of Mrs. Gibson's death, which incited a swift rush to the scene to ascertain the circumstances surrounding her demise. This alarming discovery not only marked a pivotal moment of tragedy but also set the stage for a subsequent investigation into the factors leading to her death.\n\nAdditionally, t..."
+    },
+    {
+      "id": "BLACK SWAN HOTEL",
+      "label": "BLACK SWAN HOTEL",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Black Swan Hotel is an establishment in Winchester that is the location for a meeting mentioned in the telegram sent to Holmes."
+    },
+    {
+      "id": "STONE LEDGE",
+      "label": "STONE LEDGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The stone ledge of the bridge is a significant location where observations related to the case are made."
+    },
+    {
+      "id": "BLACK SWAN",
+      "label": "BLACK SWAN",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Black Swan is a reputed inn located in the High Street of Winchester, providing accommodations and meals."
+    },
+    {
+      "id": "MR. BATES",
+      "label": "MR. BATES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Bates is an employee of Mr. Neil Gibson who expresses dislike for his employer's violent nature."
+    },
+    {
+      "id": "FIREARMS COLLECTION",
+      "label": "FIREARMS COLLECTION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Neil Gibson has accumulated a formidable collection of firearms reflecting his adventurous and violent lifestyle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WINCHESTER",
+      "target": "BLACK SWAN HOTEL",
+      "weight": 8.0,
+      "description": "The Black Swan Hotel is located in Winchester, where the crucial meeting is set to take place"
+    },
+    {
+      "source": "MR. BATES",
+      "target": "MR. NEIL GIBSON",
+      "weight": 8.0,
+      "description": "Mr. Bates works for Mr. Neil Gibson and has a strong dislike for him due to Gibson's violent nature"
+    },
+    {
+      "source": "WINCHESTER",
+      "target": "BLACK SWAN",
+      "weight": 7.0,
+      "description": "The Black Swan is an inn located in Winchester where the young lady seeks help."
+    },
+    {
+      "source": "ALARM",
+      "target": "MR. NEIL GIBSON",
+      "weight": 7.0,
+      "description": "The alarm relates to a tragic event involving Mr. Gibson, initiating the investigation"
+    },
+    {
+      "source": "SERGEANT COVENTRY",
+      "target": "WINCHESTER",
+      "weight": 6.0,
+      "description": "Sergeant Coventry is a police authority in Winchester investigating a case"
+    },
+    {
+      "source": "MR. NEIL GIBSON",
+      "target": "THOR PLACE",
+      "weight": 5.0,
+      "description": "Mr. Neil Gibson owns Thor Place, where events related to the investigation are taking place"
+    },
+    {
+      "source": "SERGEANT COVENTRY",
+      "target": "THOR PLACE",
+      "weight": 5.0,
+      "description": "Sergeant Coventry provides insights regarding the case that occurred at Thor Place"
+    },
+    {
+      "source": "STONE LEDGE",
+      "target": "MR. NEIL GIBSON",
+      "weight": 5.0,
+      "description": "The stone ledge of the bridge is critically examined for evidence related to Mr. Gibson's case"
+    },
+    {
+      "source": "WINCHESTER",
+      "target": "THOR PLACE",
+      "weight": 5.0,
+      "description": "The journey from Winchester to Thor Place signifies a progression in the investigation led by Holmes"
+    },
+    {
+      "source": "MR. NEIL GIBSON",
+      "target": "SERGEANT COVENTRY",
+      "weight": 3.0,
+      "description": "Sergeant Coventry is likely to seek Mr. Neil Gibson's perspective regarding the ongoing affair"
+    },
+    {
+      "source": "MR. NEIL GIBSON",
+      "target": "FIREARMS COLLECTION",
+      "weight": 1.0,
+      "description": "Mr. Gibson possesses a large collection of firearms, indicating his violent nature"
+    }
+  ]
+}

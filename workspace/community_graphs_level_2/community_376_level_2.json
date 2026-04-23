@@ -1,0 +1,119 @@
+{
+  "community": 376,
+  "level": 2,
+  "parent": 109,
+  "size": 8,
+  "title": "Norfolk and Key Figures in the Gloria Scott Narrative",
+  "summary": "The community centers around Norfolk, a historic county significantly intertwined with the stories of Hilton Cubitt, Hudson, and Evans, who navigate a web of mystery, crime, and adventure linked to their past and the catastrophic shipwreck of the Gloria Scott.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HUDSON",
+      "label": "HUDSON",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 6,
+      "description": "Hudson is a multifaceted individual with a complex background that encompasses various roles and experiences. Formerly employed in domestic service, he had a troubled history while working as a gardener and later as a butler, where his behavior was marked by drunkenness and insubordination. Despite this aspect of his character, Hudson is also depicted as a sailor, an old acquaintance of Mr. Trevor, who reconnects after many years apart.\n\nHis maritime history is notably tumultuous; Hudson is ide..."
+    },
+    {
+      "id": "NORFOLK",
+      "label": "NORFOLK",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 6,
+      "description": "Norfolk is a historic county located in England, renowned for its scenic landscapes and rich cultural heritage. It is particularly significant in the context of several narratives involving key characters such as Hilton Cubitt and Victor Trevor. The county has been home to Hilton Cubitt's family for centuries, and it is where he returned after marrying Elsie Patrick. The events of their story, including strange occurrences surrounding Elsie, take place within this county, highlighting its impor..."
+    },
+    {
+      "id": "EVANS",
+      "label": "EVANS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Evans is a multifaceted individual with a complex background involving crime and transformation. Initially, he was a prisoner who underwent a significant identity change, altering his name and eventually achieving prosperity in the south of England. This reinvention of self appears to be a key aspect of his narrative, suggesting a desire to move beyond his past.\n\nIn addition to his transformation, Evans was involved in a counterfeiting operation, during which he claimed to have attempted to sho..."
+    },
+    {
+      "id": "AFRICAN COAST",
+      "label": "AFRICAN COAST",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The African coast is a geographical location that the characters are considering for their escape route after their boat is cut loose."
+    },
+    {
+      "id": "CAPE DE VERDS",
+      "label": "CAPE DE VERDS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cape de Verds is an island group near the African continent, mentioned as a possible destination approximately five hundred miles away."
+    },
+    {
+      "id": "SIERRA LEONE",
+      "label": "SIERRA LEONE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sierra Leone is considered by the characters as a potential location to head towards during their escape."
+    },
+    {
+      "id": "HOTSPUR",
+      "label": "HOTSPUR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The brig Hotspur was the ship that rescued Hudson and Evans after the Gloria Scott disaster and was bound for Australia"
+    },
+    {
+      "id": "SAILOR",
+      "label": "SAILOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sailor mentioned was a man who recognized Hudson among the survivors and posed a threat"
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOTSPUR",
+      "target": "HUDSON",
+      "weight": 9.0,
+      "description": "The brig Hotspur rescued Hudson and others after the Gloria Scott disaster"
+    },
+    {
+      "source": "HUDSON",
+      "target": "NORFOLK",
+      "weight": 8.0,
+      "description": "Hudson worked at the governor's household in Norfolk, creating tension and problems."
+    },
+    {
+      "source": "HUDSON",
+      "target": "EVANS",
+      "weight": 7.0,
+      "description": "Hudson and Evans were both survivors of the Gloria Scott and traveled together to start a new life in Australia"
+    },
+    {
+      "source": "SAILOR",
+      "target": "HUDSON",
+      "weight": 6.0,
+      "description": "The sailor was involved in recognizing and threatening Hudson after the events on the Gloria Scott"
+    },
+    {
+      "source": "AFRICAN COAST",
+      "target": "HUDSON",
+      "weight": 5.0,
+      "description": "Hudson and his group are considering heading towards the African coast as part of their escape plan"
+    },
+    {
+      "source": "CAPE DE VERDS",
+      "target": "HUDSON",
+      "weight": 5.0,
+      "description": "Hudson and his group are considering the Cape de Verds as a possible location for their escape"
+    },
+    {
+      "source": "SIERRA LEONE",
+      "target": "HUDSON",
+      "weight": 1.0,
+      "description": "Hudson and his party are planning to head towards Sierra Leone during their escape from the Gloria Scott"
+    }
+  ]
+}

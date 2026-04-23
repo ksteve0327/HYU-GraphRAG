@@ -1,0 +1,125 @@
+{
+  "community": 454,
+  "level": 2,
+  "parent": 162,
+  "size": 8,
+  "title": "Gennaro and the Legacy of the Red Circle",
+  "summary": "The community centers around Gennaro, a man with a tumultuous history linked to the Red Circle, his protective love for Signora Lucca, and the darker elements represented by characters like Gorgiano. Relationships with pivotal figures such as Tito Castalotte and Gennaro's geographic connections to cities like New York and Bari highlight the complexities of his narrative. Gennaro's actions are shaped by his past and present conflicts, which underscore a significant impact on the community’s dynamics.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GENNARO",
+      "label": "GENNARO",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 3,
+      "description": "Gennaro is a man with a complex and tumultuous history, marked by a dark past associated with a Neapolitan secret society known as the Red Circle. Believing he had escaped the sinister influences of this society when he moved to America, Gennaro's life took a tumultuous turn as he found himself intertwined in new conflicts.\n\nCentral to his narrative is Gorgiano, a character linked to Gennaro's past who appears to pose a threat. Gennaro seems to be alerting the narrator about Gorgiano’s presence..."
+    },
+    {
+      "id": "NEW YORK",
+      "label": "NEW YORK",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 9,
+      "description": "New York is a significant and multifaceted destination recognized in various contexts. It is the city that Van Jansen was planning to return to, as indicated by letters discovered among his personal belongings. This suggests that New York held personal significance for him, perhaps as a place of nostalgia or intention.\n\nMoreover, New York serves as a critical backdrop for criminal activity, with Gorgiano's crimes being tracked within its urban landscape. This highlights the city's role in ongoi..."
+    },
+    {
+      "id": "SIGNORA LUCCA",
+      "label": "SIGNORA LUCCA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Signora Lucca is the wife of Gennaro, who narrates her story and expresses pride in her husband's actions against Gorgiano."
+    },
+    {
+      "id": "TITO CASTALOTTE",
+      "label": "TITO CASTALOTTE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tito Castalotte is a powerful Italian gentleman and senior partner in a fruit importing firm who employed Gennaro and treated him like a son."
+    },
+    {
+      "id": "ROTTERDAM",
+      "label": "ROTTERDAM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Rotterdam is a city in Holland from which a boat to New York can be accessed, mentioned by Von Bork."
+    },
+    {
+      "id": "BARI",
+      "label": "BARI",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bari is the city in Italy where Gennaro and Signora Lucca got married after fleeing from Posilippo."
+    },
+    {
+      "id": "POSILIPPO",
+      "label": "POSILIPPO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Posilippo is the town in Italy where both Gennaro and Signora Lucca originate from."
+    },
+    {
+      "id": "CASTALOTTE AND ZAMBA",
+      "label": "CASTALOTTE AND ZAMBA",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Castalotte and Zamba is the great firm of fruit importers in New York of which Tito Castalotte is the senior partner."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NEW YORK",
+      "target": "GENNARO",
+      "weight": 10.0,
+      "description": "Gennaro and Signora Lucca relocated to New York to establish their life together following their marriage. This move signifies a fresh start for the couple, as they seek to build their future in a vibrant and diverse environment. New York, known for its dynamic culture and vibrant communities, offers a contrasting viewpoint on Gennaro's actions. The city suggests the possibility of public support or understanding regarding his choices and circumstances. Together, they navigate the complexities ..."
+    },
+    {
+      "source": "SIGNORA LUCCA",
+      "target": "GENNARO",
+      "weight": 8.0,
+      "description": "Signora Lucca expresses deep pride and admiration for her husband, Gennaro, who protected her from Gorgiano."
+    },
+    {
+      "source": "TITO CASTALOTTE",
+      "target": "GENNARO",
+      "weight": 7.0,
+      "description": "Tito Castalotte is Gennaro's employer and a significant mentor who regarded Gennaro as a son."
+    },
+    {
+      "source": "GENNARO",
+      "target": "NEW YORK",
+      "weight": 7.0,
+      "description": "Gennaro moved to New York to escape the dangers associated with the Red Circle"
+    },
+    {
+      "source": "BARI",
+      "target": "GENNARO",
+      "weight": 5.0,
+      "description": "Gennaro and Signora Lucca were married in Bari after fleeing their hometown of Posilippo."
+    },
+    {
+      "source": "ROTTERDAM",
+      "target": "NEW YORK",
+      "weight": 5.0,
+      "description": "Rotterdam serves as a transit point for reaching New York by boat, linking the two locations."
+    },
+    {
+      "source": "POSILIPPO",
+      "target": "GENNARO",
+      "weight": 4.0,
+      "description": "Both Gennaro and Gorgiano hail from Posilippo, which is mentioned as their original location before their respective fates unfold."
+    },
+    {
+      "source": "CASTALOTTE AND ZAMBA",
+      "target": "TITO CASTALOTTE",
+      "weight": 1.0,
+      "description": "Tito Castalotte is a senior partner at Castalotte and Zamba, which is significant in the narrative as it highlights Gennaro's employment and rise in life."
+    }
+  ]
+}

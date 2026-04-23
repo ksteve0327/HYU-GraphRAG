@@ -1,0 +1,91 @@
+{
+  "community": 515,
+  "level": 2,
+  "parent": 195,
+  "size": 6,
+  "title": "Merton Lodge and Its Network of Influence",
+  "summary": "The report highlights the Merton Lodge community, characterized by its secretive nature and associated entities like Tiger Cormac and Jim Carnaway. The entities within this community engage in dubious activities with a complex network of relationships, exemplifying loyalty and potential threats posed by their interactions.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MERTON LODGE",
+      "label": "MERTON LODGE",
+      "type": "ORGANIZATION",
+      "degree": 11,
+      "frequency": 1,
+      "description": "The Merton Lodge is a secretive group or organization engaged in dubious activities and maintaining a code among its members."
+    },
+    {
+      "id": "TIGER CORMAC",
+      "label": "TIGER CORMAC",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Tiger Cormac is a prominent member of Lodge 341, recognized for his imposing physical presence and his reputation among his peers. Described as a heavy youth, he instills a sense of fear in his comrades due to his ferocity and readiness to engage in violence. Known informally as \"Tiger,\" Cormac's nickname reflects his brutish demeanor, suggesting an aggressive and intimidating personality that distinguishes him within the group.\n\nIn addition to his formidable reputation, Tiger Cormac actively p..."
+    },
+    {
+      "id": "JIM CARNAWAY",
+      "label": "JIM CARNAWAY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jim Carnaway is a deceased member of the lodge who died while performing duties for the group, leaving behind a widow whom they pledge to support."
+    },
+    {
+      "id": "MCBURDO",
+      "label": "MCBURDO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "McMurdo is a newcomer to the lodge who embraces its criminal ethos and is eager to prove himself."
+    },
+    {
+      "id": "MAX LINDER & CO.",
+      "label": "MAX LINDER & CO.",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A business that has made a financial contribution to the lodge, paying for the privilege of being left alone."
+    },
+    {
+      "id": "WALKER BROTHERS",
+      "label": "WALKER BROTHERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Another company that has paid to be left undisturbed, though their initial contribution was returned for a smaller amount."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MCBURDO",
+      "target": "MERTON LODGE",
+      "weight": 8.0,
+      "description": "McMurdo is a member of the Merton Lodge who fits into the culture and is ready to engage in its activities."
+    },
+    {
+      "source": "TIGER CORMAC",
+      "target": "MERTON LODGE",
+      "weight": 7.0,
+      "description": "Tiger Cormac is a new volunteer within the Merton Lodge, eager to partake in its covert operations."
+    },
+    {
+      "source": "JIM CARNAWAY",
+      "target": "MERTON LODGE",
+      "weight": 7.0,
+      "description": "Jim Carnaway’s death while serving the lodge reinforces the commitment of the lodge members to support his widow and maintain loyalty among them."
+    },
+    {
+      "source": "MAX LINDER & CO.",
+      "target": "MERTON LODGE",
+      "weight": 6.0,
+      "description": "Max Linder & Co. engages in a financial relationship with the Merton Lodge to avoid trouble, indicating the lodge's influence."
+    },
+    {
+      "source": "WALKER BROTHERS",
+      "target": "MERTON LODGE",
+      "weight": 5.0,
+      "description": "Walker Brothers have interacted with the Merton Lodge financially, illustrating the lodge's ability to impose pressure for contributions."
+    }
+  ]
+}

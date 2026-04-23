@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="STUDY">
+      <data key="d0">STUDY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">12</data>
+      <data key="d3">5</data>
+      <data key="d4">The study serves as a pivotal location within the narrative, encompassing several significant events and details that contribute to its importance to the storyline. This room is situated in the character's house and features a large writing-table, indicative of its sparse furnishings. It is where a bloodstained figure emerges during a crucial event, hinting at the drama that unfolds within its confines.
+
+Notably, the study is the scene of a confrontation with Ted Baldwin, suggesting it is a set...</data>
+    </node>
+    <node id="DEATH OF WILLOUGHBY SMITH">
+      <data key="d0">DEATH OF WILLOUGHBY SMITH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The incident involving the death of Willoughby Smith, characterized by a deep wound in his neck and subsequent investigation.</data>
+    </node>
+    <node id="MARTIN">
+      <data key="d0">MARTIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Martin is an investigator involved in the case concerning a deadly incident in a study.</data>
+    </node>
+    <node id="BULLET">
+      <data key="d0">BULLET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "BULLET" is central to the narrative surrounding a tragic shooting incident. A bullet was utilized in the event that led to the death of the squire and injuries sustained by his wife. This incident marks a significant turning point within the story, emphasizing the seriousness of the violence depicted. Furthermore, the bullets fired by a woman into Milverton are pivotal as they signify the climactic moment of his murder, reinforcing the narrative's tension and highlighting the emotio...</data>
+    </node>
+    <node id="GARDEN PATH">
+      <data key="d0">GARDEN PATH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The "GARDEN PATH" refers to a specific location that plays a crucial role in the investigation surrounding the death of Willoughby Smith. It is described as a potential route utilized by the murderer for both entering and exiting the crime scene. Investigators are particularly focused on this garden path while seeking any traces that may provide insights relating to the presence of a woman, believed to be connected to the case. The significance of the garden path in the investigation is undersc...</data>
+    </node>
+    <node id="IVORY HANDLE KNIFE">
+      <data key="d0">IVORY HANDLE KNIFE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The ivory handle knife is the instrument that inflicted the fatal wound on Willoughby Smith.</data>
+    </node>
+    <node id="VILLAGE POLICEMAN">
+      <data key="d0">VILLAGE POLICEMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The village policeman is a member of law enforcement who is present at the scene of the incident.</data>
+    </node>
+    <edge source="STUDY" target="DEATH OF WILLOUGHBY SMITH">
+      <data key="d5">9.0</data>
+      <data key="d6">The study is the location where the death of Willoughby Smith occurred.</data>
+    </edge>
+    <edge source="STUDY" target="MARTIN">
+      <data key="d5">9.0</data>
+      <data key="d6">Inspector Martin is examining the study where the crime took place, looking for clues regarding the shooting</data>
+    </edge>
+    <edge source="DEATH OF WILLOUGHBY SMITH" target="GARDEN PATH">
+      <data key="d5">7.0</data>
+      <data key="d6">The garden path is identified as the likely pathway used by the murderer in the case of Willoughby Smith's death.</data>
+    </edge>
+    <edge source="DEATH OF WILLOUGHBY SMITH" target="IVORY HANDLE KNIFE">
+      <data key="d5">1.0</data>
+      <data key="d6">The ivory handle knife is the tool used to inflict the wound that resulted in the death of Willoughby Smith.</data>
+    </edge>
+    <edge source="MARTIN" target="VILLAGE POLICEMAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The village policeman is assisting Inspector Martin in the investigation of the suspicious circumstances surrounding the squire's death</data>
+    </edge>
+    <edge source="MARTIN" target="BULLET">
+      <data key="d5">1.0</data>
+      <data key="d6">Inspector Martin is analyzing the evidence, including the bullet found in the case of the squire's death</data>
+    </edge>
+  </graph>
+</graphml>

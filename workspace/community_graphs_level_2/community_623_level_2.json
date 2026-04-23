@@ -1,0 +1,119 @@
+{
+  "community": 623,
+  "level": 2,
+  "parent": 270,
+  "size": 8,
+  "title": "Henry Wood and the Mutiny",
+  "summary": "This community centers around Henry Wood, whose life is deeply interwoven with events from the Mutiny in India and its aftermath, as illustrated by his relationships with key locations and individuals involved in the tumultuous events of that era. Wood's residence on Hudson Street and his experiences during the Mutiny shape not only his identity but also the unfolding narrative concerning Colonel Barclay's death and its implications on the current community dynamics.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HENRY WOOD",
+      "label": "HENRY WOOD",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 3,
+      "description": "Henry Wood is a multifaceted individual who is primarily recognized as a conjurer and performer. He currently resides in lodgings and has recently become embroiled in a suspicious incident concerning Colonel Barclay's death, which has drawn attention to his complicated background. Wood is characterized by a physical deformity and has a significant past connection with Mrs. Barclay, which is pivotal in unraveling the mysteries surrounding her financial affairs or charges.\n\nAdditionally, Henry Wo..."
+    },
+    {
+      "id": "HUDSON STREET",
+      "label": "HUDSON STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Hudson Street is a tranquil thoroughfare noted for its serene atmosphere. On the night of the incident, it served as a passage for Miss Morrison and Mrs. Barclay as they traversed through the area. Additionally, Hudson Street is significant as it is the residence of Henry Wood, marking it as a focal point for ongoing investigations related to the incident. The street is characterized by its quiet environment, juxtaposed with the importance it has recently gained due to the events surrounding it."
+    },
+    {
+      "id": "BHURTEE",
+      "label": "BHURTEE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bhurtee is a location in India where the regiment was stationed during the Mutiny and where Henry Wood and his comrades were besieged."
+    },
+    {
+      "id": "GENERAL NEILL",
+      "label": "GENERAL NEILL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "General Neill is the commander whose column was to be warned about Henry Wood's regiment's danger during the Mutiny."
+    },
+    {
+      "id": "MUTINY",
+      "label": "MUTINY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Mutiny refers to the uprising in India which caused significant conflict and chaos, affecting Henry Wood and his regiment."
+    },
+    {
+      "id": "NEPAL",
+      "label": "NEPAL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Nepal is a region where some rebels fled during the Mutiny, and where Henry Wood was taken by rebels."
+    },
+    {
+      "id": "DARJEELING",
+      "label": "DARJEELING",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Darjeeling is a location in India where Henry Wood ended up during his long journey after being taken captive."
+    },
+    {
+      "id": "PUNJAUB",
+      "label": "PUNJAUB",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Punjaub is the region where Henry Wood lived among natives after escaping and where he picked up a living as a conjurer."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HENRY WOOD",
+      "target": "HUDSON STREET",
+      "weight": 11.0,
+      "description": "Henry Wood resides on Hudson Street, a location that has become notable due to significant events taking place there. During one of these events, Henry Wood was seen by Mrs. Barclay and Miss Morrison as they took their evening walk along Hudson Street. This suggests that the street not only serves as Henry's home but is also a focal point for community interactions and happenings."
+    },
+    {
+      "source": "HENRY WOOD",
+      "target": "MUTINY",
+      "weight": 9.0,
+      "description": "Henry Wood's story is centered around his experiences during the Mutiny in India, specifically related to his regiment's actions."
+    },
+    {
+      "source": "HENRY WOOD",
+      "target": "BHURTEE",
+      "weight": 8.0,
+      "description": "Henry Wood was stationed in Bhurtee during the Mutiny when his regiment was besieged."
+    },
+    {
+      "source": "HENRY WOOD",
+      "target": "DARJEELING",
+      "weight": 5.0,
+      "description": "Henry Wood ended up near Darjeeling during his escape from captivity and after the Mutiny."
+    },
+    {
+      "source": "HENRY WOOD",
+      "target": "NEPAL",
+      "weight": 4.0,
+      "description": "Henry Wood was taken to Nepal by rebels after the siege in Bhurtee."
+    },
+    {
+      "source": "GENERAL NEILL",
+      "target": "HENRY WOOD",
+      "weight": 1.0,
+      "description": "Henry Wood attempted to warn General Neill about the danger facing his regiment during the Mutiny."
+    },
+    {
+      "source": "HENRY WOOD",
+      "target": "PUNJAUB",
+      "weight": 1.0,
+      "description": "Henry Wood lived in the Punjaub region for some time, indicating his prolonged stay after his experiences during the Mutiny."
+    }
+  ]
+}

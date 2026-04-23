@@ -1,0 +1,35 @@
+{
+  "community": 55,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Dupin and Poe: Foundations of Mystery Literature",
+  "summary": "The community centers around the relationship between Edgar Allan Poe, the creator of the literary detective C. Auguste Dupin, and the character Dupin himself. This connection has significant implications for the development of the detective genre and influences on later fictional detectives.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DUPIN",
+      "label": "DUPIN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dupin is a fictional detective created by Edgar Allan Poe, who solves mysteries through his analytical skills and unique deduction methods."
+    },
+    {
+      "id": "EDGAR ALLEN POE",
+      "label": "EDGAR ALLEN POE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Edgar Allen Poe was an American writer known for his macabre and mystery tales, including the character C. Auguste Dupin who is often regarded as one of the first fictional detectives."
+    }
+  ],
+  "edges": [
+    {
+      "source": "EDGAR ALLEN POE",
+      "target": "DUPIN",
+      "weight": 8.0,
+      "description": "Edgar Allen Poe created the character Dupin, which is a significant contribution to the detective genre"
+    }
+  ]
+}

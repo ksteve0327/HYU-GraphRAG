@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Murders and the Amoy River Stone</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 444 · Original size 4 · Nodes 4 · Edges 4</text>
+  <text x="82" y="160" class="summary">The community revolves around a series of murders and robberies linked to a valuable stone found in the Amoy River. This community represents a complex network of violent crimes that highlight the urgency for investigative actions due to the intertwined natur...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="180.00" x2="1192.80" y2="523.06" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1192.80" y1="523.06" x2="656.65" y2="897.59" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="656.65" y1="897.59" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1192.80" y1="523.06" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>MURDERS | EVENT | degree 5 | The entity &quot;MURDERS&quot; refers to a series of violent crimes that are believed to be connected to a specific stone. This connection has sparked concern and intrigue due to the nature of the crimes and their implications. Holmes and Lestrade engage in discussions regarding these undetected murders, emphasizing the urgent need for thorough investigation. The implications of these events pose a challenge for the authorities, as the linkage to the stone adds an element of mystery that requires careful...</title><circle cx="656.65" cy="897.59" r="14.82" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>STONE | EVENT | degree 5 | The stone is a key object within the plot that the characters are trying to deceive others about and it has significant value.</title><circle cx="1710.00" cy="180.00" r="14.39" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>AMOY RIVER | GEO | degree 3 | The Amoy River is a river located in southern China, known for its historical and geographical significance.</title><circle cx="1192.80" cy="523.06" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ROBBERIES | EVENT | degree 2 | Robberies that occurred for the sake of the valuable stone reflect the criminal activities connected to it.</title><circle cx="90.00" cy="1210.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="676.47" y="901.59" class="label">MURDERS</text><text x="1729.39" y="184.00" class="label">STONE</text><text x="1211.20" y="527.06" class="label">AMOY RIVER</text></g>
+</svg>

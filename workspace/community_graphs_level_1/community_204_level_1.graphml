@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BICYCLE CASE">
+      <data key="d0">BICYCLE CASE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The ongoing investigation into the sightings and activities of an elusive bicyclist, which has generated various reports across multiple locations.</data>
+    </node>
+    <node id="SOUTHAMPTON">
+      <data key="d0">SOUTHAMPTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Southampton is a notable location that is connected to various significant events and sightings. It has been mentioned in the context of the ongoing mystery surrounding the elusive bicyclist, indicating that it is one of the places where sightings have been reported. Furthermore, Southampton served as the origin for one of the letters related to Godfrey's hospital stay following his injury, highlighting its relevance in his personal narrative.
+
+Additionally, Southampton is recognized as a key p...</data>
+    </node>
+    <node id="BASS ROCK">
+      <data key="d0">BASS ROCK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bass Rock is a new ship from the Adelaide-Southampton line which was set to sail from Southampton.</data>
+    </node>
+    <node id="JACK CROKER">
+      <data key="d0">JACK CROKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Jack Croker is the first officer who was promoted to captain and is in charge of the new ship, the Bass Rock.</data>
+    </node>
+    <node id="ADLAIDE-SOUTHAMPTON">
+      <data key="d0">ADLAIDE-SOUTHAMPTON</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Adelaide-Southampton company is connected to the maritime operations involving the ship and Jack Croker.</data>
+    </node>
+    <node id="EAST HAM">
+      <data key="d0">EAST HAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">East Ham is one of the locations where the elusive bicyclist has been reported.</data>
+    </node>
+    <node id="LEICESTER">
+      <data key="d0">LEICESTER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Leicester is also associated with sightings and reports regarding the elusive bicyclist.</data>
+    </node>
+    <edge source="BICYCLE CASE" target="EAST HAM">
+      <data key="d5">4.0</data>
+      <data key="d6">East Ham is one of the locations where the elusive bicyclist has been reported, making it relevant to the ongoing investigation.</data>
+    </edge>
+    <edge source="BICYCLE CASE" target="LEICESTER">
+      <data key="d5">4.0</data>
+      <data key="d6">Leicester is associated with sightings relevant to the elusive bicyclist, which is part of the ongoing investigation.</data>
+    </edge>
+    <edge source="BICYCLE CASE" target="SOUTHAMPTON">
+      <data key="d5">4.0</data>
+      <data key="d6">Southampton is mentioned among the areas where the elusive bicyclist has been sighted, thus linking it to the investigation efforts.</data>
+    </edge>
+    <edge source="SOUTHAMPTON" target="BASS ROCK">
+      <data key="d5">8.0</data>
+      <data key="d6">The Bass Rock is scheduled to set sail from Southampton.</data>
+    </edge>
+    <edge source="BASS ROCK" target="JACK CROKER">
+      <data key="d5">7.0</data>
+      <data key="d6">Jack Croker is the captain who will command the Bass Rock after its launch.</data>
+    </edge>
+    <edge source="JACK CROKER" target="ADLAIDE-SOUTHAMPTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Jack Croker was associated with the Adelaide-Southampton company and his record was inquired about there.</data>
+    </edge>
+  </graph>
+</graphml>

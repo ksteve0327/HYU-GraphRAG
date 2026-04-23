@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="UNKNOWN LODGER">
+      <data key="d0">UNKNOWN LODGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">The lodger is an unidentified man living in Mrs. Warren's rooms, who communicates via notes and is described as dark, bearded, and smartly dressed.</data>
+    </node>
+    <node id="CIGARETTE STUB">
+      <data key="d0">CIGARETTE STUB</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cigarette stub is a key piece of evidence that suggests the lodger may not be who he claims, as it contrasts with the description provided by Mrs. Warren.</data>
+    </node>
+    <node id="BROWN BAG">
+      <data key="d0">BROWN BAG</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The brown bag is the only luggage associated with the unknown lodger, indicating he may be transient or hiding his true identity.</data>
+    </node>
+    <node id="PRINTED MESSAGES">
+      <data key="d0">PRINTED MESSAGES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The printed messages are slips of paper used by the unknown lodger to communicate his needs, suggesting an effort to conceal his identity.</data>
+    </node>
+    <node id="DARK CLOTHES">
+      <data key="d0">DARK CLOTHES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dark clothes indicate the lodger's fashion style, presenting him as a potentially wealthy or well-dressed individual.</data>
+    </node>
+    <node id="FOREIGN ACCENT">
+      <data key="d0">FOREIGN ACCENT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The foreign accent suggests that the unknown lodger may not be a native English speaker, hinting at his background or origin.</data>
+    </node>
+    <edge source="UNKNOWN LODGER" target="CIGARETTE STUB">
+      <data key="d5">7.0</data>
+      <data key="d6">The cigarette stub serves as a clue against the lodger's claimed identity as it contradicts his description as bearded and moustached</data>
+    </edge>
+    <edge source="UNKNOWN LODGER" target="DARK CLOTHES">
+      <data key="d5">6.0</data>
+      <data key="d6">The dark clothes worn by the unknown lodger contribute to his mysterious and perhaps deceptive appearance</data>
+    </edge>
+    <edge source="UNKNOWN LODGER" target="FOREIGN ACCENT">
+      <data key="d5">5.0</data>
+      <data key="d6">The unknown lodger speaks with a foreign accent, highlighting the possible incongruence between his appearance and manner of speaking</data>
+    </edge>
+    <edge source="UNKNOWN LODGER" target="BROWN BAG">
+      <data key="d5">1.0</data>
+      <data key="d6">The brown bag is the only piece of luggage that the unknown lodger possesses, indicating his transient nature or potential secrets</data>
+    </edge>
+    <edge source="UNKNOWN LODGER" target="PRINTED MESSAGES">
+      <data key="d5">1.0</data>
+      <data key="d6">The printed messages are the means by which the unknown lodger communicates his daily needs to Mrs. Warren</data>
+    </edge>
+  </graph>
+</graphml>

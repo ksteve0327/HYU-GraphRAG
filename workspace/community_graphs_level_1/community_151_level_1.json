@@ -1,0 +1,181 @@
+{
+  "community": 151,
+  "level": 1,
+  "parent": 12,
+  "size": 12,
+  "title": "Lysander Stark and Eyford Investigation Community",
+  "summary": "The community is centered around Colonel Lysander Stark, his involvement in suspicious activities in Eyford, and the investigation led by Inspector Bradstreet. Key relationships include those between Stark, Eyford, and other entities leading to a potential missing person case intertwined with themes of secrecy and crime.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "EYFORD",
+      "label": "EYFORD",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Eyford is a small village located in Berkshire, situated near the border with Oxfordshire. It plays a significant role as a setting within the narrative, where key events transpire, including a late-night meeting and an investigation into a case involving a hydraulic stamping machine. The village is described as being ten miles away from the primary location of the story, indicating its proximity while emphasizing its distinct identity as a separate entity within the Berkshire area. Overall, Ey..."
+    },
+    {
+      "id": "COLONEL LYSANDER STARK",
+      "label": "COLONEL LYSANDER STARK",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 4,
+      "description": "Colonel Lysander Stark is a complex character featured prominently in a narrative that revolves around a myriad of tense situations and intrigue. He is depicted as a thin man who approaches Mr. Hatherley, seeking his professional services for an undisclosed matter that necessitates a high degree of secrecy. This sets the stage for Stark's involvement in various mysterious events.\n\nIn the narrative, Colonel Stark is portrayed as actively pursuing another character with a weapon, indicating a hos..."
+    },
+    {
+      "id": "TRAIN",
+      "label": "TRAIN",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 8,
+      "description": "The entity \"TRAIN\" is intricately woven into the narrative surrounding a mysterious investigation led by Holmes. In this context, the train symbolizes both movement and connection, facilitating significant developments in the storyline. \n\nFirstly, the passage of a train is crucial to the investigation, impacting Holmes's deductive reasoning as he uncovers the mystery. The journey it represents is particularly notable as it transports characters from Reading to Eyford, marking a pivotal shift in..."
+    },
+    {
+      "id": "MR. HATHERLEY",
+      "label": "MR. HATHERLEY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mr. Hatherley is a young bachelor and hydraulic engineer residing in London. Currently facing challenges in finding employment, he becomes the subject of interest for Colonel Stark, who approaches him for his expertise on a hydraulic press. Although Mr. Hatherley is somewhat unknown in his field, this opportunity could potentially elevate his career and bring him recognition in the engineering sector."
+    },
+    {
+      "id": "INSPECTOR BRADSTREET",
+      "label": "INSPECTOR BRADSTREET",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Inspector Bradstreet is a police inspector from B Division at Scotland Yard, known for his active involvement in high-profile investigations. He plays a significant role in the case concerning Neville St. Clair, a central figure in the narrative that involves various criminal elements. As a trusted officer, Inspector Bradstreet collaborates with the renowned detective Sherlock Holmes and the story's narrator to unravel the complexities surrounding St. Clair's situation. \n\nIn addition to his wor..."
+    },
+    {
+      "id": "PADDINGTON",
+      "label": "PADDINGTON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Paddington is a notable district located in London, recognized for its various facilities and transport links. Within this district, the narrator notably acquired a medical practice, establishing a professional presence in the community.\n\nIn addition to its status as a district, Paddington encompasses a prominent train station that serves as a critical transport hub within the city. This train station is significant for its connections to various destinations, including Eyford, which is highlig..."
+    },
+    {
+      "id": "ELISE",
+      "label": "ELISE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Elise is a woman helping the protagonist escape from Colonel Stark's pursuit, pleading with Stark and displaying concern for the protagonist."
+    },
+    {
+      "id": "VENNER & MATHESON",
+      "label": "VENNER & MATHESON",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Venner & Matheson is a well-known firm located in Greenwich where Mr. Hatherley apprenticed for seven years."
+    },
+    {
+      "id": "OXFORDSHIRE",
+      "label": "OXFORDSHIRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oxfordshire is the neighboring county to Berkshire, mentioned in relation to Eyford's location"
+    },
+    {
+      "id": "FRIENDS",
+      "label": "FRIENDS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The friends are individuals who provided financial support to the main characters and are involved in the secret operation"
+    },
+    {
+      "id": "WEAPON",
+      "label": "WEAPON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The heavy weapon used by Colonel Stark to attack the protagonist during the escape represents physical danger."
+    },
+    {
+      "id": "ORATORY MAP",
+      "label": "ORATORY MAP",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ordnance map is used by Inspector Bradstreet to determine the possible location of the missing person related to Eyford."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. HATHERLEY",
+      "target": "COLONEL LYSANDER STARK",
+      "weight": 8.0,
+      "description": "Colonel Stark comes to Mr. Hatherley seeking professional assistance on a hydraulic machine while emphasizing the need for secrecy"
+    },
+    {
+      "source": "ELISE",
+      "target": "COLONEL LYSANDER STARK",
+      "weight": 8.0,
+      "description": "Elise is trying to prevent Colonel Stark from reaching the protagonist, indicating a protective relationship toward the protagonist"
+    },
+    {
+      "source": "PADDINGTON",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "Paddington and Eyford are connected through a railway service that facilitates travel between these two locations. The narrator's journey begins at Paddington station, a major transportation hub in London, from which they take a train to Eyford for a scheduled meeting. This service is vital for individuals such as Mr. Hatherley, who utilizes trains from Paddington station to reach Eyford. The reliable train connections from Paddington provide essential accessibility for commuters traveling to E..."
+    },
+    {
+      "source": "COLONEL LYSANDER STARK",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "Colonel Stark orchestrated the meeting that takes place in Eyford"
+    },
+    {
+      "source": "INSPECTOR BRADSTREET",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "Inspector Bradstreet is involved in investigating events around Eyford related to the missing person case"
+    },
+    {
+      "source": "TRAIN",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "The train serves as the mode of transportation for the characters traveling to Eyford during the investigation"
+    },
+    {
+      "source": "MR. HATHERLEY",
+      "target": "FRIENDS",
+      "weight": 5.0,
+      "description": "The friends provided Mr. Hatherley with the opportunity to engage in the excavation of fuller's-earth"
+    },
+    {
+      "source": "EYFORD",
+      "target": "OXFORDSHIRE",
+      "weight": 5.0,
+      "description": "Eyford is located near the borders of Oxfordshire, linking the two counties"
+    },
+    {
+      "source": "MR. HATHERLEY",
+      "target": "VENNER & MATHESON",
+      "weight": 1.0,
+      "description": "Mr. Hatherley trained as an engineer at Venner & Matheson before starting his own practice"
+    },
+    {
+      "source": "MR. HATHERLEY",
+      "target": "EYFORD",
+      "weight": 1.0,
+      "description": "Mr. Hatherley is summoned to Eyford to provide advice regarding the hydraulic press"
+    },
+    {
+      "source": "COLONEL LYSANDER STARK",
+      "target": "WEAPON",
+      "weight": 1.0,
+      "description": "Colonel Stark uses the weapon in his pursuit of the protagonist, indicating a direct relationship of threat"
+    },
+    {
+      "source": "ORATORY MAP",
+      "target": "EYFORD",
+      "weight": 1.0,
+      "description": "The oratory map is connected to the investigation of a potential location in Eyford related to the disappearance case"
+    }
+  ]
+}

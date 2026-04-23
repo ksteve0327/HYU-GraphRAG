@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Lord St. Simon and the Disappearance Mystery</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 416 · Original size 7 · Nodes 7 · Edges 7</text>
+  <text x="82" y="160" class="summary">The community centers around Lord St. Simon and his connections with other notable figures, including Lord Backwater and a lady intertwined in a wedding scandal and a mysterious disappearance. The intertwining of personal relationships, social expectations, a...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="869.60" y1="923.30" x2="687.50" y2="672.25" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="687.50" y1="672.25" x2="1213.12" y2="701.56" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="869.60" y1="923.30" x2="90.00" y2="1012.94" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="849.44" y1="1210.00" x2="869.60" y2="923.30" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1710.00" y1="1036.59" x2="869.60" y2="923.30" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1213.12" y1="701.56" x2="869.60" y2="923.30" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="153.52" y1="180.00" x2="687.50" y2="672.25" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>LORD ST. SIMON | PERSON | degree 20 | Lord St. Simon is a nobleman in England and a client of the renowned detective Sherlock Holmes. He is primarily concerned about the mysterious disappearance of his wife, which has prompted him to seek Holmes&#x27; expertise in resolving this troubling situation. As a gentleman caught in a scandalous marriage, Lord St. Simon finds himself at the center of an investigation that not only threatens his personal life but also his family&#x27;s reputation. Despite his noble status, Lord St. Simon is portrayed....</title><circle cx="869.60" cy="923.30" r="20.43" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD BACKWATER | PERSON | degree 6 | Lord Backwater is a distinguished nobleman known for his connections to various notable events and individuals. He is referenced in correspondence with Lord St. Simon, where he cites the reliability and discretion of the famed detective Sherlock Holmes, indicating a trust in Holmes’ abilities to manage sensitive matters. In addition to his noble pursuits, Lord Backwater is the proprietor of the Mapleton training establishment, a facility that serves as a competitor to the renowned King&#x27;s Pylan....</title><circle cx="1710.00" cy="1036.59" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LADY | PERSON | degree 5 | The entity referred to as &quot;LADY&quot; is a significant character within the narrative, characterized by her captivating beauty and emotional complexity. She is described as a proud woman with striking physical attributes, suggesting a strong presence that influences those around her. The narrative portrays her as a central figure whose actions and decisions have considerable implications for the storyline. Importantly, the lady has never set foot in America, yet she is suspected of harboring a conn....</title><circle cx="687.50" cy="672.25" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WEDDING CEREMONY | EVENT | degree 2 | The wedding ceremony is the formal event that the lady is willing to undergo but later repents, causing confusion in the narrative.</title><circle cx="90.00" cy="1012.94" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CONFIDENTIAL MAID | PERSON | degree 2 | The confidential maid is mentioned as someone consulted by the lady, indicating her role in the storyline surrounding the wedding.</title><circle cx="1213.12" cy="701.56" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GROSVENOR MANSIONS | GEO | degree 1 | Grosvenor Mansions is the residence from which Lord St. Simon wrote to Sherlock Holmes about his case concerning a painful event related to his wedding.&quot;</title><circle cx="849.44" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MANUSCRIPT | EVENT | degree 1 | The manuscript is an object of contention that is mentioned in the context of the criminal activities being discussed by Holmes and the lady.</title><circle cx="153.52" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="895.03" y="927.30" class="label">LORD ST. SIMON</text><text x="1731.30" y="1040.59" class="label">LORD BACKWATER</text><text x="707.72" y="676.25" class="label">LADY</text></g>
+</svg>

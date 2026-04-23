@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. ROYLOTT">
+      <data key="d0">DR. ROYLOTT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">6</data>
+      <data key="d4">Dr. Grimesby Roylott is a central character in a mystery surrounding the tragic death of a woman at Stoke Moran Manor House. He is the stepfather of Helen Stoner and is depicted as a medical doctor with a troubled past and a reputation for violence. Known for his sinister nature, Dr. Roylott plays a pivotal role in the investigation led by Sherlock Holmes and Dr. Watson.
+
+As the owner of one of the chambers where Miss Stoner once resided, Dr. Roylott's connection to the case is significant. His...</data>
+    </node>
+    <node id="HAMPSHIRE">
+      <data key="d0">HAMPSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">6</data>
+      <data key="d4">Hampshire is a picturesque county in England, renowned for its charming rural landscapes and lovely countryside. It serves as a significant location in various narratives, often highlighted for its idyllic nature and aristocratic associations. This county is particularly noted for being the setting through which trains travel on routes to Winchester, showcasing its accessibility and connection to other regions.
+
+Within Hampshire, notable landmarks like the city of Winchester and the fictional r...</data>
+    </node>
+    <node id="HELEN STONER">
+      <data key="d0">HELEN STONER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Helen Stoner is the visitor who seeks help from Holmes, living with her stepfather, Dr. Roylott.</data>
+    </node>
+    <node id="SURRY">
+      <data key="d0">SURRY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Surrey is the county in England where the events of the investigation take place, particularly noted for its picturesque lanes.</data>
+    </node>
+    <node id="MAJOR-GENERAL STONER">
+      <data key="d0">MAJOR-GENERAL STONER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Major-General Stoner is Helen Stoner's deceased biological father, previously serving in the Bengal Artillery.</data>
+    </node>
+    <node id="BERKSHIRE">
+      <data key="d0">BERKSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">3</data>
+      <data key="d4">Berkshire is a significant county located in England, recognized for its picturesque landscapes and notable features. The area is known for its recreational activities, particularly fishing, which suggests a rich natural environment that attracts both locals and visitors. In addition to its natural beauty, Berkshire is also associated with equestrian activities, as Sir Robert, a notable figure in the region, is involved with horses, highlighting the county's connection to equine pursuits.
+
+Geog...</data>
+    </node>
+    <node id="EIGHT YEARS">
+      <data key="d0">EIGHT YEARS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The time elapsed since Helen's mother was killed in a railway accident, marking a significant point in their family history.</data>
+    </node>
+    <node id="SISTER OF MISS STONER">
+      <data key="d0">SISTER OF MISS STONER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sister of Miss Stoner is the deceased whose mysterious death is under investigation by Holmes and Watson.</data>
+    </node>
+    <edge source="DR. ROYLOTT" target="HELEN STONER">
+      <data key="d5">8.0</data>
+      <data key="d6">Helen Stoner is the stepdaughter of Dr. Roylott, residing with him in Stoke Moran</data>
+    </edge>
+    <edge source="DR. ROYLOTT" target="SISTER OF MISS STONER">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. Roylott is implicated in the mysterious circumstances surrounding the death of Miss Stoner's sister.</data>
+    </edge>
+    <edge source="DR. ROYLOTT" target="SURRY">
+      <data key="d5">7.0</data>
+      <data key="d6">Dr. Roylott resides in Surrey, specifically in Stoke Moran, which is his ancestral home</data>
+    </edge>
+    <edge source="DR. ROYLOTT" target="BERKSHIRE">
+      <data key="d5">6.0</data>
+      <data key="d6">The Roylott family's estates extended into Berkshire, connecting the geography to the family's history</data>
+    </edge>
+    <edge source="DR. ROYLOTT" target="HAMPSHIRE">
+      <data key="d5">6.0</data>
+      <data key="d6">The Roylott family's estates extended into Hampshire, connecting the geography to the family's history</data>
+    </edge>
+    <edge source="DR. ROYLOTT" target="MAJOR-GENERAL STONER">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Roylott is married to the late wife of Major-General Stoner, making him the stepfather of Helen Stoner</data>
+    </edge>
+    <edge source="HELEN STONER" target="MAJOR-GENERAL STONER">
+      <data key="d5">1.0</data>
+      <data key="d6">Major-General Stoner is the biological father of Helen Stoner</data>
+    </edge>
+    <edge source="HELEN STONER" target="EIGHT YEARS">
+      <data key="d5">1.0</data>
+      <data key="d6">Eight years have passed since the tragic event of Helen's mother's death, impacting Helen's life deeply</data>
+    </edge>
+  </graph>
+</graphml>

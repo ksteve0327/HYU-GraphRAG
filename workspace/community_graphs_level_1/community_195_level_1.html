@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 195 - Merton Lodge and Its Intricacies</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 195 - Merton Lodge and Its Intricacies</h1>
+    <div class="meta">Level 1 · Community 195 · Original size 12 · Rendered nodes 12 · Rendered edges 13 · Rank 8.50</div>
+    <p class="summary">The Merton Lodge comprises a clandestine group characterized by internal hierarchies and various criminal connections. Key entities include influential figures such as McGinty, Harraway, and leaders associated with Lodge 341, who navigate a complex ecosystem of loyalty, violence, and secrecy.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 195, "level": 1, "parent": 19, "size": 12, "title": "Merton Lodge and Its Intricacies", "summary": "The Merton Lodge comprises a clandestine group characterized by internal hierarchies and various criminal connections. Key entities include influential figures such as McGinty, Harraway, and leaders associated with Lodge 341, who navigate a complex ecosystem of loyalty, violence, and secrecy.", "rank": 8.5, "nodes": [{"id": "MERTON LODGE", "label": "MERTON LODGE", "type": "ORGANIZATION", "degree": 11, "frequency": 1, "description": "The Merton Lodge is a secretive group or organization engaged in dubious activities and maintaining a code among its members."}, {"id": "HARRAWAY", "label": "HARRAWAY", "type": "PERSON", "degree": 7, "frequency": 4, "description": "Harraway serves as the secretary of the lodge, where he is recognized for his cautious demeanor and his advisory role concerning new members. His willingness to advise restraint reflects his keen awareness of the dynamics within the lodge, especially regarding members who may be overly eager to take action without proper consideration. \n\nPhysically, Harraway is noted for his vulture-like appearance, which may symbolize his sharp, observant nature. This characteristic is complemented by his invo..."}, {"id": "BOSS", "label": "BOSS", "type": "PERSON", "degree": 7, "frequency": 2, "description": "BOSS is a significant character in the narrative, recognized for his imposing presence and leadership qualities. He is central to the plot, particularly following an attack that thrusts his group into turmoil. The character gains notoriety for his ability to command respect and fear among his crew members, indicating a strong influence over them. Notably, some members of Baldwin's group have been known to speak of BOSS in hushed tones while gathered at McGinty’s saloon, suggesting his reputatio..."}, {"id": "CARTER", "label": "CARTER", "type": "PERSON", "degree": 4, "frequency": 2, "description": "Carter is a key figure within the group, serving as both the treasurer and planner for their violent activities. His role involves meticulous management of the group's finances while also overseeing the operational details of their undertakings. Carter is characterized by his impassive demeanor, which complements his reputation as a brutal young assassin. This dual responsibility highlights his importance within the group and underscores the coldness and efficiency with which he approaches his ..."}, {"id": "TIGER CORMAC", "label": "TIGER CORMAC", "type": "PERSON", "degree": 2, "frequency": 3, "description": "Tiger Cormac is a prominent member of Lodge 341, recognized for his imposing physical presence and his reputation among his peers. Described as a heavy youth, he instills a sense of fear in his comrades due to his ferocity and readiness to engage in violence. Known informally as \"Tiger,\" Cormac's nickname reflects his brutish demeanor, suggesting an aggressive and intimidating personality that distinguishes him within the group.\n\nIn addition to his formidable reputation, Tiger Cormac actively p..."}, {"id": "JIM CARNAWAY", "label": "JIM CARNAWAY", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Jim Carnaway is a deceased member of the lodge who died while performing duties for the group, leaving behind a widow whom they pledge to support."}, {"id": "WILLABYS", "label": "WILLABYS", "type": "PERSON", "degree": 2, "frequency": 2, "description": "The Willabys are two young men noted for their association with violent plans, characterized by their determined expressions and proactive nature. They are recognized as men of action, suggesting a readiness to engage in confrontational situations. Furthermore, the Willabys hold a significant role within their community, being identified as lodge members who have been specifically selected to undertake a protective assignment during a period of caution against an individual named James Stanger...."}, {"id": "WILLABY", "label": "WILLABY", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Willaby is identified as a fearless and desperate man, a brother of the lodge who would do anything to protect its interests."}, {"id": "MCBURDO", "label": "MCBURDO", "type": "PERSON", "degree": 1, "frequency": 1, "description": "McMurdo is a newcomer to the lodge who embraces its criminal ethos and is eager to prove himself."}, {"id": "MAX LINDER & CO.", "label": "MAX LINDER & CO.", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "A business that has made a financial contribution to the lodge, paying for the privilege of being left alone."}, {"id": "WALKER BROTHERS", "label": "WALKER BROTHERS", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Another company that has paid to be left undisturbed, though their initial contribution was returned for a smaller amount."}, {"id": "PATRICK REILLY", "label": "PATRICK REILLY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Patrick Reilly is a lawyer mentioned by the Boss, indicating he will take on McMurdo's defense."}], "edges": [{"source": "MCBURDO", "target": "MERTON LODGE", "weight": 8.0, "description": "McMurdo is a member of the Merton Lodge who fits into the culture and is ready to engage in its activities."}, {"source": "HARRAWAY", "target": "MERTON LODGE", "weight": 8.0, "description": "Harraway, as secretary of the lodge, plays a role in maintaining order and protocol within Merton Lodge activities."}, {"source": "HARRAWAY", "target": "CARTER", "weight": 8.0, "description": "Harraway and Carter are active members of a committee tasked with evaluating McMurdo's information regarding a potential threat. This collaborative effort underscores their roles in overseeing critical discussions that may impact their community or organization. Additionally, they work closely together within a lodge setting, where they are responsible for managing both the financial and logistical dimensions of the project they are involved in. Their combined efforts demonstrate a commitment t..."}, {"source": "TIGER CORMAC", "target": "MERTON LODGE", "weight": 7.0, "description": "Tiger Cormac is a new volunteer within the Merton Lodge, eager to partake in its covert operations."}, {"source": "JIM CARNAWAY", "target": "MERTON LODGE", "weight": 7.0, "description": "Jim Carnaway’s death while serving the lodge reinforces the commitment of the lodge members to support his widow and maintain loyalty among them."}, {"source": "MAX LINDER & CO.", "target": "MERTON LODGE", "weight": 6.0, "description": "Max Linder & Co. engages in a financial relationship with the Merton Lodge to avoid trouble, indicating the lodge's influence."}, {"source": "BOSS", "target": "PATRICK REILLY", "weight": 6.0, "description": "The Boss intends to consult with Patrick Reilly for legal representation for McMurdo"}, {"source": "BOSS", "target": "CARTER", "weight": 6.0, "description": "Carter, as the treasurer, is directly involved in the planning of details for the group’s violent schemes under the Boss's orders"}, {"source": "WALKER BROTHERS", "target": "MERTON LODGE", "weight": 5.0, "description": "Walker Brothers have interacted with the Merton Lodge financially, illustrating the lodge's ability to impose pressure for contributions."}, {"source": "BOSS", "target": "HARRAWAY", "weight": 5.0, "description": "Harraway is the secretary to the Boss, ensuring the financial integrity of the lodge's operations"}, {"source": "CARTER", "target": "BOSS", "weight": 5.0, "description": "Carter executes orders under the Boss, contributing to the planning of the murder plot"}, {"source": "CARTER", "target": "WILLABY", "weight": 4.0, "description": "Carter and Willaby are both described as members of the committee willing to do anything to protect the lodge's secrets"}, {"source": "WILLABYS", "target": "BOSS", "weight": 1.0, "description": "The Willabys follow the Boss's orders as part of the effort to carry out the planned murder"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

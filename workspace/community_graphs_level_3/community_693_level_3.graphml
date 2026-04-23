@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="A. DORAK">
+      <data key="d0">A. DORAK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">A. Dorak is an individual associated with the professor, sending invoices and receipts related to his case, suggesting a professional relationship.</data>
+    </node>
+    <node id="COMMERCIAL ROAD">
+      <data key="d0">COMMERCIAL ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Commercial Road is the location related to the invoices concerning Professor Presbury, signifying an aspect of his ongoing case.</data>
+    </node>
+    <edge source="A. DORAK" target="COMMERCIAL ROAD">
+      <data key="d5">3.0</data>
+      <data key="d6">Invoices from A. Dorak are dated from Commercial Road, indicating the location associated with his financial dealings with the professor</data>
+    </edge>
+  </graph>
+</graphml>

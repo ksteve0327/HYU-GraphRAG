@@ -1,0 +1,105 @@
+{
+  "community": 695,
+  "level": 3,
+  "parent": 337,
+  "size": 7,
+  "title": "Professor Presbury and Miss Presbury's Dilemma",
+  "summary": "The community centers around the complex interactions of Professor Presbury, his daughter Miss Presbury, and his aggressive pet Roy, along with significant events that showcase the professor's troubling behaviors. Key relationships and incidents highlight the precarious situation that both Miss Presbury and her father find themselves in, drawing attention from detectives Holmes and Watson.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PROFESSOR",
+      "label": "PROFESSOR",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 5,
+      "description": "The Professor, who refers to Moriarty, is a pivotal character in the narrative, recognized as the leader of a group intent on killing the narrator. He is depicted as a central figure engaged in various compelling and peculiar activities that include climbing and provoking a wolfhound, showcasing his adventurous yet confrontational nature. Within the academic community, the Professor holds a notable reputation, suggesting a background of intelligence and skill.\n\nHis character is further characte..."
+    },
+    {
+      "id": "MISS PRESBURY",
+      "label": "MISS PRESBURY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Miss Presbury is a young woman whose life is currently overshadowed by the troubling circumstances surrounding her father, a professor who appears to be experiencing significant memory issues. These memory problems have raised concerns not only for her father’s wellbeing but also for Miss Presbury’s safety, as she is potentially in danger due to her father's erratic behavior. The precarious situation has attracted the attention of the renowned detectives, Holmes and Watson, who are actively inv..."
+    },
+    {
+      "id": "JULY 2D",
+      "label": "JULY 2D",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An important date in the narrative when Roy attacked the professor as he came from his study."
+    },
+    {
+      "id": "JULY 11TH",
+      "label": "JULY 11TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A date noted by Mr. Bennett where there was another incident involving the professor and Roy's behavior."
+    },
+    {
+      "id": "JULY 20TH",
+      "label": "JULY 20TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Yet another date of significant incidents related to the professor's behavior and the actions involving Roy."
+    },
+    {
+      "id": "WOODEN BOX",
+      "label": "WOODEN BOX",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A little wooden box brought back by the professor from his travels, which is associated with secrecy and curiosity."
+    },
+    {
+      "id": "WOLFOUND",
+      "label": "WOLFOUND",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wolfhound is a dog that exhibited aggressive behavior towards the professor and was involved in a dangerous encounter with him."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS PRESBURY",
+      "target": "PROFESSOR",
+      "weight": 9.0,
+      "description": "Miss Presbury is the professor's daughter, indicating a familial relationship"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "WOLFOUND",
+      "weight": 7.0,
+      "description": "The wolfhound attacked the professor, creating a dangerous situation that resulted in medical treatment being required"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "WOODEN BOX",
+      "weight": 5.0,
+      "description": "The professor's wooden box is an object of curiosity that prompted a strong reaction from him when handled by Mr. Bennett."
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "JULY 2D",
+      "weight": 4.0,
+      "description": "The event on July 2nd is significant as it marks an incident involving the professor and an attack by Roy."
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "JULY 11TH",
+      "weight": 4.0,
+      "description": "The incident on July 11th highlights further problems regarding the professor's relationship with Roy."
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "JULY 20TH",
+      "weight": 4.0,
+      "description": "The events of July 20th illustrate the continuing troubling behavior of the professor, alongside tensions with Roy."
+    }
+  ]
+}

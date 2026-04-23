@@ -1,0 +1,49 @@
+{
+  "community": 475,
+  "level": 2,
+  "parent": 172,
+  "size": 3,
+  "title": "Investigation Community: Stackhurst, Anderson, and Sudbury",
+  "summary": "This community centers around key figures involved in the investigation into Mr. McPherson's death, particularly highlighting Stackhurst's pivotal role as an investigator, alongside Anderson, a fallen soldier, and Sudbury, a student who provides relevant evidence. Their interconnected relationships reveal the complexities of the investigation and the collaborative nature required to uncover the truth.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "STACKHURST",
+      "label": "STACKHURST",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Stackhurst is a pivotal character who plays a significant role in the unfolding narrative surrounding the investigations led by the narrator. He is actively involved in uncovering the mystery of Mr. McPherson's death, demonstrating his commitment to the truth and the resolution of the case. Stackhurst collaborates closely with the narrator, sharing insights and engaging in discussions to piece together the circumstances that led to McPherson's demise.\n\nIn addition to his investigative pursuits,..."
+    },
+    {
+      "id": "ANDERSON",
+      "label": "ANDERSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Anderson is another soldier who fought with Godfrey and was killed during the fight at Buffelsspruit."
+    },
+    {
+      "id": "SUDBURY",
+      "label": "SUDBURY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Sudbury is one of the students who found the dead dog and provides information during the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STACKHURST",
+      "target": "SUDBURY",
+      "weight": 7.0,
+      "description": "Stackhurst called for Sudbury and Blount to gather insights about the dead dog they found"
+    },
+    {
+      "source": "ANDERSON",
+      "target": "STACKHURST",
+      "weight": 5.0,
+      "description": "Anderson collaborates with Stackhurst in the investigation of McPherson's death"
+    }
+  ]
+}

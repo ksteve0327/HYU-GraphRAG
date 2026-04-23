@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 222 - Baskerville Mystery Community Overview</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 222 - Baskerville Mystery Community Overview</h1>
+    <div class="meta">Level 1 · Community 222 · Original size 27 · Rendered nodes 27 · Rendered edges 31 · Rank 7.00</div>
+    <p class="summary">The Baskerville Mystery community revolves around key entities including Sir Henry Baskerville, Dr. Mortimer, and the significant locations associated with them, such as Baskerville Hall and Foulmire. These entities display complex interrelationships tied to a narrative of intrigue, danger, and investigation that underscores the importance of their connections and activities.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 222, "level": 1, "parent": 23, "size": 27, "title": "Baskerville Mystery Community Overview", "summary": "The Baskerville Mystery community revolves around key entities including Sir Henry Baskerville, Dr. Mortimer, and the significant locations associated with them, such as Baskerville Hall and Foulmire. These entities display complex interrelationships tied to a narrative of intrigue, danger, and investigation that underscores the importance of their connections and activities.", "rank": 7.0, "nodes": [{"id": "SIR HENRY BASKERVILLE", "label": "SIR HENRY BASKERVILLE", "type": "PERSON", "degree": 33, "frequency": 18, "description": "Sir Henry Baskerville is a young baronet and the central character in the narrative who embodies the conundrums connected to his ancestral estate and its ominous legacy. He arrives in London from Canada to claim his inheritance, following the mysterious death of his uncle, Sir Charles Baskerville, which sets the stage for a series of unsettling events tied to the Baskerville family. Sir Henry is characterized as alert and dark-eyed, illustrating his engaged and determined personality as he navi..."}, {"id": "DR. MORTIMER", "label": "DR. MORTIMER", "type": "PERSON", "degree": 28, "frequency": 24, "description": "Dr. Mortimer is a prominent character in the narrative surrounding the mysterious events at Baskerville Hall, assisting Mr. Holmes and Sir Henry Baskerville in their investigation. He is introduced as a learned man and a local physician in Grimpen, Dartmoor, who was previously a house-surgeon at Charing Cross Hospital. Dr. Mortimer has a close relationship with the Baskerville family, having been a friend and medical attendant to Sir Charles Baskerville. His medical insight is invaluable, provi..."}, {"id": "BASKERVILLE", "label": "BASKERVILLE", "type": "PERSON", "degree": 10, "frequency": 1, "description": "Baskerville is an individual who is being closely followed and is central to the plot, hinting at mystery surrounding his character."}, {"id": "NORTHUMBERLAND HOTEL", "label": "NORTHUMBERLAND HOTEL", "type": "ORGANIZATION", "degree": 6, "frequency": 3, "description": "The Northumberland Hotel is a lodging establishment prominently associated with Sir Henry Baskerville, who is currently staying there during his time in London. This hotel serves as a significant location in the narrative concerning Sir Henry, particularly in the context of an investigation where it is highlighted as a site of interest. Prior to his journey to Devonshire, Sir Henry has chosen the Northumberland Hotel as his temporary residence, indicating its role not only as a place for accomm..."}, {"id": "STEVE DIXIE", "label": "STEVE DIXIE", "type": "PERSON", "degree": 6, "frequency": 1, "description": "Steve Dixie is a character described as a bruiser who confronts Sherlock Holmes, displaying intimidation and aggression."}, {"id": "PERKINS", "label": "PERKINS", "type": "PERSON", "degree": 5, "frequency": 3, "description": "Perkins is a multifaceted character who plays several roles in relation to notable figures and events. He is primarily recognized as a groom sent by Barrymore to inform Dr. Mortimer about the death of Sir Charles. This task underscores Perkins's involvement in significant developments surrounding the death, connecting him to both Barrymore and Dr. Mortimer in a context of urgency and concern.\n\nIn addition to his role as a groom, Perkins also serves as a driver. In this capacity, he provides Dr...."}, {"id": "LONG DOWN", "label": "LONG DOWN", "type": "GEO", "degree": 3, "frequency": 2, "description": "Long Down is a significant archaeological site where Dr. Mortimer is conducting excavations of a prehistoric barrow. This location has garnered attention due to the discovery of Neolithic remains, which hold considerable importance in understanding the historical context and events surrounding the area. The excavations being carried out by Dr. Mortimer aim to uncover valuable insights about the prehistoric era, making Long Down a key site for both research and historical relevance."}, {"id": "MRS. OLDMORE", "label": "MRS. OLDMORE", "type": "PERSON", "degree": 3, "frequency": 2, "description": "Mrs. Oldmore is an invalid lady who resides at the Northumberland Hotel. She is notably mentioned in connection with her husband, who was a former mayor, highlighting her ties to local history and stature. Although she primarily stays at the hotel when she is in town, her circumstances as an invalid indicate she may require assistance and support during her visits. Despite her health challenges, Mrs. Oldmore's presence at the hotel suggests she maintains a level of engagement with the community..."}, {"id": "LAFTER HALL", "label": "LAFTER HALL", "type": "GEO", "degree": 3, "frequency": 4, "description": "Lafter Hall is a significant location referenced in the narrative concerning an ongoing investigation. It is the residence of Mr. Frankland, a local figure with notable connections to the area where Sir Charles Baskerville lived. This residence is situated approximately four miles south of the primary characters involved in the story. Mr. Frankland's role in the case is deemed crucial, as he is described as an unknown factor whose potential influence or insights might shed light on the unfoldin..."}, {"id": "WATERLOO STATION", "label": "WATERLOO STATION", "type": "GEO", "degree": 2, "frequency": 3, "description": "Waterloo Station is a prominent railway and transport hub located in London, notable for its historical significance and high volume of commuter traffic. It serves as a key interchange for both railway and underground services, facilitating travel across the city and beyond. The station holds literary relevance as well, having been the last seen location of the iconic character Mr. Sherlock Holmes, as recounted by a cabman in Arthur Conan Doyle's stories. Furthermore, Waterloo Station acts as a..."}, {"id": "HOTEL", "label": "HOTEL", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "The HOTEL serves as a crucial setting in the narrative involving Sir Henry Baskerville, who is currently residing there while dealing with the troubling matter of his missing belongings. This establishment becomes pivotal not just for Sir Henry's personal challenges, but also in the broader context of an investigation led by Mr. Holmes. Holmes suspects that a significant message relevant to the case was composed at the hotel, suggesting it is a temporary but critical location for the writer. Th..."}, {"id": "MERIPIT HOUSE", "label": "MERIPIT HOUSE", "type": "GEO", "degree": 2, "frequency": 1, "description": "Merripit House is a bleak moorland house that serves as a residence in the story, reflecting a melancholy atmosphere."}, {"id": "DEVON", "label": "DEVON", "type": "GEO", "degree": 2, "frequency": 1, "description": "Devon is a county in England, known for its countryside and significant to the Baskerville family's history."}, {"id": "MR. FRANKLAND", "label": "MR. FRANKLAND", "type": "PERSON", "degree": 2, "frequency": 2, "description": "Mr. Frankland is a litigious individual residing at Lafter Hall. He is characterized as elderly and choleric, displaying a passionate interest in British law. Known for his tendency to engage in legal disputes, Mr. Frankland's litigious nature has earned him a reputation in the vicinity. He is also a neighbor of Sir Henry Baskerville and is regarded as an unpredictable element in the ongoing investigation. His familiarity with legal matters and his propensity for conflict may influence the dyna..."}, {"id": "BAKERVILLE HALL", "label": "BAKERVILLE HALL", "type": "GEO", "degree": 2, "frequency": 2, "description": "Baskerville Hall is the ancestral home of the Baskerville family, renowned for its significant historical and personal importance, particularly to Sir Henry Baskerville. This grand estate serves as both the residence of Sir Henry and a pivotal setting for crucial events in the ongoing investigation surrounding the mysterious circumstances tied to the family legacy. The hall embodies the rich heritage of the Baskerville lineage, while also acting as the backdrop against which critical developmen..."}, {"id": "DAMP GROUND", "label": "DAMP GROUND", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The event involves the evening conditions described as damp, affecting the behavior and decisions of characters like Sir Henry Baskerville when outdoors."}, {"id": "ANONYMOUS SOURCE", "label": "ANONYMOUS SOURCE", "type": "PERSON", "degree": 2, "frequency": 1, "description": "The anonymous source is referred to as the sender of the warning message to Sir Henry Baskerville, urging him to keep away from the moor."}, {"id": "FOULMIRE", "label": "FOULMIRE", "type": "GEO", "degree": 2, "frequency": 2, "description": "Foulmire is a moorland farmhouse situated in the vicinity of significant investigation activities. This farmhouse is characterized by its rugged location along a rough moorland track, which serves as a route for Dr. Mortimer as he travels to the nearby Baskerville Hall. The farmhouse's setting within the moorland contributes to its distinctive rural appeal, situated amidst the dramatic landscape that is typical of the region. This location not only provides a backdrop for investigations but als..."}, {"id": "THEOPHILUS JOHNSON", "label": "THEOPHILUS JOHNSON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Theophilus Johnson is a coal-owner and guest at the Northumberland Hotel."}, {"id": "DO WE PROGRESS?", "label": "DO WE PROGRESS?", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Do We Progress? is an essay authored by Dr. Mortimer published in the Journal of Psychology in March 1883."}, {"id": "SOME FREAKS OF ATAVISM", "label": "SOME FREAKS OF ATAVISM", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Some Freaks of Atavism is an essay authored by Dr. Mortimer published in the Lancet in 1882."}, {"id": "JACKSON PRIZE", "label": "JACKSON PRIZE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The Jackson Prize is an award for Comparative Pathology won by Dr. Mortimer for his essay."}, {"id": "COBS", "label": "COBS", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Cobs refer to the horses that were pulling the wagonette used by Sir Henry Baskerville and his companions during their journey."}, {"id": "DEVONSCAPE", "label": "DEVONSCAPE", "type": "GEO", "degree": 1, "frequency": 1, "description": "The Devon landscape is characterized by lush vegetation and rural environment that forms an important backdrop for the story."}, {"id": "HOLBORN BAR", "label": "HOLBORN BAR", "type": "GEO", "degree": 1, "frequency": 1, "description": "The Holborn Bar is a location mentioned where the killing of young Perkins occurred."}, {"id": "BULL RING", "label": "BULL RING", "type": "GEO", "degree": 1, "frequency": 1, "description": "The Bull Ring is referenced as a location in Birmingham where Steve Dixie was training."}, {"id": "NEOLITHIC SKULL", "label": "NEOLITHIC SKULL", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The Neolithic skull is an ancient artifact discovered by Dr. Mortimer during his excavation at Long Down."}], "edges": [{"source": "DR. MORTIMER", "target": "SIR HENRY BASKERVILLE", "weight": 45.0, "description": "Dr. Mortimer plays a critical role in the investigation surrounding Sir Charles Baskerville's death and is deeply connected to Sir Henry Baskerville, the heir to the Baskerville estate. He initiates discussions regarding the Baskerville lineage, providing important historical context that informs the ongoing inquiries into the case. Dr. Mortimer informs Stapleton about Sir Henry's impending arrival, underscoring the connections between various figures involved in the investigation.\n\nUpon Sir He..."}, {"source": "SIR HENRY BASKERVILLE", "target": "NORTHUMBERLAND HOTEL", "weight": 12.0, "description": "Sir Henry Baskerville has arrived in London and has booked a room at the Northumberland Hotel. This hotel serves as a central location for the unfolding events surrounding his visit. During his stay, Sir Henry is waiting for the renowned detectives, Holmes and Watson, to assist him with his concerns. The Northumberland Hotel provides a convenient and strategic base for Sir Henry as he navigates the mysteries that await him in the city."}, {"source": "ANONYMOUS SOURCE", "target": "SIR HENRY BASKERVILLE", "weight": 10.0, "description": "The anonymous source sent a warning message to Sir Henry Baskerville urging him to keep away from the moor"}, {"source": "SIR HENRY BASKERVILLE", "target": "BAKERVILLE HALL", "weight": 9.0, "description": "Baskerville Hall is the ancestral home of Sir Henry, which is central to the family's legacy and the investigation surrounding it"}, {"source": "DR. MORTIMER", "target": "LONG DOWN", "weight": 8.0, "description": "Dr. Mortimer is excavating a barrow located at Long Down, leading to his discovery of a prehistoric skull"}, {"source": "NORTHUMBERLAND HOTEL", "target": "BASKERVILLE", "weight": 8.0, "description": "Baskerville is staying at the Northumberland Hotel, which makes it a key location in the investigation surrounding him."}, {"source": "PERKINS", "target": "STEVE DIXIE", "weight": 7.0, "description": "The discussion around Perkins' death implies a potential involvement of Steve Dixie in criminal activities affecting Perkins"}, {"source": "SIR HENRY BASKERVILLE", "target": "MERIPIT HOUSE", "weight": 7.0, "description": "Merripit House serves as a residence for those involved in the storyline revolving around Sir Henry's mysteries"}, {"source": "SIR HENRY BASKERVILLE", "target": "WATERLOO STATION", "weight": 7.0, "description": "Sir Henry is arriving at Waterloo Station, which is a significant location in the narrative."}, {"source": "SIR HENRY BASKERVILLE", "target": "HOTEL", "weight": 7.0, "description": "Sir Henry is currently a guest at the hotel where he is experiencing issues with his missing boot"}, {"source": "HOLBORN BAR", "target": "PERKINS", "weight": 6.0, "description": "The Holborn Bar is the location associated with the killing of young Perkins, linking them together"}, {"source": "DR. MORTIMER", "target": "NEOLITHIC SKULL", "weight": 6.0, "description": "Dr. Mortimer discovered the Neolithic skull during his excavation, which brings him great joy"}, {"source": "PERKINS", "target": "DR. MORTIMER", "weight": 6.0, "description": "Perkins provides Dr. Mortimer with information about Selden being on the loose, establishing a direct narrative link between them."}, {"source": "SIR HENRY BASKERVILLE", "target": "DEVON", "weight": 6.0, "description": "Sir Henry Baskerville has a strong connection to Devon as it is his home county"}, {"source": "DR. MORTIMER", "target": "FOULMIRE", "weight": 6.0, "description": "Dr. Mortimer drives through the rough moorland track leading to Foulmire, indicating proximity and connection."}, {"source": "THEOPHILUS JOHNSON", "target": "NORTHUMBERLAND HOTEL", "weight": 5.0, "description": "Theophilus Johnson is a guest at the Northumberland Hotel"}, {"source": "DR. MORTIMER", "target": "BASKERVILLE", "weight": 5.0, "description": "Dr. Mortimer is closely associated with Baskerville, impacting the unfolding events in the narrative."}, {"source": "MRS. OLDMORE", "target": "SIR HENRY BASKERVILLE", "weight": 5.0, "description": "Sir Henry has prior knowledge of Mrs. Oldmore due to her connections to Gloucester and past visits to the hotel"}, {"source": "SIR HENRY BASKERVILLE", "target": "BASKERVILLE", "weight": 5.0, "description": "Sir Henry Baskerville is part of the historical lineage connected to the Baskerville area"}, {"source": "DR. MORTIMER", "target": "SOME FREAKS OF ATAVISM", "weight": 5.0, "description": "Dr. Mortimer authored the essay titled Some Freaks of Atavism"}, {"source": "DR. MORTIMER", "target": "JACKSON PRIZE", "weight": 5.0, "description": "Dr. Mortimer has won the Jackson Prize for Comparative Pathology"}, {"source": "MR. FRANKLAND", "target": "LAFTER HALL", "weight": 5.0, "description": "Mr. Frankland lives at Lafter Hall, a location described in the narrative"}, {"source": "MRS. OLDMORE", "target": "NORTHUMBERLAND HOTEL", "weight": 5.0, "description": "Mrs. Oldmore is also a guest at the Northumberland Hotel"}, {"source": "COBS", "target": "SIR HENRY BASKERVILLE", "weight": 4.0, "description": "The cobs are the horses associated with Sir Henry's transportation during his return to Baskerville Hall"}, {"source": "SIR HENRY BASKERVILLE", "target": "PERKINS", "weight": 4.0, "description": "Perkins was suggested to be present to enhance safety for the Stapletons, showing Sir Henry's concern for their well-being"}, {"source": "SIR HENRY BASKERVILLE", "target": "DAMP GROUND", "weight": 3.0, "description": "Sir Henry remarks upon the conditions of the ground during his experiences in London, which relate to the humorous incident he describes to Holmes."}, {"source": "MR. FRANKLAND", "target": "DR. MORTIMER", "weight": 3.0, "description": "Mr. Frankland shows interest in Dr. Mortimer's excavation, highlighting his litigious nature and potential prosecution of Dr. Mortimer"}, {"source": "HOTEL", "target": "MRS. OLDMORE", "weight": 1.0, "description": "Mrs. Oldmore frequently visits the hotel when in town"}, {"source": "DEVON", "target": "DEVONSCAPE", "weight": 1.0, "description": "The geographical area of Devon is characterized by its beautiful landscapes, which affect the events described in the narrative"}, {"source": "DR. MORTIMER", "target": "DO WE PROGRESS?", "weight": 1.0, "description": "Dr. Mortimer authored the essay titled Do We Progress?"}, {"source": "BULL RING", "target": "STEVE DIXIE", "weight": 1.0, "description": "The Bull Ring is where Steve Dixie was training, indicating it as part of his background"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

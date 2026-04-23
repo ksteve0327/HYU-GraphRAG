@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Tragedy Surrounding Douglas and Colonel Barclay</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 400 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community involves a series of tragic events linked to the murder of an individual named Douglas and the subsequent investigation into the death of Colonel Barclay. Central to this narrative are the Manor House, where the events unfolded, and the intricat...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1167.46" y1="660.55" x2="1710.00" y2="809.06" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1167.46" y1="660.55" x2="1031.33" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="90.00" y1="1210.00" x2="1167.46" y2="660.55" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>MANOR HOUSE | ORGANIZATION | degree 16 | The Manor House is a historically significant residence located in the village of Birlstone. Recently, it was occupied by John Douglas and his wife, marking a new chapter in its long-standing history. The Manor House is not just noteworthy for its architectural charm and regional significance; it also serves as the central location for an ongoing investigation. This investigation is tied to a troubling business that has emerged within its confines, adding a layer of intrigue to the property&#x27;s n...</title><circle cx="1167.46" cy="660.55" r="18.33" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TRAGEDY | EVENT | degree 4 | The term &quot;TRAGEDY&quot; encompasses a series of interconnected events that have caused significant distress and turmoil among the characters involved. At the heart of this tragedy lies the murder of an individual named Douglas, which is described as a terrible incident that has deeply affected those in the vicinity. This tragic event has contributed to a broader atmosphere of grief, influencing the interactions and relationships among the characters as they navigate their new reality. Additionally,....</title><circle cx="1710.00" cy="809.06" r="15.60" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CIVIL WAR | EVENT | degree 3 | The Civil War is a pivotal historical event in U.S. history that had profound implications for the nation, particularly following its conclusion in 1865. This conflict, which was fought primarily over the issues of slavery and states&#x27; rights, led to significant social and political changes in the United States. Among its consequences was the formation of the Ku Klux Klan by some ex-Confederate soldiers, an organization that emerged as a response to the Reconstruction efforts and aimed to mainta...</title><circle cx="1031.33" cy="180.00" r="14.82" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NARROW WINDOW | GEO | degree 1 | The narrow window of the Manor House is crucial in the investigation as it was speculated as a potential escape route for the murderer.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1190.79" y="664.55" class="label">MANOR HOUSE</text><text x="1730.60" y="813.06" class="label">TRAGEDY</text><text x="1051.15" y="184.00" class="label">CIVIL WAR</text></g>
+</svg>

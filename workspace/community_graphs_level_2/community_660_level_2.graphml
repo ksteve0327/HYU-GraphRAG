@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="OBERSTEIN">
+      <data key="d0">OBERSTEIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">2</data>
+      <data key="d4">Oberstein is a significant character embroiled in a pivotal transaction concerning the missing Bruce-Partington plans. His involvement indicates a critical role in a larger narrative that revolves around this important set of blueprints. Additionally, Oberstein's character is complex and morally ambiguous, as he has been implicated in criminal activities, notably alongside Colonel Walter. Their relationship is marked by financial transactions and darker deeds, including participation in a murde...</data>
+    </node>
+    <node id="COLONEL WALTER">
+      <data key="d0">COLONEL WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Walter is the younger brother of Sir James Walter and was involved in questionable acts related to theft and murder.</data>
+    </node>
+    <node id="YOUNG CADOGAN WEST">
+      <data key="d0">YOUNG CADOGAN WEST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Young Cadogan West was a character who suspected Colonel Walter and intervened during a theft, ultimately leading to his own death.</data>
+    </node>
+    <node id="BRUCE-PARTINGTON PLANS">
+      <data key="d0">BRUCE-PARTINGTON PLANS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bruce-Partington plans are invaluable secrets related to naval strategy that were sought after in Europe.</data>
+    </node>
+    <node id="HÔTEL DU LOUVRE">
+      <data key="d0">HÔTEL DU LOUVRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hôtel du Louvre in Paris is where letters intended for Oberstein would eventually reach him.</data>
+    </node>
+    <node id="WALTER">
+      <data key="d0">WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Walter was imprisoned for his role in the events surrounding the Bruce-Partington plans and died in prison.</data>
+    </node>
+    <node id="BRITISH PRISON">
+      <data key="d0">BRITISH PRISON</data>
+      <data key="d1">ORGANIATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A British prison where Oberstein was imprisoned after being apprehended.</data>
+    </node>
+    <edge source="OBERSTEIN" target="HÔTEL DU LOUVRE">
+      <data key="d5">11.0</data>
+      <data key="d6">Oberstein is associated with the Hôtel du Louvre, as all correspondence intended for him is directed to this prestigious hotel. The Hôtel du Louvre serves as the designated address for Oberstein's communications, indicating that it is the primary means through which he can be contacted. This connection suggests that Oberstein may either reside at or frequently visit the hotel, reflecting its role in facilitating his correspondence and possibly other interactions. The Hôtel du Louvre, known for ...</data>
+    </edge>
+    <edge source="OBERSTEIN" target="COLONEL WALTER">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Walter collaborated with Oberstein in criminal endeavors featuring theft and murder.</data>
+    </edge>
+    <edge source="OBERSTEIN" target="YOUNG CADOGAN WEST">
+      <data key="d5">7.0</data>
+      <data key="d6">Young Cadogan West's death was caused by Oberstein during a fatal confrontation.</data>
+    </edge>
+    <edge source="OBERSTEIN" target="BRUCE-PARTINGTON PLANS">
+      <data key="d5">6.0</data>
+      <data key="d6">Oberstein was involved in transactions concerning the Bruce-Partington plans</data>
+    </edge>
+    <edge source="OBERSTEIN" target="BRITISH PRISON">
+      <data key="d5">1.0</data>
+      <data key="d6">Oberstein was incarcerated in a British prison as a result of his actions regarding the Bruce-Partington plans</data>
+    </edge>
+    <edge source="COLONEL WALTER" target="YOUNG CADOGAN WEST">
+      <data key="d5">9.0</data>
+      <data key="d6">Colonel Walter's actions in the theft led to a confrontation with Young Cadogan West, resulting in West's death.</data>
+    </edge>
+    <edge source="BRUCE-PARTINGTON PLANS" target="WALTER">
+      <data key="d5">1.0</data>
+      <data key="d6">Colonel Walter's imprisonment is directly linked to the events surrounding the Bruce-Partington plans</data>
+    </edge>
+  </graph>
+</graphml>

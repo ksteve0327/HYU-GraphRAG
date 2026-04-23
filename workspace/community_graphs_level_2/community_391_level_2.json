@@ -1,0 +1,49 @@
+{
+  "community": 391,
+  "level": 2,
+  "parent": 120,
+  "size": 3,
+  "title": "Wallington Community and the May Day Investigation",
+  "summary": "The community centers on Wallington, a significant location tied to the ongoing investigation involving Sarah Cushing and her family. The interconnectedness of Wallington, the individuals involved, and the vessel May Day highlights the intricate relationships and events surrounding the tragic circumstances linked to the sister duo and Browner.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MAY DAY",
+      "label": "MAY DAY",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The \"May Day\" is a significant vessel that not only serves as a means of transportation but also plays a crucial role in the unfolding of various events related to maritime activities and personal connections. It is primarily known as a ship that operates across the Thames, ferrying individuals, including several key figures involved in an investigation. Among those associated with the \"May Day\" is Jim Browner, who is notably linked to the ship and whose life events are intricately woven into i..."
+    },
+    {
+      "id": "BROWNER",
+      "label": "BROWNER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Browner was the husband of one of the sisters and was involved in the events leading to the tragedy discussed in the parcel."
+    },
+    {
+      "id": "WALLINGTON",
+      "label": "WALLINGTON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Wallington is a significant location in the ongoing investigation involving Miss Sarah Cushing. It is here that the investigation team aims to visit Miss Cushing to gather crucial information regarding a particular package linked to the case they are pursuing. Additionally, Wallington is notable for being the residence of Sarah, Miss Cushing's sister, which adds a layer to the narrative surrounding their family dynamics. This connection between the two sisters and the location of Wallington is ..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BROWNER",
+      "target": "MAY DAY",
+      "weight": 6.0,
+      "description": "Browner is presumed to have taken the May Day steamer after the incidents involving his wife, indicating a direct connection to the event."
+    },
+    {
+      "source": "BROWNER",
+      "target": "WALLINGTON",
+      "weight": 5.0,
+      "description": "Browner's connection to Wallington is through the investigation that involves his wife and her family, suggesting potential legal implications related to the case."
+    }
+  ]
+}

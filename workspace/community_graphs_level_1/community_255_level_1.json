@@ -1,0 +1,123 @@
+{
+  "community": 255,
+  "level": 1,
+  "parent": 29,
+  "size": 7,
+  "title": "The Betrayal of Sergius and Its Impact on Anna and Alexis",
+  "summary": "This community encapsulates the relationships between Anna, Sergius, Alexis, and the Brotherhood, emphasizing themes of loyalty, betrayal, and the repercussions of Sergius's actions. The interconnected narratives involve psychological drama and significant consequences stemming from personal choices during revolutionary times.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SERGIUS",
+      "label": "SERGIUS",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Sergius is Anna's husband, a Russian who betrayed his wife and comrades for personal gain and has lived quietly in England since."
+    },
+    {
+      "id": "ANNA",
+      "label": "ANNA",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Anna is a woman who reveals her story about her husband's betrayal and her efforts to clear the name of her friend, Alexis."
+    },
+    {
+      "id": "ALEXIS",
+      "label": "ALEXIS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Alexis is portrayed as a noble and unselfish friend of Anna, demonstrating loyalty and integrity in his relationships. Despite his virtuous character, Alexis faces grave misfortune; he was wrongfully sent to Siberia as a consequence of betrayal by Sergius, which underscores the dramatic tensions within his storyline. His predicament highlights the themes of loyalty and betrayal in his life.\n\nAdditionally, Alexis has another layer to his character, as his safety is interconnected with a crucial ..."
+    },
+    {
+      "id": "BROTHERHOOD",
+      "label": "BROTHERHOOD",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Brotherhood is the group of revolutionists to which Anna and Sergius belonged, and which would seek justice against Sergius for his betrayal."
+    },
+    {
+      "id": "RUSSIA",
+      "label": "RUSSIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Russia is the country where Anna and Sergius were involved in revolutionary activities and where Sergius betrayed Anna."
+    },
+    {
+      "id": "SIBERIA",
+      "label": "SIBERIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Siberia is where Alexis was sent as a convict and is currently working in a salt mine."
+    },
+    {
+      "id": "PRIVATE DETECTIVE FIRM",
+      "label": "PRIVATE DETECTIVE FIRM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The private detective firm hired by Anna to retrieve her diary and letters from her husband."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ALEXIS",
+      "target": "SIBERIA",
+      "weight": 9.0,
+      "description": "Alexis is imprisoned in Siberia due to Sergius's betrayal and is currently working there"
+    },
+    {
+      "source": "ANNA",
+      "target": "SERGIUS",
+      "weight": 8.0,
+      "description": "Anna is Sergius's wife, but she is revealing his betrayal and the pain he has caused her and others"
+    },
+    {
+      "source": "ANNA",
+      "target": "ALEXIS",
+      "weight": 8.0,
+      "description": "Anna seeks to retrieve the diary to clear Alexis's name and secure his release from Siberia"
+    },
+    {
+      "source": "SERGIUS",
+      "target": "ALEXIS",
+      "weight": 7.0,
+      "description": "Sergius betrayed Alexis, which led to Alexis being wrongfully imprisoned in Siberia"
+    },
+    {
+      "source": "SERGIUS",
+      "target": "BROTHERHOOD",
+      "weight": 7.0,
+      "description": "Sergius betrayed the Brotherhood by confessing to save himself, putting his wife and comrades in danger"
+    },
+    {
+      "source": "SERGIUS",
+      "target": "RUSSIA",
+      "weight": 6.0,
+      "description": "Sergius's betrayal and actions during the revolution led to the imprisonment of Anna and Alexis in Russia"
+    },
+    {
+      "source": "ANNA",
+      "target": "BROTHERHOOD",
+      "weight": 6.0,
+      "description": "Anna was a member of the Brotherhood and her life was impacted by Sergius's betrayal of their ideals"
+    },
+    {
+      "source": "PRIVATE DETECTIVE FIRM",
+      "target": "SERGIUS",
+      "weight": 1.0,
+      "description": "The private detective firm was engaged by Anna to infiltrate Sergius's house to retrieve the diary"
+    },
+    {
+      "source": "ALEXIS",
+      "target": "BROTHERHOOD",
+      "weight": 1.0,
+      "description": "Alexis was part of the Brotherhood and was wrongly punished due to Sergius's actions"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RONALD ADAIR">
+      <data key="d0">RONALD ADAIR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">3</data>
+      <data key="d4">Ronald Adair is depicted as the Honourable second son of the Earl of Maynooth, who became a victim of a tragic and unusual murder. His death occurred under sinister circumstances, with Colonel Moran as the suspected perpetrator. It is believed that Ronald Adair had uncovered Colonel Moran's dishonest practices in the game of cards, leading to a fatal confrontation. The incident points to themes of betrayal and dishonour, emphasizing the perilous consequences of exposing wrongdoing. Ronald Adair...</data>
+    </node>
+    <node id="EARL OF MAYNOOTH">
+      <data key="d0">EARL OF MAYNOOTH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Earl of Maynooth was the governor of one of the Australian colonies and father of Ronald Adair.</data>
+    </node>
+    <node id="SITTING-ROOM">
+      <data key="d0">SITTING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">The sitting-room is an important space associated with several notable residences. At 221B Baker Street, the sitting-room serves as a significant element of the home shared by the famous detectives Sherlock Holmes and Dr. John Watson. This particular sitting-room is where they spend considerable amounts of time, especially during their investigations, making it a central location for their discussions and problem-solving activities.
+
+In addition to its well-known presence in Holmes and Watson's...</data>
+    </node>
+    <node id="EDITH WOODLEY">
+      <data key="d0">EDITH WOODLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Edith Woodley was Ronald Adair's former fiancée, with whom his engagement was broken off by mutual consent.</data>
+    </node>
+    <node id="BAGATELLE CARD CLUB">
+      <data key="d0">BAGATELLE CARD CLUB</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bagatelle Card Club is one of the clubs where Ronald Adair played whist before his death.</data>
+    </node>
+    <node id="CAVENDISH CARD CLUB">
+      <data key="d0">CAVENDISH CARD CLUB</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cavendish Card Club is another club where Ronald Adair was known to play cards.</data>
+    </node>
+    <node id="BALDWIN CARD CLUB">
+      <data key="d0">BALDWIN CARD CLUB</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Baldwin Card Club is yet another venue where Ronald Adair participated in card games.</data>
+    </node>
+    <node id="MARCH 30, 1894">
+      <data key="d0">MARCH 30, 1894</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">March 30, 1894 is the date when Ronald Adair was murdered in a peculiar manner.</data>
+    </node>
+    <node id="AUSTRALIAN COLONIES">
+      <data key="d0">AUSTRALIAN COLONIES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Australian Colonies are regions governed by the Earl of Maynooth, Ronald Adair's father.</data>
+    </node>
+    <node id="SECOND-FLOOR FRONT">
+      <data key="d0">SECOND-FLOOR FRONT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The second-floor front relates to the location where Ronald Adair was shot through the open window.</data>
+    </node>
+    <edge source="RONALD ADAIR" target="MARCH 30, 1894">
+      <data key="d5">10.0</data>
+      <data key="d6">The murder of Ronald Adair occurred on March 30, 1894</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="EARL OF MAYNOOTH">
+      <data key="d5">8.0</data>
+      <data key="d6">Ronald Adair was the second son of the Earl of Maynooth</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="SECOND-FLOOR FRONT">
+      <data key="d5">7.0</data>
+      <data key="d6">Ronald Adair was shot from the second-floor front through the window</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="EDITH WOODLEY">
+      <data key="d5">6.0</data>
+      <data key="d6">Ronald Adair was formerly engaged to Edith Woodley but their engagement ended by mutual consent</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="BAGATELLE CARD CLUB">
+      <data key="d5">5.0</data>
+      <data key="d6">Ronald Adair frequently played cards at the Bagatelle Card Club</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="CAVENDISH CARD CLUB">
+      <data key="d5">5.0</data>
+      <data key="d6">Ronald Adair was a member of the Cavendish Card Club where he played cards</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="BALDWIN CARD CLUB">
+      <data key="d5">5.0</data>
+      <data key="d6">Ronald Adair often played at the Baldwin Card Club</data>
+    </edge>
+    <edge source="RONALD ADAIR" target="SITTING-ROOM">
+      <data key="d5">1.0</data>
+      <data key="d6">Ronald Adair was last seen in his sitting-room before his murder</data>
+    </edge>
+    <edge source="EARL OF MAYNOOTH" target="AUSTRALIAN COLONIES">
+      <data key="d5">1.0</data>
+      <data key="d6">The Earl of Maynooth served as the governor of one of the Australian Colonies</data>
+    </edge>
+  </graph>
+</graphml>

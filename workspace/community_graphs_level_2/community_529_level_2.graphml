@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE SCOWRERS">
+      <data key="d0">THE SCOWRERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">The Scowrers are described as a murder society associated with the Eminent Order of Freemen, known for its violent reputation and involvement in numerous murders.</data>
+    </node>
+    <node id="VAN SHORST">
+      <data key="d0">VAN SHORST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Van Shorst is referenced as another individual allegedly murdered by the Scowrers, contributing to the group's sinister reputation.</data>
+    </node>
+    <node id="NICHOLSON FAMILY">
+      <data key="d0">NICHOLSON FAMILY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Nicholson family is referred to as victims of the Scowrers, highlighting the organization’s violent history.</data>
+    </node>
+    <node id="OLD MR. HYAM">
+      <data key="d0">OLD MR. HYAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Mr. Hyam is named among those who were allegedly murdered by the Scowrers, further emphasizing the group's violent past.</data>
+    </node>
+    <node id="LITTLE BILLY JAMES">
+      <data key="d0">LITTLE BILLY JAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Little Billy James is mentioned as a victim of the Scowrers, indicating that the organization has harmed members of the community.</data>
+    </node>
+    <edge source="THE SCOWRERS" target="VAN SHORST">
+      <data key="d5">8.0</data>
+      <data key="d6">Van Shorst is also cited as a victim of the murders linked to the Scowrers, indicating their violent actions</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="NICHOLSON FAMILY">
+      <data key="d5">8.0</data>
+      <data key="d6">The Nicholson family is noted as another victim of the Scowrers, illustrating the organization’s ruthless reputation</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="OLD MR. HYAM">
+      <data key="d5">8.0</data>
+      <data key="d6">Old Mr. Hyam is recognized as a victim associated with the violent actions of the Scowrers</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="LITTLE BILLY JAMES">
+      <data key="d5">1.0</data>
+      <data key="d6">Little Billy James is identified as a victim of the Scowrers, adding to the narrative of fear surrounding the organization</data>
+    </edge>
+  </graph>
+</graphml>

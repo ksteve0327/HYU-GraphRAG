@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JULIA">
+      <data key="d0">JULIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Julia is the narrator's sister who died two years ago, formerly engaged to a half-pay major of marines."</data>
+    </node>
+    <node id="CREWE">
+      <data key="d0">CREWE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Crewe is a location in England where a railway accident took place that resulted in the death of the narrator's mother.</data>
+    </node>
+    <node id="HONORIA WESTPHAIL">
+      <data key="d0">HONORIA WESTPHAIL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Honoria Westphail is the narrator's aunt, living near Harrow, who occasionally hosted Julia and the narrator for visits."</data>
+    </node>
+    <node id="RAILWAY ACCIDENT">
+      <data key="d0">RAILWAY ACCIDENT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The railway accident near Crewe that resulted in the death of the narrator's mother, impacting the family dynamics significantly.</data>
+    </node>
+    <edge source="JULIA" target="HONORIA WESTPHAIL">
+      <data key="d5">6.0</data>
+      <data key="d6">Julia visited her aunt Miss Honoria Westphail near Harrow at Christmas two years ago</data>
+    </edge>
+    <edge source="JULIA" target="RAILWAY ACCIDENT">
+      <data key="d5">6.0</data>
+      <data key="d6">The impact of the mother's death in the railway accident contributed to the hardships faced by Julia in her relationship with Dr. Roylott</data>
+    </edge>
+    <edge source="JULIA" target="CREWE">
+      <data key="d5">1.0</data>
+      <data key="d6">Julia's mother's death in a railway accident near Crewe impacted her life significantly</data>
+    </edge>
+  </graph>
+</graphml>

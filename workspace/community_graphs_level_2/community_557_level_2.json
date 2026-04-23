@@ -1,0 +1,49 @@
+{
+  "community": 557,
+  "level": 2,
+  "parent": 219,
+  "size": 3,
+  "title": "Mystery of Sir Charles Baskerville and the Hound",
+  "summary": "This community centers around the enigmatic events surrounding Sir Charles Baskerville's death and the legendary hound that terrorizes his family. The key entities, including Sir Charles, the hound, and Stapleton, exhibit a web of relationships that raise suspicions and implications for safety.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HOUND",
+      "label": "HOUND",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 1,
+      "description": "The hound, referred to as a wolfhound, plays a significant role by exhibiting aggressive behavior towards the professor, leading to a medical emergency."
+    },
+    {
+      "id": "CHARLES BASKERVILLE",
+      "label": "CHARLES BASKERVILLE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Sir Charles Baskerville is a key figure in the mystery surrounding his death and the legend of the hound that haunts his family."
+    },
+    {
+      "id": "THE CREATURE",
+      "label": "THE CREATURE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The creature refers to the hound that has been terrorizing Sir Henry, depicted as a supernatural entity during the night chase."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOUND",
+      "target": "CHARLES BASKERVILLE",
+      "weight": 9.0,
+      "description": "The hound is directly connected to the death of Sir Charles Baskerville, as it is said to be the cause of his demise and the source of the family's legend."
+    },
+    {
+      "source": "HOUND",
+      "target": "THE CREATURE",
+      "weight": 8.0,
+      "description": "The hound is identified as the creature that terrorized Sir Henry, linked through its threatening behavior"
+    }
+  ]
+}

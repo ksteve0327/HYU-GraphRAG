@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MORRIS">
+      <data key="d0">MORRIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">6</data>
+      <data key="d4">Brother Morris is a notable figure within the narrative of "The Valley of Fear," frequently pondered by Jack McMurdo during critical conversations. He is depicted as a character engulfed in fear regarding the criminal activities that pervade the Society of Freemen, leading him to express deep concern for his safety. Morris seeks McMurdo's counsel on a menacing situation tied to the involvement of Pinkerton agents, indicating the high stakes and tension surrounding their activities.
+
+Morris is c...</data>
+    </node>
+    <node id="MARKET SQUARE">
+      <data key="d0">MARKET SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Market Square is a significant location in the town, serving as a central hub for various activities. It is notable for being the site where Morris began his venture into the dry goods business, symbolizing his aspirations to improve his circumstances prior to facing challenges with crime. This effort highlights Morris's determination for a better life and his initial steps towards entrepreneurial endeavors.
+
+In addition to Morris's store, Market Square is home to Boss McGinty's saloon, adding ...</data>
+    </node>
+    <node id="FREEMAN'S SOCIETY">
+      <data key="d0">FREEMAN'S SOCIETY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A society in Chicago in which members swore vows of charity and fidelity, but which has been associated with criminal activities and violence.</data>
+    </node>
+    <node id="CATHOLIC">
+      <data key="d0">CATHOLIC</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Referring to the Catholic Church, which Morris indicates would not offer him spiritual guidance due to his association with crime as a Scowrer.</data>
+    </node>
+    <node id="EAST">
+      <data key="d0">EAST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The East is referenced as a region where Morris had a store and good friends, implying it has some economic significance or connection to the characters.</data>
+    </node>
+    <edge source="MORRIS" target="FREEMAN'S SOCIETY">
+      <data key="d5">7.0</data>
+      <data key="d6">Morris describes his involvement in the Freeman's Society and the moral decay it has caused in his life</data>
+    </edge>
+    <edge source="MORRIS" target="CATHOLIC">
+      <data key="d5">6.0</data>
+      <data key="d6">Morris describes his excommunication from the Catholic Church due to his involvement with the Scowrers</data>
+    </edge>
+    <edge source="MORRIS" target="MARKET SQUARE">
+      <data key="d5">5.0</data>
+      <data key="d6">Morris references his dry goods store on Market Square as part of his past before joining the Freeman's Society</data>
+    </edge>
+    <edge source="MORRIS" target="EAST">
+      <data key="d5">1.0</data>
+      <data key="d6">Morris mentions his past in the East, suggesting a connection to his background and current concerns about safety in the locale.</data>
+    </edge>
+    <edge source="MARKET SQUARE" target="FREEMAN'S SOCIETY">
+      <data key="d5">4.0</data>
+      <data key="d6">Morris started his store in Market Square, which later became entangled in crime due to his association with the Freeman's Society</data>
+    </edge>
+  </graph>
+</graphml>

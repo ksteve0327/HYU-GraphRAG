@@ -1,0 +1,475 @@
+{
+  "community": 220,
+  "level": 1,
+  "parent": 23,
+  "size": 30,
+  "title": "Baskerville Community: Legends, Curses, and Mysterious Deaths",
+  "summary": "The Baskerville community is centered around the enigmatic figures and locations tied to the legendary Baskerville family, particularly the mysterious events surrounding Sir Charles Baskerville's death at Baskerville Hall. Key entities include Dr. James Mortimer, Sir Charles, and the alleged supernatural elements that haunt the moors, reflecting a web of intertwined relationships and significant historical claims that impact the narrative and community.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "BASKERVILLE HALL",
+      "label": "BASKERVILLE HALL",
+      "type": "GEO",
+      "degree": 28,
+      "frequency": 22,
+      "description": "Baskerville Hall is a large and ancient residence, notable for its gloomy atmosphere and a pervasive sense of foreboding that surrounds its rich history. Situated within a melancholy landscape, the estate features two thin towers that rise above the desolate moorland, marking it as the only sign of human presence in an otherwise remote setting. This ancestral home has been the residence of the Baskerville family for over five hundred years and is deeply intertwined with their lineage and tradit..."
+    },
+    {
+      "id": "SIR CHARLES",
+      "label": "SIR CHARLES",
+      "type": "PERSON",
+      "degree": 25,
+      "frequency": 13,
+      "description": "Sir Charles is a prominent, yet tragic character who plays a central role in the mysteries surrounding his mysterious demise, deeply entwined with the legend of the Baskervilles. As a deceased baronet and former owner of Baskerville Hall, Sir Charles is remembered for his kind heart and admirable companionship, forming significant connections with the other characters in the narrative, particularly with Sir Henry, his relative, and the household staff, including Barrymore.\n\nDespite his public d..."
+    },
+    {
+      "id": "SIR CHARLES BASKERVILLE",
+      "label": "SIR CHARLES BASKERVILLE",
+      "type": "PERSON",
+      "degree": 22,
+      "frequency": 8,
+      "description": "Sir Charles Baskerville is a baronet and a pivotal character whose mysterious death becomes the catalyst for an investigation led by the renowned detective Sherlock Holmes. His demise is shrouded in sinister and supernatural elements, particularly associated with the legendary Baskerville curse and the eerie presence of a stranger on the moor. \n\nAs the owner of Baskerville Hall, Sir Charles was known to be wealthy, having made his fortune through speculation in South Africa. Despite his riches,..."
+    },
+    {
+      "id": "MRS. LYONS",
+      "label": "MRS. LYONS",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Mrs. Lyons is a complex character who embodies both beauty and hardship. She is described as a woman of extreme beauty, a quality that stands in contrast to her painful experiences in life. Married to a man with troubling behaviors or circumstances, Mrs. Lyons has found herself in a precarious situation that has compelled her to seek assistance from others, notably the wealthy Sir Charles Baskerville. \n\nHer background reveals that she is the daughter of a man from whom she claims to owe nothing..."
+    },
+    {
+      "id": "HALL",
+      "label": "HALL",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "HALL is referenced in multiple contexts, primarily as a significant location in various narratives. Firstly, it occasionally poses a risk in investigations carried out by Holmes, suggesting that it may be a focal point of mystery or danger. \n\nAdditionally, HALL serves as the residence where crucial discussions unfold regarding the disappearance of a boy, indicating that it is a central setting for developing the plot and exploring key character interactions. Within this narrative context, HALL ..."
+    },
+    {
+      "id": "DR. JAMES MORTIMER",
+      "label": "DR. JAMES MORTIMER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Dr. James Mortimer is a medical doctor and a close personal friend of Sir Charles Baskerville. He possesses a manuscript that pertains to the Baskerville family legend, which adds a layer of intrigue to his character and potential involvement in the supernatural elements surrounding Sir Charles's lineage. In addition to his connection to the Baskerville family, Dr. Mortimer is a practicing physician who recently left Charing Cross Hospital. He has approached the renowned detective Sherlock Holm..."
+    },
+    {
+      "id": "YEW ALLEY",
+      "label": "YEW ALLEY",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 6,
+      "description": "Yew Alley is a significant location intricately tied to the mysterious events surrounding the death of Sir Charles Baskerville. Mentioned in the investigative narrative, Yew Alley serves as a crucial site that sheds light on the circumstances of his demise. On the fateful night of his death, Sir Charles is believed to have encountered something within Yew Alley, heightening its importance in the investigation. \n\nThe area is situated near Baskerville Hall, which is noted by Sherlock Holmes as pa..."
+    },
+    {
+      "id": "STAFF",
+      "label": "STAFF",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The staff refers to the household servants at Baskerville Hall, including Barrymore and his wife"
+    },
+    {
+      "id": "THE HOUND",
+      "label": "THE HOUND",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Hound is an important event entity, representing the creature used in a plot to terrify and ultimately kill Sir Charles Baskerville."
+    },
+    {
+      "id": "MRS. LAURA LYONS",
+      "label": "MRS. LAURA LYONS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Mrs. Laura Lyons is a significant character in the narrative surrounding Sir Charles Baskerville. She is notably tied to the plot through her important appointment with Sir Charles at the time of his death, which underscores her integral role in the unfolding events. As a woman connected to Sir Charles Baskerville, her involvement adds depth to the storyline, highlighting both personal and social dimensions in the context of the mystery. Mrs. Lyons’ character serves as a pivotal element in unde..."
+    },
+    {
+      "id": "OCTOBER 17TH",
+      "label": "OCTOBER 17TH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A date marked by significant events related to the investigation of Sir Charles's death and the surrounding mystery"
+    },
+    {
+      "id": "L. L.",
+      "label": "L. L.",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "L. L. is a mysterious woman whose initials are notably tied to a crucial letter concerning the circumstances surrounding Sir Charles's life. This letter plays a pivotal role in understanding the events leading up to his death. It has been suggested that L. L. was a woman Sir Charles intended to meet prior to his untimely demise, indicating that she held significant importance in his life and possibly in the events that transpired. However, the full identity of L. L. remains undisclosed, contrib..."
+    },
+    {
+      "id": "BASKERVILLE FAMILY",
+      "label": "BASKERVILLE FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Baskerville family is central to the mystery and has historical ties to the location and events described."
+    },
+    {
+      "id": "JAMES DESMOND",
+      "label": "JAMES DESMOND",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "James Desmond is a clergyman and a distant cousin of Sir Charles, positioning him as a potential heir to the Baskerville estate should Sir Henry pass away. He is portrayed as an elderly gentleman, carrying the weight of family heritage tied to the estate. In the context of the legend surrounding the Baskerville estate, particularly its infamous curse, James Desmond is regarded as innocent, suggesting his character is not linked to the ominous reputation that haunts the land. As the next heir, D..."
+    },
+    {
+      "id": "BASKERVILLE DEMON",
+      "label": "BASKERVILLE DEMON",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Baskerville demon is considered a supernatural creature associated with fear and terror in the moor area, linked to Sir Charles's death."
+    },
+    {
+      "id": "MR. STAPLETON",
+      "label": "MR. STAPLETON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Mr. Stapleton is a significant figure in the narrative surrounding Sir Charles Baskerville. He is characterized as a neighbor and intimate friend of Sir Charles, demonstrating a close relationship that allows him to be privy to the concerns of those around Sir Charles. Notably, he played a supportive role when he assisted Mrs. Lyons by informing Sir Charles of her situation, indicating his willingness to help others in the community.\n\nIn addition to his interpersonal connections, Mr. Stapleton ..."
+    },
+    {
+      "id": "HENRY BASKERVILLE",
+      "label": "HENRY BASKERVILLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Henry Baskerville is the heir to the Baskerville estate and son of Sir Charles Baskerville's younger brother, whose whereabouts were last known to be in America."
+    },
+    {
+      "id": "THE CURSE OF THE BASKERVILLES",
+      "label": "THE CURSE OF THE BASKERVILLES",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Curse of the Baskervilles refers to the legend and narrative connected to the Baskerville family, particularly surrounding the mysterious events leading to the death of Sir Charles Baskerville."
+    },
+    {
+      "id": "WICKET-GATE",
+      "label": "WICKET-GATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wicket-gate is a specific entry point leading to the moor, playing a role in the investigation of Sir Charles's death."
+    },
+    {
+      "id": "THE GERMAN",
+      "label": "THE GERMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The German is a character who is mentioned in the context of an inquiry but is not directly involved in the main events."
+    },
+    {
+      "id": "FOOTPRINTS",
+      "label": "FOOTPRINTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Footprints that were found near Sir Charles's body are significant in the investigation, indicating a connection to a mysterious presence."
+    },
+    {
+      "id": "IVY",
+      "label": "IVY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Ivy is a plant growing on the walls of Baskerville Hall, contributing to the gothic atmosphere of the setting."
+    },
+    {
+      "id": "ANCESTORS",
+      "label": "ANCESTORS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ancestors are historical figures represented in portraits on the walls of Baskerville Hall, evoking a sense of tradition and history."
+    },
+    {
+      "id": "CHIMING CLOCK",
+      "label": "CHIMING CLOCK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The chiming clock signifies the passage of time within Baskerville Hall, marking the hours and adding to the eerie silence of the surroundings."
+    },
+    {
+      "id": "GIANT HOUND",
+      "label": "GIANT HOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The giant hound is a mysterious and ominous creature believed to be linked to Sir Charles’s fear and the circumstances of his death."
+    },
+    {
+      "id": "DEVON COUNTY CHRONICLE",
+      "label": "DEVON COUNTY CHRONICLE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Devon County Chronicle is a newspaper that reported on the circumstances surrounding Sir Charles Baskerville's death."
+    },
+    {
+      "id": "REMINGTON TYPEWRITER",
+      "label": "REMINGTON TYPEWRITER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Remington typewriter is a tool that Mrs. Lyons used while she was sitting in her sitting room."
+    },
+    {
+      "id": "HUSBAND OF MRS. LYONS",
+      "label": "HUSBAND OF MRS. LYONS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The husband of Mrs. Lyons is an unnamed individual who is described as someone whom she abhors and from whom she seeks to gain freedom."
+    },
+    {
+      "id": "M. R. C. S.",
+      "label": "M. R. C. S.",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "M.R.C.S. is a designation indicating Dr. Mortimer's qualification as a Member of the Royal College of Surgeons, which signifies his professional status in the medical field."
+    },
+    {
+      "id": "THE FAMILY HOUND",
+      "label": "THE FAMILY HOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The family hound is a legendary creature discussed by Sir Charles and Stapleton, which plays a crucial role in the story's climax."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR CHARLES",
+      "target": "BASKERVILLE HALL",
+      "weight": 39.0,
+      "description": "Baskerville Hall is a significant location intimately connected to Sir Charles Baskerville, who was the former owner of the estate. Sir Charles lived at Baskerville Hall, where he experienced considerable anxiety related to dangers associated with the property. His connection to the hall is crucial in the investigation surrounding his untimely death. It was at Baskerville Hall that Sir Charles met his tragic end, having scheduled a meeting with Mrs. Lyons on the day of his demise. This estate n..."
+    },
+    {
+      "source": "SIR CHARLES BASKERVILLE",
+      "target": "BASKERVILLE HALL",
+      "weight": 34.0,
+      "description": "Sir Charles Baskerville is a pivotal figure closely associated with Baskerville Hall, the setting that serves as the backdrop for both his life and the legend surrounding his mysterious death. As the owner of this grand estate, Sir Charles lived at Baskerville Hall, which played a significant role in his narrative and the events that unfolded. It is at this location that he met his untimely demise, marking the hall as a crucial element in understanding the intrigue and mystery associated with h..."
+    },
+    {
+      "source": "MR. STAPLETON",
+      "target": "SIR CHARLES BASKERVILLE",
+      "weight": 14.0,
+      "description": "Mr. Stapleton and Sir Charles Baskerville share a notable social connection within their local community. Mr. Stapleton, an educated man residing in the area, has had various interactions with Sir Charles, reflecting a degree of acquaintance or friendship between them. One significant instance of their relationship is when Mr. Stapleton informed Sir Charles about the situation involving Mrs. Lyons. This communication prompted Sir Charles to extend his assistance to her, indicating that he was w..."
+    },
+    {
+      "source": "MRS. LAURA LYONS",
+      "target": "SIR CHARLES BASKERVILLE",
+      "weight": 13.0,
+      "description": "Mrs. Laura Lyons played a crucial role in the events surrounding the mysterious death of Sir Charles Baskerville. She arranged a significant meeting with him, which is considered pivotal in the investigation of his demise. Their interactions and the nature of their relationship significantly influenced the circumstances that led to Sir Charles's untimely end. Through the events leading up to the meeting, Mrs. Lyons's actions and connections contributed to the overarching mystery, making her a k..."
+    },
+    {
+      "source": "BASKERVILLE FAMILY",
+      "target": "SIR CHARLES",
+      "weight": 9.0,
+      "description": "Sir Charles is a member of the Baskerville family, whose affairs are central to the story"
+    },
+    {
+      "source": "SIR CHARLES BASKERVILLE",
+      "target": "THE HOUND",
+      "weight": 9.0,
+      "description": "Sir Charles was hunted and ultimately killed by the hound as part of a scheme devised by other characters."
+    },
+    {
+      "source": "HENRY BASKERVILLE",
+      "target": "SIR CHARLES BASKERVILLE",
+      "weight": 9.0,
+      "description": "Henry Baskerville is the heir to Sir Charles Baskerville, indicating a familial relationship."
+    },
+    {
+      "source": "MRS. LYONS",
+      "target": "SIR CHARLES",
+      "weight": 9.0,
+      "description": "Mrs. Lyons is depicted as a woman in financial distress, seeking assistance from Sir Charles concerning her divorce. Her situation is framed by personal challenges, prompting her to reach out for support. The connection between Mrs. Lyons and Sir Charles is underscored by a personal appeal, indicating a level of trust or reliance on Sir Charles's resources or influence during her difficult circumstances. \n\nFurthermore, it is noted that Mrs. Lyons had scheduled an appointment with Sir Charles on..."
+    },
+    {
+      "source": "HALL",
+      "target": "BASKERVILLE HALL",
+      "weight": 8.0,
+      "description": "The hall is a part of Baskerville Hall, serving as a significant location within the story"
+    },
+    {
+      "source": "STAFF",
+      "target": "BASKERVILLE HALL",
+      "weight": 8.0,
+      "description": "The staff has been employed at Baskerville Hall for generations to maintain the household"
+    },
+    {
+      "source": "DR. JAMES MORTIMER",
+      "target": "SIR CHARLES BASKERVILLE",
+      "weight": 8.0,
+      "description": "Dr. James Mortimer was a personal friend and medical attendant of Sir Charles Baskerville, involved in the investigation of his death."
+    },
+    {
+      "source": "MRS. LYONS",
+      "target": "SIR CHARLES BASKERVILLE",
+      "weight": 8.0,
+      "description": "Mrs. Lyons received assistance from Sir Charles Baskerville, who helped her due to interest in her affairs"
+    },
+    {
+      "source": "L. L.",
+      "target": "SIR CHARLES",
+      "weight": 8.0,
+      "description": "L. L. is tied to Sir Charles through a mysterious letter that may hold crucial information about his death"
+    },
+    {
+      "source": "ANCESTORS",
+      "target": "HALL",
+      "weight": 7.0,
+      "description": "The portraits of ancestors are displayed in the hall, affecting the mood and ambiance of the space"
+    },
+    {
+      "source": "MRS. LYONS",
+      "target": "HUSBAND OF MRS. LYONS",
+      "weight": 7.0,
+      "description": "Mrs. Lyons is in a troubled marriage with her husband, leading her to seek help from Sir Charles"
+    },
+    {
+      "source": "SIR CHARLES BASKERVILLE",
+      "target": "DEVON COUNTY CHRONICLE",
+      "weight": 7.0,
+      "description": "The Devon County Chronicle reported on the death of Sir Charles Baskerville, discussing his contributions to the county."
+    },
+    {
+      "source": "SIR CHARLES BASKERVILLE",
+      "target": "YEW ALLEY",
+      "weight": 7.0,
+      "description": "Sir Charles met his end in Yew Alley while being chased by the hound, marking a significant event in the plot."
+    },
+    {
+      "source": "IVY",
+      "target": "BASKERVILLE HALL",
+      "weight": 6.0,
+      "description": "The ivy growing on the walls of Baskerville Hall enhances the gothic and mysterious atmosphere of the location"
+    },
+    {
+      "source": "DR. JAMES MORTIMER",
+      "target": "M. R. C. S.",
+      "weight": 6.0,
+      "description": "Dr. Mortimer holds the title of Member of the Royal College of Surgeons, which establishes his credentials as a medical professional"
+    },
+    {
+      "source": "BASKERVILLE HALL",
+      "target": "THE CURSE OF THE BASKERVILLES",
+      "weight": 6.0,
+      "description": "Baskerville Hall is the setting for the events of The Curse of the Baskervilles, making it central to the family legend."
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "GIANT HOUND",
+      "weight": 6.0,
+      "description": "Sir Charles was deeply affected by the thought of the giant hound, which contributed to his anxiety and fear."
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "STAFF",
+      "weight": 5.0,
+      "description": "Sir Charles previously employed the staff at Baskerville Hall including Barrymore"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "L. L.",
+      "weight": 5.0,
+      "description": "Sir Charles's meeting with L. L. is connected to the events leading up to his death"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "BASKERVILLE DEMON",
+      "weight": 5.0,
+      "description": "Sir Charles's death is shrouded in supernatural speculation related to the Baskerville demon"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "OCTOBER 17TH",
+      "weight": 4.0,
+      "description": "The ongoing investigation into Sir Charles's death is marked by significant developments on October 17th"
+    },
+    {
+      "source": "JAMES DESMOND",
+      "target": "SIR CHARLES",
+      "weight": 4.0,
+      "description": "James Desmond is a distant cousin of Sir Charles and would inherit Baskerville Hall if Sir Henry were to die"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "WICKET-GATE",
+      "weight": 3.0,
+      "description": "Sir Charles's investigation involves the wicket-gate, as it is a point of interest in the circumstances surrounding his death"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "YEW ALLEY",
+      "weight": 1.0,
+      "description": "Sir Charles was last seen in Yew Alley on the night of his death, linking him to the location"
+    },
+    {
+      "source": "BASKERVILLE HALL",
+      "target": "OCTOBER 17TH",
+      "weight": 1.0,
+      "description": "Events related to Baskerville Hall are pivotal on October 17th in the ongoing mystery"
+    },
+    {
+      "source": "THE GERMAN",
+      "target": "BASKERVILLE HALL",
+      "weight": 1.0,
+      "description": "The German offers information about incidents that occur at Baskerville Hall, although he is not directly part of the investigation"
+    },
+    {
+      "source": "FOOTPRINTS",
+      "target": "SIR CHARLES",
+      "weight": 1.0,
+      "description": "The footprints found near Sir Charles's body are central to the mystery of his death and indicate the existence of a larger threat."
+    },
+    {
+      "source": "MRS. LYONS",
+      "target": "MR. STAPLETON",
+      "weight": 1.0,
+      "description": "Mrs. Lyons acknowledges Mr. Stapleton’s kindness and his role in connecting her with Sir Charles Baskerville"
+    },
+    {
+      "source": "MRS. LYONS",
+      "target": "REMINGTON TYPEWRITER",
+      "weight": 1.0,
+      "description": "Mrs. Lyons was using the Remington typewriter during the visitor's visit, indicating her engagement in some form of work or correspondence"
+    },
+    {
+      "source": "BASKERVILLE HALL",
+      "target": "YEW ALLEY",
+      "weight": 1.0,
+      "description": "Yew Alley is a crucial location situated near Baskerville Hall where key investigative details regarding Sir Charles's death were noted."
+    },
+    {
+      "source": "DR. JAMES MORTIMER",
+      "target": "THE CURSE OF THE BASKERVILLES",
+      "weight": 1.0,
+      "description": "Dr. James Mortimer references the family legend and is connected to the events of The Curse of the Baskervilles through his possession of the manuscript."
+    },
+    {
+      "source": "CHIMING CLOCK",
+      "target": "BASKERVILLE HALL",
+      "weight": 1.0,
+      "description": "The chiming clock contributes to the setting of Baskerville Hall by emphasizing the stillness and silence during the night"
+    },
+    {
+      "source": "SIR CHARLES BASKERVILLE",
+      "target": "THE FAMILY HOUND",
+      "weight": 1.0,
+      "description": "The legendary family hound is relevant to Sir Charles's demise and his superstitions, connecting them in the narrative."
+    }
+  ]
+}

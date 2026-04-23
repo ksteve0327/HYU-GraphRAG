@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VERMISSA VALLEY">
+      <data key="d0">VERMISSA VALLEY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">Vermissa Valley is a fictional geographical location that plays a crucial role as a central township within its narrative framework. This valley is not only connected by a coal-mining railroad, highlighting its industrial significance, but it also serves as a vibrant community where order and organization among its inhabitants thrive. The presence of lodges indicates a structured community, particularly with respect to union activities, emphasizing the area’s importance to labor relations and s...</data>
+    </node>
+    <node id="JOHN MCMURDO">
+      <data key="d0">JOHN MCMURDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">John McMurdo is a notable figure associated with the Ancient Order of Freemen, where he actively participates in the initiation ceremonies held within the lodge. His involvement in these rituals highlights his commitment to the organization's principles and traditions. In addition to his role within the lodge, John McMurdo has a background as a traveler from Chicago and is specifically identified as a member of Lodge 29. Within this context, he is recognized by the title of Bodymaster, which ti...</data>
+    </node>
+    <node id="BROTHER SCANLAN">
+      <data key="d0">BROTHER SCANLAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Brother Scanlan is a member of Lodge 341 in Vermissa Valley who meets McMurdo during his travels.</data>
+    </node>
+    <node id="GILMERTON MOUNTAINS">
+      <data key="d0">GILMERTON MOUNTAINS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Gilmerton Mountains are depicted as a remote and snowy region in the narrative, contributing to the story's setting.</data>
+    </node>
+    <node id="J. H. SCOTT">
+      <data key="d0">J. H. SCOTT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">J. H. Scott is the Bodymaster associated with John McMurdo's lodge in Chicago.</data>
+    </node>
+    <edge source="VERMISSA VALLEY" target="BROTHER SCANLAN">
+      <data key="d5">6.0</data>
+      <data key="d6">Brother Scanlan operates within Vermissa Valley, emphasizing the region's significance for the brotherhood.</data>
+    </edge>
+    <edge source="VERMISSA VALLEY" target="GILMERTON MOUNTAINS">
+      <data key="d5">5.0</data>
+      <data key="d6">The Gilmerton Mountains are geographically located nearby and are essential in creating the landscape of Vermissa Valley, which is being traversed by the characters.</data>
+    </edge>
+    <edge source="VERMISSA VALLEY" target="JOHN MCMURDO">
+      <data key="d5">5.0</data>
+      <data key="d6">John McMurdo travels to Vermissa Valley, indicating his direct connection to the location.</data>
+    </edge>
+    <edge source="JOHN MCMURDO" target="BROTHER SCANLAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Brother Scanlan welcomes John McMurdo, indicating a connection through their brotherhood in respective lodges.</data>
+    </edge>
+    <edge source="JOHN MCMURDO" target="J. H. SCOTT">
+      <data key="d5">6.0</data>
+      <data key="d6">John McMurdo identifies himself as a member of Lodge 29 under Bodymaster J. H. Scott, linking them through membership.</data>
+    </edge>
+  </graph>
+</graphml>

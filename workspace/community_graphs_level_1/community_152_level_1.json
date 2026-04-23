@@ -1,0 +1,125 @@
+{
+  "community": 152,
+  "level": 1,
+  "parent": 12,
+  "size": 8,
+  "title": "Hydraulic Press and Fuller's-Earth Excavation",
+  "summary": "The community centers around the hydraulic press, the lamp, and the excavation of fuller's-earth, with critical interactions among Colonel Lysander Stark, Mr. Hatherley, and the equipment involved in the investigation and excavation processes. Each entity plays a significant role in facilitating the narrative's progression, emphasizing both mechanical and human elements.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "LAMP",
+      "label": "LAMP",
+      "type": "EVENT",
+      "degree": 6,
+      "frequency": 3,
+      "description": "The LAMP plays a crucial role in the setting and progression of the mystery investigated by Sherlock Holmes. Serving as a vital light source in a darkened atmosphere, the lamp over the gateway notably enhances visibility and sets the mood during the investigation. It is not merely a functional object; the lamp's illumination is integral to the unfolding mystery, aiding Holmes as he scrutinizes the scene for clues. \n\nAfter the incident, Cecil Barker took it upon himself to light the lamp, replac..."
+    },
+    {
+      "id": "HYDRAULIC PRESS",
+      "label": "HYDRAULIC PRESS",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The hydraulic press is a machine that has malfunctioned and is central to the characters' plans to excavate fuller's-earth"
+    },
+    {
+      "id": "LYSANDER STARK",
+      "label": "LYSANDER STARK",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Colonel Lysander Stark is a character who appears to be involved with a hydraulic press and leads another character into a small chamber for inspection."
+    },
+    {
+      "id": "FULLER'S-EARTH",
+      "label": "FULLER'S-EARTH",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Fuller's-earth is a valuable natural resource that is being discreetly excavated in the narrative"
+    },
+    {
+      "id": "HYDRAULIC STAMPING MACHINE",
+      "label": "HYDRAULIC STAMPING MACHINE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hydraulic stamping machine is the specific equipment that has malfunctioned and is the focus of Mr. Hatherley's consultation"
+    },
+    {
+      "id": "FIELD",
+      "label": "FIELD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The field refers to the land where the deposit of fuller's-earth is located, significant for the excavation plans"
+    },
+    {
+      "id": "CADAVEROUS FACE",
+      "label": "CADAVEROUS FACE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The description of Colonel Stark as having a cadaverous face emphasizes his intense demeanor and contributes to the tension in the scene."
+    },
+    {
+      "id": "EXPERIMENT",
+      "label": "EXPERIMENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The experiment conducted by Holmes aims to test the effects of a poisonous substance on them."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FULLER'S-EARTH",
+      "target": "HYDRAULIC PRESS",
+      "weight": 8.0,
+      "description": "The hydraulic press is used in the excavation process of fuller's-earth"
+    },
+    {
+      "source": "FIELD",
+      "target": "FULLER'S-EARTH",
+      "weight": 8.0,
+      "description": "The field contains the valuable deposit of fuller's-earth which is being excavated"
+    },
+    {
+      "source": "LYSANDER STARK",
+      "target": "HYDRAULIC PRESS",
+      "weight": 8.0,
+      "description": "Colonel Lysander Stark is directly involved with operating the hydraulic press and ensuring its functionality during the examination"
+    },
+    {
+      "source": "LAMP",
+      "target": "HYDRAULIC PRESS",
+      "weight": 6.0,
+      "description": "The lamp is necessary for examining the hydraulic press, illuminating critical components for inspection"
+    },
+    {
+      "source": "LYSANDER STARK",
+      "target": "CADAVEROUS FACE",
+      "weight": 4.0,
+      "description": "Colonel Stark's intense emotions and physical description are reflected in the depiction of his face, contributing to the character's portrayal"
+    },
+    {
+      "source": "HYDRAULIC STAMPING MACHINE",
+      "target": "FULLER'S-EARTH",
+      "weight": 1.0,
+      "description": "The hydraulic stamping machine is part of the operation to extract fuller's-earth from the field"
+    },
+    {
+      "source": "LYSANDER STARK",
+      "target": "LAMP",
+      "weight": 1.0,
+      "description": "Colonel Stark uses the lamp to assist in the examination of the hydraulic press, highlighting its importance in the scene"
+    },
+    {
+      "source": "LAMP",
+      "target": "EXPERIMENT",
+      "weight": 1.0,
+      "description": "The lamp is a key tool used in Holmes's experiment that generates harmful effects"
+    }
+  ]
+}

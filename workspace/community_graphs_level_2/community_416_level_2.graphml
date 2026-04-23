@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LORD ST. SIMON">
+      <data key="d0">LORD ST. SIMON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">20</data>
+      <data key="d3">7</data>
+      <data key="d4">Lord St. Simon is a nobleman in England and a client of the renowned detective Sherlock Holmes. He is primarily concerned about the mysterious disappearance of his wife, which has prompted him to seek Holmes' expertise in resolving this troubling situation. As a gentleman caught in a scandalous marriage, Lord St. Simon finds himself at the center of an investigation that not only threatens his personal life but also his family's reputation.
+
+Despite his noble status, Lord St. Simon is portrayed...</data>
+    </node>
+    <node id="LORD BACKWATER">
+      <data key="d0">LORD BACKWATER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">5</data>
+      <data key="d4">Lord Backwater is a distinguished nobleman known for his connections to various notable events and individuals. He is referenced in correspondence with Lord St. Simon, where he cites the reliability and discretion of the famed detective Sherlock Holmes, indicating a trust in Holmes’ abilities to manage sensitive matters.
+
+In addition to his noble pursuits, Lord Backwater is the proprietor of the Mapleton training establishment, a facility that serves as a competitor to the renowned King's Pylan...</data>
+    </node>
+    <node id="LADY">
+      <data key="d0">LADY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">The entity referred to as "LADY" is a significant character within the narrative, characterized by her captivating beauty and emotional complexity. She is described as a proud woman with striking physical attributes, suggesting a strong presence that influences those around her. The narrative portrays her as a central figure whose actions and decisions have considerable implications for the storyline.
+
+Importantly, the lady has never set foot in America, yet she is suspected of harboring a conn...</data>
+    </node>
+    <node id="WEDDING CEREMONY">
+      <data key="d0">WEDDING CEREMONY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The wedding ceremony is the formal event that the lady is willing to undergo but later repents, causing confusion in the narrative.</data>
+    </node>
+    <node id="CONFIDENTIAL MAID">
+      <data key="d0">CONFIDENTIAL MAID</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The confidential maid is mentioned as someone consulted by the lady, indicating her role in the storyline surrounding the wedding.</data>
+    </node>
+    <node id="GROSVENOR MANSIONS">
+      <data key="d0">GROSVENOR MANSIONS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Grosvenor Mansions is the residence from which Lord St. Simon wrote to Sherlock Holmes about his case concerning a painful event related to his wedding."</data>
+    </node>
+    <node id="MANUSCRIPT">
+      <data key="d0">MANUSCRIPT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The manuscript is an object of contention that is mentioned in the context of the criminal activities being discussed by Holmes and the lady.</data>
+    </node>
+    <edge source="LORD ST. SIMON" target="LADY">
+      <data key="d5">8.0</data>
+      <data key="d6">Lord St. Simon's relationship with the lady is critical, as it involves personal affairs at the center of the narrative.</data>
+    </edge>
+    <edge source="LORD ST. SIMON" target="WEDDING CEREMONY">
+      <data key="d5">6.0</data>
+      <data key="d6">Lord St. Simon's rigid attitude plays a significant role in the events surrounding the wedding ceremony.</data>
+    </edge>
+    <edge source="LORD ST. SIMON" target="GROSVENOR MANSIONS">
+      <data key="d5">5.0</data>
+      <data key="d6">Lord St. Simon wrote his letter to Sherlock Holmes from Grosvenor Mansions</data>
+    </edge>
+    <edge source="LORD ST. SIMON" target="LORD BACKWATER">
+      <data key="d5">5.0</data>
+      <data key="d6">Lord Backwater refers Lord St. Simon to Sherlock Holmes, thus facilitating the connection between them</data>
+    </edge>
+    <edge source="LORD ST. SIMON" target="CONFIDENTIAL MAID">
+      <data key="d5">5.0</data>
+      <data key="d6">The maid's role may intersect with Lord St. Simon's relationship with the lady, indirectly affecting his actions.</data>
+    </edge>
+    <edge source="LADY" target="CONFIDENTIAL MAID">
+      <data key="d5">7.0</data>
+      <data key="d6">The lady consulted her confidential maid regarding her feelings and decisions about the wedding, indicating a close relationship.</data>
+    </edge>
+    <edge source="LADY" target="MANUSCRIPT">
+      <data key="d5">1.0</data>
+      <data key="d6">The manuscript is significant to the lady's actions and deceptions, suggesting a relationship of possession and conflict</data>
+    </edge>
+  </graph>
+</graphml>

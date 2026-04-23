@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WIFE">
+      <data key="d0">WIFE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">5</data>
+      <data key="d4">The entity "WIFE" encompasses several individuals who each have unique and impactful narratives intertwined with various male characters. 
+
+Firstly, Godfrey Staunton's wife tragically succumbed to a virulent illness, deeply affecting Godfrey and shaping the emotional landscape of his life and decisions. Her death likely left a significant void, contributing to themes of loss and grief in the context of their relationship.
+
+Additionally, Jack's wife is described as being engaged in secretive act...</data>
+    </node>
+    <node id="MR. GRANT MUNRO">
+      <data key="d0">MR. GRANT MUNRO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Grant Munro is a character seeking advice from Holmes about a personal and distressing situation involving his wife.</data>
+    </node>
+    <node id="FIRST HUSBAND">
+      <data key="d0">FIRST HUSBAND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The first husband of Mr. Grant Munro's wife is a mysterious figure presumed to have undesirable traits or a serious illness, leading to her flight to England.</data>
+    </node>
+    <node id="GROOM">
+      <data key="d0">GROOM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The groom assisted in conveying the injured wife to her room after the incident occurred.</data>
+    </node>
+    <node id="STABLE-BOY">
+      <data key="d0">STABLE-BOY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stable-boy helped to carry the injured wife to her room following the alarms raised by the explosions.</data>
+    </node>
+    <edge source="WIFE" target="FIRST HUSBAND">
+      <data key="d5">8.0</data>
+      <data key="d6">The wife flees from her first husband due to suspected illness or harmful behavior, which becomes the foundation of the current mystery</data>
+    </edge>
+    <edge source="WIFE" target="MR. GRANT MUNRO">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Grant Munro is the current husband of the woman, seeking to understand the circumstances surrounding her past and current distress</data>
+    </edge>
+    <edge source="WIFE" target="GROOM">
+      <data key="d5">7.0</data>
+      <data key="d6">The groom assisted in providing care to the wife's injuries after she was shot in the incident</data>
+    </edge>
+    <edge source="WIFE" target="STABLE-BOY">
+      <data key="d5">1.0</data>
+      <data key="d6">The stable-boy participated in conveying the wife to safety after she was injured during the incident</data>
+    </edge>
+  </graph>
+</graphml>

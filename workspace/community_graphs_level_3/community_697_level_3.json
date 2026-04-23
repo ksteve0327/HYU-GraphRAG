@@ -1,0 +1,35 @@
+{
+  "community": 697,
+  "level": 3,
+  "parent": 455,
+  "size": 2,
+  "title": "Jack James and American Citizenship",
+  "summary": "The community comprises Jack James, an imprisoned American citizen with legal issues in Britain, linked to the broader category of American citizens. The relationship emphasizes the classification and implications of being an American citizen amidst legal challenges.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "JACK JAMES",
+      "label": "JACK JAMES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jack James is an American citizen currently imprisoned in Portland due to legal issues in Britain."
+    },
+    {
+      "id": "AMERICAN CITIZEN",
+      "label": "AMERICAN CITIZEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A generic reference to individuals who have citizenship in the United States, including Jack James."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JACK JAMES",
+      "target": "AMERICAN CITIZEN",
+      "weight": 1.0,
+      "description": "Jack James is classified as an American citizen, tying him to the general description of American citizens"
+    }
+  ]
+}

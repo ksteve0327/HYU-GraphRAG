@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LUCY">
+      <data key="d0">LUCY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">9</data>
+      <data key="d4">Lucy is the adopted daughter of John Ferrier, a prominent figure who has garnered the attention of various suitors due to her youth and beauty.  As the daughter of John Ferrier, she is depicted as a character who embodies emotional ties and lost aspirations, often associated with the narratives of those who have crossed paths with her father's legacy. Despite her suitor's admiration, Lucy remains cognizant of the threats posed by opposing the Prophet, showcasing her concern for the dangers that...</data>
+    </node>
+    <node id="MORMON PROPHET">
+      <data key="d0">MORMON PROPHET</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Prophet is a significant figure in the narrative, whose influence creates fear among characters, especially those opposed to him.</data>
+    </node>
+    <node id="FERRIER">
+      <data key="d0">FERRIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Ferrier is a central character who plays the role of Lucy's father. He is depicted as a fugitive, suggesting that he is on the run from the law or other authorities. His background includes experiences in the Mormon faith, which he draws upon for guidance and authority in his difficult situation. As a protective figure, Ferrier is actively preparing for their escape, indicating a sense of urgency and determination to safeguard his daughter's future. This combination of being a father, a fugitiv...</data>
+    </node>
+    <node id="EAGLE RAVINE">
+      <data key="d0">EAGLE RAVINE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Eagle Ravine is the location where Jefferson Hope has horses waiting for their escape.</data>
+    </node>
+    <node id="MOUNTAINS">
+      <data key="d0">MOUNTAINS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">The Mountains are a significant geographical feature that play a vital role in the narrative of the fugitives' escape, specifically impacting the characters Lucy, Ferrier, and Jefferson Hope. This daunting landscape is characterized by its challenging terrain, which the characters must navigate during their flight. The mountains, located near Douglas's claim in California, not only contribute to the physical challenges faced by the fugitives but are also intertwined with personal aspects of Dou...</data>
+    </node>
+    <node id="ELDER DREBBER">
+      <data key="d0">ELDER DREBBER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Elder Drebber is one of the young Mormons looking to marry John Ferrier's daughter.</data>
+    </node>
+    <node id="CARSON CITY">
+      <data key="d0">CARSON CITY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Carson City is the destination they plan to reach through the mountains.</data>
+    </node>
+    <node id="SCOTCH WOMAN">
+      <data key="d0">SCOTCH WOMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Scotch woman was a faithful caretaker for Lucy, previously a servant to Effie and John Hebron</data>
+    </node>
+    <edge source="LUCY" target="FERRIER">
+      <data key="d5">8.0</data>
+      <data key="d6">Lucy is the daughter of Ferrier who is escaping with him</data>
+    </edge>
+    <edge source="LUCY" target="MORMON PROPHET">
+      <data key="d5">7.0</data>
+      <data key="d6">Lucy expresses fear about the dangers faced by those who oppose the Prophet, indicating concern for her family's situation.</data>
+    </edge>
+    <edge source="LUCY" target="MOUNTAINS">
+      <data key="d5">7.0</data>
+      <data key="d6">Lucy and her companions plan to escape through the mountains</data>
+    </edge>
+    <edge source="LUCY" target="SCOTCH WOMAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The Scotch woman took care of Lucy during her time in America</data>
+    </edge>
+    <edge source="LUCY" target="ELDER DREBBER">
+      <data key="d5">5.0</data>
+      <data key="d6">Elder Drebber is one of the suitors for Lucy's hand, seeking approval from her father.</data>
+    </edge>
+    <edge source="LUCY" target="EAGLE RAVINE">
+      <data key="d5">5.0</data>
+      <data key="d6">Lucy is traveling to Eagle Ravine as part of the escape plan</data>
+    </edge>
+    <edge source="MORMON PROPHET" target="ELDER DREBBER">
+      <data key="d5">1.0</data>
+      <data key="d6">Elder Drebber is also a follower of the Mormon Prophet, and his competition for Lucy's hand hints at the cultural context imposed by the Prophet’s influence.</data>
+    </edge>
+    <edge source="FERRIER" target="MOUNTAINS">
+      <data key="d5">6.0</data>
+      <data key="d6">Ferrier will travel through the mountains during the escape</data>
+    </edge>
+    <edge source="FERRIER" target="EAGLE RAVINE">
+      <data key="d5">5.0</data>
+      <data key="d6">Ferrier and his companions intend to reach Eagle Ravine where horses are waiting for their escape</data>
+    </edge>
+    <edge source="EAGLE RAVINE" target="CARSON CITY">
+      <data key="d5">1.0</data>
+      <data key="d6">Eagle Ravine is the point from which they will travel towards Carson City</data>
+    </edge>
+  </graph>
+</graphml>

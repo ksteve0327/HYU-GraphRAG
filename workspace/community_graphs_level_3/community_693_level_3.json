@@ -1,0 +1,35 @@
+{
+  "community": 693,
+  "level": 3,
+  "parent": 337,
+  "size": 2,
+  "title": "Professor Presbury and A. Dorak's Financial Transactions",
+  "summary": "This community centers around the financial interactions between Professor Presbury and A. Dorak, involving invoices and receipts related to the professor's ongoing case. Commercial Road serves as a notable location indicating the nature of these transactions.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "A. DORAK",
+      "label": "A. DORAK",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "A. Dorak is an individual associated with the professor, sending invoices and receipts related to his case, suggesting a professional relationship."
+    },
+    {
+      "id": "COMMERCIAL ROAD",
+      "label": "COMMERCIAL ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Commercial Road is the location related to the invoices concerning Professor Presbury, signifying an aspect of his ongoing case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COMMERCIAL ROAD",
+      "target": "A. DORAK",
+      "weight": 3.0,
+      "description": "Invoices from A. Dorak are dated from Commercial Road, indicating the location associated with his financial dealings with the professor"
+    }
+  ]
+}

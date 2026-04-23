@@ -1,0 +1,49 @@
+{
+  "community": 453,
+  "level": 2,
+  "parent": 162,
+  "size": 3,
+  "title": "Gorgiano and Pinkerton's Agency",
+  "summary": "The community is primarily centered around the notorious figure Gorgiano, who is involved with criminal underworld activity and is being pursued by Pinkerton's American Agency. Gorgiano's connections to the Red Circle organization and his criminal activities create a significant challenge for law enforcement, especially as agents from Pinkerton's work to apprehend him.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "GORGIANO",
+      "label": "GORGIANO",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Gorgiano is a notorious figure known for his ruthless and cunning behavior, instilling fear in both Italy and America. He is often associated with the epithet \"Death,\" reflecting the dread he inspires due to his involvement in a series of heinous crimes, including multiple murders. Gorgiano hails from the south of Italy, specifically linked to a figure named Gennaro from Gennaro's past, suggesting a deep and possibly adversarial relationship between the two.\n\nHis notorious reputation is further..."
+    },
+    {
+      "id": "PINKERTON'S AMERICAN AGENCY",
+      "label": "PINKERTON'S AMERICAN AGENCY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Pinkerton's American Agency is a private security and detective agency in the United States."
+    },
+    {
+      "id": "LEVERTON",
+      "label": "LEVERTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Leverton is introduced as a representative of Pinkerton's American Agency who interacts with Holmes and Gregson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LEVERTON",
+      "target": "PINKERTON'S AMERICAN AGENCY",
+      "weight": 8.0,
+      "description": "Leverton works for Pinkerton's American Agency and is involved in the case against Gorgiano."
+    },
+    {
+      "source": "GORGIANO",
+      "target": "PINKERTON'S AMERICAN AGENCY",
+      "weight": 6.0,
+      "description": "Gorgiano is a target of Pinkerton's Agency as they pursue him internationally."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "community": 369,
+  "level": 2,
+  "parent": 105,
+  "size": 3,
+  "title": "Sophy Kratides Community Report",
+  "summary": "This report focuses on the community surrounding Sophy Kratides, a Greek girl believed to have been abducted. Key entities include Sophy Kratides herself, J. Davenport who claims to have inside knowledge about her case, and The Myrtles in Beckenham, which is identified as her current location. Their interrelationships indicate a complex situation with potential implications for law enforcement and social welfare.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SOPHY KRATIDES",
+      "label": "SOPHY KRATIDES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Sophy Kratides is the Greek girl who is believed to have been abducted by Harold Latimer."
+    },
+    {
+      "id": "J DAVENPORT",
+      "label": "J DAVENPORT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "J. Davenport is a middle-aged man who responded to an advertisement concerning Sophy Kratides, claiming to know her well."
+    },
+    {
+      "id": "THE MYRTLES, BECKENHAM",
+      "label": "THE MYRTLES, BECKENHAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Myrtles is a location in Beckenham where Sophy Kratides is currently living, as informed by J. Davenport."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SOPHY KRATIDES",
+      "target": "J DAVENPORT",
+      "weight": 6.0,
+      "description": "J. Davenport knows Sophy Kratides well and has information about her situation"
+    },
+    {
+      "source": "SOPHY KRATIDES",
+      "target": "THE MYRTLES, BECKENHAM",
+      "weight": 1.0,
+      "description": "Sophy Kratides is currently residing at The Myrtles in Beckenham"
+    }
+  ]
+}

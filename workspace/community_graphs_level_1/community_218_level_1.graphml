@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PINCHIN LANE">
+      <data key="d0">PINCHIN LANE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Pinchin Lane is a notable location in London, specifically situated in the Lambeth district. It is characterized by a series of shabby two-storied brick houses, which serve as a backdrop for the unfolding of a story's mystery. Within the narrative, Pinchin Lane holds particular significance as it is where the renowned detective Sherlock Holmes directs his companion, Dr. John Watson, to locate a bird-stuffer named Sherman. This intersection of a distinct physical location and its role within the...</data>
+    </node>
+    <node id="MR. SHERMAN">
+      <data key="d0">MR. SHERMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Sherman is an eccentric old man residing on Pinchin Lane who has connections to the adventures of Sherlock Holmes.</data>
+    </node>
+    <edge source="PINCHIN LANE" target="MR. SHERMAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Sherman resides on Pinchin Lane, establishing a geographical link to the character</data>
+    </edge>
+  </graph>
+</graphml>

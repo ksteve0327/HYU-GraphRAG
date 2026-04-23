@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOLDER">
+      <data key="d0">HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Holder is a banker involved in advancing loans to clients, including a noble client seeking a large loan.</data>
+    </node>
+    <node id="BERYL CORONET">
+      <data key="d0">BERYL CORONET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Beryl Coronet is a valuable piece of jewelry with thirty-nine enormous beryls, which serves as collateral for a loan.</data>
+    </node>
+    <node id="NOBLE FAMILIES">
+      <data key="d0">NOBLE FAMILIES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Noble families are affluent clients of the banking business to whom large sums have been lent against valuable artifacts.</data>
+    </node>
+    <node id="CLERKS">
+      <data key="d0">CLERKS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Clerks are employees in the bank who assist in routine tasks, including bringing in clients.</data>
+    </node>
+    <edge source="HOLDER" target="NOBLE FAMILIES">
+      <data key="d5">7.0</data>
+      <data key="d6">Noble families rely on Mr. Holder's banking services for securing loans.</data>
+    </edge>
+    <edge source="HOLDER" target="BERYL CORONET">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Holder is providing a loan with the Beryl Coronet as security</data>
+    </edge>
+    <edge source="HOLDER" target="CLERKS">
+      <data key="d5">1.0</data>
+      <data key="d6">The clerks serve under Mr. Holder, facilitating interactions with clients.</data>
+    </edge>
+  </graph>
+</graphml>

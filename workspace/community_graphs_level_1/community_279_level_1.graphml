@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PHELPS">
+      <data key="d0">PHELPS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">5</data>
+      <data key="d4">Mr. Phelps is a central character entangled in a challenging predicament, often described as being in "very deep water." He exhibits significant anxiety regarding his circumstances, particularly concerning the progress of Sherlock Holmes on a case that revolves around a lost treaty. This concern highlights his reliance on Holmes's investigative prowess to navigate the complexities of the situation.
+
+In addition to his worries about the treaty, Phelps's character reveals a deeper level of distre...</data>
+    </node>
+    <node id="NAVAL TREATY">
+      <data key="d0">NAVAL TREATY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The Naval Treaty is a significant event within the narrative, recognized as one of the three noteworthy cases associated with the famous detective Sherlock Holmes. This treaty represents a serious international complication which requires Holmes's intervention, emphasizing its importance in the unfolding plot. 
+
+In this story, the Naval Treaty is described as a critical document that becomes lost, thereby creating major concerns among the involved characters. The nature of the treaty and its im...</data>
+    </node>
+    <node id="HARRISON">
+      <data key="d0">HARRISON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Harrison is described as a girl of strong character and the only child of an iron-master in Northumberland who was engaged during the winter.</data>
+    </node>
+    <node id="CAB">
+      <data key="d0">CAB</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">The "cab" serves as a versatile mode of transportation featured in various contexts throughout the narrative involving characters like Rance, Holmes, and Watson. It plays a significant role not only in the communication and travel of the characters but also as a crucial element in advancing the plot. 
+
+For Rance and Holmes, the cab symbolizes the dynamic nature of their interactions and the environment in which they operate, reflecting the urban setting of their adventures. The cab acts as a ve...</data>
+    </node>
+    <node id="CONSPIRACY">
+      <data key="d0">CONSPIRACY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The conspiracy refers to the potential plot that Phelps begins to suspect is aimed at him, discussing fears related to his life and honor.</data>
+    </node>
+    <node id="JOSEPH">
+      <data key="d0">JOSEPH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Joseph is the brother of Miss Harrison who accompanied her to meet her fiancé's family.</data>
+    </node>
+    <node id="CIVILIZATION">
+      <data key="d0">CIVILIZATION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The mention of civilization is implied in the context of societal development and its depiction in the narrative.</data>
+    </node>
+    <edge source="PHELPS" target="CAB">
+      <data key="d5">7.0</data>
+      <data key="d6">Phelps is associated with the cab as the transportation method believed to have been used during the crime.</data>
+    </edge>
+    <edge source="PHELPS" target="CONSPIRACY">
+      <data key="d5">7.0</data>
+      <data key="d6">Phelps believes he is the target of a conspiracy that could affect his life and honor, linking his concerns directly to this event</data>
+    </edge>
+    <edge source="PHELPS" target="HARRISON">
+      <data key="d5">6.0</data>
+      <data key="d6">Harrison is concerned about Phelps's situation, indicating a personal connection or an interest in his well-being.</data>
+    </edge>
+    <edge source="PHELPS" target="NAVAL TREATY">
+      <data key="d5">6.0</data>
+      <data key="d6">Phelps is anxious about the status of the naval treaty, reflecting his emotional state</data>
+    </edge>
+    <edge source="HARRISON" target="JOSEPH">
+      <data key="d5">8.0</data>
+      <data key="d6">Miss Harrison and her brother Joseph share a familial relationship as siblings who attended meetings together.</data>
+    </edge>
+    <edge source="HARRISON" target="CIVILIZATION">
+      <data key="d5">1.0</data>
+      <data key="d6">Miss Harrison's strong character implies a contribution to societal progress or civilization, as discussed in the narrative.</data>
+    </edge>
+  </graph>
+</graphml>

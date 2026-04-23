@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="UNKNOWN WOMAN">
+      <data key="d0">UNKNOWN WOMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The unnamed woman is the object of Sir Henry's affections, evoking strong emotions from both Sir Henry and her brother.</data>
+    </node>
+    <node id="UNKNOWN BROTHER">
+      <data key="d0">UNKNOWN BROTHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The unnamed brother of the woman who opposes Sir Henry's attentions toward her, displaying anger and hostility during their encounter.</data>
+    </node>
+    <node id="COUNTY">
+      <data key="d0">COUNTY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The county serves as the geographical location where Sir Henry experiences his romantic dilemmas and interactions with the unknown woman and her brother.</data>
+    </node>
+    <edge source="UNKNOWN WOMAN" target="COUNTY">
+      <data key="d5">3.0</data>
+      <data key="d6">The unknown woman is a resident of the county where the events surrounding her relationship with Sir Henry unfold.</data>
+    </edge>
+    <edge source="UNKNOWN WOMAN" target="UNKNOWN BROTHER">
+      <data key="d5">1.0</data>
+      <data key="d6">The unknown woman is the sister of the unknown brother, indicating a familial relationship and the reason for the brother's protective behavior.</data>
+    </edge>
+    <edge source="UNKNOWN BROTHER" target="COUNTY">
+      <data key="d5">3.0</data>
+      <data key="d6">The unknown brother also resides in the county, suggesting that he is involved in local societal dynamics concerning his sister and Sir Henry.</data>
+    </edge>
+  </graph>
+</graphml>

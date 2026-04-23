@@ -1,0 +1,105 @@
+{
+  "community": 459,
+  "level": 2,
+  "parent": 165,
+  "size": 7,
+  "title": "Doctor, Rance and the Mysteries of the White Hart",
+  "summary": "The community revolves around a narrative intertwined with key characters such as the Doctor, Rance, and significant locations like the White Hart. Their relationships highlight a network of inquiry, mystery, and the implications of medical and moral discussions within their investigative pursuits.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DOCTOR",
+      "label": "DOCTOR",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 9,
+      "description": "The Doctor is a multifaceted character who plays various roles within the context of the narrative. Primarily, he is depicted as a medical professional and a companion to the protagonist, often contributing to discussions that revolve around morality, redemption, and the urgency of certain situations, such as the health of a girl. His involvement in the story demonstrates not only his keen interest in the ongoing investigations but also his commitment to patient care, as he is noted to have dep..."
+    },
+    {
+      "id": "RANCE",
+      "label": "RANCE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Rance is a character who plays a pivotal role in the examination of the forces and mysteries surrounding a criminal case. As a constable, he is entrusted with duties that require vigilance and attention to detail. His responsibilities often draw him away from rest, as evidenced by a recent incident where he was disturbed to provide a report on local events. This reflects his commitment to his role and the demands placed on him in the context of law enforcement. Rance's involvement underscores t..."
+    },
+    {
+      "id": "MATCH",
+      "label": "MATCH",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 4,
+      "description": "MATCH refers to several key elements in the narrative, each illustrating its significance through different characters and contexts. \n\nFirstly, a match serves as a tool for Sherlock Holmes in his methodical investigation, particularly highlighting his attention to detail as he examines a scratch. This illustrates Holmes' meticulous nature and his dedication to uncovering every possible clue related to the case at hand.\n\nIn another context, the match takes on a more practical role when used by M..."
+    },
+    {
+      "id": "WHITE HART",
+      "label": "WHITE HART",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The White Hart is a location where a fight occurred around eleven o'clock at night."
+    },
+    {
+      "id": "NORTHERN WEI DYNASTY",
+      "label": "NORTHERN WEI DYNASTY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Northern Wei dynasty is referenced as a historical period associated with ceramics, mentioned in the context of a questioning session between the Doctor and another character.</entity_description>"
+    },
+    {
+      "id": "SHOSO-IN",
+      "label": "SHOSO-IN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Shoso-in is mentioned as a location linked to the Emperor Shomu, it is relevant in the context of cultural and historical discussions about ceramics.</entity_description>"
+    },
+    {
+      "id": "MRS. TURNER",
+      "label": "MRS. TURNER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Turner is the landlady who provides food for the Doctor and the narrator."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RANCE",
+      "target": "DOCTOR",
+      "weight": 6.0,
+      "description": "Rance shares his observations and experiences with the Doctor during the investigation"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "MATCH",
+      "weight": 6.0,
+      "description": "The doctor’s concerns and urgency are connected to the upcoming match that the boy must play, which affects his ability to support the girl"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "MRS. TURNER",
+      "weight": 4.0,
+      "description": "The Doctor relies on Mrs. Turner for food service, indicating a relationship of dependency"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "NORTHERN WEI DYNASTY",
+      "weight": 3.0,
+      "description": "The Doctor's knowledge of the Northern Wei dynasty is challenged by the Baron, indicating a connection based on expertise and historical inquiry."
+    },
+    {
+      "source": "RANCE",
+      "target": "WHITE HART",
+      "weight": 1.0,
+      "description": "Rance reported a fight that occurred at the White Hart"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "SHOSO-IN",
+      "weight": 1.0,
+      "description": "The inquiry about Shoso-in by the Baron suggests a connection related to the Doctor's alleged expertise, highlighting the theme of connoisseurship."
+    }
+  ]
+}

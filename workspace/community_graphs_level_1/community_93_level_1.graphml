@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HUNGARIAN POLICE">
+      <data key="d0">HUNGARIAN POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hungarian police are the law enforcement agency responsible for investigating crimes in Hungary.</data>
+    </node>
+    <node id="MORTAL INJURIES">
+      <data key="d0">MORTAL INJURIES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The event of both individuals sustaining mortal injuries due to a quarrel leading to their stabbing.</data>
+    </node>
+    <edge source="HUNGARIAN POLICE" target="MORTAL INJURIES">
+      <data key="d5">5.0</data>
+      <data key="d6">Hungarian police investigated the event of mortal injuries resulting from a quarrel.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 266 - Maberley Family and Their Connections</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 266 - Maberley Family and Their Connections</h1>
+    <div class="meta">Level 1 · Community 266 · Original size 12 · Rendered nodes 12 · Rendered edges 12 · Rank 7.50</div>
+    <p class="summary">The community focuses on the Maberley family, particularly the figures of Douglas Maberley, Mary Maberley, and Isadora Klein, intertwined within a dramatic narrative of love, loss, and mysteries revolving around their relationships and social status in London.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 266, "level": 1, "parent": 30, "size": 12, "title": "Maberley Family and Their Connections", "summary": "The community focuses on the Maberley family, particularly the figures of Douglas Maberley, Mary Maberley, and Isadora Klein, intertwined within a dramatic narrative of love, loss, and mysteries revolving around their relationships and social status in London.", "rank": 7.5, "nodes": [{"id": "MARY MABERLEY", "label": "MARY MABERLEY", "type": "PERSON", "degree": 7, "frequency": 1, "description": "Mary Maberley is a character reaching out to Sherlock Holmes for advice regarding strange incidents at her house."}, {"id": "DOUGLAS MABERLEY", "label": "DOUGLAS MABERLEY", "type": "PERSON", "degree": 6, "frequency": 3, "description": "Douglas Maberley is depicted as a notable figure in London, recognized not only for his striking appearance but also for his romantic connection with Isadora Klein, one of the main protagonists. He is characterized as one of her former lovers, indicating a relationship that transcended mere adventure, suggesting deeper emotional ties and a more serious commitment.\n\nMaberley's background includes being the son of Mary Maberley, adding a familial dimension to his character. His professional life ..."}, {"id": "THE THREE GABLES", "label": "THE THREE GABLES", "type": "GEO", "degree": 5, "frequency": 2, "description": "The Three Gables is a house located in Harrow Weald, owned by Mrs. Mary Maberley. This residence has become a focal point of an investigation, drawing the attention of Sherlock Holmes. Mrs. Maberley sought Holmes's assistance regarding concerns tied to her property, indicating that there may be significant issues or events stemming from her ownership of the house. The Three Gables, therefore, serves not only as her residence but also as a central element in the unfolding mystery that involves M..."}, {"id": "ISADORA KLEIN", "label": "ISADORA KLEIN", "type": "PERSON", "degree": 4, "frequency": 1, "description": "Isadora Klein is a celebrated beauty and widow of a sugar king, known for her adventurous life and relationships."}, {"id": "GROSVENOR SQUARE", "label": "GROSVENOR SQUARE", "type": "GEO", "degree": 2, "frequency": 2, "description": "Grosvenor Square is a prominent location situated in central London. It serves as a significant site where Holmes intends to confront Isadora Klein, indicating its relevance in a narrative involving tension and strategic encounters. Additionally, Grosvenor Square is connected to an inquiry concerning a furniture van, which is intertwined with the unfolding events related to a wedding. This dual mention highlights the square's importance not only as a backdrop for key confrontations but also as ..."}, {"id": "HARROW WEALD", "label": "HARROW WEALD", "type": "GEO", "degree": 2, "frequency": 2, "description": "Harrow Weald is a significant location involved in the discussions surrounding a particular case characterized by criminal activities and investigations. It serves as a focal point for the characters as they examine various aspects of the case. Additionally, the esteemed detective, Holmes, indicates that he must travel to Harrow Weald in connection with this case, underscoring its importance in his investigative efforts. The location stands out as a central element in the narrative, linking the..."}, {"id": "MORTIMER MABERLEY", "label": "MORTIMER MABERLEY", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Mortimer Maberley is the late husband of Mary Maberley and was once a client of Sherlock Holmes."}, {"id": "SUTRO", "label": "SUTRO", "type": "PERSON", "degree": 2, "frequency": 2, "description": "SUTRO is a lawyer who has taken on significant roles in various legal matters. One of his clients is Mary Maberley, for whom he provides legal counsel regarding a peculiar real estate agreement she is contemplating. His expertise and advice are crucial as Mary navigates the complexities of this agreement, ensuring she makes informed decisions.\n\nIn addition to his work with Mary, SUTRO is also representing a client involved in a burglary case. This further showcases his versatility and proficien..."}, {"id": "PNEUMONIA", "label": "PNEUMONIA", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Pneumonia is the illness that caused the death of Douglas Maberley."}, {"id": "HOUSE AGENT", "label": "HOUSE AGENT", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The house agent is a character that approached Mary Maberley proposing to buy her house and furniture."}, {"id": "PERNAMBUCO", "label": "PERNAMBUCO", "type": "GEO", "degree": 1, "frequency": 1, "description": "Pernambuco is a region in Brazil known for its historical significance and connection to Isadora Klein's ancestry."}, {"id": "YOUNG DUKE OF LOMOND", "label": "YOUNG DUKE OF LOMOND", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The young Duke of Lomond is mentioned as the prospective husband of the protagonist, indicating a significant social presence despite the age difference."}], "edges": [{"source": "MARY MABERLEY", "target": "THE THREE GABLES", "weight": 9.0, "description": "Mary Maberley lives at The Three Gables, the site of strange incidents"}, {"source": "MARY MABERLEY", "target": "MORTIMER MABERLEY", "weight": 8.0, "description": "Mary Maberley is the wife of Mortimer Maberley, who is now deceased and was a client of Holmes"}, {"source": "MARY MABERLEY", "target": "SUTRO", "weight": 8.0, "description": "Mary Maberley seeks legal advice from Mr. Sutro regarding the document presented by the house agent"}, {"source": "DOUGLAS MABERLEY", "target": "PNEUMONIA", "weight": 8.0, "description": "Douglas Maberley died due to pneumonia, which had a significant impact on his mother Mary"}, {"source": "DOUGLAS MABERLEY", "target": "YOUNG DUKE OF LOMOND", "weight": 8.0, "description": "Douglas Maberley has a romantic relationship with the protagonist, contrasting the proposed marriage to the Duke"}, {"source": "DOUGLAS MABERLEY", "target": "MARY MABERLEY", "weight": 6.0, "description": "Douglas Maberley is the son of Mary Maberley, who has passed away"}, {"source": "ISADORA KLEIN", "target": "DOUGLAS MABERLEY", "weight": 6.0, "description": "Isadora Klein and Douglas Maberley had an affair, which was more than just a casual relationship, indicating deep emotional involvement."}, {"source": "DOUGLAS MABERLEY", "target": "MORTIMER MABERLEY", "weight": 5.0, "description": "Douglas Maberley is the son of Mortimer Maberley, making him the deceased's son"}, {"source": "GROSVENOR SQUARE", "target": "ISADORA KLEIN", "weight": 5.0, "description": "Grosvenor Square is the location where Holmes plans to confront Isadora, linking the place to her actions and reputation."}, {"source": "HARROW WEALD", "target": "MARY MABERLEY", "weight": 1.0, "description": "Harrow Weald is the location related to Mary Maberley's request for Holmes's assistance"}, {"source": "HOUSE AGENT", "target": "MARY MABERLEY", "weight": 1.0, "description": "The house agent approached Mary Maberley with an offer concerning the sale of her house"}, {"source": "ISADORA KLEIN", "target": "PERNAMBUCO", "weight": 1.0, "description": "Isadora Klein's heritage from Pernambuco connects her cultural background to her character and actions, illustrating her historical ties."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

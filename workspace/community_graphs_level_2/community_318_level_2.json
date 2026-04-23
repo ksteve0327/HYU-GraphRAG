@@ -1,0 +1,125 @@
+{
+  "community": 318,
+  "level": 2,
+  "parent": 48,
+  "size": 8,
+  "title": "King of Bohemia and Irene Adler's Intrigues",
+  "summary": "This community revolves around the complex relationships and events involving the King of Bohemia, Irene Adler, and Sherlock Holmes. Central to this narrative is a compromising photograph that intertwines personal and royal interests, illustrating a dramatic interplay of trust, betrayal, and societal implications.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "IRENE ADLER",
+      "label": "IRENE ADLER",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 9,
+      "description": "Irene Adler is a captivating and complex character from Arthur Conan Doyle's Sherlock Holmes stories. She is often described as a beautiful and talented woman, whose singing at concerts has garnered significant attention and influence, particularly from men, including Godfrey Norton, an English lawyer to whom she is recently married. Adler is recognized not only for her physical beauty but also for her remarkable intelligence, which makes her a formidable figure in the narratives in which she a..."
+    },
+    {
+      "id": "BRIONY LODGE",
+      "label": "BRIONY LODGE",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 5,
+      "description": "Briony Lodge is a bijou villa situated near Serpentine Avenue, a key location associated with significant events in the life of Irene Adler. It serves as the focal point of an investigation within the story, highlighting its importance in the unfolding narrative. The villa features a garden, adding to its charm as a residence.\n\nBriony Lodge is not only a picturesque house but also plays a pivotal role in various planned actions involving Miss Irene. The site becomes central to the quest for a v..."
+    },
+    {
+      "id": "KING OF BOHEMIA",
+      "label": "KING OF BOHEMIA",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 5,
+      "description": "The King of Bohemia is a prominent character in the world of Sherlock Holmes, specifically featured in one of Holmes's notable cases. He seeks the detective's assistance concerning a personal issue involving a photograph held by Irene Adler, a woman from his past. This photograph is of great significance to the King, as it poses a potential scandal that could affect his royal standing. \n\nThe relationship between the King of Bohemia and Irene Adler is complex; their past actions have significant..."
+    },
+    {
+      "id": "PHOTOGRAPH",
+      "label": "PHOTOGRAPH",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 4,
+      "description": "The \"PHOTOGRAPH\" described in the provided data holds multiple significant connotations and connections to different characters and narratives. This photograph, depicted as a full-length image of Jack's wife, is located in a cottage, suggesting an intimate link to mysteries that may surround the couple. Its presence in the cottage not only signifies personal ties but also indicates deeper implications tied to the story's unfolding events.\n\nAdditionally, the photograph has broader ramifications,..."
+    },
+    {
+      "id": "JOHN",
+      "label": "JOHN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "John is the coachman employed by Irene Adler, who assists her in following Sherlock Holmes."
+    },
+    {
+      "id": "SERPENTINE AVENUE",
+      "label": "SERPENTINE AVENUE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Serpentine Avenue is a notable street in London that serves as the backdrop for significant events in the investigations of the famous detective Sherlock Holmes. The avenue is characterized by its lively atmosphere, which enhances the unfolding drama of the stories set in this vibrant section of the city. Moreover, Serpentine Avenue is home to Briony Lodge, a location that connects to the wider geographical narrative of London and its illustrious history.\n\nIn addition to its association with Br..."
+    },
+    {
+      "id": "SERPENTINE-MEWS",
+      "label": "SERPENTINE-MEWS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Serpentine-mews is a location where Irene Adler lives and where locals discuss her beauty and impact on men."
+    },
+    {
+      "id": "NORTON",
+      "label": "NORTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Norton is an English lawyer, married to Irene Adler, and carries implications for the King's concerns about Adler."
+    }
+  ],
+  "edges": [
+    {
+      "source": "IRENE ADLER",
+      "target": "BRIONY LODGE",
+      "weight": 18.0,
+      "description": "Irene Adler is closely associated with Briony Lodge, her residence, which serves as a significant location for observations regarding her life and activities. At Briony Lodge, Adler is intricately involved in a complicated situation concerning the King of Scandinavia. This involvement highlights her importance and influence in matters of royal intrigue and personal affairs. Furthermore, it is noted that there are plans for Irene Adler to return from a drive, suggesting her active lifestyle and ..."
+    },
+    {
+      "source": "IRENE ADLER",
+      "target": "KING OF BOHEMIA",
+      "weight": 18.0,
+      "description": "Irene Adler is a prominent figure who possesses a significant photograph that has the potential to greatly impact the reputation and future of the King of Bohemia. This photograph is of critical importance to the King, as it could lead to a scandal if it were to be revealed. Therefore, he is eager to secure the photograph to protect himself from any adverse effects on his standing. Adler’s possession of this image places her in a position of power over the King, as it represents leverage agains..."
+    },
+    {
+      "source": "PHOTOGRAPH",
+      "target": "KING OF BOHEMIA",
+      "weight": 10.0,
+      "description": "The photograph is a critical element in the conflict between the King of Bohemia and Irene Adler, as it could damage his standing"
+    },
+    {
+      "source": "SERPENTINE-MEWS",
+      "target": "IRENE ADLER",
+      "weight": 9.0,
+      "description": "Irene Adler is a prominent resident of Serpentine-Mews, demonstrating her influence in that area"
+    },
+    {
+      "source": "BRIONY LODGE",
+      "target": "SERPENTINE AVENUE",
+      "weight": 8.0,
+      "description": "Briony Lodge is a notable establishment situated on Serpentine Avenue, highlighting its specific geographical location within London. This connection emphasizes the importance of Serpentine Avenue as a thoroughfare linking the two entities. The position of Briony Lodge on this avenue illustrates its relevance to the local area and contributes to the identity of both the lodge and the avenue itself."
+    },
+    {
+      "source": "KING OF BOHEMIA",
+      "target": "BRIONY LODGE",
+      "weight": 7.0,
+      "description": "The King of Bohemia visited Briony Lodge in pursuit of his interest in Irene Adler"
+    },
+    {
+      "source": "IRENE ADLER",
+      "target": "NORTON",
+      "weight": 6.0,
+      "description": "Irene Adler is married to Norton, which complicates the King's situation involving her"
+    },
+    {
+      "source": "IRENE ADLER",
+      "target": "JOHN",
+      "weight": 6.0,
+      "description": "Irene Adler employs John, the coachman, as part of her plan to keep an eye on Sherlock Holmes and his activities"
+    }
+  ]
+}

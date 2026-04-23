@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="FOREST ROW">
+      <data key="d0">FOREST ROW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Forest Row is a notable location in Sussex, England, renowned for its picturesque landscapes and historical significance. It is home to Woodman's Lee, a small property previously owned by the esteemed author Peter Carey. This quaint residence reflects the tranquility and charm that Forest Row offers, making it an ideal retreat for those seeking inspiration in nature.
+
+In addition to its literary connections, Forest Row also serves as a setting for fictional investigations, notably featuring in ...</data>
+    </node>
+    <node id="MRS. CAREY">
+      <data key="d0">MRS. CAREY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Carey is the widow of the murdered man and provides identification of the murder weapon.</data>
+    </node>
+    <node id="SAXON INVADERS">
+      <data key="d0">SAXON INVADERS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Saxon invaders are a historical group referenced for contextual purposes as having previously affected the area where the murder took place.</data>
+    </node>
+    <edge source="FOREST ROW" target="MRS. CAREY">
+      <data key="d5">6.0</data>
+      <data key="d6">The murder took place at a location in Forest Row, where Mrs. Carey identifies her husband's property involved in the case.</data>
+    </edge>
+    <edge source="FOREST ROW" target="SAXON INVADERS">
+      <data key="d5">3.0</data>
+      <data key="d6">The presence of Saxon invaders historically impacts the area of Forest Row, providing a background for the events taking place.</data>
+    </edge>
+  </graph>
+</graphml>

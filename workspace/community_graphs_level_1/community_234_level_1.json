@@ -1,0 +1,63 @@
+{
+  "community": 234,
+  "level": 1,
+  "parent": 25,
+  "size": 4,
+  "title": "Mysteries of the Crypt and the Legacy of Lady Beatrice",
+  "summary": "The community encapsulates key entities such as the crypt, ancient chapel, Lady Beatrice, Sir Robert, and the investigation surrounding mysterious bones. The relationships indicate a historical and complex dynamic, particularly between Lady Beatrice and Sir Robert, shaped by personal loss and financial distress, alongside the exploration of the crypt that serves as both a burial site and a location of investigation. The intertwining narratives of these figures highlight themes of legacy, memory, and the impact of hidden truths.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "LADY BEATRICE",
+      "label": "LADY BEATRICE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 4,
+      "description": "Lady Beatrice is depicted as a significant but complex figure in relation to Sir Robert and his estate. She is introduced as Sir Robert's sister, with her interest in the estate being limited solely to her own lifetime. This implies that her involvement in estate matters is self-centered and does not extend beyond her immediate concerns.\n\nTheir relationship, once marked by a close friendship, particularly grounded in their mutual passion for horses, has since changed. Lady Beatrice has become d..."
+    },
+    {
+      "id": "CRYPT",
+      "label": "CRYPT",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The crypt serves as a significant burial site within a church, specifically where Sir Robert temporarily laid Lady Beatrice's body to conceal her death. This act of hiding indicates the crypt's association with secrecy and possibly the political or social pressures prevailing at the time of her death. Additionally, the crypt is located within an ancient chapel, providing it with historical and architectural importance. It is within this crypt that two key characters, Holmes and Mason, engage in..."
+    },
+    {
+      "id": "ANCIENT CHAPEL",
+      "label": "ANCIENT CHAPEL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ancient chapel is the building that contains the crypt, described as dismal and full of coffins."
+    },
+    {
+      "id": "BONES",
+      "label": "BONES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bones are the subject of investigation by Holmes and Mason, who are trying to determine why someone would burn them."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LADY BEATRICE",
+      "target": "CRYPT",
+      "weight": 9.0,
+      "description": "Lady Beatrice's body was placed in the crypt for concealment after her death."
+    },
+    {
+      "source": "ANCIENT CHAPEL",
+      "target": "CRYPT",
+      "weight": 6.0,
+      "description": "The crypt is located within the ancient chapel that Holmes and Mason explore"
+    },
+    {
+      "source": "BONES",
+      "target": "CRYPT",
+      "weight": 1.0,
+      "description": "The bones are found missing in the crypt where they were expected to be examined"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 357,
+  "level": 2,
+  "parent": 98,
+  "size": 5,
+  "title": "Theatre and Cadogan West Community",
+  "summary": "The community centers around the Theatre and the mysterious events involving Cadogan West, whose disappearance intertwines with espionage, high-stakes intrigue, and notable detectives Sherlock Holmes and Dr. Watson. Key entities such as Mr. Sidney Johnson and Woolwich Station provide essential connections to the narrative surrounding West's case.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "CADOGAN WEST",
+      "label": "CADOGAN WEST",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 6,
+      "description": "Cadogan West is a character embroiled in a convoluted mystery that has piqued the interest of notable detectives Sherlock Holmes and Dr. Watson. He is identified as a junior clerk who took critical plans, which has led to suspicions regarding his involvement in several incidents of intrigue and potential espionage. On a Monday night, he was reportedly seen at Woolwich Station, raising further questions about his activities and intentions.\n\nCircumstances surrounding Cadogan West suggest that he ..."
+    },
+    {
+      "id": "WOOLWICH STATION",
+      "label": "WOOLWICH STATION",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Woolwich Station serves as a significant setting in the investigative narrative involving Holmes and Watson. It is the site where the famous duo arrives by train to pursue their inquiries related to a particular case. This location not only facilitates their journey but also plays a crucial role in the unfolding mystery. \n\nAdditionally, Woolwich Station holds importance due to an event that occurred there: the ticket clerk reported seeing Cadogan West on Monday night. This sighting is pertinent..."
+    },
+    {
+      "id": "THEATRE",
+      "label": "THEATRE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 4,
+      "description": "The theatre serves as a significant event location within the narrative, primarily associated with the character Cadogan West. It is noted that Cadogan West had taken tickets for an evening at the theatre with his fiancée prior to his mysterious disappearance. This setting is not only a physical place but also represents a social event in the story, highlighting the planned outing that ultimately became intertwined with Cadogan West's unexpected involvement in the unfolding case.\n\nIn addition t..."
+    },
+    {
+      "id": "MR. SIDNEY JOHNSON",
+      "label": "MR. SIDNEY JOHNSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Sidney Johnson is the senior clerk and draughtsman and a key figure involved in the handling of the plans."
+    },
+    {
+      "id": "ALDGATE",
+      "label": "ALDGATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Aldgate is where the body of Cadogan West was found after it had been thrown out of the compartment."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CADOGAN WEST",
+      "target": "ALDGATE",
+      "weight": 9.0,
+      "description": "Cadogan West's body was found in Aldgate, connecting him to the events surrounding the theft"
+    },
+    {
+      "source": "CADOGAN WEST",
+      "target": "WOOLWICH STATION",
+      "weight": 8.0,
+      "description": "Cadogan West was seen at Woolwich Station on the night in question, indicating he was present at the scene relevant to the investigation."
+    },
+    {
+      "source": "CADOGAN WEST",
+      "target": "THEATRE",
+      "weight": 7.0,
+      "description": "Cadogan West was a notable individual who attended the theatre shortly before he went missing. He had purchased tickets for the theatre, indicating that he was looking forward to the event. Eyewitnesses reported seeing Cadogan West accompanied by his fiancée as they made their way to the theatre. This appearance marked the last confirmed sighting of him, suggesting that the theatre outing played a significant role in the timeline surrounding his disappearance. The circumstances of his vanishing..."
+    },
+    {
+      "source": "MR. SIDNEY JOHNSON",
+      "target": "CADOGAN WEST",
+      "weight": 6.0,
+      "description": "Mr. Sidney Johnson was responsible for locking up the plans that Cadogan West later took"
+    }
+  ]
+}

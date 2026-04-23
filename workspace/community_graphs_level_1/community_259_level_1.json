@@ -1,0 +1,35 @@
+{
+  "community": 259,
+  "level": 1,
+  "parent": 29,
+  "size": 2,
+  "title": "Evidence of Tampering: Scratch and Brass Work",
+  "summary": "The community is centered around a significant scratch on the brass work of a bureau, which is pivotal in suggesting possible tampering during an incident. The entities, 'Scratch' and 'Brass Work', are directly related as the scratch indicates recent activity that is critical in understanding the incident.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BRASS WORK",
+      "label": "BRASS WORK",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The brass work refers to the part of the bureau where a significant scratch is noted, indicating recent activity and involvement in the incident."
+    },
+    {
+      "id": "SCRATCH",
+      "label": "SCRATCH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The scratch on the bureau's brass work is a key piece of evidence suggesting someone tried to open it during the incident."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SCRATCH",
+      "target": "BRASS WORK",
+      "weight": 8.0,
+      "description": "The scratch on the brass work indicates recent tampering, which is critical in linking to the actions that occurred in the study"
+    }
+  ]
+}

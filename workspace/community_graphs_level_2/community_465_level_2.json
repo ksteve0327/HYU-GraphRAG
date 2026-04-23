@@ -1,0 +1,145 @@
+{
+  "community": 465,
+  "level": 2,
+  "parent": 168,
+  "size": 9,
+  "title": "Peter Carey and the S.S. Sea Unicorn: A Community of Intrigue",
+  "summary": "The community is centered around notable figures such as Captain Peter Carey and the S.S. Sea Unicorn. Their interconnections involve narratives of maritime adventure, personal tragedy, and complex family dynamics, particularly surrounding Carey's controversial life and untimely death. The relationships highlight themes of violence, emotional distress, and the darker sides of human experience linked to maritime life.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "PETER CAREY",
+      "label": "PETER CAREY",
+      "type": "PERSON",
+      "degree": 19,
+      "frequency": 8,
+      "description": "Captain Peter Carey, also known as Black Peter, is a complex and notorious figure characterized by his involvement in various troubling incidents. He was a successful seal and whale fisher, commanding the ship Sea Unicorn, which significantly bolstered his reputation as an accomplished seafarer. However, his success was marred by a violent and controversial nature, leading to animosity from those in his community.\n\nCarey's life took a tragic turn when he was found dead under violent circumstanc..."
+    },
+    {
+      "id": "HUT",
+      "label": "HUT",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 3,
+      "description": "The hut is a crucial setting in the narrative, serving multiple significant roles throughout the story. Primarily, it is depicted as the hiding place where Watson conceals himself while awaiting the arrival of the tenant. This act of concealment underscores the tense atmosphere surrounding the events that unfold within its walls. Additionally, the hut is characterized as the refuge of a stranger, further emphasizing its role as a place of secrecy and suspense within the plot. \n\nMoreover, the hu..."
+    },
+    {
+      "id": "SEA UNICORN",
+      "label": "SEA UNICORN",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 6,
+      "description": "The S.S. Sea Unicorn is a prominent vessel in the narrative, commanded by Captain Peter Carey. This ship plays a crucial role in the central incident of murder within the story. Specifically, it is associated with a harpoon bearing its name, which is linked to a crime that unfolds during the tale.\n\nThe Sea Unicorn was involved in an Arctic expedition in 1883, equipped with a crew of adventurous harpooners. Under Peter Carey's leadership, it engaged in successful fishing voyages, contributing to..."
+    },
+    {
+      "id": "WOODMAN'S LEE",
+      "label": "WOODMAN'S LEE",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The tragedy of Woodman's Lee is one of the curious cases that Sherlock Holmes investigates."
+    },
+    {
+      "id": "CAPTAIN BASIL",
+      "label": "CAPTAIN BASIL",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Captain Basil is the leader of the Arctic expedition aboard Sea Unicorn."
+    },
+    {
+      "id": "HIS WIFE",
+      "label": "HIS WIFE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "His wife refers to Mrs. Ferguson, who is currently experiencing significant emotional distress, leading her to isolate herself from her surroundings. This withdrawal has notably affected the overall situation of the family. Additionally, there are parallels drawn with another individual, Peter Carey's wife, who also faced abuse within her household. She endured Peter Carey's violent behavior and was known to escape during his episodes of aggression. Both women exemplify the impact of abusive re..."
+    },
+    {
+      "id": "HIS DAUGHTER",
+      "label": "HIS DAUGHTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Peter Carey's daughter lived with him at Woodman's Lee and heard his fearful yells the night before his death."
+    },
+    {
+      "id": "RUM",
+      "label": "RUM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rum is the alcoholic beverage found at the scene, suggesting a possible motive or context for Peter Carey's murder."
+    },
+    {
+      "id": "SCOTLAND",
+      "label": "SCOTLAND",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Scotland is a country that figures into the narrative of a man waiting for events to unfold regarding a tin box and Peter Carey."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PETER CAREY",
+      "target": "SEA UNICORN",
+      "weight": 25.0,
+      "description": "Peter Carey was the master of the Sea Unicorn, a vessel well-known for its successful seal and whale fishing trips. Throughout its voyages, the Sea Unicorn became notably linked to the protagonist's family's narrative, as the ship was at sea during the mysterious disappearance of the protagonist's father. This connection to disappearance marks a significant chapter in the ship's history.\n\nTragically, the Sea Unicorn's legacy is marred by the events leading to Peter Carey's murder. His commandin..."
+    },
+    {
+      "source": "PETER CAREY",
+      "target": "HUT",
+      "weight": 8.0,
+      "description": "Peter Carey was found dead in the hut, making it a key location in the investigation."
+    },
+    {
+      "source": "CAPTAIN BASIL",
+      "target": "SEA UNICORN",
+      "weight": 8.0,
+      "description": "Captain Basil is the captain of the Sea Unicorn leading the Arctic expedition"
+    },
+    {
+      "source": "PETER CAREY",
+      "target": "WOODMAN'S LEE",
+      "weight": 7.0,
+      "description": "Peter Carey lived at Woodman's Lee in Forest Row for six years until his death."
+    },
+    {
+      "source": "WOODMAN'S LEE",
+      "target": "PETER CAREY",
+      "weight": 7.0,
+      "description": "Woodman's Lee is the location where the fatal encounter between Neligan and Peter Carey occurred"
+    },
+    {
+      "source": "PETER CAREY",
+      "target": "HIS WIFE",
+      "weight": 6.0,
+      "description": "Peter Carey's wife suffered from his intermittent violent behavior and was part of his tumultuous household."
+    },
+    {
+      "source": "PETER CAREY",
+      "target": "HIS DAUGHTER",
+      "weight": 6.0,
+      "description": "Peter Carey's daughter lived with him and was affected by his violent outbursts."
+    },
+    {
+      "source": "HUT",
+      "target": "SEA UNICORN",
+      "weight": 6.0,
+      "description": "The hut contained a harpoon linked to the S.S. Sea Unicorn, establishing a connection between the murder location and the ship."
+    },
+    {
+      "source": "SCOTLAND",
+      "target": "PETER CAREY",
+      "weight": 5.0,
+      "description": "Peter Carey is associated with Scotland as the narrator discusses events related to him in this geographical context"
+    },
+    {
+      "source": "RUM",
+      "target": "PETER CAREY",
+      "weight": 4.0,
+      "description": "The presence of rum suggests it may have been involved in the events leading up to Peter Carey's death."
+    }
+  ]
+}

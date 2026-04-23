@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MORIARTY">
+      <data key="d0">MORIARTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">19</data>
+      <data key="d3">9</data>
+      <data key="d4">Professor Moriarty is a fictional character created by Arthur Conan Doyle, recognized as the arch-nemesis of the renowned detective Sherlock Holmes. He is depicted as a criminal mastermind of exceptional intellect, operating at a high intellectual level that poses a significant threat to Holmes and his investigative pursuits. Moriarty's character is characterized by a sophisticated criminal organization, which he controls through a vast network of illegal activities. His principled ruthlessness...</data>
+    </node>
+    <node id="SUSSEX">
+      <data key="d0">SUSSEX</data>
+      <data key="d1">GEO</data>
+      <data key="d2">9</data>
+      <data key="d3">11</data>
+      <data key="d4">Sussex is a prominent geographical region in England that serves as the backdrop for a series of intriguing events, particularly those involving a detective's investigation and the peculiar behavior of a Peruvian lady. This county is characterized by its winding lanes, rural landscapes, and scenic coastlines, which contribute to the picturesque quality of the area. Among the notable locations within Sussex are Forest Row, where the residence of Peter Carey, known as Woodman's Lee, is situated, ...</data>
+    </node>
+    <node id="COLONEL SEBASTIAN MORAN">
+      <data key="d0">COLONEL SEBASTIAN MORAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">4</data>
+      <data key="d4">Colonel Sebastian Moran is a significant character in the literary works featuring Sherlock Holmes, primarily recognized as one of the prominent antagonists who attempted to assassinate the famed detective using an air-gun. A former officer of Her Majesty's Indian Army, Colonel Moran is distinguished not only by his exceptional marksmanship but also by his striking appearance, characterized by fierce eyes and a bristling moustache.
+
+In the context of his role within the narrative, Colonel Moran...</data>
+    </node>
+    <node id="PARKER">
+      <data key="d0">PARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Parker is a multifaceted individual with a diverse background that encompasses several distinct roles. He previously served as a manager at Coxon &amp; Woodhouse, where he was recognized for his expertise in financial matters. His admiration for Hall Pycroft's financial abilities further highlights his appreciation for competency in this field, indicating that Parker values skill and proficiency in financial management.
+
+In addition to his managerial capabilities, Parker is also identified as a gar...</data>
+    </node>
+    <node id="REICHENBACH FALL">
+      <data key="d0">REICHENBACH FALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Reichenbach Fall is a renowned waterfall situated in Switzerland, celebrated not only for its breathtaking scenic beauty but also for its perilous and dramatic landscape. The site holds significant cultural and literary importance, particularly related to the iconic rivalry between the fictional detective Sherlock Holmes and his arch-nemesis, Professor Moriarty.
+
+The backdrop of Reichenbach Fall became famous in the Sherlock Holmes stories as the site of a crucial confrontation between Holmes a...</data>
+    </node>
+    <node id="MEIRINGEN">
+      <data key="d0">MEIRINGEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Meiringen is a picturesque village located in Switzerland, notably situated near the famous Reichenbach Falls, a popular tourist destination. The village serves as a significant point for visitors exploring the natural beauty of the falls. Additionally, Meiringen is linked to the fictional world of Sherlock Holmes, as it is mentioned in connection with Holmes's case in a letter that was later deemed a hoax. This adds a layer of intrigue to the village's appeal, attracting both mystery enthusias...</data>
+    </node>
+    <node id="ENGLISCHER HOF">
+      <data key="d0">ENGLISCHER HOF</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Englischer Hof is a prominent hotel located in Baden, renowned for its historical significance and role in various narratives. Notably, it is the establishment where Lady Frances Carfax resided for two weeks following her departure from Lausanne. This aspect underscores the hotel's association with notable characters and events. Additionally, the Englischer Hof is referenced in the search for information regarding the Rev. Dr. Shlessinger, highlighting its function as a hub for inquiries and co...</data>
+    </node>
+    <node id="SWISS YOUTH">
+      <data key="d0">SWISS YOUTH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Swiss youth is depicted as an agent working under Moriarty, who was never found again and was involved in the events unfolding with Holmes and Moriarty.</data>
+    </node>
+    <node id="MORIARTY'S GANG">
+      <data key="d0">MORIARTY'S GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Moriarty's gang is a criminal organization that Holmes aims to dismantle through his investigations.</data>
+    </node>
+    <node id="DEUTSCHE BANK">
+      <data key="d0">DEUTSCHE BANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Deutsche Bank is one of the financial institutions where Moriarty might have substantial wealth hidden in multiple accounts.</data>
+    </node>
+    <edge source="MORIARTY" target="COLONEL SEBASTIAN MORAN">
+      <data key="d5">9.0</data>
+      <data key="d6">Colonel Sebastian Moran is the chief of staff for Professor Moriarty, acting as his right hand in criminal operations.</data>
+    </edge>
+    <edge source="MORIARTY" target="REICHENBACH FALL">
+      <data key="d5">8.0</data>
+      <data key="d6">Moriarty's attempted murder of the narrator took place at Reichenbach Fall.</data>
+    </edge>
+    <edge source="MORIARTY" target="PARKER">
+      <data key="d5">8.0</data>
+      <data key="d6">Parker is closely associated with Moriarty, who is characterized as both his bosom friend and a dangerous criminal. Their relationship underscores the depth of their partnership within the criminal underworld, where Parker actively engages in Moriarty's illicit activities. Together, they navigate a realm marked by danger and moral ambiguity, highlighting the complex dynamics of friendship and criminality. The bond between Parker and Moriarty is not only personal but also professional, as they c...</data>
+    </edge>
+    <edge source="MORIARTY" target="MORIARTY'S GANG">
+      <data key="d5">8.0</data>
+      <data key="d6">Moriarty's gang is led by Moriarty, and their criminal activities are a focal point in Holmes's investigations.</data>
+    </edge>
+    <edge source="MORIARTY" target="SUSSEX">
+      <data key="d5">6.0</data>
+      <data key="d6">Sussex is the area where Moriarty's criminal activities are being investigated, highlighting the geographic link to his operations.</data>
+    </edge>
+    <edge source="MORIARTY" target="DEUTSCHE BANK">
+      <data key="d5">5.0</data>
+      <data key="d6">Moriarty may have hidden wealth in Deutsche Bank, indicating a connection between his financial operations and criminal activities.</data>
+    </edge>
+    <edge source="MORIARTY" target="SWISS YOUTH">
+      <data key="d5">3.0</data>
+      <data key="d6">The Swiss youth was one of the agents hired by Moriarty and thus directly linked to his criminal activities.</data>
+    </edge>
+    <edge source="REICHENBACH FALL" target="MEIRINGEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Meiringen is located near the Reichenbach Fall, making it an important location for tourists visiting the fall.</data>
+    </edge>
+    <edge source="MEIRINGEN" target="ENGLISCHER HOF">
+      <data key="d5">5.0</data>
+      <data key="d6">The Englischer Hof is located in Meiringen, where Holmes and Watson have accommodations.</data>
+    </edge>
+  </graph>
+</graphml>

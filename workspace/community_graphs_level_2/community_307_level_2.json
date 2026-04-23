@@ -1,0 +1,91 @@
+{
+  "community": 307,
+  "level": 2,
+  "parent": 44,
+  "size": 6,
+  "title": "The Underbelly of London: John Clay and the Law",
+  "summary": "This community comprises key figures, namely Mr. Jones, a Scotland Yard police agent, and John Clay, a notorious criminal. Their interactions highlight the ongoing cat-and-mouse game between law enforcement and crime, showcasing significant past cases such as the Sholto murder and the use of handcuffs in criminal apprehension.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOHN CLAY",
+      "label": "JOHN CLAY",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 2,
+      "description": "John Clay is portrayed as a complex character, embodying the duality of having royal blood while engaging in a life of crime. He is most notably involved in an attempted bank robbery, where his cool demeanor stands out amidst the chaos of criminal activity. This blend of nobility and villainy contributes to his intriguing persona.\n\nAs a clever and notorious criminal in London, John Clay has earned a reputation for his exceptional skills as a master thief. His intelligence and resourcefulness en..."
+    },
+    {
+      "id": "DETECTIVE",
+      "label": "DETECTIVE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "An unnamed detective, possibly Sherlock Holmes, is investigating the case surrounding Jonas Oldacre."
+    },
+    {
+      "id": "MR. JONES",
+      "label": "MR. JONES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Jones is a police agent associated with Scotland Yard, portrayed as having a consequential and authoritative demeanor"
+    },
+    {
+      "id": "SHOLTO MURDER",
+      "label": "SHOLTO MURDER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Sholto murder is a notable case referenced wherein Holmes demonstrated his detective skills"
+    },
+    {
+      "id": "PAWNBROKER",
+      "label": "PAWNBROKER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The pawnbroker is an unnamed character who becomes the target of John Clay's plan, manipulated through the Red-Headed League."
+    },
+    {
+      "id": "HANDCUFFS",
+      "label": "HANDCUFFS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Handcuffs are a significant symbol within the context of law enforcement and criminal apprehension, as highlighted in their use in two notable cases involving Abe Slaney and John Clay. In the case of Abe Slaney, handcuffs are described as a method employed by law enforcement to restrain him during his arrest. This action reflects the initiation of legal proceedings against Slaney, marking a pivotal moment in the pursuit of justice. The use of handcuffs in this instance serves not only as a phys..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN CLAY",
+      "target": "DETECTIVE",
+      "weight": 9.0,
+      "description": "John Clay was apprehended by the detective while attempting to execute his robbery plan."
+    },
+    {
+      "source": "DETECTIVE",
+      "target": "HANDCUFFS",
+      "weight": 8.0,
+      "description": "The detective used handcuffs to secure John Clay after his capture, which signifies the end of the robbery attempt."
+    },
+    {
+      "source": "MR. JONES",
+      "target": "JOHN CLAY",
+      "weight": 7.0,
+      "description": "Mr. Jones is on the pursuit to capture John Clay, who is sought by the police"
+    },
+    {
+      "source": "JOHN CLAY",
+      "target": "PAWNBROKER",
+      "weight": 7.0,
+      "description": "John Clay's criminal plan revolved around manipulating the pawnbroker through the Red-Headed League."
+    },
+    {
+      "source": "JOHN CLAY",
+      "target": "SHOLTO MURDER",
+      "weight": 5.0,
+      "description": "John Clay's criminal activities are referenced in relation to significant past cases like the Sholto murder, linking him to other notable crimes"
+    }
+  ]
+}

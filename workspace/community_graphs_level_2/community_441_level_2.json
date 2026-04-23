@@ -1,0 +1,77 @@
+{
+  "community": 441,
+  "level": 2,
+  "parent": 147,
+  "size": 5,
+  "title": "Covent Garden and Key Characters: Jem, Maggie, and Ryder",
+  "summary": "The community revolves around Covent Garden and a narrative involving characters Jem, Maggie, and Ryder, interwoven with events that suggest potential illicit activities surrounding a stone concealed in a goose. The connections between locations and characters provide insight into their relationships and the significance of key events.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "COVENT GARDEN",
+      "label": "COVENT GARDEN",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Covent Garden is a location known for its events, including performances and shows, mentioned here in relation to a Wagner night."
+    },
+    {
+      "id": "JEM",
+      "label": "JEM",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Jem is the main character who is in distress over a misunderstanding involving a goose and a stone he tried to hide within it."
+    },
+    {
+      "id": "KILBURN",
+      "label": "KILBURN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Kilburn is a significant location in the narrative, serving as a backdrop for key events involving the characters Jem and Ryder. In the story, Jem travels to Kilburn with the intention of carrying a stone concealed within a goose, indicating that this locale is pivotal to his plans and possibly linked to secretive or illicit activities. Additionally, Kilburn is the residence of Maudsley, another character who plays a role in the unfolding events. Ryder contemplates visiting Kilburn to seek Maud..."
+    },
+    {
+      "id": "MAGGIE",
+      "label": "MAGGIE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Maggie is Jem's sister who promises to give him a goose for Christmas and helps him during the events of the story."
+    },
+    {
+      "id": "WAGNER NIGHT",
+      "label": "WAGNER NIGHT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Wagner night is an event occurring at Covent Garden, indicating a specific performance of Wagner's works."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MAGGIE",
+      "target": "JEM",
+      "weight": 7.0,
+      "description": "Maggie is Jem's sister who offers him a goose for Christmas, showing a familial relationship"
+    },
+    {
+      "source": "JEM",
+      "target": "KILBURN",
+      "weight": 5.0,
+      "description": "Jem travels to Kilburn with the intent of carrying the goose which he selected for a Christmas gift"
+    },
+    {
+      "source": "JEM",
+      "target": "COVENT GARDEN",
+      "weight": 5.0,
+      "description": "Jem goes to Covent Garden to find Breckinridge after realizing his mistake with the goose"
+    },
+    {
+      "source": "WAGNER NIGHT",
+      "target": "COVENT GARDEN",
+      "weight": 1.0,
+      "description": "The Wagner night is a specific event happening at the location of Covent Garden, linking the event to the venue"
+    }
+  ]
+}

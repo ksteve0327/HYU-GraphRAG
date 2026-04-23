@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. WARREN">
+      <data key="d0">MR. WARREN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Warren is a timekeeper at Morton and Waylight's, who was abducted but later released unharmed.</data>
+    </node>
+    <node id="TOTTENHAM COURT ROAD">
+      <data key="d0">TOTTENHAM COURT ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Tottenham Court Road is a prominent street in London known for its significance in various contexts. It is notably recognized as the location where Mary Sutherland's father operated his plumbing business, highlighting its historical connection to local commerce and trades. Additionally, Tottenham Court Road serves as the site for Morton and Waylight's, indicating its role as a hub for businesses in the area. Furthermore, it marks the starting point of Mr. Warren's route, suggesting its importan...</data>
+    </node>
+    <node id="MORTON AND WAYLIGHT'S">
+      <data key="d0">MORTON AND WAYLIGHT'S</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Morton and Waylight's is the company where Mr. Warren works as a timekeeper, located in Tottenham Court Road.</data>
+    </node>
+    <node id="HAMPSTEAD HEATH">
+      <data key="d0">HAMPSTEAD HEATH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hampstead Heath is the location where Mr. Warren was released after being abducted.</data>
+    </node>
+    <edge source="MR. WARREN" target="MORTON AND WAYLIGHT'S">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Warren is an employee of Morton and Waylight's, linking his job to the event of his abduction</data>
+    </edge>
+    <edge source="MR. WARREN" target="HAMPSTEAD HEATH">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Warren was released on Hampstead Heath after his abduction</data>
+    </edge>
+    <edge source="MR. WARREN" target="TOTTENHAM COURT ROAD">
+      <data key="d5">1.0</data>
+      <data key="d6">Tottenham Court Road is where Mr. Warren works and was abducted, making it a significant location in the incident</data>
+    </edge>
+  </graph>
+</graphml>

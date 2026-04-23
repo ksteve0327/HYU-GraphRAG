@@ -1,0 +1,91 @@
+{
+  "community": 537,
+  "level": 2,
+  "parent": 210,
+  "size": 6,
+  "title": "Jonathan Small and the Great Agra Treasure",
+  "summary": "The community centers around Jonathan Small, a convict with a complex narrative intertwined with crime, revenge, and a significant treasure known as the Great Agra Treasure, which he believes rightfully belongs to him. Key entities include the Andamans, the treasure-box, and the convict barracks where he has historical ties. Each relationship explored illustrates a web of connected motivations and actions leading to the unfolding mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JONATHAN SMALL",
+      "label": "JONATHAN SMALL",
+      "type": "PERSON",
+      "degree": 27,
+      "frequency": 8,
+      "description": "Jonathan Small is a complex character associated with crime and treachery, prominently featured in a narrative involving Bartholomew Sholto and a mysterious treasure. Originating from the Andaman Islands, Small is portrayed as a convict who has engaged in dubious undertakings and is described as having a sunburned appearance, with reckless eyes indicative of a hard, outdoor life and considerable age.\n\nIn the context of the Norwood tragedy, Jonathan Small's cunning nature surfaces as he recants ..."
+    },
+    {
+      "id": "ANDAMANS",
+      "label": "ANDAMANS",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "The Andamans, officially known as the Andaman Islands, are an archipelago located in the Bay of Bengal. This region is historically significant for several reasons, particularly in relation to its use as a penal settlement for convicts during the British colonial period. The islands served as a location where individuals, including notorious criminals, were imprisoned. One notable individual associated with the Andamans is Jonathan Small, who has served time there.\n\nAdditionally, the Andamans h..."
+    },
+    {
+      "id": "TREASURE-BOX",
+      "label": "TREASURE-BOX",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The treasure-box is a significant item involved in the actions of Jonathan Small during the crime."
+    },
+    {
+      "id": "DOWNS",
+      "label": "DOWNS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Downs is referenced as another potential location for Small’s escape plan involving ships traveling to America or the Colonies."
+    },
+    {
+      "id": "THE GREAT AGRA TREASURE",
+      "label": "THE GREAT AGRA TREASURE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Great Agra Treasure is an event revolving around the treasure that Jonathan Small aimed to gain, which represents a significant part of his motivations and actions."
+    },
+    {
+      "id": "ANDAMAN CONVICT-BARRACKS",
+      "label": "ANDAMAN CONVICT-BARRACKS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Andaman convict-barracks is where Jonathan Small believes some of the treasure rightfully belongs to him and his associates who are imprisoned there."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JONATHAN SMALL",
+      "target": "TREASURE-BOX",
+      "weight": 9.0,
+      "description": "Jonathan Small lowered the treasure-box as part of the criminal act being discussed."
+    },
+    {
+      "source": "JONATHAN SMALL",
+      "target": "THE GREAT AGRA TREASURE",
+      "weight": 9.0,
+      "description": "Jonathan Small's motives and actions are centered around obtaining the Great Agra Treasure, which has significant consequences for his character."
+    },
+    {
+      "source": "JONATHAN SMALL",
+      "target": "ANDAMANS",
+      "weight": 6.0,
+      "description": "Jonathan Small served time in the Andamans, indicating a past connection to incarceration."
+    },
+    {
+      "source": "JONATHAN SMALL",
+      "target": "ANDAMAN CONVICT-BARRACKS",
+      "weight": 6.0,
+      "description": "Jonathan Small claims ownership of the treasure based on his association with individuals in the Andaman convict-barracks"
+    },
+    {
+      "source": "JONATHAN SMALL",
+      "target": "DOWNS",
+      "weight": 1.0,
+      "description": "Jonathan Small thinks to use the Downs for potential escape routes, showing his planning involves numerous exits from London."
+    }
+  ]
+}

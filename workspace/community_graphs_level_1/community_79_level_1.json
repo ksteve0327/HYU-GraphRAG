@@ -1,0 +1,35 @@
+{
+  "community": 79,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Norman Neruda and the Music of Chopin",
+  "summary": "This community centers around the renowned musician Norman Neruda, who is set to perform a piece by composer Chopin in an upcoming concert. The relationship between Neruda and Chopin's music highlights a significant cultural connection, emphasizing the artistic expression that flows between historical composers and modern interpreters.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NORMAN NERUDA",
+      "label": "NORMAN NERUDA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Norman Neruda is a talented musician who is scheduled to perform at Halle's concert in the afternoon. He is recognized for his exceptional skills, particularly noted for his splendid attack and bowing, qualities that have earned him admiration from esteemed figures in the music community, including Holmes. His reputation as a performer is further underscored by the accolades he has received, highlighting his remarkable technical prowess and artistic expression. As he prepares for the upcoming c..."
+    },
+    {
+      "id": "CHOPIN",
+      "label": "CHOPIN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Chopin is referenced in relation to a piece of music that is played magnificently by Norman Neruda."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NORMAN NERUDA",
+      "target": "CHOPIN",
+      "weight": 4.0,
+      "description": "Chopin's music is played magnificently by Norman Neruda, highlighting the connection between the composer and the musician"
+    }
+  ]
+}

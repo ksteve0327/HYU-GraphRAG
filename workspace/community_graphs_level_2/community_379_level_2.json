@@ -1,0 +1,55 @@
+{
+  "community": 379,
+  "level": 2,
+  "parent": 113,
+  "size": 3,
+  "title": "Mary, Alec Fairbairn, and Family Dynamics",
+  "summary": "The community centers around Mary, a complex character entangled in familial and romantic relationships, particularly with Alec Fairbairn and her brother Arthur. The interplay between these relationships shapes the emotional landscape of the narrator's family, leading to tensions and conflicts that reflect deeper themes of love, guilt, and emotional intricacies.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MARY",
+      "label": "MARY",
+      "type": "PERSON",
+      "degree": 21,
+      "frequency": 12,
+      "description": "Mary is a complex character intertwined in various familial and romantic relationships, primarily depicted as the niece of Mr. Holder and the daughter of the narrator. After her father's death, she was adopted into the family, showcasing her as a loving, beautiful, and an excellent housekeeper, admired for her tender and gentle nature. \n\nMary has a significant connection with Sir George Burnwell, having had a relationship with him that complicates her position, especially as she finds herself p..."
+    },
+    {
+      "id": "ALEC FAIRBAIRN",
+      "label": "ALEC FAIRBAIRN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Alec Fairbairn is depicted as a charismatic man whose presence significantly impacts the narrator's family dynamics. Initially drawn into their lives by his interest in Sarah, he evolves from a visitor to a noteworthy presence within the household. His engaging personality and charm make him a captivating figure, although his involvement is not without complications.\n\nAs a sailor, Alec brings a sense of adventure and intrigue to the narrator's life. However, his relationships, particularly with..."
+    },
+    {
+      "id": "SISTER-IN-LAW",
+      "label": "SISTER-IN-LAW",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The narrator's sister-in-law is referred to as Sarah, who lives with Jim and Mary, leading to complex emotional dynamics."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MARY",
+      "target": "ALEC FAIRBAIRN",
+      "weight": 8.0,
+      "description": "Mary maintained a relationship with Alec Fairbairn resulting in jealousy and distrust from her husband"
+    },
+    {
+      "source": "SISTER-IN-LAW",
+      "target": "MARY",
+      "weight": 7.0,
+      "description": "Sarah, as Jim's sister-in-law, becomes increasingly close to Mary and plays a significant role in the dynamics of their relationship"
+    },
+    {
+      "source": "ALEC FAIRBAIRN",
+      "target": "MARY",
+      "weight": 5.0,
+      "description": "Alec visits the narrator's home frequently and becomes a negative influence in Mary and the narrator's relationship"
+    }
+  ]
+}

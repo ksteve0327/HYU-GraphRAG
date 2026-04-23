@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VILLAGE">
+      <data key="d0">VILLAGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The village is the rural setting where the Manor House is located, characterized by winding streets and historical architecture.</data>
+    </node>
+    <node id="INDIAN ANIMALS">
+      <data key="d0">INDIAN ANIMALS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Roylott has a passion for Indian animals, which he receives from a correspondent and keeps on the family estate, causing fear among the villagers.</data>
+    </node>
+    <node id="BRAWLS">
+      <data key="d0">BRAWLS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The disgraceful brawls involving Dr. Roylott that resulted in police intervention and increased his notoriety in the village.</data>
+    </node>
+    <edge source="VILLAGE" target="INDIAN ANIMALS">
+      <data key="d5">5.0</data>
+      <data key="d6">The presence of Dr. Roylott's Indian animals on his estate adds to the fear and superstition held by the villagers</data>
+    </edge>
+    <edge source="VILLAGE" target="BRAWLS">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Roylott's involvement in brawls has made him notorious and feared in the local village</data>
+    </edge>
+  </graph>
+</graphml>

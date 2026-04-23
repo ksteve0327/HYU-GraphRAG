@@ -1,0 +1,145 @@
+{
+  "community": 206,
+  "level": 1,
+  "parent": 20,
+  "size": 9,
+  "title": "Investigation of the Missing Boy and the German Master",
+  "summary": "This community report centers around the investigation of a missing boy, Jack, and his connection to a German master who tragically died while pursuing him. Key entities include the bicycle belonging to the master, the school attended by the boy, and significant locations such as Ragged Shaw and Holdernesse, all of which are integral to piecing together the events leading to the boy's disappearance.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "BICYCLE",
+      "label": "BICYCLE",
+      "type": "EVENT",
+      "degree": 9,
+      "frequency": 3,
+      "description": "The entity under discussion is \"BICYCLE,\" which holds significant importance in a particular investigation. A notable feature of this bicycle is that it belonged to a German master, who utilized it in an effort to pursue a boy before ultimately meeting his death. This detail highlights not only the bike's linkage to a tragic event but also its role as a primary element in the surrounding circumstances.\n\nMoreover, the bicycle track further emphasizes its relevance in the investigation, serving a..."
+    },
+    {
+      "id": "BOY",
+      "label": "BOY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "The boy is a significant character involved in a troubling situation, as his disappearance has sparked serious concern and led to an ongoing investigation. He is described as having a devoted nature, specifically identified as Jack, the son of Ferguson. His situation escalated when he fled from his bedroom, prompting immediate action from a German master who was in pursuit of him. This flight indicates that the boy may have been in distress or danger, possibly connected to a stranger mentioned ..."
+    },
+    {
+      "id": "GERMAN MASTER",
+      "label": "GERMAN MASTER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "The German master is the unfortunate victim who was killed while pursuing a boy."
+    },
+    {
+      "id": "RAGGED SHAW",
+      "label": "RAGGED SHAW",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Ragged Shaw is a wooded area situated near the school where a significant event transpired involving James and his attempt to kidnap Lord Saltire. This location is crucial to the unfolding narrative, as it serves not only as the site of the attempted abduction but also as a point of interest during the investigation. Specifically, Ragged Shaw is described as a grove of trees located north of a nearby house, which has been marked on a map utilized in the inquiry.\n\nIn the context of the investiga..."
+    },
+    {
+      "id": "DUKE'S LETTER",
+      "label": "DUKE'S LETTER",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The letter sent by the Duke to the boy on the day of his disappearance, which is inspected during the investigation."
+    },
+    {
+      "id": "LOWER GILL MOOR",
+      "label": "LOWER GILL MOOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lower Gill Moor is a desolate, rolling moor extending for ten miles, intersected with paths and serving as a possible location for a search."
+    },
+    {
+      "id": "SCHOOL",
+      "label": "SCHOOL",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The school serves as a significant location in the investigation concerning the disappearance of a missing boy. It is identified as a reference point from which the boy may have traveled during the events leading up to his disappearance. The institution is also noted to be the place of employment for a German master, indicating a connection between the school's staff and the case. Furthermore, it is suggested that the boy fled from this school, emphasizing its central role in understanding the ..."
+    },
+    {
+      "id": "HOLDERNESSE",
+      "label": "HOLDERNESSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Holdernesse is a geographical location referenced in a narrative about tracking a missing person."
+    },
+    {
+      "id": "CLOTTED BLOOD",
+      "label": "CLOTTED BLOOD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Clotted blood was found on the path, indicating a violent struggle has occurred."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GERMAN MASTER",
+      "target": "BICYCLE",
+      "weight": 9.0,
+      "description": "The German master was riding his bicycle when he was attacked"
+    },
+    {
+      "source": "GERMAN MASTER",
+      "target": "CLOTTED BLOOD",
+      "weight": 8.0,
+      "description": "The clotted blood is evidence of the injury sustained by the German master during the pursuit"
+    },
+    {
+      "source": "GERMAN MASTER",
+      "target": "BOY",
+      "weight": 7.0,
+      "description": "The German master was pursuing the boy when he met his death"
+    },
+    {
+      "source": "RAGGED SHAW",
+      "target": "BICYCLE",
+      "weight": 6.0,
+      "description": "The bicycle must have emerged from Ragged Shaw, indicating a potential point related to the investigation"
+    },
+    {
+      "source": "BOY",
+      "target": "DUKE'S LETTER",
+      "weight": 5.0,
+      "description": "The boy received a letter from the Duke, which is relevant to his case of disappearance."
+    },
+    {
+      "source": "RAGGED SHAW",
+      "target": "LOWER GILL MOOR",
+      "weight": 5.0,
+      "description": "The Ragged Shaw is nearby the Lower Gill Moor, both areas being investigated for clues"
+    },
+    {
+      "source": "HOLDERNESSE",
+      "target": "BICYCLE",
+      "weight": 1.0,
+      "description": "Holdernesse is referenced in the context of the investigation involving the bicycle tracks"
+    },
+    {
+      "source": "SCHOOL",
+      "target": "BICYCLE",
+      "weight": 1.0,
+      "description": "The bicycle tracks suggest a path leading away from the school, indicating the last known movements of the missing boy"
+    },
+    {
+      "source": "BOY",
+      "target": "BICYCLE",
+      "weight": 1.0,
+      "description": "The boy's actions prompted the German master to use the bicycle in pursuit"
+    },
+    {
+      "source": "SCHOOL",
+      "target": "GERMAN MASTER",
+      "weight": 1.0,
+      "description": "The German master was employed at the school"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "community": 162,
+  "level": 1,
+  "parent": 14,
+  "size": 15,
+  "title": "Gennaro and the Red Circle Conflict",
+  "summary": "The community centers around Gennaro, whose tumultuous life is intertwined with the nefarious activities of Gorgiano and the criminal organization known as the Red Circle. Gennaro's actions to protect his wife, Signora Lucca, from Gorgiano outline a complex narrative of love, loyalty, and violence, which is further complicated by intertwining relationships with Tito Castalotte and law enforcement pursuits led by Pinkerton's American Agency.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "GENNARO",
+      "label": "GENNARO",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 3,
+      "description": "Gennaro is a man with a complex and tumultuous history, marked by a dark past associated with a Neapolitan secret society known as the Red Circle. Believing he had escaped the sinister influences of this society when he moved to America, Gennaro's life took a tumultuous turn as he found himself intertwined in new conflicts.\n\nCentral to his narrative is Gorgiano, a character linked to Gennaro's past who appears to pose a threat. Gennaro seems to be alerting the narrator about Gorgiano’s presence..."
+    },
+    {
+      "id": "GORGIANO",
+      "label": "GORGIANO",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Gorgiano is a notorious figure known for his ruthless and cunning behavior, instilling fear in both Italy and America. He is often associated with the epithet \"Death,\" reflecting the dread he inspires due to his involvement in a series of heinous crimes, including multiple murders. Gorgiano hails from the south of Italy, specifically linked to a figure named Gennaro from Gennaro's past, suggesting a deep and possibly adversarial relationship between the two.\n\nHis notorious reputation is further..."
+    },
+    {
+      "id": "NEW YORK",
+      "label": "NEW YORK",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 9,
+      "description": "New York is a significant and multifaceted destination recognized in various contexts. It is the city that Van Jansen was planning to return to, as indicated by letters discovered among his personal belongings. This suggests that New York held personal significance for him, perhaps as a place of nostalgia or intention.\n\nMoreover, New York serves as a critical backdrop for criminal activity, with Gorgiano's crimes being tracked within its urban landscape. This highlights the city's role in ongoi..."
+    },
+    {
+      "id": "RED CIRCLE",
+      "label": "RED CIRCLE",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The Red Circle is a Neapolitan secret society that Gennaro was once a member of, known for its oaths, secrets, and involvement in criminal activities including blackmail and murder."
+    },
+    {
+      "id": "PINKERTON'S AMERICAN AGENCY",
+      "label": "PINKERTON'S AMERICAN AGENCY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Pinkerton's American Agency is a private security and detective agency in the United States."
+    },
+    {
+      "id": "CASTALOTTE",
+      "label": "CASTALOTTE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Castalotte is a dear friend of Gennaro and his wife who was targeted by the Red Circle for refusing to yield to threats and exposing them to the police."
+    },
+    {
+      "id": "LEVERTON",
+      "label": "LEVERTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Leverton is introduced as a representative of Pinkerton's American Agency who interacts with Holmes and Gregson."
+    },
+    {
+      "id": "SIGNORA LUCCA",
+      "label": "SIGNORA LUCCA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Signora Lucca is the wife of Gennaro, who narrates her story and expresses pride in her husband's actions against Gorgiano."
+    },
+    {
+      "id": "TITO CASTALOTTE",
+      "label": "TITO CASTALOTTE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tito Castalotte is a powerful Italian gentleman and senior partner in a fruit importing firm who employed Gennaro and treated him like a son."
+    },
+    {
+      "id": "EXPLOSION PLAN",
+      "label": "EXPLOSION PLAN",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The planned explosion of Castalotte's house as a punishment sanctioned by the Red Circle for his refusal to submit to threats."
+    },
+    {
+      "id": "ROTTERDAM",
+      "label": "ROTTERDAM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Rotterdam is a city in Holland from which a boat to New York can be accessed, mentioned by Von Bork."
+    },
+    {
+      "id": "BARI",
+      "label": "BARI",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bari is the city in Italy where Gennaro and Signora Lucca got married after fleeing from Posilippo."
+    },
+    {
+      "id": "POSILIPPO",
+      "label": "POSILIPPO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Posilippo is the town in Italy where both Gennaro and Signora Lucca originate from."
+    },
+    {
+      "id": "CASTALOTTE AND ZAMBA",
+      "label": "CASTALOTTE AND ZAMBA",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Castalotte and Zamba is the great firm of fruit importers in New York of which Tito Castalotte is the senior partner."
+    },
+    {
+      "id": "ALLEGATIONS OF BLACKMAIL",
+      "label": "ALLEGATIONS OF BLACKMAIL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The allegations of blackmail against the rich Italians made by the Red Circle, which included threats of violence for financial gain."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GENNARO",
+      "target": "GORGIANO",
+      "weight": 17.0,
+      "description": "Gennaro is a man who found himself compelled to take drastic action in defense of his family. He killed Giuseppe Gorgiano, an individual who had previously"
+    },
+    {
+      "source": "NEW YORK",
+      "target": "GENNARO",
+      "weight": 10.0,
+      "description": "Gennaro and Signora Lucca relocated to New York to establish their life together following their marriage. This move signifies a fresh start for the couple, as they seek to build their future in a vibrant and diverse environment. New York, known for its dynamic culture and vibrant communities, offers a contrasting viewpoint on Gennaro's actions. The city suggests the possibility of public support or understanding regarding his choices and circumstances. Together, they navigate the complexities ..."
+    },
+    {
+      "source": "LEVERTON",
+      "target": "PINKERTON'S AMERICAN AGENCY",
+      "weight": 8.0,
+      "description": "Leverton works for Pinkerton's American Agency and is involved in the case against Gorgiano."
+    },
+    {
+      "source": "SIGNORA LUCCA",
+      "target": "GENNARO",
+      "weight": 8.0,
+      "description": "Signora Lucca expresses deep pride and admiration for her husband, Gennaro, who protected her from Gorgiano."
+    },
+    {
+      "source": "GORGIANO",
+      "target": "GENNARO",
+      "weight": 8.0,
+      "description": "Gorgiano is a threat to Gennaro, who is aware of Gorgiano's pursuit, leading to actions of caution and defense"
+    },
+    {
+      "source": "GORGIANO",
+      "target": "RED CIRCLE",
+      "weight": 8.0,
+      "description": "Gorgiano is part of the Red Circle and is responsible for maintaining its operations in America, including threatening Gennaro"
+    },
+    {
+      "source": "GENNARO",
+      "target": "RED CIRCLE",
+      "weight": 7.0,
+      "description": "Gennaro was a former member of the Red Circle and is being coerced back into its activities due to his past"
+    },
+    {
+      "source": "TITO CASTALOTTE",
+      "target": "GENNARO",
+      "weight": 7.0,
+      "description": "Tito Castalotte is Gennaro's employer and a significant mentor who regarded Gennaro as a son."
+    },
+    {
+      "source": "RED CIRCLE",
+      "target": "ALLEGATIONS OF BLACKMAIL",
+      "weight": 7.0,
+      "description": "The Red Circle was involved in the allegations of blackmail against rich Italians as part of their criminal operations"
+    },
+    {
+      "source": "GENNARO",
+      "target": "NEW YORK",
+      "weight": 7.0,
+      "description": "Gennaro moved to New York to escape the dangers associated with the Red Circle"
+    },
+    {
+      "source": "CASTALOTTE",
+      "target": "RED CIRCLE",
+      "weight": 6.0,
+      "description": "Castalotte was targeted by the Red Circle for his refusal to comply with their demands"
+    },
+    {
+      "source": "CASTALOTTE",
+      "target": "EXPLOSION PLAN",
+      "weight": 6.0,
+      "description": "Castalotte was the intended target of an explosion plan as part of the Red Circle's retaliation against his actions"
+    },
+    {
+      "source": "GORGIANO",
+      "target": "PINKERTON'S AMERICAN AGENCY",
+      "weight": 6.0,
+      "description": "Gorgiano is a target of Pinkerton's Agency as they pursue him internationally."
+    },
+    {
+      "source": "GENNARO",
+      "target": "CASTALOTTE",
+      "weight": 5.0,
+      "description": "Gennaro warns Castalotte about the danger posed by the Red Circle to protect him"
+    },
+    {
+      "source": "BARI",
+      "target": "GENNARO",
+      "weight": 5.0,
+      "description": "Gennaro and Signora Lucca were married in Bari after fleeing their hometown of Posilippo."
+    },
+    {
+      "source": "ROTTERDAM",
+      "target": "NEW YORK",
+      "weight": 5.0,
+      "description": "Rotterdam serves as a transit point for reaching New York by boat, linking the two locations."
+    },
+    {
+      "source": "POSILIPPO",
+      "target": "GENNARO",
+      "weight": 4.0,
+      "description": "Both Gennaro and Gorgiano hail from Posilippo, which is mentioned as their original location before their respective fates unfold."
+    },
+    {
+      "source": "NEW YORK",
+      "target": "GORGIANO",
+      "weight": 1.0,
+      "description": "Gorgiano is a criminal linked to multiple murders tracked from New York."
+    },
+    {
+      "source": "CASTALOTTE AND ZAMBA",
+      "target": "TITO CASTALOTTE",
+      "weight": 1.0,
+      "description": "Tito Castalotte is a senior partner at Castalotte and Zamba, which is significant in the narrative as it highlights Gennaro's employment and rise in life."
+    },
+    {
+      "source": "RED CIRCLE",
+      "target": "EXPLOSION PLAN",
+      "weight": 1.0,
+      "description": "The explosion plan was a violent action decided by the Red Circle to instill fear and punishment"
+    }
+  ]
+}

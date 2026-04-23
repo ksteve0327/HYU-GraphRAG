@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HAROLD LATIMER">
+      <data key="d0">HAROLD LATIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Harold Latimer is a young Englishman at the center of a troubling narrative involving a Greek girl. He is described as having persuaded her to leave her home country, suggesting a romantic or adventurous motive for their union. However, there are implications that his actions may have crossed into the realm of abduction, as he is also suspected of having carried off the girl, which raises questions about the nature of their relationship and the circumstances surrounding her departure.
+
+The situ...</data>
+    </node>
+    <node id="GRECIAN GIRL">
+      <data key="d0">GRECIAN GIRL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The Grecian Girl is a pivotal character in the narrative, particularly concerning a significant incident that draws the attention of Holmes. She is depicted as a wealthy young woman who has become embroiled in a kidnapping case alongside her brother, making her central to the unfolding mystery. Holmes is convinced that her involvement may offer crucial insights into the situation, highlighting her importance not only as a victim but also as a potential source of information that could unravel t...</data>
+    </node>
+    <node id="SOPHY KRATIDES">
+      <data key="d0">SOPHY KRATIDES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Sophy Kratides is the Greek girl who is believed to have been abducted by Harold Latimer.</data>
+    </node>
+    <node id="GREEK INTERPRETER">
+      <data key="d0">GREEK INTERPRETER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Greek Interpreter is a character who acted as a translator in a high-stakes kidnapping situation, pivotal in revealing the criminal plot.</data>
+    </node>
+    <node id="WILSON KEMP">
+      <data key="d0">WILSON KEMP</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Wilson Kemp is an associate of Harold Latimer, described as having a foul background and involved in the kidnapping of the Greek girl’s brother.</data>
+    </node>
+    <node id="BUDAPEST">
+      <data key="d0">BUDAPEST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Budapest is the capital city of Hungary, where significant events relating to the story's conclusion occurred, including the deaths of two Englishmen.</data>
+    </node>
+    <node id="J DAVENPORT">
+      <data key="d0">J DAVENPORT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">J. Davenport is a middle-aged man who responded to an advertisement concerning Sophy Kratides, claiming to know her well.</data>
+    </node>
+    <node id="THE MYRTLES, BECKENHAM">
+      <data key="d0">THE MYRTLES, BECKENHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Myrtles is a location in Beckenham where Sophy Kratides is currently living, as informed by J. Davenport.</data>
+    </node>
+    <node id="ENGLISHMEN">
+      <data key="d0">ENGLISHMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Englishmen are unidentified characters who were responsible for the threats and kidnapping of the Greek Interpreter and his associate.</data>
+    </node>
+    <node id="GRECIAN FAMILY">
+      <data key="d0">GRECIAN FAMILY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Grecian family is a wealthy family from which the Grecian girl originates, playing a role in the kidnapping narrative.</data>
+    </node>
+    <node id="KIDNAPPING">
+      <data key="d0">KIDNAPPING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The kidnapping refers to the abduction of the Greek Interpreter and the criminal activities surrounding it.</data>
+    </node>
+    <edge source="HAROLD LATIMER" target="GREEK INTERPRETER">
+      <data key="d5">9.0</data>
+      <data key="d6">The Greek Interpreter was kidnapped by Harold Latimer and his associate, playing a crucial role in the plot</data>
+    </edge>
+    <edge source="HAROLD LATIMER" target="WILSON KEMP">
+      <data key="d5">8.0</data>
+      <data key="d6">Harold Latimer and Wilson Kemp are accomplices in the kidnapping and coercion plot surrounding the Grecian girl and her brother</data>
+    </edge>
+    <edge source="HAROLD LATIMER" target="GRECIAN GIRL">
+      <data key="d5">8.0</data>
+      <data key="d6">The Grecian girl was persuaded by Harold Latimer to flee, which initiated the tragic chain of events</data>
+    </edge>
+    <edge source="HAROLD LATIMER" target="SOPHY KRATIDES">
+      <data key="d5">7.0</data>
+      <data key="d6">Harold Latimer is believed to have carried Sophy Kratides off from Greece to England</data>
+    </edge>
+    <edge source="HAROLD LATIMER" target="GRECIAN FAMILY">
+      <data key="d5">5.0</data>
+      <data key="d6">Harold Latimer's actions with the Grecian girl affected her wealthy family's reputation and dynamics</data>
+    </edge>
+    <edge source="HAROLD LATIMER" target="BUDAPEST">
+      <data key="d5">1.0</data>
+      <data key="d6">Harold Latimer's escapades led him to Budapest, where he faced fatal consequences</data>
+    </edge>
+    <edge source="HAROLD LATIMER" target="KIDNAPPING">
+      <data key="d5">1.0</data>
+      <data key="d6">The kidnapping event was orchestrated in part by Harold Latimer, who drove the plot forward</data>
+    </edge>
+    <edge source="GRECIAN GIRL" target="WILSON KEMP">
+      <data key="d5">8.0</data>
+      <data key="d6">The Grecian girl was held captive involving Wilson Kemp as one of the captors in the kidnapping scheme</data>
+    </edge>
+    <edge source="SOPHY KRATIDES" target="J DAVENPORT">
+      <data key="d5">6.0</data>
+      <data key="d6">J. Davenport knows Sophy Kratides well and has information about her situation</data>
+    </edge>
+    <edge source="SOPHY KRATIDES" target="THE MYRTLES, BECKENHAM">
+      <data key="d5">1.0</data>
+      <data key="d6">Sophy Kratides is currently residing at The Myrtles in Beckenham</data>
+    </edge>
+    <edge source="GREEK INTERPRETER" target="ENGLISHMEN">
+      <data key="d5">9.0</data>
+      <data key="d6">The Englishmen threatened the Greek Interpreter, and took him captive, playing a central role in the kidnapping plot</data>
+    </edge>
+    <edge source="WILSON KEMP" target="BUDAPEST">
+      <data key="d5">4.0</data>
+      <data key="d6">Wilson Kemp was implicated in events leading to violence in Budapest where he and Latimer met their end</data>
+    </edge>
+  </graph>
+</graphml>

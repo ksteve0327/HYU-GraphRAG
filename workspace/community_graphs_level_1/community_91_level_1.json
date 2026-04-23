@@ -1,0 +1,77 @@
+{
+  "community": 91,
+  "level": 1,
+  "parent": 2,
+  "size": 5,
+  "title": "Dr. Roylott's Household and its Mysteries",
+  "summary": "The community centers around Dr. Roylott's household which is characterized by its eerie atmosphere contributed by peculiar pets and unusual activities. Relationships among notable entities such as the household, cheetah, night-bird, and parish clock highlight the chilling tension associated with the ongoing investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HOUSEHOLD",
+      "label": "HOUSEHOLD",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 1,
+      "description": "The household refers to the residence of Dr. Roylott, which includes peculiar pets and practices contributing to the mystery."
+    },
+    {
+      "id": "NIGHT-BIRD",
+      "label": "NIGHT-BIRD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The night-bird refers to the sounds from the outside that serve as a backdrop to the tense waiting scene in the household."
+    },
+    {
+      "id": "CHEETAH",
+      "label": "CHEETAH",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A pet of Dr. Roylott's household, the cheetah contributes to the eerie atmosphere and mystery surrounding the investigation."
+    },
+    {
+      "id": "BURNING OIL",
+      "label": "BURNING OIL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A significant odor indicating that someone in Dr. Roylott's household is engaging in some activity, stirring curiosity and tension."
+    },
+    {
+      "id": "PARISH CLOCK",
+      "label": "PARISH CLOCK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The clock that signals the passage of time during Holmes and Watson's vigil, reinforcing the atmospheric tension of their waiting."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHEETAH",
+      "target": "HOUSEHOLD",
+      "weight": 5.0,
+      "description": "The cheetah is a significant and notable feature of Dr. Roylott's household, contributing to its peculiar environment."
+    },
+    {
+      "source": "BURNING OIL",
+      "target": "HOUSEHOLD",
+      "weight": 5.0,
+      "description": "The smell of burning oil is linked to events occurring within Dr. Roylott's household, suggesting activity that is connected to their investigation."
+    },
+    {
+      "source": "NIGHT-BIRD",
+      "target": "HOUSEHOLD",
+      "weight": 1.0,
+      "description": "The sounds of the night-bird enhance the atmosphere around the household during the investigation, linking them chronologically."
+    },
+    {
+      "source": "PARISH CLOCK",
+      "target": "HOUSEHOLD",
+      "weight": 1.0,
+      "description": "The tolling of the parish clock sets the timing of the vigil and events related to the mystery, marking the passage of time within the household context."
+    }
+  ]
+}

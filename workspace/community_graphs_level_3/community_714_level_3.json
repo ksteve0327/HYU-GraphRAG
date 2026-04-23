@@ -1,0 +1,35 @@
+{
+  "community": 714,
+  "level": 3,
+  "parent": 568,
+  "size": 2,
+  "title": "Devon and Its Landscape",
+  "summary": "The community centers around Devon, a county in England known for its stunning countryside, which heavily influences local narratives. The relationship with the Devon landscape remains crucial, as it is characterized by lush vegetation and rural beauty that serves as a meaningful backdrop for historical storytelling associated with the area.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "DEVON",
+      "label": "DEVON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Devon is a county in England, known for its countryside and significant to the Baskerville family's history."
+    },
+    {
+      "id": "DEVONSCAPE",
+      "label": "DEVONSCAPE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Devon landscape is characterized by lush vegetation and rural environment that forms an important backdrop for the story."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DEVON",
+      "target": "DEVONSCAPE",
+      "weight": 1.0,
+      "description": "The geographical area of Devon is characterized by its beautiful landscapes, which affect the events described in the narrative"
+    }
+  ]
+}

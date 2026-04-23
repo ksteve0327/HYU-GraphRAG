@@ -1,0 +1,35 @@
+{
+  "community": 473,
+  "level": 2,
+  "parent": 171,
+  "size": 2,
+  "title": "Beach and Lagoon Incident Community",
+  "summary": "The community centers around the Beach and the Lagoon, which are significant geographical features detailed in the narrative involving a tragic event. The Beach serves as the site of discovery and contemplation regarding the incident, while the Lagoon is connected to the protagonist's intended activities, together highlighting the interplay between these settings amidst the unfolding story.",
+  "rank": 5.0,
+  "nodes": [
+    {
+      "id": "BEACH",
+      "label": "BEACH",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The beach serves as a pivotal location in the narrative surrounding the dog that was found dead and the significant events that unfold there. It is not only the site of tragic discovery but also a place of contemplation and investigation, where reflections on the circumstances surrounding the incident take place. Furthermore, the beach is the specific setting for McPherson's incident, marking it as a crucial area in the story where key moments transpire. Thus, the beach embodies both a scene of..."
+    },
+    {
+      "id": "LAGOON",
+      "label": "LAGOON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The lagoon is a body of water notable for its geographical significance and recreational potential. Specifically, it is where McPherson intended to bathe, indicating that the lagoon serves as a destination for leisure and possibly relaxation amid natural surroundings. This particular lagoon is situated strategically between McPherson and distant figures on the beach, suggesting that it is a visible landmark that contributes to the scenic coastal landscape.\n\nAdditionally, the lagoon exists as a ..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BEACH",
+      "target": "LAGOON",
+      "weight": 5.0,
+      "description": "The lagoon is part of the beach's geographical features, closely related to McPherson's location"
+    }
+  ]
+}

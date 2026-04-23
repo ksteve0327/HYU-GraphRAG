@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Hilton Cubitt and the Mystery of the Dancing Men</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 355 · Original size 9 · Nodes 9 · Edges 9</text>
+  <text x="82" y="160" class="summary">The community centers around Hilton Cubitt, a Norfolk squire entangled in a mystery involving his wife, Elsie Patrick, and a series of threats tied to their lives. Key entities include Sherlock Holmes, who is enlisted to investigate the peculiar drawings know...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1052.42" y1="902.46" x2="760.84" y2="744.86" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="760.84" y1="744.86" x2="1052.42" y2="902.46" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="760.84" y1="744.86" x2="1063.96" y2="584.74" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="760.84" y1="744.86" x2="683.95" y2="481.12" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="695.86" y1="1045.61" x2="760.84" y2="744.86" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="760.84" y1="744.86" x2="328.44" y2="739.58" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="90.00" y1="1210.00" x2="760.84" y2="744.86" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="760.84" y1="744.86" x2="1710.00" y2="815.99" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="270.38" y1="180.00" x2="760.84" y2="744.86" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>HILTON CUBITT | PERSON | degree 22 | Hilton Cubitt is a Norfolk squire who has been married for a year to Elsie Patrick. He is deeply concerned about Elsie&#x27;s mysterious past and is troubled by a recent series of threatening messages directed toward her. These messages come from Abe Slaney, a figure linked to the unfolding events surrounding the couple. To address these threats and to seek clarity regarding a perplexing drawing that has brought distress to their lives, Hilton turns to the renowned detective Sherlock Holmes for assi...</title><circle cx="760.84" cy="744.86" r="21.05" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ELSIE PATRICK | PERSON | degree 2 | Elsie Patrick is an American woman with a secretive past who has been married to Hilton Cubitt for a year and has shown signs of distress following a letter from America.</title><circle cx="1052.42" cy="902.46" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>REVOLVER | GEO | degree 1 | The revolver is a weapon mentioned by Holmes, indicating readiness for potential danger during the investigation.</title><circle cx="328.44" cy="739.58" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JUBILEE | EVENT | degree 1 | The Jubilee was a celebratory event in London during which Hilton Cubitt met and married Elsie Patrick.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>RIDLING THORPE | GEO | degree 1 | Ridling Thorpe is a location in Norfolk where Hilton Cubitt&#x27;s family has resided for five centuries.</title><circle cx="1710.00" cy="815.99" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LIVERPOOL STREET | GEO | degree 1 | Liverpool Street is a train station where Hilton Cubitt is expected to arrive as he comes to meet Sherlock Holmes for further investigation.</title><circle cx="695.86" cy="1045.61" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PEBBLE | GEO | degree 1 | The pebble is referenced as the place where a message was hidden and is part of the events surrounding the mystery of the dancing men.</title><circle cx="1063.96" cy="584.74" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NORTH WALSHAM | GEO | degree 1 | North Walsham is the town where Hilton Cubitt&#x27;s residence is located and where the detectives traveled to investigate.</title><circle cx="683.95" cy="481.12" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SUN-DIAL | GEO | degree 1 | The sun-dial is a noteworthy location mentioned as having a long inscription that may hold significance in the case surrounding Hilton Cubitt.</title><circle cx="270.38" cy="180.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="786.89" y="748.86" class="label">HILTON CUBITT</text></g>
+</svg>

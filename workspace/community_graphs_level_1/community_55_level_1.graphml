@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DUPIN">
+      <data key="d0">DUPIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Dupin is a fictional detective created by Edgar Allan Poe, who solves mysteries through his analytical skills and unique deduction methods.</data>
+    </node>
+    <node id="EDGAR ALLEN POE">
+      <data key="d0">EDGAR ALLEN POE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Edgar Allen Poe was an American writer known for his macabre and mystery tales, including the character C. Auguste Dupin who is often regarded as one of the first fictional detectives.</data>
+    </node>
+    <edge source="DUPIN" target="EDGAR ALLEN POE">
+      <data key="d5">8.0</data>
+      <data key="d6">Edgar Allen Poe created the character Dupin, which is a significant contribution to the detective genre</data>
+    </edge>
+  </graph>
+</graphml>

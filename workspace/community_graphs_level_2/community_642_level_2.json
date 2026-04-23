@@ -1,0 +1,139 @@
+{
+  "community": 642,
+  "level": 2,
+  "parent": 283,
+  "size": 9,
+  "title": "Mrs. St. Clair and the Disappearance of Neville St. Clair",
+  "summary": "The community centers around Mrs. St. Clair, whose husband, Neville, has mysteriously disappeared. Key locations such as Swandam Lane and Fresno Street play critical roles in this unfolding narrative, involving various entities, notably the Aberdeen Shipping Company and individuals like Sherlock Holmes, who aid in the investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MRS. ST. CLAIR",
+      "label": "MRS. ST. CLAIR",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 5,
+      "description": "Mrs. St. Clair is the wife of Neville St. Clair and is portrayed as a deeply anxious woman who is profoundly concerned about her husband's mysterious disappearance. Her distress is heightened by the receipt of a telegram indicating that a parcel had arrived for her on the same day her husband went missing. This event is significant as it suggests a possible connection to his disappearance.\n\nDuring the investigation led by Sherlock Holmes and Dr. Watson, Mrs. St. Clair plays an integral role, ho..."
+    },
+    {
+      "id": "LASCAR",
+      "label": "LASCAR",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 4,
+      "description": "LASCAR is a significant figure connected to the case of Neville St. Clair's disappearance. As a confidant of St. Clair, the Lascar plays a dual role; he assists St. Clair by delivering messages and providing support, illustrating a level of trust and partnership. However, his character is marked by complexity and ambiguity, revealing a darker side. He is described as a scoundrel who actively obstructed Mrs. St. Clair from ascending the stairs of the opium den where her husband was last seen. Th..."
+    },
+    {
+      "id": "SWANDAM LANE",
+      "label": "SWANDAM LANE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Swandam Lane is a significant location closely tied to the mysterious circumstances surrounding the disappearance of Mrs. St. Clair's husband. This street serves as the backdrop for several pivotal events in their story. It is where Mrs. St. Clair first observed her husband, who appeared to be in distress. Specifically, she saw him signal for help from a window, indicating that he was potentially in a dire situation. \n\nFurthermore, Swandam Lane is noted for its association with a low den where ..."
+    },
+    {
+      "id": "SHELLOCK HOLMES",
+      "label": "SHELLOCK HOLMES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Sherlock Holmes is a fictional detective known for his keen observation and logical reasoning, assisting Mrs. St. Clair regarding her husband."
+    },
+    {
+      "id": "VILLA",
+      "label": "VILLA",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The transformation of John Ferrier's log-house into a spacious villa represents the prosperity achieved through hard work and farming."
+    },
+    {
+      "id": "ABERDEEN SHIPPING COMPANY",
+      "label": "ABERDEEN SHIPPING COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Aberdeen Shipping Company is the organization where Mrs. St. Clair received a telegram indicating a parcel of considerable value was waiting for her."
+    },
+    {
+      "id": "FRESNO STREET",
+      "label": "FRESNO STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Fresno Street is a significant location associated with the troubling events surrounding Mr. St. Clair's disappearance. It serves as the site where a distressed woman, identified as Mrs. St. Clair, engaged with local authorities. Mrs. St. Clair was on her way to seek assistance after witnessing her husband in a state of distress, highlighting the urgency and gravity of the situation. During her encounter, she met with constables and an inspector who were present to respond to her plea for help ..."
+    },
+    {
+      "id": "DANE",
+      "label": "DANE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Dane is an assistant at the opium den who aided the Lascar in preventing Mrs. St. Clair from going upstairs to find her husband."
+    },
+    {
+      "id": "COLD SUPPER",
+      "label": "COLD SUPPER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A cold supper laid out in the dining-room where Holmes and Watson meet Mrs. St. Clair, indicating hospitality amidst distress regarding Neville's disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "SHELLOCK HOLMES",
+      "weight": 9.0,
+      "description": "Mrs. St. Clair sought the help of Sherlock Holmes in finding her husband, indicating a collaborative relationship"
+    },
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "SWANDAM LANE",
+      "weight": 8.0,
+      "description": "Mrs. St. Clair is depicted as a concerned individual who walked through Swandam Lane on her way home after receiving a telegram. This telegram likely contained important news, prompting her hasty return. During her walk through Swandam Lane, Mrs. St. Clair encountered her husband, which heightened her concern for his safety at that location. The circumstances surrounding her presence on Swandam Lane suggest a narrative filled with urgency and emotional tension, emphasizing her protective instin..."
+    },
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "VILLA",
+      "weight": 7.0,
+      "description": "Mrs. St. Clair resides in the villa where she has welcomed Sherlock Holmes and Dr. Watson for the investigation"
+    },
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "ABERDEEN SHIPPING COMPANY",
+      "weight": 6.0,
+      "description": "Mrs. St. Clair visited the Aberdeen Shipping Company to pick up a parcel on the same day her husband disappeared"
+    },
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "LASCAR",
+      "weight": 6.0,
+      "description": "The Lascar prevented Mrs. St. Clair from entering the room where her husband was last seen in the opium den."
+    },
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "COLD SUPPER",
+      "weight": 6.0,
+      "description": "Mrs. St. Clair has prepared a cold supper for her guests, showcasing her hospitality during a distressing time"
+    },
+    {
+      "source": "MRS. ST. CLAIR",
+      "target": "FRESNO STREET",
+      "weight": 5.0,
+      "description": "Mrs. St. Clair was walking through Fresno Street when she encountered police after observing her husband in distress."
+    },
+    {
+      "source": "LASCAR",
+      "target": "SWANDAM LANE",
+      "weight": 5.0,
+      "description": "The Lascar operated the low den located in Swandam Lane"
+    },
+    {
+      "source": "LASCAR",
+      "target": "DANE",
+      "weight": 1.0,
+      "description": "The Dane assisted the Lascar in stopping Mrs. St. Clair from going upstairs in the opium den."
+    }
+  ]
+}

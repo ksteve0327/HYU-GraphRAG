@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="UNIVERSITY">
+      <data key="d0">UNIVERSITY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">The University is an academic institution characterized by its role in facilitating education and examinations for its students. It serves as the educational foundation for individuals like Gilchrist, Daulat Ras, and Miles McLaren, who engage in learning and preparation for their examinations within its environment. The institution is recognized as a broader entity that encompasses various colleges, indicating that its influence and operations extend beyond individual departments or faculties.
+...</data>
+    </node>
+    <node id="EXAMINATION">
+      <data key="d0">EXAMINATION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">8</data>
+      <data key="d3">5</data>
+      <data key="d4">The upcoming examination, an important academic event at the University, is currently under serious threat due to allegations of paper tampering. This situation is causing significant distress among both students and staff, as concerns mount over the integrity of the assessment process. The examination in question is critical, not only as a measure of students' academic abilities but also because it is central to an ongoing investigation into potential misconduct.
+
+Three students, specifically ...</data>
+    </node>
+    <node id="DAULAT RAS">
+      <data key="d0">DAULAT RAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Daulat Ras is an Indian student who shares a living space on the same stair as the speaker. He is characterized as a quiet and methodical individual, suggesting that he approaches his studies and daily activities with careful attention and organization. Recently, Daulat sought to inquire about the examination, indicating his proactive attitude towards his academic responsibilities and his willingness to engage with others about important school matters. Overall, Daulat Ras embodies the traits o...</data>
+    </node>
+    <node id="MILES MCLAREN">
+      <data key="d0">MILES MCLAREN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Miles McLaren is the third floor resident who is bright but has a reputation for being dissipated and unprincipled.</data>
+    </node>
+    <node id="COLLEGE">
+      <data key="d0">COLLEGE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The college is the educational institution connected to Holmes and Soames, where the papers were tampered with.</data>
+    </node>
+    <node id="TUTOR">
+      <data key="d0">TUTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The tutor is a character involved in the examination situation, concerned with maintaining its integrity.</data>
+    </node>
+    <edge source="UNIVERSITY" target="DAULAT RAS">
+      <data key="d5">6.0</data>
+      <data key="d6">Daulat Ras is also a student at the University, continuing his academic work.</data>
+    </edge>
+    <edge source="UNIVERSITY" target="MILES MCLAREN">
+      <data key="d5">6.0</data>
+      <data key="d6">Miles McLaren studies at the University, where he is well-regarded for his intelligence, albeit with a questionable reputation.</data>
+    </edge>
+    <edge source="UNIVERSITY" target="COLLEGE">
+      <data key="d5">1.0</data>
+      <data key="d6">The college is part of the university, and the scandal involving the tampered papers poses a risk to the university's reputation.</data>
+    </edge>
+    <edge source="UNIVERSITY" target="EXAMINATION">
+      <data key="d5">1.0</data>
+      <data key="d6">The university oversees the examination process at the college, making it an institution involved in the situation surrounding the papers.</data>
+    </edge>
+    <edge source="EXAMINATION" target="DAULAT RAS">
+      <data key="d5">6.0</data>
+      <data key="d6">Daulat Ras is also preparing for the same examination, creating a shared connection with Gilchrist.</data>
+    </edge>
+    <edge source="EXAMINATION" target="MILES MCLAREN">
+      <data key="d5">6.0</data>
+      <data key="d6">Miles McLaren faces pressure from the upcoming examination which contributes to the narrative of the story.</data>
+    </edge>
+    <edge source="EXAMINATION" target="COLLEGE">
+      <data key="d5">5.0</data>
+      <data key="d6">The college is associated with the examination being conducted, which is related to the papers in question.</data>
+    </edge>
+    <edge source="EXAMINATION" target="TUTOR">
+      <data key="d5">1.0</data>
+      <data key="d6">The tutor is responsible for overseeing the examination and ensuring it is conducted fairly</data>
+    </edge>
+    <edge source="DAULAT RAS" target="MILES MCLAREN">
+      <data key="d5">1.0</data>
+      <data key="d6">Miles McLaren and Daulat Ras are also fellow students living together and are all under scrutiny from Holmes.</data>
+    </edge>
+  </graph>
+</graphml>

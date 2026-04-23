@@ -1,0 +1,119 @@
+{
+  "community": 718,
+  "level": 3,
+  "parent": 650,
+  "size": 8,
+  "title": "Ronald Adair and the Mystery of His Murder",
+  "summary": "The community centers around the tragic case of Ronald Adair, a young man whose untimely death remains shrouded in mystery. Key entities include Adair himself, his former fiancée Edith Woodley, the locations related to his last moments, and the card clubs where he frequently played. The relationships among these entities highlight themes of betrayal and the perilous nature of uncovering wrongdoing.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "RONALD ADAIR",
+      "label": "RONALD ADAIR",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 3,
+      "description": "Ronald Adair is depicted as the Honourable second son of the Earl of Maynooth, who became a victim of a tragic and unusual murder. His death occurred under sinister circumstances, with Colonel Moran as the suspected perpetrator. It is believed that Ronald Adair had uncovered Colonel Moran's dishonest practices in the game of cards, leading to a fatal confrontation. The incident points to themes of betrayal and dishonour, emphasizing the perilous consequences of exposing wrongdoing. Ronald Adair..."
+    },
+    {
+      "id": "SITTING-ROOM",
+      "label": "SITTING-ROOM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "The sitting-room is an important space associated with several notable residences. At 221B Baker Street, the sitting-room serves as a significant element of the home shared by the famous detectives Sherlock Holmes and Dr. John Watson. This particular sitting-room is where they spend considerable amounts of time, especially during their investigations, making it a central location for their discussions and problem-solving activities.\n\nIn addition to its well-known presence in Holmes and Watson's..."
+    },
+    {
+      "id": "EDITH WOODLEY",
+      "label": "EDITH WOODLEY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Miss Edith Woodley was Ronald Adair's former fiancée, with whom his engagement was broken off by mutual consent."
+    },
+    {
+      "id": "BAGATELLE CARD CLUB",
+      "label": "BAGATELLE CARD CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Bagatelle Card Club is one of the clubs where Ronald Adair played whist before his death."
+    },
+    {
+      "id": "CAVENDISH CARD CLUB",
+      "label": "CAVENDISH CARD CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Cavendish Card Club is another club where Ronald Adair was known to play cards."
+    },
+    {
+      "id": "BALDWIN CARD CLUB",
+      "label": "BALDWIN CARD CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Baldwin Card Club is yet another venue where Ronald Adair participated in card games."
+    },
+    {
+      "id": "MARCH 30, 1894",
+      "label": "MARCH 30, 1894",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "March 30, 1894 is the date when Ronald Adair was murdered in a peculiar manner."
+    },
+    {
+      "id": "SECOND-FLOOR FRONT",
+      "label": "SECOND-FLOOR FRONT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The second-floor front relates to the location where Ronald Adair was shot through the open window."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MARCH 30, 1894",
+      "target": "RONALD ADAIR",
+      "weight": 10.0,
+      "description": "The murder of Ronald Adair occurred on March 30, 1894"
+    },
+    {
+      "source": "SECOND-FLOOR FRONT",
+      "target": "RONALD ADAIR",
+      "weight": 7.0,
+      "description": "Ronald Adair was shot from the second-floor front through the window"
+    },
+    {
+      "source": "RONALD ADAIR",
+      "target": "EDITH WOODLEY",
+      "weight": 6.0,
+      "description": "Ronald Adair was formerly engaged to Edith Woodley but their engagement ended by mutual consent"
+    },
+    {
+      "source": "RONALD ADAIR",
+      "target": "BAGATELLE CARD CLUB",
+      "weight": 5.0,
+      "description": "Ronald Adair frequently played cards at the Bagatelle Card Club"
+    },
+    {
+      "source": "RONALD ADAIR",
+      "target": "CAVENDISH CARD CLUB",
+      "weight": 5.0,
+      "description": "Ronald Adair was a member of the Cavendish Card Club where he played cards"
+    },
+    {
+      "source": "RONALD ADAIR",
+      "target": "BALDWIN CARD CLUB",
+      "weight": 5.0,
+      "description": "Ronald Adair often played at the Baldwin Card Club"
+    },
+    {
+      "source": "RONALD ADAIR",
+      "target": "SITTING-ROOM",
+      "weight": 1.0,
+      "description": "Ronald Adair was last seen in his sitting-room before his murder"
+    }
+  ]
+}

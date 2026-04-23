@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Lodge 341 and the Ancient Order of Freemen</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 506 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community centers around Lodge 341, a fictional secret society listed in Arthur Conan Doyle&#x27;s narrative, encompassing a web of relationships with key figures such as Brother Scanlan, John McMurdo, and Lawler. Each entity plays a critical role within the l...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="698.91" y1="822.85" x2="1172.98" y2="521.44" stroke="rgba(148,163,184,0.42)" stroke-width="3.46" /><line x1="1172.98" y1="521.44" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="698.91" y1="822.85" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>LODGE 341 | ORGANIZATION | degree 11 | Lodge 341 is a fictional secret society prominently featured in Arthur Conan Doyle&#x27;s novel, &quot;The Valley of Fear.&quot; Within the narrative, it plays a crucial role as it is intricately linked to various criminal activities, contributing to the overarching plot of the story. Located in the town of Vermissa, Lodge 341 serves as a local chapter of the Ancient Order of Freemen. The lodge is characterized by its unique traditions and the gatherings of its members, who come together to engage in their d....</title><circle cx="1172.98" cy="521.44" r="17.52" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SCANLAN | PERSON | degree 7 | Brother Scanlan is a multifaceted character associated with Lodge 341. In this capacity, he is responsible for serving drinks during celebrations held at the lodge, showcasing his involvement in the social aspects of lodge life. Characterized as a companion of McMurdo, he expresses a keen desire to participate in events that lead to a violent incident at Crow Hill. However, Scanlan&#x27;s demeanor shifts dramatically in the aftermath of a violent crime, as he is depicted as feeling less humorous and...</title><circle cx="698.91" cy="822.85" r="16.93" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ANCIENT ORDER OF FREEMEN | ORGANIZATION | degree 2 | The Ancient Order of Freemen is a secretive lodge that conducts initiation and various rites among its members.</title><circle cx="1710.00" cy="180.00" r="12.81" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LAWLER | PERSON | degree 2 | Lawler is described as an elderly assassin who has completed numerous tasks for the organization, characterized by a preacher-like appearance.</title><circle cx="90.00" cy="1210.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1195.51" y="525.44" class="label">LODGE 341</text><text x="720.85" y="826.85" class="label">SCANLAN</text></g>
+</svg>

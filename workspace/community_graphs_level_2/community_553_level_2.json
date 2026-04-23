@@ -1,0 +1,63 @@
+{
+  "community": 553,
+  "level": 2,
+  "parent": 216,
+  "size": 4,
+  "title": "The Night and Pondicherry Lodge Community",
+  "summary": "The community revolves around the pivotal entities of NIGHT and Pondicherry Lodge, which are interlinked through various dramatic events and characters involved in an investigative narrative. These elements form a dense network of intrigue, suspense, and critical moments that shape the storyline and character behaviors.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PONDICHERRY LODGE",
+      "label": "PONDICHERRY LODGE",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 6,
+      "description": "Pondicherry Lodge is a significant location in the narrative, enclosed by a high stone wall, which adds to its mysterious and pivotal character within the story. This residence is situated in Upper Norwood and was inhabited by Major John Sholto, who lived there in luxury following his retirement from the Indian army. It serves as an essential setting where various crucial events unfold, including the discovery of the body of Bartholomew Sholto, which plays a pivotal role in the investigation le..."
+    },
+    {
+      "id": "NIGHT",
+      "label": "NIGHT",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 9,
+      "description": "The \"NIGHT\" serves as a crucial backdrop in a series of interconnected events, characterized by mystery and investigative pursuits. It is depicted as a time filled with tension and urgency, during which significant happenings unfold. The narrative particularly highlights a night when Sir Henry Baskerville was found dead, marking a pivotal moment in the investigation, as well as the mysterious disappearance of Jeremiah Hayling. \n\nThroughout these descriptions, the night is portrayed as an atmosp..."
+    },
+    {
+      "id": "MCURDO",
+      "label": "MCURDO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "McMurdo is the porter at Pondicherry Lodge, he defines the entry rules to the lodge."
+    },
+    {
+      "id": "MORNING",
+      "label": "MORNING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The morning signifies a new day after a traumatic night, marking the narrator's return to consciousness and the unfolding of events."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MCURDO",
+      "target": "PONDICHERRY LODGE",
+      "weight": 9.0,
+      "description": "McMurdo is responsible for overseeing the entrance to Pondicherry Lodge, ensuring that all rules and regulations are followed. His role is crucial in managing the operations associated with the lodge, as he closely monitors compliance with the established guidelines. McMurdo's responsibilities are directly tied to the effective governance of Pondicherry Lodge, making him a key figure in maintaining order and facilitating a smooth experience for visitors."
+    },
+    {
+      "source": "NIGHT",
+      "target": "PONDICHERRY LODGE",
+      "weight": 8.0,
+      "description": "The events of the night lead to the characters arriving at Pondicherry Lodge, illustrating their connection to the location"
+    },
+    {
+      "source": "NIGHT",
+      "target": "MORNING",
+      "weight": 4.0,
+      "description": "The transition from night to morning indicates the passage of time during which significant events in the narrative unfold"
+    }
+  ]
+}

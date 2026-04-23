@@ -1,0 +1,77 @@
+{
+  "community": 319,
+  "level": 2,
+  "parent": 49,
+  "size": 5,
+  "title": "Copenhagen and the Mystery of Mr. Drebber",
+  "summary": "The community centers around the pivotal events in Copenhagen related to the mysterious demise of Mr. Drebber, whose life and death are intertwined with Charpentier's Boarding Establishment and the ongoing investigation. The relationships of the involved entities reveal critical locations and contexts pertinent to the narrative's unfolding mystery.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MR. DREBBER",
+      "label": "MR. DREBBER",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 3,
+      "description": "Mr. Drebber, also known as Enoch J. Drebber, is a significant figure whose life and untimely death are shrouded in mystery. Described as a coarse and brutish man, he caused considerable distress to Mrs. Charpentier and her family during his time as a boarder at Charpentier's Boarding Establishment. His behavior likely contributed to an oppressive atmosphere for those around him.\n\nFollowing his departure from the boarding house, Mr. Drebber's body was discovered, prompting an investigation into ..."
+    },
+    {
+      "id": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "label": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Charpentier's Boarding Establishment is where Mr. Drebber stayed prior to his death"
+    },
+    {
+      "id": "CONTINENT",
+      "label": "CONTINENT",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The term \"Continent\" primarily refers to mainland Europe, a region that has been suggested by Holmes as a location for temporary safety. This designation implies a sense of refuge or shelter in times of distress. Additionally, the Continent is noted for its connection to specific characters in a narrative, such as Mr. Drebber and his secretary, who were traveling in this region before they arrived at a boarding house. Thus, the Continent serves not only as a geographical reference but also as a..."
+    },
+    {
+      "id": "COPENHAGEN",
+      "label": "COPENHAGEN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Copenhagen is the capital of Denmark where the events in the narrative unfold."
+    },
+    {
+      "id": "CHARPENTIER",
+      "label": "CHARPENTIER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Charpentier is a sub-lieutenant in Her Majesty's navy involved in the investigation"
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. DREBBER",
+      "target": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "weight": 7.0,
+      "description": "Mr. Drebber was a boarder at Charpentier's Boarding Establishment prior to his mysterious death"
+    },
+    {
+      "source": "CHARPENTIER",
+      "target": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "weight": 6.0,
+      "description": "Charpentier is associated with the boarding establishment where Mr. Drebber stayed"
+    },
+    {
+      "source": "MR. DREBBER",
+      "target": "COPENHAGEN",
+      "weight": 6.0,
+      "description": "Mr. Drebber and his secretary traveled from Copenhagen, which is indicated as their last location"
+    },
+    {
+      "source": "MR. DREBBER",
+      "target": "CONTINENT",
+      "weight": 1.0,
+      "description": "Mr. Drebber was traveling on the continent prior to arriving at the boarding house"
+    }
+  ]
+}

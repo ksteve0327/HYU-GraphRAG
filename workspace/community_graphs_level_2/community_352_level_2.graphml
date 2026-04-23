@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="STANLEY HOPKINS">
+      <data key="d0">STANLEY HOPKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">20</data>
+      <data key="d3">14</data>
+      <data key="d4">Inspector Stanley Hopkins is a young and aspiring police officer who frequently seeks the assistance and mentorship of the renowned detective Sherlock Holmes. With a cheerful disposition, he is in high spirits due to recent successes in his investigative pursuits. Stanley is actively involved in various high-profile cases, notably the investigation of Peter Carey's death, where he collaborates closely with Holmes to uncover key evidence and circumstances surrounding the deceased.
+
+Throughout th...</data>
+    </node>
+    <node id="KEY">
+      <data key="d0">KEY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">5</data>
+      <data key="d4">The key in question is a Chubb's key that belongs to Professor Coram and plays a crucial role in the ongoing investigation surrounding mysterious activities at an estate linked to a character named Barrymore. This key is not merely a physical object but symbolizes the access it grants to important correspondence and personal papers, which are critical to understanding the professor's background and the events at hand.
+
+Specifically, this key provides access to Professor Coram's private bureau, ...</data>
+    </node>
+    <node id="VIGIL">
+      <data key="d0">VIGIL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The term "VIGIL" encapsulates a critical phase in the investigative narrative of Holmes and Watson, characterized by a tense period of waiting. During this time, the duo remains stationed in a bedroom, fully immersed in their pursuit of uncovering the mysteries surrounding their case. This specific vigil reflects not only the internal anxiety experienced by the characters but also underscores a vital component of the investigative process.
+
+The hours they spend in this state of anticipation are...</data>
+    </node>
+    <node id="OUTHOUSE">
+      <data key="d0">OUTHOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The "OUTHOUSE" serves as a pivotal setting in the narrative, particularly as the scene of a significant murder that propels the investigation conducted by the characters involved. Its role is central to the unfolding mystery, deeply intertwined with the plot's development and the search for answers surrounding the crime. Additionally, the presence of several small outhouses in the garden enhances the intrigue, adding layers to the mystery regarding the whereabouts of Godfrey Emsworth. These mul...</data>
+    </node>
+    <node id="CANADIAN PACIFIC RAILWAY">
+      <data key="d0">CANADIAN PACIFIC RAILWAY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Canadian Pacific Railway (C.P.R.) is likely a client involved in Stock Exchange securities transactions in the narrative.</data>
+    </node>
+    <node id="J.H.N.">
+      <data key="d0">J.H.N.</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">J.H.N. refers to the initials of a broker potentially linked to the securities mentioned in the note-book.</data>
+    </node>
+    <node id="CHATHAM ROAD">
+      <data key="d0">CHATHAM ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Chatham Road is an important location that plays a significant role in the unfolding mystery. It is noted as the area where children reported seeing a strange woman, which adds an element of intrigue and lends itself to the investigation being pursued. Additionally, Chatham Road serves as the main thoroughfare located near Yoxley Old Place, where a garden gate opens, linking it to the physical landscape of the narrative. This intersection of mysterious sightings and geographical significance ma...</data>
+    </node>
+    <node id="SOUTH AMERICAN CONCERNS">
+      <data key="d0">SOUTH AMERICAN CONCERNS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Entities related to the Stock Exchange securities that are based in South America, involved in the investigation of suspicious activities linked to the murder.</data>
+    </node>
+    <node id="BUSHES">
+      <data key="d0">BUSHES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bushes provide cover for the characters during their surveillance of the outhouse, indicating an important part of the physical environment.</data>
+    </node>
+    <edge source="STANLEY HOPKINS" target="OUTHOUSE">
+      <data key="d5">8.0</data>
+      <data key="d6">Stanley Hopkins is involved in investigating the outhouse, which is identified as the scene of the murder</data>
+    </edge>
+    <edge source="STANLEY HOPKINS" target="VIGIL">
+      <data key="d5">8.0</data>
+      <data key="d6">Stanley Hopkins leads the vigil as part of the investigation into the murder scene</data>
+    </edge>
+    <edge source="STANLEY HOPKINS" target="KEY">
+      <data key="d5">8.0</data>
+      <data key="d6">Stanley Hopkins uses the key to gain access to the outhouse where the crime occurred</data>
+    </edge>
+    <edge source="STANLEY HOPKINS" target="J.H.N.">
+      <data key="d5">5.0</data>
+      <data key="d6">Stanley Hopkins is the investigator who seeks to solve the mystery related to the initials of J.H.N., potentially the murderer.</data>
+    </edge>
+    <edge source="STANLEY HOPKINS" target="CHATHAM ROAD">
+      <data key="d5">3.0</data>
+      <data key="d6">Stanley Hopkins is looking into rumors connected to Chatham Road, indicating its relevance to the investigation</data>
+    </edge>
+    <edge source="VIGIL" target="BUSHES">
+      <data key="d5">1.0</data>
+      <data key="d6">The bushes provide hiding cover for the characters during their vigil at the outhouse</data>
+    </edge>
+    <edge source="CANADIAN PACIFIC RAILWAY" target="J.H.N.">
+      <data key="d5">4.0</data>
+      <data key="d6">The initials J.H.N. may indicate a broker connected with Canadian Pacific Railway's securities transactions.</data>
+    </edge>
+    <edge source="CANADIAN PACIFIC RAILWAY" target="SOUTH AMERICAN CONCERNS">
+      <data key="d5">1.0</data>
+      <data key="d6">South American concerns mentioned are likely dealing with securities tied to Canadian Pacific Railway.</data>
+    </edge>
+  </graph>
+</graphml>

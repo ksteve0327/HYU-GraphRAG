@@ -1,0 +1,63 @@
+{
+  "community": 264,
+  "level": 1,
+  "parent": 30,
+  "size": 4,
+  "title": "Barney Stockdale and the Spencer John Gang",
+  "summary": "This community is centered around Barney Stockdale and the Spencer John gang, who are embroiled in criminal activities including burglary and assaults. Stockdale plays a pivotal role as the principal figure orchestrating the gang's operations alongside his wife, Susan Stockdale, and affiliates such as Steve Dixie. The network of relationships demonstrates a significant influence of organized crime in the locale, posing severe implications for community safety and law enforcement.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "BARNEY STOCKDALE",
+      "label": "BARNEY STOCKDALE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Barney Stockdale is a key figure in a narrative involving criminal activities, particularly those related to burglary. He is identified as the immediate principal of Steve Dixie, suggesting a significant role within a broader scheme. Stockdale's cleverness is noted, highlighting his intelligence and potential resourcefulness in navigating criminal undertakings.\n\nHis involvement in these illicit activities is further underscored by indications that he is not just a participant but is also suspec..."
+    },
+    {
+      "id": "SPENCER JOHN GANG",
+      "label": "SPENCER JOHN GANG",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Spencer John gang is a criminal organization linked to Steve Dixie, known for its involvement in various illicit activities. This gang is particularly notorious for engaging in assaults and employing intimidation tactics to exert control and influence. Their reputation within the criminal underworld is marked by a pattern of violent behavior, which has contributed to their infamy in the local community. Through their actions, the Spencer John gang has established itself as a significant pla..."
+    },
+    {
+      "id": "BARNEY",
+      "label": "BARNEY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Barney is the immediate principal of the Spencer John gang and is described as more astute than others in the gang."
+    },
+    {
+      "id": "SUSAN STOCKDALE",
+      "label": "SUSAN STOCKDALE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Susan Stockdale is the wife of Barney Stockdale, who is also aware of the criminal activities connected to their employer."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARNEY",
+      "target": "SPENCER JOHN GANG",
+      "weight": 7.0,
+      "description": "Barney is the principal figure behind the Spencer John gang's activities"
+    },
+    {
+      "source": "BARNEY STOCKDALE",
+      "target": "SUSAN STOCKDALE",
+      "weight": 7.0,
+      "description": "Barney and Susan Stockdale are partners in crime, with Susan being aware of his criminal endeavors"
+    },
+    {
+      "source": "BARNEY STOCKDALE",
+      "target": "SPENCER JOHN GANG",
+      "weight": 5.0,
+      "description": "Barney Stockdale is associated with the Spencer John gang, indicating his involvement in their criminal exploits"
+    }
+  ]
+}

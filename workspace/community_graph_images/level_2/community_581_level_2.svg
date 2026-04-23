@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Investigation Community around Mr. Garcia&#x27;s Murder</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 581 · Original size 6 · Nodes 6 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community is centered on the investigation of the murder of Aloysius Garcia, involving key figures such as Inspector Baynes, the cook, John Scott Eccles, and local constables. The interconnected relationships among these entities illustrate the complexit...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1272.46" y1="931.79" x2="829.80" y2="650.34" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1710.00" y1="1210.00" x2="1272.46" y2="931.79" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="829.80" y1="650.34" x2="742.52" y2="298.39" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="829.80" y1="650.34" x2="129.20" y2="501.37" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="742.52" y1="298.39" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="129.20" y1="501.37" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>INSPECTOR BAYNES | PERSON | degree 9 | Inspector Baynes is a pivotal character who serves as a colleague to Inspector Gregson within the investigative team. He is a dedicated detective who actively collaborates with Sherlock Holmes and Dr. John Watson during their inquiries, particularly involved in a significant case that revolves around the murder of Mr. Garcia. Baynes is not only a law enforcement officer but also a nuanced investigator marked by his own distinctive investigative techniques. Characterized by his astuteness, Insp....</title><circle cx="829.80" cy="650.34" r="17.23" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JOHN SCOTT ECCLES | PERSON | degree 5 | John Scott Eccles is a client seeking advice from Sherlock Holmes regarding his involvement in a potential murder investigation.</title><circle cx="1272.46" cy="931.79" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE COOK | PERSON | degree 5 | The cook associated with Mr. Garcia&#x27;s household is characterized by a notable and remarkable appearance. This individual was present in the house during a critical incident involving a commotion between Colonel and Mrs. Barclay. Following the altercation, the cook is suspected of fleeing the scene, raising questions about their potential involvement in the events that transpired. This combination of traits and actions positions the cook as a significant figure within the context of the incident...</title><circle cx="90.00" cy="180.00" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MELVILLE | PERSON | degree 2 | Melville is a retired brewer and a friend of John Scott Eccles, who hosted him at his house in Kensington.</title><circle cx="1710.00" cy="1210.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CONSTABLE WALTERS | PERSON | degree 2 | Constable Walters is a police officer who pursued the fugitive connected to the Oxshott Mystery, highlighting his involvement in the case.</title><circle cx="742.52" cy="298.39" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CONSTABLE DOWNING | PERSON | degree 2 | Constable Downing is a police officer who was involved in the capture of the suspect in the Oxshott Mystery.</title><circle cx="129.20" cy="501.37" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="852.03" y="654.34" class="label">INSPECTOR BAYNES</text><text x="1291.85" y="935.79" class="label">JOHN SCOTT ECCLES</text><text x="109.82" y="184.00" class="label">THE COOK</text></g>
+</svg>

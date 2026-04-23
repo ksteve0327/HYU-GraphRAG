@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="KENSINGTON">
+      <data key="d0">KENSINGTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">6</data>
+      <data key="d4">Kensington is a prominent district in London, situated near Notting Hill and known for its rich history and vibrant community. This area is characterized by its residential neighborhoods and significant landmarks, making it a notable location in the city. 
+
+Mr. Latimer mentions Kensington as a desired destination for Mr. Melas, highlighting its appeal as a place of interest. Kensington is also connected to various local enterprises, including Morse Hudson and the Harding Brothers, indicating it...</data>
+    </node>
+    <node id="BEPPO">
+      <data key="d0">BEPPO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Beppo is a notorious figure within the Italian community, recognized for his tumultuous past as a skilled sculptor who eventually turned to a life of crime. Initially celebrated for his craftsmanship, Beppo's trajectory took a dark turn when he became embroiled in illegal activities. He is notably involved in a case where he cleverly concealed a black pearl within a bust of Napoleon, attempting to evade capture by law enforcement. This act demonstrates not only his artistic skills but also his ...</data>
+    </node>
+    <node id="NAPOLEON BUSTS">
+      <data key="d0">NAPOLEON BUSTS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The six busts of Napoleon were manufactured by Gelder &amp; Co. and played a crucial role in the hiding and recovery of the black pearl.</data>
+    </node>
+    <node id="BOOK COLLECTOR">
+      <data key="d0">BOOK COLLECTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The elderly deformed man encountered by the narrator is identified as a book collector, known for carrying rare and precious volumes.</data>
+    </node>
+    <edge source="KENSINGTON" target="BEPPO">
+      <data key="d5">7.0</data>
+      <data key="d6">Beppo was involved in a violent incident that is referred to as the Kensington Outrage.</data>
+    </edge>
+    <edge source="KENSINGTON" target="BOOK COLLECTOR">
+      <data key="d5">1.0</data>
+      <data key="d6">The book collector encounters the narrator in Kensington after the latter's observations of the mystery</data>
+    </edge>
+    <edge source="BEPPO" target="NAPOLEON BUSTS">
+      <data key="d5">1.0</data>
+      <data key="d6">Beppo concealed the pearl within one of the Napoleon busts, which were critical to its eventual recovery</data>
+    </edge>
+  </graph>
+</graphml>

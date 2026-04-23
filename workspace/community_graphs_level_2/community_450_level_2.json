@@ -1,0 +1,49 @@
+{
+  "community": 450,
+  "level": 2,
+  "parent": 159,
+  "size": 3,
+  "title": "Secretary's Role in Village Street Context",
+  "summary": "The community centered around the role of the Secretary in management and communication within a village setting showcases the interconnections between the Secretary, the surrounding village street, and the incident with a Ford vehicle. This highlights the critical nature of the Secretary's responsibilities amidst the operational dynamics at play.",
+  "rank": 5.0,
+  "nodes": [
+    {
+      "id": "SECRETARY",
+      "label": "SECRETARY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "The Secretary plays a crucial supportive role, particularly in assisting the Duke during discussions regarding a letter addressed to a boy. This involvement highlights the Secretary's function as a facilitator in communication and decision-making. Furthermore, the Secretary is also associated with the management of correspondence connected to a professor's case, indicating their responsibilities extend beyond direct interactions, encompassing administrative tasks such as handling letters. This ..."
+    },
+    {
+      "id": "VILLAGE STREET",
+      "label": "VILLAGE STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Village street is mentioned as the setting where the Secretary's car almost collides with a Ford, suggesting a peaceful but active atmosphere before the impending crisis."
+    },
+    {
+      "id": "FORD",
+      "label": "FORD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Ford is a vehicle that is mentioned as almost colliding with the Secretary's car, indicating movement and activity in the surrounding area."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SECRETARY",
+      "target": "VILLAGE STREET",
+      "weight": 6.0,
+      "description": "The Secretary's passage through the village street reflects the societal context and environment in which the Baron and Secretary operate, linking them to the locality."
+    },
+    {
+      "source": "SECRETARY",
+      "target": "FORD",
+      "weight": 1.0,
+      "description": "The Secretary's car nearly collides with the Ford, indicating the tension and urgency associated with the Secretary's travel and operational nature in the narrative."
+    }
+  ]
+}

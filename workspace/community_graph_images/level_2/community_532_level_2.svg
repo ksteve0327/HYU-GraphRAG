@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Duke&#x27;s Mystery: The Disappearance of Lord Saltire</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 532 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community is centered around the Duke of Holdernesse and the troubling circumstances surrounding the disappearance of his ten-year-old son, Lord Saltire. Key figures in this community include the Duchess, who is navigating the emotional turmoil of the sit...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="664.04" y1="589.61" x2="728.59" y2="803.53" stroke="rgba(148,163,184,0.42)" stroke-width="4.69" /><line x1="664.04" y1="589.61" x2="90.00" y2="514.20" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="664.04" y1="589.61" x2="673.64" y2="303.27" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="728.59" y1="803.53" x2="1294.67" y2="1086.24" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="728.59" y1="803.53" x2="228.01" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.41" /><line x1="664.04" y1="589.61" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>DUKE | PERSON | degree 16 | The Duke is a nobleman of prominent status, recognized for his tall and stately figure, distinguished by his red beard and commanding presence. He is currently embroiled in a distressing situation concerning the disappearance of his son, James Wilder, and the troubling actions of another son, Lord Saltire. As a devoted father, the Duke seeks to bring Lord Saltire back home from the Fighting Cock Inn, aiming to mitigate the scandal that has arisen from his sons&#x27; behaviors. Deeply affected by th....</title><circle cx="664.04" cy="589.61" r="19.78" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD SALTIRE | PERSON | degree 11 | Lord Saltire, known by his first name Arthur, is the ten-year-old son and legitimate heir of the Duke of Holdernesse. He was initially committed to the Priory School, a decision made by his family. However, shortly after his arrival at the school, Lord Saltire went missing, prompting significant concern from his family and drawing the attention of notable figures, including Sherlock Holmes. As the young master of the household, Lord Saltire&#x27;s disappearance became a pressing issue, with the Du...</title><circle cx="728.59" cy="803.53" r="17.52" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DUCHESS | PERSON | degree 3 | The Duchess is a noblewoman closely tied to a significant storyline, particularly regarding a family crisis marked by the disappearance of her son. In her role, she is depicted as a complex character navigating the challenges that arise from her personal and familial circumstances. As the wife of the Duke, she plays a pivotal role in the dynamics of their relationship, which becomes a focal point after the departure of James Wilder. The narrative encourages the Duke to resume his relationship w...</title><circle cx="673.64" cy="303.27" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FIGHTING COCK INN | GEO | degree 2 | The Fighting Cock Inn is a location mentioned where the Duke&#x27;s son was allegedly last seen, situated about two miles from the Duke&#x27;s park gate.</title><circle cx="90.00" cy="514.20" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MAY 1ST | EVENT | degree 1 | May 1st is the date when Lord Saltire arrived at the Priory School at the beginning of the summer term.</title><circle cx="1294.67" cy="1086.24" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MAY 13TH | EVENT | degree 1 | May 13th is the date when Lord Saltire was last seen before his disappearance.</title><circle cx="228.01" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHEQUE | EVENT | degree 1 | The cheque is a monetary transaction involving payment for the reward offered by the Duke to Sherlock Holmes.</title><circle cx="1710.00" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="688.82" y="593.61" class="label">DUKE</text><text x="751.11" y="807.53" class="label">LORD SALTIRE</text><text x="692.56" y="307.27" class="label">DUCHESS</text></g>
+</svg>

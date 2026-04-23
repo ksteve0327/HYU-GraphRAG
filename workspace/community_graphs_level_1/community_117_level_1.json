@@ -1,0 +1,63 @@
+{
+  "community": 117,
+  "level": 1,
+  "parent": 7,
+  "size": 4,
+  "title": "Holder and Noble Families Banking Community",
+  "summary": "This community focuses around Mr. Holder, a banker facilitating loans for affluent noble families, using valuable artifacts like the Beryl Coronet as collateral. This web of relationships illustrates the interconnectedness of high-value loans and the reliance of noble families on banking services.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "HOLDER",
+      "label": "HOLDER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Mr. Holder is a banker involved in advancing loans to clients, including a noble client seeking a large loan."
+    },
+    {
+      "id": "BERYL CORONET",
+      "label": "BERYL CORONET",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Beryl Coronet is a valuable piece of jewelry with thirty-nine enormous beryls, which serves as collateral for a loan."
+    },
+    {
+      "id": "NOBLE FAMILIES",
+      "label": "NOBLE FAMILIES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Noble families are affluent clients of the banking business to whom large sums have been lent against valuable artifacts."
+    },
+    {
+      "id": "CLERKS",
+      "label": "CLERKS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Clerks are employees in the bank who assist in routine tasks, including bringing in clients."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NOBLE FAMILIES",
+      "target": "HOLDER",
+      "weight": 7.0,
+      "description": "Noble families rely on Mr. Holder's banking services for securing loans."
+    },
+    {
+      "source": "HOLDER",
+      "target": "BERYL CORONET",
+      "weight": 1.0,
+      "description": "Mr. Holder is providing a loan with the Beryl Coronet as security"
+    },
+    {
+      "source": "CLERKS",
+      "target": "HOLDER",
+      "weight": 1.0,
+      "description": "The clerks serve under Mr. Holder, facilitating interactions with clients."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ALICE RUCASTLE">
+      <data key="d0">ALICE RUCASTLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Alice Rucastle is the presumed kidnapped daughter who was mentioned to have gone missing and is potentially held captive.</data>
+    </node>
+    <node id="RUCASTLE">
+      <data key="d0">RUCASTLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Rucastle is connected with the Copper Beeches, likely the mastermind behind the situation involving Alice Rucastle.</data>
+    </node>
+    <node id="SKYLIGHT">
+      <data key="d0">SKYLIGHT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The skylight is a physical feature in the room from which the kidnapped victim, Alice Rucastle, was believed to have escaped.</data>
+    </node>
+    <edge source="ALICE RUCASTLE" target="RUCASTLE">
+      <data key="d5">7.0</data>
+      <data key="d6">Alice Rucastle is the daughter of Mr. Rucastle, who is suspected to be imprisoned</data>
+    </edge>
+    <edge source="ALICE RUCASTLE" target="SKYLIGHT">
+      <data key="d5">7.0</data>
+      <data key="d6">Alice Rucastle escaped through the skylight, which was integral to her disappearance</data>
+    </edge>
+  </graph>
+</graphml>

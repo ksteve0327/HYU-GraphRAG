@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRUNTON">
+      <data key="d0">BRUNTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">20</data>
+      <data key="d3">7</data>
+      <data key="d4">Brunton is a key character in the narrative surrounding the Musgrave family and their enigmatic rituals. Serving as the family's butler, he is portrayed as intelligent and charming, with a reputation reminiscent of a Don Juan, which adds complexity to his personality. His connection to the Musgrave Ritual, a mysterious and historically significant event, raises suspicions about his involvement in the unfolding drama within the household.
+
+Despite his charm and competence, Brunton faced disgrace...</data>
+    </node>
+    <node id="SERVANTS">
+      <data key="d0">SERVANTS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">The servants play an essential role in Holmes's residence, where they assist with matters related to visitors and household management. This group includes various staff members such as butlers, footmen, and maidservants, who are responsible for ensuring the smooth operation of the household. These servants are integral to maintaining daily tasks and accommodating the needs of both residents and guests.
+
+At High Gable, the staff's responsibilities extend beyond routine duties; they are deeply e...</data>
+    </node>
+    <node id="BUREAU">
+      <data key="d0">BUREAU</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">The bureau is a significant piece of furniture that appears in multiple contexts related to Mr. Musgrave's house and the narrator’s room. In the investigation of a murder, it plays a crucial role, serving as a location where key evidence may be found. Specifically, the bureau features both open drawers and a locked cupboard, suggesting that it holds important items that are relevant to the case.
+
+In Mr. Musgrave's house, the bureau is particularly notable for containing family documents. The ch...</data>
+    </node>
+    <node id="JANET TREGELLIS">
+      <data key="d0">JANET TREGELLIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Janet Tregellis is the daughter of the head game-keeper and has recently taken the interest of Brunton.</data>
+    </node>
+    <node id="UNNAMED HOUSE">
+      <data key="d0">UNNAMED HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The "UNNAMED HOUSE" serves as a critical setting marked by significant tension and negotiation, particularly highlighted during a pivotal confrontation. This house is not only a location for intense interactions but also possesses a darker history, as it contains the cellar where the body of Brunton was discovered. The dual role of the house as a site for both crucial exchanges and a burial ground contributes to its ominous atmosphere, underpinning the narrative with themes of conflict and myst...</data>
+    </node>
+    <node id="DISGRACE">
+      <data key="d0">DISGRACE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The state of disrepute that Brunton finds himself in due to his actions concerning the family documents.</data>
+    </node>
+    <node id="MISSING BUTLER">
+      <data key="d0">MISSING BUTLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Brunton is referred to as the missing butler, representing the central mystery of the narrative regarding his fate.</data>
+    </node>
+    <edge source="BRUNTON" target="DISGRACE">
+      <data key="d5">9.0</data>
+      <data key="d6">Brunton's actions related to family documents directly caused his disgrace in front of Mr. Musgrave</data>
+    </edge>
+    <edge source="BRUNTON" target="SERVANTS">
+      <data key="d5">8.0</data>
+      <data key="d6">Brunton, the butler, plays a crucial role among the servants, being the longest-serving and a key figure in household management.</data>
+    </edge>
+    <edge source="BRUNTON" target="UNNAMED HOUSE">
+      <data key="d5">8.0</data>
+      <data key="d6">Brunton worked in the unnamed house as a butler and his death occurred within its premises</data>
+    </edge>
+    <edge source="BRUNTON" target="JANET TREGELLIS">
+      <data key="d5">7.0</data>
+      <data key="d6">Brunton is romantically involved with Janet Tregellis after ending his engagement with Rachel Howells.</data>
+    </edge>
+    <edge source="BRUNTON" target="BUREAU">
+      <data key="d5">7.0</data>
+      <data key="d6">Brunton accessed the bureau to take out family documents, which led to his findings being scrutinized</data>
+    </edge>
+    <edge source="BRUNTON" target="MISSING BUTLER">
+      <data key="d5">1.0</data>
+      <data key="d6">Brunton, as the missing butler, is central to the mystery that unfolds throughout the narrative</data>
+    </edge>
+    <edge source="SERVANTS" target="JANET TREGELLIS">
+      <data key="d5">1.0</data>
+      <data key="d6">Janet Tregellis is also part of the domestic staff at Hurlstone, positioned uniquely as the daughter of the head game-keeper.</data>
+    </edge>
+  </graph>
+</graphml>

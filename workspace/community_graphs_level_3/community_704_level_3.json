@@ -1,0 +1,139 @@
+{
+  "community": 704,
+  "level": 3,
+  "parent": 560,
+  "size": 9,
+  "title": "The Baskerville Mystery: Sir Charles and His Legacy",
+  "summary": "This community centers around the enigmatic figure of Sir Charles Baskerville and his connections to Baskerville Hall, the Baskerville family, and various supernatural elements like the Baskerville demon. The relationships among these entities highlight the intricacies of family, legacy, and the ongoing mystery surrounding Sir Charles's untimely death, intertwined with local legends and supernatural fears.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SIR CHARLES",
+      "label": "SIR CHARLES",
+      "type": "PERSON",
+      "degree": 25,
+      "frequency": 13,
+      "description": "Sir Charles is a prominent, yet tragic character who plays a central role in the mysteries surrounding his mysterious demise, deeply entwined with the legend of the Baskervilles. As a deceased baronet and former owner of Baskerville Hall, Sir Charles is remembered for his kind heart and admirable companionship, forming significant connections with the other characters in the narrative, particularly with Sir Henry, his relative, and the household staff, including Barrymore.\n\nDespite his public d..."
+    },
+    {
+      "id": "BASKERVILLE DEMON",
+      "label": "BASKERVILLE DEMON",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Baskerville demon is considered a supernatural creature associated with fear and terror in the moor area, linked to Sir Charles's death."
+    },
+    {
+      "id": "JAMES DESMOND",
+      "label": "JAMES DESMOND",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "James Desmond is a clergyman and a distant cousin of Sir Charles, positioning him as a potential heir to the Baskerville estate should Sir Henry pass away. He is portrayed as an elderly gentleman, carrying the weight of family heritage tied to the estate. In the context of the legend surrounding the Baskerville estate, particularly its infamous curse, James Desmond is regarded as innocent, suggesting his character is not linked to the ominous reputation that haunts the land. As the next heir, D..."
+    },
+    {
+      "id": "BASKERVILLE FAMILY",
+      "label": "BASKERVILLE FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Baskerville family is central to the mystery and has historical ties to the location and events described."
+    },
+    {
+      "id": "L. L.",
+      "label": "L. L.",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "L. L. is a mysterious woman whose initials are notably tied to a crucial letter concerning the circumstances surrounding Sir Charles's life. This letter plays a pivotal role in understanding the events leading up to his death. It has been suggested that L. L. was a woman Sir Charles intended to meet prior to his untimely demise, indicating that she held significant importance in his life and possibly in the events that transpired. However, the full identity of L. L. remains undisclosed, contrib..."
+    },
+    {
+      "id": "OCTOBER 17TH",
+      "label": "OCTOBER 17TH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A date marked by significant events related to the investigation of Sir Charles's death and the surrounding mystery"
+    },
+    {
+      "id": "GIANT HOUND",
+      "label": "GIANT HOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The giant hound is a mysterious and ominous creature believed to be linked to Sir Charles’s fear and the circumstances of his death."
+    },
+    {
+      "id": "FOOTPRINTS",
+      "label": "FOOTPRINTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Footprints that were found near Sir Charles's body are significant in the investigation, indicating a connection to a mysterious presence."
+    },
+    {
+      "id": "WICKET-GATE",
+      "label": "WICKET-GATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wicket-gate is a specific entry point leading to the moor, playing a role in the investigation of Sir Charles's death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BASKERVILLE FAMILY",
+      "target": "SIR CHARLES",
+      "weight": 9.0,
+      "description": "Sir Charles is a member of the Baskerville family, whose affairs are central to the story"
+    },
+    {
+      "source": "L. L.",
+      "target": "SIR CHARLES",
+      "weight": 8.0,
+      "description": "L. L. is tied to Sir Charles through a mysterious letter that may hold crucial information about his death"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "GIANT HOUND",
+      "weight": 6.0,
+      "description": "Sir Charles was deeply affected by the thought of the giant hound, which contributed to his anxiety and fear."
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "BASKERVILLE DEMON",
+      "weight": 5.0,
+      "description": "Sir Charles's death is shrouded in supernatural speculation related to the Baskerville demon"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "L. L.",
+      "weight": 5.0,
+      "description": "Sir Charles's meeting with L. L. is connected to the events leading up to his death"
+    },
+    {
+      "source": "JAMES DESMOND",
+      "target": "SIR CHARLES",
+      "weight": 4.0,
+      "description": "James Desmond is a distant cousin of Sir Charles and would inherit Baskerville Hall if Sir Henry were to die"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "OCTOBER 17TH",
+      "weight": 4.0,
+      "description": "The ongoing investigation into Sir Charles's death is marked by significant developments on October 17th"
+    },
+    {
+      "source": "SIR CHARLES",
+      "target": "WICKET-GATE",
+      "weight": 3.0,
+      "description": "Sir Charles's investigation involves the wicket-gate, as it is a point of interest in the circumstances surrounding his death"
+    },
+    {
+      "source": "FOOTPRINTS",
+      "target": "SIR CHARLES",
+      "weight": 1.0,
+      "description": "The footprints found near Sir Charles's body are central to the mystery of his death and indicate the existence of a larger threat."
+    }
+  ]
+}

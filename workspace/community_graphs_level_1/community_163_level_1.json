@@ -1,0 +1,35 @@
+{
+  "community": 163,
+  "level": 1,
+  "parent": 14,
+  "size": 2,
+  "title": "Country House and Cabinet Minister",
+  "summary": "The community revolves around the Country House, a significant venue for political gatherings, specifically one involving a cabinet minister. The elaboration of Baron Von Herling's anecdote underscores the socio-political interactions facilitated at this location.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "COUNTRY HOUSE",
+      "label": "COUNTRY HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The country house is where a week-end gathering involving a cabinet minister takes place, significant to Baron Von Herling's anecdote."
+    },
+    {
+      "id": "CABINET MINISTER",
+      "label": "CABINET MINISTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cabinet minister is an unnamed individual hosting the gathering that Baron Von Herling references during his conversation with Von Bork."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CABINET MINISTER",
+      "target": "COUNTRY HOUSE",
+      "weight": 5.0,
+      "description": "The cabinet minister hosted gatherings at the country house, linking their role to the social landscape of the story."
+    }
+  ]
+}

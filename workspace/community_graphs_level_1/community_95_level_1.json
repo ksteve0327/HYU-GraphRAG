@@ -1,0 +1,77 @@
+{
+  "community": 95,
+  "level": 1,
+  "parent": 3,
+  "size": 5,
+  "title": "Hilton Cubitt and Ridling Thorpe Manor",
+  "summary": "The community centers around Mrs. Hilton Cubitt and the tragic events at Ridling Thorpe Manor, exploring the profound consequences of violence in personal relationships. The key entities include Mrs. Cubitt, her husband Hilton, and their daughter Elsie, all of whom are intertwined in a narrative marked by tragedy and its psychological impacts.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MRS. HILTON CUBITT",
+      "label": "MRS. HILTON CUBITT",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Mrs. Hilton Cubitt is a woman who has experienced significant turmoil in her life. She is married to an Englishman, but her past is marked by a serious incident involving Abe Slaney. This past connection has contributed to the complexities of her current situation. \n\nIn a tragic turn of events, Mrs. Hilton Cubitt was involved in a distressing incident where she shot her husband. Following this act, she also shot herself, resulting in severe injuries to herself. This series of events highlights ..."
+    },
+    {
+      "id": "RIDLING THORPE MANOR",
+      "label": "RIDLING THORPE MANOR",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Ridling Thorpe Manor is a significant location in Norfolk, recognized primarily as the residence of Hilton Cubitt and his wife. The manor has garnered notoriety due to a tragic incident involving the couple, specifically concerning Mr. Hilton Cubitt and his wife. This event has marked the estate with an enduring sense of tragedy and intrigue, capturing the interest of those who learn about its history. The combination of its picturesque setting in Norfolk and the dark narrative associated with ..."
+    },
+    {
+      "id": "MRS. CUBITT",
+      "label": "MRS. CUBITT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mrs. Cubitt is the wife of Hilton Cubitt, who played a central role in the distressing events at Ridling Thorpe Manor."
+    },
+    {
+      "id": "ELLSIE",
+      "label": "ELLSIE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Elsie was Mrs. Hilton Cubitt's daughter, found injured by her dead husband."
+    },
+    {
+      "id": "LOCAL SURGEON",
+      "label": "LOCAL SURGEON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The local surgeon is responsible for examining Mrs. Hilton Cubitt's injuries after the shooting incident."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. CUBITT",
+      "target": "RIDLING THORPE MANOR",
+      "weight": 9.0,
+      "description": "Mrs. Cubitt's actions at Ridling Thorpe Manor are crucial to understanding the events that unfolded there."
+    },
+    {
+      "source": "MRS. HILTON CUBITT",
+      "target": "ELLSIE",
+      "weight": 9.0,
+      "description": "Mrs. Hilton Cubitt is the mother of Elsie, who is found injured next to her deceased husband"
+    },
+    {
+      "source": "RIDLING THORPE MANOR",
+      "target": "MRS. HILTON CUBITT",
+      "weight": 8.0,
+      "description": "Mrs. Hilton Cubitt's actions occurred at Ridling Thorpe Manor"
+    },
+    {
+      "source": "LOCAL SURGEON",
+      "target": "MRS. HILTON CUBITT",
+      "weight": 6.0,
+      "description": "The local surgeon examined Mrs. Hilton Cubitt's injuries following the shooting"
+    }
+  ]
+}

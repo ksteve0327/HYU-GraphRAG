@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Josiah Amberley and The Haven Investigation</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 175 · Original size 7 · Nodes 7 · Edges 8</text>
+  <text x="82" y="160" class="summary">The community centers around Josiah Amberley, a character embroiled in a personal crisis due to his wife&#x27;s betrayal, and The Haven, his residence that plays a significant role in the ongoing investigation. Key entities include Dr. Ray Ernest, who shares a con...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="838.34" y1="714.98" x2="1710.00" y2="639.23" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="838.34" y1="714.98" x2="115.53" y2="877.40" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="838.34" y1="714.98" x2="443.23" y2="1206.20" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="838.34" y1="714.98" x2="1029.90" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="838.34" y1="714.98" x2="90.00" y2="214.21" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="838.34" y1="714.98" x2="1353.30" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="90.00" y1="214.21" x2="1029.90" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="115.53" y1="877.40" x2="1353.30" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>JOSIAH AMBERLEY | PERSON | degree 11 | Josiah Amberley is a central character characterized by his miserly nature, unsettling demeanor, and eccentric personality. He is a retired colourman, known for his exacting standards and harsh treatment, particularly towards his wife. His reputation in the local community reflects these traits, as he is viewed as a man who is difficult to please and often displays a cold attitude. Amberley finds himself in a predicament that drives him to seek the help of the famous detective Sherlock Holmes...</title><circle cx="838.34" cy="714.98" r="17.23" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE HAVEN | GEO | degree 4 | The Haven is a multifaceted location that plays a significant role in the investigation involving Mr. Bellamy. It encompasses various descriptions and characteristics that highlight its relevance and significance. Primarily, The Haven is described as a modern house located in Fulworth, featuring a distinct corner tower and a slate roof. This modern architecture is associated with Ian Murdoch, suggesting that it may hold particular importance to him or his story within the investigation. In co...</title><circle cx="1029.90" cy="180.00" r="15.22" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LEWISHAM | GEO | degree 3 | Lewisham is a district that plays a significant role in the narrative involving Josiah Amberley. It is notably mentioned as the location where Sherlock Holmes anticipates meeting with Amberley. This area serves as a backdrop for key events concerning Amberley&#x27;s personal crisis, underscoring its importance in the storyline. The prominence of Lewisham highlights not only its geographical significance but also its relevance to the unfolding drama related to Amberley&#x27;s character and circumstances.</title><circle cx="90.00" cy="214.21" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DR. RAY ERNEST | PERSON | degree 3 | Dr. Ray Ernest is a multifaceted character who navigates the complexities of both medical practice and personal relationships. He is portrayed as a young doctor with a passion for chess, reflecting his strategic thinking and analytical skills. His professional life takes a turn when his family becomes concerned about some mysterious activities, prompting them to engage an investigator. This suggests that Dr. Ray Ernest&#x27;s life may involve elements of intrigue or suspicion, possibly linked to his...</title><circle cx="115.53" cy="877.40" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHESS | EVENT | degree 2 | Chess is the hobby that both Josiah Amberley and Dr. Ray Ernest share, which plays a background role in their interaction.</title><circle cx="1353.30" cy="1210.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BRICKFALL AND AMBERLEY | ORGANIZATION | degree 1 | Brickfall and Amberley is a business that Josiah Amberley was a junior partner of, specializing in artistic materials.</title><circle cx="443.23" cy="1206.20" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DR. ERNEST | PERSON | degree 1 | Dr. Ernest is a young, unmarried doctor who is rumored to have played chess with Amberley and possibly engaged in flirtations with his wife.</title><circle cx="1710.00" cy="639.23" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="860.58" y="718.98" class="label">JOSIAH AMBERLEY</text><text x="1050.12" y="184.00" class="label">THE HAVEN</text><text x="108.92" y="218.21" class="label">LEWISHAM</text><text x="134.45" y="881.40" class="label">DR. RAY ERNEST</text></g>
+</svg>

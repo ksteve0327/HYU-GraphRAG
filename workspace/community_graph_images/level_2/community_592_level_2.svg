@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Sherlock Holmes Community: Dr. Grimesby Roylott and Key Objects</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 592 · Original size 6 · Nodes 6 · Edges 5</text>
+  <text x="82" y="160" class="summary">The community centers around Dr. Grimesby Roylott as a pivotal figure within a narrative investigated by Sherlock Holmes. The interconnections between Dr. Roylott, the mansion he resides in, and significant objects like the ventilator and chair underscore a c...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="572.22" y1="665.72" x2="1111.94" y2="753.62" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="572.22" y1="665.72" x2="90.00" y2="593.93" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="572.22" y1="665.72" x2="553.77" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1111.94" y1="753.62" x2="1710.00" y2="844.22" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="572.22" y1="665.72" x2="264.13" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /></g>
+  <g><g><title>DR. GRIMESBY ROYLOTT | PERSON | degree 11 | Dr. Grimesby Roylott is a significant character within the narrative investigated by Sherlock Holmes. He is portrayed as a large and menacing figure, embodying a threatening presence due to his violent tendencies and unsettling behavior. As the stepfather of Miss Stoner, Roylott&#x27;s suspicious nature raises concerns about his intentions and actions throughout the story. Central to his role is a tragic and ominous fate, as he ultimately meets his demise due to a snake attack. This snake, which he....</title><circle cx="572.22" cy="665.72" r="17.80" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>VENTILATOR | GEO | degree 4 | A feature in Dr. Roylott&#x27;s household that Holmes is concerned about, potentially playing a crucial role in the mystery they are investigating.</title><circle cx="1111.94" cy="753.62" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHAIR | EVENT | degree 3 | The chair is a significant physical object that plays a crucial role in the unfolding events involving two characters, Lucas and a woman, along with its connection to Dr. Roylott&#x27;s sinister intentions. In the context of the struggle between Lucas and the woman, the chair becomes a pivotal item, highlighting the dynamics of their confrontation. It serves as a physical representation of the conflict, indicating how objects can be intertwined with personal tensions and struggles. Moreover, the ch....</title><circle cx="553.77" cy="180.00" r="13.92" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MANSION | GEO | degree 1 | The mansion serves as a critical setting in the narrative, where a confrontation takes place and the gang finds themselves trapped. Specifically, this old mansion is owned by Dr. Grimesby Roylott, making it central to the investigation of the sinister events associated with it. The combination of its historical significance and the dark occurrences amplifies the tension within the storyline, highlighting the mansion not only as a physical location but also as a symbolic representation of entrap...</title><circle cx="90.00" cy="593.93" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WOODEN CHAIR | GEO | degree 1 | A plain wooden chair present in Dr. Grimesby Roylott&#x27;s chamber, which is part of the investigation.</title><circle cx="1710.00" cy="844.22" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TURKISH SLIPPERS | EVENT | degree 1 | The red heelless Turkish slippers worn by Dr. Grimesby Roylott are a notable detail in describing his peculiar appearance at the time of his death</title><circle cx="264.13" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="595.02" y="669.72" class="label">DR. GRIMESBY ROYLOTT</text><text x="1130.85" y="757.62" class="label">VENTILATOR</text><text x="572.69" y="184.00" class="label">CHAIR</text></g>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GODFREY NORTON">
+      <data key="d0">GODFREY NORTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Godfrey Norton is a bachelor set to marry Irene Adler at the Church of St. Monica. He is characterized as a dark, handsome, and dashing lawyer who frequently visits Irene, indicating a close and personal relationship between the two. His connection to Irene Adler is significant, particularly as he is mentioned in relation to a photograph that is sought by a client, underscoring his importance in the context of the ongoing investigation that revolves around Irene and the photograph in question. ...</data>
+    </node>
+    <node id="CHURCH OF ST. MONICA">
+      <data key="d0">CHURCH OF ST. MONICA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Church of St. Monica, located on Edgeware Road, holds notable significance in the context of Irene Adler's narrative. This church is not only a physical location but also a pivotal site for a critical event involving Adler. It is here that an urgent marriage ceremony took place, specifically between Irene Adler and Godfrey Norton. The urgency of the ceremony underscores the importance of their union, marking a noteworthy moment in their relationship and highlighting the church's role in thi...</data>
+    </node>
+    <node id="CLERGYMAN">
+      <data key="d0">CLERGYMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The clergyman is the officiant at the marriage ceremony for Godfrey Norton and Irene Adler at the Church of St. Monica.</data>
+    </node>
+    <node id="INNER TEMPLE">
+      <data key="d0">INNER TEMPLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Inner Temple is an association of barristers in England where Godfrey Norton is likely to work as a lawyer.</data>
+    </node>
+    <node id="TEMPLE">
+      <data key="d0">TEMPLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Temple is the location where Godfrey Norton drives back after leaving the Church of St. Monica.</data>
+    </node>
+    <node id="THE KING">
+      <data key="d0">THE KING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The King is a character referred to in context to the photograph, indicating a royal connection to the case Holmes is working on.</data>
+    </node>
+    <edge source="GODFREY NORTON" target="CHURCH OF ST. MONICA">
+      <data key="d5">15.0</data>
+      <data key="d6">Godfrey Norton is a key figure associated with a marriage ceremony being held at the Church of St. Monica. His sense of urgency to arrive at this location indicates its significance, particularly in relation to an event concerning Irene Adler. The Church of St. Monica serves as the backdrop for this crucial moment in Norton's life, highlighting its importance not only as a venue for the ceremony but also as a pivotal point in the unfolding narrative involving Adler. The combination of these ele...</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="CLERGYMAN">
+      <data key="d5">7.0</data>
+      <data key="d6">The clergyman officiates the marriage between Godfrey Norton and Irene Adler, establishing a significant role</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="TEMPLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Godfrey Norton goes back to the Temple after the marriage ceremony</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="THE KING">
+      <data key="d5">5.0</data>
+      <data key="d6">The King is indirectly connected to Godfrey Norton through the context of the photograph, suggesting a potential conflict or tension regarding the matter.</data>
+    </edge>
+    <edge source="GODFREY NORTON" target="INNER TEMPLE">
+      <data key="d5">1.0</data>
+      <data key="d6">Godfrey Norton works as a lawyer in the Inner Temple, suggesting his professional background</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+{
+  "community": 93,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Hungarian Police Investigation of Mortal Injuries",
+  "summary": "The community centers around the investigation by the Hungarian Police into an event in which two individuals sustained mortal injuries following a quarrel. This relationship highlights the involvement of law enforcement in addressing criminal incidents in Hungary, underscoring the community's focus on public safety and accountability.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HUNGARIAN POLICE",
+      "label": "HUNGARIAN POLICE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Hungarian police are the law enforcement agency responsible for investigating crimes in Hungary."
+    },
+    {
+      "id": "MORTAL INJURIES",
+      "label": "MORTAL INJURIES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The event of both individuals sustaining mortal injuries due to a quarrel leading to their stabbing."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HUNGARIAN POLICE",
+      "target": "MORTAL INJURIES",
+      "weight": 5.0,
+      "description": "Hungarian police investigated the event of mortal injuries resulting from a quarrel."
+    }
+  ]
+}

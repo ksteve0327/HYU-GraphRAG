@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GREGSON">
+      <data key="d0">GREGSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">18</data>
+      <data key="d3">13</data>
+      <data key="d4">Gregson is a prominent character and detective from Scotland Yard, intricately involved in several investigations throughout the story. He is depicted as a professional detective who plays a key role in examining various cases, including notable murders. Among these cases are the mysterious death of Van Jansen and the investigation related to Black Gorgiano. Gregson's relationship with Sherlock Holmes is significant; he often collaborates and engages alongside Holmes in solving crimes. However,...</data>
+    </node>
+    <node id="MAN">
+      <data key="d0">MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity in question is an unspecified man who exhibits contrasting characteristics based on different circumstances. Initially, he is depicted as a hardened adventurer, embodying resilience and a protective nature, particularly demonstrated in his relationship with a little girl. This man appears to take care of the girl, participating in her prayer, which suggests a nurturing and compassionate side, indicative of his ability to connect emotionally with others.
+
+However, this same man is als...</data>
+    </node>
+    <node id="MYSTERIOUS AFFAIR">
+      <data key="d0">MYSTERIOUS AFFAIR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The mysterious affair refers to the incident that led to the examination of the body found in the dining room.</data>
+    </node>
+    <node id="BLACK GORGIANO">
+      <data key="d0">BLACK GORGIANO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Black Gorgiano is a man found dead, notable for his enormous size and the violent nature of his murder</data>
+    </node>
+    <node id="BUZZARDS">
+      <data key="d0">BUZZARDS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Buzzards are large brown birds that signify impending death, appearing ominously over the wanderers.</data>
+    </node>
+    <node id="LITTLE GIRL">
+      <data key="d0">LITTLE GIRL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The little girl is a cheerful child who wonders about the creation of the country and initiates a prayer.</data>
+    </node>
+    <node id="DINING ROOM">
+      <data key="d0">DINING ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dining room is the scene of the mysterious affair being investigated.</data>
+    </node>
+    <node id="THE YARD">
+      <data key="d0">THE YARD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Yard refers to Scotland Yard, the headquarters of the Metropolitan Police Service in London, suggesting a connection to law enforcement activities.</data>
+    </node>
+    <edge source="GREGSON" target="BLACK GORGIANO">
+      <data key="d5">9.0</data>
+      <data key="d6">Gregson is investigating the murder of Black Gorgiano, leading to their direct relation in the context of the case</data>
+    </edge>
+    <edge source="GREGSON" target="MAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Gregson is investigating the case related to the man who has been found dead</data>
+    </edge>
+    <edge source="GREGSON" target="MYSTERIOUS AFFAIR">
+      <data key="d5">6.0</data>
+      <data key="d6">Gregson is investigating the mysterious affair that took place in the dining room</data>
+    </edge>
+    <edge source="GREGSON" target="THE YARD">
+      <data key="d5">1.0</data>
+      <data key="d6">Gregson's character indicates a strong affiliation with The Yard as he handles the arrest and investigation of Gennaro.</data>
+    </edge>
+    <edge source="MAN" target="MYSTERIOUS AFFAIR">
+      <data key="d5">9.0</data>
+      <data key="d6">The man is directly involved in the mysterious affair as the deceased individual found in the dining room</data>
+    </edge>
+    <edge source="MAN" target="LITTLE GIRL">
+      <data key="d5">7.0</data>
+      <data key="d6">The man is the protector of the little girl, taking care of her during their journey and participating in prayer together.</data>
+    </edge>
+    <edge source="MAN" target="BUZZARDS">
+      <data key="d5">3.0</data>
+      <data key="d6">The man's awareness of the buzzards and their ominous presence suggests a connection to the themes of mortality and survival.</data>
+    </edge>
+    <edge source="MYSTERIOUS AFFAIR" target="DINING ROOM">
+      <data key="d5">8.0</data>
+      <data key="d6">The mysterious affair occurred in the dining room, which is central to the investigation</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,63 @@
+{
+  "community": 495,
+  "level": 2,
+  "parent": 187,
+  "size": 4,
+  "title": "Arthur Conan Doyle and Sherlock Holmes Community",
+  "summary": "This community is centered around renowned author Arthur Conan Doyle and his iconic creation, Sherlock Holmes. The intricate relationships among Doyle, his literary works, and associated characters, such as Woodhouse and locations like Cadogen West, illustrate a vivid network within the realm of detective fiction.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "ARTHUR CONAN DOYLE",
+      "label": "ARTHUR CONAN DOYLE",
+      "type": "PERSON",
+      "degree": 24,
+      "frequency": 39,
+      "description": "Arthur Conan Doyle was a British author and physician renowned for his pivotal role in the development of detective fiction. He is best known for creating the iconic detective character Sherlock Holmes, whose adventures captivated readers and set a standard in the genre. Doyle's contributions include a multitude of stories, novels, and cases that showcase the investigative prowess of Holmes alongside his loyal companion, Dr. John Watson.\n\nDoyle initially introduced Sherlock Holmes in his novel ..."
+    },
+    {
+      "id": "CADOGEN WEST",
+      "label": "CADOGEN WEST",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Cadogen West is a location mentioned in a telegram from Mycroft indicating a meeting about an urgent matter."
+    },
+    {
+      "id": "WOODHOUSE",
+      "label": "WOODHOUSE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Woodhouse is another individual mentioned that might have a motive against Sherlock Holmes, reinforcing the theme of danger and criminal interest in his life."
+    },
+    {
+      "id": "THE ADVENTURE OF THE LION'S MANE",
+      "label": "THE ADVENTURE OF THE LION'S MANE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Adventure of the Lion's Mane is the title of the story around which this narrative revolves."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ARTHUR CONAN DOYLE",
+      "target": "THE ADVENTURE OF THE LION'S MANE",
+      "weight": 9.0,
+      "description": "Arthur Conan Doyle is the author of \"The Adventure of the Lion's Mane,\" hence directly related."
+    },
+    {
+      "source": "ARTHUR CONAN DOYLE",
+      "target": "CADOGEN WEST",
+      "weight": 4.0,
+      "description": "Cadogen West is a significant location related to the events in the story written by Arthur Conan Doyle."
+    },
+    {
+      "source": "WOODHOUSE",
+      "target": "ARTHUR CONAN DOYLE",
+      "weight": 4.0,
+      "description": "Woodhouse is another character included in Arthur Conan Doyle's narrative related to potential malevolent intentions towards Holmes."
+    }
+  ]
+}

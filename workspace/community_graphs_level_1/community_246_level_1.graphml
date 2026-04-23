@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MYSTERY">
+      <data key="d0">MYSTERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">15</data>
+      <data key="d3">5</data>
+      <data key="d4">The "MYSTERY" encompasses a complex narrative steeped in suspense and intrigue, primarily revolving around the suspicious death of Adair and the underlying circumstances that contribute to the investigation. The central theme of this mystery is intertwined with murder and the potential for theft, which Sherlock Holmes meticulously explores throughout the story.
+
+The plot thickens as details emerge surrounding the death of Sir James Walter, which serves as a pivotal point in understanding the ov...</data>
+    </node>
+    <node id="MUSGRAVE">
+      <data key="d0">MUSGRAVE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">Musgrave is a character deeply entwined in a complex mystery that revolves around an old family custom and significant historical relics. Possessing specialized knowledge, Musgrave engages in discussions that illuminate the historical context and implications of the royal relics that are central to the unfolding events. This character's insights are not only valuable in understanding the relics themselves but also shed light on the disappearances tied to these relics and the rituals linked to t...</data>
+    </node>
+    <node id="ADAIR">
+      <data key="d0">ADAIR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Adair was a young man found dead in his room with no apparent motive for murder and significant amounts of cash present.</data>
+    </node>
+    <node id="HOWELLS">
+      <data key="d0">HOWELLS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Howells is a young woman who played a significant role in the intricate mystery surrounding Brunton's disappearance. Described as devoted to Brunton, her connection to him suggests that she may have been involved in his plans prior to his vanishing. Additionally, Howells is identified as a maid, indicating her lower social standing in comparison to those investigating the case. This maid's involvement is crucial to the unfolding mystery that Musgrave and others are attempting to solve, hinting ...</data>
+    </node>
+    <node id="PARK LANE">
+      <data key="d0">PARK LANE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Park Lane is a notable street located in London, primarily known for its historical significance due to the murder of the Honourable Ronald Adair. This tragic event, which took place on the thoroughfare, generated considerable public attention and speculation, reflecting the high-profile nature of the case.
+
+At the time of his death, Ronald Adair resided at the address 427 Park Lane, where he lived with his mother and sister. The murder itself took place within this context, adding a layer of i...</data>
+    </node>
+    <node id="SERVANT">
+      <data key="d0">SERVANT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The servant heard Adair return home and later was involved in the discovery of his body when the door was found locked.</data>
+    </node>
+    <node id="CLUB">
+      <data key="d0">CLUB</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The club is where Adair spent the evening before his death, leading to speculation about his activities such as gambling.</data>
+    </node>
+    <node id="LIGHT">
+      <data key="d0">LIGHT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The light of the lantern is used to illuminate the scene, aiding the investigation and revealing critical details surrounding the death.</data>
+    </node>
+    <node id="OAK">
+      <data key="d0">OAK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The oak is a significant tree mentioned in relation to the Musgrave Ritual, serving as one of the reference points for the mystery.</data>
+    </node>
+    <node id="ELM">
+      <data key="d0">ELM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The elm is another significant tree related to the Musgrave Ritual, although it was struck by lightning and cut down years prior to the events discussed.</data>
+    </node>
+    <edge source="MYSTERY" target="ADAIR">
+      <data key="d5">10.0</data>
+      <data key="d6">The Park Lane Mystery is centered around the murder of Adair, whose death remains unexplained</data>
+    </edge>
+    <edge source="MYSTERY" target="PARK LANE">
+      <data key="d5">8.0</data>
+      <data key="d6">The events of the mystery took place on Park Lane, contributing to the overall perplexing situation</data>
+    </edge>
+    <edge source="MYSTERY" target="MUSGRAVE">
+      <data key="d5">8.0</data>
+      <data key="d6">Musgrave is deeply involved in solving the mystery that centers around the Musgrave Ritual and its potential implications</data>
+    </edge>
+    <edge source="MYSTERY" target="OAK">
+      <data key="d5">7.0</data>
+      <data key="d6">The oak tree serves as a fixed reference point in understanding the mystery connected to the Musgrave Ritual</data>
+    </edge>
+    <edge source="MYSTERY" target="HOWELLS">
+      <data key="d5">6.0</data>
+      <data key="d6">The mystery involves both Howells and the significance of the Musgrave Ritual in relation to her fate</data>
+    </edge>
+    <edge source="MYSTERY" target="ELM">
+      <data key="d5">4.0</data>
+      <data key="d6">The elm tree, though no longer present, is referenced in the context of the mystery surrounding the Musgrave Ritual</data>
+    </edge>
+    <edge source="MUSGRAVE" target="HOWELLS">
+      <data key="d5">5.0</data>
+      <data key="d6">Musgrave believes that understanding the Musgrave Ritual will clarify the fate of both Brunton and Howells</data>
+    </edge>
+    <edge source="MUSGRAVE" target="LIGHT">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Musgrave used the light from the taper to examine the paper taken from the bureau</data>
+    </edge>
+    <edge source="ADAIR" target="PARK LANE">
+      <data key="d5">9.0</data>
+      <data key="d6">Adair was murdered at his residence located on Park Lane, where his body was discovered</data>
+    </edge>
+    <edge source="ADAIR" target="SERVANT">
+      <data key="d5">6.0</data>
+      <data key="d6">The servant's actions led to the discovery of Adair's body, indicating her connection to the event</data>
+    </edge>
+    <edge source="ADAIR" target="CLUB">
+      <data key="d5">5.0</data>
+      <data key="d6">Adair's activities at the club are relevant as they set the context for his behavior and possible motivations before his death</data>
+    </edge>
+  </graph>
+</graphml>

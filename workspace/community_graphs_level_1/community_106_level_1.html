@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 106 - The Red-Headed League and Its Intrigues</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 106 - The Red-Headed League and Its Intrigues</h1>
+    <div class="meta">Level 1 · Community 106 · Original size 11 · Rendered nodes 11 · Rendered edges 14 · Rank 7.50</div>
+    <p class="summary">The community revolves around the fictional entity, the Red-Headed League, which features a central character, Jabez Wilson, embroiled in a quirky mystery investigated by Sherlock Holmes. The League, primarily aimed at aiding men with red hair, creates a web of relationships that include other key figures such as Duncan Ross, Vincent Spaulding, and the Morning Chronicle, each contributing to the unfolding narrative of deception and intrigue.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 106, "level": 1, "parent": 4, "size": 11, "title": "The Red-Headed League and Its Intrigues", "summary": "The community revolves around the fictional entity, the Red-Headed League, which features a central character, Jabez Wilson, embroiled in a quirky mystery investigated by Sherlock Holmes. The League, primarily aimed at aiding men with red hair, creates a web of relationships that include other key figures such as Duncan Ross, Vincent Spaulding, and the Morning Chronicle, each contributing to the unfolding narrative of deception and intrigue.", "rank": 7.5, "nodes": [{"id": "JABEZ WILSON", "label": "JABEZ WILSON", "type": "PERSON", "degree": 11, "frequency": 6, "description": "Jabez Wilson is a notable character who plays a central role in the narrative surrounding the enigmatic Red-Headed League. He is depicted as a stout, florid-faced individual with distinctive red hair, which adds to his unique character profile. Wilson operates a small pawnbroking business in Coburg Square, where he finds himself drawn into an unusual predicament after responding to an advertisement for a vacancy with the Red-Headed League.\n\nSeeking assistance from the renowned detective Sherloc..."}, {"id": "RED-HEADED LEAGUE", "label": "RED-HEADED LEAGUE", "type": "ORGANIZATION", "degree": 10, "frequency": 4, "description": "The Red-Headed League is a unique organization linked to a peculiar case being investigated by the famous detective Sherlock Holmes. It was established for the specific purpose of benefiting men with red hair, providing them with job opportunities that involved nominal services. The League was created following the bequest of Ezekiah Hopkins, who instituted it to offer salaries to individuals with this distinctive hair color.\n\nThe Red-Headed League became notably associated with a prank involvi..."}, {"id": "SAXE-COBURG SQUARE", "label": "SAXE-COBURG SQUARE", "type": "GEO", "degree": 5, "frequency": 3, "description": "Saxe-Coburg Square is a small, somewhat neglected area situated in London, recognized for its connection to a notable tale involving a red-headed league, which references an intriguing case of crime and deception. This square is primarily identified as the location of Jabez Wilson's business, where significant events in the narrative unfold. Moreover, it serves as a critical point through which suspected thieves may maneuver during their attempted theft, highlighting its importance in the story..."}, {"id": "DUNCAN ROSS", "label": "DUNCAN ROSS", "type": "PERSON", "degree": 4, "frequency": 4, "description": "Duncan Ross is a central figure associated with the enigmatic Red-headed League, an organization featured in Sir Arthur Conan Doyle's Sherlock Holmes stories. Within this context, Duncan Ross serves multiple roles. He is mentioned as a name that is unfamiliar to Mr. Wilson when he consults others about the League, suggesting that his identity and the organization itself evoke curiosity and intrigue among those not well-acquainted with their operations.\n\nAdditionally, Duncan Ross is identified a..."}, {"id": "THE RED-HEADED LEAGUE", "label": "THE RED-HEADED LEAGUE", "type": "EVENT", "degree": 4, "frequency": 1, "description": "The Red-Headed League is a fictional organization in a mystery that Sherlock Holmes investigates, which revolves around a curious case involving a client with red hair."}, {"id": "VINCENT SPAULDING", "label": "VINCENT SPAULDING", "type": "PERSON", "degree": 2, "frequency": 4, "description": "Vincent Spaulding serves as the assistant to Jabez Wilson, a key character who supports Wilson's endeavors, particularly in relation to a job vacancy. He actively aids in the application process for a position with the League of the Red-headed Men. Demonstrating both initiative and ambition, Spaulding expresses his willingness to work for half wages, driven by a desire to learn the business and gain valuable experience. \n\nIn addition, Spaulding shows interest in the unique opportunity presented..."}, {"id": "THE LEAGUE", "label": "THE LEAGUE", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "The League is the organization for which Jabez Wilson is applying for a vacancy, involved in the propagation and spread of red-haired individuals."}, {"id": "MORNING CHRONICLE", "label": "MORNING CHRONICLE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Morning Chronicle is a newspaper where the advertisement for the Red-headed League was published."}, {"id": "OCTOBER 9, 1890", "label": "OCTOBER 9, 1890", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The date when the Red-headed League was officially dissolved, as stated on the notice that Jabez Wilson found."}, {"id": "ENCYCLOPAEDIA BRITANNICA", "label": "ENCYCLOPAEDIA BRITANNICA", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The Encyclopaedia Britannica is the work that Jabez Wilson was hired to copy out while working for the Red-headed League."}, {"id": "WILLIAM MORRIS", "label": "WILLIAM MORRIS", "type": "PERSON", "degree": 1, "frequency": 1, "description": "William Morris was a solicitor who vacated a room formerly used by Jabez Wilson for his business"}], "edges": [{"source": "JABEZ WILSON", "target": "RED-HEADED LEAGUE", "weight": 26.0, "description": "Jabez Wilson is a character who becomes entangled in the peculiar circumstances surrounding the Red-Headed League, an organization that offers services to red-headed men. He approached the famous detective, Sherlock Holmes, seeking guidance on several strange events associated with this enigmatic league.\n\nInitially, Wilson was excited to apply for membership in the Red-Headed League, believing that his red hair qualified him for their unique opportunities. After joining the league, he was assig..."}, {"source": "JABEZ WILSON", "target": "VINCENT SPAULDING", "weight": 26.0, "description": "Vincent Spaulding serves as the assistant to Jabez Wilson, playing a significant role in his professional endeavors. He highlighted an advertisement related to the Red-headed League to Jabez, which ultimately led to Wilson securing a position there. Throughout Wilson's involvement with the Red-headed League, Spaulding provided encouragement and support, fostering Wilson's confidence during this period.\n\nDespite the inherent challenges that accompany their working relationship, Jabez Wilson hold..."}, {"source": "JABEZ WILSON", "target": "DUNCAN ROSS", "weight": 21.0, "description": "Jabez Wilson, a man known for his distinctive red hair, was evaluated by Duncan Ross for a job vacancy. This opportunity arose from an advertisement concerning the establishment known as the Red-headed League. The League, seemingly a peculiar organization, had posted an offer that attracted Jabez's attention due to its association with his unique hair color. Following his evaluation, Duncan Ross ultimately hired Jabez Wilson to work at the Red-headed League. The selection process highlighted Wi..."}, {"source": "JABEZ WILSON", "target": "SAXE-COBURG SQUARE", "weight": 14.0, "description": "Jabez Wilson is a notable figure whose business is situated in Saxe-Coburg Square, establishing a direct connection to this location. He operates a shop in the square, which serves as the backdrop for various events in his professional life. One significant incident is his search for assistance related to the mysterious organization known as the Red-headed League. \n\nThis connection to Saxe-Coburg Square emphasizes the importance of the area not only as the location of his business but also as a..."}, {"source": "DUNCAN ROSS", "target": "RED-HEADED LEAGUE", "weight": 13.0, "description": "Duncan Ross is a key figure associated with the Red-headed League, serving as the primary point of contact for individuals applying to the organization, as highlighted in the league's advertisement. He holds the position of manager within the Red-headed League, having employed Jabez Wilson, who is notably mentioned in relation to the league's activities. While Duncan Ross's role is primarily defined through his managerial responsibilities and as an applicant liaison, there remains some ambiguit..."}, {"source": "JABEZ WILSON", "target": "THE LEAGUE", "weight": 8.0, "description": "Jabez Wilson is applying for a vacancy in The League and is considered a suitable candidate due to his red hair."}, {"source": "SAXE-COBURG SQUARE", "target": "THE RED-HEADED LEAGUE", "weight": 7.0, "description": "Saxe-Coburg Square is the location significant to the story of the Red-Headed League and the corresponding investigation by Holmes."}, {"source": "MORNING CHRONICLE", "target": "RED-HEADED LEAGUE", "weight": 6.0, "description": "The advertisement for the Red-headed League was published in The Morning Chronicle, making the paper integral to the League's operations."}, {"source": "DUNCAN ROSS", "target": "VINCENT SPAULDING", "weight": 5.0, "description": "Duncan Ross interacts with Vincent Spaulding while filling the vacancy and seeking applicants."}, {"source": "RED-HEADED LEAGUE", "target": "OCTOBER 9, 1890", "weight": 5.0, "description": "The Red-headed League was dissolved on October 9, 1890, making the date significant to its history"}, {"source": "WILLIAM MORRIS", "target": "RED-HEADED LEAGUE", "weight": 5.0, "description": "William Morris's connection to the Red-headed League is through his use of the room previously occupied by Jabez Wilson"}, {"source": "DUNCAN ROSS", "target": "THE LEAGUE", "weight": 1.0, "description": "Duncan Ross is associated with The League, managing the hiring process to fill the vacancy."}, {"source": "RED-HEADED LEAGUE", "target": "ENCYCLOPAEDIA BRITANNICA", "weight": 1.0, "description": "The Red-headed League engaged Jabez Wilson to copy out the Encyclopaedia Britannica"}, {"source": "JABEZ WILSON", "target": "THE RED-HEADED LEAGUE", "weight": 1.0, "description": "Jabez Wilson is the client central to the investigation of the Red-Headed League, directly linking him to its mysteries."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

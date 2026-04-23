@@ -1,0 +1,237 @@
+{
+  "community": 191,
+  "level": 1,
+  "parent": 19,
+  "size": 16,
+  "title": "Vermissa Community and the Society of Freemen",
+  "summary": "The community of Vermissa is significantly influenced by the clandestine Society of Freemen, known for its violent activities. This group has created a climate of fear and unrest within Vermissa, a district marked by industrial wealth and severe social challenges. Key incidents, including targeted violence against individuals and a recent murder job, underscore the ongoing impact of the Society's criminal activities.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SOCIETY OF FREEMEN",
+      "label": "SOCIETY OF FREEMEN",
+      "type": "ORGANIZATION",
+      "degree": 13,
+      "frequency": 2,
+      "description": "The Society of Freemen is a clandestine organization recognized for its involvement in violent actions directed towards individuals, driven by a strong sense of loyalty and a pursuit of revenge. This group exerts considerable influence in the district of Vermissa, where it is known for employing fear and intimidation as primary methods of control. The Society engages in various violent criminal activities, which serve to reinforce its governance and dominance within the region. Through these al..."
+    },
+    {
+      "id": "VERMISSA",
+      "label": "VERMISSA",
+      "type": "GEO",
+      "degree": 12,
+      "frequency": 9,
+      "description": "Vermissa is a complex and multifaceted district in the United States, characterized by its significant industrial presence, particularly in coal and iron mining within the nearby valleys. As the largest town along the mining line, it is populated primarily by miners, who often live in conditions described as mean and squalid, starkly contrasting with the town's industrial prosperity.\n\nDespite its economic base, Vermissa faces severe social challenges, primarily due to the activities of the Soci..."
+    },
+    {
+      "id": "MURDER JOB",
+      "label": "MURDER JOB",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The murder job refers to the premeditated attack on the mine manager and the engineer at Crow Hill, marked by violence and chaos."
+    },
+    {
+      "id": "SCOURERS",
+      "label": "SCOURERS",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Scowrers are known as a gang of murderers and are feared in the region"
+    },
+    {
+      "id": "ANDREWS",
+      "label": "ANDREWS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Andrews is a young man characterized by his involvement in a murder job, where he exhibits aggressive behavior, particularly against the mine manager during"
+    },
+    {
+      "id": "JACK MCGINTY",
+      "label": "JACK MCGINTY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jack McGinty is the boss of the Union House, a saloon in Vermissa, whose reputation is well-known across the country"
+    },
+    {
+      "id": "CROW HILL MINE",
+      "label": "CROW HILL MINE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Crow Hill mine is the site of a recent brutal murder which has intensified conflict in the region."
+    },
+    {
+      "id": "GILMERTON",
+      "label": "GILMERTON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Gilmerton is a district where the tensions among miners and mine owners have escalated to violence."
+    },
+    {
+      "id": "COAL DISTRICTS",
+      "label": "COAL DISTRICTS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Coal districts refer to regions associated with coal production and mining, linked to Mr. Douglas's past."
+    },
+    {
+      "id": "POLICEMAN HUNT",
+      "label": "POLICEMAN HUNT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Policeman Hunt was a victim of violence perpetrated by the Society of Freemen while attempting to uphold the law."
+    },
+    {
+      "id": "POLICEMAN EVANS",
+      "label": "POLICEMAN EVANS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Policeman Evans was similarly a victim of the Society of Freemen's violent actions against law enforcement."
+    },
+    {
+      "id": "MRS. LARBEY",
+      "label": "MRS. LARBEY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Larbey was shot by members of the Society of Freemen while caring for her injured husband."
+    },
+    {
+      "id": "ELDER JENKINS",
+      "label": "ELDER JENKINS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Elder Jenkins was murdered by the Society of Freemen as part of their campaign of terror."
+    },
+    {
+      "id": "JAMES MURDOCH",
+      "label": "JAMES MURDOCH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "James Murdoch was mutilated during the violent acts committed by the Society of Freemen."
+    },
+    {
+      "id": "STAPHOUSE FAMILY",
+      "label": "STAPHOUSE FAMILY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Staphouse family was targeted and blown up by the Society of Freemen in their terror campaign."
+    },
+    {
+      "id": "STENDALS",
+      "label": "STENDALS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Stendals were murdered as part of the violent actions associated with the Society of Freemen."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANDREWS",
+      "target": "MURDER JOB",
+      "weight": 9.0,
+      "description": "Andrews played a key role in the murder job by actively participating in the shooting of the mine manager"
+    },
+    {
+      "source": "VERMISSA",
+      "target": "SCOURERS",
+      "weight": 8.0,
+      "description": "The Scowrers, a notorious gang, are associated with criminal activities in Vermissa"
+    },
+    {
+      "source": "SOCIETY OF FREEMEN",
+      "target": "VERMISSA",
+      "weight": 8.0,
+      "description": "The Society of Freemen maintains a reign of terror over the district of Vermissa, impacting its citizens significantly."
+    },
+    {
+      "source": "POLICEMAN HUNT",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "Policeman Hunt was shot due to his efforts to arrest members of the Society of Freemen, showing their violent response to law enforcement."
+    },
+    {
+      "source": "POLICEMAN EVANS",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "Policeman Evans was also targeted and killed by the Society of Freemen while enforcing the law."
+    },
+    {
+      "source": "ELDER JENKINS",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "Elder Jenkins was murdered by the Society of Freemen, highlighting their violent reign of terror."
+    },
+    {
+      "source": "JAMES MURDOCH",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "James Murdoch was mutilated during violent acts by the Society of Freemen."
+    },
+    {
+      "source": "STAPHOUSE FAMILY",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "The Staphouse family was blown up by members of the Society of Freemen, exemplifying their brutal methods."
+    },
+    {
+      "source": "MRS. LARBEY",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 7.0,
+      "description": "Mrs. Larbey was a victim of the Society of Freemen, showing the indiscriminate violence of the organization against community members."
+    },
+    {
+      "source": "VERMISSA",
+      "target": "JACK MCGINTY",
+      "weight": 6.0,
+      "description": "Jack McGinty runs the Union House, a notable establishment in Vermissa"
+    },
+    {
+      "source": "VERMISSA",
+      "target": "MURDER JOB",
+      "weight": 6.0,
+      "description": "The murder job took place near Vermissa, affecting the miners who lived in the town"
+    },
+    {
+      "source": "GILMERTON",
+      "target": "CROW HILL MINE",
+      "weight": 6.0,
+      "description": "The Crow Hill mine is located in Gilmerton, where tensions and actions against mine workers are taking place."
+    },
+    {
+      "source": "VERMISSA",
+      "target": "COAL DISTRICTS",
+      "weight": 5.0,
+      "description": "Vermissa is known for its coal districts, which play a significant role in the socio-economic backdrop of the narrative"
+    },
+    {
+      "source": "VERMISSA",
+      "target": "GILMERTON",
+      "weight": 4.0,
+      "description": "Vermissa is mentioned as a site of retaliation, emphasizing the location's involvement in the conflict of Gilmerton."
+    },
+    {
+      "source": "JACK MCGINTY",
+      "target": "SCOURERS",
+      "weight": 1.0,
+      "description": "Jack McGinty is mentioned in connection with the Scowrers, which raises concerns among locals"
+    },
+    {
+      "source": "STENDALS",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 1.0,
+      "description": "The Stendals were murdered in the campaign of violence perpetrated by the Society of Freemen."
+    }
+  ]
+}

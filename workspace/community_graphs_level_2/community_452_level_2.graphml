@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RED CIRCLE">
+      <data key="d0">RED CIRCLE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The Red Circle is a Neapolitan secret society that Gennaro was once a member of, known for its oaths, secrets, and involvement in criminal activities including blackmail and murder.</data>
+    </node>
+    <node id="CASTALOTTE">
+      <data key="d0">CASTALOTTE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Castalotte is a dear friend of Gennaro and his wife who was targeted by the Red Circle for refusing to yield to threats and exposing them to the police.</data>
+    </node>
+    <node id="EXPLOSION PLAN">
+      <data key="d0">EXPLOSION PLAN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The planned explosion of Castalotte's house as a punishment sanctioned by the Red Circle for his refusal to submit to threats.</data>
+    </node>
+    <node id="ALLEGATIONS OF BLACKMAIL">
+      <data key="d0">ALLEGATIONS OF BLACKMAIL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The allegations of blackmail against the rich Italians made by the Red Circle, which included threats of violence for financial gain.</data>
+    </node>
+    <edge source="RED CIRCLE" target="ALLEGATIONS OF BLACKMAIL">
+      <data key="d5">7.0</data>
+      <data key="d6">The Red Circle was involved in the allegations of blackmail against rich Italians as part of their criminal operations</data>
+    </edge>
+    <edge source="RED CIRCLE" target="CASTALOTTE">
+      <data key="d5">6.0</data>
+      <data key="d6">Castalotte was targeted by the Red Circle for his refusal to comply with their demands</data>
+    </edge>
+    <edge source="RED CIRCLE" target="EXPLOSION PLAN">
+      <data key="d5">1.0</data>
+      <data key="d6">The explosion plan was a violent action decided by the Red Circle to instill fear and punishment</data>
+    </edge>
+    <edge source="CASTALOTTE" target="EXPLOSION PLAN">
+      <data key="d5">6.0</data>
+      <data key="d6">Castalotte was the intended target of an explosion plan as part of the Red Circle's retaliation against his actions</data>
+    </edge>
+  </graph>
+</graphml>

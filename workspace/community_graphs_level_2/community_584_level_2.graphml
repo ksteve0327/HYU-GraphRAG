@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MISS BURNET">
+      <data key="d0">MISS BURNET</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Miss Burnet is a pivotal figure in the investigation conducted by Sherlock Holmes and Dr. John Watson. She serves as the governess to the Henderson children, providing her with a unique insight into the household dynamics and the events that have unfolded within it. As an Englishwoman of approximately forty years of age, Miss Burnet’s role transcends that of a mere caretaker; she is central to understanding the mysterious circumstances surrounding the Henderson family. Her experience and perspe...</data>
+    </node>
+    <node id="CHILDREN">
+      <data key="d0">CHILDREN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Children are an integral part of the caravan, symbolizing family units that are embarking on a journey toward a new life in the West. This indicates that families are seeking opportunities and safety in this new territory, highlighting the importance of children within these familial structures during times of transition and hardship. Additionally, the term "children" is specifically referenced in the context of a soldier, who is observed to have at least two offspring. This suggests a personal...</data>
+    </node>
+    <node id="THE GAPS">
+      <data key="d0">THE GAPS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The phrase "the gaps are closing" indicates the progression of the investigation into Miss Burnet's situation and the actions being taken to apprehend Henderson.</data>
+    </node>
+    <edge source="MISS BURNET" target="CHILDREN">
+      <data key="d5">7.0</data>
+      <data key="d6">Miss Burnet is the governess for Henderson's daughters, directly responsible for their care and education.</data>
+    </edge>
+    <edge source="MISS BURNET" target="THE GAPS">
+      <data key="d5">6.0</data>
+      <data key="d6">The closing gaps in the investigation are directly related to Miss Burnet’s situation and the urgency to protect her</data>
+    </edge>
+  </graph>
+</graphml>

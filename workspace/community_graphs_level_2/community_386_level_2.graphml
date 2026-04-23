@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JAMES WINDIBANK">
+      <data key="d0">JAMES WINDIBANK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">James Windibank is a character characterized by his cold-blooded demeanor and suspected involvement in wrongful activities surrounding the case of Miss Sutherland, specifically concerning his stepdaughter, Mary Sutherland. As her stepfather, he displays a notable concern regarding the ongoing investigation led by the renowned detective Sherlock Holmes, suggesting that he is deeply invested in the matter at hand.
+
+Windibank's deceitful nature is highlighted by his actions to obstruct Mary’s pote...</data>
+    </node>
+    <node id="MISS SUTHERLAND">
+      <data key="d0">MISS SUTHERLAND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Miss Sutherland is a young lady embroiled in a complex situation involving Mr. Windibank, with whom she shares a complicated relationship. Central to her predicament is her stepfather's manipulative scheme designed to prevent her from marrying, thereby ensuring that she continues to receive financial support. This scheme reflects the controlling nature of her stepfather and adds layers to Miss Sutherland's circumstances, highlighting her struggles for autonomy and the impact of familial relatio...</data>
+    </node>
+    <node id="WESTHOUSE &amp; MARBANK">
+      <data key="d0">WESTHOUSE &amp; MARBANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Westhouse &amp; Marbank is a claret importing company situated on Fenchurch Street, noteworthy for its connection to the narrator's father, who is employed there. The firm plays a significant role in a broader investigation as it employs James Windibank, whose identity was verified through confirmation provided by the company. This dual relevance highlights Westhouse &amp; Marbank not only as a business engaged in the importation of claret but also as an essential entity in an investigative context rel...</data>
+    </node>
+    <edge source="JAMES WINDIBANK" target="MISS SUTHERLAND">
+      <data key="d5">8.0</data>
+      <data key="d6">James Windibank is the stepfather of Miss Sutherland, who is suspected of wrongdoing towards her</data>
+    </edge>
+    <edge source="JAMES WINDIBANK" target="WESTHOUSE &amp; MARBANK">
+      <data key="d5">5.0</data>
+      <data key="d6">James Windibank is an employee of Westhouse &amp; Marbank, which confirmed his identity</data>
+    </edge>
+  </graph>
+</graphml>

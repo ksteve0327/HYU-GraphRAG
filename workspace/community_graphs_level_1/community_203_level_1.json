@@ -1,0 +1,227 @@
+{
+  "community": 203,
+  "level": 1,
+  "parent": 20,
+  "size": 14,
+  "title": "Duke of Holdernesse and the Mystery of Lord Saltire",
+  "summary": "The community centers around the Duke of Holdernesse, his missing son Lord Saltire, and key figures involved in the investigation, including Dr. Huxtable and James Wilder. The complex relationships among these entities reveal a narrative filled with familial tensions, professional obligations, and a critical investigation that could have significant ramifications for their aristocracy.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "DUKE",
+      "label": "DUKE",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 8,
+      "description": "The Duke is a nobleman of prominent status, recognized for his tall and stately figure, distinguished by his red beard and commanding presence. He is currently embroiled in a distressing situation concerning the disappearance of his son, James Wilder, and the troubling actions of another son, Lord Saltire. As a devoted father, the Duke seeks to bring Lord Saltire back home from the Fighting Cock Inn, aiming to mitigate the scandal that has arisen from his sons' behaviors.\n\nDeeply affected by th..."
+    },
+    {
+      "id": "LORD SALTIRE",
+      "label": "LORD SALTIRE",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Lord Saltire, known by his first name Arthur, is the ten-year-old son and legitimate heir of the Duke of Holdernesse. He was initially committed to the Priory School, a decision made by his family. However, shortly after his arrival at the school, Lord Saltire went missing, prompting significant concern from his family and drawing the attention of notable figures, including Sherlock Holmes. \n\nAs the young master of the household, Lord Saltire's disappearance became a pressing issue, with the Du..."
+    },
+    {
+      "id": "JAMES WILDER",
+      "label": "JAMES WILDER",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 6,
+      "description": "James Wilder serves as the private secretary to the Duke, playing a pivotal role within the Duke's household. His demeanor is notably agitated, which attracts the attention of detectives Holmes and Watson during their investigation into various mysterious activities surrounding the Duke's affairs. Wilder is involved in confidential matters and possesses knowledge of significant conversations related to the case at hand.\n\nThroughout the unfolding situation, James Wilder reveals valuable informat..."
+    },
+    {
+      "id": "HOLDERNESE HALL",
+      "label": "HOLDERNESE HALL",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Holdernesse Hall is an Elizabethan estate located approximately ten miles by road from the central area, near Lower Gill Moor. The property is set against a backdrop of a desolate plain, with some small holdings owned by moor farmers in its vicinity. This historic location plays a pivotal role in the investigation led by renowned detectives Sherlock Holmes and Dr. John Watson, serving as the residence of the Duke. Within its confines, significant developments in the case unfold, making Holderne..."
+    },
+    {
+      "id": "DR. HUXTABLE",
+      "label": "DR. HUXTABLE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 4,
+      "description": "Dr. Huxtable is a pivotal character intertwined with a complex investigation that holds significant implications surrounding the Duke. He is primarily recognized as a doctor who plays a crucial role in this case and has been consulting with the renowned detective, Mr. Sherlock Holmes. His involvement is marked by a tragic event that has affected the Duke, thereby intensifying the urgency of the investigation.\n\nAs a key figure in the search for resolution, Dr. Huxtable has contributed valuable i..."
+    },
+    {
+      "id": "DUCHESS",
+      "label": "DUCHESS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Duchess is a noblewoman closely tied to a significant storyline, particularly regarding a family crisis marked by the disappearance of her son. In her role, she is depicted as a complex character navigating the challenges that arise from her personal and familial circumstances. As the wife of the Duke, she plays a pivotal role in the dynamics of their relationship, which becomes a focal point after the departure of James Wilder. The narrative encourages the Duke to resume his relationship w..."
+    },
+    {
+      "id": "CRICKET CAP",
+      "label": "CRICKET CAP",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The blue cricket cap is a significant clue found in the van of gipsies, linked to the investigation of the boy's disappearance."
+    },
+    {
+      "id": "MORASS",
+      "label": "MORASS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The morass is described as a watercourse across the moor where the search for tracks may yield results."
+    },
+    {
+      "id": "FIGHTING COCK INN",
+      "label": "FIGHTING COCK INN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Fighting Cock Inn is a location mentioned where the Duke's son was allegedly last seen, situated about two miles from the Duke's park gate."
+    },
+    {
+      "id": "MAY 1ST",
+      "label": "MAY 1ST",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "May 1st is the date when Lord Saltire arrived at the Priory School at the beginning of the summer term."
+    },
+    {
+      "id": "MAY 13TH",
+      "label": "MAY 13TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "May 13th is the date when Lord Saltire was last seen before his disappearance."
+    },
+    {
+      "id": "ANOTHER CYCLIST",
+      "label": "ANOTHER CYCLIST",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unspecified cyclist mentioned in relation to the murder investigation, suggesting an alternative narrative."
+    },
+    {
+      "id": "MACKLETON STATION",
+      "label": "MACKLETON STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mackleton Station is a location where Holmes plans to send telegrams during his investigation"
+    },
+    {
+      "id": "CHEQUE",
+      "label": "CHEQUE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cheque is a monetary transaction involving payment for the reward offered by the Duke to Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JAMES WILDER",
+      "target": "DUKE",
+      "weight": 26.0,
+      "description": "James Wilder is the private secretary to the Duke, establishing a significant professional relationship between the two. His role involves managing communications concerning the Duke's well-being and ensuring the smooth operation of his duties. However, their relationship is complicated by familial ties, as James Wilder is also the son of the Duke. This familial connection adds a layer of complexity to their professional interaction.\n\nDespite his duties as secretary, James Wilder has recently b..."
+    },
+    {
+      "source": "DUKE",
+      "target": "LORD SALTIRE",
+      "weight": 22.0,
+      "description": "The Duke is a protective father who is deeply concerned for the well-being of his son, Lord Saltire. Amidst a looming threat of kidnapping, the Duke's primary objective is to ensure Lord Saltire's safety. Recently, it was revealed by Holmes that Lord Saltire has been located, prompting the Duke to intensify his efforts in bringing his son home. The Duke's desire to secure Lord Saltire's safe return from the Fighting Cock Inn highlights his dedication to his son's welfare and his proactive stanc..."
+    },
+    {
+      "source": "DUKE",
+      "target": "DR. HUXTABLE",
+      "weight": 10.0,
+      "description": "The Duke and Dr. Huxtable are involved in a significant dialogue concerning the Duke’s son and an ongoing investigation, indicating a collaborative relationship between the two, particularly within the framework of a mystery they are navigating. This connection between the Duke and Dr. Huxtable is further emphasized when the Duke receives tragic news from Dr. Huxtable, highlighting the importance of their communications and the gravity of the situation they are both facing. Their discussions re..."
+    },
+    {
+      "source": "JAMES WILDER",
+      "target": "LORD SALTIRE",
+      "weight": 9.0,
+      "description": "James Wilder planned to kidnap his brother, Lord Saltire, using deception to lure him into a trap"
+    },
+    {
+      "source": "DR. HUXTABLE",
+      "target": "CRICKET CAP",
+      "weight": 9.0,
+      "description": "Dr. Huxtable presented the cricket cap as a clue that indicates they are on the right track to finding the boy"
+    },
+    {
+      "source": "HOLDERNESE HALL",
+      "target": "DUKE",
+      "weight": 8.0,
+      "description": "Holdernesse Hall is the residence of the Duke and serves as a pivotal setting in the unfolding events of the plot and the accompanying investigation. The hall is central to the narrative, providing a backdrop for key developments and interactions among characters. Its significance is underscored by the crucial role it plays in the storyline, making Holdernesse Hall not only the Duke's home but also a focal point of intrigue and drama within the overarching narrative."
+    },
+    {
+      "source": "DUKE",
+      "target": "JAMES WILDER",
+      "weight": 8.0,
+      "description": "The Duke is the father of James Wilder and is deeply concerned about the repercussions of his son's actions"
+    },
+    {
+      "source": "DUKE",
+      "target": "FIGHTING COCK INN",
+      "weight": 7.0,
+      "description": "The Duke intends for the carriage to go to the Fighting Cock Inn to retrieve Lord Saltire."
+    },
+    {
+      "source": "DUKE",
+      "target": "DUCHESS",
+      "weight": 6.0,
+      "description": "The Duke is advised to make amends with the Duchess regarding their interrupted relations."
+    },
+    {
+      "source": "DR. HUXTABLE",
+      "target": "JAMES WILDER",
+      "weight": 6.0,
+      "description": "Dr. Huxtable is responsible for James Wilder's education and safety, as the Duke sent him to the school"
+    },
+    {
+      "source": "HOLDERNESE HALL",
+      "target": "JAMES WILDER",
+      "weight": 5.0,
+      "description": "James Wilder works at Holdernesse Hall as the Duke's secretary"
+    },
+    {
+      "source": "LORD SALTIRE",
+      "target": "MAY 1ST",
+      "weight": 3.0,
+      "description": "Lord Saltire's arrival at the Priory School marks the beginning of a critical period that culminates in his disappearance."
+    },
+    {
+      "source": "LORD SALTIRE",
+      "target": "MAY 13TH",
+      "weight": 2.0,
+      "description": "May 13th is significant as it is the last date Lord Saltire was seen, marking an important event in the narrative of his disappearance."
+    },
+    {
+      "source": "DUKE",
+      "target": "CHEQUE",
+      "weight": 1.0,
+      "description": "The Duke prepares a cheque as payment to Sherlock Holmes for his investigative services and the information he provides about his son."
+    },
+    {
+      "source": "MACKLETON STATION",
+      "target": "HOLDERNESE HALL",
+      "weight": 1.0,
+      "description": "Holmes travels from Mackleton Station to Holdernesse Hall to conduct his investigation"
+    },
+    {
+      "source": "MORASS",
+      "target": "ANOTHER CYCLIST",
+      "weight": 1.0,
+      "description": "The mention of a cyclist in relation to a potential fall implies a significant inquiry into the murder"
+    },
+    {
+      "source": "MORASS",
+      "target": "HOLDERNESE HALL",
+      "weight": 1.0,
+      "description": "The morass is positioned between the searchers at Holdernesse Hall, marking an important area for the investigation"
+    }
+  ]
+}

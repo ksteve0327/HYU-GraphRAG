@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MC MURDO">
+      <data key="d0">MC MURDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">6</data>
+      <data key="d4">McMurdo is a central character who navigates a perilous environment characterized by danger and imminent threats. He exhibits a notable confidence that allows him to stand firm amidst the rough men around him, displaying a fearlessness that is both compelling and necessary for survival in his tumultuous surroundings. As a member of the Freeman's society, McMurdo engages in discussions concerning the moral dilemmas and criminal implications of their actions, reflecting a deep awareness of the le...</data>
+    </node>
+    <node id="BALDWIN">
+      <data key="d0">BALDWIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">Baldwin is a prominent and intimidating figure within his community, characterized by his dominant and aggressive personality. He actively asserts his claim over Ettie, showcasing a possessive nature towards her. Furthermore, Baldwin is known for his confrontational behavior, notably clashing with McMurdo, which highlights his role as both an antagonist and a figure of authority among his peers. 
+
+As a member of the lodge, Baldwin is recognized for his cruel and unfriendly demeanor during meeti...</data>
+    </node>
+    <node id="MC GINTY">
+      <data key="d0">MC GINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">McGinty is the chairman of the lodge who facilitates the discussion regarding the claims made by McMurdo.</data>
+    </node>
+    <edge source="MC MURDO" target="BALDWIN">
+      <data key="d5">9.0</data>
+      <data key="d6">McMurdo and Baldwin share a professional relationship, demonstrated through their interactions during lodge meetings. In these meetings, McMurdo acknowledges Baldwin's suggestions, particularly emphasizing the urgency of addressing certain threats. This collaborative dynamic highlights McMurdo's respect for Baldwin's perspective and their mutual commitment to addressing pressing issues within their organization.</data>
+    </edge>
+    <edge source="MC MURDO" target="MC GINTY">
+      <data key="d5">7.0</data>
+      <data key="d6">McGinty is facilitating the discussion presented by McMurdo concerning Birdy Edwards</data>
+    </edge>
+    <edge source="BALDWIN" target="MC GINTY">
+      <data key="d5">5.0</data>
+      <data key="d6">Baldwin supports McGinty's leadership during the urgency surrounding McMurdo's claims</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Harding Brothers and Historical Artifacts Investigation</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 281 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community centers around Harding Brothers, an emporium implicated in the investigation of significant historical artifacts, particularly a bust of Napoleon. Key entities such as Mr. Harker, Mr. Horace Harker, and Becco are interconnected through relations...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1392.25" y1="779.93" x2="1386.06" y2="531.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1710.00" y1="579.53" x2="1386.06" y2="531.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1167.13" y1="317.68" x2="1386.06" y2="531.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1648.53" y1="180.00" x2="1386.06" y2="531.73" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="644.60" y1="916.09" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1386.06" y1="531.73" x2="644.60" y2="916.09" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>HARDING BROTHERS | ORGANIZATION | degree 9 | Harding Brothers is a notable emporium that has gained attention for its involvement in an investigation related to significant historical artifacts, particularly the sale of a bust of Napoleon by the artist Devine. This shop, referenced in the context of the story involving Sherlock Holmes, was instrumental as it sold the last copy of the Napoleon bust to Mr. Sandeford. In addition to the sale to Sandeford, Harding Brothers supplied similar busts to other notable individuals, including Mr. H...</title><circle cx="1386.06" cy="531.73" r="16.93" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. HARKER | PERSON | degree 3 | Mr. Harker is a journalist who witnessed the murder and is recounting the events to Holmes and Lestrade.</title><circle cx="1710.00" cy="579.53" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. HORACE HARKER | PERSON | degree 3 | Mr. Horace Harker is a customer of Harding Brothers and has his account published in an article regarding a case.</title><circle cx="1167.13" cy="317.68" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ITALIANS | ORGANIZATION | degree 2 | A group of workers at the sculpture works who are responsible for crafting the busts.</title><circle cx="644.60" cy="916.09" r="12.81" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. HARDING | PERSON | degree 1 | Mr. Harding is associated with Harding Brothers and was absent when the inquiry was made.</title><circle cx="1392.25" cy="779.93" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DEVINE&#x27;S HEAD OF NAPOLEON | EVENT | degree 1 | A marble copy from which hundreds of casts have been made at the sculpture works.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BECCO | PERSON | degree 1 | Becco is a piece-work man who worked at the shop and was involved with the bust, known for various jobs including carving.</title><circle cx="1648.53" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1407.99" y="535.73" class="label">HARDING BROTHERS</text><text x="1728.40" y="583.53" class="label">MR. HARKER</text><text x="1185.53" y="321.68" class="label">MR. HORACE HARKER</text></g>
+</svg>

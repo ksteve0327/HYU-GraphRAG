@@ -1,0 +1,97 @@
+{
+  "community": 323,
+  "level": 2,
+  "parent": 54,
+  "size": 6,
+  "title": "Arthur Cadogan West and Aldgate Station Mystery",
+  "summary": "This community report centers around Arthur Cadogan West, whose mysterious death at Aldgate Station led to significant investigations involving key entities such as Woolwich Arsenal, Mason, and Woolwich Theatre. The interconnections reveal a complex narrative surrounding crime, employment, and personal relationships, highlighting the impact of West's death on the community.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "ARTHUR CADOGAN WEST",
+      "label": "ARTHUR CADOGAN WEST",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Arthur Cadogan West was a twenty-seven-year-old clerk at Woolwich Arsenal who was found dead on the Underground."
+    },
+    {
+      "id": "ALDGATE STATION",
+      "label": "ALDGATE STATION",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Aldgate Station is a prominent location on the Underground system in London, known not only for its transport significance but also as a crucial site in a notable crime investigation. It gained attention when the body of Arthur Cadogan West was discovered alongside the Underground railroad. This incident transformed Aldgate Station into a pivotal crime scene, drawing investigative efforts and public interest. The discovery marked a significant moment in the ongoing investigations, intertwining ..."
+    },
+    {
+      "id": "WOOLWICH ARSENAL",
+      "label": "WOOLWICH ARSENAL",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Woolwich Arsenal is a significant government facility located in Britain, known for its historical and strategic importance in military operations. The establishment is primarily recognized for its role as a military facility responsible for the storage and management of military armaments and technical documentation related to naval warfare. It has served as a critical site for the development and maintenance of military assets, ensuring that the armed forces are equipped with the necessary re..."
+    },
+    {
+      "id": "MASON",
+      "label": "MASON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Mason is a criminal referenced in the investigations led by Sherlock Holmes, where the significance of a blood test is underscored as potentially decisive in his case. The narrative surrounding Mason also involves his role as a plate-layer responsible for the discovery of the body of Arthur Cadogan West at Aldgate Station. This dual reference to Mason highlights his connection to both criminal activities and a pivotal moment in a murder investigation, suggesting a complex character intertwined ..."
+    },
+    {
+      "id": "WOOLWICH THEATRE",
+      "label": "WOOLWICH THEATRE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An entertainment venue in Woolwich where Arthur Cadogan West had tickets for an event on the evening of his death."
+    },
+    {
+      "id": "UNDERGROUND",
+      "label": "UNDERGROUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Underground is the transportation system where the body of Cadogan West was found, leading to the investigation of his death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ARTHUR CADOGAN WEST",
+      "target": "ALDGATE STATION",
+      "weight": 10.0,
+      "description": "Arthur Cadogan West's body was found at Aldgate Station, establishing a direct link to his death"
+    },
+    {
+      "source": "ARTHUR CADOGAN WEST",
+      "target": "WOOLWICH ARSENAL",
+      "weight": 9.0,
+      "description": "Arthur Cadogan West was an employee at Woolwich Arsenal, connecting him to the organization"
+    },
+    {
+      "source": "MASON",
+      "target": "ARTHUR CADOGAN WEST",
+      "weight": 9.0,
+      "description": "Mason discovered the body of Arthur Cadogan West, establishing a direct connection"
+    },
+    {
+      "source": "WOOLWICH ARSENAL",
+      "target": "ARTHUR CADOGAN WEST",
+      "weight": 9.0,
+      "description": "The employment of Arthur Cadogan West at Woolwich Arsenal links him directly to this government organization"
+    },
+    {
+      "source": "ARTHUR CADOGAN WEST",
+      "target": "WOOLWICH THEATRE",
+      "weight": 1.0,
+      "description": "Arthur Cadogan West had tickets for a performance at Woolwich Theatre on the night of his disappearance"
+    },
+    {
+      "source": "UNDERGROUND",
+      "target": "ALDGATE STATION",
+      "weight": 1.0,
+      "description": "Aldgate Station is part of the Underground system, where the body was discovered, showing their interconnectedness"
+    }
+  ]
+}

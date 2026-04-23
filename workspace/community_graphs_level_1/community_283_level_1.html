@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 283 - Neville St. Clair Disappearance Investigation</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 283 - Neville St. Clair Disappearance Investigation</h1>
+    <div class="meta">Level 1 · Community 283 · Original size 20 · Rendered nodes 20 · Rendered edges 24 · Rank 7.50</div>
+    <p class="summary">The community surrounding the disappearance of Neville St. Clair is complex, comprising key entities like Mrs. St. Clair, Inspector Barton, and Boone. Their interrelations involve emotional turmoil, law enforcement scrutiny, and criminal implications tied to the opium den where St. Clair was last seen. The investigation, led by Sherlock Holmes, seeks to penetrate this web of mystery, highlighting the social contexts and personal crises at play.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 283, "level": 1, "parent": 37, "size": 20, "title": "Neville St. Clair Disappearance Investigation", "summary": "The community surrounding the disappearance of Neville St. Clair is complex, comprising key entities like Mrs. St. Clair, Inspector Barton, and Boone. Their interrelations involve emotional turmoil, law enforcement scrutiny, and criminal implications tied to the opium den where St. Clair was last seen. The investigation, led by Sherlock Holmes, seeks to penetrate this web of mystery, highlighting the social contexts and personal crises at play.", "rank": 7.5, "nodes": [{"id": "NEVILLE ST. CLAIR", "label": "NEVILLE ST. CLAIR", "type": "PERSON", "degree": 16, "frequency": 6, "description": "Neville St. Clair is a character intricately linked to a series of mysterious and criminal events, primarily revolving around his puzzling disappearance. He hails from Lee in Kent, where he is portrayed as a gentleman of considerable means who forged connections within the local community. Married to the daughter of a local brewer, Neville is described as a devoted husband and an affectionate father to his two children, known for his temperate habits.\n\nHowever, the façade of a respectable life ..."}, {"id": "MRS. ST. CLAIR", "label": "MRS. ST. CLAIR", "type": "PERSON", "degree": 14, "frequency": 5, "description": "Mrs. St. Clair is the wife of Neville St. Clair and is portrayed as a deeply anxious woman who is profoundly concerned about her husband's mysterious disappearance. Her distress is heightened by the receipt of a telegram indicating that a parcel had arrived for her on the same day her husband went missing. This event is significant as it suggests a possible connection to his disappearance.\n\nDuring the investigation led by Sherlock Holmes and Dr. Watson, Mrs. St. Clair plays an integral role, ho..."}, {"id": "LASCAR", "label": "LASCAR", "type": "PERSON", "degree": 8, "frequency": 4, "description": "LASCAR is a significant figure connected to the case of Neville St. Clair's disappearance. As a confidant of St. Clair, the Lascar plays a dual role; he assists St. Clair by delivering messages and providing support, illustrating a level of trust and partnership. However, his character is marked by complexity and ambiguity, revealing a darker side. He is described as a scoundrel who actively obstructed Mrs. St. Clair from ascending the stairs of the opium den where her husband was last seen. Th..."}, {"id": "NEVILLE", "label": "NEVILLE", "type": "PERSON", "degree": 5, "frequency": 2, "description": "Neville is a missing person whose case has become a focal point in the investigation conducted by the renowned detective Sherlock Holmes. His disappearance has raised significant concerns, primarily due to the circumstances that suggest he may be in danger. In particular, Neville is identified as the husband of Mrs. St. Clair, who has taken the initiative to communicate her distress through a letter. This correspondence indicates her fear for Neville's safety, further amplifying the urgency of ..."}, {"id": "BOONE", "label": "BOONE", "type": "PERSON", "degree": 5, "frequency": 3, "description": "Boone is a professional beggar who has been charged in connection with the disappearance of Neville St. Clair. His involvement in this case has led to inquiries suggesting potential criminal activity. The circumstances surrounding St. Clair's disappearance have brought Boone under scrutiny, as he has been linked to the incident through various investigative efforts. The nature of Boone's profession as a beggar adds complexity to the case, raising questions about his motives and actions. Overall..."}, {"id": "GRAVESEND", "label": "GRAVESEND", "type": "GEO", "degree": 3, "frequency": 4, "description": "Gravesend is a significant town in England, recognized for its historical context and relevance in postal services, particularly noted for its postmarks. The town serves as a potential location of interest in various narratives connected to individuals such as Mr. Smith, who is contemplating using a steam launch to travel there for work. Additionally, Gravesend is identified as a possible escape route for Small, who may wish to flee to America or the Colonies, highlighting its strategic positio..."}, {"id": "INSPECTOR BARTON", "label": "INSPECTOR BARTON", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Inspector Barton is the police officer who led the investigation into the disappearance of Neville St. Clair"}, {"id": "CONSTABLES", "label": "CONSTABLES", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Constables are police officers who rush up the stairs during the investigation of Neville St. Clair's alleged murder."}, {"id": "SWANDAM LANE", "label": "SWANDAM LANE", "type": "GEO", "degree": 3, "frequency": 3, "description": "Swandam Lane is a significant location closely tied to the mysterious circumstances surrounding the disappearance of Mrs. St. Clair's husband. This street serves as the backdrop for several pivotal events in their story. It is where Mrs. St. Clair first observed her husband, who appeared to be in distress. Specifically, she saw him signal for help from a window, indicating that he was potentially in a dire situation. \n\nFurthermore, Swandam Lane is noted for its association with a low den where ..."}, {"id": "LEE", "label": "LEE", "type": "GEO", "degree": 3, "frequency": 4, "description": "Lee is a geographical location situated in Kent, England. It is notably referenced in connection with Neville St. Clair, a key figure in a mystery investigation. This town is where Neville St. Clair lived and where the incidents surrounding his disappearance unfolded. In the context of this investigation, Sherlock Holmes conducts inquiries in Lee, highlighting its significance in the case.\n\nMoreover, Lee is home to The Cedars, a notable location within this town. The Cedars not only serves as a..."}, {"id": "CAPITAL AND COUNTIES BANK", "label": "CAPITAL AND COUNTIES BANK", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "The Capital and Counties Bank is a financial institution recognized for its role as an agent for the Duke in matters pertaining to payment discussions. Additionally, this bank is associated with an individual named Neville St. Clair, who holds an account there with a credit balance of £220. This dual role as both an agent of the Duke and a banking institution for personal accounts highlights its significance in financial transactions and connections within the context it operates."}, {"id": "SHELLOCK HOLMES", "label": "SHELLOCK HOLMES", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Sherlock Holmes is a fictional detective known for his keen observation and logical reasoning, assisting Mrs. St. Clair regarding her husband."}, {"id": "FRESNO STREET", "label": "FRESNO STREET", "type": "GEO", "degree": 1, "frequency": 2, "description": "Fresno Street is a significant location associated with the troubling events surrounding Mr. St. Clair's disappearance. It serves as the site where a distressed woman, identified as Mrs. St. Clair, engaged with local authorities. Mrs. St. Clair was on her way to seek assistance after witnessing her husband in a state of distress, highlighting the urgency and gravity of the situation. During her encounter, she met with constables and an inspector who were present to respond to her plea for help ..."}, {"id": "DANE", "label": "DANE", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The Dane is an assistant at the opium den who aided the Lascar in preventing Mrs. St. Clair from going upstairs to find her husband."}, {"id": "ABERDEEN SHIPPING COMPANY", "label": "ABERDEEN SHIPPING COMPANY", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Aberdeen Shipping Company is the organization where Mrs. St. Clair received a telegram indicating a parcel of considerable value was waiting for her."}, {"id": "CLOTHES", "label": "CLOTHES", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Clothes are mentioned as a possible investigative detail, but they do not fit the specified entity types and thus are not included."}, {"id": "COLD SUPPER", "label": "COLD SUPPER", "type": "EVENT", "degree": 1, "frequency": 1, "description": "A cold supper laid out in the dining-room where Holmes and Watson meet Mrs. St. Clair, indicating hospitality amidst distress regarding Neville's disappearance."}, {"id": "OPIUM", "label": "OPIUM", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Opium is a substance mentioned in the context of possible influence on Neville's state during his encounter in Swandam Lane."}, {"id": "BOW STREET CELLS", "label": "BOW STREET CELLS", "type": "GEO", "degree": 1, "frequency": 1, "description": "Bow Street Cells is a detention center where prisoners are held, including Neville St. Clair and Boone."}, {"id": "VILLA", "label": "VILLA", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The transformation of John Ferrier's log-house into a spacious villa represents the prosperity achieved through hard work and farming."}], "edges": [{"source": "MRS. ST. CLAIR", "target": "NEVILLE", "weight": 19.0, "description": "Mrs. St. Clair is the wife of Neville, highlighting their familial and emotional bond. She is portrayed as deeply concerned about his mysterious disappearance, which underscores the significance of her feelings and the impact of his absence on her life. Mrs. St. Clair's worry reveals her affection for Neville and indicates that their relationship is grounded in care and commitment. This dynamic suggests that Neville's disappearance not only affects him but also profoundly influences the well-be..."}, {"source": "MRS. ST. CLAIR", "target": "NEVILLE ST. CLAIR", "weight": 17.0, "description": "Mrs. St. Clair is deeply concerned about the disappearance of her husband, Neville St. Clair. She last saw him at the window, where he appeared to be in distress. As his wife, Mrs. St. Clair's observations and emotional turmoil illustrate the gravity of the situation surrounding Neville's sudden absence. Her position as a witness to his last moments before vanishing highlights the immediate concern for his well-being and the uncertainty regarding his fate."}, {"source": "BOONE", "target": "NEVILLE ST. CLAIR", "weight": 16.0, "description": "Boone is currently charged in connection with the disappearance of Neville St. Clair, establishing a direct link to this criminal case. Additionally, Boone has been arrested relating to Neville St. Clair's disappearance, further emphasizing the seriousness of the allegations and the ongoing investigation. This situation suggests that Boone may have pivotal information regarding St. Clair's unknown whereabouts."}, {"source": "NEVILLE", "target": "GRAVESEND", "weight": 13.0, "description": "Neville has recently communicated through a letter that he posted from Gravesend. The postmark on the letter confirms the location of Gravesend as the source of this correspondence, suggesting a recent activity in the area. The contents of the letter are noted to provide significant information regarding Neville's whereabouts, indicating that he is currently in Gravesend. This communication could imply his plans, intentions, or any developments in his life that he wishes to share or signify thr..."}, {"source": "MRS. ST. CLAIR", "target": "SHELLOCK HOLMES", "weight": 9.0, "description": "Mrs. St. Clair sought the help of Sherlock Holmes in finding her husband, indicating a collaborative relationship"}, {"source": "NEVILLE ST. CLAIR", "target": "BOW STREET CELLS", "weight": 8.0, "description": "Neville St. Clair was found detained in the Bow Street Cells"}, {"source": "INSPECTOR BARTON", "target": "NEVILLE ST. CLAIR", "weight": 8.0, "description": "Inspector Barton is investigating the case related to Neville St. Clair's disappearance"}, {"source": "CONSTABLES", "target": "NEVILLE ST. CLAIR", "weight": 8.0, "description": "Constables rush to apprehend Neville St. Clair, mistaking him for a murderer"}, {"source": "MRS. ST. CLAIR", "target": "SWANDAM LANE", "weight": 8.0, "description": "Mrs. St. Clair is depicted as a concerned individual who walked through Swandam Lane on her way home after receiving a telegram. This telegram likely contained important news, prompting her hasty return. During her walk through Swandam Lane, Mrs. St. Clair encountered her husband, which heightened her concern for his safety at that location. The circumstances surrounding her presence on Swandam Lane suggest a narrative filled with urgency and emotional tension, emphasizing her protective instin..."}, {"source": "INSPECTOR BARTON", "target": "BOONE", "weight": 7.0, "description": "Inspector Barton had Boone arrested for questioning about Neville St. Clair"}, {"source": "NEVILLE ST. CLAIR", "target": "LEE", "weight": 7.0, "description": "Neville St. Clair resides in Lee, where significant events related to his disappearance occurred"}, {"source": "MRS. ST. CLAIR", "target": "VILLA", "weight": 7.0, "description": "Mrs. St. Clair resides in the villa where she has welcomed Sherlock Holmes and Dr. Watson for the investigation"}, {"source": "NEVILLE ST. CLAIR", "target": "BOONE", "weight": 7.0, "description": "Boone is involved in the investigation regarding Neville St. Clair's disappearance"}, {"source": "MRS. ST. CLAIR", "target": "LASCAR", "weight": 6.0, "description": "The Lascar prevented Mrs. St. Clair from entering the room where her husband was last seen in the opium den."}, {"source": "MRS. ST. CLAIR", "target": "ABERDEEN SHIPPING COMPANY", "weight": 6.0, "description": "Mrs. St. Clair visited the Aberdeen Shipping Company to pick up a parcel on the same day her husband disappeared"}, {"source": "NEVILLE ST. CLAIR", "target": "LASCAR", "weight": 6.0, "description": "The Lascar assists Neville St. Clair by delivering messages and supporting him during his disguise"}, {"source": "MRS. ST. CLAIR", "target": "COLD SUPPER", "weight": 6.0, "description": "Mrs. St. Clair has prepared a cold supper for her guests, showcasing her hospitality during a distressing time"}, {"source": "MRS. ST. CLAIR", "target": "FRESNO STREET", "weight": 5.0, "description": "Mrs. St. Clair was walking through Fresno Street when she encountered police after observing her husband in distress."}, {"source": "NEVILLE ST. CLAIR", "target": "CAPITAL AND COUNTIES BANK", "weight": 5.0, "description": "Neville St. Clair has a bank account at the Capital and Counties Bank with a significant balance."}, {"source": "LASCAR", "target": "SWANDAM LANE", "weight": 5.0, "description": "The Lascar operated the low den located in Swandam Lane"}, {"source": "NEVILLE", "target": "OPIUM", "weight": 4.0, "description": "Neville's character is questioned regarding possible use of opium, affecting perceptions of his disappearance"}, {"source": "LASCAR", "target": "DANE", "weight": 1.0, "description": "The Dane assisted the Lascar in stopping Mrs. St. Clair from going upstairs in the opium den."}, {"source": "SHELLOCK HOLMES", "target": "NEVILLE", "weight": 1.0, "description": "Sherlock Holmes is investigating the case of Neville's disappearance, showing a professional relationship"}, {"source": "NEVILLE ST. CLAIR", "target": "CLOTHES", "weight": 1.0, "description": "Neville St. Clair's clothing is relevant to the circumstances of his disappearance and disguise"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

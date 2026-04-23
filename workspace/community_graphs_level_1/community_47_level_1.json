@@ -1,0 +1,49 @@
+{
+  "community": 47,
+  "level": 1,
+  "parent": 0,
+  "size": 3,
+  "title": "Holloway and Steele Community Overview",
+  "summary": "The community revolves around Holloway and Steele, a housing agency significant to Mr. Garrideb and his recent property dealings. Mr. Garrideb seeks guidance on real estate from Holloway and Steele, highlighting the agency's role in facilitating housing inquiries in relation to Waldron, a previous tenant of Mr. Garrideb's home. The relationships between these entities underscore the interconnected nature of real estate transactions in the area.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "MR. GARRIDEB",
+      "label": "MR. GARRIDEB",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mr. Garrideb is the client who poses questions to Holmes regarding a house-agent.\""
+    },
+    {
+      "id": "HOLLOWAY AND STEELE",
+      "label": "HOLLOWAY AND STEELE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Holloway and Steele is a housing agency referenced by Nathan Garrideb, highlighting its involvement in real estate transactions. In the context of real estate inquiries, Holloway and Steele serves as the house-agent, indicating its role in facilitating property dealings and transactions. This agency is identified as an intermediary in the real estate market, suggesting that it specializes in assisting clients with housing needs and property management. The connection made by Nathan Garrideb und..."
+    },
+    {
+      "id": "WALDRON",
+      "label": "WALDRON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Waldron is a previous tenant linked to the house currently associated with Mr. Garrideb.\""
+    }
+  ],
+  "edges": [
+    {
+      "source": "WALDRON",
+      "target": "MR. GARRIDEB",
+      "weight": 6.0,
+      "description": "Waldron is the former tenant of the house now occupied by Mr. Garrideb, suggesting continuity in the property's history"
+    },
+    {
+      "source": "MR. GARRIDEB",
+      "target": "HOLLOWAY AND STEELE",
+      "weight": 5.0,
+      "description": "Mr. Garrideb mentions the house-agent Holloway and Steele in relation to property search"
+    }
+  ]
+}

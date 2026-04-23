@@ -1,0 +1,83 @@
+{
+  "community": 387,
+  "level": 2,
+  "parent": 115,
+  "size": 5,
+  "title": "Mary Sutherland and the Investigation of Hosmer Angel's Disappearance",
+  "summary": "This community consists of key figures surrounding the case of Mary Sutherland, who seeks the assistance of detective Sherlock Holmes to uncover the reasons behind her fiancé Hosmer Angel's mysterious disappearance. The interconnected relationships and motivations of each character highlight the complex dynamics at play, particularly regarding themes of control, trust, and familial obligations.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MR. WINDIBANK",
+      "label": "MR. WINDIBANK",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Mr. Windibank is a significant character in the narrative concerning Mary Sutherland, as he is her stepfather. He appears to be dismissive of Mary's concerns regarding the mysterious disappearance of Mr. Hosmer Angel, the man who had proposed marriage to her. This attitude reflects his broader character traits, particularly his anxiety about being deceived. In a conversation with the famed detective Sherlock Holmes, Mr. Windibank articulates how a deceitful act can have a significant emotional ..."
+    },
+    {
+      "id": "MARY SUTHERLAND",
+      "label": "MARY SUTHERLAND",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Mary Sutherland is a young woman who seeks the assistance of the renowned detective Sherlock Holmes regarding the mysterious disappearance of her fiancé, Mr. Hosmer Angel. Despite her limited means, she is determined to find him and is willing to consult Holmes for his expertise. Mary is deeply concerned about the situation, as she is on the verge of marriage and her fiancé has gone missing under perplexing circumstances. \n\nAdding to her predicament, Mary has a stepfather named Mr. Windibank, w..."
+    },
+    {
+      "id": "UNCLE NED",
+      "label": "UNCLE NED",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Uncle Ned is Mary Sutherland's relative who left her a financial inheritance, which she receives as an income."
+    },
+    {
+      "id": "MR. HARDY",
+      "label": "MR. HARDY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Hardy is the foreman who carried on Mary Sutherland's father's plumbing business after his death."
+    },
+    {
+      "id": "VIOLET INK",
+      "label": "VIOLET INK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The violet ink refers to the ink that stained Mary Sutherland's glove, indicating she had written in a hurry."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MARY SUTHERLAND",
+      "target": "UNCLE NED",
+      "weight": 6.0,
+      "description": "Mary Sutherland received an inheritance from her Uncle Ned, which provides her with a source of income"
+    },
+    {
+      "source": "MARY SUTHERLAND",
+      "target": "MR. WINDIBANK",
+      "weight": 5.0,
+      "description": "Mary Sutherland's stepfather, Mr. Windibank, was dismissive of her concerns regarding Hosmer Angel"
+    },
+    {
+      "source": "MR. WINDIBANK",
+      "target": "MR. HARDY",
+      "weight": 3.0,
+      "description": "Mr. Windibank's arrival in Mary Sutherland's family led to Mr. Hardy's involvement in managing the plumbing business"
+    },
+    {
+      "source": "MARY SUTHERLAND",
+      "target": "MR. HARDY",
+      "weight": 3.0,
+      "description": "Mary Sutherland speaks about Mr. Hardy as part of her family's business history"
+    },
+    {
+      "source": "MARY SUTHERLAND",
+      "target": "VIOLET INK",
+      "weight": 1.0,
+      "description": "Mary Sutherland's glove was stained with violet ink from her hurried writing of a note"
+    }
+  ]
+}

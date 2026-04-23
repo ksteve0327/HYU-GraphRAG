@@ -1,0 +1,187 @@
+{
+  "community": 195,
+  "level": 1,
+  "parent": 19,
+  "size": 12,
+  "title": "Merton Lodge and Its Intricacies",
+  "summary": "The Merton Lodge comprises a clandestine group characterized by internal hierarchies and various criminal connections. Key entities include influential figures such as McGinty, Harraway, and leaders associated with Lodge 341, who navigate a complex ecosystem of loyalty, violence, and secrecy.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MERTON LODGE",
+      "label": "MERTON LODGE",
+      "type": "ORGANIZATION",
+      "degree": 11,
+      "frequency": 1,
+      "description": "The Merton Lodge is a secretive group or organization engaged in dubious activities and maintaining a code among its members."
+    },
+    {
+      "id": "HARRAWAY",
+      "label": "HARRAWAY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Harraway serves as the secretary of the lodge, where he is recognized for his cautious demeanor and his advisory role concerning new members. His willingness to advise restraint reflects his keen awareness of the dynamics within the lodge, especially regarding members who may be overly eager to take action without proper consideration. \n\nPhysically, Harraway is noted for his vulture-like appearance, which may symbolize his sharp, observant nature. This characteristic is complemented by his invo..."
+    },
+    {
+      "id": "BOSS",
+      "label": "BOSS",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "BOSS is a significant character in the narrative, recognized for his imposing presence and leadership qualities. He is central to the plot, particularly following an attack that thrusts his group into turmoil. The character gains notoriety for his ability to command respect and fear among his crew members, indicating a strong influence over them. Notably, some members of Baldwin's group have been known to speak of BOSS in hushed tones while gathered at McGinty’s saloon, suggesting his reputatio..."
+    },
+    {
+      "id": "CARTER",
+      "label": "CARTER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Carter is a key figure within the group, serving as both the treasurer and planner for their violent activities. His role involves meticulous management of the group's finances while also overseeing the operational details of their undertakings. Carter is characterized by his impassive demeanor, which complements his reputation as a brutal young assassin. This dual responsibility highlights his importance within the group and underscores the coldness and efficiency with which he approaches his ..."
+    },
+    {
+      "id": "TIGER CORMAC",
+      "label": "TIGER CORMAC",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Tiger Cormac is a prominent member of Lodge 341, recognized for his imposing physical presence and his reputation among his peers. Described as a heavy youth, he instills a sense of fear in his comrades due to his ferocity and readiness to engage in violence. Known informally as \"Tiger,\" Cormac's nickname reflects his brutish demeanor, suggesting an aggressive and intimidating personality that distinguishes him within the group.\n\nIn addition to his formidable reputation, Tiger Cormac actively p..."
+    },
+    {
+      "id": "JIM CARNAWAY",
+      "label": "JIM CARNAWAY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jim Carnaway is a deceased member of the lodge who died while performing duties for the group, leaving behind a widow whom they pledge to support."
+    },
+    {
+      "id": "WILLABYS",
+      "label": "WILLABYS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Willabys are two young men noted for their association with violent plans, characterized by their determined expressions and proactive nature. They are recognized as men of action, suggesting a readiness to engage in confrontational situations. Furthermore, the Willabys hold a significant role within their community, being identified as lodge members who have been specifically selected to undertake a protective assignment during a period of caution against an individual named James Stanger...."
+    },
+    {
+      "id": "WILLABY",
+      "label": "WILLABY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Willaby is identified as a fearless and desperate man, a brother of the lodge who would do anything to protect its interests."
+    },
+    {
+      "id": "MCBURDO",
+      "label": "MCBURDO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "McMurdo is a newcomer to the lodge who embraces its criminal ethos and is eager to prove himself."
+    },
+    {
+      "id": "MAX LINDER & CO.",
+      "label": "MAX LINDER & CO.",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A business that has made a financial contribution to the lodge, paying for the privilege of being left alone."
+    },
+    {
+      "id": "WALKER BROTHERS",
+      "label": "WALKER BROTHERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Another company that has paid to be left undisturbed, though their initial contribution was returned for a smaller amount."
+    },
+    {
+      "id": "PATRICK REILLY",
+      "label": "PATRICK REILLY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Patrick Reilly is a lawyer mentioned by the Boss, indicating he will take on McMurdo's defense."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MCBURDO",
+      "target": "MERTON LODGE",
+      "weight": 8.0,
+      "description": "McMurdo is a member of the Merton Lodge who fits into the culture and is ready to engage in its activities."
+    },
+    {
+      "source": "HARRAWAY",
+      "target": "MERTON LODGE",
+      "weight": 8.0,
+      "description": "Harraway, as secretary of the lodge, plays a role in maintaining order and protocol within Merton Lodge activities."
+    },
+    {
+      "source": "HARRAWAY",
+      "target": "CARTER",
+      "weight": 8.0,
+      "description": "Harraway and Carter are active members of a committee tasked with evaluating McMurdo's information regarding a potential threat. This collaborative effort underscores their roles in overseeing critical discussions that may impact their community or organization. Additionally, they work closely together within a lodge setting, where they are responsible for managing both the financial and logistical dimensions of the project they are involved in. Their combined efforts demonstrate a commitment t..."
+    },
+    {
+      "source": "TIGER CORMAC",
+      "target": "MERTON LODGE",
+      "weight": 7.0,
+      "description": "Tiger Cormac is a new volunteer within the Merton Lodge, eager to partake in its covert operations."
+    },
+    {
+      "source": "JIM CARNAWAY",
+      "target": "MERTON LODGE",
+      "weight": 7.0,
+      "description": "Jim Carnaway’s death while serving the lodge reinforces the commitment of the lodge members to support his widow and maintain loyalty among them."
+    },
+    {
+      "source": "MAX LINDER & CO.",
+      "target": "MERTON LODGE",
+      "weight": 6.0,
+      "description": "Max Linder & Co. engages in a financial relationship with the Merton Lodge to avoid trouble, indicating the lodge's influence."
+    },
+    {
+      "source": "BOSS",
+      "target": "PATRICK REILLY",
+      "weight": 6.0,
+      "description": "The Boss intends to consult with Patrick Reilly for legal representation for McMurdo"
+    },
+    {
+      "source": "BOSS",
+      "target": "CARTER",
+      "weight": 6.0,
+      "description": "Carter, as the treasurer, is directly involved in the planning of details for the group’s violent schemes under the Boss's orders"
+    },
+    {
+      "source": "WALKER BROTHERS",
+      "target": "MERTON LODGE",
+      "weight": 5.0,
+      "description": "Walker Brothers have interacted with the Merton Lodge financially, illustrating the lodge's ability to impose pressure for contributions."
+    },
+    {
+      "source": "BOSS",
+      "target": "HARRAWAY",
+      "weight": 5.0,
+      "description": "Harraway is the secretary to the Boss, ensuring the financial integrity of the lodge's operations"
+    },
+    {
+      "source": "CARTER",
+      "target": "BOSS",
+      "weight": 5.0,
+      "description": "Carter executes orders under the Boss, contributing to the planning of the murder plot"
+    },
+    {
+      "source": "CARTER",
+      "target": "WILLABY",
+      "weight": 4.0,
+      "description": "Carter and Willaby are both described as members of the committee willing to do anything to protect the lodge's secrets"
+    },
+    {
+      "source": "WILLABYS",
+      "target": "BOSS",
+      "weight": 1.0,
+      "description": "The Willabys follow the Boss's orders as part of the effort to carry out the planned murder"
+    }
+  ]
+}

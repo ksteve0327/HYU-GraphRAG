@@ -1,0 +1,77 @@
+{
+  "community": 646,
+  "level": 2,
+  "parent": 287,
+  "size": 5,
+  "title": "Brixton Mystery and Its Implications",
+  "summary": "The Brixton Mystery community centers around a notable criminal case that involves intricate relationships between various entities including the British Government, the Liberal Administration, and historical groups like the Carbonari and Vehmgericht. This community highlights issues of public safety, political motivations behind crime, and the government's role in maintaining order, evidenced by the associated claims and media discussions surrounding the Brixton Mystery.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "BRIXTON MYSTERY",
+      "label": "BRIXTON MYSTERY",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 1,
+      "description": "The Brixton Mystery refers to a notable criminal case that involved the murder of an individual with unusual circumstances, stirring public interest."
+    },
+    {
+      "id": "BRITISH GOVERNMENT",
+      "label": "BRITISH GOVERNMENT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The British Government serves as the central governing body of the United Kingdom, tasked with maintaining law and order across the nation. This governmental structure plays a crucial role in managing national affairs, ensuring the safety and security of its citizens, and overseeing a wide array of operations, including defense strategies and international relations. \n\nIn addition to these responsibilities, the British Government is actively engaged in discussions concerning political refugees,..."
+    },
+    {
+      "id": "LIBERAL ADMINISTRATION",
+      "label": "LIBERAL ADMINISTRATION",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Liberal Administration refers to the government structure at the time of the Brixton Mystery, characterized by policies that may lead to increased crime rates."
+    },
+    {
+      "id": "VEHMGERICHT",
+      "label": "VEHMGERICHT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Vehmgericht refers to a historical German court known for extrajudicial vengeance, mentioned in relation to the motives for crime in the Brixton Mystery."
+    },
+    {
+      "id": "CARBONARI",
+      "label": "CARBONARI",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Carbonari were a secret society in Italy, referred to in the context of political refugees and possible motivations behind the crime."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRITISH GOVERNMENT",
+      "target": "BRIXTON MYSTERY",
+      "weight": 7.0,
+      "description": "The Brixton Mystery raised concerns that prompted discussions regarding the responsibility of the British Government to maintain public safety and order"
+    },
+    {
+      "source": "LIBERAL ADMINISTRATION",
+      "target": "BRIXTON MYSTERY",
+      "weight": 5.0,
+      "description": "The tension surrounding the Brixton Mystery is attributed to the effect of a Liberal Administration on crime rates, as discussed in media articles"
+    },
+    {
+      "source": "VEHMGERICHT",
+      "target": "BRIXTON MYSTERY",
+      "weight": 4.0,
+      "description": "The reference to the Vehmgericht highlights the idea of political motivations behind the crime occurring in the context of the Brixton Mystery"
+    },
+    {
+      "source": "CARBONARI",
+      "target": "BRIXTON MYSTERY",
+      "weight": 1.0,
+      "description": "The mention of the Carbonari relates to potential political implications of the crime and ties the Brixton Mystery to historical political movements"
+    }
+  ]
+}

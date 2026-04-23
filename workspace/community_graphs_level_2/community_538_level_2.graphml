@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ATHELNEY JONES">
+      <data key="d0">ATHELNEY JONES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">10</data>
+      <data key="d4">Athelney Jones is a prominent character and detective inspector hailing from Scotland Yard, recognized for his substantial role in various investigations. He is characterized as stout and burly, often seen in a gray suit, which contributes to his distinctive presence within the police force. Known for his energy and sagacity, Athelney Jones is a member of the detective police force who actively participates in solving intricate criminal cases.
+
+In the context of the Upper Norwood tragedy, Athel...</data>
+    </node>
+    <node id="THE SHOLTO GANG">
+      <data key="d0">THE SHOLTO GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sholto Gang is a group involved in the criminal activities that Athelney Jones and Sherlock Holmes are investigating.</data>
+    </node>
+    <node id="POLICE-BOAT">
+      <data key="d0">POLICE-BOAT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The police-boat is a vessel used by law enforcement for operations on the water.</data>
+    </node>
+    <node id="CRIMINAL CLASSES">
+      <data key="d0">CRIMINAL CLASSES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The criminal classes refer to groups of individuals involved in unlawful activities that Holmes often encounters in his work.</data>
+    </node>
+    <node id="THADDEUS">
+      <data key="d0">THADDEUS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Thaddeus is a friend of Holmes and Watson who has been arrested.</data>
+    </node>
+    <node id="WESTMINSTER STAIRS">
+      <data key="d0">WESTMINSTER STAIRS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Westminster Stairs is a location where the police-boat is to rendezvous.</data>
+    </node>
+    <edge source="ATHELNEY JONES" target="THE SHOLTO GANG">
+      <data key="d5">6.0</data>
+      <data key="d6">Athelney Jones is actively pursuing leads related to the Sholto Gang in the Norwood case.</data>
+    </edge>
+    <edge source="ATHELNEY JONES" target="POLICE-BOAT">
+      <data key="d5">6.0</data>
+      <data key="d6">Athelney Jones is coordinating the use of a police-boat for an operation.</data>
+    </edge>
+    <edge source="ATHELNEY JONES" target="WESTMINSTER STAIRS">
+      <data key="d5">5.0</data>
+      <data key="d6">Jones is sending instructions for the police-boat to be at Westminster Stairs.</data>
+    </edge>
+    <edge source="ATHELNEY JONES" target="CRIMINAL CLASSES">
+      <data key="d5">5.0</data>
+      <data key="d6">Athelney Jones deals with the criminal classes while pursuing suspects and investigating cases.</data>
+    </edge>
+    <edge source="ATHELNEY JONES" target="THADDEUS">
+      <data key="d5">1.0</data>
+      <data key="d6">Thaddeus was arrested by Athelney Jones during the investigation</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Lord St. Simon&#x27;s Weddings and Community Dynamics</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 116 · Original size 7 · Nodes 7 · Edges 7</text>
+  <text x="82" y="160" class="summary">This community revolves around significant weddings involving Lord St. Simon, notably including his marriage to Miss Hatty Doran and a corresponding investigation into her mysterious disappearance. Key relationships with the Duke of Balmoral, Lady Eva, and Al...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="587.30" y1="805.14" x2="90.00" y2="918.87" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="850.66" y1="525.91" x2="787.44" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="587.30" y1="805.14" x2="850.66" y2="525.91" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="850.66" y1="525.91" x2="1157.27" y2="847.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="587.30" y1="805.14" x2="1157.27" y2="847.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1710.00" y1="816.92" x2="1157.27" y2="847.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1157.27" y1="847.42" x2="1372.84" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /></g>
+  <g><g><title>WEDDING | EVENT | degree 9 | The weddings referenced involve notable events surrounding Lord St. Simon and Lady Eva, with significant implications stemming from circumstances surrounding the ceremonies. The wedding for Lady Eva is particularly jeopardized by sensitive letters in the possession of Milverton, which could potentially disrupt the proceedings. This event marks a pivotal moment for Lady Eva, linking her fate to the complications introduced by Milverton. Additionally, there is a noteworthy wedding between Lor...</title><circle cx="1157.27" cy="847.42" r="16.93" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ROBERT WALSINGHAM DE VERE ST. SIMON | PERSON | degree 6 | Robert Walsingham de Vere St. Simon is the second son of the Duke of Balmoral, born in 1846, and was formerly Under-Secretary for the colonies.</title><circle cx="587.30" cy="805.14" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HATTY DORAN | PERSON | degree 5 | Miss Hatty Doran is the only daughter of Aloysius Doran, Esq., and is engaged to Lord Robert St. Simon.</title><circle cx="850.66" cy="525.91" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DUKE OF BALMORAL | PERSON | degree 3 | The Duke of Balmoral is a prominent figure known for both his political and personal endeavors. He is the father of Robert Walsingham de Vere St. Simon, also recognized as Lord St. Simon. The Duke has a notable political background, having served as Secretary for Foreign Affairs, where he likely engaged in various significant diplomatic initiatives and foreign policy matters during his tenure. In addition to his political career, the Duke is also involved in equestrian pursuits. He is the prou....</title><circle cx="90.00" cy="918.87" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ALOYSIUS DORAN | PERSON | degree 1 | Aloysius Doran is a resident of San Francisco, California, U.S.A., and he is the father of Hatty Doran. He played an important role in his daughter&#x27;s life, notably by taking on the responsibility of hosting the wedding breakfast at his home, indicating his active involvement in significant family events. This highlights his supportive nature and commitment to family traditions, particularly in relation to celebrations such as weddings.</title><circle cx="787.44" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WEDDING BREAKFAST | EVENT | degree 1 | The wedding breakfast is the social gathering that occurred immediately after the marriage ceremony of Lord Robert St. Simon and Miss Hatty Doran.</title><circle cx="1372.84" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BRIDAL PARTY | EVENT | degree 1 | The gathering that included the bride, groom, and the family during the post-ceremony breakfast.</title><circle cx="1710.00" cy="816.92" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1179.21" y="851.42" class="label">WEDDING</text><text x="607.12" y="809.14" class="label">ROBERT WALSINGHAM DE VE...</text><text x="870.05" y="529.91" class="label">HATTY DORAN</text><text x="109.39" y="922.87" class="label">DUKE OF BALMORAL</text></g>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "community": 573,
+  "level": 2,
+  "parent": 224,
+  "size": 5,
+  "title": "Baskerville Legend and Associated Entities",
+  "summary": "The community centers around the legendary Hound of the Baskervilles, intertwined with the Baskerville family and its ancestral home, Baskerville Hall. Each entity, including historical figures and concepts of evil, contributes to the overarching narrative of folklore and its implications within the region.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HOUND OF THE BASKERVILLES",
+      "label": "HOUND OF THE BASKERVILLES",
+      "type": "EVENT",
+      "degree": 7,
+      "frequency": 3,
+      "description": "The \"Hound of the Baskervilles\" is a legendary creature rooted in folklore and literature, particularly associated with the character Sherlock Holmes, created by Sir Arthur Conan Doyle. This mythical hound is depicted as a supernatural entity that roams the desolate moors of Dartmoor, enveloping the area in an aura of danger and fear. Locals recount stories of its terrifying call, which contributes to the pervasive sense of dread surrounding the creature.\n\nAt the heart of the tale is the myster..."
+    },
+    {
+      "id": "BAKRVILLE HALL",
+      "label": "BAKRVILLE HALL",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The ancestral home associated with the Baskerville family, which is central to the legend of the Hound of the Baskervilles."
+    },
+    {
+      "id": "SIR WILLIAM BASKERVILLE",
+      "label": "SIR WILLIAM BASKERVILLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Sir William Baskerville was the Chairman of Committees of the House of Commons under Pitt and is part of the Baskerville family history."
+    },
+    {
+      "id": "EVIL",
+      "label": "EVIL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The concept of evil is invoked during the discussion of the hound and during their pursuit, symbolizing the fear stemming from the legend and the dark atmosphere of the night."
+    },
+    {
+      "id": "REAR-ADMIRAL BASKERVILLE",
+      "label": "REAR-ADMIRAL BASKERVILLE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rear-Admiral Baskerville served under Rodney in the West Indies and is a character portrayed in Historical legends."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BAKRVILLE HALL",
+      "target": "HOUND OF THE BASKERVILLES",
+      "weight": 9.0,
+      "description": "Baskerville Hall is linked to the legend of the Hound of the Baskervilles, as it is the setting where the legend originates"
+    },
+    {
+      "source": "EVIL",
+      "target": "HOUND OF THE BASKERVILLES",
+      "weight": 8.0,
+      "description": "The concept of evil is tied to the legend of the Hound, emphasizing the terrifying presence they are dealing with"
+    },
+    {
+      "source": "SIR WILLIAM BASKERVILLE",
+      "target": "HOUND OF THE BASKERVILLES",
+      "weight": 5.0,
+      "description": "Sir William Baskerville is part of the family lineage affected by the events surrounding the Hound of the Baskervilles."
+    },
+    {
+      "source": "REAR-ADMIRAL BASKERVILLE",
+      "target": "HOUND OF THE BASKERVILLES",
+      "weight": 5.0,
+      "description": "Rear-Admiral Baskerville's historical character links to the legacy of the Baskerville family involved in the supernatural mystery."
+    }
+  ]
+}

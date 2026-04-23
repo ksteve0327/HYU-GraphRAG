@@ -1,0 +1,357 @@
+{
+  "community": 130,
+  "level": 1,
+  "parent": 9,
+  "size": 25,
+  "title": "The Intrigue of the Rucastle Investigation",
+  "summary": "The community surrounding the Rucastle investigation is characterized by complex relationships among its key entities, including Lord Cantlemere, Sherlock Holmes, Miss Hunter, and Mr. Rucastle. The dynamics are interwoven with themes of skepticism towards unconventional investigative methods, personal dilemmas, and the quest for truth in a convoluted kidnapping case.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MR. HOLMES",
+      "label": "MR. HOLMES",
+      "type": "PERSON",
+      "degree": 36,
+      "frequency": 18,
+      "description": "Mr. Holmes refers to Sherlock Holmes, the iconic fictional detective created by Arthur Conan Doyle, renowned for his exceptional investigative skills and sharp intellect. Mr. Holmes is characterized by his extraordinary insight into complex cases, often involving the recovery of vital documents or the resolution of perplexing mysteries. His analytical methods and logical reasoning set him apart, as he employs keen observational skills to uncover truths that others might overlook.\n\nThroughout hi..."
+    },
+    {
+      "id": "MISS HUNTER",
+      "label": "MISS HUNTER",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 6,
+      "description": "Miss Hunter is a brave and sensible young woman who finds herself embroiled in a mysterious and dangerous situation involving a kidnapping. Characterized by her courage and inquisitiveness, she seeks to unravel the complexities surrounding Mr. Rucastle's actions, which are at the heart of the kidnapping incident. Despite being imprisoned by Mr. Rucastle, Miss Hunter plays a crucial role in the investigation and is ultimately escorted back to Winchester, where she hopes to gain clarity about her..."
+    },
+    {
+      "id": "MR. RUCASLTE",
+      "label": "MR. RUCASLTE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. Rucastle is a character in the narrative who exhibits a menacing demeanor towards the protagonist, exhibiting control over the household and possessing a pet mastiff used as a threat."
+    },
+    {
+      "id": "THE PREMIER",
+      "label": "THE PREMIER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Premier is a central character in the story who is engaged in a critical diplomatic exchange with Mr. Holmes."
+    },
+    {
+      "id": "LORD CANTLEMERE",
+      "label": "LORD CANTLEMERE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Lord Cantlemere is a prominent character associated with the Crown diamond case, characterized by his disapproval and skepticism towards Sherlock Holmes and his investigative methods. As an eminent peer, Lord Cantlemere has a distinguished background, having held significant official duties and representing high interests within society. His skepticism is evident in his public expressions of disbelief about Mr. Holmes’s capabilities, particularly when he is perplexed to discover that the Mazari..."
+    },
+    {
+      "id": "ALICE RUCASTLE",
+      "label": "ALICE RUCASTLE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alice Rucastle is the presumed kidnapped daughter who was mentioned to have gone missing and is potentially held captive."
+    },
+    {
+      "id": "MR. FOWLER",
+      "label": "MR. FOWLER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Fowler is a persevering man who blockaded the house and was instrumental in convincing others to assist him regarding Miss Hunter's situation."
+    },
+    {
+      "id": "MR. WHITE MASON",
+      "label": "MR. WHITE MASON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Mr. White Mason is a notable character involved in a complex investigation, where he plays a crucial role in shedding light on various details surrounding the case. As a country detective, he possesses a wealth of knowledge that aids in understanding the intricacies of the situation. However, his experience is juxtaposed with a sense of bewilderment towards the unconventional methods employed by the legendary detective, Sherlock Holmes. This contrast highlights both Mr. White Mason's competent ..."
+    },
+    {
+      "id": "MRS. RUCCASTLE",
+      "label": "MRS. RUCCASTLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mrs. Rucastle is a character who shows concern for Miss Hunter and instructs actions regarding the man on the road."
+    },
+    {
+      "id": "LORD MERROW",
+      "label": "LORD MERROW",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lord Merrow is a character referenced in a letter within the context of the narrative, likely related to a diplomatic or governmental matter."
+    },
+    {
+      "id": "TOLAR",
+      "label": "TOLAR",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Toller is a servant in the Rucastle household, described as being heavily intoxicated during the events."
+    },
+    {
+      "id": "MRS. RUCASLTE",
+      "label": "MRS. RUCASLTE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Rucastle is the wife of Mr. Rucastle, who is mentioned in the context of the household dynamics and her absence during the story."
+    },
+    {
+      "id": "WAYSSIDE PUBLIC-HOUSE",
+      "label": "WAYSSIDE PUBLIC-HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A location where Holmes and Watson stopped before reaching the Copper Beeches to investigate the kidnapping case."
+    },
+    {
+      "id": "SKYLIGHT",
+      "label": "SKYLIGHT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The skylight is a physical feature in the room from which the kidnapped victim, Alice Rucastle, was believed to have escaped."
+    },
+    {
+      "id": "RUCASTLE",
+      "label": "RUCASTLE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Rucastle is connected with the Copper Beeches, likely the mastermind behind the situation involving Alice Rucastle."
+    },
+    {
+      "id": "WINE-CELLAR",
+      "label": "WINE-CELLAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wine-cellar is a location within the Rucastle household that is mentioned as having a good strong lock, indicating its significance and security."
+    },
+    {
+      "id": "JEPHRO",
+      "label": "JEPHRO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jephro is a character who interacts with Mrs. Rucastle and inquires about the man on the road."
+    },
+    {
+      "id": "MASTIFF",
+      "label": "MASTIFF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mastiff is a threatening dog owned by Mr. Rucastle, which symbolizes danger for Miss Hunter."
+    },
+    {
+      "id": "HAIR",
+      "label": "HAIR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hair mentioned in the narrative is a personal belonging of Miss Hunter that plays a significant role in the plot."
+    },
+    {
+      "id": "ELECTRIC-BLUE DRESS",
+      "label": "ELECTRIC-BLUE DRESS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The electric-blue dress is a peculiar item chosen by Mr. Rucastle for Miss Hunter to wear, highlighting his unusual whims regarding her appearance."
+    },
+    {
+      "id": "EDWARD",
+      "label": "EDWARD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Edward is a child in the nursery under the care of the household staff, specifically Miss Hunter."
+    },
+    {
+      "id": "MR. AMES",
+      "label": "MR. AMES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Ames is associated with the Manor House, who interacted with Holmes during his visit and is part of the investigation."
+    },
+    {
+      "id": "LORD FLOWERS",
+      "label": "LORD FLOWERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lord Flowers is mentioned in a note within a diplomatic context, suggesting a role in governance or diplomacy."
+    },
+    {
+      "id": "SIR CHARLES HARDY",
+      "label": "SIR CHARLES HARDY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sir Charles Hardy is mentioned in a report linked to the diplomatic exchanges between entities."
+    },
+    {
+      "id": "PRIVATE SCHOOL AT WALSALL",
+      "label": "PRIVATE SCHOOL AT WALSALL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The private school at Walsall is where Miss Violet Hunter has become the head and has met with considerable success."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS HUNTER",
+      "target": "MR. HOLMES",
+      "weight": 17.0,
+      "description": "Miss Hunter approaches Mr. Holmes to enlist his assistance in unraveling a distressing situation at the Copper Beeches. She is particularly concerned about a mysterious occurrence that involves a kidnapping linked to this location. Desperate to find clarity and a resolution, Miss Hunter believes that Mr. Holmes's renowned detective skills are essential for solving this troubling mystery. Her plea for help emphasizes the seriousness of the situation, indicating that the events at the Copper Beec..."
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "EDWARD",
+      "weight": 9.0,
+      "description": "Miss Hunter is responsible for taking care of Edward in the nursery."
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "HAIR",
+      "weight": 9.0,
+      "description": "Miss Hunter found her own hair locked in a drawer, creating a mysterious connection between her and the circumstances at the Copper Beeches"
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "MR. RUCASLTE",
+      "weight": 8.0,
+      "description": "Miss Hunter is frightened by Mr. Rucastle, who asserts control over her and threatens her safety"
+    },
+    {
+      "source": "MR. FOWLER",
+      "target": "MISS HUNTER",
+      "weight": 8.0,
+      "description": "Mr. Fowler blocked the house regarding Miss Hunter's situation and played a central role in facilitating her return"
+    },
+    {
+      "source": "THE PREMIER",
+      "target": "MR. HOLMES",
+      "weight": 8.0,
+      "description": "The Premier consults Mr. Holmes for his expertise in retrieving a vital letter"
+    },
+    {
+      "source": "LORD CANTLEMERE",
+      "target": "MR. HOLMES",
+      "weight": 7.0,
+      "description": "Lord Cantlemere initially doubts Mr. Holmes's abilities but later acknowledges his skills after the Mazarin stone is revealed"
+    },
+    {
+      "source": "MR. WHITE MASON",
+      "target": "MR. HOLMES",
+      "weight": 7.0,
+      "description": "Mr. White Mason provides key information to Mr. Holmes regarding the case, indicating his collaboration"
+    },
+    {
+      "source": "ALICE RUCASTLE",
+      "target": "SKYLIGHT",
+      "weight": 7.0,
+      "description": "Alice Rucastle escaped through the skylight, which was integral to her disappearance"
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "ELECTRIC-BLUE DRESS",
+      "weight": 7.0,
+      "description": "Mr. Rucastle requests Miss Hunter to wear the electric-blue dress, showcasing his control over her attire and appearance."
+    },
+    {
+      "source": "MRS. RUCCASTLE",
+      "target": "MISS HUNTER",
+      "weight": 7.0,
+      "description": "Mrs. Rucastle expressed her concern for Miss Hunter regarding the man on the road"
+    },
+    {
+      "source": "ALICE RUCASTLE",
+      "target": "RUCASTLE",
+      "weight": 7.0,
+      "description": "Alice Rucastle is the daughter of Mr. Rucastle, who is suspected to be imprisoned"
+    },
+    {
+      "source": "MRS. RUCASLTE",
+      "target": "MR. RUCASLTE",
+      "weight": 6.0,
+      "description": "Mr. and Mrs. Rucastle share a marital relationship, suggesting collaboration in managing the household"
+    },
+    {
+      "source": "THE PREMIER",
+      "target": "LORD FLOWERS",
+      "weight": 6.0,
+      "description": "The Premier is likely in communication with Lord Flowers concerning the letters that have diplomatic implications"
+    },
+    {
+      "source": "JEPHRO",
+      "target": "MRS. RUCCASTLE",
+      "weight": 6.0,
+      "description": "Jephro inquired about the man on the road at the request of Mrs. Rucastle"
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "ALICE RUCASTLE",
+      "weight": 6.0,
+      "description": "Miss Hunter is involved in a plan to rescue Alice Rucastle"
+    },
+    {
+      "source": "THE PREMIER",
+      "target": "LORD MERROW",
+      "weight": 5.0,
+      "description": "The Premier is involved in a correspondence with Lord Merrow regarding diplomatic matters"
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "PRIVATE SCHOOL AT WALSALL",
+      "weight": 5.0,
+      "description": "Miss Hunter has become successful as the head of a private school at Walsall after the events of the story."
+    },
+    {
+      "source": "TOLAR",
+      "target": "MR. RUCASLTE",
+      "weight": 4.0,
+      "description": "Toller is a servant in the Rucastle household, indicating a relationship of employment and subservience"
+    },
+    {
+      "source": "LORD MERROW",
+      "target": "SIR CHARLES HARDY",
+      "weight": 4.0,
+      "description": "Both characters are part of a correspondence indicative of diplomatic engagement"
+    },
+    {
+      "source": "MR. RUCASLTE",
+      "target": "WINE-CELLAR",
+      "weight": 1.0,
+      "description": "Mr. Rucastle owns the wine-cellar in his house, which is described as secure and relevant to the plot"
+    },
+    {
+      "source": "TOLAR",
+      "target": "MASTIFF",
+      "weight": 1.0,
+      "description": "Toller is the only one with influence over the mastiff, and his drunken state suggests a precarious situation for Miss Hunter"
+    },
+    {
+      "source": "MR. AMES",
+      "target": "MR. HOLMES",
+      "weight": 1.0,
+      "description": "Mr. Ames provided information to Mr. Holmes regarding the case, thus participating in the investigation."
+    },
+    {
+      "source": "MR. HOLMES",
+      "target": "WAYSSIDE PUBLIC-HOUSE",
+      "weight": 1.0,
+      "description": "Mr. Holmes visited the wayside public-house before arriving at the Copper Beeches"
+    }
+  ]
+}

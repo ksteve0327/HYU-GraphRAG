@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 521 - McMurdo and the Criminal Underworld of Vermissa</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 521 - McMurdo and the Criminal Underworld of Vermissa</h1>
+    <div class="meta">Level 2 · Community 521 · Original size 19 · Rendered nodes 19 · Rendered edges 21 · Rank 8.50</div>
+    <p class="summary">The community centers around Jack McMurdo, a fugitive with a complex past involving criminal activities like murder and counterfeiting. Key entities include Lodge 29, McGinty&#x27;s Saloon, and various characters tied to McMurdo&#x27;s controversial dealings. Relationships depict a web of loyalty, conflict, and criminal undertakings, reflecting the dangers and dynamics of life in the coal country.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 521, "level": 2, "parent": 197, "size": 19, "title": "McMurdo and the Criminal Underworld of Vermissa", "summary": "The community centers around Jack McMurdo, a fugitive with a complex past involving criminal activities like murder and counterfeiting. Key entities include Lodge 29, McGinty's Saloon, and various characters tied to McMurdo's controversial dealings. Relationships depict a web of loyalty, conflict, and criminal undertakings, reflecting the dangers and dynamics of life in the coal country.", "rank": 8.5, "nodes": [{"id": "MCMURDO", "label": "MCMURDO", "type": "PERSON", "degree": 54, "frequency": 21, "description": "Jack McMurdo is a complex character with a multifaceted background, primarily involved in the criminal underworld, especially related to counterfeiting. He hails from Chicago and has accumulated a troubled past, which includes serious offenses such as murder. Residing in a new location, McMurdo is depicted as a fugitive from justice seeking refuge at Shafter's boarding house. Despite his criminal history, he is a well-educated man and possesses a charming personality, which enables him to navig..."}, {"id": "MCGINTY", "label": "MCGINTY", "type": "PERSON", "degree": 14, "frequency": 9, "description": "Councillor McGinty, also known as Jack McGinty, is a formidable figure within the community, serving as the Bodymaster of a lodge of Freemen. He is recognized for his authoritative leadership and his ability to maintain a careful scrutiny of newcomers, establishing a reputation marked by intimidation and vigilance. His presence is notable during meetings, where he oversees discussions and interactions among lodge members, often exerting a domineering influence that reflects his powerful status ..."}, {"id": "HOBSON'S PATCH", "label": "HOBSON'S PATCH", "type": "GEO", "degree": 3, "frequency": 4, "description": "Hobson's Patch is a notable location that plays a significant role within its associated organizational structure. It is recognized as the residence of the County Delegate, highlighting its importance in local governance and decision-making processes. Additionally, Hobson's Patch serves as a crucial meeting point where McMurdo intersects with a reporter, indicating that it is a hub for media interaction related to the activities occurring in the area.\n\nMoreover, Hobson's Patch is associated wit..."}, {"id": "LODGE 29", "label": "LODGE 29", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "Lodge 29 is a lodge in Chicago where Mr. McMurdo was initiated."}, {"id": "MCGINTY'S SALOON", "label": "MCGINTY'S SALOON", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "McGinty's saloon is a local bar known to host a rough community largely comprised of criminals and outlaws."}, {"id": "REILLY", "label": "REILLY", "type": "PERSON", "degree": 1, "frequency": 2, "description": "Reilly is a character involved in a violent plot orchestrated by Boss McGinty. As a subordinate of McMurdo, Reilly plays a significant role in the assassination job targeting Chester Wilcox. Selected by McGinty to join McMurdo in this nefarious undertaking, Reilly's participation underscores the collaborative nature of the scheme against Wilcox. Both Reilly and McMurdo are integral to the execution of this plan, highlighting the treacherous dynamics at play within their circle."}, {"id": "MANDERS", "label": "MANDERS", "type": "PERSON", "degree": 1, "frequency": 2, "description": "Manders is a character intricately involved in a plot orchestrated by Boss McGinty, specifically aimed at assassinating Chester Wilcox. As one of McMurdo's subordinates, Manders plays a critical role in the planning of the attack against Wilcox. His alignment with McGinty suggests a deep involvement in the conspiracy, showcasing his commitment to the mission. Manders' character is thus positioned as a key player in the carefully devised scheme, functioning under the directives of McGinty while ..."}, {"id": "VALLEY OF DEATH", "label": "VALLEY OF DEATH", "type": "GEO", "degree": 1, "frequency": 1, "description": "The Valley of Death is a term used to describe the perilous conditions that the people live under, contributing to the atmosphere of fear in the area."}, {"id": "MILLER HILL", "label": "MILLER HILL", "type": "GEO", "degree": 1, "frequency": 2, "description": "Miller Hill is a public park situated in the center of the town, making it a popular spot for locals and visitors, especially during the summer months. Its vibrant atmosphere attracts many people who enjoy outdoor activities and relaxation in a natural setting. However, in the winter, the park tends to become desolate, as the colder weather drives visitors away.\n\nIn addition to its recreational significance, Miller Hill also serves as a notable location for important conversations and events. N..."}, {"id": "CEREMONY", "label": "CEREMONY", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The rites and rituals performed during the lodge meetings, which include initiation processes"}, {"id": "COAL COUNTRY", "label": "COAL COUNTRY", "type": "GEO", "degree": 1, "frequency": 1, "description": "The coal country refers to a region that is perceived as lawless or accepting of criminal activities, attracting McMurdo."}, {"id": "WIDOW MACNAMARA", "label": "WIDOW MACNAMARA", "type": "PERSON", "degree": 1, "frequency": 2, "description": "Widow MacNamara is depicted as a key figure in the narrative, serving as the landlady where McMurdo finds lodging. She is described as easy-going and accommodating, which suggests she creates a welcoming environment for her tenants. Additionally, Widow MacNamara is the owner of a house that is portrayed as suitable for the planned crime within the story, indicating her property plays a significant role in the unfolding events. \n\nHer characterization as trustworthy further emphasizes her importa..."}, {"id": "DOWNTOWN", "label": "DOWNTOWN", "type": "GEO", "degree": 1, "frequency": 1, "description": "The downtown area is referenced as the location where Jacob Shafter is expected to return from."}, {"id": "JONAS PINTO", "label": "JONAS PINTO", "type": "PERSON", "degree": 1, "frequency": 2, "description": "Jonas Pinto was a man whose life ended tragically due to gun violence. He was shot by an individual named McMurdo within the confines of a saloon. Pinto was implicated in criminal activities, particularly related to counterfeiting. His death is noted as being closely linked to McMurdo's past, indicating that their histories were intertwined in a way that culminated in this violent encounter. This event highlights the dangerous environment in which Pinto operated and underscores the significance..."}, {"id": "BOARDING-HOUSE", "label": "BOARDING-HOUSE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The boarding-house keeper provides shelter for McMurdo, indicating social structures and community in the narrative."}, {"id": "MIKE SCANLAN", "label": "MIKE SCANLAN", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mike Scanlan is a fellow member of the Eminent Order of Freemen who visits McMurdo to remind him of his obligations."}, {"id": "MURPHY", "label": "MURPHY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Murphy is an individual who provided McMurdo with the address for Shafter's boarding house in Chicago."}, {"id": "COUNTY MONAGHAN", "label": "COUNTY MONAGHAN", "type": "GEO", "degree": 1, "frequency": 2, "description": "County Monaghan is a picturesque region renowned for its sweet valleys and lush landscapes. It serves as the place of origin for the character McMurdo, who hails from this beautiful area. The vivid descriptions of County Monaghan highlight its stunning natural beauty, making it an integral backdrop that reflects the character's roots and enhances the narrative. With its scenic charm, County Monaghan stands out as a significant location, contributing to the character's identity and the overall a..."}, {"id": "PINKERTON DETECTIVE", "label": "PINKERTON DETECTIVE", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The Pinkerton detective is the intended target of the violent plans orchestrated by McMurdo and his associates."}], "edges": [{"source": "MCMURDO", "target": "MCGINTY", "weight": 35.0, "description": "McMurdo and McGinty are two interconnected figures involved in a narrative centered around membership and acceptance within a lodge. McGinty serves as the Bodymaster, an authoritative role in the lodge, which entails guiding new members and ensuring they meet the necessary standards for acceptance. He plays a critical role in evaluating McMurdo’s potential inclusion into the lodge, scrutinizing him as a newcomer.\n\nThroughout their interactions, McGinty demonstrates his support for McMurdo, part..."}, {"source": "MCMURDO", "target": "JONAS PINTO", "weight": 10.0, "description": "Jonas Pinto's shooting is intricately linked to Jack McMurdo's background, indicating a significant past incident that has shaped both their narratives. The event in question occurred at the Lake Saloon, where McMurdo shot Pinto. This pivotal moment in McMurdo's past not only serves as a key event in the lives of both individuals but also hints at the complexities of their histories and the possible motivations behind McMurdo's actions. The shooting, taking place in a public setting like the La..."}, {"source": "MCMURDO", "target": "PINKERTON DETECTIVE", "weight": 8.0, "description": "McMurdo masterminds the plan to trap and murder the Pinkerton detective"}, {"source": "MCMURDO", "target": "MCGINTY'S SALOON", "weight": 8.0, "description": "Jack McMurdo frequently visits McGinty's saloon to socialize with the local community of criminals"}, {"source": "MCMURDO", "target": "HOBSON'S PATCH", "weight": 7.0, "description": "McMurdo is going to Hobson's Patch to find the reporter and plan a deceptive interaction"}, {"source": "MCMURDO", "target": "CEREMONY", "weight": 7.0, "description": "McMurdo undergoes a ceremony related to his initiation into the lodge"}, {"source": "MCMURDO", "target": "REILLY", "weight": 6.0, "description": "McMurdo takes Reilly along with Manders in the assassination plot against Chester Wilcox, indicating teamwork among lodge members."}, {"source": "MCMURDO", "target": "MANDERS", "weight": 6.0, "description": "McMurdo takes Manders with him on a violent mission planned by Boss McGinty, showing a direct collaboration between them."}, {"source": "MCMURDO", "target": "WIDOW MACNAMARA", "weight": 6.0, "description": "McMurdo is currently residing in the house owned by Widow MacNamara, indicating his dependence on her for his accommodations. Furthermore, McMurdo plans to utilize Widow MacNamara's house as a strategic location for his plans, showcasing a significant reliance on her property for both shelter and operational purposes. The relationship between McMurdo and Widow MacNamara appears to be mutually beneficial, with McMurdo leveraging the resources of Widow MacNamara’s home while possibly providing he..."}, {"source": "MIKE SCANLAN", "target": "MCMURDO", "weight": 6.0, "description": "Mike Scanlan advises McMurdo to register his name with Boss McGinty, indicating a mentorship or guidance role."}, {"source": "MCMURDO", "target": "MURPHY", "weight": 6.0, "description": "Murphy is the person who indirectly led McMurdo to Shafter's Boarding House by providing the address."}, {"source": "MCMURDO", "target": "LODGE 29", "weight": 5.0, "description": "Mr. McMurdo was initiated in Lodge 29 in Chicago"}, {"source": "MANDERS", "target": "MCMURDO", "weight": 5.0, "description": "Manders aids McMurdo in the mission against Chester Wilcox, showing loyalty and shared purpose"}, {"source": "REILLY", "target": "MCMURDO", "weight": 5.0, "description": "Reilly accompanies McMurdo on the mission, demonstrating camaraderie and shared intentions"}, {"source": "MCMURDO", "target": "DOWNTOWN", "weight": 4.0, "description": "McMurdo's visit is timed with Jacob Shafter's return from downtown, indicating their interaction with the location."}, {"source": "MCMURDO", "target": "COAL COUNTRY", "weight": 1.0, "description": "McMurdo moved to the coal country because he believed they were less particular about criminal activities"}, {"source": "MCMURDO", "target": "COUNTY MONAGHAN", "weight": 1.0, "description": "McMurdo shares his origin from County Monaghan with Ettie, enhancing their conversation and connection."}, {"source": "MCGINTY", "target": "LODGE 29", "weight": 1.0, "description": "Councillor McGinty is assessing Mr. McMurdo’s ties to Lodge 29 as part of his scrutiny"}, {"source": "MCMURDO", "target": "MILLER HILL", "weight": 1.0, "description": "McMurdo meets Brother Morris at Miller Hill, a location significant for their conversation."}, {"source": "MCMURDO", "target": "VALLEY OF DEATH", "weight": 1.0, "description": "McMurdo's comments about the Valley of Death highlight the dire situation that the local community endures, linking him to their struggles"}, {"source": "MCMURDO", "target": "BOARDING-HOUSE", "weight": 1.0, "description": "The boarding-house is where McMurdo resides, indicating a level of dependency on the local community for support during his transition."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

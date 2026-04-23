@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TREVOR">
+      <data key="d0">TREVOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">5</data>
+      <data key="d4">Mr. Trevor is a complex character marked by suspicion, concern for secrets, and emotional turmoil. Throughout the accounts, he displays a notable wariness towards the narrator, often preoccupied with the preservation of confidential matters. This characteristic is highlighted in his interactions, particularly after a conversation with Holmes, where his cordial demeanor is juxtaposed with an underlying sense of distrust. 
+
+Additionally, Mr. Trevor is depicted as a young man who bears the weight ...</data>
+    </node>
+    <node id="BEDDOES">
+      <data key="d0">BEDDOES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">Beddoes is a significant figure connected to Trevor and his family history. He is described as a person who received an invitation from Trevor's father to hunt on his preserves every autumn, establishing a bond with the Trevor family. This connection highlights Beddoes' longstanding relationship with the Trevors and suggests he has been a part of their narrative for some time.
+
+In addition to his ties to the Trevor family, Beddoes is also associated with a more mysterious aspect of their story,...</data>
+    </node>
+    <node id="DR. FORDHAM">
+      <data key="d0">DR. FORDHAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Doctor who attended to Victor Trevor's father during his illness following the shocking news delivered by a letter.</data>
+    </node>
+    <node id="STROKE">
+      <data key="d0">STROKE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The stroke suffered by Trevor's father as a result of the shocking news in the letter, representing a critical medical condition triggered by emotional distress.</data>
+    </node>
+    <node id="BILLIARD-ROOM">
+      <data key="d0">BILLIARD-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The billiard-room is a notable location in Hurlstone, primarily associated with Reginald Musgrave, who visited this space to retrieve a novel. This room serves not only as a functional area for leisure activities but also highlights the social dynamics present in the narrative. It is also a setting within Mr. Trevor's residence, where he invites Sherlock Holmes and Victor for a cigar, reinforcing its role as a space of relaxation and social engagement. Thus, the billiard-room operates as both a...</data>
+    </node>
+    <node id="NORTH">
+      <data key="d0">NORTH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The North is referred to as the region where the narrator travels back to assist Mr. Trevor.</data>
+    </node>
+    <node id="FORDINGBRIDGE">
+      <data key="d0">FORDINGBRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fordingbridge is the location from which a crucial letter arrived, instigating a series of distressing events for Victor Trevor.</data>
+    </node>
+    <node id="JAPANESE CABINET">
+      <data key="d0">JAPANESE CABINET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Japanese cabinet serves as a vital element in the narrative, functioning both as a piece of furniture and a repository of important documents. Specifically, it is a location where Trevor's father meticulously stored significant papers associated with his past. Within this cabinet, the papers not only hold historical relevance but also serve as a crucial clue that helps propel the storyline forward. The dual role of the Japanese cabinet as a storage space and a narrative device underscores i...</data>
+    </node>
+    <node id="TERAI">
+      <data key="d0">TERAI</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Terai is mentioned as a location where Trevor moved to engage in tea planting</data>
+    </node>
+    <edge source="TREVOR" target="BEDDOES">
+      <data key="d5">13.0</data>
+      <data key="d6">Trevor and Beddoes share a significant connection that is rooted in their past and intertwined with the figure of Hudson. Multiple descriptions highlight that Beddoes is linked to Trevor's history, particularly regarding Trevor's challenges. The suggested implication is that Beddoes may play a role in the problems Trevor is currently facing.
+
+Furthermore, both Mr. Trevor and Mr. Beddoes have established ties through Hudson, a mutual acquaintance who is familiar with both individuals. This conne...</data>
+    </edge>
+    <edge source="TREVOR" target="NORTH">
+      <data key="d5">7.0</data>
+      <data key="d6">The narrator travels North to assist Mr. Trevor after being called for help</data>
+    </edge>
+    <edge source="TREVOR" target="FORDINGBRIDGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Trevor's father received a distressing letter bearing the Fordingbridge post-mark that had severe implications for Trevor and led to his father's illness.</data>
+    </edge>
+    <edge source="TREVOR" target="DR. FORDHAM">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Fordham attended to Trevor's father, indicating a professional relationship in the context of a medical emergency following the traumatic events.</data>
+    </edge>
+    <edge source="TREVOR" target="BILLIARD-ROOM">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Trevor invites Holmes and Victor to the billiard-room after discussing sensitive topics, suggesting a transition from tension to a more relaxed social setting.</data>
+    </edge>
+    <edge source="TREVOR" target="JAPANESE CABINET">
+      <data key="d5">5.0</data>
+      <data key="d6">The Japanese cabinet holds significant historical and personal relevance to Trevor. This cabinet is not merely a piece of furniture; it contains important papers and documents that could provide crucial insights into Trevor's current crisis. The contents of the cabinet are intertwined with another facet of Trevor’s life, suggesting that understanding these documents may illuminate the causes or background of his troubles. 
+
+Furthermore, it is revealed that Trevor’s father stored vital documents...</data>
+    </edge>
+    <edge source="TREVOR" target="STROKE">
+      <data key="d5">1.0</data>
+      <data key="d6">The stroke of Trevor's father represents a critical point of distress for Trevor, intertwining the emotional threads of Trevor's narrative with his father's health.</data>
+    </edge>
+    <edge source="TREVOR" target="TERAI">
+      <data key="d5">1.0</data>
+      <data key="d6">Trevor moved to the Terai to engage in tea planting after hearing Hudson's story</data>
+    </edge>
+    <edge source="DR. FORDHAM" target="STROKE">
+      <data key="d5">7.0</data>
+      <data key="d6">Dr. Fordham treated Trevor's father following his stroke, indicating a significant medical event directly impacting the family.</data>
+    </edge>
+  </graph>
+</graphml>

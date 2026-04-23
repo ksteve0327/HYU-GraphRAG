@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Investigation Community: Stackhurst, Anderson, and Sudbury</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 475 · Original size 3 · Nodes 3 · Edges 2</text>
+  <text x="82" y="160" class="summary">This community centers around key figures involved in the investigation into Mr. McPherson&#x27;s death, particularly highlighting Stackhurst&#x27;s pivotal role as an investigator, alongside Anderson, a fallen soldier, and Sudbury, a student who provides relevant evid...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="850.06" y1="663.25" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1710.00" y1="1210.00" x2="850.06" y2="663.25" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>STACKHURST | PERSON | degree 11 | Stackhurst is a pivotal character who plays a significant role in the unfolding narrative surrounding the investigations led by the narrator. He is actively involved in uncovering the mystery of Mr. McPherson&#x27;s death, demonstrating his commitment to the truth and the resolution of the case. Stackhurst collaborates closely with the narrator, sharing insights and engaging in discussions to piece together the circumstances that led to McPherson&#x27;s demise. In addition to his investigative pursuits,....</title><circle cx="850.06" cy="663.25" r="17.52" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ANDERSON | PERSON | degree 3 | Anderson is another soldier who fought with Godfrey and was killed during the fight at Buffelsspruit.</title><circle cx="1710.00" cy="1210.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SUDBURY | PERSON | degree 2 | Sudbury is one of the students who found the dead dog and provides information during the investigation.</title><circle cx="90.00" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="872.58" y="667.25" class="label">STACKHURST</text><text x="1728.40" y="1214.00" class="label">ANDERSON</text></g>
+</svg>

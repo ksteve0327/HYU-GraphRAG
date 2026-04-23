@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LODGE 341">
+      <data key="d0">LODGE 341</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Lodge 341 is a fictional secret society prominently featured in Arthur Conan Doyle's novel, "The Valley of Fear." Within the narrative, it plays a crucial role as it is intricately linked to various criminal activities, contributing to the overarching plot of the story.
+
+Located in the town of Vermissa, Lodge 341 serves as a local chapter of the Ancient Order of Freemen. The lodge is characterized by its unique traditions and the gatherings of its members, who come together to engage in their d...</data>
+    </node>
+    <node id="SCANLAN">
+      <data key="d0">SCANLAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">6</data>
+      <data key="d4">Brother Scanlan is a multifaceted character associated with Lodge 341. In this capacity, he is responsible for serving drinks during celebrations held at the lodge, showcasing his involvement in the social aspects of lodge life. Characterized as a companion of McMurdo, he expresses a keen desire to participate in events that lead to a violent incident at Crow Hill. However, Scanlan's demeanor shifts dramatically in the aftermath of a violent crime, as he is depicted as feeling less humorous and...</data>
+    </node>
+    <node id="ANCIENT ORDER OF FREEMEN">
+      <data key="d0">ANCIENT ORDER OF FREEMEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Ancient Order of Freemen is a secretive lodge that conducts initiation and various rites among its members.</data>
+    </node>
+    <node id="LAWLER">
+      <data key="d0">LAWLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lawler is described as an elderly assassin who has completed numerous tasks for the organization, characterized by a preacher-like appearance.</data>
+    </node>
+    <edge source="LODGE 341" target="SCANLAN">
+      <data key="d5">12.0</data>
+      <data key="d6">Brother Scanlan is an active member of Lodge 341, where he plays a significant role in its operations. His contributions are particularly notable during the initiation ceremonies and celebrations, where he assists in ensuring that these events are conducted smoothly and engagingly. Through his involvement, Brother Scanlan enhances the overall experience of the lodge members and supports the traditions upheld by Lodge 341.</data>
+    </edge>
+    <edge source="LODGE 341" target="ANCIENT ORDER OF FREEMEN">
+      <data key="d5">7.0</data>
+      <data key="d6">Lodge 341 is a chapter of the Ancient Order of Freemen, facilitating its rites and activities</data>
+    </edge>
+    <edge source="SCANLAN" target="LAWLER">
+      <data key="d5">5.0</data>
+      <data key="d6">Scanlan and Lawler, involved in discussions about organization business, indicate an operational relationship</data>
+    </edge>
+  </graph>
+</graphml>

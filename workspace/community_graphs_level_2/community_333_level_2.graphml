@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="AMBERLEY">
+      <data key="d0">AMBERLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Amberley is a notable figure associated with a complex situation involving both criminal activities and personal conflicts. Described as a suspect in a murder case, Amberley is characterized as a miser, indicating a personality marked by extreme frugality and a lack of generosity. This aspect of his character may provide insight into his motives and potential interactions with others. 
+
+In a related context, Mr. Josiah Amberley emerges as a client seeking information about his wife and financia...</data>
+    </node>
+    <node id="GAS-PIPE">
+      <data key="d0">GAS-PIPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gas-pipe is a crucial piece of evidence in the strong-room suspected to be part of Amberley's crime."</data>
+    </node>
+    <edge source="AMBERLEY" target="GAS-PIPE">
+      <data key="d5">4.0</data>
+      <data key="d6">Amberley is involved with the gas-pipe found in the strong-room, crucial to the investigation</data>
+    </edge>
+  </graph>
+</graphml>

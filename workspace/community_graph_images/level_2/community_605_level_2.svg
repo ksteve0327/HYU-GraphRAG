@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Yoxley Old Place and the Willoughby Smith Murder Case</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 605 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">The community centers around Yoxley Old Place, a pivotal country house in Kent, which is the site of the murder of Willoughby Smith. The entities involved include key figures like Sherlock Holmes and Dr. John Watson, who are investigating this murder and its ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1043.30" y1="589.32" x2="586.32" y2="886.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1043.30" y1="589.32" x2="1710.00" y2="600.22" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="955.27" y1="180.00" x2="1043.30" y2="589.32" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="90.00" y1="1210.00" x2="586.32" y2="886.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>WILLOUGHBY SMITH | PERSON | degree 14 | Willoughby Smith is portrayed as a young man who is central to a tragic narrative involving a confrontation in a study and a subsequent shocking death. Initially described as a secretary working for Professor Coram, Smith&#x27;s circumstances take a darker turn as he is taken from the professor, suggesting a connection to a significant and possibly tragic event—hinting at implications of a suicide. The grim fate of Willoughby Smith unfolds when he is discovered dead, with a wound inflicted on his ...</title><circle cx="1043.30" cy="589.32" r="18.59" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>YOXLEY OLD PLACE | GEO | degree 4 | Yoxley Old Place is a significant country house located in Kent, notable for its connection to several key events and investigations. It was the residence of Professor Coram and the site of the murder of Willoughby Smith, marking it as a pivotal location in a gripping criminal case. The estate serves as the central focus of the Yoxley case, which is being meticulously investigated by the renowned detectives Sherlock Holmes and Dr. John Watson. In addition to the murder, Yoxley Old Place is al...</title><circle cx="586.32" cy="886.00" r="14.82" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SUSAN TARLTON | PERSON | degree 2 | Susan Tarlton is a maid at Yoxley Old Place who witnessed events leading up to the murder of Willoughby Smith.</title><circle cx="955.27" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHATHAM | GEO | degree 2 | Chatham is a small station where Holmes and his companions travel to during their investigation.</title><circle cx="90.00" cy="1210.00" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GOLDEN PINCE-NEZ | EVENT | degree 1 | A significant piece of evidence related to the murder of Willoughby Smith, found clasped in his dead hand, which helps deduce the characteristics of a potential suspect.</title><circle cx="1710.00" cy="600.22" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1066.89" y="593.32" class="label">WILLOUGHBY SMITH</text><text x="606.14" y="890.00" class="label">YOXLEY OLD PLACE</text></g>
+</svg>

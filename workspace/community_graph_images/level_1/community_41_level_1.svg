@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Sumatra and the Dynamics of Disease and Crime</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 41 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community centers around the island of Sumatra and its connection to characters involved in criminal activities and diseases, notably Culverton Smith, who resides on the island and is implicated in the murder of Victor Savage. This network highlights the ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="888.13" y1="877.51" x2="1496.93" y2="710.49" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="90.00" y1="966.80" x2="888.13" y2="877.51" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="888.13" y1="877.51" x2="748.03" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="888.13" y1="877.51" x2="1690.80" y2="1061.60" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="888.13" y1="877.51" x2="117.42" y2="608.75" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="888.13" y1="877.51" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>CULVERTON SMITH | PERSON | degree 12 | Culverton Smith is a complex character known for his expertise in diseases, particularly unique knowledge acquired through personal experiences on his plantation in Sumatra, where he dealt with a specific outbreak. His background gives him a distinct edge, which has led to business dealings with the renowned detective Sherlock Holmes. Despite his scientific acumen, Smith&#x27;s character is marked by moral ambiguity; he is described as a man of questionable ethics. In the narrative, Smith becomes e....</title><circle cx="888.13" cy="877.51" r="17.80" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>VICTOR SAVAGE | PERSON | degree 5 | Victor Savage is a deceased individual whose death is central to an ongoing investigation. He is noted for having exhibited symptoms similar to those currently experienced by another individual named Holmes. Savage&#x27;s case has garnered attention as it may hold key insights into the circumstances surrounding his murder, which serves as a critical aspect of the investigation.</title><circle cx="1496.93" cy="710.49" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SUMATRA | GEO | degree 2 | Sumatra is an island located in Indonesia, known for its diverse ecology and significant agricultural activities. It has been notably referenced in literature, including the works surrounding the character Sherlock Holmes. In this context, Sumatra is characterized as the origin of a disease that Holmes suspects he has contracted. This literary association adds a layer of intrigue to the island&#x27;s depiction, hinting at its connections to mystery and exploration. In addition to its cultural repre....</title><circle cx="117.42" cy="608.75" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>INSPECTOR MORTON | PERSON | degree 2 | Inspector Morton is a police officer involved in the arrest of Culverton Smith for the murder of Victor Savage.</title><circle cx="90.00" cy="966.80" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE TRIAL | EVENT | degree 2 | The trial is a legal process that involves the facts concerning the murder of Victor Savage and the actions of Culverton Smith.</title><circle cx="1690.80" cy="1061.60" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>13 LOWER BURKE STREET | GEO | degree 1 | 13 Lower Burke Street is the address where Mr. Culverton Smith resides in London.</title><circle cx="748.03" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>EASTERN DISEASES | EVENT | degree 1 | Eastern diseases are mentioned as the potential cause of Sherlock Holmes&#x27;s illness, with reference to his involvement with Chinese sailors.</title><circle cx="1710.00" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="910.93" y="881.51" class="label">CULVERTON SMITH</text><text x="1516.75" y="714.49" class="label">VICTOR SAVAGE</text><text x="135.82" y="612.75" class="label">SUMATRA</text></g>
+</svg>

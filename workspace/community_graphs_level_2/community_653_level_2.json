@@ -1,0 +1,91 @@
+{
+  "community": 653,
+  "level": 2,
+  "parent": 291,
+  "size": 6,
+  "title": "Mr. Gibson's Complex Community",
+  "summary": "This report analyzes a community centered on Mr. Gibson, a millionaire with a contentious character intertwined with significant interpersonal dynamics. Key relationships, particularly with Miss Dunbar, reveal critical elements impacting the ongoing investigation involving the accused woman, shedding light on Mr. Gibson's deceptive façade concerning his charitable endeavors and the emotional turmoil surrounding his character.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MR. GIBSON",
+      "label": "MR. GIBSON",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 4,
+      "description": "Mr. Gibson is depicted as a complex character intertwined with various emotional and interpersonal dynamics. He is introduced as Mrs. Gibson's husband, which establishes his role in the domestic sphere. Portrayed as a strong and self-contained man, he is characterized by a deep concern regarding a significant event that is likely impacting his family.\n\nIn the discussions surrounding a case with Sherlock Holmes, Mr. Gibson emerges as a millionaire whose emotionally intense personality manifests ..."
+    },
+    {
+      "id": "MARLOW BATES",
+      "label": "MARLOW BATES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Marlow Bates is the nervous manager of Mr. Gibson's estate, who expresses concern about his employer's character and intentions."
+    },
+    {
+      "id": "CHARITIES",
+      "label": "CHARITIES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Public charities are mentioned as a facade that Mr. Gibson uses to cover his private misdeeds."
+    },
+    {
+      "id": "THE GOLD KING",
+      "label": "THE GOLD KING",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Gold King is a wealthy character, presumably involved in a scandal or conflict, characterized by his outbursts and complex emotions."
+    },
+    {
+      "id": "BATES",
+      "label": "BATES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bates is a character mentioned in relation to Mr. Gibson, suggesting he may have provided relevant information about Gibson's relationships."
+    },
+    {
+      "id": "THE ACCUSED WOMAN",
+      "label": "THE ACCUSED WOMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The accused woman is the subject of the case being investigated and is connected to the emotions and relationships discussed."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE GOLD KING",
+      "target": "MR. GIBSON",
+      "weight": 10.0,
+      "description": "The Gold King and Mr. Gibson are likely the same person; Mr. Gibson's identity as a millionaire is reinforced by his title as \"The Gold King\""
+    },
+    {
+      "source": "MARLOW BATES",
+      "target": "MR. GIBSON",
+      "weight": 7.0,
+      "description": "Marlow Bates is the manager of Mr. Gibson's estate and expresses strong negative feelings towards him"
+    },
+    {
+      "source": "BATES",
+      "target": "MR. GIBSON",
+      "weight": 5.0,
+      "description": "Bates has informed about Mr. Gibson's relationships, implying an indirect connection in the context of the investigation"
+    },
+    {
+      "source": "MR. GIBSON",
+      "target": "CHARITIES",
+      "weight": 1.0,
+      "description": "Mr. Gibson uses public charities as a screen to mask his private iniquities, indicating a deceptive relationship"
+    },
+    {
+      "source": "THE ACCUSED WOMAN",
+      "target": "MR. GIBSON",
+      "weight": 1.0,
+      "description": "Mr. Gibson has complex feelings regarding the accused woman, which are pivotal to the case being examined"
+    }
+  ]
+}

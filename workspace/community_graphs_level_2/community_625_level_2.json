@@ -1,0 +1,49 @@
+{
+  "community": 625,
+  "level": 2,
+  "parent": 272,
+  "size": 3,
+  "title": "Significant Evidence Community: Paper, Brass Box, and Sundial",
+  "summary": "The community centers around three key entities: the PAPER, the BRASS BOX, and the SUNDIAL, which are intertwined in a crucial investigative process. These entities collectively represent a significant piece of evidence and the methods for securing and interpreting it, reflecting a deeper connection to ongoing investigations and the importance of safeguarding this information.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "BRASS BOX",
+      "label": "BRASS BOX",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A mysterious box that the Colonel possesses, noted for its significance in the context of his will."
+    },
+    {
+      "id": "PAPER",
+      "label": "PAPER",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The scrap of paper is a significant piece of evidence in the investigation, believed to hold crucial information related to the case."
+    },
+    {
+      "id": "SUNDIAL",
+      "label": "SUNDIAL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sundial is the location indicated for placing the brass box after securing the critical document."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PAPER",
+      "target": "BRASS BOX",
+      "weight": 8.0,
+      "description": "The paper is to be put into the brass box as part of safeguarding the vital information it contains."
+    },
+    {
+      "source": "BRASS BOX",
+      "target": "SUNDIAL",
+      "weight": 1.0,
+      "description": "The brass box must be placed on the sundial as part of the instructions given by Holmes."
+    }
+  ]
+}

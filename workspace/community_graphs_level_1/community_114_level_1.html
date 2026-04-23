@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 114 - The Investigation Surrounding the Coronet Theft</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 114 - The Investigation Surrounding the Coronet Theft</h1>
+    <div class="meta">Level 1 · Community 114 · Original size 19 · Rendered nodes 19 · Rendered edges 26 · Rank 8.50</div>
+    <p class="summary">The community centers around the theft of a coronet, involving key characters such as Mr. Holder, Arthur, and Sir George Burnwell, and key locations like The Fighting Cock and Fairbank. These entities are interconnected through relationships that highlight familial ties, investigative efforts, and moral dilemmas, pivotal to understanding the narrative&#x27;s complex social dynamics.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 114, "level": 1, "parent": 7, "size": 19, "title": "The Investigation Surrounding the Coronet Theft", "summary": "The community centers around the theft of a coronet, involving key characters such as Mr. Holder, Arthur, and Sir George Burnwell, and key locations like The Fighting Cock and Fairbank. These entities are interconnected through relationships that highlight familial ties, investigative efforts, and moral dilemmas, pivotal to understanding the narrative's complex social dynamics.", "rank": 8.5, "nodes": [{"id": "ARTHUR", "label": "ARTHUR", "type": "PERSON", "degree": 25, "frequency": 12, "description": "Arthur is a multifaceted character prominently linked to the Holder and Pycroft families, currently entangled in various troubling situations. He is identified as Mary Holder's cousin, and she firmly believes in his innocence amidst allegations of a crime leading to his imprisonment. Concurrently, Arthur is also recognized as Mr. Holder's son, who has observed suspicious behavior related to a missing coronet, thus becoming a key figure in the ongoing investigation.\n\nIn addition to his familial ..."}, {"id": "MR. HOLDER", "label": "MR. HOLDER", "type": "PERSON", "degree": 12, "frequency": 5, "description": "Mr. Holder is a prominent banker who becomes embroiled in a mysterious case involving the theft of a coronet, prompting him to seek the expertise of the renowned detective Sherlock Holmes. He is characterized by a deep concern for his family and the safety of his son, whom he suspects may be implicated in the crime. As a father figure, Mr. Holder is also the father of Mary Holder, a character whose recent departure adds to his distress and highlights the troubling times the family is facing.\n\nT..."}, {"id": "CORONET", "label": "CORONET", "type": "EVENT", "degree": 8, "frequency": 6, "description": "The \"CORONET\" is a significant national treasure that plays a crucial role in a narrative filled with intrigue and conflict. This valuable item has been damaged, and notably, three gems are missing from it, leading to a central conflict in the storyline. The coronet serves as the focus of a struggle between two characters, Arthur and Sir George, around whom the story revolves.\n\nAs a precious piece of jewelry, the coronet is not just a symbol of wealth, but also an item that incites suspicion, p..."}, {"id": "BANKER", "label": "BANKER", "type": "PERSON", "degree": 6, "frequency": 2, "description": "The banker is a pivotal character who plays a significant role in a narrative centered around the theft of a coronet. He is depicted as a concerned individual, worried about the implications of the situation involving the stolen coronet. His anxiety is compounded by his familial connection, as he is the father of Arthur, a key figure in the investigation into the theft. This relationship adds a layer of complexity to the banker’s character, as he grapples with feelings of guilt regarding his so..."}, {"id": "SIR GEORGE BURNWELL", "label": "SIR GEORGE BURNWELL", "type": "PERSON", "degree": 6, "frequency": 6, "description": "Sir George Burnwell is a complex and unsavory character entwined in a narrative marked by ambition, intrigue, and moral ambiguity. He is embroiled in a struggle over a significant coronet, suggesting a desire for status or wealth, and has attempted to escape the repercussions of his actions. Burnwell has been a frequent visitor to Arthur, indicating a close relationship that may influence Arthur's circumstances. This connection points to Burnwell's active role within the social circle that enco..."}, {"id": "MARY HOLDER", "label": "MARY HOLDER", "type": "PERSON", "degree": 4, "frequency": 1, "description": "Mary Holder is the niece of Mr. Holder, who is concerned about the situation surrounding her cousin Arthur and believes in his innocence."}, {"id": "FIGHTING COCK", "label": "FIGHTING COCK", "type": "ORGANIZATION", "degree": 3, "frequency": 3, "description": "The Fighting Cock is a public house and inn of notable importance within its narrative context. It serves as a location where various key events occur and multiple characters intersect. Arthur, a character associated with the inn, was taken there and placed under the care of Mrs. Hayes, suggesting that the establishment is not only a place for social gatherings but also a setting for personal interactions and care.\n\nIn addition to Arthur's confinement, The Fighting Cock is also a venue for sign..."}, {"id": "HAYES", "label": "HAYES", "type": "PERSON", "degree": 3, "frequency": 2, "description": "Hayes is a notable character associated with the kidnapping of Lord Saltire. In this context, he plays a pivotal role as he is involved in a plot aimed at securing a ransom. Specifically, Hayes employs a pony in a deceptive scheme against Arthur, which indicates a level of cunning and manipulation in his actions. This tactic of deception ultimately leads to a deadly encounter during the escape, underscoring the perilous nature of the situation involving Lord Saltire's abduction. Overall, Hayes ..."}, {"id": "DRESSING-ROOM", "label": "DRESSING-ROOM", "type": "GEO", "degree": 3, "frequency": 2, "description": "The dressing-room serves as a pivotal location in the narrative surrounding the theft, marked by significant interactions involving key characters, notably Mary and Arthur. This space is not just a physical area; it becomes a backdrop for the unfolding drama related to the theft incident. Additionally, the dressing-room is highlighted as a site of disturbance experienced by Sherlock Holmes, suggesting that it plays a crucial role in the investigation or events leading to the theft. Overall, the..."}, {"id": "VIOLET WESTBURY", "label": "VIOLET WESTBURY", "type": "PERSON", "degree": 3, "frequency": 2, "description": "Violet Westbury is a significant figure in the events surrounding the mysterious disappearance and subsequent death of Arthur Cadogan West. She was his fiancée and was the last person to see him alive, creating a profound connection to the tragedy that unfolded. Deeply distraught by the circumstances of Arthur's death, Violet finds herself perpetually consumed by thoughts of that fateful night and the events leading up to his disappearance. Her emotional turmoil highlights her intimate involvem..."}, {"id": "FAIRBANK", "label": "FAIRBANK", "type": "GEO", "degree": 2, "frequency": 1, "description": "Fairbank is the modest residence of the great financier, Mr. Holder, located a little back from the road."}, {"id": "GEMS", "label": "GEMS", "type": "EVENT", "degree": 1, "frequency": 2, "description": "GEMS refers to the valuable stones that were stolen from a coronet, which are at the center of an ongoing investigation. These gems are not only significant due to their monetary worth but also play a crucial role in the various financial transactions related to the theft. The focus of the inquiry revolves around these precious stones, as they are integral to understanding both the criminal act of theft and the broader implications of the financial dealings associated with the incident. The inv..."}, {"id": "FRANCIS PROSPER", "label": "FRANCIS PROSPER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Francis Prosper is the green-grocer who delivers vegetables and is mentioned as being present during the events leading to the accusation against Arthur."}, {"id": "THE CORONET", "label": "THE CORONET", "type": "EVENT", "degree": 1, "frequency": 2, "description": "The Coronet is a stolen piece of jewelry that plays a pivotal role in the narrative, serving as the focal point of a central conflict. Specifically, it is identified as a diadem, which adds to its significance both as an object of value and as a symbol within the story. The theft of The Coronet leads to serious implications, particularly as Arthur, a character in the narrative, finds himself accused of committing this crime. This accusation not only propels the plot forward but also invites an ..."}, {"id": "MISS HOLDER", "label": "MISS HOLDER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Miss Holder is Mr. Holder's relative who shares his concerns regarding the dark business that occurred in their house."}, {"id": "MRS. HAYES", "label": "MRS. HAYES", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mrs. Hayes is a kind woman who takes care of Arthur while he is confined at the Fighting Cock."}, {"id": "THE THEATRE", "label": "THE THEATRE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The theatre is where Violet and Arthur were supposed to go on the night of his disappearance."}, {"id": "LIFE-PRESERVER", "label": "LIFE-PRESERVER", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The life-preserver is a weapon mentioned in the narrative used by Sir George Burnwell during a confrontation."}, {"id": "RECEIVER", "label": "RECEIVER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The receiver is a person mentioned regarding the location of the stolen gems that Sir George Burnwell had sold."}], "edges": [{"source": "ARTHUR", "target": "SIR GEORGE BURNWELL", "weight": 22.0, "description": "Arthur is embroiled in a contentious struggle with Sir George Burnwell over the possession of a valuable coronet. This conflict not only centers on the physical object itself but also illuminates the broader influences that Sir George has on Arthur's life. As the situation escalates, Arthur finds himself facing serious accusations regarding his involvement in the case, which are linked directly to Sir George Burnwell's actions and manipulations.\n\nSir George effectively exerts a detrimental infl..."}, {"source": "ARTHUR", "target": "CORONET", "weight": 15.0, "description": "Arthur is entangled in a significant controversy concerning the coronet and the disappearance of its associated jewels. He is directly implicated in the events related to the theft of the coronet, suggesting a deep involvement in the situation that has raised suspicions and questions regarding the circumstances of the heist. This involvement highlights Arthur's connection to the coronet, which has become a focal point in the ongoing inquiry, amplifying the intrigue surrounding the case of the m..."}, {"source": "BANKER", "target": "ARTHUR", "weight": 15.0, "description": "The banker experiences a deep sense of guilt over having accused his son, Arthur, highlighting the complex and emotional nature of their familial relationship. This tension suggests that the banker is invested in Arthur's well-being and is troubled by his son's actions and circumstances surrounding a valuable coronet. The banker’s concern for Arthur indicates a protective instinct, as he grapples with his accusations and the implications they may have on their relationship. This emotional turmo..."}, {"source": "VIOLET WESTBURY", "target": "ARTHUR", "weight": 9.0, "description": "Violet Westbury is engaged to Arthur, and she was the last person to see him alive"}, {"source": "CORONET", "target": "MR. HOLDER", "weight": 9.0, "description": "The coronet is the key element in the case involving Mr. Holder's accusations against his son"}, {"source": "GEMS", "target": "CORONET", "weight": 9.0, "description": "The gems are part of the coronet that was stolen, central to the accusations against Arthur"}, {"source": "ARTHUR", "target": "HAYES", "weight": 8.0, "description": "Hayes deceives Arthur into coming with him under the pretense of taking him to his mother"}, {"source": "SIR GEORGE BURNWELL", "target": "ARTHUR", "weight": 8.0, "description": "Sir George Burnwell is highlighted as a significant figure in relation to Arthur, as he is described as a friend of Arthur, indicating a social connection that may have implications for the ongoing investigation. This relationship is further emphasized by the fact that Sir George is mentioned to have visited Arthur frequently. The frequency of these visits suggests a level of familiarity and possibly an influence that Sir George may have had on Arthur, which could be pertinent to the circumstan..."}, {"source": "MARY HOLDER", "target": "ARTHUR", "weight": 8.0, "description": "Mary Holder believes her cousin Arthur is innocent of the crime he is accused of, indicating a strong relationship of familial support"}, {"source": "VIOLET WESTBURY", "target": "THE THEATRE", "weight": 8.0, "description": "Violet intended to go to the theatre with Arthur, giving her a personal connection to the events of that night"}, {"source": "MR. HOLDER", "target": "BANKER", "weight": 8.0, "description": "Mr. Holder is identified as a banker who is distressed about the theft of the coronet"}, {"source": "ARTHUR", "target": "DRESSING-ROOM", "weight": 7.0, "description": "Arthur discovers Mary's secretive behavior in the dressing-room which leads to his investigation"}, {"source": "HAYES", "target": "FIGHTING COCK", "weight": 7.0, "description": "Hayes brings Arthur to the Fighting Cock after deceiving him, locking him away"}, {"source": "SIR GEORGE BURNWELL", "target": "RECEIVER", "weight": 7.0, "description": "Sir George Burnwell negotiated with the receiver of the stolen gems to sell them, indicating a financial relationship."}, {"source": "ARTHUR", "target": "MR. HOLDER", "weight": 7.0, "description": "Arthur is Mr. Holder's son, who is suspected of being guilty in the investigation concerning the coronet"}, {"source": "BANKER", "target": "CORONET", "weight": 6.0, "description": "The banker is directly involved in the situation surrounding the stolen coronet."}, {"source": "MR. HOLDER", "target": "ARTHUR", "weight": 6.0, "description": "Mr. Holder suspects Arthur of stealing the coronet, showing a strained relationship between father and son"}, {"source": "MRS. HAYES", "target": "ARTHUR", "weight": 6.0, "description": "Mrs. Hayes cares for Arthur while he is held in the Fighting Cock"}, {"source": "ARTHUR", "target": "LIFE-PRESERVER", "weight": 6.0, "description": "Arthur is involved in a confrontation with Sir George Burnwell during which the life-preserver was drawn, showing a direct connection to the event."}, {"source": "MR. HOLDER", "target": "SIR GEORGE BURNWELL", "weight": 5.0, "description": "Mr. Holder is concerned about Sir George Burnwell's influence on his family"}, {"source": "MISS HOLDER", "target": "MR. HOLDER", "weight": 5.0, "description": "Miss Holder is related to Mr. Holder and shares his concerns about the events that transpired in their home."}, {"source": "FRANCIS PROSPER", "target": "MARY HOLDER", "weight": 5.0, "description": "Mary Holder is aware of Francis Prosper, who may have witnessed crucial events related to the theft"}, {"source": "FAIRBANK", "target": "MR. HOLDER", "weight": 5.0, "description": "Fairbank is Mr. Holder's residence, where significant discussions regarding the case take place"}, {"source": "MR. HOLDER", "target": "THE CORONET", "weight": 1.0, "description": "Mr. Holder is the owner of the coronet that was stolen, which is the central focus of the investigation."}, {"source": "CORONET", "target": "SIR GEORGE BURNWELL", "weight": 1.0, "description": "The coronet is the object of contention between Arthur and Sir George during their struggle"}, {"source": "SIR GEORGE BURNWELL", "target": "CORONET", "weight": 1.0, "description": "Sir George Burnwell is suspected of being involved in the theft of the coronet."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

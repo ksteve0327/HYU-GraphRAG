@@ -1,0 +1,63 @@
+{
+  "community": 59,
+  "level": 1,
+  "parent": 0,
+  "size": 4,
+  "title": "Sherlock Holmes Community: Toby, Bond Street, and Investigations",
+  "summary": "The community centers around key entities associated with Sherlock Holmes, primarily focusing on Toby, a canine character with exceptional tracking abilities, and significant locations such as Bond Street and Kennington Lane that feature prominently in narratives of pursuit and investigation. These elements are interconnected through their roles in the larger narrative of solving cases.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "TOBY",
+      "label": "TOBY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 5,
+      "description": "Toby is a notable canine character who aids the famous detective Sherlock Holmes in his investigative pursuits. Described as a half spaniel and half lurcher, Toby possesses an exceptional sense of smell that makes him invaluable in tracking down scents and leads. His intelligence and determination are reflected in the way he assists Holmes in solving complex cases.\n\nToby is particularly recognized for his role in helping Holmes locate men being pursued, showcasing his tracking abilities. He fol..."
+    },
+    {
+      "id": "KENNINGTON LANE",
+      "label": "KENNINGTON LANE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Kennington Lane is a specific location in London where the pursuit occurs."
+    },
+    {
+      "id": "BOND STREET",
+      "label": "BOND STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Bond Street is a notable location situated in London, recognized for its historical and contemporary significance. It is specifically referenced in connection with a milliner’s account for Mrs. Straker, indicating that this street has been a hub for fashion and luxury, often associated with high-end retail and bespoke services. Furthermore, Bond Street plays a role as part of the route taken by pursued individuals in a narrative context, suggesting its importance as a thoroughfare within the ci..."
+    },
+    {
+      "id": "MORNING AIR",
+      "label": "MORNING AIR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The morning air is referenced as a metaphorical element, indicative of the ambiance during the search for the pursued individuals."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TOBY",
+      "target": "KENNINGTON LANE",
+      "weight": 8.0,
+      "description": "Toby, the dog, is tracking the scent of the pursued individuals along Kennington Lane during the search."
+    },
+    {
+      "source": "KENNINGTON LANE",
+      "target": "BOND STREET",
+      "weight": 4.0,
+      "description": "Kennington Lane is part of the zigzag journey taken by the pursued individuals, connecting it to Bond Street."
+    },
+    {
+      "source": "MORNING AIR",
+      "target": "KENNINGTON LANE",
+      "weight": 1.0,
+      "description": "The reference to the morning air portrays the setting of the events as they unfold on Kennington Lane."
+    }
+  ]
+}

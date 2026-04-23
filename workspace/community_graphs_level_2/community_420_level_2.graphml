@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JAMES MCCARTHY">
+      <data key="d0">JAMES MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">4</data>
+      <data key="d4">James McCarthy is a young man at the center of a contentious narrative, accused of his father's murder under dubious circumstances. He is the only son of the deceased Mr. McCarthy, having provided evidence regarding his father's death, stating that he returned from Bristol on the day of the incident. His situation is further complicated by the presence of Miss Turner, who firmly believes in his innocence, suggesting that there may be more to the story than what appears on the surface.
+
+However,...</data>
+    </node>
+    <node id="MR. MCCARTHY">
+      <data key="d0">MR. MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. McCarthy is a character involved in a complex narrative, where his actions and fate are pivotal to the unfolding story. Initially, he is depicted as a supportive individual who endorsed the marriage between James and Miss Turner, indicating his positive influence and desire for the couple's happiness. This portrayal suggests that Mr. McCarthy values personal relationships and may have had a vested interest in fostering connections that promote joy and unity.
+
+However, a stark contrast emerg...</data>
+    </node>
+    <node id="ASSIZES">
+      <data key="d0">ASSIZES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Assizes is a court proceeding where James McCarthy was tried for his actions.</data>
+    </node>
+    <node id="PATIENT MORAN">
+      <data key="d0">PATIENT MORAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Patience Moran is a 14-year-old girl who witnessed Mr. McCarthy and his son arguing before the incident.</data>
+    </node>
+    <node id="WILLIAM CROWDER">
+      <data key="d0">WILLIAM CROWDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">William Crowder is a game-keeper who played a pivotal role as a witness in the events leading up to the murder involving Mr. McCarthy. He specifically observed James McCarthy on the day of the incident, providing vital testimony regarding the circumstances surrounding the case. Crowder's observations and statements are essential components of the investigation, contributing to the clarity of the timeline and actions of those involved. His firsthand accounts serve as a critical foundation for un...</data>
+    </node>
+    <edge source="JAMES MCCARTHY" target="ASSIZES">
+      <data key="d5">13.0</data>
+      <data key="d6">James McCarthy was involved in notable legal proceedings that culminated in his case being referred to the Assizes for trial. This referral indicates the seriousness and importance of the case within the judicial system. Ultimately, James McCarthy was acquitted at the Assizes, suggesting a favorable outcome for him following the legal matters he faced. The combination of these events highlights the significant legal context surrounding James McCarthy and his experience with the Assizes.</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="WILLIAM CROWDER">
+      <data key="d5">10.0</data>
+      <data key="d6">William Crowder testified regarding events surrounding the death of James McCarthy's father. On the day of Mr. McCarthy’s passing, William Crowder reported witnessing James McCarthy shortly after he observed Mr. McCarthy walking alone. This suggests that William was present during crucial moments and may have valuable insight related to the circumstances of Mr. McCarthy's death.</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="MR. MCCARTHY">
+      <data key="d5">8.0</data>
+      <data key="d6">James McCarthy is the son of Mr. McCarthy and is involved in the altercation that resulted in Mr. McCarthy's death</data>
+    </edge>
+    <edge source="JAMES MCCARTHY" target="PATIENT MORAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Patience Moran saw James McCarthy and Mr. McCarthy quarrelling, indicating a direct involvement in the events leading to the murder</data>
+    </edge>
+    <edge source="MR. MCCARTHY" target="ASSIZES">
+      <data key="d5">8.0</data>
+      <data key="d6">The death of Mr. McCarthy is the central event leading to the court case, making it directly correlated with the Assizes</data>
+    </edge>
+    <edge source="MR. MCCARTHY" target="PATIENT MORAN">
+      <data key="d5">5.0</data>
+      <data key="d6">Patience Moran witnessed Mr. McCarthy arguing with his son just before Mr. McCarthy was found dead</data>
+    </edge>
+  </graph>
+</graphml>

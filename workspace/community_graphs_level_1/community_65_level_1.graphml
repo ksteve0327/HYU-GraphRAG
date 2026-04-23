@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MME. MONTPENSIER">
+      <data key="d0">MME. MONTPENSIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mme. Montpensier is a character whom Sherlock Holmes defended against murder charges related to her step-daughter's case.</data>
+    </node>
+    <node id="MLLE. CARERE">
+      <data key="d0">MLLE. CARERE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mlle. Carere was at the center of the murder charge against Mme. Montpensier, later found alive in New York.</data>
+    </node>
+    <edge source="MME. MONTPENSIER" target="MLLE. CARERE">
+      <data key="d5">7.0</data>
+      <data key="d6">Mme. Montpensier defended against murder charges related to Mlle. Carere's case.</data>
+    </edge>
+  </graph>
+</graphml>

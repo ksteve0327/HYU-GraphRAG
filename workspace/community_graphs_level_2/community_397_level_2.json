@@ -1,0 +1,63 @@
+{
+  "community": 397,
+  "level": 2,
+  "parent": 124,
+  "size": 4,
+  "title": "Birlstone Mystery Investigation Community",
+  "summary": "The Birlstone Mystery Investigation community is centered around the ongoing investigation into the murder of Mr. Douglas. Key entities include Inspector MacDonald, Sergeant Wilson, the London Detective, and Ceil Barker, with crucial relationships linking them to the investigation and the victim.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MACDONALD",
+      "label": "MACDONALD",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Inspector MacDonald is a significant character involved in the investigation of the Birlstone Mystery, known for his firm opinions and insights regarding the evidence presented in the case. He plays an essential role in discussing the circumstances surrounding the death of Mr. Douglas, where he considers the possibilities of both suicide and murder. Throughout the investigation, MacDonald exhibits a level of frustration with the situation and with Sherlock Holmes’s methods, indicating a complex..."
+    },
+    {
+      "id": "SERGEANT WILSON",
+      "label": "SERGEANT WILSON",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Sergeant Wilson is a prominent figure in the ongoing murder case, identified as a tall, formal, and melancholic man. He serves a crucial role as the local police officer responsible for managing the murder investigation. In his capacity, he holds vigil in the room of Fate, where he is accessible for inquiries from White Mason, indicating his involvement in the broader context of the case.\n\nWilson possesses all the relevant facts concerning the murder case prior to the arrival of the detectives,..."
+    },
+    {
+      "id": "CEIL BARKER",
+      "label": "CEIL BARKER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Cecil Barker is a visitor at the Manor House who discovered the murder and alerted the police."
+    },
+    {
+      "id": "LONDON DETECTIVE",
+      "label": "LONDON DETECTIVE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A representative of law enforcement from London who is involved in the investigation alongside Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SERGEANT WILSON",
+      "target": "CEIL BARKER",
+      "weight": 8.0,
+      "description": "Sergeant Wilson is responding to Cecil Barker's report of the murder"
+    },
+    {
+      "source": "LONDON DETECTIVE",
+      "target": "MACDONALD",
+      "weight": 6.0,
+      "description": "The London Detective and MacDonald are both participating in the investigation led by Holmes."
+    },
+    {
+      "source": "SERGEANT WILSON",
+      "target": "MACDONALD",
+      "weight": 5.0,
+      "description": "Sergeant Wilson has provided relevant facts to Inspector MacDonald about the case"
+    }
+  ]
+}

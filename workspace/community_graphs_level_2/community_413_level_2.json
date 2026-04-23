@@ -1,0 +1,77 @@
+{
+  "community": 413,
+  "level": 2,
+  "parent": 131,
+  "size": 5,
+  "title": "Copper Beeches Community and Its Surroundings",
+  "summary": "The Copper Beeches is a locus of mystery involving potential kidnapping and unsettling dynamics. Key entities include Jephro Rucastle, the owner of the Copper Beeches, and Lord Southerton, who owns the surrounding land. The relationships indicate intertwining lives and circumstances that relate to the employment of Miss Hunter, reinforcing the sense of danger and discomfort that permeates this community.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COPPER BEECHES",
+      "label": "COPPER BEECHES",
+      "type": "GEO",
+      "degree": 13,
+      "frequency": 7,
+      "description": "The Copper Beeches is a significant location central to a mysterious narrative involving a potential kidnapping, encapsulating a rich backdrop for the unfolding events. This large square house, although set in a beautifully situated locale, is noted for its lack of aesthetic appeal. The residence is associated with Mr. Rucastle and serves as the workplace for Miss Hunter, who experiences fear while living and working there.\n\nSpecifically, the Copper Beeches features a spacious drawing-room and ..."
+    },
+    {
+      "id": "JEPHRO RUCASTLE",
+      "label": "JEPHRO RUCASTLE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Jephro Rucastle is the gentleman writing to Miss Hunter, who is offering her a position at his home."
+    },
+    {
+      "id": "HIGH STREET",
+      "label": "HIGH STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "High Street is a location mentioned where Holmes and Watson visit the shop of Harding Brothers during their investigation."
+    },
+    {
+      "id": "LORD SOUTHERTON",
+      "label": "LORD SOUTHERTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lord Southerton owns the woods surrounding the Copper Beeches, which are part of his preserves."
+    },
+    {
+      "id": "SOUTHAMPTON HIGHROAD",
+      "label": "SOUTHAMPTON HIGHROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Southampton highroad curves past the Copper Beeches, located a hundred yards from the front door of the house."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JEPHRO RUCASTLE",
+      "target": "COPPER BEECHES",
+      "weight": 7.0,
+      "description": "Jephro Rucastle is associated with the Copper Beeches, where he offers employment to Miss Hunter."
+    },
+    {
+      "source": "COPPER BEECHES",
+      "target": "HIGH STREET",
+      "weight": 6.0,
+      "description": "The Black Swan inn is located on High Street, which is in close proximity to the Copper Beeches."
+    },
+    {
+      "source": "LORD SOUTHERTON",
+      "target": "COPPER BEECHES",
+      "weight": 5.0,
+      "description": "The woods around the Copper Beeches belong to Lord Southerton, indicating his ownership of the land."
+    },
+    {
+      "source": "COPPER BEECHES",
+      "target": "SOUTHAMPTON HIGHROAD",
+      "weight": 1.0,
+      "description": "The Southampton highroad runs near the Copper Beeches, providing access to its location."
+    }
+  ]
+}

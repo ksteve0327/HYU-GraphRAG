@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="FIGHTING COCK">
+      <data key="d0">FIGHTING COCK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The Fighting Cock is a public house and inn of notable importance within its narrative context. It serves as a location where various key events occur and multiple characters intersect. Arthur, a character associated with the inn, was taken there and placed under the care of Mrs. Hayes, suggesting that the establishment is not only a place for social gatherings but also a setting for personal interactions and care.
+
+In addition to Arthur's confinement, The Fighting Cock is also a venue for sign...</data>
+    </node>
+    <node id="HAYES">
+      <data key="d0">HAYES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Hayes is a notable character associated with the kidnapping of Lord Saltire. In this context, he plays a pivotal role as he is involved in a plot aimed at securing a ransom. Specifically, Hayes employs a pony in a deceptive scheme against Arthur, which indicates a level of cunning and manipulation in his actions. This tactic of deception ultimately leads to a deadly encounter during the escape, underscoring the perilous nature of the situation involving Lord Saltire's abduction. Overall, Hayes ...</data>
+    </node>
+    <edge source="FIGHTING COCK" target="HAYES">
+      <data key="d5">7.0</data>
+      <data key="d6">Hayes brings Arthur to the Fighting Cock after deceiving him, locking him away</data>
+    </edge>
+  </graph>
+</graphml>

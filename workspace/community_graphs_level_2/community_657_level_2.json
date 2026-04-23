@@ -1,0 +1,91 @@
+{
+  "community": 657,
+  "level": 2,
+  "parent": 291,
+  "size": 6,
+  "title": "Thor Bridge Investigation Insights",
+  "summary": "The community surrounding Thor Bridge contains key entities linked to ongoing investigations into the deaths of Miss Dunbar and Mrs. Gibson. Thor Bridge serves as a prominent location in both murder cases, intertwining the narratives and key players such as the game-keeper and Neil Gibson, highlighting the structural and contextual significance of these relationships.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "THOR BRIDGE",
+      "label": "THOR BRIDGE",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Thor Bridge is a site of notable significance due to its association with key events in both Miss Dunbar's case and Mrs. Gibson's death. The location became particularly relevant during the investigation of Miss Dunbar, where a tragic incident unfolded, prompting a thorough examination of the circumstances surrounding her demise. Additionally, Thor Bridge was tied to the events leading up to Mrs. Gibson's death, marking it as a focal point in the respective murder investigations. This connectio..."
+    },
+    {
+      "id": "MRS. GIBSON",
+      "label": "MRS. GIBSON",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Mrs. Gibson is the central figure in a case that has garnered significant attention due to the circumstances surrounding her death. Her demise acts as the catalyst for an ongoing investigation that delves into the events leading to her untimely end. The investigation closely ties her to both Neil Gibson and Miss Dunbar, suggesting that their relationships or interactions may be pivotal in uncovering the truth about what transpired.\n\nThe particulars of Mrs. Gibson's death are shrouded in mystery..."
+    },
+    {
+      "id": "PISTOL",
+      "label": "PISTOL",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The pistol found in Miss Dunbar's room is a crucial piece of evidence related to the investigation of Mrs. Gibson's death."
+    },
+    {
+      "id": "BRIDGE",
+      "label": "BRIDGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "The bridge plays a pivotal role in the context of the Thor Bridge mystery, serving as a crucial setting for key events within the case. It is identified as a significant meeting point for the characters Miss Dunbar and Mrs. Gibson, where they engage with each other relevant to the unfolding narrative. Additionally, this bridge is directly tied to the timeline of the murder, as it is revealed that it was raised by six during critical moments when a suspect might have escaped. \n\nThis setting not ..."
+    },
+    {
+      "id": "GAME-KEEPER",
+      "label": "GAME-KEEPER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The game-keeper discovered the body of the deceased woman near Thor Bridge, playing a role in the investigation by providing witnesses' accounts."
+    },
+    {
+      "id": "STONE BRIDGE",
+      "label": "STONE BRIDGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stone bridge is a notable geographical feature at Thor Place, where significant events of the investigation occurred, including the location of Mrs. Gibson's body."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. GIBSON",
+      "target": "THOR BRIDGE",
+      "weight": 9.0,
+      "description": "Mrs. Gibson's death occurred at Thor Bridge, making it a key location in the case"
+    },
+    {
+      "source": "MRS. GIBSON",
+      "target": "PISTOL",
+      "weight": 9.0,
+      "description": "The pistol is directly linked to Mrs. Gibson's tragic death, serving as a piece of evidence in the case"
+    },
+    {
+      "source": "MRS. GIBSON",
+      "target": "STONE BRIDGE",
+      "weight": 7.0,
+      "description": "Mrs. Gibson's body was discovered near the stone bridge at Thor Place, marking a key location in the investigation"
+    },
+    {
+      "source": "BRIDGE",
+      "target": "THOR BRIDGE",
+      "weight": 7.0,
+      "description": "The bridge serves as the geographical location of the events in the Thor Bridge case, making it a focal point of the investigation"
+    },
+    {
+      "source": "GAME-KEEPER",
+      "target": "THOR BRIDGE",
+      "weight": 6.0,
+      "description": "The game-keeper found the deceased at Thor Bridge, making him a key witness in the murder investigation."
+    }
+  ]
+}

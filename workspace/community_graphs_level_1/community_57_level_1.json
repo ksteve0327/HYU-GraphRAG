@@ -1,0 +1,35 @@
+{
+  "community": 57,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Sherlock Holmes and the Secret Room",
+  "summary": "This community centers around the investigative efforts of Sherlock Holmes in relation to the Secret Room, a mysterious location connected by the Garret. The relationships between these entities indicate a complex interplay of investigation and access to hidden knowledge.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SECRET ROOM",
+      "label": "SECRET ROOM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The secret room is an undisclosed location where a treasure is found, accessible through a trap-door on the roof."
+    },
+    {
+      "id": "GARRET",
+      "label": "GARRET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The garret is an area above the room where Sherlock Holmes conducts his investigation, characterized by beams and a sloping roof with accumulated dust."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GARRET",
+      "target": "SECRET ROOM",
+      "weight": 6.0,
+      "description": "The secret room is accessed through the garret, indicating a direct connection between these two locations."
+    }
+  ]
+}

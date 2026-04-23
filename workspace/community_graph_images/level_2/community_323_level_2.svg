@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Arthur Cadogan West and Aldgate Station Mystery</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 323 · Original size 6 · Nodes 6 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community report centers around Arthur Cadogan West, whose mysterious death at Aldgate Station led to significant investigations involving key entities such as Woolwich Arsenal, Mason, and Woolwich Theatre. The interconnections reveal a complex narrative...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="590.58" y1="396.26" x2="455.63" y2="661.15" stroke="rgba(148,163,184,0.42)" stroke-width="3.16" /><line x1="590.58" y1="396.26" x2="788.04" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="191.13" y1="273.58" x2="590.58" y2="396.26" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="788.04" y1="180.00" x2="590.58" y2="396.26" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="590.58" y1="396.26" x2="1710.00" y2="328.07" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="90.00" y1="1210.00" x2="455.63" y2="661.15" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>ARTHUR CADOGAN WEST | PERSON | degree 7 | Arthur Cadogan West was a twenty-seven-year-old clerk at Woolwich Arsenal who was found dead on the Underground.</title><circle cx="590.58" cy="396.26" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ALDGATE STATION | GEO | degree 4 | Aldgate Station is a prominent location on the Underground system in London, known not only for its transport significance but also as a crucial site in a notable crime investigation. It gained attention when the body of Arthur Cadogan West was discovered alongside the Underground railroad. This incident transformed Aldgate Station into a pivotal crime scene, drawing investigative efforts and public interest. The discovery marked a significant moment in the ongoing investigations, intertwining ...</title><circle cx="455.63" cy="661.15" r="14.39" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WOOLWICH ARSENAL | ORGANIZATION | degree 3 | Woolwich Arsenal is a significant government facility located in Britain, known for its historical and strategic importance in military operations. The establishment is primarily recognized for its role as a military facility responsible for the storage and management of military armaments and technical documentation related to naval warfare. It has served as a critical site for the development and maintenance of military assets, ensuring that the armed forces are equipped with the necessary re...</title><circle cx="788.04" cy="180.00" r="13.92" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MASON | PERSON | degree 2 | Mason is a criminal referenced in the investigations led by Sherlock Holmes, where the significance of a blood test is underscored as potentially decisive in his case. The narrative surrounding Mason also involves his role as a plate-layer responsible for the discovery of the body of Arthur Cadogan West at Aldgate Station. This dual reference to Mason highlights his connection to both criminal activities and a pivotal moment in a murder investigation, suggesting a complex character intertwined ...</title><circle cx="191.13" cy="273.58" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WOOLWICH THEATRE | EVENT | degree 1 | An entertainment venue in Woolwich where Arthur Cadogan West had tickets for an event on the evening of his death.</title><circle cx="1710.00" cy="328.07" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>UNDERGROUND | EVENT | degree 1 | The Underground is the transportation system where the body of Cadogan West was found, leading to the investigation of his death.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="610.80" y="400.26" class="label">ARTHUR CADOGAN WEST</text><text x="475.02" y="665.15" class="label">ALDGATE STATION</text><text x="806.96" y="184.00" class="label">WOOLWICH ARSENAL</text><text x="209.53" y="277.58" class="label">MASON</text></g>
+</svg>

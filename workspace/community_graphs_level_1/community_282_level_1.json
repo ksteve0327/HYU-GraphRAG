@@ -1,0 +1,327 @@
+{
+  "community": 282,
+  "level": 1,
+  "parent": 37,
+  "size": 22,
+  "title": "Aurora and the Pursuit of Jonathan Small",
+  "summary": "The community centers around the steam launch Aurora, owned by Mordecai Smith, and its involvement in a significant narrative concerning Jonathan Small. The various entities, including Smith, the river Thames, and law enforcement characters like Jones, interconnect to shape a dramatic chase and investigation involving disappearances and threats.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "AURORA",
+      "label": "AURORA",
+      "type": "ORGANIZATION",
+      "degree": 18,
+      "frequency": 10,
+      "description": "Aurora is a significant vessel that plays a crucial role in the narrative concerning Holmes and his companions. This steam launch, owned by Mr. Mordecai Smith, is a fast clipper recognized for its distinctive black design with a white band, highlighting its trim structure. The Aurora, being one of the fastest launches on the Thames, is essential for maritime pursuits within the storyline.\n\nHolmes and his companions are actively pursuing the Aurora as part of their mission, indicating its import..."
+    },
+    {
+      "id": "MORDECAI SMITH",
+      "label": "MORDECAI SMITH",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 5,
+      "description": "Mordecai Smith is a boatman and the owner of the steam launch named Aurora, which plays a central role in an ongoing investigation led by Sherlock Holmes. He operates a boat rental service adjacent to a wooden wharf, indicating his deep involvement in local maritime activities. \n\nRecently, Smith went missing alongside his son, Jim, shortly after they launched the Aurora. Their disappearance has drawn significant attention, and the circumstances surrounding it are being actively investigated. Re..."
+    },
+    {
+      "id": "THAMES",
+      "label": "THAMES",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 7,
+      "description": "The Thames is a significant river in England, renowned for its scenic views, historical relevance, and central role in various narratives, particularly in the context of investigations. Flowing through London, the Thames serves as a vital geographical feature that not only defines the landscape but also plays a crucial part in the pursuits of characters, specifically Holmes and Hopkins, during their investigative journeys.\n\nIn the narrative context, the Thames is highlighted as the site where p..."
+    },
+    {
+      "id": "JONES",
+      "label": "JONES",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Jones is a character participating in a police operation alongside Holmes. In this role, Jones is actively involved in the chase of the Aurora, observing and directing actions during the pursuit. His contributions to the operation are notable, as he works in tandem with Holmes, indicating a collaborative effort in addressing the challenges presented by the ongoing situation. Jones’s involvement emphasizes his role as a pivotal figure in the enforcement actions aimed at apprehending the Aurora, ..."
+    },
+    {
+      "id": "SMITH",
+      "label": "SMITH",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Mr. Smith is currently missing and is the husband of Mrs. Smith. He operates a steam launch named The Aurora, which is noted for its speed, establishing his reputation as a skilled waterman. Mr. Smith plays a crucial role in a scheme devised by Holmes to capture him, reflecting a vindictive nature that underpins his actions and character. This combination of his disappearance, his ties to Mrs. Smith, and his involvement in Holmes's plans position Mr. Smith as a significant figure shrouded in in..."
+    },
+    {
+      "id": "CRAFT",
+      "label": "CRAFT",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The craft is the police launch used by Holmes and Jones to pursue the Aurora."
+    },
+    {
+      "id": "JACOBSON'S YARD",
+      "label": "JACOBSON'S YARD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Jacobson's Yard is a specific location noted for being a gathering spot for individuals, which has drawn the attention of law enforcement and been mentioned within the framework of a police operation. The area is significant enough to be designated as a police-boat stop, indicating its relevance in ongoing police activities. This designation suggests that Jacobson's Yard is not only a site of interest for community interactions but also a focal point in terms of security and law enforcement pre..."
+    },
+    {
+      "id": "GREENWICH",
+      "label": "GREENWICH",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Greenwich is a notable location situated along the River Thames, recognized for its involvement in the pursuit of the mythical Aurora. This area serves as a significant backdrop in the context of searching for Mr. Smith and The Aurora, highlighting its importance in the narrative. The stories associated with Greenwich intertwine the allure of adventure with the mysteries surrounding the pursuit of the legendary Aurora, making it a key site for exploration and intrigue."
+    },
+    {
+      "id": "MILLBANK",
+      "label": "MILLBANK",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Millbank is the location mentioned where the launch Aurora is thought to dock, opposite to Mordecai Smith's landing-stage"
+    },
+    {
+      "id": "SMITH'S WHARF",
+      "label": "SMITH'S WHARF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Smith's Wharf is the location from which Mordecai Smith and his son Jim departed in the steam launch Aurora."
+    },
+    {
+      "id": "JIM SMITH",
+      "label": "JIM SMITH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jim Smith is the son of Mordecai Smith, who also went missing with his father in the steam launch Aurora."
+    },
+    {
+      "id": "WESTMINSTER WHARF",
+      "label": "WESTMINSTER WHARF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Westminster Wharf is the location where Holmes and his companions meet their launch."
+    },
+    {
+      "id": "ST. PAUL'S",
+      "label": "ST. PAUL'S",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "St. Paul's is a historic cathedral in London noted for its architectural beauty, referenced as observed during the characters' journey."
+    },
+    {
+      "id": "TOWER",
+      "label": "TOWER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Tower referred to is likely the Tower of London, a historic castle located on the banks of the Thames."
+    },
+    {
+      "id": "SMALL BRICK HOUSE",
+      "label": "SMALL BRICK HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A small brick house located close to the wooden wharf where boats are rented."
+    },
+    {
+      "id": "ENGINE ROOM",
+      "label": "ENGINE ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The engine room is a crucial part of the pursuing vessel, where commands and control are managed during the chase of the Aurora."
+    },
+    {
+      "id": "BLACKWALL",
+      "label": "BLACKWALL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Blackwall is another location along the Thames involved in the pursuit."
+    },
+    {
+      "id": "PLUMSTEAD MARSHES",
+      "label": "PLUMSTEAD MARSHES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Plumstead Marshes is a geographical area mentioned in the context of the chase."
+    },
+    {
+      "id": "WATER",
+      "label": "WATER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The entity \"WATER\" plays a pivotal role in a significant event characterized by a violent confrontation on the Thames River. In this thrilling sequence, the renowned detective Sherlock Holmes and his companion, Dr. John Watson, engage in a high-stakes pursuit of a man in a boat. The water of the Thames serves not only as the backdrop for this intense chase but also as a critical element emphasized throughout the event. The river's currents and surrounding environment add depth to the encounter,..."
+    },
+    {
+      "id": "OLD SMITH",
+      "label": "OLD SMITH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Old Smith is a character working in the engine-room of the pursuing vessel, contributing to the overall action of the chase."
+    },
+    {
+      "id": "MARSH-LAND",
+      "label": "MARSH-LAND",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Marsh-land is described as a wild and desolate place where the events unfold, filled with stagnant water and decaying vegetation."
+    },
+    {
+      "id": "ESMERALDA",
+      "label": "ESMERALDA",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Esmeralda is a vessel that is mentioned as being outward bound for the Brazils, suggesting its role in travel or cargo transport."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORDECAI SMITH",
+      "target": "AURORA",
+      "weight": 26.0,
+      "description": "Mordecai Smith is the owner and operator of the steam launch named Aurora. He successfully utilized the vessel alongside his son prior to their mysterious disappearance. The Aurora is significant beyond its operational role, as it plays a crucial part in an escape plan that involves a treasure-box, indicating its importance in a larger context of adventure or intrigue.\n\nCurrently, the Aurora is reported to be missing, which raises concerns regarding both the vessel and the individuals connected..."
+    },
+    {
+      "source": "THAMES",
+      "target": "AURORA",
+      "weight": 16.0,
+      "description": "The events surrounding the chase involve the entity known as the Aurora, which is actively being pursued along the Thames. This scenario establishes a significant geographical relationship between the river Thames and the pursuit event. As the chase unfolds, it becomes clear that the river serves as a crucial backdrop for the pursuit, illustrating not only the dynamics of the chase but also emphasizing the connection between the Aurora and the Thames. The descriptions collectively underscore th..."
+    },
+    {
+      "source": "SMITH",
+      "target": "AURORA",
+      "weight": 14.0,
+      "description": "Mr. Smith owns and operates the steam launch named The Aurora. This vessel plays a significant role in Mr. Smith's activities, particularly as a means of escape. The Aurora is not just a boat to him; it serves as an essential asset in his undertakings, possibly indicating that Mr. Smith is involved in activities that require discretion or quick departures. His association with The Aurora highlights his reliance on this steam launch for navigating challenging situations. Through both ownership a..."
+    },
+    {
+      "source": "JIM SMITH",
+      "target": "MORDECAI SMITH",
+      "weight": 9.0,
+      "description": "Jim Smith is the son of Mordecai Smith, accompanying him on the Aurora at the time of their disappearance"
+    },
+    {
+      "source": "CRAFT",
+      "target": "AURORA",
+      "weight": 9.0,
+      "description": "The police launch is on a mission to catch the Aurora, a fast-moving river vessel."
+    },
+    {
+      "source": "JONES",
+      "target": "AURORA",
+      "weight": 8.0,
+      "description": "Jones is also pursuing the Aurora alongside Holmes, showing collaboration in the event of the chase."
+    },
+    {
+      "source": "JACOBSON'S YARD",
+      "target": "AURORA",
+      "weight": 7.0,
+      "description": "Jacobson's Yard is a key location in the operation to intercept the Aurora, making them directly related."
+    },
+    {
+      "source": "OLD SMITH",
+      "target": "AURORA",
+      "weight": 6.0,
+      "description": "Old Smith's actions in the engine-room are directly related to the pursuit of the Aurora, indicating his involvement in the event."
+    },
+    {
+      "source": "WESTMINSTER WHARF",
+      "target": "CRAFT",
+      "weight": 6.0,
+      "description": "The launch is waiting at Westminster Wharf for the departure of Holmes and Jones."
+    },
+    {
+      "source": "ENGINE ROOM",
+      "target": "AURORA",
+      "weight": 6.0,
+      "description": "The engine room is a part of the Aurora where the action takes place during the chase, linking the two directly."
+    },
+    {
+      "source": "PLUMSTEAD MARSHES",
+      "target": "AURORA",
+      "weight": 5.0,
+      "description": "The Aurora's chase passes by the Plumstead Marshes, indicating its relevance in the event."
+    },
+    {
+      "source": "BLACKWALL",
+      "target": "AURORA",
+      "weight": 5.0,
+      "description": "The pursuit of the Aurora continues near Blackwall, marking it as a significant location in the event."
+    },
+    {
+      "source": "JACOBSON'S YARD",
+      "target": "CRAFT",
+      "weight": 5.0,
+      "description": "The craft is scheduled to stop opposite Jacobson's Yard while pursuing its mission."
+    },
+    {
+      "source": "ST. PAUL'S",
+      "target": "THAMES",
+      "weight": 5.0,
+      "description": "St. Paul's is observed near the Thames, linking these two geographical entities in the context of the narrative."
+    },
+    {
+      "source": "GREENWICH",
+      "target": "AURORA",
+      "weight": 5.0,
+      "description": "The Aurora was pursued near Greenwich, which is a key geographic location in the narrative."
+    },
+    {
+      "source": "ESMERALDA",
+      "target": "AURORA",
+      "weight": 3.0,
+      "description": "The Esmeralda and Aurora are both vessels involved in maritime activities, indicating a potential interplay in logistics or transport."
+    },
+    {
+      "source": "TOWER",
+      "target": "THAMES",
+      "weight": 1.0,
+      "description": "The Tower is positioned on the banks of the Thames, indicating a geographical connection with the river."
+    },
+    {
+      "source": "MORDECAI SMITH",
+      "target": "SMITH'S WHARF",
+      "weight": 1.0,
+      "description": "Mordecai Smith departed from Smith's Wharf with his son in the steam launch Aurora"
+    },
+    {
+      "source": "MORDECAI SMITH",
+      "target": "MILLBANK",
+      "weight": 1.0,
+      "description": "Mordecai Smith's landing-stage is located at Millbank, where the Aurora is to be watched"
+    },
+    {
+      "source": "SMITH",
+      "target": "GREENWICH",
+      "weight": 1.0,
+      "description": "Mr. Smith may have traveled down the river towards Greenwich"
+    },
+    {
+      "source": "WATER",
+      "target": "AURORA",
+      "weight": 1.0,
+      "description": "The presence of water is essential to the event of the chase, reflecting its environment and context."
+    },
+    {
+      "source": "THAMES",
+      "target": "MARSH-LAND",
+      "weight": 1.0,
+      "description": "The Thames flows alongside marsh-land, creating a geographic relationship that contextualizes the setting of the events described."
+    },
+    {
+      "source": "MORDECAI SMITH",
+      "target": "SMALL BRICK HOUSE",
+      "weight": 1.0,
+      "description": "The small brick house is the residence of Mordecai Smith, who operates the boat rental service"
+    }
+  ]
+}

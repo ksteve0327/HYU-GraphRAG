@@ -1,0 +1,105 @@
+{
+  "community": 576,
+  "level": 2,
+  "parent": 224,
+  "size": 7,
+  "title": "Baskerville Family and Vandeleur Connections",
+  "summary": "This community is centered around the Baskerville family, particularly the relationships among Rodger Baskerville, Elizabeth Baskerville, and John Baskerville, as well as the intriguing figure of Vandeleur. The interconnectedness of these entities portrays a complex family narrative intertwined with educational pursuits and personal histories.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "RODGER BASKERVILLE",
+      "label": "RODGER BASKERVILLE",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 1,
+      "description": "Rodger Baskerville is the younger brother of Sir Charles Baskerville and the father of the main antagonist in the story."
+    },
+    {
+      "id": "VANDELEUR",
+      "label": "VANDELEUR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Vandeleur is a character deeply intertwined with unusual incidents and a narrative that includes a mysterious moth from Yorkshire. This character also holds significance as a pseudonym used by Rodger Baskerville, who adopted the name after departing from South America. During this period, Baskerville, under the alias Vandeleur, was associated with questionable and disreputable activities. The dual nature of Vandeleur’s identity—both as a fictional character with unique experiences related to wi..."
+    },
+    {
+      "id": "JOHN BASKERVILLE",
+      "label": "JOHN BASKERVILLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "John Baskerville is another son of Hugo Baskerville, who also listened to the tale of the hound along with his brother Rodger."
+    },
+    {
+      "id": "ELIZABETH BASKERVILLE",
+      "label": "ELIZABETH BASKERVILLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Elizabeth Baskerville is the sister of Rodger and John, mentioned in the context of the story that Hugo told his sons."
+    },
+    {
+      "id": "BERYL GARCIA",
+      "label": "BERYL GARCIA",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Beryl Garcia is the wife of Rodger Baskerville and noted as one of the beauties of Costa Rica."
+    },
+    {
+      "id": "FRASER",
+      "label": "FRASER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fraser is a consumptive tutor who played a role in Rodger Baskerville's educational pursuits before his death."
+    },
+    {
+      "id": "YORKSHIRE",
+      "label": "YORKSHIRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Yorkshire is a region in England where Rodger Baskerville attempted to establish a school before moving south."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RODGER BASKERVILLE",
+      "target": "BERYL GARCIA",
+      "weight": 6.0,
+      "description": "Rodger Baskerville married Beryl Garcia, establishing a familial connection in Costa Rica."
+    },
+    {
+      "source": "RODGER BASKERVILLE",
+      "target": "VANDELEUR",
+      "weight": 6.0,
+      "description": "Rodger Baskerville was previously known by the name Vandeleur before he changed it to Stapleton."
+    },
+    {
+      "source": "FRASER",
+      "target": "RODGER BASKERVILLE",
+      "weight": 5.0,
+      "description": "Fraser was a teacher to Rodger Baskerville, influencing his educational endeavors in England."
+    },
+    {
+      "source": "RODGER BASKERVILLE",
+      "target": "ELIZABETH BASKERVILLE",
+      "weight": 4.0,
+      "description": "Rodger and Elizabeth are siblings, sharing the same father, Hugo Baskerville."
+    },
+    {
+      "source": "JOHN BASKERVILLE",
+      "target": "ELIZABETH BASKERVILLE",
+      "weight": 4.0,
+      "description": "John and Elizabeth are siblings, with the same parentage as Rodger Baskerville."
+    },
+    {
+      "source": "VANDELEUR",
+      "target": "YORKSHIRE",
+      "weight": 1.0,
+      "description": "Vandeleur established a school in Yorkshire, marking his attempt to create a new life in England."
+    }
+  ]
+}

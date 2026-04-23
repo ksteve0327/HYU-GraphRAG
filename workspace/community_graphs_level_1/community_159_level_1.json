@@ -1,0 +1,153 @@
+{
+  "community": 159,
+  "level": 1,
+  "parent": 14,
+  "size": 10,
+  "title": "Carlton Terrace and Espionage Connections",
+  "summary": "The community centers around Carlton Terrace, a critical location for military planning discussions led by the Baron, who is involved with significant geopolitical matters and espionage activities. The interconnected roles of various entities, including the Secretary and Altamont, play a crucial part in shaping the military strategies influenced by external pressures from Belgium and the ongoing Irish Civil War.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BARON",
+      "label": "BARON",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 3,
+      "description": "The Baron is a complex character exhibiting a sense of urgency regarding the timing of events at Carlton Terrace. His actions and discussions are marked by a keen awareness of the critical nature of these events. As a guest of Von Bork, the Baron engages in conversations that delve into espionage and military affairs, indicating his involvement in significant geopolitical matters. \n\nThe Baron's character is further enriched by a transformative journey discussed in the context of a book that hol..."
+    },
+    {
+      "id": "SECRETARY",
+      "label": "SECRETARY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "The Secretary plays a crucial supportive role, particularly in assisting the Duke during discussions regarding a letter addressed to a boy. This involvement highlights the Secretary's function as a facilitator in communication and decision-making. Furthermore, the Secretary is also associated with the management of correspondence connected to a professor's case, indicating their responsibilities extend beyond direct interactions, encompassing administrative tasks such as handling letters. This ..."
+    },
+    {
+      "id": "ALTAMONT",
+      "label": "ALTAMONT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Altamont is characterized as a skilled motor expert, adept at using coded messages, which indicates his involvement in covert operations. His role suggests a level of secrecy and sophistication in communication, highlighting his expertise in navigating complex situations. Additionally, Altamont is connected to an associate of Von Bork, with whom he is mentioned in relation to an upcoming meeting focused on sharing crucial information. This association underscores his importance in the context o..."
+    },
+    {
+      "id": "CARLTON TERRACE",
+      "label": "CARLTON TERRACE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Carlton Terrace is a significant location associated with critical and time-sensitive operations. It serves as a venue for important military planning discussions, as noted by the Baron. The nature of its operations indicates that Carlton Terrace plays a pivotal role in strategic decision-making processes, likely involving high-level military personnel and advisors. This emphasis on urgency and strategic planning underscores the location's importance in broader military contexts. Overall, Carlt..."
+    },
+    {
+      "id": "BELGIUM",
+      "label": "BELGIUM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Country mentioned as having a strong military treaty that protects its honor."
+    },
+    {
+      "id": "JOHN BULL",
+      "label": "JOHN BULL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "John Bull is a personification of England used in discussions about military readiness and decisions."
+    },
+    {
+      "id": "MUNITIONS",
+      "label": "MUNITIONS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Munitions storage is part of the military preparations that Von Bork discusses as lacking readiness in England."
+    },
+    {
+      "id": "IRISH CIVIL WAR",
+      "label": "IRISH CIVIL WAR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Irish civil war is cited as a distraction for England as it deals with internal issues instead of military readiness."
+    },
+    {
+      "id": "VILLAGE STREET",
+      "label": "VILLAGE STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Village street is mentioned as the setting where the Secretary's car almost collides with a Ford, suggesting a peaceful but active atmosphere before the impending crisis."
+    },
+    {
+      "id": "FORD",
+      "label": "FORD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Ford is a vehicle that is mentioned as almost colliding with the Secretary's car, indicating movement and activity in the surrounding area."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARON",
+      "target": "CARLTON TERRACE",
+      "weight": 10.0,
+      "description": "The Baron is actively engaged in urgent military planning discussions concerning Carlton Terrace, highlighting the location's significance in current operations. The conversations and activities around Carlton Terrace underscore the crucial role it plays in the Baron's strategic considerations. The alignment of the Baron's urgency with the operations at Carlton Terrace indicates that decisions made in this context are likely to have substantial implications for military initiatives. Thus, both ..."
+    },
+    {
+      "source": "BARON",
+      "target": "ALTAMONT",
+      "weight": 8.0,
+      "description": "The Baron discusses Altamont's reliability and pays him well for covert operations, indicating a working relationship centered around espionage."
+    },
+    {
+      "source": "BARON",
+      "target": "SECRETARY",
+      "weight": 8.0,
+      "description": "The Baron interacts directly with the Secretary, discussing urgent matters, which implies a professional and possibly authoritative relationship."
+    },
+    {
+      "source": "ALTAMONT",
+      "target": "CARLTON TERRACE",
+      "weight": 7.0,
+      "description": "Altamont's role as a spy is connected to the operations taking place at Carlton Terrace, indicating he may be part of the plans operationalized there."
+    },
+    {
+      "source": "SECRETARY",
+      "target": "VILLAGE STREET",
+      "weight": 6.0,
+      "description": "The Secretary's passage through the village street reflects the societal context and environment in which the Baron and Secretary operate, linking them to the locality."
+    },
+    {
+      "source": "BARON",
+      "target": "JOHN BULL",
+      "weight": 5.0,
+      "description": "The Baron references John Bull while discussing the military situation and urgency concerning England's potential actions."
+    },
+    {
+      "source": "BARON",
+      "target": "MUNITIONS",
+      "weight": 5.0,
+      "description": "The Baron discusses the lack of munitions preparation in England's military strategy with Von Bork."
+    },
+    {
+      "source": "BARON",
+      "target": "BELGIUM",
+      "weight": 4.0,
+      "description": "The Baron discusses Belgium's military treaty and its implications regarding honor during the conversation with Von Bork."
+    },
+    {
+      "source": "BARON",
+      "target": "IRISH CIVIL WAR",
+      "weight": 1.0,
+      "description": "The Baron mentions the Irish civil war as a significant issue that affects England’s focus on military readiness."
+    },
+    {
+      "source": "SECRETARY",
+      "target": "FORD",
+      "weight": 1.0,
+      "description": "The Secretary's car nearly collides with the Ford, indicating the tension and urgency associated with the Secretary's travel and operational nature in the narrative."
+    }
+  ]
+}

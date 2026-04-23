@@ -1,0 +1,35 @@
+{
+  "community": 497,
+  "level": 2,
+  "parent": 187,
+  "size": 2,
+  "title": "Victor Hatherley and Paddington Station",
+  "summary": "The community centers around Victor Hatherley, a hydraulic engineer involved in a critical incident after arriving at Paddington Station. Victor's connection to the station is pivotal to understanding the dramatic events that unfold in his story.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "VICTOR HATHERLEY",
+      "label": "VICTOR HATHERLEY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Victor Hatherley is a hydraulic engineer and the central character who seeks help after a serious accident."
+    },
+    {
+      "id": "PADDDINGTON STATION",
+      "label": "PADDDINGTON STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Paddington Station is the railway station where Victor Hatherley arrives and seeks assistance to find a doctor."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VICTOR HATHERLEY",
+      "target": "PADDDINGTON STATION",
+      "weight": 6.0,
+      "description": "Victor Hatherley arrives at Paddington Station where he encounters the situation leading to his injury."
+    }
+  ]
+}

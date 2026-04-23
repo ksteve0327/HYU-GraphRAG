@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. HUXTABLE">
+      <data key="d0">DR. HUXTABLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">Dr. Huxtable is a pivotal character intertwined with a complex investigation that holds significant implications surrounding the Duke. He is primarily recognized as a doctor who plays a crucial role in this case and has been consulting with the renowned detective, Mr. Sherlock Holmes. His involvement is marked by a tragic event that has affected the Duke, thereby intensifying the urgency of the investigation.
+
+As a key figure in the search for resolution, Dr. Huxtable has contributed valuable i...</data>
+    </node>
+    <node id="CRICKET CAP">
+      <data key="d0">CRICKET CAP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The blue cricket cap is a significant clue found in the van of gipsies, linked to the investigation of the boy's disappearance.</data>
+    </node>
+    <edge source="DR. HUXTABLE" target="CRICKET CAP">
+      <data key="d5">9.0</data>
+      <data key="d6">Dr. Huxtable presented the cricket cap as a clue that indicates they are on the right track to finding the boy</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE HOUSE">
+      <data key="d0">THE HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The House is the central location of the crime and the focal point of the ongoing investigation. It serves as the residence where the significant events described in the text unfold. Notably, the House once featured an old elm tree, which has been mentioned in relation to its historical significance within the context of the narrative. The presence of this tree adds a layer of depth to the House’s background, suggesting that it has been a longstanding site of interest, potentially influencing t...</data>
+    </node>
+    <node id="THE OLD ELM">
+      <data key="d0">THE OLD ELM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The old elm tree was struck by lightning and recently cut down, which the conversation revolves around.</data>
+    </node>
+    <node id="THE CRIME">
+      <data key="d0">THE CRIME</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The crime refers to the incident under investigation, involving a young woman who fainted at the crime scene.</data>
+    </node>
+    <node id="THE OAK">
+      <data key="d0">THE OAK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The oak is a tree referenced in relation to the old elm, which was measured for height in the investigation.</data>
+    </node>
+    <node id="THE CELLAR">
+      <data key="d0">THE CELLAR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cellar is located under the house and is mentioned as being as old as the house itself.</data>
+    </node>
+    <edge source="THE HOUSE" target="THE CRIME">
+      <data key="d5">9.0</data>
+      <data key="d6">The crime occurred in the house, making it a central location for the investigation</data>
+    </edge>
+    <edge source="THE HOUSE" target="THE CELLAR">
+      <data key="d5">7.0</data>
+      <data key="d6">The cellar is located under the old house, showing a physical relationship in the structure.</data>
+    </edge>
+    <edge source="THE HOUSE" target="THE OLD ELM">
+      <data key="d5">5.0</data>
+      <data key="d6">The old elm was located on the lawn of the house, indicating a direct spatial relationship.</data>
+    </edge>
+    <edge source="THE OLD ELM" target="THE OAK">
+      <data key="d5">4.0</data>
+      <data key="d6">The old elm was located almost midway between the oak and the house, indicating their geographical relationship.</data>
+    </edge>
+  </graph>
+</graphml>

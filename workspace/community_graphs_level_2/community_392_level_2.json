@@ -1,0 +1,69 @@
+{
+  "community": 392,
+  "level": 2,
+  "parent": 120,
+  "size": 4,
+  "title": "James Browner Investigation Community",
+  "summary": "This community focuses on the investigation surrounding James Browner, a steward on the S.S. May Day. Key entities include G. Lestrade, a detective, Inspector Montgomery, and the Shadwell Police Station, all contributing to and impacted by Browner's unusual behavior during the voyage, which prompted his arrest.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "JAMES BROWNER",
+      "label": "JAMES BROWNER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "James Browner is a steward on the S.S. May Day who displayed unusual behavior during the voyage, leading to his arrest and statement to the police."
+    },
+    {
+      "id": "G. LESTRADE",
+      "label": "G. LESTRADE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "G. Lestrade is a detective involved in an investigation concerning James Browner and plays a role in uncovering the details of the case."
+    },
+    {
+      "id": "SHADWELL POLICE STATION",
+      "label": "SHADWELL POLICE STATION",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Shadwell Police Station is where James Browner gave his verbal statement to Inspector Montgomery, significantly contributing to the investigation."
+    },
+    {
+      "id": "INSPECTOR MONTGOMERY",
+      "label": "INSPECTOR MONTGOMERY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Inspector Montgomery is the officer at the Shadwell Police Station who received James Browner's statement during the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JAMES BROWNER",
+      "target": "SHADWELL POLICE STATION",
+      "weight": 8.0,
+      "description": "James Browner provided a statement at the Shadwell Police Station explaining his actions during the incident"
+    },
+    {
+      "source": "G. LESTRADE",
+      "target": "JAMES BROWNER",
+      "weight": 7.0,
+      "description": "G. Lestrade is investigating James Browner's case and received a statement from him concerning the events on the May Day"
+    },
+    {
+      "source": "G. LESTRADE",
+      "target": "SHADWELL POLICE STATION",
+      "weight": 6.0,
+      "description": "G. Lestrade coordinated the investigation of James Browner at the Shadwell Police Station, indicating a link between the officer and the location"
+    },
+    {
+      "source": "G. LESTRADE",
+      "target": "INSPECTOR MONTGOMERY",
+      "weight": 1.0,
+      "description": "G. Lestrade worked with Inspector Montgomery to address the details of the case involving James Browner"
+    }
+  ]
+}

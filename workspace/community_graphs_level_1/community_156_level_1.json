@@ -1,0 +1,77 @@
+{
+  "community": 156,
+  "level": 1,
+  "parent": 13,
+  "size": 5,
+  "title": "Percy Trevelyan and Brook Street Community",
+  "summary": "This community centers around Doctor Percy Trevelyan, a medical professional specializing in nervous diseases, and his connections to Brook Street, which has become a focal point for various incidents. The relationships between Trevelyan and significant entities such as King's College Hospital and the Bruce Pinkerton Prize highlight his medical career and achievements.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "PERCY TREVELYAN",
+      "label": "PERCY TREVELYAN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Doctor Percy Trevelyan is a medical professional with a postgraduate monograph on nervous lesions, who lives at 403 Brook Street and has a strong interest in nervous diseases."
+    },
+    {
+      "id": "BROOK STREET",
+      "label": "BROOK STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Brook Street serves as a significant location in various incidents, notably as the residence of Mr. Blessington, where an intrusion occurs. This street is also home to Doctor Percy Trevelyan, who has experienced unusual occurrences prompting him to consult with Sherlock Holmes for guidance. Thus, Brook Street is intertwined with critical events related to both Blessington and Trevelyan, making it a focal point for suspenseful and mysterious developments in their narratives. The various occurren..."
+    },
+    {
+      "id": "KING'S COLLEGE HOSPITAL",
+      "label": "KING'S COLLEGE HOSPITAL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "King's College Hospital in London is where Percy Trevelyan occupied a minor position and conducted research into the pathology of catalepsy."
+    },
+    {
+      "id": "BRUCE PINKERTON PRIZE AND MEDAL",
+      "label": "BRUCE PINKERTON PRIZE AND MEDAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Bruce Pinkerton Prize and Medal is an accolade awarded to Percy Trevelyan for his monograph on nervous lesions, signifying his recognition in the field of medicine."
+    },
+    {
+      "id": "CAVENDISH SQUARE",
+      "label": "CAVENDISH SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cavendish Square is an area in London known for its expensive rents and locations where specialists practice medicine."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PERCY TREVELYAN",
+      "target": "BROOK STREET",
+      "weight": 8.0,
+      "description": "Percy Trevelyan lives at Brook Street, which has become the center of his recent inexplicable events, prompting him to seek help"
+    },
+    {
+      "source": "PERCY TREVELYAN",
+      "target": "KING'S COLLEGE HOSPITAL",
+      "weight": 7.0,
+      "description": "Percy Trevelyan worked at King's College Hospital, which played a significant role in his medical career and research pursuits"
+    },
+    {
+      "source": "PERCY TREVELYAN",
+      "target": "BRUCE PINKERTON PRIZE AND MEDAL",
+      "weight": 6.0,
+      "description": "Percy Trevelyan received the Bruce Pinkerton Prize and Medal, highlighting his achievements in medical research"
+    },
+    {
+      "source": "PERCY TREVELYAN",
+      "target": "CAVENDISH SQUARE",
+      "weight": 1.0,
+      "description": "Cavendish Square is mentioned as a location where Percy Trevelyan would need to start his practice, outlining the economic challenges he faced"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GILCHRIST">
+      <data key="d0">GILCHRIST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">4</data>
+      <data key="d4">Gilchrist is a student involved in a significant incident at college, where he was caught cheating on an exam. This incident has drawn attention as he was preparing to leave for a commission in the Rhodesian Police in South Africa. Despite this cheating incident, Gilchrist is known as a fine scholar and athlete, which adds depth to his character beyond the current controversy. He is one of three students residing in the college, suggesting that he is part of a small community where interactions...</data>
+    </node>
+    <node id="RUGBY TEAM">
+      <data key="d0">RUGBY TEAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Rugby team represents the college where Gilchrist plays and is associated with athletic competition.</data>
+    </node>
+    <node id="CRICKET TEAM">
+      <data key="d0">CRICKET TEAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cricket team also represents the college where Gilchrist participates in sports.</data>
+    </node>
+    <node id="RHODESIAN POLICE">
+      <data key="d0">RHODESIAN POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Rhodesian Police was an authority in South Africa that Gilchrist intended to join.</data>
+    </node>
+    <node id="ATHLETIC GROUNDS">
+      <data key="d0">ATHLETIC GROUNDS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The athletic grounds are where Gilchrist practiced long-distance jumping, which led to his involvement in the incident.</data>
+    </node>
+    <node id="PRACTICING THE JUMP">
+      <data key="d0">PRACTICING THE JUMP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Practicing the jump refers to the activity Gilchrist was engaged in at the athletic grounds prior to the incident of cheating.</data>
+    </node>
+    <edge source="GILCHRIST" target="RUGBY TEAM">
+      <data key="d5">7.0</data>
+      <data key="d6">Gilchrist is a player on the Rugby team representing the University.</data>
+    </edge>
+    <edge source="GILCHRIST" target="CRICKET TEAM">
+      <data key="d5">7.0</data>
+      <data key="d6">Gilchrist also participates in the Cricket team along with his representation in Rugby.</data>
+    </edge>
+    <edge source="GILCHRIST" target="RHODESIAN POLICE">
+      <data key="d5">5.0</data>
+      <data key="d6">Gilchrist applied to join the Rhodesian Police before being caught cheating</data>
+    </edge>
+    <edge source="GILCHRIST" target="ATHLETIC GROUNDS">
+      <data key="d5">3.0</data>
+      <data key="d6">Gilchrist practiced at the athletic grounds where he prepared for the long jump</data>
+    </edge>
+    <edge source="GILCHRIST" target="PRACTICING THE JUMP">
+      <data key="d5">1.0</data>
+      <data key="d6">Gilchrist's activity of practicing the jump directly relates to the evidence found during the investigation</data>
+    </edge>
+  </graph>
+</graphml>

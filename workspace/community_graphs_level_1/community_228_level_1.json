@@ -1,0 +1,207 @@
+{
+  "community": 228,
+  "level": 1,
+  "parent": 24,
+  "size": 13,
+  "title": "The Conspiracy of Garcia and Murillo",
+  "summary": "This community revolves around the complex and perilous relationship between a series of key figures linked by betrayal, revenge, and murder, particularly focusing on Juan Murillo, Garcia, and their intricate entanglements that define ongoing conspiratorial plots.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "GARCIA",
+      "label": "GARCIA",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Garcia is a central figure in a narrative marked by intrigue and betrayal. He is depicted as a character whose death serves as the catalyst for a significant investigation, indicating his involvement in a criminal enterprise. This suggests that Garcia may have been entangled in illicit activities that ultimately led to his demise.\n\nAdding depth to Garcia’s backstory, it is revealed that he is the son of the former highest dignitary in San Pedro. This connection to a position of power enhances t..."
+    },
+    {
+      "id": "JUAN MURILLO",
+      "label": "JUAN MURILLO",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Juan Murillo is a dictator who has been implicated in numerous murders and has escaped from justice, seeking revenge from those who oppose him."
+    },
+    {
+      "id": "MURILLO",
+      "label": "MURILLO",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Murillo is involved in the murder of Garcia and is part of the conspiracy against him."
+    },
+    {
+      "id": "SIGNORA VICTOR DURANDO",
+      "label": "SIGNORA VICTOR DURANDO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Signora Victor Durando is a woman who has sought vengeance against Juan Murillo for the murder of her husband and suffers deeply due to her loss."
+    },
+    {
+      "id": "LOPEZ",
+      "label": "LOPEZ",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Lopez is a significant character in the unfolding narrative involving a conspiracy against Garcia. He plays a crucial role in the decision-making and strategic planning of the conspirators who aim to execute a plot against Garcia. As the secretary of Juan Murillo, Lopez is intricately linked to the movements and intentions of his employer, providing him with insider knowledge that positions him as a pivotal figure in the conspiracy.\n\nIn addition to his involvement in the machinations against Ga..."
+    },
+    {
+      "id": "MADRID",
+      "label": "MADRID",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Madrid is the capital city of Spain and plays a significant role in various diplomatic discussions and correspondence. Its prominence as a national capital reflects its importance in political and cultural affairs within the country and beyond. Furthermore, Madrid is noted for being the site of a tragic event involving the murders of both the Marquess of Montalva and Signor Rulli. This incident suggests deeper implications associated with a conspiracy, adding to the city's historical narrative ..."
+    },
+    {
+      "id": "BELGRADE",
+      "label": "BELGRADE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Belgrade is the capital city of Serbia and mentioned in the context of a memorandum, suggesting diplomatic or international significance."
+    },
+    {
+      "id": "VICTOR DURANDO",
+      "label": "VICTOR DURANDO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Victor Durando was the San Pedro minister in London and the husband of Signora Victor Durando, who was murdered on orders from Juan Murillo."
+    },
+    {
+      "id": "ROME",
+      "label": "ROME",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rome is another location where assailants may have traced Juan Murillo, indicating his movements across Europe."
+    },
+    {
+      "id": "JOSE",
+      "label": "JOSE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jose is the servant who delivered a note in the plot involving Lopez and the others."
+    },
+    {
+      "id": "NIHILISM",
+      "label": "NIHILISM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Nihilism is referenced in relation to the motive behind the murders in Madrid, suggesting a philosophical underpinning to the violence."
+    },
+    {
+      "id": "EDMONTON STREET",
+      "label": "EDMONTON STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Edmonton Street is mentioned as a location that the conspirators used to throw off their pursuer during their escape."
+    },
+    {
+      "id": "CURZON SQUARE",
+      "label": "CURZON SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Curzon Square is the location the conspirators escaped to after throwing off their pursuer."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIGNORA VICTOR DURANDO",
+      "target": "JUAN MURILLO",
+      "weight": 9.0,
+      "description": "Signora Victor Durando is seeking revenge against Juan Murillo for the murder of her husband"
+    },
+    {
+      "source": "MURILLO",
+      "target": "GARCIA",
+      "weight": 9.0,
+      "description": "Murillo carried out the murder of Garcia, making him directly responsible for the act."
+    },
+    {
+      "source": "JUAN MURILLO",
+      "target": "VICTOR DURANDO",
+      "weight": 8.0,
+      "description": "Juan Murillo had Victor Durando murdered to eliminate him as a rival, which deeply affected Signora Victor Durando"
+    },
+    {
+      "source": "SIGNORA VICTOR DURANDO",
+      "target": "GARCIA",
+      "weight": 8.0,
+      "description": "Signora Victor Durando and Garcia have a common goal of seeking vengeance against Juan Murillo due to their respective tragedies"
+    },
+    {
+      "source": "LOPEZ",
+      "target": "GARCIA",
+      "weight": 8.0,
+      "description": "Lopez is involved in the plot against Garcia, culminating in Garcia's murder."
+    },
+    {
+      "source": "GARCIA",
+      "target": "JUAN MURILLO",
+      "weight": 7.0,
+      "description": "Garcia is motivated to seek revenge against Juan Murillo for the injustices in San Pedro"
+    },
+    {
+      "source": "GARCIA",
+      "target": "SIGNORA VICTOR DURANDO",
+      "weight": 6.0,
+      "description": "Garcia and Signora Victor Durando are both driven by a desire for revenge against Juan Murillo"
+    },
+    {
+      "source": "MURILLO",
+      "target": "NIHILISM",
+      "weight": 6.0,
+      "description": "Murillo’s actions can be ascribed to nihilistic motives, as suggested by the association of nihilism with the murders in Madrid."
+    },
+    {
+      "source": "LOPEZ",
+      "target": "SIGNORA VICTOR DURANDO",
+      "weight": 5.0,
+      "description": "Lopez suspects Signora Victor Durando of treachery while plotting against Juan Murillo"
+    },
+    {
+      "source": "JOSE",
+      "target": "LOPEZ",
+      "weight": 5.0,
+      "description": "Jose was used by Lopez to deliver messages related to the conspiracy against Garcia."
+    },
+    {
+      "source": "MURILLO",
+      "target": "EDMONTON STREET",
+      "weight": 3.0,
+      "description": "Murillo, as part of the conspiracy, used Edmonton Street as a means of escape."
+    },
+    {
+      "source": "BELGRADE",
+      "target": "MADRID",
+      "weight": 1.0,
+      "description": "Both cities are mentioned in the context of diplomatic notes indicating international relations"
+    },
+    {
+      "source": "ROME",
+      "target": "JUAN MURILLO",
+      "weight": 1.0,
+      "description": "Juan Murillo's activities included evasion in Rome, showing the international pursuit for justice against him"
+    },
+    {
+      "source": "GARCIA",
+      "target": "MADRID",
+      "weight": 1.0,
+      "description": "The murder of Garcia is indirectly related to events that led to other murders in Madrid, suggesting a broader conspiracy."
+    },
+    {
+      "source": "MURILLO",
+      "target": "CURZON SQUARE",
+      "weight": 1.0,
+      "description": "Murillo escaped to Curzon Square after eluding capture, highlighting a significant point in the conspirators’ flight."
+    }
+  ]
+}

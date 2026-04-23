@@ -1,0 +1,167 @@
+{
+  "community": 129,
+  "level": 1,
+  "parent": 8,
+  "size": 11,
+  "title": "Murder Investigation Community: Emsworth and the Manor House",
+  "summary": "The community surrounding the murder investigation integrates several key entities including Colonel Emsworth, Godfrey Emsworth, and the Manor House. Central to the narrative are the complex relationships between these characters and significant locations such as the drawbridge and the leper hospital, each playing a vital role in the unfolding events. The presence of medical concerns, particularly leprosy, adds a critical layer of tension to the investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HOUSE",
+      "label": "HOUSE",
+      "type": "GEO",
+      "degree": 16,
+      "frequency": 10,
+      "description": "The \"HOUSE\" mentioned in the narrative is an old, large, and labyrinthine structure that plays a crucial role in various significant events. It is characterized by its unique architectural features, including a serrated roof and numerous bristling chimneys. This rambling residence contains multiple rooms and outbuildings, making it an ideal haven for those wishing to hide, particularly Godfrey Emsworth, who is believed to be concealed within its confines.\n\nThe house is central to a series of si..."
+    },
+    {
+      "id": "COLONEL EMSWORTH",
+      "label": "COLONEL EMSWORTH",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 5,
+      "description": "Colonel Emsworth is a notable character characterized by his military background and his authoritative demeanor. He is recognized as a martinet, demonstrating a strict and somewhat rigid approach to both his personal and professional affairs. Colonel Emsworth is the father of Godfrey Emsworth, which places him at the center of familial concerns, particularly regarding Godfrey's treatment and the surrounding circumstances that involve medical attention.\n\nIn the context of the narrative, Colonel ..."
+    },
+    {
+      "id": "FOG",
+      "label": "FOG",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The fog is a dense and imminent presence that significantly impacts the surroundings, particularly affecting visibility and creating a sense of uncertainty. This geographical condition plays a crucial role in the narrative involving Holmes and Watson, as it threatens to obscure their path and complicate their situation. The thick fog not only adds an atmospheric element to the story but also serves as a critical factor in the events that unfold, particularly in relation to the theft and murder ..."
+    },
+    {
+      "id": "DRAWBRIDGE",
+      "label": "DRAWBRIDGE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "The DRAWBRIDGE serves as a significant geographic and architectural feature of the Manor House, playing a critical role in the unfolding narrative surrounding a murder investigation. This drawbridge acts as an access point for various characters who navigate through the setting while seeking clues regarding the crime. It is not only a physical structure that facilitates movement across a certain divide but also a pivotal element in the plot, as characters pass over it while conducting their inq..."
+    },
+    {
+      "id": "MR. KENT",
+      "label": "MR. KENT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Mr. Kent is a multifaceted individual known for his roles as both a hospitable host and a skilled surgeon. In one context, he serves as a welcoming host, particularly in a situation where Colonel Emsworth and other guests are invited into his home to meet a patient named Godfrey. This denotes Mr. Kent's role as an engaging and accommodating figure who facilitates social interactions and gatherings.\n\nIn another important aspect of his character, Mr. Kent is also a dedicated surgeon. He has provi..."
+    },
+    {
+      "id": "LEPROSY",
+      "label": "LEPROSY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Leprosy is highlighted as a significant concern in the context of a case discussion involving a young man. This diagnosis raises important considerations regarding the patient's health and the implications of the illness. Additionally, leprosy is identified as the ailment affecting patients within a hospital setting, underscored by the mention of a leper’s bed. The profound impact of this realization is illustrated by Godfrey's shock upon discovering that he is in a leper hospital. This combina..."
+    },
+    {
+      "id": "DERMATOLOGIST",
+      "label": "DERMATOLOGIST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The great dermatologist is a character who comes to provide a diagnosis regarding the young man’s skin condition."
+    },
+    {
+      "id": "MYSTERY HOUSE",
+      "label": "MYSTERY HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The mystery house is the setting where the characters gather to discuss critical matters related to Godfrey."
+    },
+    {
+      "id": "SOUTH AFRICA",
+      "label": "SOUTH AFRICA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "South Africa is a significant country in the narrative context provided, featuring prominently in the backstories and motivations of various characters. Philip Green mentions having traveled to South Africa, highlighting its relevance to his personal journey. The country is also the origin of characters Carruthers, Williamson, and Woodley, whose heritage and backgrounds are interwoven with the storyline, particularly concerning issues related to inheritance and legacy.\n\nAdditionally, South Afri..."
+    },
+    {
+      "id": "SIR JAMES SAUNDERS",
+      "label": "SIR JAMES SAUNDERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sir James Saunders is a medical professional brought in to provide a second opinion on a patient believed to have leprosy."
+    },
+    {
+      "id": "PSYCHO-LEPROSY",
+      "label": "PSYCHO-LEPROSY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Pseudo-leprosy or ichthyosis is revealed by the dermatologist as a misdiagnosis for the young man's skin condition."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. KENT",
+      "target": "COLONEL EMSWORTH",
+      "weight": 11.0,
+      "description": "Colonel Emsworth is engaged in discussions regarding a patient's treatment, which he conducts with Mr. Kent, who plays a vital role in the case. Mr. Kent not only communicates critical treatment details but also acts as a mediator between Colonel Emsworth and other parties involved. This positions Mr. Kent as a key figure in facilitating negotiations, highlighting his significance in ensuring that the necessary information flows smoothly between Colonel Emsworth and others involved in the patie..."
+    },
+    {
+      "source": "COLONEL EMSWORTH",
+      "target": "MYSTERY HOUSE",
+      "weight": 9.0,
+      "description": "Colonel Emsworth is the owner of the mystery house, illustrating his authority and control over the environment."
+    },
+    {
+      "source": "DERMATOLOGIST",
+      "target": "PSYCHO-LEPROSY",
+      "weight": 9.0,
+      "description": "The dermatologist provides the correct diagnosis of pseudo-leprosy after ruling out leprosy"
+    },
+    {
+      "source": "COLONEL EMSWORTH",
+      "target": "DERMATOLOGIST",
+      "weight": 8.0,
+      "description": "Colonel Emsworth interacts with the dermatologist for a medical diagnosis regarding the young man"
+    },
+    {
+      "source": "DRAWBRIDGE",
+      "target": "HOUSE",
+      "weight": 8.0,
+      "description": "The drawbridge is a critical structural feature of the house, affecting access for the murder and integrating its significance into the narrative"
+    },
+    {
+      "source": "HOUSE",
+      "target": "FOG",
+      "weight": 7.0,
+      "description": "The fog is rolling towards the house, slowly obscuring it and influencing the tension in the atmosphere"
+    },
+    {
+      "source": "SIR JAMES SAUNDERS",
+      "target": "COLONEL EMSWORTH",
+      "weight": 6.0,
+      "description": "Sir James is consulted by Colonel Emsworth for a second opinion regarding the patient's condition."
+    },
+    {
+      "source": "HOUSE",
+      "target": "MR. KENT",
+      "weight": 6.0,
+      "description": "Mr. Kent is trusted to keep the patient's condition confidential and is prepared to assess the patient in their private house."
+    },
+    {
+      "source": "DERMATOLOGIST",
+      "target": "LEPROSY",
+      "weight": 6.0,
+      "description": "The dermatologist discusses leprosy in the context of diagnosing the young man's skin condition"
+    },
+    {
+      "source": "HOUSE",
+      "target": "COLONEL EMSWORTH",
+      "weight": 4.0,
+      "description": "Colonel Emsworth is involved in the discussions related to the patient's living situation in the private house."
+    },
+    {
+      "source": "SOUTH AFRICA",
+      "target": "LEPROSY",
+      "weight": 1.0,
+      "description": "South Africa is mentioned in relation to the concerns about the potential of leprosy being contracted"
+    }
+  ]
+}

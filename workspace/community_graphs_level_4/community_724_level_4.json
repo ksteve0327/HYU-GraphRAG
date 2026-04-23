@@ -1,0 +1,35 @@
+{
+  "community": 724,
+  "level": 4,
+  "parent": 689,
+  "size": 2,
+  "title": "Dancing Men and the Tool-House Mystery",
+  "summary": "The community centers around the enigmatic 'Dancing Men' drawings, which are pivotal to the investigation involving Elsie. Sherlock Holmes is actively engaged in deciphering these drawings, which were discovered at the Tool-House, a vital location linked to the case.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DANCING MEN",
+      "label": "DANCING MEN",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The Dancing Men refers to a series of enigmatic pictures that play a crucial role in the investigation involving Elsie, serving as a key element in unraveling the mystery. These drawings are not merely artistic but are believed to contain coded messages, which become a focal point for analytical scrutiny. The drawings are described as mysterious, hinting at their significance and the importance of deciphering their meaning to advance the narrative of the investigation.\n\nHolmes, the renowned det..."
+    },
+    {
+      "id": "TOOL-HOUSE",
+      "label": "TOOL-HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The tool-house is the location where the mysterious drawings of the dancing men were found."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TOOL-HOUSE",
+      "target": "DANCING MEN",
+      "weight": 1.0,
+      "description": "The dancing men were drawn on the door of the tool-house, linking the location to the events described."
+    }
+  ]
+}

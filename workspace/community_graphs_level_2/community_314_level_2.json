@@ -1,0 +1,35 @@
+{
+  "community": 314,
+  "level": 2,
+  "parent": 46,
+  "size": 2,
+  "title": "Sherlock Holmes and Lestrade Investigation Community",
+  "summary": "The community centers around the investigation into the theft of the busts led by Sherlock Holmes and Detective Lestrade from Scotland Yard. Their collaboration highlights the intricate dynamics of crime-solving as they navigate through the complexities of the case, with Lestrade often serving as a pivotal figure in connecting various threads of information.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LESRADE",
+      "label": "LESRADE",
+      "type": "PERSON",
+      "degree": 19,
+      "frequency": 8,
+      "description": "Lestrade is a prominent character in the Sherlock Holmes universe, serving as a detective at Scotland Yard. He is frequently depicted as working alongside Sherlock Holmes, leveraging Holmes' exceptional deductive skills to aid in solving various cases. Often characterized as a quintessential police inspector, Lestrade embodies both skepticism and curiosity, particularly in complex investigations where he seeks to uncover the truth.\n\nIn several cases, including the notable Norwood Disappearance ..."
+    },
+    {
+      "id": "BUSTS",
+      "label": "BUSTS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The busts refer to stolen items that are central to the investigation being conducted by Holmes and Lestrade."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LESRADE",
+      "target": "BUSTS",
+      "weight": 5.0,
+      "description": "Lestrade is concerned with the theft of the busts and believes he has made significant progress in the investigation."
+    }
+  ]
+}

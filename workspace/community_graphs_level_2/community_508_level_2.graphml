@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BODYMASTER">
+      <data key="d0">BODYMASTER</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">9</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bodymaster is a position within the lodge of Freemen, responsible for overseeing members and ensuring trust among them.</data>
+    </node>
+    <node id="JAMES STANGER">
+      <data key="d0">JAMES STANGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">James Stanger is a journalist affiliated with the Herald, where he has gained recognition for his outspoken criticism of a criminal organization operating in town. His commitment to exposing unethical practices and the actions of the local lodge has positioned him as a controversial figure within the community. Stanger's reporting and commentary have sparked significant public interest and concern, leading to calls for his detractors to take action against him. His determination to highlight co...</data>
+    </node>
+    <node id="HERALD">
+      <data key="d0">HERALD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Herald is a newspaper where James Stanger works, known for standing for solid values in the valley.</data>
+    </node>
+    <node id="BROTHER BALDWIN">
+      <data key="d0">BROTHER BALDWIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Brother Baldwin is a lodge member who is tasked with carrying out the warning against James Stanger.</data>
+    </node>
+    <node id="CRIMINAL ORGANIZATION">
+      <data key="d0">CRIMINAL ORGANIZATION</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A notorious group causing a reign of terror in the coal and iron district, perceived as a threat by James Stanger and society.</data>
+    </node>
+    <node id="SOCIETY">
+      <data key="d0">SOCIETY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The infamous society mentioned has held the community in bondage, suggesting it is an oppressive group.</data>
+    </node>
+    <edge source="BODYMASTER" target="JAMES STANGER">
+      <data key="d5">8.0</data>
+      <data key="d6">The Bodymaster has called for action against James Stanger due to his critical writings about the lodge</data>
+    </edge>
+    <edge source="BODYMASTER" target="BROTHER BALDWIN">
+      <data key="d5">5.0</data>
+      <data key="d6">Brother Baldwin receives orders from the Bodymaster to warn James Stanger</data>
+    </edge>
+    <edge source="JAMES STANGER" target="HERALD">
+      <data key="d5">7.0</data>
+      <data key="d6">James Stanger writes for the Herald, which is a source of information about the actions of the criminal organization</data>
+    </edge>
+    <edge source="JAMES STANGER" target="CRIMINAL ORGANIZATION">
+      <data key="d5">1.0</data>
+      <data key="d6">James Stanger actively opposes the criminal organization through his journalism, leading to organized threats against him</data>
+    </edge>
+    <edge source="HERALD" target="SOCIETY">
+      <data key="d5">8.0</data>
+      <data key="d6">The Herald has taken an uncompromising stand against the society causing turmoil within the community, indicating a clear opposition.</data>
+    </edge>
+  </graph>
+</graphml>

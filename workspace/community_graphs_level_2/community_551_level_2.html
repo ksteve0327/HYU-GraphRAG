@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 551 - The Sholto Family Mystery and its Implications</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 551 - The Sholto Family Mystery and its Implications</h1>
+    <div class="meta">Level 2 · Community 551 · Original size 9 · Rendered nodes 9 · Rendered edges 10 · Rank 7.50</div>
+    <p class="summary">This community centers around the Sholto brothers and their involvement in a profound mystery surrounding family treasure, suspicious deaths, and the consequential investigation. Thaddeus Sholto, Bartholomew Sholto, and the housekeeper represent the central figures in a complex narrative of familial loyalty and intrigue, with significant implications for justice and moral accountability.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 551, "level": 2, "parent": 216, "size": 9, "title": "The Sholto Family Mystery and its Implications", "summary": "This community centers around the Sholto brothers and their involvement in a profound mystery surrounding family treasure, suspicious deaths, and the consequential investigation. Thaddeus Sholto, Bartholomew Sholto, and the housekeeper represent the central figures in a complex narrative of familial loyalty and intrigue, with significant implications for justice and moral accountability.", "rank": 7.5, "nodes": [{"id": "THADDEUS SHOLTO", "label": "THADDEUS SHOLTO", "type": "PERSON", "degree": 29, "frequency": 12, "description": "Thaddeus Sholto is a multifaceted character who plays a significant role in a complex narrative filled with mystery and familial tension. He is depicted as a man with a kind and honorable demeanor, yet he finds himself ensnared in a troubling situation concerning his brother, Bartholomew Sholto, who has recently died under suspicious circumstances. The plot centers around missing jewels, a treasure of sorts, adding to the tension and intrigue surrounding Thaddeus.\n\nThroughout the story, Thaddeu..."}, {"id": "TREASURE", "label": "TREASURE", "type": "EVENT", "degree": 7, "frequency": 5, "description": "TREASURE refers to a collection of valuable items that become a central element in a narrative filled with mystery and adventure. This treasure is particularly associated with the story of Miss Morstan and Mr. Sholto, as it entails a significant sum of half a million, underlining its importance to the plot. The treasure is linked to Bartholomew Sholto, who discovered a chest filled with jewels in his father's home, which is key to unraveling the connections among the characters involved.\n\nThe n..."}, {"id": "BARTHOLOMEW", "label": "BARTHOLOMEW", "type": "PERSON", "degree": 6, "frequency": 2, "description": "Bartholomew is identified as the brother of Thaddeus Sholto, who is significantly worried about his brother's situation. Despite the concerns surrounding him, Bartholomew is recognized for his cleverness and resourcefulness, qualities that have made him an active participant in the quest to uncover their father's treasure. This duality of being a source of concern for Thaddeus while simultaneously demonstrating intelligence and initiative in the treasure search underscores the complexities of B..."}, {"id": "HOUSEKEEPER", "label": "HOUSEKEEPER", "type": "PERSON", "degree": 4, "frequency": 3, "description": "Mrs. Porter is the housekeeper who plays a significant role in the unfolding events related to the Sholto brothers and a murder investigation. Upon entering a room, she experienced fainting, which suggests the presence of toxins, raising concerns about her health and safety. Her reaction highlights the possibility of dangerous circumstances surrounding the events she is involved in.\n\nFurthermore, Mrs. Porter exhibits traits of anxiety and deep concern, particularly regarding the well-being of h..."}, {"id": "TRAP-DOOR", "label": "TRAP-DOOR", "type": "GEO", "degree": 3, "frequency": 1, "description": "The trap-door provides access from the secret room to the roof, indicating how characters could enter or exit unnoticed."}, {"id": "UNKNOWN HOUSE", "label": "UNKNOWN HOUSE", "type": "GEO", "degree": 2, "frequency": 1, "description": "The house where the events unfold, described as dark and shadowy, with a gravel path winding through desolate grounds."}, {"id": "KHITMUTGAR", "label": "KHITMUTGAR", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The khitmutgar is a servant who accompanied Thaddeus Sholto when he left Pondicherry Lodge to manage his own affairs."}, {"id": "WILLIAMS", "label": "WILLIAMS", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Williams is another individual who worked with Thaddeus Sholto, presumably as part of his domestic staff."}, {"id": "QUEEN", "label": "QUEEN", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Queen represents the authority under which Athelney Jones arrests Thaddeus Sholto."}], "edges": [{"source": "THADDEUS SHOLTO", "target": "BARTHOLOMEW", "weight": 14.0, "description": "Thaddeus Sholto has a complex and emotionally charged relationship with his brother Bartholomew. This relationship is marked by significant disagreements, particularly concerning a treasure that has been a source of contention between them. Despite their conflicts, Thaddeus demonstrates a deep concern for Bartholomew's well-being, indicating that their bond is underlined by familial ties and emotional distress. The interplay of their conflicting interests regarding the treasure and Thaddeus’s w..."}, {"source": "BARTHOLOMEW", "target": "TREASURE", "weight": 8.0, "description": "Bartholomew discovered the treasure in the garret of their father's house"}, {"source": "THADDEUS SHOLTO", "target": "TREASURE", "weight": 6.0, "description": "Thaddeus Sholto is involved in the decision-making regarding the treasure discovered by his brother"}, {"source": "HOUSEKEEPER", "target": "THADDEUS SHOLTO", "weight": 6.0, "description": "The housekeeper shows concern for Thaddeus Sholto's emotional state, suggesting a caring servant-employee dynamic."}, {"source": "QUEEN", "target": "THADDEUS SHOLTO", "weight": 6.0, "description": "Thaddeus Sholto is arrested in the Queen's name signaling the seriousness of the charges against him"}, {"source": "THADDEUS SHOLTO", "target": "TRAP-DOOR", "weight": 6.0, "description": "Thaddeus's connection to the trap-door furthers the investigation, as it provides a potential escape route in the case"}, {"source": "UNKNOWN HOUSE", "target": "THADDEUS SHOLTO", "weight": 5.0, "description": "Thaddeus Sholto's strong emotions and fears are tied to the confines of the house, indicating a connection between his state of mind and the location"}, {"source": "THADDEUS SHOLTO", "target": "KHITMUTGAR", "weight": 4.0, "description": "The khitmutgar was a servant employed by Thaddeus Sholto during his time at Pondicherry Lodge"}, {"source": "THADDEUS SHOLTO", "target": "WILLIAMS", "weight": 1.0, "description": "Williams is associated with Thaddeus Sholto as part of his staff"}, {"source": "UNKNOWN HOUSE", "target": "BARTHOLOMEW", "weight": 1.0, "description": "Bartholomew's state inside the house is causing worry for Thaddeus Sholto, linking the character's well-being to the house"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

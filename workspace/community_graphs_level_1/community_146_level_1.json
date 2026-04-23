@@ -1,0 +1,83 @@
+{
+  "community": 146,
+  "level": 1,
+  "parent": 11,
+  "size": 5,
+  "title": "Devonshire and Key Investigations",
+  "summary": "This community centers around Devonshire, a region in England significant for multiple investigations involving detective work. The interrelated entities include King's Pyland and Mapleton, both key locations in the ongoing narratives involving missing horses. Colonel Upwood, linked with a notable scandal, is also considered a prominent figure within this community. The relationships among these entities are pivotal for understanding the investigative landscape.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "DEVONSHIRE",
+      "label": "DEVONSHIRE",
+      "type": "GEO",
+      "degree": 10,
+      "frequency": 9,
+      "description": "Devonshire is a region in England that serves as the pivotal setting for a significant investigation involving renowned detectives Sherlock Holmes and Dr. Watson. This picturesque county is prominently featured in a mystery connected to Sir Charles Baskerville's estate, notably Baskerville Hall, a location integral to the unfolding narrative. The character of Stapleton is linked to a plot that aims to manipulate this valuable estate, further intertwining the region's significance with the story..."
+    },
+    {
+      "id": "KING'S PYLAND",
+      "label": "KING'S PYLAND",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "King's Pyland is a significant location associated with an ongoing investigation, particularly concerning the missing horse, Silver Blaze. This site is situated in Dartmoor and has been identified as a potential destination linked to the events following a tragic incident involving the horse. The narrative suggests that King's Pyland holds relevance not only as a vital point in the investigation but also as a specific locale where key activities related to the case take place.\n\nThe location ser..."
+    },
+    {
+      "id": "MAPLETON",
+      "label": "MAPLETON",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Mapleton is a notable training establishment situated approximately two miles from King's Pyland, owned by Lord Backwater. This location holds significance in a specific investigation related to a horse that has gone missing. In the context of the investigation, Mapleton is considered a possible destination where the horse may have fled during or after a particular incident. The relevance of Mapleton extends beyond its role as a training ground; it also serves as a site where investigators beli..."
+    },
+    {
+      "id": "COLONEL UPWOOD",
+      "label": "COLONEL UPWOOD",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Colonel Upwood is associated with a scandal that Sherlock Holmes investigated, specifically related to the Nonpareil Club."
+    },
+    {
+      "id": "NONPAREIL CLUB",
+      "label": "NONPAREIL CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Nonpareil Club is an elite club associated with Colonel Upwood and the scandal investigated by Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "KING'S PYLAND",
+      "target": "MAPLETON",
+      "weight": 8.0,
+      "description": "In the context of an ongoing investigation, there are significant connections between two entities: King's Pyland and Mapleton. According to Holmes, a detective involved in the case, it is plausible that a horse, which is pivotal to the incident being investigated, moved from the scene of an incident to either of these two locations. The deductions made by Holmes suggest that both King's Pyland and Mapleton may play crucial roles regarding the concealment of the horse. This intertwined relation..."
+    },
+    {
+      "source": "COLONEL UPWOOD",
+      "target": "NONPAREIL CLUB",
+      "weight": 6.0,
+      "description": "Colonel Upwood is implicated in the scandal connected to the Nonpareil Club, drawing the attention of Sherlock Holmes."
+    },
+    {
+      "source": "MAPLETON",
+      "target": "KING'S PYLAND",
+      "weight": 5.0,
+      "description": "Mapleton and King's Pyland are two training establishments located in close proximity to one another, with Mapleton situated just a couple of miles away from King's Pyland. Both locations are recognized for their focus on horse training. Mapleton serves as an alternative training venue to King's Pyland, offering similar facilities and services. This proximity and the shared purpose of equestrian training make Mapleton a relevant option for individuals or entities considering horse training, com..."
+    },
+    {
+      "source": "KING'S PYLAND",
+      "target": "DEVONSHIRE",
+      "weight": 5.0,
+      "description": "King's Pyland is located within the region of Devonshire and is relevant to the events described"
+    },
+    {
+      "source": "COLONEL UPWOOD",
+      "target": "DEVONSHIRE",
+      "weight": 5.0,
+      "description": "Colonel Upwood's conduct was investigated by Sherlock Holmes in connection with events in Devonshire."
+    }
+  ]
+}

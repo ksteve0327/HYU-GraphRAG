@@ -1,0 +1,161 @@
+{
+  "community": 393,
+  "level": 2,
+  "parent": 123,
+  "size": 11,
+  "title": "The Murder Investigation of Mr. Douglas",
+  "summary": "The community is centered around the murder of Mr. Douglas, whose death has created significant interconnected relationships among entities such as the hammer involved in the crime, Mr. Douglas's past associations, and the investigation surrounding his death. Key players include Mr. Douglas's butler Aims, the implications of a theft related to his wedding ring, and significant past events that contribute to the narrative.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MR. DOUGLAS",
+      "label": "MR. DOUGLAS",
+      "type": "PERSON",
+      "degree": 22,
+      "frequency": 5,
+      "description": "Mr. Douglas is a pivotal character within the narrative, deeply intertwined with a significant event characterized as a 'secret.' His life comes to a tragic end, as he is identified as the deceased individual at the center of an ongoing murder investigation. The circumstances surrounding his death involve him being shot, making him the primary victim in this case. \n\nFurthermore, Mr. Douglas is depicted as a husband to Mrs. Douglas, who possesses a mysterious past in America that he kept hidden...."
+    },
+    {
+      "id": "VALLEY OF FEAR",
+      "label": "VALLEY OF FEAR",
+      "type": "EVENT",
+      "degree": 11,
+      "frequency": 2,
+      "description": "The Valley of Fear refers to a significant narrative element within the context of a broader mystery surrounding various characters. It is specifically associated with Mr. Douglas, who uses this term to describe a perilous aspect of his past experiences in America. The reference implies a backdrop characterized by danger, fear, and potentially violent circumstances, enriching the dramatic tension within the unfolding story. Throughout the narrative, this evocative phrase serves as a crucial mar..."
+    },
+    {
+      "id": "HAMMER",
+      "label": "HAMMER",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The hammer was found at the crime scene, indicating potential clues related to the murder of Mr. Douglas."
+    },
+    {
+      "id": "BOARDING HOUSE",
+      "label": "BOARDING HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The boarding house run by Mrs. Charpentier where Mr. Drebber was staying until his notice to leave."
+    },
+    {
+      "id": "AIMS",
+      "label": "AIMS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Aims is the butler who is questioned by Holmes about Mr. Douglas's habits and injuries."
+    },
+    {
+      "id": "BIRLSTONE RAILWAY SMASH",
+      "label": "BIRLSTONE RAILWAY SMASH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Refers to a tragic accident that is mentioned as a point of reference for the severity of injuries observed in Mr. Douglas's murder."
+    },
+    {
+      "id": "THE ROOM OF FATE",
+      "label": "THE ROOM OF FATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The room where the sergeant holds vigil regarding the investigation into Mr. Douglas's death."
+    },
+    {
+      "id": "THEFT OF WEDDING RING",
+      "label": "THEFT OF WEDDING RING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The act of taking Mr. Douglas's wedding ring is a crucial element in the murder investigation, suggesting robbery as a motive."
+    },
+    {
+      "id": "BODYMASTER MCGINTY",
+      "label": "BODYMASTER MCGINTY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bodymaster McGinty is a person from Mr. Douglas's past, mentioned in relation to his history and significant enough to invoke anger and horror during his delirium."
+    },
+    {
+      "id": "HUNTING ACCIDENT",
+      "label": "HUNTING ACCIDENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hunting accident is an event from Mr. Douglas's past that caused him to be delirious and speak of Bodymaster McGinty."
+    },
+    {
+      "id": "RAT TRAP",
+      "label": "RAT TRAP",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A metaphorical term used to describe the confinement or situation that Mr. Douglas experienced before providing his account."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. DOUGLAS",
+      "target": "THE ROOM OF FATE",
+      "weight": 9.0,
+      "description": "Mr. Douglas's body is central to the events occurring in the room of Fate, tying him directly to the investigation"
+    },
+    {
+      "source": "AIMS",
+      "target": "MR. DOUGLAS",
+      "weight": 7.0,
+      "description": "Aims provides insights about Mr. Douglas's habits and injuries, linking him directly to the victim."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "BODYMASTER MCGINTY",
+      "weight": 7.0,
+      "description": "Mr. Douglas has a past connection with Bodymaster McGinty, indicating a potentially dangerous relationship that causes distress for Mr. Douglas."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "VALLEY OF FEAR",
+      "weight": 6.0,
+      "description": "Mr. Douglas associates the Valley of Fear with a past danger that he has experienced, making it a significant part of his life's narrative."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "HUNTING ACCIDENT",
+      "weight": 6.0,
+      "description": "Mr. Douglas's hunting accident is a significant event in his life that led to his delirious state and mention of possible enemies."
+    },
+    {
+      "source": "HAMMER",
+      "target": "MR. DOUGLAS",
+      "weight": 5.0,
+      "description": "The hammer is connected to Mr. Douglas as it was used in the context of altering pictures, indicating activities that happened prior to the murder"
+    },
+    {
+      "source": "BIRLSTONE RAILWAY SMASH",
+      "target": "MR. DOUGLAS",
+      "weight": 4.0,
+      "description": "The reference to the Birlstone railway smash compares the severity of Mr. Douglas's injuries, connecting them symbolically"
+    },
+    {
+      "source": "THEFT OF WEDDING RING",
+      "target": "MR. DOUGLAS",
+      "weight": 1.0,
+      "description": "The theft of Mr. Douglas's wedding ring is a significant part of the motive behind his murder."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "BOARDING HOUSE",
+      "weight": 1.0,
+      "description": "Mr. Douglas and Mrs. Douglas met at the boarding house, marking it as a significant place in their romantic history."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "RAT TRAP",
+      "weight": 1.0,
+      "description": "Mr. Douglas refers to his previous confinement conditions metaphorically as a \"rat trap,\" implying he was trapped in an unfortunate situation"
+    }
+  ]
+}

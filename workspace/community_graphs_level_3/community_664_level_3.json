@@ -1,0 +1,35 @@
+{
+  "community": 664,
+  "level": 3,
+  "parent": 296,
+  "size": 2,
+  "title": "Young Stamford and Charing Cross Hospital",
+  "summary": "The community is centered around Young Stamford, a character intimately connected with Sherlock Holmes, and Charing Cross Hospital, a significant setting in the narrative. Their relationship highlights the intersection between medical training and detective work, signaling a complex interplay of characters and institutions within the story.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HOSPITAL",
+      "label": "HOSPITAL",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Charing Cross Hospital is a reputable medical institution located in London, known for its contributions to healthcare and medical training. It is notable for being the place where Dr. Mortimer, a character associated with the hospital, received his medical training. In addition to its educational roles, Charing Cross Hospital plays a significant part in the narrative context, serving as a setting within the storyline. The hospital is closely linked with the laboratory where Sherlock Holmes, th..."
+    },
+    {
+      "id": "YOUNG STAMFORD",
+      "label": "YOUNG STAMFORD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Young Stamford is a character who is familiar with Sherlock Holmes and discusses him with the narrator."
+    }
+  ],
+  "edges": [
+    {
+      "source": "YOUNG STAMFORD",
+      "target": "HOSPITAL",
+      "weight": 6.0,
+      "description": "Young Stamford is acquainted with Holmes through their interactions at the hospital"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BARKER">
+      <data key="d0">BARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">5</data>
+      <data key="d4">Barker is a multifaceted character deeply entwined in the investigation surrounding the murder of Douglas. He plays a critical role by actively providing observations and theories about the circumstances of the crime, showcasing his engagement and investment in seeking the truth. As a close friend of Douglas, who honored Barker by choosing him as the best man at his wedding, Barker's personal connection to the victim adds a layer of emotional complexity to his involvement in the case.
+
+In addit...</data>
+    </node>
+    <node id="AMES">
+      <data key="d0">AMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">Ames is a prominent servant in the household, fulfilling the role of butler at the Manor House. During a critical murder investigation, he becomes a key figure as he is present to witness and gather information about the unfolding events. Ames plays a vital role in the household's operations, including the critical task of lowering the drawbridge, which is significant to the narrative of the investigation.
+
+His responsibilities extend beyond mere duties; he actively participates in the inquiry ...</data>
+    </node>
+    <node id="SERGEANT">
+      <data key="d0">SERGEANT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">5</data>
+      <data key="d4">The Sergeant is a multifaceted character who embodies a blend of military and law enforcement backgrounds. He is recognized as a retired soldier from the Royal Marine Light Infantry, showcasing a distinct military demeanor and often found in uniform, which adds a layer of authority to his presence. Throughout his career, the Sergeant has been marked by his involvement in various significant events, including a harrowing experience during a conflict aboard the ship Gloria Scott, where he sustain...</data>
+    </node>
+    <node id="BLOODSTAINED SLIPPER">
+      <data key="d0">BLOODSTAINED SLIPPER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bloodstained slipper is evidence placed by Barker to support their version of events.</data>
+    </node>
+    <node id="BARKER'S ANGER">
+      <data key="d0">BARKER'S ANGER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Barker's impotent anger reflects his emotional response to the ongoing situation involving the king-devil, showcasing his desperation.</data>
+    </node>
+    <node id="THE SCENE OF THE CRIME">
+      <data key="d0">THE SCENE OF THE CRIME</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The scene of the crime is a crucial location within the investigation that Holmes and Watson are approaching to gather evidence.</data>
+    </node>
+    <node id="LIGHTS">
+      <data key="d0">LIGHTS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The flickering lights observed by the sergeant indicate possible activity in the house connected to the missing lady's case.</data>
+    </node>
+    <edge source="BARKER" target="SERGEANT">
+      <data key="d5">8.0</data>
+      <data key="d6">The sergeant works alongside Barker to solve the murder case, indicating a partnership in the investigation</data>
+    </edge>
+    <edge source="BARKER" target="AMES">
+      <data key="d5">6.0</data>
+      <data key="d6">Barker is shown to rely on Ames for details of the events surrounding Mr. Douglas's murder, establishing a knowledge relationship</data>
+    </edge>
+    <edge source="BARKER" target="BLOODSTAINED SLIPPER">
+      <data key="d5">6.0</data>
+      <data key="d6">Barker placed the bloodstained slipper as part of a cover-up for the escape of the murderer</data>
+    </edge>
+    <edge source="BARKER" target="BARKER'S ANGER">
+      <data key="d5">5.0</data>
+      <data key="d6">Barker's anger is a reaction to the overwhelming situation he faces, reflecting a relationship between his emotions and the pressing crisis</data>
+    </edge>
+    <edge source="AMES" target="SERGEANT">
+      <data key="d5">1.0</data>
+      <data key="d6">The sergeant questions Ames for information, creating a direct link in the investigation</data>
+    </edge>
+    <edge source="SERGEANT" target="THE SCENE OF THE CRIME">
+      <data key="d5">5.0</data>
+      <data key="d6">The sergeant guides Holmes and Watson to the scene of the crime, showing an operational connection</data>
+    </edge>
+    <edge source="SERGEANT" target="LIGHTS">
+      <data key="d5">1.0</data>
+      <data key="d6">The Sergeant reports seeing flickering lights where the activity is possibly related to the case of the missing lady</data>
+    </edge>
+  </graph>
+</graphml>

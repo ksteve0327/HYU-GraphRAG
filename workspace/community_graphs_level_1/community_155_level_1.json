@@ -1,0 +1,81 @@
+{
+  "community": 155,
+  "level": 1,
+  "parent": 13,
+  "size": 4,
+  "title": "The Cartwright Criminal Narrative",
+  "summary": "This community revolves around key entities involved in the criminal narrative surrounding Cartwright, Sutton, and Blesington. The relationships among these entities highlight the intertwining of investigation and criminal activities, with Cartwright's tragic downfall at the center of the story. The unresolved Brook Street Mystery adds an additional layer of complexity to this narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "CARTWRIGHT",
+      "label": "CARTWRIGHT",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 5,
+      "description": "Cartwright is a multifaceted character immersed in various roles within a narrative surrounding investigations and criminal activities. He plays a significant part as an assistant to the renowned detective Sherlock Holmes, often bringing supplies and observing pertinent developments throughout the case. Additionally, Cartwright is actively engaged in conducting inquiries under Holmes's direction, specifically to trace crucial information that is instrumental to the ongoing investigation.\n\nCartw..."
+    },
+    {
+      "id": "BLESINGTON",
+      "label": "BLESINGTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Blesington was a member of a gang who became an informer, leading to the hanging of Cartwright."
+    },
+    {
+      "id": "SUTTON",
+      "label": "SUTTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Sutton was a member of the gang and known for being the worst among them."
+    },
+    {
+      "id": "BROOK STREET MYSTERY",
+      "label": "BROOK STREET MYSTERY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Brook Street Mystery pertains to the unresolved case involving the three murderers mentioned in the text."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BLESINGTON",
+      "target": "CARTWRIGHT",
+      "weight": 9.0,
+      "description": "Blesington informed on Cartwright, leading to his hanging."
+    },
+    {
+      "source": "SUTTON",
+      "target": "BLESINGTON",
+      "weight": 5.0,
+      "description": "Sutton and Blesington were both part of the gang that aimed to avenge Cartwright's death."
+    },
+    {
+      "source": "SUTTON",
+      "target": "CARTWRIGHT",
+      "weight": 5.0,
+      "description": "Sutton, a member of the gang, was involved in the events surrounding Cartwright's hanging."
+    },
+    {
+      "source": "SUTTON",
+      "target": "BROOK STREET MYSTERY",
+      "weight": 5.0,
+      "description": "Sutton's involvement is part of the unresolved Brook Street Mystery."
+    },
+    {
+      "source": "BLESINGTON",
+      "target": "BROOK STREET MYSTERY",
+      "weight": 5.0,
+      "description": "Blesington's betrayal is central to the Brook Street Mystery narrative."
+    },
+    {
+      "source": "CARTWRIGHT",
+      "target": "BROOK STREET MYSTERY",
+      "weight": 1.0,
+      "description": "Cartwright's hanging is a significant event in the Brook Street Mystery."
+    }
+  ]
+}

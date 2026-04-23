@@ -1,0 +1,77 @@
+{
+  "community": 439,
+  "level": 2,
+  "parent": 140,
+  "size": 5,
+  "title": "Parish Distress: Vicar and Dr. Sterndale",
+  "summary": "This community centers around the urgent concerns of the Parish, expressed through key figures such as the Vicar and Dr. Leon Sterndale. The Vicar seeks the expertise of Sherlock Holmes to address alarming developments related to the Tregennis family, indicating a collaborative effort to resolve a crisis that threatens the community's stability. Relationships among the entities underscore a web of interactions influenced by personal connections and professional duties.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "DR. LEON STERNDALE",
+      "label": "DR. LEON STERNDALE",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Dr. Leon Sterndale is a prominent African explorer and a notable doctor, renowned for his expertise in exploration and lion-hunting. He has gained significant recognition, characterized by his tall stature and distinctive appearance. In the context of a tragic event concerning the Tregennis family, Dr. Sterndale has become a central figure in an ongoing investigation associated with the killing of Mortimer Tregennis.\n\nSterndale's involvement in this case is multi-faceted; not only is he implica..."
+    },
+    {
+      "id": "VICAR",
+      "label": "VICAR",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The Vicar serves as a significant character in the narrative, embodying the concerns and distress of his parish. He visits Sherlock Holmes to convey alarming news, indicating a malevolent presence that threatens the well-being of the community he oversees. This visit highlights the Vicar's role as a source of vital information, seeking Holmes' expertise to address the ominous situation.\n\nFurthermore, the Vicar has established a confidential relationship with Dr. Sterndale and Brenda, which sugg..."
+    },
+    {
+      "id": "BEAUCHAMP ARRIANCE",
+      "label": "BEAUCHAMP ARRIANCE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Beauchamp Arriance is the remote location where Dr. Sterndale resides during his breaks from travel, highlighting his lifestyle choices."
+    },
+    {
+      "id": "PARISH",
+      "label": "PARISH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Parish is the local community that is experiencing disturbances attributed to sinister occurrences."
+    },
+    {
+      "id": "RADIX PEDIS DIABOLI",
+      "label": "RADIX PEDIS DIABOLI",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A preparation that Dr. Sterndale mentions, which is directly related to the act of killing. It signifies the tension and the stakes of the conversation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PARISH",
+      "target": "VICAR",
+      "weight": 8.0,
+      "description": "The Vicar represents the concerns of the Parish, claiming it is under threat by malevolent forces."
+    },
+    {
+      "source": "VICAR",
+      "target": "DR. LEON STERNDALE",
+      "weight": 6.0,
+      "description": "The vicar was aware of the relationship between Sterndale and Brenda Tregennis, giving him insight into the emotional stakes involved."
+    },
+    {
+      "source": "BEAUCHAMP ARRIANCE",
+      "target": "DR. LEON STERNDALE",
+      "weight": 1.0,
+      "description": "Dr. Sterndale lives in Beauchamp Arriance, where he spends time away from his travels, indicating his seclusion and lifestyle."
+    },
+    {
+      "source": "DR. LEON STERNDALE",
+      "target": "RADIX PEDIS DIABOLI",
+      "weight": 1.0,
+      "description": "Sterndale presents the packet labeled \"Radix pedis diaboli\" as part of the evidence leading to the accusation of murder against him."
+    }
+  ]
+}

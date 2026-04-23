@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HARDING BROTHERS">
+      <data key="d0">HARDING BROTHERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">Harding Brothers is a notable emporium that has gained attention for its involvement in an investigation related to significant historical artifacts, particularly the sale of a bust of Napoleon by the artist Devine. This shop, referenced in the context of the story involving Sherlock Holmes, was instrumental as it sold the last copy of the Napoleon bust to Mr. Sandeford. 
+
+In addition to the sale to Sandeford, Harding Brothers supplied similar busts to other notable individuals, including Mr. H...</data>
+    </node>
+    <node id="MR. HARKER">
+      <data key="d0">MR. HARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Harker is a journalist who witnessed the murder and is recounting the events to Holmes and Lestrade.</data>
+    </node>
+    <node id="MR. HORACE HARKER">
+      <data key="d0">MR. HORACE HARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Horace Harker is a customer of Harding Brothers and has his account published in an article regarding a case.</data>
+    </node>
+    <node id="ITALIANS">
+      <data key="d0">ITALIANS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A group of workers at the sculpture works who are responsible for crafting the busts.</data>
+    </node>
+    <node id="MR. HARDING">
+      <data key="d0">MR. HARDING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Harding is associated with Harding Brothers and was absent when the inquiry was made.</data>
+    </node>
+    <node id="DEVINE'S HEAD OF NAPOLEON">
+      <data key="d0">DEVINE'S HEAD OF NAPOLEON</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A marble copy from which hundreds of casts have been made at the sculpture works.</data>
+    </node>
+    <node id="BECCO">
+      <data key="d0">BECCO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Becco is a piece-work man who worked at the shop and was involved with the bust, known for various jobs including carving.</data>
+    </node>
+    <edge source="HARDING BROTHERS" target="MR. HARDING">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Harding is associated with Harding Brothers, which is a shop he owns or manages.</data>
+    </edge>
+    <edge source="HARDING BROTHERS" target="MR. HARKER">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Harker purchased the bust from Harding Brothers, leading to the series of events including the murder</data>
+    </edge>
+    <edge source="HARDING BROTHERS" target="MR. HORACE HARKER">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Horace Harker is a customer of Harding Brothers who purchased a bust from them for his account that was later reported in the news.</data>
+    </edge>
+    <edge source="HARDING BROTHERS" target="BECCO">
+      <data key="d5">3.0</data>
+      <data key="d6">Becco worked at the shop related to Harding Brothers and is connected to the busts through his work.</data>
+    </edge>
+    <edge source="HARDING BROTHERS" target="ITALIANS">
+      <data key="d5">1.0</data>
+      <data key="d6">Harding Brothers employs Italians among its workpeople, indicating a relationship through employment.</data>
+    </edge>
+    <edge source="ITALIANS" target="DEVINE'S HEAD OF NAPOLEON">
+      <data key="d5">1.0</data>
+      <data key="d6">Italians are involved in crafting busts including those originating from the marble copy of Devine's head of Napoleon.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Flora Millar and the St. Simon Family Dynamics</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 417 · Original size 6 · Nodes 6 · Edges 5</text>
+  <text x="82" y="160" class="summary">The community encompasses key figures surrounding Flora Millar, who has become a focal point due to her controversial behavior and connections to Lord Robert St. Simon and Lady St. Simon&#x27;s mysterious disappearance. Relationships between the entities indicate ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1089.57" y1="419.52" x2="698.18" y2="683.39" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="651.04" y1="1210.00" x2="698.18" y2="683.39" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="442.14" y1="180.00" x2="698.18" y2="683.39" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="90.00" y1="771.70" x2="698.18" y2="683.39" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="1710.00" y1="1079.15" x2="698.18" y2="683.39" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>LORD ROBERT ST. SIMON | PERSON | degree 7 | Lord Robert St. Simon is the bridegroom who is mentioned throughout the text.</title><circle cx="698.18" cy="683.39" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FLORA MILLAR | PERSON | degree 5 | Flora Millar is a notable figure who has recently garnered attention due to several troubling incidents surrounding her, particularly at a wedding event where she caused a significant disturbance that led to her arrest. Her behavior at this occasion has raised questions about her character and complicity in other more serious matters. In addition to her disruptive actions, Flora Millar has also been implicated in the mysterious disappearance of Lady St. Simon. This connection is primarily base....</title><circle cx="1089.57" cy="419.52" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DUCHESS OF BALMORAL | PERSON | degree 1 | The Duchess of Balmoral was one of the few attendees at the wedding ceremony.</title><circle cx="442.14" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD EUSTACE | PERSON | degree 1 | Lord Eustace attended the wedding ceremony as a family member of the bridegroom.</title><circle cx="90.00" cy="771.70" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LADY CLARA ST. SIMON | PERSON | degree 1 | Lady Clara St. Simon is the sister of the bridegroom who attended the wedding.</title><circle cx="1710.00" cy="1079.15" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LADY ALICIA WHITTINGTON | PERSON | degree 1 | Lady Alicia Whittington was present at the wedding ceremony.</title><circle cx="651.04" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="718.40" y="687.39" class="label">LORD ROBERT ST. SIMON</text><text x="1109.79" y="423.52" class="label">FLORA MILLAR</text></g>
+</svg>

@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GODFREY STAUNTON">
+      <data key="d0">GODFREY STAUNTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">18</data>
+      <data key="d3">8</data>
+      <data key="d4">Godfrey Staunton is a young and talented athlete, recognized as a key player for both Overton's rugby team and the Cambridge Rugger team. His contributions to the sport are invaluable, and he is celebrated for his participation in five international matches, underscoring his skill and commitment to rugby.
+
+However, Godfrey's life has been marked by personal tragedy, as he is deeply grieving the recent death of his wife, who was also the daughter of his landlady. This loss has profoundly affecte...</data>
+    </node>
+    <node id="LORD MOUNT-JAMES">
+      <data key="d0">LORD MOUNT-JAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">5</data>
+      <data key="d4">Lord Mount-James is identified as Godfrey Staunton's nearest relative and uncle. He is recognized as one of the wealthiest men in England, although he has notably never provided any financial support to Godfrey. Lord Mount-James is characterized as a noble miser, reflecting his reluctance to share his wealth or assist his nephew in any substantial way. Despite his wealth, he has not been forthcoming with useful information regarding Godfrey's circumstances, especially concerning Godfrey's myste...</data>
+    </node>
+    <node id="STRAND">
+      <data key="d0">STRAND</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Strand is a prominent thoroughfare located in London, known for its vibrant atmosphere and significant role in the city’s social life. It serves as a bustling hub where characters such as Sherlock Holmes and Dr. John Watson observe the daily activities of city dwellers, capturing the essence of London life. Additionally, The Strand is also notable as it represents a specific direction taken by Godfrey Staunton and a rough-looking man after they departed from Bentley's hotel, indicating its ...</data>
+    </node>
+    <node id="UNKNOWN BEARDED MAN">
+      <data key="d0">UNKNOWN BEARDED MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A mysterious bearded man who visited Godfrey Staunton and seemed agitated, potentially linked to his disappearance.</data>
+    </node>
+    <node id="DETECTIVE AGENCY">
+      <data key="d0">DETECTIVE AGENCY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The private detective agency that Sherlock Holmes is associated with, which is engaged in investigating Godfrey Staunton's disappearance.</data>
+    </node>
+    <node id="TELEGRAPH OFFICE">
+      <data key="d0">TELEGRAPH OFFICE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The telegraph office is the location from which Godfrey Staunton sent his telegram and played a crucial role in his communication prior to his disappearance.</data>
+    </node>
+    <node id="VARSITY FOOTBALL MATCH">
+      <data key="d0">VARSITY FOOTBALL MATCH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Varsity football match is a significant event mentioned in connection with Godfrey Staunton's disappearance.</data>
+    </node>
+    <node id="THE CARRIAGE">
+      <data key="d0">THE CARRIAGE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The carriage is used by Dr. Armstrong for his journeys, serving as a crucial element in the investigation of a possible connection to Godfrey Staunton's disappearance.</data>
+    </node>
+    <node id="DROWNING SOUND">
+      <data key="d0">DROWNING SOUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The drowning sound is described as a disturbing noise of despair that signals the emotional turmoil in the scene before the discovery of the body.</data>
+    </node>
+    <edge source="GODFREY STAUNTON" target="LORD MOUNT-JAMES">
+      <data key="d5">3.0</data>
+      <data key="d6">Godfrey Staunton is the heir of Lord Mount-James, who is his uncle but has never provided him with money.</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="DETECTIVE AGENCY">
+      <data key="d5">8.0</data>
+      <data key="d6">The detective agency, through Sherlock Holmes, is tasked with investigating the disappearance of Godfrey Staunton</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="UNKNOWN BEARDED MAN">
+      <data key="d5">7.0</data>
+      <data key="d6">The bearded man visited Godfrey Staunton just before his disappearance, suggesting a connection between them</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="TELEGRAPH OFFICE">
+      <data key="d5">7.0</data>
+      <data key="d6">Godfrey Staunton sent a telegram from the telegraph office, indicating its significance in the investigation</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="STRAND">
+      <data key="d5">6.0</data>
+      <data key="d6">Godfrey Staunton and the rough-looking man were seen leaving in the direction of the Strand after Godfrey read a note.</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="DROWNING SOUND">
+      <data key="d5">5.0</data>
+      <data key="d6">The drowning sound of misery is associated with Godfrey Staunton's overwhelming grief upon finding his wife deceased.</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="THE CARRIAGE">
+      <data key="d5">4.0</data>
+      <data key="d6">The carriage is utilized by Dr. Armstrong, who seems to be involved in activities relating to Godfrey Staunton's disappearance</data>
+    </edge>
+    <edge source="GODFREY STAUNTON" target="VARSITY FOOTBALL MATCH">
+      <data key="d5">1.0</data>
+      <data key="d6">Godfrey Staunton's disappearance is tied to the timing of the upcoming Varsity football match, suggesting urgency in resolving his case.</data>
+    </edge>
+    <edge source="LORD MOUNT-JAMES" target="DETECTIVE AGENCY">
+      <data key="d5">1.0</data>
+      <data key="d6">Lord Mount-James seeks the detective agency's assistance in finding his nephew Godfrey, indicating a connection through concern for family</data>
+    </edge>
+  </graph>
+</graphml>

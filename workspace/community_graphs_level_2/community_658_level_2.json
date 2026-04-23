@@ -1,0 +1,77 @@
+{
+  "community": 658,
+  "level": 2,
+  "parent": 293,
+  "size": 5,
+  "title": "Community Impact of Mr. Neil Gibson and Related Events",
+  "summary": "This community includes significant entities related to Mr. Neil Gibson, a wealthy individual notorious for his violent tendencies, and various events arising from his actions and those around him. The relationships depict complex dynamics involving alarm incidents stemming from tragic events, including a jewel robbery and the discovery of hidden weapons, each adding layers to the community's narrative.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MR. NEIL GIBSON",
+      "label": "MR. NEIL GIBSON",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 3,
+      "description": "Mr. Neil Gibson is a significant figure deeply intertwined with the ongoing narrative surrounding the case and Miss Dunbar. He is a millionaire who is notably recognized for his violent tendencies, which raises concerns about his character and intentions. Furthermore, he possesses an extensive collection of firearms, underscoring a potentially menacing aspect to his persona.\n\nIn addition to his financial status and controversial disposition, Mr. Neil Gibson"
+    },
+    {
+      "id": "ALARM",
+      "label": "ALARM",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The term \"ALARM\" encompasses multiple significant events relating to various tragic occurrences and critical discoveries. First and foremost, it references the immediate reaction following the discovery of Mrs. Gibson's death, which incited a swift rush to the scene to ascertain the circumstances surrounding her demise. This alarming discovery not only marked a pivotal moment of tragedy but also set the stage for a subsequent investigation into the factors leading to her death.\n\nAdditionally, t..."
+    },
+    {
+      "id": "STONE LEDGE",
+      "label": "STONE LEDGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The stone ledge of the bridge is a significant location where observations related to the case are made."
+    },
+    {
+      "id": "MR. BATES",
+      "label": "MR. BATES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Bates is an employee of Mr. Neil Gibson who expresses dislike for his employer's violent nature."
+    },
+    {
+      "id": "FIREARMS COLLECTION",
+      "label": "FIREARMS COLLECTION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Neil Gibson has accumulated a formidable collection of firearms reflecting his adventurous and violent lifestyle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. BATES",
+      "target": "MR. NEIL GIBSON",
+      "weight": 8.0,
+      "description": "Mr. Bates works for Mr. Neil Gibson and has a strong dislike for him due to Gibson's violent nature"
+    },
+    {
+      "source": "ALARM",
+      "target": "MR. NEIL GIBSON",
+      "weight": 7.0,
+      "description": "The alarm relates to a tragic event involving Mr. Gibson, initiating the investigation"
+    },
+    {
+      "source": "STONE LEDGE",
+      "target": "MR. NEIL GIBSON",
+      "weight": 5.0,
+      "description": "The stone ledge of the bridge is critically examined for evidence related to Mr. Gibson's case"
+    },
+    {
+      "source": "MR. NEIL GIBSON",
+      "target": "FIREARMS COLLECTION",
+      "weight": 1.0,
+      "description": "Mr. Gibson possesses a large collection of firearms, indicating his violent nature"
+    }
+  ]
+}

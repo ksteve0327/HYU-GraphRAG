@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COVENT GARDEN">
+      <data key="d0">COVENT GARDEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Covent Garden is a location known for its events, including performances and shows, mentioned here in relation to a Wagner night.</data>
+    </node>
+    <node id="JEM">
+      <data key="d0">JEM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Jem is the main character who is in distress over a misunderstanding involving a goose and a stone he tried to hide within it.</data>
+    </node>
+    <node id="KILBURN">
+      <data key="d0">KILBURN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Kilburn is a significant location in the narrative, serving as a backdrop for key events involving the characters Jem and Ryder. In the story, Jem travels to Kilburn with the intention of carrying a stone concealed within a goose, indicating that this locale is pivotal to his plans and possibly linked to secretive or illicit activities. Additionally, Kilburn is the residence of Maudsley, another character who plays a role in the unfolding events. Ryder contemplates visiting Kilburn to seek Maud...</data>
+    </node>
+    <node id="MAGGIE">
+      <data key="d0">MAGGIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Maggie is Jem's sister who promises to give him a goose for Christmas and helps him during the events of the story.</data>
+    </node>
+    <node id="WAGNER NIGHT">
+      <data key="d0">WAGNER NIGHT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Wagner night is an event occurring at Covent Garden, indicating a specific performance of Wagner's works.</data>
+    </node>
+    <edge source="COVENT GARDEN" target="JEM">
+      <data key="d5">5.0</data>
+      <data key="d6">Jem goes to Covent Garden to find Breckinridge after realizing his mistake with the goose</data>
+    </edge>
+    <edge source="COVENT GARDEN" target="WAGNER NIGHT">
+      <data key="d5">1.0</data>
+      <data key="d6">The Wagner night is a specific event happening at the location of Covent Garden, linking the event to the venue</data>
+    </edge>
+    <edge source="JEM" target="MAGGIE">
+      <data key="d5">7.0</data>
+      <data key="d6">Maggie is Jem's sister who offers him a goose for Christmas, showing a familial relationship</data>
+    </edge>
+    <edge source="JEM" target="KILBURN">
+      <data key="d5">5.0</data>
+      <data key="d6">Jem travels to Kilburn with the intent of carrying the goose which he selected for a Christmas gift</data>
+    </edge>
+  </graph>
+</graphml>

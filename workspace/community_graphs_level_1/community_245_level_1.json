@@ -1,0 +1,91 @@
+{
+  "community": 245,
+  "level": 1,
+  "parent": 27,
+  "size": 6,
+  "title": "Investigation Community Surrounding Godfrey Staunton",
+  "summary": "The community is centered around the investigation into the disappearance of Godfrey Staunton, involving key entities like Dr. Armstrong, Jeremy Dixon, Trinity College, and the London gentlemen (Holmes and Watson). Their relationships depict a complex web of communication and pursuit, highlighting the intertwined fates of these individuals in the narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DR. ARMSTRONG",
+      "label": "DR. ARMSTRONG",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Dr. Armstrong is a significant character in the narrative, serving as a doctor who becomes deeply involved in the unfolding mystery surrounding Godfrey Staunton. His role is marked by a genuine concern for Staunton's well-being, reflecting a compassionate side to his character. As the story progresses, Dr. Armstrong's involvement intensifies, as he is not only concerned for Staunton's health but also entangled in the complexities of his disappearance.\n\nAdditionally, Dr. Armstrong finds himself ..."
+    },
+    {
+      "id": "JEREMY DIXON",
+      "label": "JEREMY DIXON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jeremy Dixon is a contact at Trinity College who is referenced in a telegram related to the investigation."
+    },
+    {
+      "id": "TRINITY COLLEGE",
+      "label": "TRINITY COLLEGE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trinity College is an educational institution where Jeremy Dixon is based and is connected to the investigation."
+    },
+    {
+      "id": "COTTAGE IN THE FIELD",
+      "label": "COTTAGE IN THE FIELD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cottage in the field is the final location Holmes and Watson investigate, indicating a conclusion to their pursuit of Dr. Armstrong."
+    },
+    {
+      "id": "LONDON GENTLEMEN",
+      "label": "LONDON GENTLEMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The term refers to Holmes and Watson, who are characterized as middle-aged gentlemen from London, involved in the ongoing investigation."
+    },
+    {
+      "id": "MESSENGER",
+      "label": "MESSENGER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The messenger is an unnamed servant who is responsible for fetching help for Godfrey Staunton, acknowledged by Dr. Armstrong."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. ARMSTRONG",
+      "target": "LONDON GENTLEMEN",
+      "weight": 9.0,
+      "description": "Dr. Armstrong is the target of pursuit by the London gentlemen, namely Holmes and Watson."
+    },
+    {
+      "source": "DR. ARMSTRONG",
+      "target": "COTTAGE IN THE FIELD",
+      "weight": 8.0,
+      "description": "Dr. Armstrong is connected to the cottage in the field as the final destination Holmes is chasing him toward."
+    },
+    {
+      "source": "TRINITY COLLEGE",
+      "target": "JEREMY DIXON",
+      "weight": 6.0,
+      "description": "Jeremy Dixon is associated with Trinity College, where he works and can provide insight into the events surrounding Godfrey Staunton."
+    },
+    {
+      "source": "JEREMY DIXON",
+      "target": "DR. ARMSTRONG",
+      "weight": 5.0,
+      "description": "Jeremy Dixon is a contact that Dr. Armstrong communicates with for information regarding the investigation."
+    },
+    {
+      "source": "DR. ARMSTRONG",
+      "target": "MESSENGER",
+      "weight": 1.0,
+      "description": "The messenger is referred to as an important figure in bringing help to Godfrey Staunton, noted by Dr. Armstrong."
+    }
+  ]
+}

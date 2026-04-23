@@ -1,0 +1,61 @@
+{
+  "community": 511,
+  "level": 2,
+  "parent": 194,
+  "size": 3,
+  "title": "The Lodge and Its Key Players: McMurdo, McGinty, and Baldwin",
+  "summary": "The community is centered around a lodge where key figures such as McMurdo, McGinty, and Baldwin navigate complex interpersonal dynamics and external threats. McMurdo, as a central character, discusses moral and legal dilemmas, while McGinty facilitates these discussions. Baldwin, in contrast, exerts a dominating and aggressive presence, often clashing with McMurdo and indicating a volatile community structure marked by fear and intimidation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MC MURDO",
+      "label": "MC MURDO",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 6,
+      "description": "McMurdo is a central character who navigates a perilous environment characterized by danger and imminent threats. He exhibits a notable confidence that allows him to stand firm amidst the rough men around him, displaying a fearlessness that is both compelling and necessary for survival in his tumultuous surroundings. As a member of the Freeman's society, McMurdo engages in discussions concerning the moral dilemmas and criminal implications of their actions, reflecting a deep awareness of the le..."
+    },
+    {
+      "id": "BALDWIN",
+      "label": "BALDWIN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Baldwin is a prominent and intimidating figure within his community, characterized by his dominant and aggressive personality. He actively asserts his claim over Ettie, showcasing a possessive nature towards her. Furthermore, Baldwin is known for his confrontational behavior, notably clashing with McMurdo, which highlights his role as both an antagonist and a figure of authority among his peers. \n\nAs a member of the lodge, Baldwin is recognized for his cruel and unfriendly demeanor during meeti..."
+    },
+    {
+      "id": "MC GINTY",
+      "label": "MC GINTY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "McGinty is the chairman of the lodge who facilitates the discussion regarding the claims made by McMurdo."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BALDWIN",
+      "target": "MC MURDO",
+      "weight": 9.0,
+      "description": "Baldwin and McMurdo have a hostile relationship, with Baldwin openly confronting McMurdo over Ettie."
+    },
+    {
+      "source": "MC MURDO",
+      "target": "BALDWIN",
+      "weight": 9.0,
+      "description": "McMurdo and Baldwin share a professional relationship, demonstrated through their interactions during lodge meetings. In these meetings, McMurdo acknowledges Baldwin's suggestions, particularly emphasizing the urgency of addressing certain threats. This collaborative dynamic highlights McMurdo's respect for Baldwin's perspective and their mutual commitment to addressing pressing issues within their organization."
+    },
+    {
+      "source": "MC GINTY",
+      "target": "MC MURDO",
+      "weight": 7.0,
+      "description": "McGinty is facilitating the discussion presented by McMurdo concerning Birdy Edwards"
+    },
+    {
+      "source": "BALDWIN",
+      "target": "MC GINTY",
+      "weight": 5.0,
+      "description": "Baldwin supports McGinty's leadership during the urgency surrounding McMurdo's claims"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "community": 522,
+  "level": 2,
+  "parent": 197,
+  "size": 4,
+  "title": "Law Enforcement Dynamics in Vermissa: Captain Marvin and the Mine Constabulary",
+  "summary": "The community revolves around law enforcement entities in Vermissa, primarily focusing on Captain Marvin, a member of the Mine Police, and his interactions with Jack McMurdo, a suspect involved in a violent incident. The relationships indicate a complex interplay between personal history and legal obligations, highlighting the challenges faced by law enforcement in maintaining public safety amidst criminal activity.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "CAPTAIN MARVIN",
+      "label": "CAPTAIN MARVIN",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 5,
+      "description": "Captain Marvin is a distinguished member of the Mine Police, functioning within the Mine Constabulary. He plays a pivotal role in maintaining public safety, particularly noted for his efforts in disarming a gang and capturing its members. His dedication to law enforcement is exemplified in his leadership role during the arrest of a notable suspect named McMurdo.\n\nPrior to his service with the Mine Police, Captain Marvin served as a police officer in Chicago, where he garnered experience and rec..."
+    },
+    {
+      "id": "MURDERERS",
+      "label": "MURDERERS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The three murderers are characters involved in the events surrounding the Brook Street Mystery."
+    },
+    {
+      "id": "MINE POLICE",
+      "label": "MINE POLICE",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Mine Police are law enforcement agents involved in maintaining order and apprehending criminals in the mining areas."
+    },
+    {
+      "id": "MINE CONSTABULARY",
+      "label": "MINE CONSTABULARY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Mine Constabulary is the police force operating in Vermissa, enforcing the law and dealing with crime."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CAPTAIN MARVIN",
+      "target": "MINE POLICE",
+      "weight": 16.0,
+      "description": "Captain Marvin is a prominent figure who commands the Mine Police, a specialized law enforcement group tasked with maintaining law and order in the township. Under his leadership, the Mine Police are actively involved in efforts to capture and apprehend gang members that threaten the safety and security of the community. Captain Marvin’s role is crucial as he not only oversees operations but also ensures the effective enforcement of the law within the township, demonstrating a commitment to pub..."
+    },
+    {
+      "source": "MURDERERS",
+      "target": "MINE POLICE",
+      "weight": 9.0,
+      "description": "The murderers are confronted by the Mine Police, who have come to apprehend them for their crimes"
+    },
+    {
+      "source": "CAPTAIN MARVIN",
+      "target": "MINE CONSTABULARY",
+      "weight": 1.0,
+      "description": "Captain Marvin is a member of the Mine Constabulary, actively enforcing the law in Vermissa"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 427,
+  "level": 2,
+  "parent": 134,
+  "size": 5,
+  "title": "Boscombe Pool Incident Community",
+  "summary": "The community surrounding the Boscombe Pool incident involves significant entities including Young McCarthy, Mr. Turner, and the Coroner. Their relationships reflect the critical interplay between personal tragedy, community responsibilities, and legal investigations that define their interactions and the implications of the events that transpired.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MR. TURNER",
+      "label": "MR. TURNER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Mr. Turner is a prominent figure characterized as a wealthy landowner, possessing property adjacent to Boscombe Pool. His status and resources make him a significant player in the local community. In addition to his wealth, Mr. Turner has a vested interest in managing the land, as he employs a game-keeper named William Crowder, who likely plays a crucial role in overseeing the maintenance of the estate and its natural resources.\n\nFurthermore, Mr. Turner is also identified as the lodge-keeper, a..."
+    },
+    {
+      "id": "YOUNG MCCARTHY",
+      "label": "YOUNG MCCARTHY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Young McCarthy is the son who witnessed his father being fatally injured and gave testimony about the event."
+    },
+    {
+      "id": "CORONER",
+      "label": "CORONER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Coroner plays a critical role in investigating and examining the circumstances surrounding various deaths. In one particular case, the Coroner conducted an examination of Young McCarthy to ascertain the details surrounding his father's death. This investigation highlights the Coroner's responsibilities in understanding the causes and context of fatalities, ensuring that any relevant information is carefully examined.\n\nAdditionally, the Coroner is also involved in probing the mysterious circ..."
+    },
+    {
+      "id": "FAITHFUL DOG",
+      "label": "FAITHFUL DOG",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Refers to a potential signal or gesture that could have been involved in the events leading to the father's death, though details were vague."
+    },
+    {
+      "id": "DIE",
+      "label": "DIE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The act of Young McCarthy's father expiring shortly after being injured."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CORONER",
+      "target": "YOUNG MCCARTHY",
+      "weight": 8.0,
+      "description": "The Coroner examined Young McCarthy's testimony in relation to the cause of his father's death"
+    },
+    {
+      "source": "YOUNG MCCARTHY",
+      "target": "DIE",
+      "weight": 8.0,
+      "description": "Young McCarthy's father died shortly after the confrontation"
+    },
+    {
+      "source": "MR. TURNER",
+      "target": "YOUNG MCCARTHY",
+      "weight": 6.0,
+      "description": "Mr. Turner was contacted by Young McCarthy for help after finding his father injured"
+    },
+    {
+      "source": "YOUNG MCCARTHY",
+      "target": "FAITHFUL DOG",
+      "weight": 1.0,
+      "description": "The relationship between the signal and the events leading to the father's injury may imply a connection"
+    }
+  ]
+}

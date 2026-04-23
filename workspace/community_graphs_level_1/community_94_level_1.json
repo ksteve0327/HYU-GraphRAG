@@ -1,0 +1,105 @@
+{
+  "community": 94,
+  "level": 1,
+  "parent": 3,
+  "size": 7,
+  "title": "Abe Slaney and Related Events in East Ruston",
+  "summary": "The community centers around Abe Slaney, who is implicated in criminal activities connected to a series of events in East Ruston, particularly involving the tragic incident with Charles Hilton Cubitt. Key entities in this narrative include Elridge's Farm, Norwich, and the Winter Assizes, which collectively outline a complex web of relationships underscored by animosity and criminality.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "ABE SLANEY",
+      "label": "ABE SLANEY",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 4,
+      "description": "Abe Slaney is a complex character associated with various events and circumstances in the narrative surrounding Elrige's Farm in East Ruston, Norfolk. He has been implicated in serious criminal activity, including the accusation of causing the death of Elsie's husband. This involvement complicates his romantic history with Mrs. Hilton Cubitt, suggesting intertwined relationships that add to the dramatic tensions in the storyline.\n\nFurther, Slaney is identified as an American from Chicago, descr..."
+    },
+    {
+      "id": "CANE",
+      "label": "CANE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The cane is a detail about Abe Slaney’s appearance, contributing to his characterization as a confident and aggressive individual."
+    },
+    {
+      "id": "CHARLES HILTON CUBITT",
+      "label": "CHARLES HILTON CUBITT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Charles Hilton Cubitt is Elsie's husband who confronted Abe Slaney during a critical moment leading to a shooting incident."
+    },
+    {
+      "id": "ELRIDGE'S",
+      "label": "ELRIDGE'S",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Elridge's is mentioned as a location associated with Abe Slaney, potentially where he may be found."
+    },
+    {
+      "id": "NORWICH",
+      "label": "NORWICH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Norwich is a city notable for its historical and judicial significance, particularly in relation to legal proceedings involving Abe Slaney. The city serves as the venue for the winter assizes, a court session during which Slaney was initially condemned to death. Additionally, Norwich is referenced in the context of transportation, specifically with a cab arriving to convey Slaney for his legal matters. This highlights the city’s role not only as a location for critical judicial events but also ..."
+    },
+    {
+      "id": "JOINT",
+      "label": "JOINT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Joint refers to a place where the secret of the dancing men was known, indicating a possibly illicit or criminal setting."
+    },
+    {
+      "id": "WINTER ASSIZES",
+      "label": "WINTER ASSIZES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The winter assizes in Norwich were the legal proceedings where Abe Slaney was tried and sentenced."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ABE SLANEY",
+      "target": "CHARLES HILTON CUBITT",
+      "weight": 9.0,
+      "description": "Abe Slaney confronted Charles Hilton Cubitt leading to a violent incident, where both men drew their weapons."
+    },
+    {
+      "source": "ABE SLANEY",
+      "target": "WINTER ASSIZES",
+      "weight": 8.0,
+      "description": "Abe Slaney was tried during the winter assizes in Norwich for the shooting incident involving Charles Hilton Cubitt."
+    },
+    {
+      "source": "ABE SLANEY",
+      "target": "JOINT",
+      "weight": 6.0,
+      "description": "Abe Slaney knows the secret of the dancing men which is tied to a criminal element associated with The Joint"
+    },
+    {
+      "source": "ABE SLANEY",
+      "target": "NORWICH",
+      "weight": 5.0,
+      "description": "Abe Slaney is being conveyed to Norwich by cab for legal actions due to his involvement in the case"
+    },
+    {
+      "source": "ABE SLANEY",
+      "target": "ELRIDGE'S",
+      "weight": 1.0,
+      "description": "Abe Slaney is suspected of residing at Elridge's, making it a location of interest in the investigation."
+    },
+    {
+      "source": "CANE",
+      "target": "ABE SLANEY",
+      "weight": 1.0,
+      "description": "The cane is an accessory associated with Abe Slaney, enhancing his characterization during the encounter"
+    }
+  ]
+}

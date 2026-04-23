@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CYANEA CAPILLATA">
+      <data key="d0">CYANEA CAPILLATA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Cyanea capillata, commonly referred to as the Lion's Mane jellyfish, is a notable marine creature known for its distinctive appearance and the painful stings it can inflict upon those who encounter it. Often found in cooler waters, this jellyfish is most recognizable by its long, trailing tentacles that resemble the mane of a lion, hence its name. 
+
+The presence of Cyanea capillata in coastal areas can lead to serious health concerns for beachgoers, as its stings have been associated with signi...</data>
+    </node>
+    <node id="MURDOCH">
+      <data key="d0">MURDOCH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Murdoch is the man who, after being rescued from the beach, was recovering from terrible pain caused by an unknown creature.</data>
+    </node>
+    <node id="J. G. WOOD">
+      <data key="d0">J. G. WOOD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">J. G. Wood is a famous observer who wrote about dangerous marine life, specifically the Cyanea capillata, through personal experience of near death from its sting.</data>
+    </node>
+    <edge source="CYANEA CAPILLATA" target="MURDOCH">
+      <data key="d5">9.0</data>
+      <data key="d6">Murdoch was harmed by Cyanea capillata, which caused him immense pain leading up to his rescue</data>
+    </edge>
+    <edge source="CYANEA CAPILLATA" target="J. G. WOOD">
+      <data key="d5">8.0</data>
+      <data key="d6">J. G. Wood wrote about his encounter with Cyanea capillata, which nearly ended his life, highlighting the dangers of this jellyfish</data>
+    </edge>
+  </graph>
+</graphml>

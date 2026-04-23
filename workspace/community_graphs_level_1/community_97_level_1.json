@@ -1,0 +1,83 @@
+{
+  "community": 97,
+  "level": 1,
+  "parent": 3,
+  "size": 5,
+  "title": "Norfolk Constabulary Investigation at Ridling Thorpe Manor",
+  "summary": "This community is primarily centered around the ongoing investigation led by Inspector Martin of the Norfolk Constabulary regarding a double shooting incident at Ridling Thorpe Manor. Key figures include Inspector Martin, Mrs. King, and Saunders, all of whom are intricately related through their roles in the investigation. The community focuses on law enforcement efforts and the pivotal actions taken by individuals in response to a critical event, impacting public safety in the region.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "INSPECTOR MARTIN",
+      "label": "INSPECTOR MARTIN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Inspector Martin is a member of the Norfolk Constabulary, tasked with overseeing the investigation of a double shooting incident. As a prominent figure in the case, Inspector Martin's role is critical, coordinating various aspects of the investigation to ensure thorough and effective law enforcement response. His responsibilities include gathering evidence, interviewing witnesses, and collaborating with other law enforcement officials to uncover the details surrounding the shooting. Through his..."
+    },
+    {
+      "id": "NORFOLK CONSTABULARY",
+      "label": "NORFOLK CONSTABULARY",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Norfolk Constabulary is the local police force investigating the shooting incident."
+    },
+    {
+      "id": "MRS. KING",
+      "label": "MRS. KING",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Mrs. King is a cook employed at Ridling Thorpe Manor, who played a significant role during a critical incident that is currently under investigation. On the night of the event, she was abruptly awakened by a loud explosion, which marked the beginning of a troubling situation. Alongside a companion named Saunders, Mrs. King responded promptly to the alarming circumstances, which involved her husband. Mrs. King, with her immediate reaction and involvement in reporting the crime, demonstrated her ..."
+    },
+    {
+      "id": "SAUNDERS",
+      "label": "SAUNDERS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Saunders is a critical figure associated with two significant events at Ridling Thorpe Manor. She serves as the housemaid and played a crucial role during a shooting incident at the manor, where she was the one to raise the alarm, alerting others to the situation. This swift action indicates her awareness and responsibility toward the safety of the residents in the manor.\n\nIn addition to this, Saunders was also involved in an explosive incident within her shared dwelling alongside Mrs. King. Fo..."
+    },
+    {
+      "id": "COUNTY JAIL",
+      "label": "COUNTY JAIL",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The county jail serves as a crucial facility in the criminal justice system, specifically designed for holding prisoners. According to Holmes’s calculations, it is identified as a destination for potentially dangerous individuals who may pose a risk to the community or themselves. This implies that the county jail caters to individuals who are either awaiting trial or serving short-term sentences, and its operational role is to ensure the safety of the public while managing these individuals.\n\n..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. KING",
+      "target": "SAUNDERS",
+      "weight": 8.0,
+      "description": "Mrs. King rushed to Saunders after the explosions to ensure safety and provide assistance"
+    },
+    {
+      "source": "INSPECTOR MARTIN",
+      "target": "NORFOLK CONSTABULARY",
+      "weight": 7.0,
+      "description": "Inspector Martin works for the Norfolk Constabulary which is investigating the shooting incident"
+    },
+    {
+      "source": "SAUNDERS",
+      "target": "NORFOLK CONSTABULARY",
+      "weight": 5.0,
+      "description": "Saunders reported the shooting incident to the Norfolk Constabulary"
+    },
+    {
+      "source": "MRS. KING",
+      "target": "NORFOLK CONSTABULARY",
+      "weight": 5.0,
+      "description": "Mrs. King assisted in reporting the incident to the Norfolk Constabulary"
+    },
+    {
+      "source": "INSPECTOR MARTIN",
+      "target": "COUNTY JAIL",
+      "weight": 5.0,
+      "description": "Inspector Martin is responsible for conveying the suspect to the county jail after the investigation."
+    }
+  ]
+}

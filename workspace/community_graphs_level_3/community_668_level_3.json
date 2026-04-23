@@ -1,0 +1,63 @@
+{
+  "community": 668,
+  "level": 3,
+  "parent": 297,
+  "size": 4,
+  "title": "Regent Street and the Investigations of Sherlock Holmes",
+  "summary": "The community is centered around Regent Street, a crucial location in the adventures of Sherlock Holmes, and encompasses key figures such as John Clayton, a cabman, and Cafe Royal, a nearby establishment. The relationships between these entities highlight the significance of Regent Street in various detective narratives, particularly those involving crime and investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "REGENT STREET",
+      "label": "REGENT STREET",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Regent Street is a well-known and prominent shopping street in London, renowned for its cultural significance and vibrant atmosphere. It plays a vital role in various narratives, particularly in the context of an investigation involving the famous detective, Mr. Sherlock Holmes. \n\nIn the story, Regent Street serves as a key location where significant events unfold. Notably, it is where Mr. Sherlock Holmes, accompanied by a cabman, pursued two gentlemen, hinting at its centrality to the unfoldin..."
+    },
+    {
+      "id": "JOHN CLAYTON",
+      "label": "JOHN CLAYTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "John Clayton is a cabman who plays a significant role in assisting the famed detective Sherlock Holmes in his investigations. He provides valuable information regarding his cab and its operational use, which can be crucial in unraveling the details of a case. Specifically, John Clayton serves as a source of insight into Mr. Sherlock Holmes's activities during a particular investigation, offering details that can help piece together the narrative of the events. His contributions may not only she..."
+    },
+    {
+      "id": "CAFE ROYAL",
+      "label": "CAFE ROYAL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cafe Royal is the establishment near Regent Street where the attackers escaped after assaulting Holmes."
+    },
+    {
+      "id": "TRAFALGAR SQUARE",
+      "label": "TRAFALGAR SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trafalgar Square is a public space in London where John Clayton picked up Mr. Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN CLAYTON",
+      "target": "REGENT STREET",
+      "weight": 6.0,
+      "description": "John Clayton followed two gentlemen down Regent Street under the instructions of Sherlock Holmes"
+    },
+    {
+      "source": "JOHN CLAYTON",
+      "target": "TRAFALGAR SQUARE",
+      "weight": 6.0,
+      "description": "John Clayton picked up Sherlock Holmes at Trafalgar Square for the cab ride"
+    },
+    {
+      "source": "CAFE ROYAL",
+      "target": "REGENT STREET",
+      "weight": 1.0,
+      "description": "Cafe Royal is located near Regent Street, where the assailants escaped after attacking Sherlock Holmes"
+    }
+  ]
+}

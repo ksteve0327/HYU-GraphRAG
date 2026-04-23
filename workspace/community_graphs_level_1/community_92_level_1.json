@@ -1,0 +1,49 @@
+{
+  "community": 92,
+  "level": 1,
+  "parent": 2,
+  "size": 3,
+  "title": "Inspector Mac and Douglas's Murder Case Community",
+  "summary": "This community revolves around the investigation of Douglas's murder, featuring key entities like Inspector Mac and the gunshot incident that led to his death. Their interrelations highlight a complex scenario where law enforcement and public interest converge amidst ongoing investigations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MURDER CASE",
+      "label": "MURDER CASE",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The murder case involving Douglas has become the focal point of significant investigation and discussion. This particular case is characterized by a complex web of conspiracy and potential deceit perpetrated by various parties involved. The investigation aims to uncover the truth behind the murder, with numerous angles being explored as officials sift through evidence, witness statements, and any leads that may clarify the circumstances surrounding the incident. As the case unfolds, it not only..."
+    },
+    {
+      "id": "INSPECTOR MAC",
+      "label": "INSPECTOR MAC",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Inspector Mac is a local police inspector who may not fully understand the situation involving the case being investigated."
+    },
+    {
+      "id": "GUNSHOT",
+      "label": "GUNSHOT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gunshot is described as the apparent cause of Douglas's death, forming a crucial point in the investigation's timeline."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MURDER CASE",
+      "target": "GUNSHOT",
+      "weight": 9.0,
+      "description": "The gunshot serves as a key event in the murder case, leading to its investigation and uncovering the truth about the circumstances surrounding Douglas's death."
+    },
+    {
+      "source": "INSPECTOR MAC",
+      "target": "MURDER CASE",
+      "weight": 4.0,
+      "description": "Inspector Mac is involved in the murder case, although he may not grasp all relevant details."
+    }
+  ]
+}

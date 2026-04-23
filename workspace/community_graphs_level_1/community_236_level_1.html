@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 236 - Alhamia Prison and Hostage Dynamics in Tiruzia</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 236 - Alhamia Prison and Hostage Dynamics in Tiruzia</h1>
+    <div class="meta">Level 1 · Community 236 · Original size 8 · Rendered nodes 8 · Rendered edges 9 · Rank 8.00</div>
+    <p class="summary">The community centers around Alhamia Prison, an influential facility in Tiruzia, which has significant connections to recent criminal activities and hostage situations involving various individuals, including prominent business and media figures. The interrelations between the prison, hostages, and their respective backgrounds outline a complex narrative of crime, negotiations, and personal vendettas.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 236, "level": 1, "parent": 26, "size": 8, "title": "Alhamia Prison and Hostage Dynamics in Tiruzia", "summary": "The community centers around Alhamia Prison, an influential facility in Tiruzia, which has significant connections to recent criminal activities and hostage situations involving various individuals, including prominent business and media figures. The interrelations between the prison, hostages, and their respective backgrounds outline a complex narrative of crime, negotiations, and personal vendettas.", "rank": 8.0, "nodes": [{"id": "ALHAMIA PRISON", "label": "ALHAMIA PRISON", "type": "GEO", "degree": 6, "frequency": 39, "description": "Alhamia Prison is a fictional facility located in Tiruzia, notable for its connection to criminal activities and investigations, particularly surrounding the Mafia. Throughout various narratives, it serves as a significant backdrop for themes of captivity, justice, and the psychological effects of imprisonment on individuals. The prison has been mentioned in relation to various characters including Samuel Namara, who was held there, and Victor Hatherley, alongside James McCarthy, suggesting it ..."}, {"id": "FIRUZABAD", "label": "FIRUZABAD", "type": "GEO", "degree": 4, "frequency": 1, "description": "Firuzabad is a geographical location known for the recent developments involving the hostage situation and negotiations concerning the Aurelians."}, {"id": "MEGGIE TAZBAH", "label": "MEGGIE TAZBAH", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Meggie Tazbah is an environmentalist and a Bratinas national who was held as a hostage in Firuzabad."}, {"id": "DURKE BATAGLANI", "label": "DURKE BATAGLANI", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Durke Bataglani is a journalist from Aurelia who was also held hostage."}, {"id": "SAMUEL NAMARA", "label": "SAMUEL NAMARA", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Samuel Namara is a businessman from Aurelia who was taken hostage and later released as part of an exchange."}, {"id": "AURELIA", "label": "AURELIA", "type": "GEO", "degree": 1, "frequency": 1, "description": "Aurelia is the home country of the hostages and is actively involved in negotiations for their release."}, {"id": "QUINTARA", "label": "QUINTARA", "type": "GEO", "degree": 1, "frequency": 1, "description": "Quintara is the country facilitating negotiations for the exchange of the hostages held in Firuzabad."}, {"id": "TIRUZIA", "label": "TIRUZIA", "type": "GEO", "degree": 1, "frequency": 1, "description": "Tiruzia serves as the capital of Firuzabad where critical events related to the hostage situation are taking place."}], "edges": [{"source": "QUINTARA", "target": "FIRUZABAD", "weight": 8.0, "description": "Quintara acts as a mediator between Aurelia and Firuzabad to facilitate the release of the hostages."}, {"source": "SAMUEL NAMARA", "target": "ALHAMIA PRISON", "weight": 8.0, "description": "Samuel Namara was a prisoner held at Alhamia Prison, making him one of the hostages in this exchange."}, {"source": "FIRUZABAD", "target": "AURELIA", "weight": 7.0, "description": "Firuzabad is involved in holding Aurelians as hostages, and negotiations for their release are taking place between the two regions."}, {"source": "MEGGIE TAZBAH", "target": "FIRUZABAD", "weight": 7.0, "description": "Meggie Tazbah was held hostage in Firuzabad along with other Aurelians in a kidnapping case."}, {"source": "DURKE BATAGLANI", "target": "FIRUZABAD", "weight": 7.0, "description": "Durke Bataglani was held hostage in Firuzabad, highlighting the dangers and political tensions involving hostages within the area."}, {"source": "MEGGIE TAZBAH", "target": "DURKE BATAGLANI", "weight": 6.0, "description": "Meggie Tazbah and Durke Bataglani were both part of the same hostage group during the negotiation processes."}, {"source": "SAMUEL NAMARA", "target": "MEGGIE TAZBAH", "weight": 6.0, "description": "Samuel Namara and Meggie Tazbah were both hostages released in the same exchange process."}, {"source": "TIRUZIA", "target": "ALHAMIA PRISON", "weight": 5.0, "description": "Alhamia Prison is located in Tiruzia, the capital where hostages are detained prior to exchange negotiations."}, {"source": "SAMUEL NAMARA", "target": "DURKE BATAGLANI", "weight": 1.0, "description": "Samuel Namara and Durke Bataglani were both part of the hostage situation in Firuzabad."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

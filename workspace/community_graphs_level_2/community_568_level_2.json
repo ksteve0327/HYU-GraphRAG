@@ -1,0 +1,147 @@
+{
+  "community": 568,
+  "level": 2,
+  "parent": 222,
+  "size": 10,
+  "title": "Baskerville Legacy and Key Characters",
+  "summary": "This community report focuses on significant entities related to the Baskerville legacy, primarily revolving around Sir Henry Baskerville and Waterloo Station, intertwined with eerie landscapes such as the moor that signifies both historical implications and personal challenges. The relationships among these key characters highlight a complex narrative filled with mystery, heritage, and the effects of pivotal locations on events unfolding in the story.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SIR HENRY BASKERVILLE",
+      "label": "SIR HENRY BASKERVILLE",
+      "type": "PERSON",
+      "degree": 33,
+      "frequency": 18,
+      "description": "Sir Henry Baskerville is a young baronet and the central character in the narrative who embodies the conundrums connected to his ancestral estate and its ominous legacy. He arrives in London from Canada to claim his inheritance, following the mysterious death of his uncle, Sir Charles Baskerville, which sets the stage for a series of unsettling events tied to the Baskerville family. Sir Henry is characterized as alert and dark-eyed, illustrating his engaged and determined personality as he navi..."
+    },
+    {
+      "id": "WATERLOO STATION",
+      "label": "WATERLOO STATION",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Waterloo Station is a prominent railway and transport hub located in London, notable for its historical significance and high volume of commuter traffic. It serves as a key interchange for both railway and underground services, facilitating travel across the city and beyond. The station holds literary relevance as well, having been the last seen location of the iconic character Mr. Sherlock Holmes, as recounted by a cabman in Arthur Conan Doyle's stories. Furthermore, Waterloo Station acts as a..."
+    },
+    {
+      "id": "DAMP GROUND",
+      "label": "DAMP GROUND",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event involves the evening conditions described as damp, affecting the behavior and decisions of characters like Sir Henry Baskerville when outdoors."
+    },
+    {
+      "id": "ANONYMOUS SOURCE",
+      "label": "ANONYMOUS SOURCE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The anonymous source is referred to as the sender of the warning message to Sir Henry Baskerville, urging him to keep away from the moor."
+    },
+    {
+      "id": "HOTEL",
+      "label": "HOTEL",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The HOTEL serves as a crucial setting in the narrative involving Sir Henry Baskerville, who is currently residing there while dealing with the troubling matter of his missing belongings. This establishment becomes pivotal not just for Sir Henry's personal challenges, but also in the broader context of an investigation led by Mr. Holmes. Holmes suspects that a significant message relevant to the case was composed at the hotel, suggesting it is a temporary but critical location for the writer. Th..."
+    },
+    {
+      "id": "BAKERVILLE HALL",
+      "label": "BAKERVILLE HALL",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Baskerville Hall is the ancestral home of the Baskerville family, renowned for its significant historical and personal importance, particularly to Sir Henry Baskerville. This grand estate serves as both the residence of Sir Henry and a pivotal setting for crucial events in the ongoing investigation surrounding the mysterious circumstances tied to the family legacy. The hall embodies the rich heritage of the Baskerville lineage, while also acting as the backdrop against which critical developmen..."
+    },
+    {
+      "id": "DEVON",
+      "label": "DEVON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Devon is a county in England, known for its countryside and significant to the Baskerville family's history."
+    },
+    {
+      "id": "MERIPIT HOUSE",
+      "label": "MERIPIT HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Merripit House is a bleak moorland house that serves as a residence in the story, reflecting a melancholy atmosphere."
+    },
+    {
+      "id": "COBS",
+      "label": "COBS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cobs refer to the horses that were pulling the wagonette used by Sir Henry Baskerville and his companions during their journey."
+    },
+    {
+      "id": "DEVONSCAPE",
+      "label": "DEVONSCAPE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Devon landscape is characterized by lush vegetation and rural environment that forms an important backdrop for the story."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANONYMOUS SOURCE",
+      "target": "SIR HENRY BASKERVILLE",
+      "weight": 10.0,
+      "description": "The anonymous source sent a warning message to Sir Henry Baskerville urging him to keep away from the moor"
+    },
+    {
+      "source": "SIR HENRY BASKERVILLE",
+      "target": "BAKERVILLE HALL",
+      "weight": 9.0,
+      "description": "Baskerville Hall is the ancestral home of Sir Henry, which is central to the family's legacy and the investigation surrounding it"
+    },
+    {
+      "source": "SIR HENRY BASKERVILLE",
+      "target": "WATERLOO STATION",
+      "weight": 7.0,
+      "description": "Sir Henry is arriving at Waterloo Station, which is a significant location in the narrative."
+    },
+    {
+      "source": "SIR HENRY BASKERVILLE",
+      "target": "HOTEL",
+      "weight": 7.0,
+      "description": "Sir Henry is currently a guest at the hotel where he is experiencing issues with his missing boot"
+    },
+    {
+      "source": "SIR HENRY BASKERVILLE",
+      "target": "MERIPIT HOUSE",
+      "weight": 7.0,
+      "description": "Merripit House serves as a residence for those involved in the storyline revolving around Sir Henry's mysteries"
+    },
+    {
+      "source": "SIR HENRY BASKERVILLE",
+      "target": "DEVON",
+      "weight": 6.0,
+      "description": "Sir Henry Baskerville has a strong connection to Devon as it is his home county"
+    },
+    {
+      "source": "COBS",
+      "target": "SIR HENRY BASKERVILLE",
+      "weight": 4.0,
+      "description": "The cobs are the horses associated with Sir Henry's transportation during his return to Baskerville Hall"
+    },
+    {
+      "source": "SIR HENRY BASKERVILLE",
+      "target": "DAMP GROUND",
+      "weight": 3.0,
+      "description": "Sir Henry remarks upon the conditions of the ground during his experiences in London, which relate to the humorous incident he describes to Holmes."
+    },
+    {
+      "source": "DEVON",
+      "target": "DEVONSCAPE",
+      "weight": 1.0,
+      "description": "The geographical area of Devon is characterized by its beautiful landscapes, which affect the events described in the narrative"
+    }
+  ]
+}

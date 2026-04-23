@@ -1,0 +1,49 @@
+{
+  "community": 662,
+  "level": 2,
+  "parent": 295,
+  "size": 3,
+  "title": "Forest Row Murder Investigation Community",
+  "summary": "The community centers around the investigation into the murder at Forest Row, involving key entities such as Mrs. Carey, the widow of the victim, and the historical context provided by the Saxon invaders. The interactions among these entities highlight the intersection of personal tragedy and historical significance.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "FOREST ROW",
+      "label": "FOREST ROW",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Forest Row is a notable location in Sussex, England, renowned for its picturesque landscapes and historical significance. It is home to Woodman's Lee, a small property previously owned by the esteemed author Peter Carey. This quaint residence reflects the tranquility and charm that Forest Row offers, making it an ideal retreat for those seeking inspiration in nature.\n\nIn addition to its literary connections, Forest Row also serves as a setting for fictional investigations, notably featuring in ..."
+    },
+    {
+      "id": "MRS. CAREY",
+      "label": "MRS. CAREY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mrs. Carey is the widow of the murdered man and provides identification of the murder weapon."
+    },
+    {
+      "id": "SAXON INVADERS",
+      "label": "SAXON INVADERS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Saxon invaders are a historical group referenced for contextual purposes as having previously affected the area where the murder took place."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FOREST ROW",
+      "target": "MRS. CAREY",
+      "weight": 6.0,
+      "description": "The murder took place at a location in Forest Row, where Mrs. Carey identifies her husband's property involved in the case."
+    },
+    {
+      "source": "SAXON INVADERS",
+      "target": "FOREST ROW",
+      "weight": 3.0,
+      "description": "The presence of Saxon invaders historically impacts the area of Forest Row, providing a background for the events taking place."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MISS MORSTAN">
+      <data key="d0">MISS MORSTAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">18</data>
+      <data key="d3">11</data>
+      <data key="d4">Miss Morstan is a significant character intertwined with mystery and emotional depth in the narrative. As the daughter of Captain Morstan, she seeks assistance from Sherlock Holmes concerning the strange circumstances surrounding her father's death and the subsequent treasure linked to him. Her quest for truth becomes a source of emotional tension, not only drawing Holmes and others into her plight but also revealing the deep implications of her father's legacy.
+
+Throughout the story, Miss Mors...</data>
+    </node>
+    <node id="CAMBERWELL">
+      <data key="d0">CAMBERWELL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">7</data>
+      <data key="d4">Camberwell is a significant district located in London, known for its various connections to key events and characters within a narrative framework. Notably, it serves as the residence of the narrator, specifically highlighting Lyon Place, which gives geographical context to their living situation. Additionally, Camberwell plays a pivotal role in the investigations undertaken by various characters, including Dr. John Watson, who visited this area to update certain ladies on the lack of progress...</data>
+    </node>
+    <node id="MRS. CECIL FORRESTER">
+      <data key="d0">MRS. CECIL FORRESTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">6</data>
+      <data key="d4">Mrs. Cecil Forrester is a middle-aged and graceful woman who plays a significant role as a character in the narrative. She is presented as an honored friend and guardian of Miss Morstan, demonstrating a motherly affection towards her. Mrs. Forrester's home is of particular interest within the storyline, suggesting her social status and connection to the unfolding events.
+
+In addition to her relationship with Miss Morstan, Mrs. Cecil Forrester is also portrayed as an employer of Mary Morstan, in...</data>
+    </node>
+    <node id="LYCEUM THEATRE">
+      <data key="d0">LYCEUM THEATRE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Lyceum Theatre is a prominent performance venue located in London, known for attracting large crowds for various forms of entertainment. Within the context of a narrative, it serves as an important location where significant events unfold. The theatre is also mentioned as the site for an upcoming meeting, as referenced in a letter received by the character Miss Morstan. This dual significance of the Lyceum Theatre underscores its role not only as a cultural hub for performances but also as ...</data>
+    </node>
+    <node id="JULY 7">
+      <data key="d0">JULY 7</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">July 7 is the date mentioned in the letter received by Miss Morstan, which is significant for the planned meeting.</data>
+    </node>
+    <node id="VAUXHALL BRIDGE">
+      <data key="d0">VAUXHALL BRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Vauxhall Bridge is a location in London where a significant part of the narrative takes place, particularly concerning the transfer of valuable items.</data>
+    </node>
+    <edge source="MISS MORSTAN" target="MRS. CECIL FORRESTER">
+      <data key="d5">14.0</data>
+      <data key="d6">Mrs. Cecil Forrester and Miss Morstan share a close and affectionate relationship, as evidenced by the context of their living arrangements and social interactions. Mrs. Forrester serves as Miss Morstan's guardian, which suggests a protective and nurturing role in her life. Their bond is characterized by a familial warmth, with Mrs. Forrester displaying motherly affection towards Miss Morstan, indicative of a strong personal connection between them.
+
+The relationship is further reinforced throu...</data>
+    </edge>
+    <edge source="MISS MORSTAN" target="LYCEUM THEATRE">
+      <data key="d5">5.0</data>
+      <data key="d6">The meeting concerning the mystery is planned to take place at the Lyceum Theatre, where Miss Morstan is invited to go</data>
+    </edge>
+    <edge source="MISS MORSTAN" target="CAMBERWELL">
+      <data key="d5">4.0</data>
+      <data key="d6">Miss Morstan is located in Camberwell where discussions concerning Mr. Sholto take place</data>
+    </edge>
+    <edge source="MISS MORSTAN" target="VAUXHALL BRIDGE">
+      <data key="d5">4.0</data>
+      <data key="d6">Miss Morstan's connection to Vauxhall Bridge comes through the context of social gatherings, highlighting significant locations in their interactions.</data>
+    </edge>
+    <edge source="MISS MORSTAN" target="JULY 7">
+      <data key="d5">1.0</data>
+      <data key="d6">The letter that Miss Morstan received is dated July 7, indicating when the events related to the mystery are relevant</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 120 - Cushing Family and Investigation Dynamics</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 120 - Cushing Family and Investigation Dynamics</h1>
+    <div class="meta">Level 1 · Community 120 · Original size 14 · Rendered nodes 14 · Rendered edges 15 · Rank 7.50</div>
+    <p class="summary">This community revolves around Sarah Cushing, her sister Miss S. Cushing, and related figures connected by personal relationships and an ongoing investigation. The dynamics are compounded by emotional turmoil and health crises, providing a complex web of interpersonal connections and possible impacts on the individuals involved.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 120, "level": 1, "parent": 7, "size": 14, "title": "Cushing Family and Investigation Dynamics", "summary": "This community revolves around Sarah Cushing, her sister Miss S. Cushing, and related figures connected by personal relationships and an ongoing investigation. The dynamics are compounded by emotional turmoil and health crises, providing a complex web of interpersonal connections and possible impacts on the individuals involved.", "rank": 7.5, "nodes": [{"id": "SARAH CUSHING", "label": "SARAH CUSHING", "type": "PERSON", "degree": 10, "frequency": 4, "description": "Sarah Cushing is a pivotal figure in the narrator's life, whose complex relationship with the narrator is marked by intense emotional fluctuations. Initially, the narrator experienced feelings of love for Sarah; however, these feelings deteriorated into animosity when Sarah began to feel overshadowed by the narrator's wife, Mary. This shift reflects the emotional turmoil and jealousy that can arise in intertwined personal relationships.\n\nIn addition to the emotional narrative, there is a troubl..."}, {"id": "JIM", "label": "JIM", "type": "PERSON", "degree": 5, "frequency": 1, "description": "Jim is the eldest son of Mrs. Smith, who was woken by Mr. Smith before he disappeared."}, {"id": "MAY DAY", "label": "MAY DAY", "type": "EVENT", "degree": 4, "frequency": 4, "description": "The \"May Day\" is a significant vessel that not only serves as a means of transportation but also plays a crucial role in the unfolding of various events related to maritime activities and personal connections. It is primarily known as a ship that operates across the Thames, ferrying individuals, including several key figures involved in an investigation. Among those associated with the \"May Day\" is Jim Browner, who is notably linked to the ship and whose life events are intricately woven into i..."}, {"id": "MISS S. CUSHING", "label": "MISS S. CUSHING", "type": "PERSON", "degree": 4, "frequency": 1, "description": "Miss S. Cushing is involved in the investigation and is related to the package in question, as her ear matches the ear found in the parcel."}, {"id": "JAMES BROWNER", "label": "JAMES BROWNER", "type": "PERSON", "degree": 4, "frequency": 1, "description": "James Browner is a steward on the S.S. May Day who displayed unusual behavior during the voyage, leading to his arrest and statement to the police."}, {"id": "MRS. SMITH", "label": "MRS. SMITH", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Mrs. Smith is the concerned wife of Mr. Smith, feeling uneasy about his absence while he operates the steam launch."}, {"id": "BROWNER", "label": "BROWNER", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Browner was the husband of one of the sisters and was involved in the events leading to the tragedy discussed in the parcel."}, {"id": "G. LESTRADE", "label": "G. LESTRADE", "type": "PERSON", "degree": 3, "frequency": 1, "description": "G. Lestrade is a detective involved in an investigation concerning James Browner and plays a role in uncovering the details of the case."}, {"id": "SHIP", "label": "SHIP", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "The ship is mentioned in relation to Peter Carey, though it is not named; it is implied to be the Sea Unicorn."}, {"id": "WALLINGTON", "label": "WALLINGTON", "type": "GEO", "degree": 2, "frequency": 2, "description": "Wallington is a significant location in the ongoing investigation involving Miss Sarah Cushing. It is here that the investigation team aims to visit Miss Cushing to gather crucial information regarding a particular package linked to the case they are pursuing. Additionally, Wallington is notable for being the residence of Sarah, Miss Cushing's sister, which adds a layer to the narrative surrounding their family dynamics. This connection between the two sisters and the location of Wallington is ..."}, {"id": "SHADWELL POLICE STATION", "label": "SHADWELL POLICE STATION", "type": "GEO", "degree": 2, "frequency": 1, "description": "The Shadwell Police Station is where James Browner gave his verbal statement to Inspector Montgomery, significantly contributing to the investigation."}, {"id": "ANATOMICAL JOURNAL", "label": "ANATOMICAL JOURNAL", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The Anthropological Journal published two monographs by the narrator on distinct anatomical features of the human ear."}, {"id": "INSPECTOR MONTGOMERY", "label": "INSPECTOR MONTGOMERY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Inspector Montgomery is the officer at the Shadwell Police Station who received James Browner's statement during the investigation."}, {"id": "BLUE RIBBON", "label": "BLUE RIBBON", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Jim describes a period when he was sober, referred to as \"blue ribbon,\" during which he and Mary experienced happiness together."}], "edges": [{"source": "MRS. SMITH", "target": "JIM", "weight": 8.0, "description": "Jim is Mrs. Smith's eldest son"}, {"source": "MISS S. CUSHING", "target": "SARAH CUSHING", "weight": 8.0, "description": "Miss S. Cushing and Sarah Cushing are sisters, which explains their familial connection and the potential for confusion regarding the package."}, {"source": "JAMES BROWNER", "target": "MAY DAY", "weight": 8.0, "description": "James Browner is a steward aboard the May Day, and his actions during the voyage led to an investigation concerning his conduct"}, {"source": "JAMES BROWNER", "target": "SHADWELL POLICE STATION", "weight": 8.0, "description": "James Browner provided a statement at the Shadwell Police Station explaining his actions during the incident"}, {"source": "SARAH CUSHING", "target": "BROWNER", "weight": 7.0, "description": "Browner was married to Sarah Cushing, indicating a close personal relationship that ties him to the events surrounding the parcel."}, {"source": "G. LESTRADE", "target": "JAMES BROWNER", "weight": 7.0, "description": "G. Lestrade is investigating James Browner's case and received a statement from him concerning the events on the May Day"}, {"source": "BROWNER", "target": "MAY DAY", "weight": 6.0, "description": "Browner is presumed to have taken the May Day steamer after the incidents involving his wife, indicating a direct connection to the event."}, {"source": "G. LESTRADE", "target": "SHADWELL POLICE STATION", "weight": 6.0, "description": "G. Lestrade coordinated the investigation of James Browner at the Shadwell Police Station, indicating a link between the officer and the location"}, {"source": "JIM", "target": "SARAH CUSHING", "weight": 6.0, "description": "Jim's interactions with Sarah become strained as her feelings for him evolve into hate"}, {"source": "BROWNER", "target": "WALLINGTON", "weight": 5.0, "description": "Browner's connection to Wallington is through the investigation that involves his wife and her family, suggesting potential legal implications related to the case."}, {"source": "BLUE RIBBON", "target": "JIM", "weight": 5.0, "description": "Jim's sobriety period, marked by \"blue ribbon,\" is significant in highlighting his past happiness and struggles"}, {"source": "MISS S. CUSHING", "target": "ANATOMICAL JOURNAL", "weight": 1.0, "description": "Miss S. Cushing's ear being inspected by the narrator connects her to the content published in the Anthropological Journal regarding ear anatomy."}, {"source": "G. LESTRADE", "target": "INSPECTOR MONTGOMERY", "weight": 1.0, "description": "G. Lestrade worked with Inspector Montgomery to address the details of the case involving James Browner"}, {"source": "JAMES BROWNER", "target": "SARAH CUSHING", "weight": 1.0, "description": "James Browner blames Sarah Cushing for his downfall and associates her with his feelings of guilt and pain from his actions"}, {"source": "SHIP", "target": "JIM", "weight": 1.0, "description": "Jim's work on the ship contributes to his absence and influences the tensions at home"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

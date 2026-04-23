@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="INSPECTOR BAYNES">
+      <data key="d0">INSPECTOR BAYNES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">Inspector Baynes is a pivotal character who serves as a colleague to Inspector Gregson within the investigative team. He is a dedicated detective who actively collaborates with Sherlock Holmes and Dr. John Watson during their inquiries, particularly involved in a significant case that revolves around the murder of Mr. Garcia. Baynes is not only a law enforcement officer but also a nuanced investigator marked by his own distinctive investigative techniques.
+
+Characterized by his astuteness, Insp...</data>
+    </node>
+    <node id="JOHN SCOTT ECCLES">
+      <data key="d0">JOHN SCOTT ECCLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">John Scott Eccles is a client seeking advice from Sherlock Holmes regarding his involvement in a potential murder investigation.</data>
+    </node>
+    <node id="THE COOK">
+      <data key="d0">THE COOK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The cook associated with Mr. Garcia's household is characterized by a notable and remarkable appearance. This individual was present in the house during a critical incident involving a commotion between Colonel and Mrs. Barclay. Following the altercation, the cook is suspected of fleeing the scene, raising questions about their potential involvement in the events that transpired. This combination of traits and actions positions the cook as a significant figure within the context of the incident...</data>
+    </node>
+    <node id="MELVILLE">
+      <data key="d0">MELVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Melville is a retired brewer and a friend of John Scott Eccles, who hosted him at his house in Kensington.</data>
+    </node>
+    <node id="CONSTABLE WALTERS">
+      <data key="d0">CONSTABLE WALTERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Constable Walters is a police officer who pursued the fugitive connected to the Oxshott Mystery, highlighting his involvement in the case.</data>
+    </node>
+    <node id="CONSTABLE DOWNING">
+      <data key="d0">CONSTABLE DOWNING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Constable Downing is a police officer who was involved in the capture of the suspect in the Oxshott Mystery.</data>
+    </node>
+    <edge source="INSPECTOR BAYNES" target="JOHN SCOTT ECCLES">
+      <data key="d5">9.0</data>
+      <data key="d6">John Scott Eccles is questioned by Inspector Baynes alongside Inspector Gregson regarding the events leading to Garcia's death</data>
+    </edge>
+    <edge source="INSPECTOR BAYNES" target="CONSTABLE WALTERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Inspector Baynes directed the investigation which involved Constable Walters pursuing the suspect related to the Oxshott Mystery</data>
+    </edge>
+    <edge source="INSPECTOR BAYNES" target="CONSTABLE DOWNING">
+      <data key="d5">6.0</data>
+      <data key="d6">Inspector Baynes oversaw the investigation efforts that led to Constable Downing capturing the suspect</data>
+    </edge>
+    <edge source="JOHN SCOTT ECCLES" target="MELVILLE">
+      <data key="d5">6.0</data>
+      <data key="d6">Melville is a friend of John Scott Eccles, having hosted him and introduced him to Aloysius Garcia</data>
+    </edge>
+    <edge source="THE COOK" target="CONSTABLE WALTERS">
+      <data key="d5">5.0</data>
+      <data key="d6">Constable Walters pursued the cook after the murder of Mr. Garcia as part of the police investigation</data>
+    </edge>
+    <edge source="THE COOK" target="CONSTABLE DOWNING">
+      <data key="d5">5.0</data>
+      <data key="d6">Constable Downing was involved in capturing the cook, who is connected to the murder case</data>
+    </edge>
+  </graph>
+</graphml>

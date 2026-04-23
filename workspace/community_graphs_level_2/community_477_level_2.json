@@ -1,0 +1,49 @@
+{
+  "community": 477,
+  "level": 2,
+  "parent": 172,
+  "size": 3,
+  "title": "Murdoch and Cyanea Capillata Community",
+  "summary": "This community revolves around the experiences of Murdoch, who suffered from the sting of the Cyanea capillata jellyfish, and the observations made by J. G. Wood concerning the dangers posed by this marine creature. These entities are linked through incidents of harm and significant personal accounts that highlight the impact of jellyfish stings on individuals.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "CYANEA CAPILLATA",
+      "label": "CYANEA CAPILLATA",
+      "type": "EVENT",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Cyanea capillata, commonly referred to as the Lion's Mane jellyfish, is a notable marine creature known for its distinctive appearance and the painful stings it can inflict upon those who encounter it. Often found in cooler waters, this jellyfish is most recognizable by its long, trailing tentacles that resemble the mane of a lion, hence its name. \n\nThe presence of Cyanea capillata in coastal areas can lead to serious health concerns for beachgoers, as its stings have been associated with signi..."
+    },
+    {
+      "id": "MURDOCH",
+      "label": "MURDOCH",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Murdoch is the man who, after being rescued from the beach, was recovering from terrible pain caused by an unknown creature."
+    },
+    {
+      "id": "J. G. WOOD",
+      "label": "J. G. WOOD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "J. G. Wood is a famous observer who wrote about dangerous marine life, specifically the Cyanea capillata, through personal experience of near death from its sting."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CYANEA CAPILLATA",
+      "target": "MURDOCH",
+      "weight": 9.0,
+      "description": "Murdoch was harmed by Cyanea capillata, which caused him immense pain leading up to his rescue"
+    },
+    {
+      "source": "J. G. WOOD",
+      "target": "CYANEA CAPILLATA",
+      "weight": 8.0,
+      "description": "J. G. Wood wrote about his encounter with Cyanea capillata, which nearly ended his life, highlighting the dangers of this jellyfish"
+    }
+  ]
+}

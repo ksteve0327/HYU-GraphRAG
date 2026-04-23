@@ -1,0 +1,151 @@
+{
+  "community": 286,
+  "level": 1,
+  "parent": 37,
+  "size": 9,
+  "title": "Franco-Midland Hardware Company and Associated Mysteries",
+  "summary": "The community is centered around the Franco-Midland Hardware Company, particularly affected by the critical condition of its managing director, Arthur Pinner. The implications of his health status are multifaceted, intertwining with the actions of Hall Pycroft, a clerk with a hidden identity, and the legendary detective Sherlock Holmes, who becomes involved due to the unfolding circumstances surrounding Pinner and the company. The dynamics between these entities raise concerns about management stability and potential criminal undertones.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HALL PYCROFT",
+      "label": "HALL PYCROFT",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Hall Pycroft is introduced as a clerk associated with Mawson & Williams, where he is engaged in his professional duties. However, it is revealed that he is not who he initially appears to be; he is actually Beddington, a notorious forger and criminal. His dual identity adds complexity to his role in the narrative. Furthermore, Hall Pycroft becomes a client of the famous detective Sherlock Holmes, indicating that he is involved in a new case that likely revolves around his hidden identity and th..."
+    },
+    {
+      "id": "FRANCO-MIDLAND HARDWARE COMPANY",
+      "label": "FRANCO-MIDLAND HARDWARE COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The Franco-Midland Hardware Company is an organization that has garnered attention due to the challenging circumstances surrounding its managing director, Mr. Pinner, who is currently in a critical state. This company, also formally known as Franco-Midland Hardware Company, Limited, is under the administration of Mr. Pinner, highlighting the significant role he plays in its operations. The critical condition of the managing director raises concerns regarding the company's leadership and future ..."
+    },
+    {
+      "id": "ARTHUR HARRY PINNER",
+      "label": "ARTHUR HARRY PINNER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Arthur Harry Pinner is the managing director of the Franco-Midland Hardware Company, Limited."
+    },
+    {
+      "id": "PYCROFT",
+      "label": "PYCROFT",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Pycroft is an individual who is present to receive directions and is involved in the unfolding events of the investigation."
+    },
+    {
+      "id": "PINNER",
+      "label": "PINNER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Pinner is an individual who is addressing Pycroft and appears to be linked to the mystery at hand."
+    },
+    {
+      "id": "MR. HARRIS",
+      "label": "MR. HARRIS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Harris is a fictional character introduced as one of Hall Pycroft's friends seeking employment."
+    },
+    {
+      "id": "MR. PRICE",
+      "label": "MR. PRICE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Price is another fictional character introduced by Hall Pycroft as a friend looking for a job."
+    },
+    {
+      "id": "ATLANTA",
+      "label": "ATLANTA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Atlanta is a prominent city in the United States, notable for its historical and cultural significance. It is closely associated with the character John Hebron, who is described as the deceased husband of a lady in the narratives involving the city. Additionally, Atlanta serves as the backdrop for the life of Effie, a character who lived there and married her first husband, Mr. Hebron. The city becomes pivotal in her story, particularly marked by a tragic turn of events that follow their union...."
+    },
+    {
+      "id": "INNER ROOM",
+      "label": "INNER ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The inner room is the location where the managing director was found, playing a pivotal role in the events."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ARTHUR HARRY PINNER",
+      "target": "FRANCO-MIDLAND HARDWARE COMPANY",
+      "weight": 9.0,
+      "description": "Arthur Harry Pinner is the managing director of the Franco-Midland Hardware Company"
+    },
+    {
+      "source": "HALL PYCROFT",
+      "target": "ARTHUR HARRY PINNER",
+      "weight": 7.0,
+      "description": "Hall Pycroft brings Sherlock Holmes and Watson to meet Arthur Harry Pinner regarding an employment opportunity"
+    },
+    {
+      "source": "PYCROFT",
+      "target": "PINNER",
+      "weight": 7.0,
+      "description": "Pycroft is in a situation where he is waiting for directions from Pinner, creating a direct interaction between them"
+    },
+    {
+      "source": "HALL PYCROFT",
+      "target": "MR. HARRIS",
+      "weight": 6.0,
+      "description": "Hall Pycroft introduces Mr. Harris as a prospective employee to Mr. Pinner"
+    },
+    {
+      "source": "HALL PYCROFT",
+      "target": "MR. PRICE",
+      "weight": 6.0,
+      "description": "Hall Pycroft introduces Mr. Price as a prospective employee to Mr. Pinner"
+    },
+    {
+      "source": "ARTHUR HARRY PINNER",
+      "target": "MR. HARRIS",
+      "weight": 6.0,
+      "description": "Arthur Harry Pinner considers Mr. Harris for an employment opportunity within his company"
+    },
+    {
+      "source": "ATLANTA",
+      "target": "PINNER",
+      "weight": 5.0,
+      "description": "Effie moved from Atlanta to Pinner after the tragic events involving yellow fever, marking a significant change in her life."
+    },
+    {
+      "source": "PINNER",
+      "target": "FRANCO-MIDLAND HARDWARE COMPANY",
+      "weight": 4.0,
+      "description": "Pinner is associated with the Franco-Midland Hardware Company, suggesting a relation through his professional role"
+    },
+    {
+      "source": "PYCROFT",
+      "target": "INNER ROOM",
+      "weight": 3.0,
+      "description": "Pycroft is located in the inner room where the managing director's condition is explored"
+    },
+    {
+      "source": "ARTHUR HARRY PINNER",
+      "target": "MR. PRICE",
+      "weight": 1.0,
+      "description": "Arthur Harry Pinner considers Mr. Price for an employment opportunity within his company"
+    },
+    {
+      "source": "PYCROFT",
+      "target": "FRANCO-MIDLAND HARDWARE COMPANY",
+      "weight": 1.0,
+      "description": "Pycroft is involved in an unfolding mystery related to the Franco-Midland Hardware Company's managing director"
+    }
+  ]
+}

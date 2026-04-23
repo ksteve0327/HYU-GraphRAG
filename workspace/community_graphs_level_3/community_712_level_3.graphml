@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NOTTING HILL CRIMINAL">
+      <data key="d0">NOTTING HILL CRIMINAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Notting Hill criminal is an escaped convict causing concern among the local householders, representing a threat in the area.</data>
+    </node>
+    <node id="OUTLYING FARMERS">
+      <data key="d0">OUTLYING FARMERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The outlying farmers are local residents who feel relieved with the escape of the convict, representing community concerns about safety in the region.</data>
+    </node>
+    <node id="STONE HUTS">
+      <data key="d0">STONE HUTS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stone huts on the moor serve as potential hiding places for the escaped convict, illustrating the rugged living conditions of the area.</data>
+    </node>
+    <edge source="NOTTING HILL CRIMINAL" target="OUTLYING FARMERS">
+      <data key="d5">8.0</data>
+      <data key="d6">The escape of the Notting Hill criminal has a direct impact on the safety concerns of the outlying farmers</data>
+    </edge>
+    <edge source="NOTTING HILL CRIMINAL" target="STONE HUTS">
+      <data key="d5">6.0</data>
+      <data key="d6">The Notting Hill criminal could potentially hide in the stone huts, linking his actions to the geographic features of the area</data>
+    </edge>
+  </graph>
+</graphml>

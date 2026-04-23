@@ -1,0 +1,105 @@
+{
+  "community": 275,
+  "level": 1,
+  "parent": 35,
+  "size": 7,
+  "title": "Cunningham and Kirwan Case Community",
+  "summary": "This community is structured around the tragic events surrounding William Kirwan's murder, which involves key figures such as Cunningham, Kirwan's mother, and details of the robbery that led to his death. Their interconnections highlight the ramifications of crime and personal tragedy within the local context.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "WILLIAM KIRWAN",
+      "label": "WILLIAM KIRWAN",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 6,
+      "description": "William Kirwan was a middle-sized man known primarily as a coachman who tragically became the victim of a violent crime. He was found deceased with a revolver wound, marking him as a significant figure in an investigating murder case led by the famous detective, Sherlock Holmes. Alongside his lifeless body was a note that may contain vital information pertinent to the ongoing investigation.\n\nKirwan's fate intertwined with the Cunningham family, to whom he was notably loyal. His connection to Al..."
+    },
+    {
+      "id": "CUNNINGHAM",
+      "label": "CUNNINGHAM",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Cunningham is an old gentleman who plays a significant role in the discussion surrounding a burglary case, particularly concerning the reward offered for information leading to the apprehension of the burglar. He is noted for his decency, which reflects positively on his character. Additionally, Cunningham is the owner of the estate where a murder took place, further highlighting his involvement in local affairs. His connection to both the burglary and the murder underscores his prominence with..."
+    },
+    {
+      "id": "THE ROBBERY",
+      "label": "THE ROBBERY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The robbery involved the forced entry into the lodge where William Kirwan was murdered."
+    },
+    {
+      "id": "MOTHER OF WILLIAM KIRWAN",
+      "label": "MOTHER OF WILLIAM KIRWAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The mother of William Kirwan, who is old, deaf, and affected by the shock of her son's death."
+    },
+    {
+      "id": "REVOLVER WOUND",
+      "label": "REVOLVER WOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cause of death for William Kirwan, which is a significant detail in the murder investigation as it indicates a violent crime."
+    },
+    {
+      "id": "SCRAP OF PAPER",
+      "label": "SCRAP OF PAPER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The scrap of paper is a key piece of evidence in the investigation, which Holmes believes holds vital clues to the crime."
+    },
+    {
+      "id": "NIGHT RAID",
+      "label": "NIGHT RAID",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The night raid refers to the event where Alec Cunningham and others attempted to steal from Mr. Acton, setting off the sequence of related criminal activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WILLIAM KIRWAN",
+      "target": "REVOLVER WOUND",
+      "weight": 10.0,
+      "description": "William Kirwan died as a result of a revolver wound, making this an essential detail in the investigation of his murder"
+    },
+    {
+      "source": "WILLIAM KIRWAN",
+      "target": "THE ROBBERY",
+      "weight": 9.0,
+      "description": "William Kirwan was a victim of the robbery that led to his death"
+    },
+    {
+      "source": "SCRAP OF PAPER",
+      "target": "WILLIAM KIRWAN",
+      "weight": 9.0,
+      "description": "The scrap of paper is directly related to the investigation surrounding William Kirwan's death as it may provide key evidence"
+    },
+    {
+      "source": "CUNNINGHAM",
+      "target": "WILLIAM KIRWAN",
+      "weight": 8.0,
+      "description": "William Kirwan was a devoted coachman in service to the Cunningham family, making his death a personal loss for Cunningham"
+    },
+    {
+      "source": "WILLIAM KIRWAN",
+      "target": "MOTHER OF WILLIAM KIRWAN",
+      "weight": 7.0,
+      "description": "William Kirwan lived with his mother at the lodge, implying a familial relationship"
+    },
+    {
+      "source": "NIGHT RAID",
+      "target": "WILLIAM KIRWAN",
+      "weight": 1.0,
+      "description": "William Kirwan was closely connected to the night raid by following his masters, which was integral to the event"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. SHOLTO">
+      <data key="d0">MR. SHOLTO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">5</data>
+      <data key="d4">Mr. Sholto is a complex character entangled in a web of intrigue and legal challenges. He is notably associated with Jonathan Small and is linked to a distressing incident involving a dart shot directed at him, hinting at potential dangers surrounding his character. The narrative surrounding Mr. Sholto also includes allegations that he is implicated in the death of his brother, which positions him at the center of a legal inquiry concerning suspicions of wrongdoing following the death of the ma...</data>
+    </node>
+    <node id="BROTHER BARTHOLOMEW">
+      <data key="d0">BROTHER BARTHOLOMEW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Brother Bartholomew is a character referred to in the text who seems to have a contentious relationship with Mr. Sholto and plays a role in the unfolding events.</data>
+    </node>
+    <node id="TOKAY">
+      <data key="d0">TOKAY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Tokay is another type of wine that Mr. Sholto offers during the meeting, illustrating his inclination towards fine and refined drinks.</data>
+    </node>
+    <node id="HOOKAH">
+      <data key="d0">HOOKAH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hookah is a smoking device mentioned by Mr. Sholto, which he uses as a sedative to combat his nervousness during the meeting.</data>
+    </node>
+    <edge source="MR. SHOLTO" target="TOKAY">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Sholto offers Tokay to Miss Morstan, showcasing his affluence and desire to provide a choice of fine wines during their meeting.</data>
+    </edge>
+    <edge source="MR. SHOLTO" target="BROTHER BARTHOLOMEW">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Sholto has a contentious relationship with Brother Bartholomew, as indicated by the high words mentioned between them.</data>
+    </edge>
+    <edge source="MR. SHOLTO" target="HOOKAH">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Sholto utilizes the hookah as a means to calm his nerves during the meeting, showing his reliance on it for comfort.</data>
+    </edge>
+  </graph>
+</graphml>

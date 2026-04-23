@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HORACE HARKER">
+      <data key="d0">HORACE HARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Horace Harker is a character centrally involved in the investigation of a murder that took place on his property, specifically at his residence located at 131 Pitt Street. As the owner of the house, Harker emerged as a potentially key witness in the ongoing investigation surrounding this incident. His connection to the scene of the crime underscores the significant role he may play in unraveling the details and circumstances leading up to the murder.</data>
+    </node>
+    <node id="CENTRAL PRESS SYNDICATE">
+      <data key="d0">CENTRAL PRESS SYNDICATE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Central Press Syndicate is a fictional news organization that plays a notable role in the context of Horace Harker's article. This entity is linked directly to Harker, suggesting its involvement in media or press reporting, particularly concerning a series of incidents referred to as the bust incidents. The references underscore the Central Press Syndicate's fictional nature while highlighting its function within the narrative as a source of information or commentary related to the reportin...</data>
+    </node>
+    <edge source="HORACE HARKER" target="CENTRAL PRESS SYNDICATE">
+      <data key="d5">10.0</data>
+      <data key="d6">Horace Harker is a writer affiliated with the Central Press Syndicate, a media organization that appears to be investigating recent events. His work, particularly an article he has authored, has garnered attention from the Central Press Syndicate, indicating its relevance to ongoing inquiries. The nature of Harker's investigation or the specific events under scrutiny remains unspecified, but his connection with the Central Press Syndicate highlights his role in the dissemination of information ...</data>
+    </edge>
+  </graph>
+</graphml>

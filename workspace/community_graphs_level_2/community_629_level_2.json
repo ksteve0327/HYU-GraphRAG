@@ -1,0 +1,35 @@
+{
+  "community": 629,
+  "level": 2,
+  "parent": 273,
+  "size": 2,
+  "title": "The Tragic Incident of Colonel Openshaw",
+  "summary": "This community is centered around the tragic accident involving Colonel Openshaw, who suffered a fatal fall at the Chalk-Pit, resulting in a legal verdict of accidental death concerning his relatives. The relationships among the key entities highlight the emotional and legal aftermath of this incident, especially John Openshaw's concerns about potential links to further incidents.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "CHALK-PIT",
+      "label": "CHALK-PIT",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The \"CHALK-PIT\" is a significant geographical feature associated with the tragic incident leading to Colonel Openshaw's death. This pit is known for its depth and structure, which contributed to the circumstances of the accident. It is described as the location where Colonel Openshaw suffered a fatal fall, ultimately resulting in his death. The event was investigated and concluded to be accidental, highlighting the dangers present in such terrains. The chalk-pit serves as a reminder of the pote..."
+    },
+    {
+      "id": "DEATH FROM ACCIDENTAL CAUSES",
+      "label": "DEATH FROM ACCIDENTAL CAUSES",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A verdict reached by a jury regarding the death of John Openshaw's relatives, indicating a lack of evidence for foul play."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHALK-PIT",
+      "target": "DEATH FROM ACCIDENTAL CAUSES",
+      "weight": 5.0,
+      "description": "The chalk-pit is related to the accidental death ruling, indicating a potential location of a fatal incident"
+    }
+  ]
+}

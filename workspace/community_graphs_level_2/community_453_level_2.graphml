@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GORGIANO">
+      <data key="d0">GORGIANO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Gorgiano is a notorious figure known for his ruthless and cunning behavior, instilling fear in both Italy and America. He is often associated with the epithet "Death," reflecting the dread he inspires due to his involvement in a series of heinous crimes, including multiple murders. Gorgiano hails from the south of Italy, specifically linked to a figure named Gennaro from Gennaro's past, suggesting a deep and possibly adversarial relationship between the two.
+
+His notorious reputation is further...</data>
+    </node>
+    <node id="PINKERTON'S AMERICAN AGENCY">
+      <data key="d0">PINKERTON'S AMERICAN AGENCY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Pinkerton's American Agency is a private security and detective agency in the United States.</data>
+    </node>
+    <node id="LEVERTON">
+      <data key="d0">LEVERTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Leverton is introduced as a representative of Pinkerton's American Agency who interacts with Holmes and Gregson.</data>
+    </node>
+    <edge source="GORGIANO" target="PINKERTON'S AMERICAN AGENCY">
+      <data key="d5">6.0</data>
+      <data key="d6">Gorgiano is a target of Pinkerton's Agency as they pursue him internationally.</data>
+    </edge>
+    <edge source="PINKERTON'S AMERICAN AGENCY" target="LEVERTON">
+      <data key="d5">8.0</data>
+      <data key="d6">Leverton works for Pinkerton's American Agency and is involved in the case against Gorgiano.</data>
+    </edge>
+  </graph>
+</graphml>

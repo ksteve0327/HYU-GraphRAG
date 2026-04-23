@@ -1,0 +1,49 @@
+{
+  "community": 322,
+  "level": 2,
+  "parent": 49,
+  "size": 3,
+  "title": "Brixton Road Investigation Community",
+  "summary": "The Brixton Road community centers around a critical location in London associated with criminal activities and significant events, including the tragic deaths of Mr. Drebber and Joseph Stangerson. It is a nexus for the relational dynamics between various key entities, including the police constable overseeing investigations and the White Hart Tavern, which holds personal narratives linked to the crime scene.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BRIXTON ROAD",
+      "label": "BRIXTON ROAD",
+      "type": "GEO",
+      "degree": 10,
+      "frequency": 9,
+      "description": "Brixton Road is a notable location in London, intricately connected to various events and investigations, particularly relating to criminal activity. It is the street where significant moments in a mysterious case unfolded, including the death of Mr. Drebber, whose body was discovered there, many miles away from Euston Station. Furthermore, Brixton Road is associated with another tragic event, as it is where the body of Joseph Stangerson was also found.\n\nThe setting is portrayed as somewhat ble..."
+    },
+    {
+      "id": "POLICE CONSTABLE",
+      "label": "POLICE CONSTABLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A police constable is a member of the police force observing the scene and managing the inquiries related to the case in progress."
+    },
+    {
+      "id": "WHITE HART TAVERN",
+      "label": "WHITE HART TAVERN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The White Hart Tavern is a landmark mentioned in relation to the location of the found wedding ring on Brixton Road."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRIXTON ROAD",
+      "target": "WHITE HART TAVERN",
+      "weight": 7.0,
+      "description": "The White Hart Tavern is located on Brixton Road, which is relevant to the case involving the found wedding ring"
+    },
+    {
+      "source": "POLICE CONSTABLE",
+      "target": "BRIXTON ROAD",
+      "weight": 6.0,
+      "description": "The police constable is present on Brixton Road, overseeing the events of the investigation"
+    }
+  ]
+}

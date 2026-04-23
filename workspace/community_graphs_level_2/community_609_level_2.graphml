@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="POISON">
+      <data key="d0">POISON</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">8</data>
+      <data key="d3">6</data>
+      <data key="d4">In the context of the case, "POISON" refers to a toxic substance intricately linked to several pivotal events leading to a murder investigation. The poison was discovered in the pills associated with the death of Stangerson and was also used on a dog, indicating its lethal nature and potential as a deliberate instrument of harm. Moreover, the stable-boy has reportedly been poisoned, further tying the substance to broader implications about the culpability of individuals involved, particularly F...</data>
+    </node>
+    <node id="THE DOG">
+      <data key="d0">THE DOG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The dog represented as a victim in the case, providing critical evidence of poison being used in the situation.</data>
+    </node>
+    <node id="INVESTIGATOR">
+      <data key="d0">INVESTIGATOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The investigator analyzes the scene of a crime, deducing information from physical evidence and behavior of others.</data>
+    </node>
+    <edge source="POISON" target="INVESTIGATOR">
+      <data key="d5">7.0</data>
+      <data key="d6">The investigator deduces that poison was involved in the murder, leading to a deeper examination of the evidence</data>
+    </edge>
+    <edge source="POISON" target="THE DOG">
+      <data key="d5">1.0</data>
+      <data key="d6">The dog was poisoned, indicating the use of poison in the murder investigation</data>
+    </edge>
+  </graph>
+</graphml>

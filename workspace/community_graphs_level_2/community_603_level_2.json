@@ -1,0 +1,105 @@
+{
+  "community": 603,
+  "level": 2,
+  "parent": 248,
+  "size": 7,
+  "title": "Mysteries of Hurlstone and the Musgrave Family",
+  "summary": "The community centers around Reginald Musgrave and his historic estate, Hurlstone, a site of intrigue marked by a series of strange events demanding the attention of the detective Sherlock Holmes. Key relationships involve the estate’s library, a peculiar ritual, and the application of trigonometry in exploring an unusual elm tree's height.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "REGINALD MUSGRAVE",
+      "label": "REGINALD MUSGRAVE",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "Reginald Musgrave is a bachelor hailing from an aristocratic family, responsible for managing the Hurlstone estates. He employs a considerable staff of servants at his residence, Hurlstone, indicating the level of affluence and the significance of his family lineage. Recently, Musgrave has sought the assistance of the renowned detective Sherlock Holmes due to a series of peculiar occurrences at his estate, suggesting a sense of concern about these strange happenings. Furthermore, he is describe..."
+    },
+    {
+      "id": "HURLSTONE",
+      "label": "HURLSTONE",
+      "type": "GEO",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Hurlstone is a historic and renowned estate associated with the Musgrave family, serving as the setting for a significant investigation. This old building is characterized by its sprawling architecture and pastoral surroundings, reflecting the grandeur of its family legacy. Currently, it is managed by Reginald Musgrave, who resides there and oversees a dedicated staff, which includes a butler and several maids, contributing to the estate's maintenance and operation.\n\nThe significance of Hurlsto..."
+    },
+    {
+      "id": "LIBRARY",
+      "label": "LIBRARY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The library is part of Hurlstone where Brunton was found seated with a slip of paper resembling a map."
+    },
+    {
+      "id": "MUSGRAVE HOUSE",
+      "label": "MUSGRAVE HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Musgrave House is the residence connected to the Musgrave family and the location where the mysteries are investigated."
+    },
+    {
+      "id": "THE RITUAL",
+      "label": "THE RITUAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ritual refers to the context of the measurements which must fulfill certain conditions related to the old elm tree."
+    },
+    {
+      "id": "THE DOGCART",
+      "label": "THE DOGCART",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dogcart is the vehicle used by Reginald Musgrave and Watson to arrive at the location of the old elm."
+    },
+    {
+      "id": "TRIGONOMETRY",
+      "label": "TRIGONOMETRY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mention of trigonometry relates to the mathematical calculations performed by Reginald Musgrave to ascertain the height of the old elm tree."
+    }
+  ],
+  "edges": [
+    {
+      "source": "REGINALD MUSGRAVE",
+      "target": "HURLSTONE",
+      "weight": 13.0,
+      "description": "Reginald Musgrave is the manager and resident of the Hurlstone estate, a property notable for its historical significance. Recently, Hurlstone has been the site of unusual occurrences, adding a layer of intrigue to its storied past. As the manager, Musgrave oversees the operations of the estate, ensuring its preservation and functionality. His role not only involves management duties but also places him at the center of the estate's recent strange events, which have garnered attention and inter..."
+    },
+    {
+      "source": "REGINALD MUSGRAVE",
+      "target": "LIBRARY",
+      "weight": 8.0,
+      "description": "Reginald Musgrave discovered Brunton in the library of Hurlstone while seeking his novel."
+    },
+    {
+      "source": "REGINALD MUSGRAVE",
+      "target": "THE DOGCART",
+      "weight": 4.0,
+      "description": "Reginald Musgrave used the dogcart to travel to the location where the old elm's measurements were taken."
+    },
+    {
+      "source": "HURLSTONE",
+      "target": "MUSGRAVE HOUSE",
+      "weight": 1.0,
+      "description": "Hurlstone is the location of Musgrave House, which holds historical significance and is central to the unfolding mystery"
+    },
+    {
+      "source": "REGINALD MUSGRAVE",
+      "target": "THE RITUAL",
+      "weight": 1.0,
+      "description": "Reginald Musgrave's actions during the measurements are tied to fulfilling the conditions mentioned in the ritual."
+    },
+    {
+      "source": "TRIGONOMETRY",
+      "target": "REGINALD MUSGRAVE",
+      "weight": 1.0,
+      "description": "Reginald Musgrave applied trigonometry to his measurements to determine the height of the old elm."
+    }
+  ]
+}

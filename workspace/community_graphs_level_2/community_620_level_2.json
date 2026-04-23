@@ -1,0 +1,35 @@
+{
+  "community": 620,
+  "level": 2,
+  "parent": 268,
+  "size": 2,
+  "title": "Investigation of Colonel's Death: Unknown Assailant and Animal",
+  "summary": "The community involves entities linked to the investigation surrounding the Colonel's death, specifically an unknown assailant, and an unknown animal, suggesting a potential connection through evidence found at the scene. The relationship between these entities indicates a complex investigation with both human and animal involvement.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "UNKNOWN ASSAILANT",
+      "label": "UNKNOWN ASSAILANT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The unknown assailant is suggested to be a third person involved in the incident, who may have entered the room and caused the Colonel's death."
+    },
+    {
+      "id": "UNKNOWN ANIMAL",
+      "label": "UNKNOWN ANIMAL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unspecified small animal that left traces in the investigation, potentially related to the events surrounding the Colonel's death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "UNKNOWN ASSAILANT",
+      "target": "UNKNOWN ANIMAL",
+      "weight": 3.0,
+      "description": "The presence of an unknown animal's footprints suggests it may have been present during the incident, linking it to the investigation"
+    }
+  ]
+}

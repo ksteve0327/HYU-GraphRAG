@@ -1,0 +1,83 @@
+{
+  "community": 525,
+  "level": 2,
+  "parent": 199,
+  "size": 5,
+  "title": "Jack McMurdo Community and Legal Implications",
+  "summary": "This community centers on Jack McMurdo, an individual who gained notoriety after his trial for an attack in which he was acquitted. The relationships among McMurdo, local officials, and others involved in the incident are complex and reveal key dynamics regarding legal, social, and reputational implications.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "THE LODGE",
+      "label": "THE LODGE",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The lodge is where William Kirwan lived with his mother and where he was suspected to have gone before meeting his fate."
+    },
+    {
+      "id": "JOHN MCGURTY",
+      "label": "JOHN MCGURTY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Jack McMurdo is a man who gained popularity among his peers after being arrested and acquitted, known for his cheerful demeanor and readiness to engage in schemes."
+    },
+    {
+      "id": "THE MAGISTRATE",
+      "label": "THE MAGISTRATE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The magistrate is the official who presided over the trial and ultimately acquitted McMurdo and his companions."
+    },
+    {
+      "id": "COUNCILLOR MCGINTY",
+      "label": "COUNCILLOR MCGINTY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Councillor McGinty is a high municipal official who provided evidence that supported McMurdo and his companions during their trial."
+    },
+    {
+      "id": "THE INJURED MAN",
+      "label": "THE INJURED MAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The injured man is a victim of an attack who provided initial evidence against Jack McMurdo and his companions during their trial."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN MCGURTY",
+      "target": "THE LODGE",
+      "weight": 7.0,
+      "description": "Jack McMurdo earned respect and popularity among the members of the lodge after his trial"
+    },
+    {
+      "source": "THE INJURED MAN",
+      "target": "JOHN MCGURTY",
+      "weight": 7.0,
+      "description": "The injured man accused Jack McMurdo and his companions of participating in the attack on him"
+    },
+    {
+      "source": "JOHN MCGURTY",
+      "target": "COUNCILLOR MCGINTY",
+      "weight": 6.0,
+      "description": "Councillor McGinty supported Jack McMurdo in court, helping to establish his alibi during the trial"
+    },
+    {
+      "source": "THE INJURED MAN",
+      "target": "THE MAGISTRATE",
+      "weight": 6.0,
+      "description": "The injured man's testimony was presented to the magistrate during Jack McMurdo's trial"
+    },
+    {
+      "source": "COUNCILLOR MCGINTY",
+      "target": "THE MAGISTRATE",
+      "weight": 5.0,
+      "description": "Councillor McGinty provided evidence that influenced the magistrate's decision to acquit McMurdo and his companions"
+    }
+  ]
+}

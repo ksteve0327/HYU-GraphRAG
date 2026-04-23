@@ -1,0 +1,133 @@
+{
+  "community": 460,
+  "level": 2,
+  "parent": 166,
+  "size": 9,
+  "title": "Godfrey and His Associated Entities",
+  "summary": "The community revolves around Godfrey, a central character deeply intertwined with his family's history and personal relationships, particularly highlighting his military past, emotional bonds, and the impact of trauma. Key entities include his family home Tuxbury Old Hall, friends like Mr. Dodd and Jimmie, and significant locations like Diamond Hill and Buffelsspruit, all contributing to the narrative's exploration of loyalty, friendship, and personal growth.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GODFREY",
+      "label": "GODFREY",
+      "type": "PERSON",
+      "degree": 22,
+      "frequency": 7,
+      "description": "Godfrey is a multifaceted character central to the narrative involving an inquiry connected to a patient and Colonel Emsworth. He is depicted as a young man of significant background and character, having served in the army and sustained injuries during battle, which eventually led to his hospitalization in a leper facility after he fainted due to his wounds. This ordeal apparently affected him deeply, as he is later found in a state of frenzy upon learning distressing news about a girl's suffe..."
+    },
+    {
+      "id": "TUXBURY OLD HALL",
+      "label": "TUXBURY OLD HALL",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tuxbury Old Hall is an old house with a mixture of architectural styles, located in Tuxbury, and serves as the residence of Godfrey's family."
+    },
+    {
+      "id": "MR. DODD",
+      "label": "MR. DODD",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Dodd is a client who seeks to meet Godfrey and is portrayed as firm in his intentions."
+    },
+    {
+      "id": "GODFREY'S MOTHER",
+      "label": "GODFREY'S MOTHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Godfrey's mother is described as a gentle woman, likened to a white mouse, and is a kind figure in his life, contrasting with the Colonel."
+    },
+    {
+      "id": "DIAMOND HILL",
+      "label": "DIAMOND HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Diamond Hill is the location of an action where Godfrey was injured during battle."
+    },
+    {
+      "id": "SPECTATOR",
+      "label": "SPECTATOR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Spectator is a publication that could have been read by one of the men observed in the lodge, suggesting a link to current affairs or opinions."
+    },
+    {
+      "id": "JIMMIE",
+      "label": "JIMMIE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Jimmie is a character who demonstrates a deep concern for Godfrey's well-being, as evidenced by his visit to Godfrey after seeing him at night. This indicates that Jimmie is attentive and caring towards Godfrey, highlighting a sense of friendship or camaraderie between them. Additionally, it is revealed that Jimmie is also another name used by Godfrey, suggesting an intimate and familiar relationship with the other characters involved. This dual identity may imply that Jimmie exists not only as..."
+    },
+    {
+      "id": "SIMSPON",
+      "label": "SIMSPON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Simpson, nicknamed Baldy, is a soldier who fought alongside Godfrey and was killed in battle."
+    },
+    {
+      "id": "BUFFELSSPRUIT",
+      "label": "BUFFELSSPRUIT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Buffelsspruit is the location outside Pretoria where Godfrey was injured in battle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GODFREY",
+      "target": "JIMMIE",
+      "weight": 15.0,
+      "description": "Godfrey and Jimmie share a relationship characterized by a long-standing acquaintance marked by personal history and camaraderie. In their recent interaction, Jimmie displays concern for Godfrey's well-being, particularly after noticing an injury that Godfrey has sustained. This check-in reflects the depth of their friendship, as Jimmie reaches out to ensure that Godfrey is coping well following their prior encounter. The exchange between them highlights a sense of care and support, indicative ..."
+    },
+    {
+      "source": "GODFREY",
+      "target": "BUFFELSSPRUIT",
+      "weight": 8.0,
+      "description": "Godfrey was injured during a fight at Buffelsspruit in the battle"
+    },
+    {
+      "source": "GODFREY",
+      "target": "GODFREY'S MOTHER",
+      "weight": 7.0,
+      "description": "Godfrey has a fond connection with his mother, who he cares for deeply, being kind and gentle toward him."
+    },
+    {
+      "source": "GODFREY",
+      "target": "TUXBURY OLD HALL",
+      "weight": 6.0,
+      "description": "Godfrey is associated with Tuxbury Old Hall as it is his family's residence."
+    },
+    {
+      "source": "GODFREY",
+      "target": "DIAMOND HILL",
+      "weight": 6.0,
+      "description": "Godfrey was wounded near Diamond Hill while serving in the army, directly linking him to this geographical location."
+    },
+    {
+      "source": "SIMSPON",
+      "target": "GODFREY",
+      "weight": 6.0,
+      "description": "Simpson fought alongside Godfrey but was killed during the battle, related through their shared military experience"
+    },
+    {
+      "source": "MR. DODD",
+      "target": "GODFREY",
+      "weight": 5.0,
+      "description": "Mr. Dodd's desire to see Godfrey indicates a personal stake in the interactions and the unfolding drama."
+    },
+    {
+      "source": "GODFREY",
+      "target": "SPECTATOR",
+      "weight": 3.0,
+      "description": "Godfrey may read the Spectator while in the lodge, indicating his engagement with current events"
+    }
+  ]
+}

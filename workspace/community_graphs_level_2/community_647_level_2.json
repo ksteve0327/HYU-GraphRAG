@@ -1,0 +1,49 @@
+{
+  "community": 647,
+  "level": 2,
+  "parent": 287,
+  "size": 3,
+  "title": "City Police Response to Recent Crime Incidents",
+  "summary": "The community revolves around the City Police, specifically focusing on the entities involved in the apprehension of a robbery suspect named Beddington. Key entities include Sergeant Tuson and Constable Pollack, who played significant roles in the response to this crime, highlighting the collaborative nature of law enforcement efforts in the area.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SERGEANT TUSON",
+      "label": "SERGEANT TUSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Sergeant Tuson is a member of the City Police who pursued and arrested Beddington during the robbery."
+    },
+    {
+      "id": "CITY POLICE",
+      "label": "CITY POLICE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "City Police is responsible for law enforcement in the area and apprehended Beddington during the robbery attempt."
+    },
+    {
+      "id": "CONSTABLE POLLACK",
+      "label": "CONSTABLE POLLACK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Constable Pollack assisted Sergeant Tuson in apprehending Beddington after the robbery."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CONSTABLE POLLACK",
+      "target": "SERGEANT TUSON",
+      "weight": 8.0,
+      "description": "Constable Pollack assisted Sergeant Tuson in apprehending Beddington during the robbery."
+    },
+    {
+      "source": "SERGEANT TUSON",
+      "target": "CITY POLICE",
+      "weight": 7.0,
+      "description": "Sergeant Tuson is a member of the City Police, enforcing the law in their jurisdiction."
+    }
+  ]
+}

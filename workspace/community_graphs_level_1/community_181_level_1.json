@@ -1,0 +1,167 @@
+{
+  "community": 181,
+  "level": 1,
+  "parent": 17,
+  "size": 11,
+  "title": "Murder Investigations: Enoch Drebber and Joseph Stangerson",
+  "summary": "This report focuses on a community centered around the murder investigations involving Enoch Drebber and Joseph Stangerson, highlighting the interconnected roles of blood evidence, romantic feuds, and the city of Cleveland. The entities within this community reveal a narrative of violence, complex relationships, and the pursuit of justice through investigation.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "JOSEPH STANGERSON",
+      "label": "JOSEPH STANGERSON",
+      "type": "PERSON",
+      "degree": 21,
+      "frequency": 9,
+      "description": "Joseph Stangerson is a pivotal figure in a murder investigation that Sherlock Holmes is working on. His death marks him as a victim of a series of events related to notable figures in the case, specifically connected to the notorious murderer Jefferson Hope. Stangerson, in addition to Enoch Drebber, is implicated as a victim of Hope's murderous spree. His involvement extends beyond being merely a victim; he is also noted as a young Mormon who was competing for the affection of Lucy.\n\nProfession..."
+    },
+    {
+      "id": "ENOCH DREBBER",
+      "label": "ENOCH DREBBER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Enoch Drebber is a pivotal character who embodies themes of accountability and consequence. He is confronted by the speaker, who attributes significant responsibility for the tragic fate of Lucy Ferrier to Drebber. This confrontation highlights Drebber's central role in the events that led to Lucy's demise, indicating a deep moral implication associated with his actions.\n\nAdditionally, Enoch Drebber is noted as a murder victim, which adds an intricate layer to his character. Prior to his death,..."
+    },
+    {
+      "id": "CLEVELAND",
+      "label": "CLEVELAND",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Cleveland is a city that plays a significant role in a series of events surrounding a murder investigation. It is the location where inquiries related to the murder of Enoch J. Drebber were directed, highlighting its importance in the criminal narrative. Cleveland is mentioned in a telegram that contains a message pertaining to Joseph Stangerson, suggesting a connection between these individuals and events unfolding within the city.\n\nAdditionally, Cleveland serves as the backdrop where Jefferso..."
+    },
+    {
+      "id": "BLOOD",
+      "label": "BLOOD",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 6,
+      "description": "The entity \"BLOOD\" is explored in various significant contexts, reflecting both its literal and metaphorical implications in crime and investigation narratives. \n\nDrawing blood encompasses both emotional and narrative weight, serving as a powerful symbol throughout the descriptions. Notably, blood found in a zinc pail under the sink is critical to an investigation, hinting at foul play that necessitates further inquiry. Furthermore, the presence of blood from a mother and child starkly highligh..."
+    },
+    {
+      "id": "ENOC J. DREBBER",
+      "label": "ENOC J. DREBBER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Enoch J. Drebber was a murdered man whose features bespoke vice of a malignant type, sparking investigation and discussion among the characters."
+    },
+    {
+      "id": "THE BODY",
+      "label": "THE BODY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The body refers to the unfortunate baronet whose death is central to the investigation carried out by Sherlock Holmes"
+    },
+    {
+      "id": "ROMANTIC FEUD",
+      "label": "ROMANTIC FEUD",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The romantic feud refers to the longstanding rivalry related to love, which is associated with the murders of Drebber and Stangerson involving Jefferson Hope."
+    },
+    {
+      "id": "LADDER",
+      "label": "LADDER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ladder was positioned against the hotel window and is associated with the suspect's escape after the murder of Joseph Stangerson."
+    },
+    {
+      "id": "BLOOD-STAINED WATER",
+      "label": "BLOOD-STAINED WATER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The blood-stained water is evidence found at the crime scene that indicates the presence of the murderer.</entity_description>"
+    },
+    {
+      "id": "MORMONISM",
+      "label": "MORMONISM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mormonism plays a role in the romantic feud that led to the murders of Drebber and Stangerson."
+    },
+    {
+      "id": "HANDKERCHIEF",
+      "label": "HANDKERCHIEF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The handkerchief is used by the narrator in an attempt to stop the bleeding from their wounded thumb following an injury."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BLOOD",
+      "target": "JOSEPH STANGERSON",
+      "weight": 9.0,
+      "description": "The blood found at the scene is direct evidence of the murder of Joseph Stangerson."
+    },
+    {
+      "source": "BLOOD",
+      "target": "THE BODY",
+      "weight": 9.0,
+      "description": "The blood found on the chair is directly related to the body of the deceased Sir, providing evidence in the case"
+    },
+    {
+      "source": "JOSEPH STANGERSON",
+      "target": "CLEVELAND",
+      "weight": 8.0,
+      "description": "Joseph Stangerson was the recipient of a telegram from Cleveland, which pertained to an important message related to his circumstances prior to his death. This communication implies that there was a significant connection between Stangerson and Cleveland, indicating that the events surrounding his demise were tied to this location. Additionally, Stangerson's association with E. J. Drebber hints at a deeper relationship that may involve both individuals’ ties to Cleveland, as inquiries regarding..."
+    },
+    {
+      "source": "CLEVELAND",
+      "target": "ENOC J. DREBBER",
+      "weight": 8.0,
+      "description": "Cleveland is noted as the place associated with the murdered man Enoch J. Drebber"
+    },
+    {
+      "source": "BLOOD-STAINED WATER",
+      "target": "JOSEPH STANGERSON",
+      "weight": 8.0,
+      "description": "The blood-stained water found indicates that the murderer was present at the scene after the murder of Joseph Stangerson."
+    },
+    {
+      "source": "ROMANTIC FEUD",
+      "target": "ENOCH DREBBER",
+      "weight": 8.0,
+      "description": "Enoch Drebber is involved in a romantic feud that led to his murder, connected with Jefferson Hope"
+    },
+    {
+      "source": "ENOCH DREBBER",
+      "target": "CLEVELAND",
+      "weight": 7.0,
+      "description": "An enquiry about Enoch Drebber was communicated to the police in Cleveland"
+    },
+    {
+      "source": "BLOOD",
+      "target": "HANDKERCHIEF",
+      "weight": 6.0,
+      "description": "The handkerchief was used to help control the bleeding from the wound on the narrator's hand"
+    },
+    {
+      "source": "LADDER",
+      "target": "JOSEPH STANGERSON",
+      "weight": 1.0,
+      "description": "The ladder was used by the suspect to escape after murdering Joseph Stangerson."
+    },
+    {
+      "source": "MORMONISM",
+      "target": "JOSEPH STANGERSON",
+      "weight": 1.0,
+      "description": "The feud involving Mormonism is linked to the motivations behind the murders of Drebber and Stangerson"
+    },
+    {
+      "source": "ROMANTIC FEUD",
+      "target": "JOSEPH STANGERSON",
+      "weight": 1.0,
+      "description": "Joseph Stangerson is involved in a romantic feud that is linked to his murder along with Enoch Drebber"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MC CARTHY">
+      <data key="d0">MC CARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">McCarthy is a deceased individual characterized by Turner as a "devil incarnate," suggesting he had a profoundly negative impact on Turner's life. This description implies that McCarthy's actions or influence during his lifetime may have been detrimental, contributing to a lasting negative perception from Turner, who appears to carry significant emotional weight regarding this relationship.
+
+In a separate context, a young McCarthy is involved in a troubling case concerning his father's death. A...</data>
+    </node>
+    <node id="BALLARAT GANG">
+      <data key="d0">BALLARAT GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Ballarat Gang is a notorious group of highway robbers that Turner was a part of in the past, known for robbing gold convoys.</data>
+    </node>
+    <node id="GOLD CONVOY">
+      <data key="d0">GOLD CONVOY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The gold convoy was an event where gold was being transported and was ambushed by Turner and the Ballarat Gang, leading to violence and theft.</data>
+    </node>
+    <node id="RUBY LODGE">
+      <data key="d0">RUBY LODGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The lodge is where the investigation takes place and is pertinent to the case as it may provide insights into the events that unfolded.</data>
+    </node>
+    <edge source="MC CARTHY" target="GOLD CONVOY">
+      <data key="d5">8.0</data>
+      <data key="d6">McCarthy was involved as the wagon-driver during the robbery of the gold convoy by the Ballarat Gang.</data>
+    </edge>
+    <edge source="MC CARTHY" target="RUBY LODGE">
+      <data key="d5">1.0</data>
+      <data key="d6">The events surrounding McCarthy's father took place in and near the Ruby Lodge, linking the two entities directly to the case's context.</data>
+    </edge>
+    <edge source="BALLARAT GANG" target="GOLD CONVOY">
+      <data key="d5">9.0</data>
+      <data key="d6">The Ballarat Gang was responsible for robbing the gold convoy, directly linking the organization to the criminal event.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,49 @@
+{
+  "community": 615,
+  "level": 2,
+  "parent": 266,
+  "size": 3,
+  "title": "Douglas Maberley and Pneumonia Community",
+  "summary": "This community revolves around Douglas Maberley, a significant figure due to his romantic ties and tragic demise from pneumonia. The interplay between Maberley, his familial connections, the illness, and his relationship with the Young Duke of Lomond forms a complex narrative highlighting themes of romance, loss, and social status.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "DOUGLAS MABERLEY",
+      "label": "DOUGLAS MABERLEY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Douglas Maberley is depicted as a notable figure in London, recognized not only for his striking appearance but also for his romantic connection with Isadora Klein, one of the main protagonists. He is characterized as one of her former lovers, indicating a relationship that transcended mere adventure, suggesting deeper emotional ties and a more serious commitment.\n\nMaberley's background includes being the son of Mary Maberley, adding a familial dimension to his character. His professional life ..."
+    },
+    {
+      "id": "PNEUMONIA",
+      "label": "PNEUMONIA",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Pneumonia is the illness that caused the death of Douglas Maberley."
+    },
+    {
+      "id": "YOUNG DUKE OF LOMOND",
+      "label": "YOUNG DUKE OF LOMOND",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The young Duke of Lomond is mentioned as the prospective husband of the protagonist, indicating a significant social presence despite the age difference."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DOUGLAS MABERLEY",
+      "target": "PNEUMONIA",
+      "weight": 8.0,
+      "description": "Douglas Maberley died due to pneumonia, which had a significant impact on his mother Mary"
+    },
+    {
+      "source": "DOUGLAS MABERLEY",
+      "target": "YOUNG DUKE OF LOMOND",
+      "weight": 8.0,
+      "description": "Douglas Maberley has a romantic relationship with the protagonist, contrasting the proposed marriage to the Duke"
+    }
+  ]
+}

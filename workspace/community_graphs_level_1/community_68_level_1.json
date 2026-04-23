@@ -1,0 +1,181 @@
+{
+  "community": 68,
+  "level": 1,
+  "parent": 1,
+  "size": 12,
+  "title": "The Ferguson Community and Mysteries Surrounding the Cottage",
+  "summary": "This report analyzes the interconnected relationships among key entities within the Ferguson community, particularly focusing on Robert Ferguson, the mysterious cottage, and other significant characters like Jack and Mrs. Mason. The intricate dynamics reveal concerns over family safety and supernatural elements that complicate interpersonal relationships.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COTTAGE",
+      "label": "COTTAGE",
+      "type": "GEO",
+      "degree": 18,
+      "frequency": 9,
+      "description": "The cottage is a significant and mysterious location intertwined with various events and characters, particularly relating to Jack, Effie, and Sherlock Holmes. Owned by Dr. Sterndale, the cottage is where pivotal occurrences surrounding a murder investigation unfold. It is characterized as a two-storied structure that features an old-fashioned porch adorned with honeysuckle, having been vacant for eight months before it was occupied.\n\nJack harbors suspicions that Effie, his wife, frequently vis..."
+    },
+    {
+      "id": "JACK",
+      "label": "JACK",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 7,
+      "description": "Jack is a complex character with multiple dimensions, primarily identified as the son of Ferguson and the offspring of Robert and Mrs. Ferguson. He is depicted as a young child, often seen playing near Mordecai Smith's house. Jack is described as a loving boy, harboring excitement to see his father despite his physical limitations, as he has a weak spine and is portrayed as a poor little inoffensive cripple. These physical challenges suggest that Jack has had to navigate a world that may not al..."
+    },
+    {
+      "id": "ROBERT FERGUSON",
+      "label": "ROBERT FERGUSON",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Robert Ferguson is a character who reaches out to the famous detective Sherlock Holmes for assistance concerning a troubling situation that involves both his family and a friend. His primary concern centers around the safety of his children and wife, indicating the gravity of the matter at hand. The descriptions suggest that Ferguson is dealing with a sensitive issue, which includes a personal matter involving the potential threat of vampires, a unique aspect that heightens the urgency and deli..."
+    },
+    {
+      "id": "NORBURY",
+      "label": "NORBURY",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Norbury is a significant location referenced in a case discussed by Holmes. It is noted as the place where a message was anticipated from a friend concerning the situation at a nearby cottage. This connection to communication highlights Norbury's role in the unfolding events surrounding the case. Additionally, it is specified as the location where Mr. Grant Munro is advised to return to investigate a cottage that is pertinent to the ongoing investigation.\n\nFurthermore, Norbury serves as the res..."
+    },
+    {
+      "id": "MRS. MASON",
+      "label": "MRS. MASON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Mrs. Mason is a central figure within the dynamics of the Ferguson family, primarily serving as a devoted caretaker for their baby. She is characterized as having a heart of gold, reflecting her gentle nature and dedication towards her caregiving role. Known for her trustworthy and nurturing demeanor, Mrs. Mason has earned the confidence of Robert Ferguson and his wife, who rely on her for the care of their child.\n\nIn addition to her caregiving duties, Mrs. Mason is actively informed about the ..."
+    },
+    {
+      "id": "FRONT DOOR",
+      "label": "FRONT DOOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The front door of the cottage is where the narrator interacts with the new occupants and where his wife later exits."
+    },
+    {
+      "id": "MORRISON, MORRISON, AND DODD",
+      "label": "MORRISON, MORRISON, AND DODD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Morrison, Morrison, and Dodd is a firm that specializes in machine assessment and has advised Robert Ferguson."
+    },
+    {
+      "id": "FERGUSON AND MUIRHEAD",
+      "label": "FERGUSON AND MUIRHEAD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Ferguson and Muirhead is a tea brokerage company where Robert Ferguson is affiliated, indicating a business aspect to his character."
+    },
+    {
+      "id": "VACANT PERIOD",
+      "label": "VACANT PERIOD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cottage had been vacant for eight months before being occupied, marking a significant time frame for the events described."
+    },
+    {
+      "id": "CRYSTAL PALACE",
+      "label": "CRYSTAL PALACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Crystal Palace is a location near Norbury where Jack spent time reflecting on his thoughts."
+    },
+    {
+      "id": "OLD WOMAN",
+      "label": "OLD WOMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unidentified old woman that tries to block Grant Munro’s entrance into the cottage."
+    },
+    {
+      "id": "LIGHTED ROOM",
+      "label": "LIGHTED ROOM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lighted room is the interior of the cottage where significant action occurs as Grant Munro and his friends enter."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. MASON",
+      "target": "JACK",
+      "weight": 16.0,
+      "description": "Mrs. Mason is described as a caregiver for Jack, indicating a responsibility towards him in a nursing capacity. This role suggests that she is involved in Jack's daily care and well-being. However, there is a contrasting aspect to her character as she experiences issues related to assault concerning her actions against her stepson, Jack. This duality presents a complex dynamic in their relationship, where Mrs. Mason fulfills a nurturing role while also facing serious allegations that cast a sha..."
+    },
+    {
+      "source": "JACK",
+      "target": "COTTAGE",
+      "weight": 16.0,
+      "description": "Jack is filled with suspicion regarding Effie's visit to the cottage, prompting him to consider a confrontation about the intentions behind her presence there. He senses that there are secrets concealed within the cottage that relate directly to his wife's actions. This mixture of suspicion and the need for clarity drives Jack to seek answers, as he feels compelled to uncover the truth hidden within the walls of the cottage, which holds significant importance in the context of his wife's recent..."
+    },
+    {
+      "source": "ROBERT FERGUSON",
+      "target": "JACK",
+      "weight": 8.0,
+      "description": "Robert Ferguson is protective of his son Jack, showing a caregiver relationship affected by Jack's condition."
+    },
+    {
+      "source": "FERGUSON AND MUIRHEAD",
+      "target": "ROBERT FERGUSON",
+      "weight": 7.0,
+      "description": "Robert Ferguson is associated with Ferguson and Muirhead as an employee or partner, indicating a professional relationship"
+    },
+    {
+      "source": "COTTAGE",
+      "target": "LIGHTED ROOM",
+      "weight": 6.0,
+      "description": "The lighted room is part of the cottage, indicating where the events inside are taking place."
+    },
+    {
+      "source": "ROBERT FERGUSON",
+      "target": "FERGUSON AND MUIRHEAD",
+      "weight": 5.0,
+      "description": "Robert Ferguson is a client of the tea brokerage firm Ferguson and Muirhead"
+    },
+    {
+      "source": "ROBERT FERGUSON",
+      "target": "MORRISON, MORRISON, AND DODD",
+      "weight": 5.0,
+      "description": "Robert Ferguson sought advice from the organization Morrison, Morrison, and Dodd regarding his inquiry into vampires"
+    },
+    {
+      "source": "FRONT DOOR",
+      "target": "COTTAGE",
+      "weight": 5.0,
+      "description": "The front door is the main entrance to the cottage, where interactions occur"
+    },
+    {
+      "source": "NORBURY",
+      "target": "COTTAGE",
+      "weight": 5.0,
+      "description": "Norbury is where Mr. Grant Munro is advised to investigate the cottage related to his wife's past"
+    },
+    {
+      "source": "OLD WOMAN",
+      "target": "COTTAGE",
+      "weight": 5.0,
+      "description": "The old woman attempts to prevent Grant Munro from entering the cottage, indicating her role in protecting the space."
+    },
+    {
+      "source": "COTTAGE",
+      "target": "VACANT PERIOD",
+      "weight": 1.0,
+      "description": "The cottage's vacancy period is significant in understanding the changes that have taken place since new occupants arrived"
+    },
+    {
+      "source": "JACK",
+      "target": "CRYSTAL PALACE",
+      "weight": 1.0,
+      "description": "Jack visited the Crystal Palace to think over the troubles in his relationship with Effie"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SCOTLAND YARD">
+      <data key="d0">SCOTLAND YARD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">51</data>
+      <data key="d3">50</data>
+      <data key="d4">Scotland Yard, the headquarters of the Metropolitan Police Service in London, serves as a pivotal law enforcement agency responsible for criminal investigations across Greater London. Recognized for its investigative authority, Scotland Yard plays a significant role in high-profile crime cases, illustrating its reputation as a critical organization in the realm of crime detection and prevention.
+
+Established as the national police service of England, Scotland Yard is not only involved in local ...</data>
+    </node>
+    <node id="MR. GREGSON">
+      <data key="d0">MR. GREGSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Gregson is a detective from Scotland Yard who plays a pivotal role in the investigation concerning Mr. Drebber. Known for his keen sense of duty, Mr. Gregson is characterized by his impatience with Sherlock Holmes, often expressing frustration at Holmes' unconventional methods. This impatience stems from his desire to effectively capture a suspect linked to the case they are working on, reflecting his determination to uphold law and order.
+
+In addition to his work on the Drebber case, Mr. G...</data>
+    </node>
+    <node id="MRS. TANGEY">
+      <data key="d0">MRS. TANGEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Tangey is identified as the wife of Tangey, who has been characterized as a questionable individual, widely regarded as a "bad lot." She is under suspicion for potentially possessing more information about an unspecified incident than is currently evident. Furthermore, Mrs. Tangey is linked to the investigation involving stolen papers, as her husband is the commissionaire implicated in this case. This connection raises the possibility that she may have insights or knowledge relevant to the...</data>
+    </node>
+    <node id="INSPECTOR LESTRADE">
+      <data key="d0">INSPECTOR LESTRADE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Lestrade is a detective from Scotland Yard overseeing the murder investigation of Jonas Oldacre.</data>
+    </node>
+    <node id="ALEC MACDONALD">
+      <data key="d0">ALEC MACDONALD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Alec MacDonald is a young detective with a notable reputation at Scotland Yard. He is recognized for his exceptional intelligence and physical strength, which make him a formidable investigator. MacDonald often finds himself relying on the guidance and assistance of the renowned detective Sherlock Holmes in his cases. Together, they tackle various investigations, with MacDonald bringing his own strengths to the partnership, while also benefiting from Holmes's extraordinary deductive skills. Thi...</data>
+    </node>
+    <node id="TOBIAS GREGSON">
+      <data key="d0">TOBIAS GREGSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Tobias Gregson is a detective at Scotland Yard, recognized for his intelligence and effectiveness in solving crimes.</data>
+    </node>
+    <node id="GREAGSON">
+      <data key="d0">GREAGSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Gregson is also a notable detective with Scotland Yard, recognized for his contributions to solving various cases.</data>
+    </node>
+    <node id="JEREMIAH HAYLING">
+      <data key="d0">JEREMIAH HAYLING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Jeremiah Hayling is a hydraulic engineer who went missing under mysterious circumstances, as detailed in an advertisement for his disappearance.</data>
+    </node>
+    <node id="MR. PHELPS">
+      <data key="d0">MR. PHELPS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Phelps is a character involved in the investigation, presumably a figure of authority or inquiry.</data>
+    </node>
+    <node id="MR. FORBES">
+      <data key="d0">MR. FORBES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Forbes is a detective who is actively involved in handling the case.</data>
+    </node>
+    <node id="MRS. TANGEY'S ELDEST DAUGHTER">
+      <data key="d0">MRS. TANGEY'S ELDEST DAUGHTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">She is referenced as being at the Tangey residence and involved in the investigation.</data>
+    </node>
+    <node id="CHARWOMEN">
+      <data key="d0">CHARWOMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The charwomen are mentioned in context to the practice of taking off their muddy boots, indicating their role in the cleaning process in the environment.</data>
+    </node>
+    <edge source="SCOTLAND YARD" target="TOBIAS GREGSON">
+      <data key="d5">9.0</data>
+      <data key="d6">Tobias Gregson works for Scotland Yard, which enables him to investigate the crime scene and manage cases effectively.</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="MR. GREGSON">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Gregson is also part of Scotland Yard and involved in the investigation of Mr. Drebber</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="GREAGSON">
+      <data key="d5">8.0</data>
+      <data key="d6">Gregson is a detective affiliated with Scotland Yard, assisting in the investigation of criminal cases</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="JEREMIAH HAYLING">
+      <data key="d5">8.0</data>
+      <data key="d6">Scotland Yard is investigating the disappearance of Jeremiah Hayling after he went missing under mysterious circumstances</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="MR. FORBES">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Forbes operates under the jurisdiction of Scotland Yard, taking charge of the investigation</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="ALEC MACDONALD">
+      <data key="d5">8.0</data>
+      <data key="d6">Alec MacDonald is an inspector working at Scotland Yard, highlighting his association with the organization investigating Douglas's murder.</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="INSPECTOR LESTRADE">
+      <data key="d5">8.0</data>
+      <data key="d6">Inspector Lestrade works for Scotland Yard and is leading the investigation into Oldacre's murder</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="MRS. TANGEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Tangey is suspected of having stolen important papers related to the investigation handled by Scotland Yard</data>
+    </edge>
+    <edge source="SCOTLAND YARD" target="MR. PHELPS">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Phelps is associated with or collaborates with Scotland Yard in the investigation</data>
+    </edge>
+    <edge source="MRS. TANGEY" target="MR. FORBES">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Tangey is directly involved in the case being investigated by Mr. Forbes and his team</data>
+    </edge>
+    <edge source="MRS. TANGEY" target="MR. PHELPS">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Phelps encountered Mrs. Tangey during the investigation regarding stolen papers</data>
+    </edge>
+    <edge source="MRS. TANGEY" target="MRS. TANGEY'S ELDEST DAUGHTER">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Tangey has a familial relationship with her eldest daughter who was present during the investigation</data>
+    </edge>
+    <edge source="MRS. TANGEY" target="CHARWOMEN">
+      <data key="d5">4.0</data>
+      <data key="d6">The charwomen are implied to work with or be associated with Mrs. Tangey as part of their cleaning duties</data>
+    </edge>
+  </graph>
+</graphml>

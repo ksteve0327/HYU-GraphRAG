@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LORD ROBERT ST. SIMON">
+      <data key="d0">LORD ROBERT ST. SIMON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Robert St. Simon is the bridegroom who is mentioned throughout the text.</data>
+    </node>
+    <node id="FLORA MILLAR">
+      <data key="d0">FLORA MILLAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Flora Millar is a notable figure who has recently garnered attention due to several troubling incidents surrounding her, particularly at a wedding event where she caused a significant disturbance that led to her arrest. Her behavior at this occasion has raised questions about her character and complicity in other more serious matters.
+
+In addition to her disruptive actions, Flora Millar has also been implicated in the mysterious disappearance of Lady St. Simon. This connection is primarily base...</data>
+    </node>
+    <node id="DUCHESS OF BALMORAL">
+      <data key="d0">DUCHESS OF BALMORAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Duchess of Balmoral was one of the few attendees at the wedding ceremony.</data>
+    </node>
+    <node id="LORD EUSTACE">
+      <data key="d0">LORD EUSTACE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Eustace attended the wedding ceremony as a family member of the bridegroom.</data>
+    </node>
+    <node id="LADY CLARA ST. SIMON">
+      <data key="d0">LADY CLARA ST. SIMON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lady Clara St. Simon is the sister of the bridegroom who attended the wedding.</data>
+    </node>
+    <node id="LADY ALICIA WHITTINGTON">
+      <data key="d0">LADY ALICIA WHITTINGTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lady Alicia Whittington was present at the wedding ceremony.</data>
+    </node>
+    <edge source="LORD ROBERT ST. SIMON" target="FLORA MILLAR">
+      <data key="d5">6.0</data>
+      <data key="d6">Flora Millar has a past with Lord Robert St. Simon, causing tension at the wedding</data>
+    </edge>
+    <edge source="LORD ROBERT ST. SIMON" target="LADY ALICIA WHITTINGTON">
+      <data key="d5">4.0</data>
+      <data key="d6">Lady Alicia is related by marriage to Lord Robert St. Simon and attended the wedding</data>
+    </edge>
+    <edge source="LORD ROBERT ST. SIMON" target="DUCHESS OF BALMORAL">
+      <data key="d5">4.0</data>
+      <data key="d6">Duchess of Balmoral also attended the wedding, being part of the social circle surrounding Lord Robert</data>
+    </edge>
+    <edge source="LORD ROBERT ST. SIMON" target="LORD EUSTACE">
+      <data key="d5">4.0</data>
+      <data key="d6">Lord Eustace is a brother of the bridegroom linking him to Lord Robert St. Simon</data>
+    </edge>
+    <edge source="LORD ROBERT ST. SIMON" target="LADY CLARA ST. SIMON">
+      <data key="d5">1.0</data>
+      <data key="d6">Lady Clara is the sibling of Lord Robert St. Simon, connected by family relations</data>
+    </edge>
+  </graph>
+</graphml>

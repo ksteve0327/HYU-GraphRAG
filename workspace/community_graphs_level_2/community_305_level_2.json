@@ -1,0 +1,63 @@
+{
+  "community": 305,
+  "level": 2,
+  "parent": 43,
+  "size": 4,
+  "title": "Pietro Venucci and the Mafia's Influence in London",
+  "summary": "This community report revolves around Pietro Venucci as a key figure implicated in organized crime, particularly related to the Mafia in London. Venucci's connections with the Mafia and his activities linked to crime in various locations underscore the significant threat posed by this network in the urban setting of London.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "PIETRO VENUCCI",
+      "label": "PIETRO VENUCCI",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Pietro Venucci is identified as one of the greatest cut-throats in London and is connected with the Mafia."
+    },
+    {
+      "id": "MAFIA",
+      "label": "MAFIA",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Mafia is a covert organization recognized as a secret political society with a notorious involvement in organized crime activities. It operates through a network that enforces its mandates through violence, particularly murder. This ruthless enforcement mechanism underscores the Mafia's significant power and influence within the realms of crime and politics. Furthermore, recent investigations have brought the Mafia into focus as a potential link to ongoing crime cases, highlighting its recu..."
+    },
+    {
+      "id": "LONDONS",
+      "label": "LONDONS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "London serves as the setting for the crime involving the murder and the Mafia's activities."
+    },
+    {
+      "id": "SAFFRON HILL",
+      "label": "SAFFRON HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Saffron Hill is referenced as a location related to criminal activity, specifically tied to the case of Pietro Venucci."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PIETRO VENUCCI",
+      "target": "MAFIA",
+      "weight": 8.0,
+      "description": "Pietro Venucci is a member of the Mafia and is involved in crime activities linked to this organization."
+    },
+    {
+      "source": "LONDONS",
+      "target": "PIETRO VENUCCI",
+      "weight": 1.0,
+      "description": "Pietro Venucci is a notorious criminal operating within London, highlighting his association with the city."
+    },
+    {
+      "source": "PIETRO VENUCCI",
+      "target": "SAFFRON HILL",
+      "weight": 1.0,
+      "description": "Pietro Venucci is connected to criminal activities in Saffron Hill, indicating his presence in that area."
+    }
+  ]
+}

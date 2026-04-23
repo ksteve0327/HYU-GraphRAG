@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. MABERLEY">
+      <data key="d0">MRS. MABERLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">5</data>
+      <data key="d4">Mrs. Maberley is a pivotal character engaged in a narrative where she seeks assistance from the renowned detective Sherlock Holmes concerning a series of mysterious incidents that are affecting her life. She is portrayed as a distressed client, grappling with unsettling events primarily connected to her residence. The situation escalates when it is revealed that Mrs. Maberley is a victim of a burglary in which she was chloroformed, underscoring the severity of her predicament.
+
+Compounding her ...</data>
+    </node>
+    <node id="SUSAN">
+      <data key="d0">SUSAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Susan is a maid characterized as gaunt and awkward, fulfilling her role as a servant in a setting filled with tension and mystery. She expresses her concern about the impossibility of anyone escaping through the door without being seen, particularly after the unsettling event of hearing a cry. This comment signifies her awareness of the surrounding circumstances and highlights the heightened sense of vigilance and suspicion within the narrative. Susan's involvement in the unfolding mystery sugg...</data>
+    </node>
+    <node id="MR. SUTRO">
+      <data key="d0">MR. SUTRO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Sutro is the lawyer of Mrs. Maberley, described as capable.</data>
+    </node>
+    <node id="CHLOROFORM RAG">
+      <data key="d0">CHLOROFORM RAG</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The chloroform rag was used in the burglary to incapacitate Mrs. Maberley.</data>
+    </node>
+    <edge source="MRS. MABERLEY" target="CHLOROFORM RAG">
+      <data key="d5">8.0</data>
+      <data key="d6">The chloroform rag was used against Mrs. Maberley during the burglary</data>
+    </edge>
+    <edge source="MRS. MABERLEY" target="SUSAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Susan is a critical figure in the household of Mrs. Maberley, serving her with an unwavering commitment that has far-reaching implications for her mistress's well-being. The dynamics of their relationship are complex, as Susan's actions significantly affect Mrs. Maberley's circumstances, introducing elements of tension and potential betrayal within their domestic environment. This relationship unfolds amidst an ongoing mystery that adds layers of conflict and intrigue to the interactions betwee...</data>
+    </edge>
+    <edge source="MRS. MABERLEY" target="MR. SUTRO">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Maberley enlists Mr. Sutro as her lawyer, indicating a relationship of legal support.</data>
+    </edge>
+  </graph>
+</graphml>

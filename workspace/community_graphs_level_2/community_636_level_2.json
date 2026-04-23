@@ -1,0 +1,63 @@
+{
+  "community": 636,
+  "level": 2,
+  "parent": 277,
+  "size": 4,
+  "title": "Kensington Community Insights: Beppo and Beyond",
+  "summary": "The Kensington community is marked by its vibrant history, commercial significance, and a notable figure, Beppo, whose criminal past intertwines with local events. Central to this community are the interactions surrounding Kensington, the notorious incidents involving Beppo, and the presence of historical artifacts like the Napoleon busts, which play a pivotal role in local narratives.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "KENSINGTON",
+      "label": "KENSINGTON",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 6,
+      "description": "Kensington is a prominent district in London, situated near Notting Hill and known for its rich history and vibrant community. This area is characterized by its residential neighborhoods and significant landmarks, making it a notable location in the city. \n\nMr. Latimer mentions Kensington as a desired destination for Mr. Melas, highlighting its appeal as a place of interest. Kensington is also connected to various local enterprises, including Morse Hudson and the Harding Brothers, indicating it..."
+    },
+    {
+      "id": "BEPPO",
+      "label": "BEPPO",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Beppo is a notorious figure within the Italian community, recognized for his tumultuous past as a skilled sculptor who eventually turned to a life of crime. Initially celebrated for his craftsmanship, Beppo's trajectory took a dark turn when he became embroiled in illegal activities. He is notably involved in a case where he cleverly concealed a black pearl within a bust of Napoleon, attempting to evade capture by law enforcement. This act demonstrates not only his artistic skills but also his ..."
+    },
+    {
+      "id": "NAPOLEON BUSTS",
+      "label": "NAPOLEON BUSTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The six busts of Napoleon were manufactured by Gelder & Co. and played a crucial role in the hiding and recovery of the black pearl."
+    },
+    {
+      "id": "BOOK COLLECTOR",
+      "label": "BOOK COLLECTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The elderly deformed man encountered by the narrator is identified as a book collector, known for carrying rare and precious volumes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BEPPO",
+      "target": "KENSINGTON",
+      "weight": 7.0,
+      "description": "Beppo was involved in a violent incident that is referred to as the Kensington Outrage."
+    },
+    {
+      "source": "BEPPO",
+      "target": "NAPOLEON BUSTS",
+      "weight": 1.0,
+      "description": "Beppo concealed the pearl within one of the Napoleon busts, which were critical to its eventual recovery"
+    },
+    {
+      "source": "BOOK COLLECTOR",
+      "target": "KENSINGTON",
+      "weight": 1.0,
+      "description": "The book collector encounters the narrator in Kensington after the latter's observations of the mystery"
+    }
+  ]
+}

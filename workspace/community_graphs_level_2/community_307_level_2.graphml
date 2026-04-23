@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN CLAY">
+      <data key="d0">JOHN CLAY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">2</data>
+      <data key="d4">John Clay is portrayed as a complex character, embodying the duality of having royal blood while engaging in a life of crime. He is most notably involved in an attempted bank robbery, where his cool demeanor stands out amidst the chaos of criminal activity. This blend of nobility and villainy contributes to his intriguing persona.
+
+As a clever and notorious criminal in London, John Clay has earned a reputation for his exceptional skills as a master thief. His intelligence and resourcefulness en...</data>
+    </node>
+    <node id="DETECTIVE">
+      <data key="d0">DETECTIVE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">An unnamed detective, possibly Sherlock Holmes, is investigating the case surrounding Jonas Oldacre.</data>
+    </node>
+    <node id="MR. JONES">
+      <data key="d0">MR. JONES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Jones is a police agent associated with Scotland Yard, portrayed as having a consequential and authoritative demeanor</data>
+    </node>
+    <node id="SHOLTO MURDER">
+      <data key="d0">SHOLTO MURDER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sholto murder is a notable case referenced wherein Holmes demonstrated his detective skills</data>
+    </node>
+    <node id="PAWNBROKER">
+      <data key="d0">PAWNBROKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The pawnbroker is an unnamed character who becomes the target of John Clay's plan, manipulated through the Red-Headed League.</data>
+    </node>
+    <node id="HANDCUFFS">
+      <data key="d0">HANDCUFFS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Handcuffs are a significant symbol within the context of law enforcement and criminal apprehension, as highlighted in their use in two notable cases involving Abe Slaney and John Clay. In the case of Abe Slaney, handcuffs are described as a method employed by law enforcement to restrain him during his arrest. This action reflects the initiation of legal proceedings against Slaney, marking a pivotal moment in the pursuit of justice. The use of handcuffs in this instance serves not only as a phys...</data>
+    </node>
+    <edge source="JOHN CLAY" target="DETECTIVE">
+      <data key="d5">9.0</data>
+      <data key="d6">John Clay was apprehended by the detective while attempting to execute his robbery plan.</data>
+    </edge>
+    <edge source="JOHN CLAY" target="MR. JONES">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Jones is on the pursuit to capture John Clay, who is sought by the police</data>
+    </edge>
+    <edge source="JOHN CLAY" target="PAWNBROKER">
+      <data key="d5">7.0</data>
+      <data key="d6">John Clay's criminal plan revolved around manipulating the pawnbroker through the Red-Headed League.</data>
+    </edge>
+    <edge source="JOHN CLAY" target="SHOLTO MURDER">
+      <data key="d5">5.0</data>
+      <data key="d6">John Clay's criminal activities are referenced in relation to significant past cases like the Sholto murder, linking him to other notable crimes</data>
+    </edge>
+    <edge source="DETECTIVE" target="HANDCUFFS">
+      <data key="d5">8.0</data>
+      <data key="d6">The detective used handcuffs to secure John Clay after his capture, which signifies the end of the robbery attempt.</data>
+    </edge>
+  </graph>
+</graphml>

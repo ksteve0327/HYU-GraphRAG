@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TURNER">
+      <data key="d0">TURNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">3</data>
+      <data key="d4">TURNER refers to a family comprising Miss Turner, an anxious young woman deeply affected by her ill father and the legal troubles of her friend James McCarthy, and Mr. Turner, her elderly father, who is a benefactor and close friend to McCarthy. Mr. Turner is suffering from diabetes and is portrayed as a dying man. His deteriorating health weighs heavily on him, especially as he grapples with both his own illness and the ramifications of McCarthy's situation. Despite his declining condition, Mr...</data>
+    </node>
+    <node id="VICTORIA">
+      <data key="d0">VICTORIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">6</data>
+      <data key="d4">Victoria is a multifaceted entity that serves various purposes in different contexts, primarily identified as a location and a significant transportation hub. It is notably recognized in London as an area famous for its railway station, which connects numerous parts of the city and beyond, thus functioning as a critical transportation hub. The Victoria train station is referenced specifically as the departure point for notable characters, Holmes and Watson, as they travel to Lamberley, undersco...</data>
+    </node>
+    <node id="HATHERLEY FARM">
+      <data key="d0">HATHERLEY FARM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Hatherley Farm is a property connected to Mr. Turner, who has provided it rent-free to James McCarthy as a gesture of benefaction. This arrangement reflects Mr. Turner's generosity and support for McCarthy. The farm serves as a residence for James McCarthy and plays a significant role in the narrative surrounding his father's death. It is noteworthy that Hatherley Farm is where a witness returned following a quarrel with his father, indicating its importance as a place of refuge or contemplatio...</data>
+    </node>
+    <node id="MC CARTHY'S FATHER">
+      <data key="d0">MC CARTHY'S FATHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The father of James McCarthy, who has been taken ill and is significant to the case.</data>
+    </node>
+    <node id="BALLARAT">
+      <data key="d0">BALLARAT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Ballarat is a town in Australia that is identified as the place relevant to the narrative involving McCarthy's father and the suspected murderer.</data>
+    </node>
+    <node id="HEREFORDSHIRE">
+      <data key="d0">HEREFORDSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Herefordshire is the locality where the events surrounding James McCarthy's father's death took place and where the local paper reported the incident.</data>
+    </node>
+    <node id="DR. WILLOWS">
+      <data key="d0">DR. WILLOWS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Willows is a physician treating Miss Turner's father, who is in poor condition.</data>
+    </node>
+    <node id="GOLD-MINES">
+      <data key="d0">GOLD-MINES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gold-mines in Victoria are where Mr. Turner made his wealth.</data>
+    </node>
+    <edge source="TURNER" target="MC CARTHY'S FATHER">
+      <data key="d5">8.0</data>
+      <data key="d6">Miss Turner is concerned for her father, who is ill, showing a familial bond</data>
+    </edge>
+    <edge source="TURNER" target="HATHERLEY FARM">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Turner provided Hatherley Farm rent-free to McCarthy, showcasing his kindness</data>
+    </edge>
+    <edge source="TURNER" target="VICTORIA">
+      <data key="d5">4.0</data>
+      <data key="d6">Turner's reference to old times in Victoria ties her to the location and its history</data>
+    </edge>
+    <edge source="TURNER" target="GOLD-MINES">
+      <data key="d5">1.0</data>
+      <data key="d6">Turner mentions the gold-mines where Mr. Turner gained his wealth, linking to her family's history</data>
+    </edge>
+    <edge source="VICTORIA" target="BALLARAT">
+      <data key="d5">7.0</data>
+      <data key="d6">Ballarat is located within Victoria, signifying a geographical connection</data>
+    </edge>
+    <edge source="HATHERLEY FARM" target="HEREFORDSHIRE">
+      <data key="d5">1.0</data>
+      <data key="d6">Hatherley Farm is located within Herefordshire, the region where the incident occurred</data>
+    </edge>
+    <edge source="MC CARTHY'S FATHER" target="DR. WILLOWS">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Willows is treating James McCarthy's father, who is very ill</data>
+    </edge>
+  </graph>
+</graphml>

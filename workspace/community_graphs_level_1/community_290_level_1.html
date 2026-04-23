@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 290 - Eduardo Lucas Investigation Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 290 - Eduardo Lucas Investigation Community</h1>
+    <div class="meta">Level 1 · Community 290 · Original size 10 · Rendered nodes 10 · Rendered edges 10 · Rank 8.00</div>
+    <p class="summary">The community centers on Eduardo Lucas, whose murder at Godolphin Street has sparked a significant investigation involving key entities and locations linked to the case. Major figures include the police-constable who discovered his body, his housekeeper, and potential suspects, all of whom interconnect within a narrative of intrigue, art, and tragedy. The unfolding investigation reveals underlying tensions and relationships impacting the broader narrative about Lucas’s mysterious life and death.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 290, "level": 1, "parent": 39, "size": 10, "title": "Eduardo Lucas Investigation Community", "summary": "The community centers on Eduardo Lucas, whose murder at Godolphin Street has sparked a significant investigation involving key entities and locations linked to the case. Major figures include the police-constable who discovered his body, his housekeeper, and potential suspects, all of whom interconnect within a narrative of intrigue, art, and tragedy. The unfolding investigation reveals underlying tensions and relationships impacting the broader narrative about Lucas’s mysterious life and death.", "rank": 8.0, "nodes": [{"id": "EDUARDO LUCAS", "label": "EDUARDO LUCAS", "type": "PERSON", "degree": 13, "frequency": 4, "description": "Eduardo Lucas was a gentleman who led a complex life, straddling between two major cities—London and Paris. He resided at 16 Godolphin Street in Westminster, where he was known for his talents as an amateur tenor. Tragically, Eduardo's life came to a violent and untimely end in his home, marking his death as a homicide shrouded in mystery.\n\nHis dual residency in London and Paris suggests that he may have engaged in activities or relationships in both cities that contributed to the complexities ..."}, {"id": "MADAME HENRI FOURNAYE", "label": "MADAME HENRI FOURNAYE", "type": "PERSON", "degree": 5, "frequency": 1, "description": "Madame Henri Fournaye is known for her excitable nature and has been reported as being insane after the death of her husband, Eduardo Lucas."}, {"id": "GODOLPHIN STREET", "label": "GODOLPHIN STREET", "type": "GEO", "degree": 4, "frequency": 5, "description": "Godolphin Street is a notable location in Westminster, distinguished by its association with a series of significant events and characters. It is a secluded street that serves as a backdrop for both mundane social interactions and dramatic occurrences. Notably, it is the site where the murder of Eduardo Lucas took place, marking it as central to the investigation surrounding his death. Eduardo Lucas was tragically found stabbed on Godolphin Street, underscoring the street's darker implications ..."}, {"id": "WHITEHALL TERRACE", "label": "WHITEHALL TERRACE", "type": "GEO", "degree": 2, "frequency": 3, "description": "Whitehall Terrace is a significant location situated near Godolphin Street, playing a pivotal role in an ongoing investigation. It is the site where Sherlock Holmes aims to address matters concerning a crucial paper that he has been tasked with recovering. This paper is of great importance, highlighting the high-stakes nature of British politics. Whitehall Terrace was also the place where Trelawney Hope concealed the important document, underscoring the implications that such a location holds w..."}, {"id": "LA ROTHIERE", "label": "LA ROTHIERE", "type": "PERSON", "degree": 2, "frequency": 1, "description": "La Rothiere is another individual named by Holmes as one of the three capable of playing a bold game related to the events around Eduardo Lucas's murder."}, {"id": "CHARING CROSS STATION", "label": "CHARING CROSS STATION", "type": "GEO", "degree": 2, "frequency": 2, "description": "Charing Cross Station is a prominent train station located in London, notable for its historical and cultural significance. This station serves as a key transportation hub and is recognized for various events and references in literature and popular culture, including its association with Arthur Conan Doyle's detective stories. \n\nIn particular, Charing Cross Station is mentioned in relation to a placard that details an attack on the famous fictional detective Sherlock Holmes. This connection hi..."}, {"id": "POLICE-CONSULATE BARRETT", "label": "POLICE-CONSULATE BARRETT", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Police-constable Barrett was the officer who discovered Eduardo Lucas's body after noticing the door was ajar."}, {"id": "MRS. PRINGLE", "label": "MRS. PRINGLE", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mrs. Pringle is the elderly housekeeper of Eduardo Lucas who retires early; potentially relevant to the investigation."}, {"id": "MITTON", "label": "MITTON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mitton is the valet of Eduardo Lucas, who was out visiting a friend at the time of the murder."}, {"id": "EUROPEAN CATASTROPHE", "label": "EUROPEAN CATASTROPHE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The potential European catastrophe refers to a larger concern hinted at by Holmes that involves tracing a significant document, linked to the overall investigation of Eduardo Lucas's murder."}], "edges": [{"source": "EDUARDO LUCAS", "target": "GODOLPHIN STREET", "weight": 19.0, "description": "Eduardo Lucas was murdered at his home located on Godolphin Street, an event that directly links him to this location. The circumstances surrounding his death highlight the significance of Godolphin Street as the scene of the crime. The information suggests that Lucas was not only a resident of the street but also that the location played a crucial role in the tragic events leading to his death. Both descriptions confirm the same fundamental fact: Eduardo"}, {"source": "POLICE-CONSULATE BARRETT", "target": "EDUARDO LUCAS", "weight": 8.0, "description": "Police-constable Barrett discovered the body of Eduardo Lucas after checking the ajar door of his residence, linking him directly to the murder case."}, {"source": "EDUARDO LUCAS", "target": "MADAME HENRI FOURNAYE", "weight": 8.0, "description": "Eduardo Lucas and Madame Henri Fournaye were connected as husband and wife, with her actions potentially linked to his death."}, {"source": "MADAME HENRI FOURNAYE", "target": "GODOLPHIN STREET", "weight": 7.0, "description": "Madame Henri Fournaye is implicated in the crime that occurred at Godolphin Street, where her husband was found dead."}, {"source": "MRS. PRINGLE", "target": "EDUARDO LUCAS", "weight": 6.0, "description": "Mrs. Pringle was the housekeeper for Eduardo Lucas, potentially holding information or witnessing related to the murder."}, {"source": "CHARING CROSS STATION", "target": "MADAME HENRI FOURNAYE", "weight": 6.0, "description": "A woman resembling Madame Henri Fournaye drew attention at Charing Cross Station around the time following the crime, indicating her possible involvement or mental state."}, {"source": "EDUARDO LUCAS", "target": "LA ROTHIERE", "weight": 5.0, "description": "Eduardo Lucas is connected to La Rothiere as one of the potential suspects in his murder as identified by Holmes."}, {"source": "GODOLPHIN STREET", "target": "WHITEHALL TERRACE", "weight": 5.0, "description": "Godolphin Street and Whitehall Terrace are geographically connected, with events regarding the investigation occurring near both"}, {"source": "MITTON", "target": "EDUARDO LUCAS", "weight": 4.0, "description": "Mitton, the valet, was in a separate location during the time of the murder, which may provide an alibi or critical information regarding the incident."}, {"source": "EUROPEAN CATASTROPHE", "target": "EDUARDO LUCAS", "weight": 1.0, "description": "The investigation into Eduardo Lucas's murder is linked to concerns about a potential European catastrophe, as indicated by Holmes."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

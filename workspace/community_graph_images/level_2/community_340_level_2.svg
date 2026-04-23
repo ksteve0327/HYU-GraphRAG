@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Charles Augustus Milverton and the Blackmail Conspiracy</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 340 · Original size 7 · Nodes 7 · Edges 8</text>
+  <text x="82" y="160" class="summary">This community revolves around key figures in a narrative of extortion and moral conflict, primarily involving Charles Augustus Milverton, a notorious blackmailer, and his victims, Lady Eva Brackwell and the Earl of Dovercourt. The network depicts a complex i...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="709.34" y1="615.62" x2="1140.36" y2="495.13" stroke="rgba(148,163,184,0.42)" stroke-width="4.00" /><line x1="246.65" y1="541.76" x2="709.34" y2="615.62" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="616.99" y1="433.83" x2="709.34" y2="615.62" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="246.65" y1="541.76" x2="616.99" y2="433.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1140.36" y1="495.13" x2="616.99" y2="433.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1140.36" y1="495.13" x2="1710.00" y2="602.63" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1140.36" y1="495.13" x2="1609.29" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="709.34" y1="615.62" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>CHARLES AUGUSTUS MILVERTON | PERSON | degree 8 | Charles Augustus Milverton is a notorious character from the literary works of Sir Arthur Conan Doyle, known primarily as an antagonist to the famous detective Sherlock Holmes. He is depicted as a man of fifty years, characterized by his large intellectual head, round plump face, and penetrating grey eyes. Milverton is primarily involved in the dark world of extortion and blackmail in London, employing cunning methods to extract money from wealthy individuals. His criminal activities center ar....</title><circle cx="709.34" cy="615.62" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LADY EVA | PERSON | degree 7 | Lady Eva is a prominent client for whom detectives Holmes and Watson are engaged in negotiations. She finds herself in a precarious situation concerning a number of letters that are critical to her. These letters, which are currently in the possession of the unscrupulous Milverton, pose a significant threat to her reputation and personal affairs. Lady Eva&#x27;s predicament is not merely about the letters; it is also intertwined with her prospects for marriage. The contents of the letters could je...</title><circle cx="1140.36" cy="495.13" r="15.60" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>EARL OF DOVERCOURT | PERSON | degree 4 | The Earl of Dovercourt is prominently known as the fiancé of Lady Eva Brackwell. He is characterized as a potential victim of blackmail orchestrated by Charles Augustus Milverton. This precarious situation arises due to ongoing negotiations concerning certain sensitive letters, which the Earl hopes to keep from Lady Eva, as their content could potentially jeopardize their engagement. The letters are pivotal in the dealings between Milverton and Sherlock Holmes, suggesting that they hold signifi...</title><circle cx="616.99" cy="433.83" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LADY EVA BRACKWELL | PERSON | degree 2 | Lady Eva Brackwell is described as the most beautiful debutante of the last season and is engaged to the Earl of Dovercourt.</title><circle cx="246.65" cy="541.76" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NOTE-BOOK | EVENT | degree 2 | The note-book mentioned contains sensitive information that Milverton possesses and is central to the conflict involving Holmes and Milverton.</title><circle cx="1710.00" cy="602.63" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WINTER | EVENT | degree 1 | The events take place during a cold, frosty winter&#x27;s evening, setting a gloomy atmosphere for the story.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ELECTION | EVENT | degree 1 | Although not explicitly detailed, the context hints that there may be a sense of timing related to Lady Eva&#x27;s marriage and Milverton&#x27;s demands, potentially tying to broader societal events.</title><circle cx="1609.29" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="730.64" y="619.62" class="label">CHARLES AUGUSTUS MILVER...</text><text x="1160.96" y="499.13" class="label">LADY EVA</text><text x="636.38" y="437.83" class="label">EARL OF DOVERCOURT</text></g>
+</svg>

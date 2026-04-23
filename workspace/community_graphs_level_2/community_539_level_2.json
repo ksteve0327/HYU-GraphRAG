@@ -1,0 +1,63 @@
+{
+  "community": 539,
+  "level": 2,
+  "parent": 210,
+  "size": 4,
+  "title": "Mr. Sholto and the Intrigues of Brother Bartholomew",
+  "summary": "The community centers around Mr. Sholto, a character embroiled in legal and moral complexities, and Brother Bartholomew, who has a contentious relationship with him. Their interactions, along with Mr. Sholto's indulgences such as Tokay wine and hookah, depict a setting filled with tension, health concerns, and possible illicit activities.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MR. SHOLTO",
+      "label": "MR. SHOLTO",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 5,
+      "description": "Mr. Sholto is a complex character entangled in a web of intrigue and legal challenges. He is notably associated with Jonathan Small and is linked to a distressing incident involving a dart shot directed at him, hinting at potential dangers surrounding his character. The narrative surrounding Mr. Sholto also includes allegations that he is implicated in the death of his brother, which positions him at the center of a legal inquiry concerning suspicions of wrongdoing following the death of the ma..."
+    },
+    {
+      "id": "BROTHER BARTHOLOMEW",
+      "label": "BROTHER BARTHOLOMEW",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Brother Bartholomew is a character referred to in the text who seems to have a contentious relationship with Mr. Sholto and plays a role in the unfolding events."
+    },
+    {
+      "id": "TOKAY",
+      "label": "TOKAY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tokay is another type of wine that Mr. Sholto offers during the meeting, illustrating his inclination towards fine and refined drinks."
+    },
+    {
+      "id": "HOOKAH",
+      "label": "HOOKAH",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hookah is a smoking device mentioned by Mr. Sholto, which he uses as a sedative to combat his nervousness during the meeting."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. SHOLTO",
+      "target": "TOKAY",
+      "weight": 6.0,
+      "description": "Mr. Sholto offers Tokay to Miss Morstan, showcasing his affluence and desire to provide a choice of fine wines during their meeting."
+    },
+    {
+      "source": "BROTHER BARTHOLOMEW",
+      "target": "MR. SHOLTO",
+      "weight": 5.0,
+      "description": "Mr. Sholto has a contentious relationship with Brother Bartholomew, as indicated by the high words mentioned between them."
+    },
+    {
+      "source": "MR. SHOLTO",
+      "target": "HOOKAH",
+      "weight": 1.0,
+      "description": "Mr. Sholto utilizes the hookah as a means to calm his nerves during the meeting, showing his reliance on it for comfort."
+    }
+  ]
+}

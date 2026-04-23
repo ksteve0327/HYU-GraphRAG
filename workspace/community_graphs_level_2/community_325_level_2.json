@@ -1,0 +1,135 @@
+{
+  "community": 325,
+  "level": 2,
+  "parent": 66,
+  "size": 7,
+  "title": "Ronder's Tragic Showman Community",
+  "summary": "This community is centered around Ronder, a notable showman whose career was defined by his exhibition of exotic animals, particularly his lion, Sahara King. The community includes significant figures such as Mrs. Ronder, Griggs, and the Milkman, all of whom played pivotal roles in the tragic incident that resulted in Ronder's death and Mrs. Ronder's injury. The events took place in Abbas Parva, highlighting the community's historical connections to the dangers of animal exhibitions.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MRS. RONDER",
+      "label": "MRS. RONDER",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Mrs. Ronder is a lodger of Mrs. Merrilow, known for her veiled face and enigmatic background. Her life is marked by a traumatic event in which she was attacked by a lion, leading to a harrowing incident that was characterized by her screams, which were heard during the attack involving her husband. This incident highlights her connection to her husband and the dangers they faced together. In addition to this dramatic event, Mrs. Ronder was actively involved in performing exhibitions within the ..."
+    },
+    {
+      "id": "RONDER",
+      "label": "RONDER",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Ronder was a man known for his career as a showman, particularly recognized for his wild beast exhibitions. He stood out in the competitive realm of entertainment, where he was a noted rival of other prominent showmen, including Wombwell and Sanger. His contributions to the world of animal exhibitions were significant, drawing audiences and showcasing a variety of exotic creatures. However, Ronder's career was tragically cut short when he suffered a fatal incident involving a lion. This unfortu..."
+    },
+    {
+      "id": "ABBA PARVA",
+      "label": "ABBA PARVA",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Abbas Parva is a small village in Berkshire where a tragic incident involving Ronder's wild beast show occurred."
+    },
+    {
+      "id": "LION",
+      "label": "LION",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The lion is a creature that is involved in the tragic climax of Eugenia Ronder's story, resulting in her injury after her husband is killed."
+    },
+    {
+      "id": "SAHARA KING",
+      "label": "SAHARA KING",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Sahara King was a North African lion exhibited by Ronder in his wild beast show."
+    },
+    {
+      "id": "GRIGGS",
+      "label": "GRIGGS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Griggs is a clown who helped drive the lion back into its cage during the attack on Ronder and Mrs. Ronder."
+    },
+    {
+      "id": "THE MILKMAN",
+      "label": "THE MILKMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The milkman is a character who saw Mrs. Ronder's veiled face and reacted strongly to her appearance, indicating curiosity and concern within the neighborhood."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RONDER",
+      "target": "MRS. RONDER",
+      "weight": 17.0,
+      "description": "Ronder and Mrs. Ronder were a couple actively engaged in showcasing lion exhibitions, highlighting their involvement in the world of exotic animal presentations. However, their involvement took a dark turn when they faced a tragic incident involving a lion attack. This incident underscores the inherent dangers associated with working with wild animals, even for those who are experienced in performing and exhibiting such creatures. Despite their commitment to their exhibitions, the attack serves..."
+    },
+    {
+      "source": "RONDER",
+      "target": "LION",
+      "weight": 8.0,
+      "description": "Ronder was attacked by the lion after it escaped from its cage"
+    },
+    {
+      "source": "MRS. RONDER",
+      "target": "LION",
+      "weight": 8.0,
+      "description": "Mrs. Ronder was attacked by the lion during the incident while trying to defend herself"
+    },
+    {
+      "source": "RONDER",
+      "target": "ABBA PARVA",
+      "weight": 7.0,
+      "description": "Ronder's wild beast show was involved in a tragic incident in Abbas Parva"
+    },
+    {
+      "source": "ABBA PARVA",
+      "target": "RONDER",
+      "weight": 7.0,
+      "description": "Abbas Parva is the location where Ronder's tragedy took place during the wild beast show"
+    },
+    {
+      "source": "RONDER",
+      "target": "SAHARA KING",
+      "weight": 7.0,
+      "description": "Ronder owned and exhibited Sahara King, a North African lion"
+    },
+    {
+      "source": "GRIGGS",
+      "target": "RONDER",
+      "weight": 7.0,
+      "description": "Griggs was present and assisted in defending Ronder from the lion"
+    },
+    {
+      "source": "GRIGGS",
+      "target": "MRS. RONDER",
+      "weight": 7.0,
+      "description": "Griggs helped drive the lion back into the cage, protecting Mrs. Ronder"
+    },
+    {
+      "source": "MRS. RONDER",
+      "target": "ABBA PARVA",
+      "weight": 6.0,
+      "description": "Mrs. Ronder was part of the tragic exhibition in Abbas Parva"
+    },
+    {
+      "source": "MRS. RONDER",
+      "target": "THE MILKMAN",
+      "weight": 5.0,
+      "description": "The milkman was surprised by Mrs. Ronder's appearance, indicating a notable reaction to her veiled presence"
+    },
+    {
+      "source": "MRS. RONDER",
+      "target": "SAHARA KING",
+      "weight": 1.0,
+      "description": "Mrs. Ronder sometimes fed and exhibited Sahara King along with her husband"
+    }
+  ]
+}

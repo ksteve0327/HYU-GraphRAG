@@ -1,0 +1,63 @@
+{
+  "community": 400,
+  "level": 2,
+  "parent": 125,
+  "size": 4,
+  "title": "The Tragedy Surrounding Douglas and Colonel Barclay",
+  "summary": "The community involves a series of tragic events linked to the murder of an individual named Douglas and the subsequent investigation into the death of Colonel Barclay. Central to this narrative are the Manor House, where the events unfolded, and the intricate relationships formed as a result of these incidents. This atmosphere of grief and inquiry shapes the community's dynamics and underscores the ongoing tensions rooted in a historical context marked by the Civil War.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MANOR HOUSE",
+      "label": "MANOR HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 16,
+      "frequency": 2,
+      "description": "The Manor House is a historically significant residence located in the village of Birlstone. Recently, it was occupied by John Douglas and his wife, marking a new chapter in its long-standing history. The Manor House is not just noteworthy for its architectural charm and regional significance; it also serves as the central location for an ongoing investigation. This investigation is tied to a troubling business that has emerged within its confines, adding a layer of intrigue to the property's n..."
+    },
+    {
+      "id": "TRAGEDY",
+      "label": "TRAGEDY",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 5,
+      "description": "The term \"TRAGEDY\" encompasses a series of interconnected events that have caused significant distress and turmoil among the characters involved. At the heart of this tragedy lies the murder of an individual named Douglas, which is described as a terrible incident that has deeply affected those in the vicinity. This tragic event has contributed to a broader atmosphere of grief, influencing the interactions and relationships among the characters as they navigate their new reality.\n\nAdditionally,..."
+    },
+    {
+      "id": "CIVIL WAR",
+      "label": "CIVIL WAR",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 4,
+      "description": "The Civil War is a pivotal historical event in U.S. history that had profound implications for the nation, particularly following its conclusion in 1865. This conflict, which was fought primarily over the issues of slavery and states' rights, led to significant social and political changes in the United States. Among its consequences was the formation of the Ku Klux Klan by some ex-Confederate soldiers, an organization that emerged as a response to the Reconstruction efforts and aimed to mainta..."
+    },
+    {
+      "id": "NARROW WINDOW",
+      "label": "NARROW WINDOW",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The narrow window of the Manor House is crucial in the investigation as it was speculated as a potential escape route for the murderer."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MANOR HOUSE",
+      "target": "TRAGEDY",
+      "weight": 9.0,
+      "description": "The tragedy occurred within the Manor House, making it a central location to understand the events"
+    },
+    {
+      "source": "MANOR HOUSE",
+      "target": "CIVIL WAR",
+      "weight": 4.0,
+      "description": "The Manor House is connected to the Civil War through historical events related to the concealment of Charles, linking it to significant past occurrences."
+    },
+    {
+      "source": "NARROW WINDOW",
+      "target": "MANOR HOUSE",
+      "weight": 1.0,
+      "description": "The narrow window is part of the Manor House's structure and is significant for understanding the circumstances of the murder"
+    }
+  ]
+}

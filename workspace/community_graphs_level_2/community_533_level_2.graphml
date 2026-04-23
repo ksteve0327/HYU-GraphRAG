@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CAPTAIN MORSTAN">
+      <data key="d0">CAPTAIN MORSTAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">22</data>
+      <data key="d3">7</data>
+      <data key="d4">Captain Morstan is a pivotal character in the narrative, primarily known as the father of Mary Morstan. He served as an officer in an Indian regiment and mysteriously vanished in London in December 1878. His disappearance is shrouded in intrigue and is a central element of the story, as it leads to various conflicts, notably over treasure and suspicions of murder. 
+
+Captain Morstan’s death, while it initially remains ambiguous, triggers a chain of events that profoundly impacts the lives of sev...</data>
+    </node>
+    <node id="LANGHAM HOTEL">
+      <data key="d0">LANGHAM HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">The Langham Hotel is a prestigious establishment located in London, recognized for its luxurious accommodations and notable clientele. The hotel serves as a significant setting within various narratives, particularly those involving key characters and events.
+
+In the context of the storyline, it is noted that Mr. Green, specifically Philip Green, is currently staying at the Langham Hotel. His presence at this venue is tied to important meetings focused on Lady Frances. Additionally, the hotel h...</data>
+    </node>
+    <node id="LAL CHOWDAR">
+      <data key="d0">LAL CHOWDAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Lal Chowdar is depicted as a steadfast and loyal servant in the narrative, celebrated for his unwavering dedication and helpfulness, especially in critical circumstances surrounding a death. His character is primarily associated with Major John Sholto, who is referenced as deceased during the course of the story. Chowdar's loyalty is particularly highlighted in moments of crisis, illustrating his commitment not just to Major Sholto, but also to the narrator. This sense of fidelity and reliabili...</data>
+    </node>
+    <node id="INDIAN TREASURE">
+      <data key="d0">INDIAN TREASURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Indian treasure refers to the mysterious wealth that plays a central role in the plot, being linked to Captain Morstan and a series of tragic events.</data>
+    </node>
+    <node id="THE SIGN OF THE FOUR">
+      <data key="d0">THE SIGN OF THE FOUR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sign of the Four is a mysterious phrase associated with the events surrounding the treasure and the death of Captain Morstan."</data>
+    </node>
+    <node id="UPPER NORWOOD">
+      <data key="d0">UPPER NORWOOD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">3</data>
+      <data key="d4">Upper Norwood is a notable location associated with Major John Sholto, a retired officer of the 34th Bombay Infantry. After his time in the Indian army, Major Sholto took up residence in Upper Norwood. This area is significant not only for its connection to Major Sholto but also as the site of Pondicherry Lodge, further cementing its importance in the context of the narrative surrounding Sholto. As a close friend of Captain Morstan, Major Sholto may hold critical information regarding Captain M...</data>
+    </node>
+    <node id="LUGGAGE">
+      <data key="d0">LUGGAGE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The luggage belonging to Captain Morstan remained at the Langham Hotel, containing personal items and curios from the Andaman Islands, which are integral to the investigation.</data>
+    </node>
+    <node id="LIEUTENANT BROMLEY BROWN">
+      <data key="d0">LIEUTENANT BROMLEY BROWN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lieutenant Bromley Brown is an officer who participates in the card games with Major Sholto and Captain Morstan.</data>
+    </node>
+    <edge source="CAPTAIN MORSTAN" target="INDIAN TREASURE">
+      <data key="d5">10.0</data>
+      <data key="d6">The Indian treasure is directly linked to Captain Morstan's death and the subsequent investigation surrounding it</data>
+    </edge>
+    <edge source="CAPTAIN MORSTAN" target="LAL CHOWDAR">
+      <data key="d5">8.0</data>
+      <data key="d6">Lal Chowdar witnessed the quarrel between the narrator and Captain Morstan and offered to help conceal the body</data>
+    </edge>
+    <edge source="CAPTAIN MORSTAN" target="LANGHAM HOTEL">
+      <data key="d5">7.0</data>
+      <data key="d6">Captain Morstan last stayed at the Langham Hotel before his mysterious disappearance</data>
+    </edge>
+    <edge source="CAPTAIN MORSTAN" target="LUGGAGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Captain Morstan's luggage remained at the Langham Hotel after his disappearance, containing potential clues</data>
+    </edge>
+    <edge source="CAPTAIN MORSTAN" target="UPPER NORWOOD">
+      <data key="d5">5.0</data>
+      <data key="d6">Captain Morstan was friends with Major Sholto, who resides in Upper Norwood, suggesting a connection to his case</data>
+    </edge>
+    <edge source="CAPTAIN MORSTAN" target="LIEUTENANT BROMLEY BROWN">
+      <data key="d5">5.0</data>
+      <data key="d6">Captain Morstan and Lieutenant Bromley Brown are involved in the same social group of officers in the Andamans</data>
+    </edge>
+    <edge source="CAPTAIN MORSTAN" target="THE SIGN OF THE FOUR">
+      <data key="d5">1.0</data>
+      <data key="d6">Captain Morstan's mysterious death and the phrase 'The Sign of the Four' are central to the unfolding mystery</data>
+    </edge>
+  </graph>
+</graphml>

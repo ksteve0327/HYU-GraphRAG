@@ -1,0 +1,105 @@
+{
+  "community": 346,
+  "level": 2,
+  "parent": 81,
+  "size": 7,
+  "title": "The Criminal Network of Professor Moriarty",
+  "summary": "This report examines the intertwined relationships and significant activities associated with Professor Moriarty and his criminal organization. Key entities such as Moriarty, his gang, and affiliated individuals highlight the depth of criminal influence and the resulting implications on society, significantly through their connections to law enforcement and financial institutions.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "MORIARTY",
+      "label": "MORIARTY",
+      "type": "PERSON",
+      "degree": 19,
+      "frequency": 9,
+      "description": "Professor Moriarty is a fictional character created by Arthur Conan Doyle, recognized as the arch-nemesis of the renowned detective Sherlock Holmes. He is depicted as a criminal mastermind of exceptional intellect, operating at a high intellectual level that poses a significant threat to Holmes and his investigative pursuits. Moriarty's character is characterized by a sophisticated criminal organization, which he controls through a vast network of illegal activities. His principled ruthlessness..."
+    },
+    {
+      "id": "SUSSEX",
+      "label": "SUSSEX",
+      "type": "GEO",
+      "degree": 9,
+      "frequency": 11,
+      "description": "Sussex is a prominent geographical region in England that serves as the backdrop for a series of intriguing events, particularly those involving a detective's investigation and the peculiar behavior of a Peruvian lady. This county is characterized by its winding lanes, rural landscapes, and scenic coastlines, which contribute to the picturesque quality of the area. Among the notable locations within Sussex are Forest Row, where the residence of Peter Carey, known as Woodman's Lee, is situated, ..."
+    },
+    {
+      "id": "COLONEL SEBASTIAN MORAN",
+      "label": "COLONEL SEBASTIAN MORAN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 4,
+      "description": "Colonel Sebastian Moran is a significant character in the literary works featuring Sherlock Holmes, primarily recognized as one of the prominent antagonists who attempted to assassinate the famed detective using an air-gun. A former officer of Her Majesty's Indian Army, Colonel Moran is distinguished not only by his exceptional marksmanship but also by his striking appearance, characterized by fierce eyes and a bristling moustache.\n\nIn the context of his role within the narrative, Colonel Moran..."
+    },
+    {
+      "id": "PARKER",
+      "label": "PARKER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Parker is a multifaceted individual with a diverse background that encompasses several distinct roles. He previously served as a manager at Coxon & Woodhouse, where he was recognized for his expertise in financial matters. His admiration for Hall Pycroft's financial abilities further highlights his appreciation for competency in this field, indicating that Parker values skill and proficiency in financial management.\n\nIn addition to his managerial capabilities, Parker is also identified as a gar..."
+    },
+    {
+      "id": "SWISS YOUTH",
+      "label": "SWISS YOUTH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Swiss youth is depicted as an agent working under Moriarty, who was never found again and was involved in the events unfolding with Holmes and Moriarty."
+    },
+    {
+      "id": "MORIARTY'S GANG",
+      "label": "MORIARTY'S GANG",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moriarty's gang is a criminal organization that Holmes aims to dismantle through his investigations."
+    },
+    {
+      "id": "DEUTSCHE BANK",
+      "label": "DEUTSCHE BANK",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Deutsche Bank is one of the financial institutions where Moriarty might have substantial wealth hidden in multiple accounts."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORIARTY",
+      "target": "COLONEL SEBASTIAN MORAN",
+      "weight": 9.0,
+      "description": "Colonel Sebastian Moran is the chief of staff for Professor Moriarty, acting as his right hand in criminal operations."
+    },
+    {
+      "source": "PARKER",
+      "target": "MORIARTY",
+      "weight": 8.0,
+      "description": "Parker is closely associated with Moriarty, who is characterized as both his bosom friend and a dangerous criminal. Their relationship underscores the depth of their partnership within the criminal underworld, where Parker actively engages in Moriarty's illicit activities. Together, they navigate a realm marked by danger and moral ambiguity, highlighting the complex dynamics of friendship and criminality. The bond between Parker and Moriarty is not only personal but also professional, as they c..."
+    },
+    {
+      "source": "MORIARTY'S GANG",
+      "target": "MORIARTY",
+      "weight": 8.0,
+      "description": "Moriarty's gang is led by Moriarty, and their criminal activities are a focal point in Holmes's investigations."
+    },
+    {
+      "source": "SUSSEX",
+      "target": "MORIARTY",
+      "weight": 6.0,
+      "description": "Sussex is the area where Moriarty's criminal activities are being investigated, highlighting the geographic link to his operations."
+    },
+    {
+      "source": "MORIARTY",
+      "target": "DEUTSCHE BANK",
+      "weight": 5.0,
+      "description": "Moriarty may have hidden wealth in Deutsche Bank, indicating a connection between his financial operations and criminal activities."
+    },
+    {
+      "source": "MORIARTY",
+      "target": "SWISS YOUTH",
+      "weight": 3.0,
+      "description": "The Swiss youth was one of the agents hired by Moriarty and thus directly linked to his criminal activities."
+    }
+  ]
+}

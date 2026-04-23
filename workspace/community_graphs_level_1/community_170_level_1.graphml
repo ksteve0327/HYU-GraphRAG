@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CHARLINGTON HALL">
+      <data key="d0">CHARLINGTON HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Charlington Hall is a notable residence situated near Farnham, adjacent to Charlington Heath and alongside the road traveled by the narrator. This location serves as a focal point in a current investigation, as it is suspected that an individual involved in the mystery may have sought refuge at Charlington Hall. The hall was not available for summer rental, as it has been leased to a tenant identified as Mr. Williamson. 
+
+Given its strategic position and relevance to the investigation, Charling...</data>
+    </node>
+    <node id="MR. CARRUTHERS">
+      <data key="d0">MR. CARRUTHERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Carruthers is a wealthy individual noted for his interest in the female protagonist of the narrative. He is affiliated with the Midland Electrical Company and plays a significant role in the story. In addition to his business pursuits, Mr. Carruthers is also the employer of the narrator, which situates him in a position of authority and influence. However, his professional life is marked by complications, as he is described as being involved in a strained situation with a client, suggesting...</data>
+    </node>
+    <node id="MR. WOODLEY">
+      <data key="d0">MR. WOODLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Woodley is a gentleman known for his red moustache and presence at the Hall, often described as odious and hideous.</data>
+    </node>
+    <node id="FARNHAM">
+      <data key="d0">FARNHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Farnham is a significant town in England that serves as a pivotal setting for various events within the narrative. It is notably where Charlington Hall is situated, marking it as a central point in the investigation being conducted by the characters involved. Additionally, Farnham is mentioned as the locality near Surrey where Violet Smith conducts her music lessons, further emphasizing its role in the storyline.
+
+The town of Farnham also plays an important part in the unfolding of the plot, as...</data>
+    </node>
+    <node id="MR. WILLIAMSON">
+      <data key="d0">MR. WILLIAMSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Williamson is the elderly gentleman who is currently renting and serves as the tenant of Charlington Hall.</data>
+    </node>
+    <node id="GARRULOUS LANDLORD">
+      <data key="d0">GARRULOUS LANDLORD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The garrulous landlord is the character who provided information about Mr. Williamson and Charlington Hall to Sherlock Holmes.</data>
+    </node>
+    <node id="MIDLAND ELECTRICAL COMPANY">
+      <data key="d0">MIDLAND ELECTRICAL COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Midland Electrical Company is the employer of the female protagonist's fiancé, Cyril.</data>
+    </node>
+    <node id="SOUTH AFRICAN GOLD SHARES">
+      <data key="d0">SOUTH AFRICAN GOLD SHARES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">South African gold shares are mentioned as an interest of Mr. Carruthers, indicating his investment activities.</data>
+    </node>
+    <node id="CYCLES">
+      <data key="d0">CYCLES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The act of cycling is portrayed in the text, with a cyclist following a young lady to Charlington Hall.</data>
+    </node>
+    <node id="HEATH">
+      <data key="d0">HEATH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The heath surrounding Charlington Hall is described as being open and picturesque, providing context to the setting of the investigation.</data>
+    </node>
+    <node id="LONDON HOUSE-AGENT">
+      <data key="d0">LONDON HOUSE-AGENT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The London house-agent is a representative dealing with rentals, including Charlington Hall.</data>
+    </node>
+    <node id="CLERICAL AGENCY">
+      <data key="d0">CLERICAL AGENCY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The clerical agency is involved in inquiries about Mr. Williamson's past and his potential status as a clergyman.</data>
+    </node>
+    <edge source="CHARLINGTON HALL" target="MR. WILLIAMSON">
+      <data key="d5">15.0</data>
+      <data key="d6">Mr. Williamson is the tenant of Charlington Hall, where he is responsible for renting the property.</data>
+    </edge>
+    <edge source="CHARLINGTON HALL" target="FARNHAM">
+      <data key="d5">4.0</data>
+      <data key="d6">Farnham is mentioned as a point of reference and is near Charlington Hall, where suspicious activities might lead</data>
+    </edge>
+    <edge source="CHARLINGTON HALL" target="CYCLES">
+      <data key="d5">6.0</data>
+      <data key="d6">The cycling event occurs as the young lady and the man interact on the way to Charlington Hall.</data>
+    </edge>
+    <edge source="CHARLINGTON HALL" target="LONDON HOUSE-AGENT">
+      <data key="d5">6.0</data>
+      <data key="d6">The London house-agent represents the rental affairs of Charlington Hall.</data>
+    </edge>
+    <edge source="CHARLINGTON HALL" target="MR. WOODLEY">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Woodley is known to be a regular visitor at Charlington Hall, indicating his relationship to the location.</data>
+    </edge>
+    <edge source="CHARLINGTON HALL" target="GARRULOUS LANDLORD">
+      <data key="d5">5.0</data>
+      <data key="d6">The garrulous landlord is knowledgeable about Charlington Hall and its tenants, including Mr. Williamson.</data>
+    </edge>
+    <edge source="CHARLINGTON HALL" target="HEATH">
+      <data key="d5">1.0</data>
+      <data key="d6">The heath is a geographical feature surrounding Charlington Hall, relevant to the setting of the investigation.</data>
+    </edge>
+    <edge source="MR. CARRUTHERS" target="MIDLAND ELECTRICAL COMPANY">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Carruthers takes an interest in the female protagonist and is connected to her fiancé who works at the Midland Electrical Company</data>
+    </edge>
+    <edge source="MR. CARRUTHERS" target="MR. WOODLEY">
+      <data key="d5">3.0</data>
+      <data key="d6">Mr. Woodley had a long talk with Mr. Carruthers, which seemed to have excited him afterwards</data>
+    </edge>
+    <edge source="MR. CARRUTHERS" target="SOUTH AFRICAN GOLD SHARES">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Carruthers is deeply interested in South African gold shares, indicating his financial interests</data>
+    </edge>
+    <edge source="MR. WILLIAMSON" target="GARRULOUS LANDLORD">
+      <data key="d5">6.0</data>
+      <data key="d6">The garrulous landlord provided information about Mr. Williamson during the conversation with Sherlock Holmes.</data>
+    </edge>
+    <edge source="MR. WILLIAMSON" target="CLERICAL AGENCY">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Williamson has a history that involves a clerical agency, indicating his past may be related to clerical work.</data>
+    </edge>
+  </graph>
+</graphml>

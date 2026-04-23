@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DOUGLAS">
+      <data key="d0">DOUGLAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">52</data>
+      <data key="d3">17</data>
+      <data key="d4">Douglas is a complex character enveloped in a murder mystery that intertwines themes of ambition, jealousy, and hidden pasts. He is depicted as a wealthy bachelor and a country gentleman residing at Birlstone Manor House. Despite his outward success, Douglas harbors a mysterious past that includes a five-year period spent in California, where he was involved in mining activities. This emigration hints at potential troubles and jealousy that may have compromised his safety.
+
+His character takes ...</data>
+    </node>
+    <node id="CECIL BARKER">
+      <data key="d0">CECIL BARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">8</data>
+      <data key="d4">Cecil Barker is a multifaceted character in the narrative, engaged in a complex emotional journey as he navigates the circumstances surrounding a murder investigation. He is notably present at the scene of the crime, where he discovers the body of Mr. Douglas, signaling his central role in the unfolding drama. Barker's demeanor is initially described as menacing, as he holds a lamp, which suggests an intense involvement in the dark and suspenseful events at hand.
+
+As the investigation progresse...</data>
+    </node>
+    <node id="MR. BARKER">
+      <data key="d0">MR. BARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Barker is depicted as a multifaceted character within the narrative. He serves not only as a friend but also as a rival to the renowned detective Sherlock Holmes. His involvement in the story is notably highlighted when he is hired by the family of Dr. Ray Ernest to conduct investigations related to their concerns, suggesting that he possesses a level of investigative skill that offers a counterpoint to Holmes's methods.
+
+Additionally, Mr. Barker plays a pivotal role in the emotional landsc...</data>
+    </node>
+    <node id="AMERICA">
+      <data key="d0">AMERICA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">8</data>
+      <data key="d4">America is a significant country within the context of the narrative, serving as a backdrop for various critical events and character developments. It is described as a potential escape location for a gang involved in a murder case, indicating its relevance in the unfolding drama. The gang's connection to America suggests a layer of complexity regarding crime and safety within the country.
+
+Additionally, America is associated with Gorgiano’s feared reputation and immense power, further solidify...</data>
+    </node>
+    <node id="SECRET SOCIETY">
+      <data key="d0">SECRET SOCIETY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A clandestine group theorized to be involved in Mr. Douglas's murder, indicated by the mysterious card left at the crime scene.</data>
+    </node>
+    <node id="CALIFORNIA">
+      <data key="d0">CALIFORNIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">California is a state located on the west coast of the United States, renowned for its diverse geography, which includes mountains, beaches, and significant natural resources. It is historically significant due to its role in the mining industry, particularly during the Gold Rush era. 
+
+John Douglas is notably linked to California, having experienced a tumultuous period in the state where he was pursued by his enemies. This challenging chapter in his life prompted him to relocate elsewhere. Des...</data>
+    </node>
+    <node id="WEDDING RING">
+      <data key="d0">WEDDING RING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The wedding ring plays a pivotal role in the narrative surrounding Douglas's murder, serving as a significant symbol of suspicion and guilt. Its presence at the crime scene is critical to the ongoing investigation, as it was discovered near the location of the murder. The ring's implications extend beyond mere physical evidence, as it is central to unraveling the plot and understanding the motivations of the characters involved. The investigation considers the wedding ring not only as a crucial...</data>
+    </node>
+    <node id="JANUARY 6TH">
+      <data key="d0">JANUARY 6TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">January 6th is the date on which the murder of Douglas occurred.</data>
+    </node>
+    <node id="DR. WOOD">
+      <data key="d0">DR. WOOD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Wood is a general practitioner who was called to the scene of the murder.</data>
+    </node>
+    <node id="WEALTH">
+      <data key="d0">WEALTH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Referring to Douglas's considerable wealth, which is noted in the text.</data>
+    </node>
+    <node id="WESTVILLE ARMS">
+      <data key="d0">WESTVILLE ARMS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Westville Arms is the inn where Mr. Holmes and Dr. Watson stayed while investigating the murder.</data>
+    </node>
+    <node id="PENNSYLVANIA SMALL ARMS COMPANY">
+      <data key="d0">PENNSYLVANIA SMALL ARMS COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Pennsylvania Small Arms Company is an American firearms manufacturer, linked to the investigation due to a weapon found at the scene.</data>
+    </node>
+    <node id="TYPHOID">
+      <data key="d0">TYPHOID</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Typhoid is a significant illness in the context of Douglas's life, notably cited as the cause of death for his first wife. This tragic event is a pivotal moment in Douglas's past, providing important background information about his experiences and shaping his subsequent actions and perspectives. The impact of his first wife's death due to typhoid underscores the disease's historical relevance and the personal hardships faced by individuals affected by it.</data>
+    </node>
+    <node id="LUCERNE">
+      <data key="d0">LUCERNE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lucerne is another location in Italy indicated by labels on the trunks found at The Three Gables.</data>
+    </node>
+    <edge source="DOUGLAS" target="CECIL BARKER">
+      <data key="d5">20.0</data>
+      <data key="d6">Cecil Barker is a significant figure in the investigation surrounding the death of John Douglas. As a friend of Douglas, Barker not only maintains personal ties but also plays a crucial role in uncovering details about the circumstances of Douglas's demise. His involvement in the case is multifaceted; he keeps track of developments and shares updates regarding the ongoing situation. 
+
+Barker is actively engaged in the investigation, where he discovers important evidence that could provide insig...</data>
+    </edge>
+    <edge source="DOUGLAS" target="CALIFORNIA">
+      <data key="d5">15.0</data>
+      <data key="d6">Douglas is an individual who lived and worked in California for five years, making this state a significant location in his life. His experiences during this time are pivotal to his personal narrative, particularly regarding his past successes which play a central role in shaping his story. Furthermore, these accomplishments have contributed to various suspicions surrounding his life choices, indicating that his time in California was not only influential in a professional sense but also comple...</data>
+    </edge>
+    <edge source="DOUGLAS" target="DR. WOOD">
+      <data key="d5">9.0</data>
+      <data key="d6">Dr. Wood was called to examine the body of Douglas after the murder</data>
+    </edge>
+    <edge source="DOUGLAS" target="MR. BARKER">
+      <data key="d5">9.0</data>
+      <data key="d6">Mr. Barker had a close friendship with Douglas, having been partners in a mining venture in California</data>
+    </edge>
+    <edge source="DOUGLAS" target="WEALTH">
+      <data key="d5">8.0</data>
+      <data key="d6">Douglas is characterized as a man of considerable wealth</data>
+    </edge>
+    <edge source="DOUGLAS" target="SECRET SOCIETY">
+      <data key="d5">8.0</data>
+      <data key="d6">Douglas believes a secret society is after him, which he hints to Mr. Barker during their conversations</data>
+    </edge>
+    <edge source="DOUGLAS" target="AMERICA">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Douglas made his wealth in America, which is significant to understanding his character.</data>
+    </edge>
+    <edge source="DOUGLAS" target="WEDDING RING">
+      <data key="d5">7.0</data>
+      <data key="d6">The wedding ring is mentioned as an item of interest regarding the murder of Douglas.</data>
+    </edge>
+    <edge source="DOUGLAS" target="PENNSYLVANIA SMALL ARMS COMPANY">
+      <data key="d5">6.0</data>
+      <data key="d6">The weapon linked to Mr. Douglas’s murder is identified as one manufactured by Pennsylvania Small Arms Company</data>
+    </edge>
+    <edge source="DOUGLAS" target="TYPHOID">
+      <data key="d5">2.0</data>
+      <data key="d6">Douglas experienced a significant personal tragedy when his first wife died of typhoid. This event not only marked a pivotal moment in his life but also deeply influenced his motivations and actions thereafter. The loss of his wife has become an integral part of his narrative, shaping his character and possibly driving his future decisions. The impact of her death lingers in Douglas's life, as it highlights the emotional weight of his past and underscores the thematic connections between person...</data>
+    </edge>
+    <edge source="DOUGLAS" target="JANUARY 6TH">
+      <data key="d5">1.0</data>
+      <data key="d6">The murder of Douglas occurred on January 6th</data>
+    </edge>
+    <edge source="DOUGLAS" target="WESTVILLE ARMS">
+      <data key="d5">1.0</data>
+      <data key="d6">The investigation of Mr. Douglas's murder involves staying at the Westville Arms for the detectives.</data>
+    </edge>
+    <edge source="DOUGLAS" target="LUCERNE">
+      <data key="d5">1.0</data>
+      <data key="d6">The belongings belonging to Douglas have labels indicating they originated from Lucerne.</data>
+    </edge>
+  </graph>
+</graphml>

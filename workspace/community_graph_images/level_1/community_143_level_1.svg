@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Investigation into John Straker&#x27;s Circumstances</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 143 · Original size 3 · Nodes 3 · Edges 2</text>
+  <text x="82" y="160" class="summary">The community centers around the investigation into the disappearance and subsequent death of John Straker. Key entities include Mrs. Straker, his wife who is deeply concerned about his wellbeing, Straker himself who is a character involved in the inquiry, an...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="1210.00" x2="962.64" y2="734.83" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="90.00" y1="180.00" x2="962.64" y2="734.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /></g>
+  <g><g><title>MRS. STRAKER | PERSON | degree 4 | Mrs. Straker is the wife of John Straker, who has recently been reported deceased. She has expressed significant concern for her husband&#x27;s safety following his failure to return home. Her anxiety regarding his whereabouts has drawn attention in the ongoing investigation into his disappearance and subsequent death. As the investigation unfolds, Mrs. Straker is recognized as a key figure, providing insight into her husband&#x27;s life and the events leading up to his demise, which may be critical in u...</title><circle cx="1710.00" cy="1210.00" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>STRKER | PERSON | degree 4 | Straker is a character associated with an inquest and has served Colonel Ross.</title><circle cx="962.64" cy="734.83" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TIN BOX | ORGANIZATION | degree 1 | The tin box is a container used to store Straker&#x27;s belongings that were examined during the investigation.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1729.39" y="1214.00" class="label">MRS. STRAKER</text><text x="981.56" y="738.83" class="label">STRKER</text></g>
+</svg>

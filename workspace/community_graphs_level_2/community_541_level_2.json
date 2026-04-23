@@ -1,0 +1,35 @@
+{
+  "community": 541,
+  "level": 2,
+  "parent": 210,
+  "size": 2,
+  "title": "England and Italy: A Web of Intrigue",
+  "summary": "The community revolves around England and its relationship with Italy, highlighted by a secret treaty concerning naval operations in the Mediterranean and various narratives involving espionage and personal journeys. The interconnectedness of these nations is shaped by their cultural, historical, and strategic ties, especially in the context of military readiness and societal norms.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ENGLAND",
+      "label": "ENGLAND",
+      "type": "GEO",
+      "degree": 13,
+      "frequency": 15,
+      "description": "England is a country central to various narratives, encompassing themes of military readiness, societal norms, espionage, and personal journeys. It is discussed in the context of potential involvement in a conflict, highlighting its military standing and strategic considerations, including a secret treaty with Italy concerning naval operations in the Mediterranean.\n\nIn literature, England serves as a backdrop where significant character actions unfold. For instance, Mrs. Hilton Cubitt fled from..."
+    },
+    {
+      "id": "ITALY",
+      "label": "ITALY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Italy is a country that is party to a secret treaty with England regarding naval positioning in the Mediterranean."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ENGLAND",
+      "target": "ITALY",
+      "weight": 7.0,
+      "description": "England and Italy have entered into a secret treaty defining naval strategies and alliances"
+    }
+  ]
+}

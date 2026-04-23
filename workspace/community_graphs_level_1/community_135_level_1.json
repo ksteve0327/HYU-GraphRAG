@@ -1,0 +1,279 @@
+{
+  "community": 135,
+  "level": 1,
+  "parent": 9,
+  "size": 16,
+  "title": "Political Intrigue of Lady Hilda Trelawney Hope",
+  "summary": "The community is centered around Lady Hilda Trelawney Hope and her ties to a critical political scandal involving a missing document that could impact her marriage and her husband's political career. Key figures such as Trelawney Hope, the Prime Minister, and other political entities are deeply intertwined in this complex scenario, highlighting the potential implications for national security and political stability.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "TRELWANEY HOPE",
+      "label": "TRELWANEY HOPE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Trelawney Hope is a notable figure characterized by his dual roles in both personal and professional spheres. He is the husband of Lady Hilda, and his response to a particular letter holds significant implications for their relationship, suggesting that their personal dynamic is fraught with potential conflict or tension. \n\nIn addition to his personal life, Mr. Trelawney Hope serves as the Right Honourable Secretary for European Affairs. In this capacity, he plays a critical role in \"The Advent..."
+    },
+    {
+      "id": "EUROPEAN SECRETARY",
+      "label": "EUROPEAN SECRETARY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "The European Secretary is a prominent political figure with significant responsibilities pertaining to national security. Recently, the Secretary has expressed serious concerns over the loss of a crucial state document, highlighting the potential implications for national security and the need for immediate investigation. Despite this alarming situation, the European Secretary has also shown excitement regarding developments related to the ongoing incident, suggesting that there may be promisin..."
+    },
+    {
+      "id": "PRIME MINISTER",
+      "label": "PRIME MINISTER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 4,
+      "description": "The Prime Minister is a pivotal character in the narrative, acting as a political leader deeply involved in a pressing situation. He is portrayed as a figure of authority who provides counsel to other key characters, specifically advising Lord Bellinger and Trelawney Hope against informing the police about a missing document, suggesting a strategic approach to potentially sensitive matters. This underscores his awareness of the political implications of such revelations.\n\nAdditionally, the Prim..."
+    },
+    {
+      "id": "PREMIER",
+      "label": "PREMIER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "The Premier is a high-ranking official who plays a crucial role in leading government discussions, particularly in relation to pressing issues such as the missing document and the potential for war. This position holds significant authority and responsibility, especially as the Premier oversees various government operations. Recently, the Premier has expressed distress over the loss of a confidential letter, indicating that the situation is causing concern at the highest levels of government. F..."
+    },
+    {
+      "id": "LADY HILDA TRELAWNEY HOPE",
+      "label": "LADY HILDA TRELAWNEY HOPE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Lady Hilda Trelawney Hope is a prominent figure linked to a scandal involving a significant letter. She is deeply concerned about the implications of this event for her life and her husband’s political career. As the lovely youngest daughter of the Duke of Belminster, her status adds weight to the circumstances surrounding the unfolding drama. The mysterious disappearance of a crucial paper has become a source of anxiety for Lady Hilda, further complicating her situation as she navigates the ch..."
+    },
+    {
+      "id": "LADY HILDA",
+      "label": "LADY HILDA",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Lady Hilda is a woman in distress, concerned about a letter that could jeopardize her marriage to her husband."
+    },
+    {
+      "id": "LUCAS",
+      "label": "LUCAS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Lucas is a pivotal character involved in the exchange of a significant document, which plays a crucial role in the unfolding narrative. He is directly associated with a struggle that emerges from this exchange, indicating his importance to the central conflict. Additionally, Lucas holds a letter penned by Lady Hilda, which he strategically uses as leverage against her. This key possession not only underscores his influence in the situation but also highlights the tension in their relationship. ..."
+    },
+    {
+      "id": "LORD BELLINGER",
+      "label": "LORD BELLINGER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Lord Bellinger is a significant character in the narrative, recognized for his roles in both diplomatic matters and political leadership. He has served as the Premier of Britain twice, underscoring his prominence in the government and his involvement in critical decision-making processes. This stature positions him as a figure of considerable influence.\n\nIn the story, Lord Bellinger finds himself in a predicament that compels him to seek the assistance of the renowned detective Sherlock Holmes...."
+    },
+    {
+      "id": "DESPATCH-BOX",
+      "label": "DESPATCH-BOX",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The despatch-box is a location where important documents are stored, which Lady Hilda accessed under duress."
+    },
+    {
+      "id": "CABINET",
+      "label": "CABINET",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Cabinet consists of senior officials who advise the Premier and are privy to state secrets, including the existence of a crucial letter."
+    },
+    {
+      "id": "STATE SECRET",
+      "label": "STATE SECRET",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The event pertains to the loss of a state secret that could have significant political ramifications and could provoke international tension."
+    },
+    {
+      "id": "FOREIGN POTENTATE",
+      "label": "FOREIGN POTENTATE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The foreign potentate is a political leader who has expressed concerns regarding colonial developments in England and authored the urgent letter that has gone missing."
+    },
+    {
+      "id": "TRELAWNEY HOPE",
+      "label": "TRELAWNEY HOPE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Trelawney Hope is an individual involved in the case who is distressed about the loss of a critical document."
+    },
+    {
+      "id": "EUROPEAN AFFAIRS",
+      "label": "EUROPEAN AFFAIRS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Secretary for European Affairs refers to a governmental department responsible for relations with other European nations, represented by Trelawney Hope in the story."
+    },
+    {
+      "id": "DUKE OF BELMINSTER",
+      "label": "DUKE OF BELMINSTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Duke of Belminster is the father of Lady Hilda Trelawney Hope, holding an influential position."
+    },
+    {
+      "id": "IMPULSIVE, LOVING GIRL",
+      "label": "IMPULSIVE, LOVING GIRL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lady Hilda reflects on her past self, describing herself as an impulsive, loving girl who wrote the letter before her marriage."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LUCAS",
+      "target": "LADY HILDA",
+      "weight": 9.0,
+      "description": "Lucas has leverage over Lady Hilda because he possesses an indiscreet letter that could harm her marriage"
+    },
+    {
+      "source": "PREMIER",
+      "target": "CABINET",
+      "weight": 9.0,
+      "description": "The Premier oversees the Cabinet, comprising members responsible for important state issues, including the management of confidential matters"
+    },
+    {
+      "source": "LADY HILDA TRELAWNEY HOPE",
+      "target": "TRELWANEY HOPE",
+      "weight": 8.0,
+      "description": "Lady Hilda is the wife of Trelwaney Hope, and their relationship is complicated by the events surrounding the letter."
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "CABINET",
+      "weight": 8.0,
+      "description": "The European Secretary is a member of the Cabinet, responsible for matters related to state secrets and public duty"
+    },
+    {
+      "source": "LORD BELLINGER",
+      "target": "TRELWANEY HOPE",
+      "weight": 7.0,
+      "description": "Lord Bellinger and Trelawney Hope consulted Sherlock Holmes for assistance regarding the disappearance of an important document"
+    },
+    {
+      "source": "LADY HILDA",
+      "target": "IMPULSIVE, LOVING GIRL",
+      "weight": 7.0,
+      "description": "Lady Hilda reflects on her previous self and the letter she wrote that threatens her marriage"
+    },
+    {
+      "source": "TRELWANEY HOPE",
+      "target": "LADY HILDA",
+      "weight": 7.0,
+      "description": "Trelawney Hope is Lady Hilda's husband, whose happiness is at stake due to the letter"
+    },
+    {
+      "source": "PREMIER",
+      "target": "TRELAWNEY HOPE",
+      "weight": 7.0,
+      "description": "The Premier is involved in the discussion regarding the consequences of the missing document, affecting Trelawney Hope"
+    },
+    {
+      "source": "PREMIER",
+      "target": "STATE SECRET",
+      "weight": 7.0,
+      "description": "The Premier expresses concern over the potential consequences of the state secret's loss"
+    },
+    {
+      "source": "PREMIER",
+      "target": "FOREIGN POTENTATE",
+      "weight": 6.0,
+      "description": "The Premier is concerned about the implications of the letter written by the foreign potentate, highlighting the tension between countries"
+    },
+    {
+      "source": "DUKE OF BELMINSTER",
+      "target": "LADY HILDA TRELAWNEY HOPE",
+      "weight": 6.0,
+      "description": "Lady Hilda is the daughter of the Duke of Belminster, indicating familial ties and potential influence"
+    },
+    {
+      "source": "LUCAS",
+      "target": "EUROPEAN SECRETARY",
+      "weight": 6.0,
+      "description": "Lucas may have established communications with the European Secretary’s household, which relates to the investigation"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "STATE SECRET",
+      "weight": 6.0,
+      "description": "The European Secretary is involved in the matter of the lost state secret and the potential fallout from its publication"
+    },
+    {
+      "source": "TRELWANEY HOPE",
+      "target": "EUROPEAN AFFAIRS",
+      "weight": 6.0,
+      "description": "Trelawney Hope, as Secretary for European Affairs, brings urgency to the document's recovery due to its international significance"
+    },
+    {
+      "source": "LADY HILDA",
+      "target": "DESPATCH-BOX",
+      "weight": 6.0,
+      "description": "Lady Hilda opened the despatch-box to steal a document that Lucas requested in exchange for her letter"
+    },
+    {
+      "source": "LORD BELLINGER",
+      "target": "PRIME MINISTER",
+      "weight": 6.0,
+      "description": "Lord Bellinger consulted the Prime Minister before turning to Sherlock Holmes for help"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "PRIME MINISTER",
+      "weight": 6.0,
+      "description": "The European Secretary and the Prime Minister collaborate on matters of politics and the investigation regarding the letter"
+    },
+    {
+      "source": "TRELWANEY HOPE",
+      "target": "PRIME MINISTER",
+      "weight": 5.0,
+      "description": "Trelawney Hope was acting on the advice of the Prime Minister concerning the missing document"
+    },
+    {
+      "source": "LUCAS",
+      "target": "DESPATCH-BOX",
+      "weight": 5.0,
+      "description": "Lucas is a central figure in a situation that involves the despatch-box, which is significant in their exchange of a letter. He specifically requested a document from the despatch-box, indicating that this item is crucial for the completion of their transaction. Additionally, it has been noted that the despatch-box contains a document that Lucas had been concealing. This reveals a deeper connection between Lucas and the despatch-box, highlighting his indirect involvement with it, as it serves a..."
+    },
+    {
+      "source": "PRIME MINISTER",
+      "target": "DESPATCH-BOX",
+      "weight": 5.0,
+      "description": "The Prime Minister is involved in the inquiry about the despatch-box and what it contains"
+    },
+    {
+      "source": "CABINET",
+      "target": "STATE SECRET",
+      "weight": 1.0,
+      "description": "The Cabinet members were informed about the state secret and are responsible for maintaining its confidentiality"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "FOREIGN POTENTATE",
+      "weight": 1.0,
+      "description": "The European Secretary is working to understand the ramifications of the foreign potentate's letter, which could affect international relations"
+    },
+    {
+      "source": "EUROPEAN SECRETARY",
+      "target": "DESPATCH-BOX",
+      "weight": 1.0,
+      "description": "The European Secretary is involved in the discussion regarding the contents and the importance of the despatch-box"
+    }
+  ]
+}

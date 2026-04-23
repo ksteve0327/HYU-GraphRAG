@@ -1,0 +1,119 @@
+{
+  "community": 213,
+  "level": 1,
+  "parent": 21,
+  "size": 8,
+  "title": "Rajah and the Indian Mutiny",
+  "summary": "The community centers around the figure of the Rajah, a ruler whose wealth and influence are challenged by the events of the Indian Mutiny. His relationships with the Sepoys, precious gems, and military figures like Colonel Greathead highlight the complex dynamics of power, trust, and rebellion during a transformative historical period.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "RAJAH",
+      "label": "RAJAH",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "The entity \"RAJAH\" refers to a ruler characterized by significant wealth and influence in his domain. Initially, the rajah is depicted as a figure of power who entrusts his jewels and treasures to Achmet, indicating a level of trust or dependency on Achmet's management of his wealth. However, the narrative takes a dramatic turn as the rajah is ultimately deposed and driven out of India, suggesting a loss of power and status.\n\nThis ruler's relationship with wealth is central to his identity, as ..."
+    },
+    {
+      "id": "INDIAN MUTINY",
+      "label": "INDIAN MUTINY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Historical context within which the events of the treasure and subsequent murder trial unfold, a significant uprising against British rule."
+    },
+    {
+      "id": "SEPOTS",
+      "label": "SEPOTS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Sepoys are soldiers in the army who support the rajah and the rebellion against the Company."
+    },
+    {
+      "id": "PEARL",
+      "label": "PEARL",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A valuable gem mentioned in relation to the treasures, specifically those set in the gold coronet."
+    },
+    {
+      "id": "COLONEL GREATHEAD",
+      "label": "COLONEL GREATHEAD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A military figure who led troops to Agra to clear the Pandies after the Indian mutiny."
+    },
+    {
+      "id": "EMERALD",
+      "label": "EMERALD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A type of precious stone counted among the treasures, indicating wealth and value."
+    },
+    {
+      "id": "RUBY",
+      "label": "RUBY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A precious gemstone mentioned in the treasure inventory."
+    },
+    {
+      "id": "SAPPHIRE",
+      "label": "SAPPHIRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A gemstone included in the treasure haul mentioned in the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COLONEL GREATHEAD",
+      "target": "INDIAN MUTINY",
+      "weight": 9.0,
+      "description": "Colonel Greathed's actions to clear the Pandies were significant military responses during the Indian mutiny."
+    },
+    {
+      "source": "RAJAH",
+      "target": "SEPOTS",
+      "weight": 6.0,
+      "description": "The rajah is involved with the Sepoys, aligning his interests with theirs in the rebellion against the Company"
+    },
+    {
+      "source": "EMERALD",
+      "target": "RAJAH",
+      "weight": 6.0,
+      "description": "The emeralds were part of the treasures associated with the rajah's possessions."
+    },
+    {
+      "source": "RUBY",
+      "target": "RAJAH",
+      "weight": 6.0,
+      "description": "The rubies counted among the treasures belonged to the rajah prior to his downfall."
+    },
+    {
+      "source": "SAPPHIRE",
+      "target": "RAJAH",
+      "weight": 6.0,
+      "description": "The sapphires mentioned in the treasure inventory are associated with the rajah."
+    },
+    {
+      "source": "RAJAH",
+      "target": "INDIAN MUTINY",
+      "weight": 5.0,
+      "description": "The rajah was deposed during the disruptions caused by the Indian mutiny, which altered the power dynamics at the time."
+    },
+    {
+      "source": "PEARL",
+      "target": "RAJAH",
+      "weight": 1.0,
+      "description": "The pearls included in the narrative were part of the rajah's riches."
+    }
+  ]
+}

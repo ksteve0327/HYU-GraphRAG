@@ -1,0 +1,311 @@
+{
+  "community": 164,
+  "level": 1,
+  "parent": 14,
+  "size": 20,
+  "title": "Conflicted Espionage: Von Bork and Allies",
+  "summary": "The community revolves around key figures in espionage, including Von Bork and Baron Von Herling, connected through intricate relationships and activities centered on intelligence operations. Their network is interlinked with various entities, such as law enforcement, family relations, and communication methods pertaining to their espionage efforts, showcasing a dynamic interplay of personal stakes and national duties.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "VON BORK",
+      "label": "VON BORK",
+      "type": "PERSON",
+      "degree": 25,
+      "frequency": 6,
+      "description": "Von Bork is a prominent German secret-service agent known for his exceptional skills in espionage, operating on behalf of the Kaiser. He has been stationed in a foreign country for four years, during which he has successfully engaged in various intelligence activities related to national security. His involvement in espionage and handling of sensitive information underlines the importance of his role in the ongoing conflict.\n\nDespite his talents and productive efforts in the field, Von Bork fin..."
+    },
+    {
+      "id": "EUROPE",
+      "label": "EUROPE",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 6,
+      "description": "Europe is a continent that plays a significant role in various contexts, particularly in relation to the characters and events described. It is noted that Douglas left Europe suddenly, suggesting a pivotal change in his life circumstances. This departure highlights the continent as a backdrop for personal transformations and decisions.\n\nAdditionally, Europe serves as a broader geographical context in discussions about criminal activities, particularly concerning threats posed by individuals suc..."
+    },
+    {
+      "id": "AMERICAN",
+      "label": "AMERICAN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The entity \"AMERICAN\" refers to an unspecified individual who has potentially played a significant role in influencing a woman's change of heart regarding a wedding. While precise details about this American remain undisclosed, the narrative suggests that this individual's presence or actions were impactful enough to alter her decision. Furthermore, there is an emphasis on the identity of this man, as he is distinctly characterized as an American within the context of the case. Despite the lack..."
+    },
+    {
+      "id": "STEINER",
+      "label": "STEINER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Steiner is a man who has recently been arrested and is currently being held in Portsmouth jail. His arrest has drawn attention due to his designation as a significant figure, as indicated by Von Bork, a key individual involved in espionage activities. The mention of Steiner in connection with Von Bork highlights his importance within the context of espionage operations, suggesting that his activities may have had implications for intelligence and security matters. This connection has elicited a..."
+    },
+    {
+      "id": "BARON VON HERLING",
+      "label": "BARON VON HERLING",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Baron Von Herling is the chief secretary of the legation accompanying Von Bork, noted for his political career and strong stature."
+    },
+    {
+      "id": "HOLLIS",
+      "label": "HOLLIS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Hollis is a character depicted as a man who experienced madness under pressure, particularly in high-stress situations. His struggles with mental instability are emphasized through the challenges he faced while conducting espionage tasks. The narrative illustrates Hollis's deterioration as he grapples with the intense demands of his role, ultimately leading to a mental breakdown. This portrayal highlights the psychological toll that such high-stakes activities can impose on individuals, especia..."
+    },
+    {
+      "id": "JACK JAMES",
+      "label": "JACK JAMES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jack James is an American citizen currently imprisoned in Portland due to legal issues in Britain."
+    },
+    {
+      "id": "GERMANY",
+      "label": "GERMANY",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Germany is a country that has played a significant role in the speaker's past dealings and investigations. It is not only seen as a pivotal location in the context of these dealings but also stands out as a potential place of origin for the speaker's father. Furthermore, Germany is viewed as a possible refuge, suggesting its importance as a safe haven or a point of connection to familial roots. Overall, Germany encompasses both a historical significance in the speaker's experiences and a person..."
+    },
+    {
+      "id": "CHECK",
+      "label": "CHECK",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The check is a financial document created by Von Bork as part of a transaction involving the release of a parcel, showcasing a business-related event."
+    },
+    {
+      "id": "BERLIN",
+      "label": "BERLIN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Berlin is the capital of Germany and where Von Bork is likely to return within the week."
+    },
+    {
+      "id": "AUGUST",
+      "label": "AUGUST",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The second of August refers to a significant date mentioned in the epilogue, marking a time of turmoil."
+    },
+    {
+      "id": "NAVAL SIGNALS",
+      "label": "NAVAL SIGNALS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An important category regarding naval communication codes that Von Bork is interested in collecting."
+    },
+    {
+      "id": "GREAT BRITAIN",
+      "label": "GREAT BRITAIN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Great Britain is a country connected to the international political tensions discussed in relation to the lost document."
+    },
+    {
+      "id": "AMERICAN CITIZEN",
+      "label": "AMERICAN CITIZEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A generic reference to individuals who have citizenship in the United States, including Jack James."
+    },
+    {
+      "id": "MARCONI",
+      "label": "MARCONI",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Marconi refers to the method of communication mentioned in the context of espionage and signals, developed by Guglielmo Marconi."
+    },
+    {
+      "id": "SEMAPHORE",
+      "label": "SEMAPHORE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Semaphore is a visual signaling system referred to in the conversation about communication methods for espionage."
+    },
+    {
+      "id": "LAMP CODE",
+      "label": "LAMP CODE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lamp code is another method of sending signals referenced in the context of espionage communications."
+    },
+    {
+      "id": "PORTSMOUTH JAIL",
+      "label": "PORTSMOUTH JAIL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Portsmouth jail is the place where Steiner and his papers are currently held."
+    },
+    {
+      "id": "COPS",
+      "label": "COPS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The term 'coppers' in the dialogue refers to police officers, indicating law enforcement involved in capturing Steiner."
+    },
+    {
+      "id": "COUNT VON UND ZU GRAFENSTEIN",
+      "label": "COUNT VON UND ZU GRAFENSTEIN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A relative of Von Bork's family whom the speaker saved from murder, linking historical connections among characters."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VON BORK",
+      "target": "STEINER",
+      "weight": 14.0,
+      "description": "Steiner and Von Bork are interconnected within the realm of espionage, where their actions and fates are intricately linked. Steiner is notably related to Von Bork, as his activities and potential capture evoke significant concern for Von Bork. This connection suggests that their operations might be intertwined, with Von Bork evidently viewing Steiner's wellbeing as crucial to their espionage missions. The concern expressed by Von Bork indicates not only a professional alliance but also highlig..."
+    },
+    {
+      "source": "VON BORK",
+      "target": "BERLIN",
+      "weight": 8.0,
+      "description": "Von Bork is expected to return to Berlin after his mission, linking his journey back home to his activities in England."
+    },
+    {
+      "source": "VON BORK",
+      "target": "NAVAL SIGNALS",
+      "weight": 8.0,
+      "description": "Von Bork wants to collect updated information on naval signals as part of his intelligence efforts."
+    },
+    {
+      "source": "STEINER",
+      "target": "PORTSMOUTH JAIL",
+      "weight": 8.0,
+      "description": "Steiner is currently imprisoned in Portsmouth Jail after being captured."
+    },
+    {
+      "source": "AMERICAN",
+      "target": "CHECK",
+      "weight": 7.0,
+      "description": "The American's demand for payment is tied to the check Von Bork writes, demonstrating a transactional relationship regarding a reward."
+    },
+    {
+      "source": "AMERICAN",
+      "target": "VON BORK",
+      "weight": 7.0,
+      "description": "The American has a tense negotiation with Von Bork about the terms of trust and payment regarding their operations, indicating a business partnership."
+    },
+    {
+      "source": "VON BORK",
+      "target": "BARON VON HERLING",
+      "weight": 7.0,
+      "description": "Baron Von Herling is in conversation with Von Bork, who is his colleague on a mission related to espionage."
+    },
+    {
+      "source": "EUROPE",
+      "target": "GREAT BRITAIN",
+      "weight": 6.0,
+      "description": "Great Britain is positioned in the broader European political situation concerning the lost document and impending conflict"
+    },
+    {
+      "source": "VON BORK",
+      "target": "GERMANY",
+      "weight": 6.0,
+      "description": "Von Bork's identity and actions are tied to Germany, emphasizing his national allegiance during the confrontation."
+    },
+    {
+      "source": "VON BORK",
+      "target": "EUROPE",
+      "weight": 6.0,
+      "description": "Von Bork's espionage activities are set against the backdrop of events and strategies occurring in Europe."
+    },
+    {
+      "source": "VON BORK",
+      "target": "COPS",
+      "weight": 6.0,
+      "description": "Von Bork expresses concern about the law enforcement's knowledge and tracking of his operations, connecting him to the police's involvement."
+    },
+    {
+      "source": "AMERICAN",
+      "target": "STEINER",
+      "weight": 6.0,
+      "description": "The American discusses the fate of Steiner with Von Bork, indicating that he is concerned about his colleague's capture."
+    },
+    {
+      "source": "HOLLIS",
+      "target": "VON BORK",
+      "weight": 6.0,
+      "description": "Hollis and Von Bork are engaged in a conversation about the risks and operations relating to Steiner."
+    },
+    {
+      "source": "HOLLIS",
+      "target": "STEINER",
+      "weight": 5.0,
+      "description": "Hollis refers to Steiner while discussing the implications of his capture with Von Bork, showing they are both involved in the same network."
+    },
+    {
+      "source": "VON BORK",
+      "target": "COUNT VON UND ZU GRAFENSTEIN",
+      "weight": 5.0,
+      "description": "Von Bork's family connections link him to the Count, indicating a personal stake in the revelations made."
+    },
+    {
+      "source": "VON BORK",
+      "target": "JACK JAMES",
+      "weight": 5.0,
+      "description": "Von Bork is involved in espionage operations, employing Jack James who is currently imprisoned"
+    },
+    {
+      "source": "VON BORK",
+      "target": "MARCONI",
+      "weight": 4.0,
+      "description": "Von Bork discusses methods of communication used in espionage, including Marconi's inventions"
+    },
+    {
+      "source": "VON BORK",
+      "target": "SEMAPHORE",
+      "weight": 4.0,
+      "description": "Von Bork references semaphore as a method used for signaling in espionage"
+    },
+    {
+      "source": "VON BORK",
+      "target": "HOLLIS",
+      "weight": 3.0,
+      "description": "Von Bork discusses Hollis's breakdown due to the pressures of espionage"
+    },
+    {
+      "source": "VON BORK",
+      "target": "LAMP CODE",
+      "weight": 1.0,
+      "description": "Von Bork mentions lamp code as part of the communication methods for espionage"
+    },
+    {
+      "source": "JACK JAMES",
+      "target": "AMERICAN CITIZEN",
+      "weight": 1.0,
+      "description": "Jack James is classified as an American citizen, tying him to the general description of American citizens"
+    },
+    {
+      "source": "VON BORK",
+      "target": "CHECK",
+      "weight": 1.0,
+      "description": "Von Bork draws up a check for the American as part of their negotiated transaction involving the parcel, indicating a financial relationship."
+    },
+    {
+      "source": "AUGUST",
+      "target": "VON BORK",
+      "weight": 1.0,
+      "description": "The events surrounding Von Bork occur during the significant and tumultuous August, suggesting a thematic connection."
+    }
+  ]
+}

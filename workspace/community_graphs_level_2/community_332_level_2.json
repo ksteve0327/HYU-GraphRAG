@@ -1,0 +1,75 @@
+{
+  "community": 332,
+  "level": 2,
+  "parent": 70,
+  "size": 4,
+  "title": "Complex Family Dynamics: Husbands, Nurses, and Vulnerable Children",
+  "summary": "The community revolves around intricate family relationships involving husbands, a nurse, and a child, highlighting themes of care, domestic abuse, and the struggle for safety amidst turmoil. The relationships among these entities illustrate the emotional stakes, conflicts, and responsibilities they navigate.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HUSBAND",
+      "label": "HUSBAND",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 6,
+      "description": "In the context of various narratives, the term \"husband\" encompasses multiple characters, each illustrating different facets of marriage and domestic life. In Arthur Conan Doyle's storytelling, one such husband is depicted as a man whose wife is visiting her mother, providing a glimpse into the commonplace elements of domestic life. This portrayal contrasts sharply with the character of Eugenia's husband, who embodies the darker aspects of marriage through his abusive behavior. His mistreatment..."
+    },
+    {
+      "id": "CHILD",
+      "label": "CHILD",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "The child is a crucial figure within the narrative, embodying various themes and relationships that highlight both vulnerability and familial connections. This child is specifically referred to as the son of Ferguson and Dolores, placing him at the center of significant concerns raised by his father, Ferguson, regarding a perilous incident. This situation becomes dire when the child becomes the victim of harmful actions perpetrated by a Peruvian lady, which includes blood being drawn from his n..."
+    },
+    {
+      "id": "NURSE",
+      "label": "NURSE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "The nurse plays a crucial role in the unfolding situation regarding the attempted theft. Notably, she was absent during the night when the theft occurred, which significantly influenced the dynamics of that event. Despite her absence at the time of the incident, the nurse's ongoing responsibilities include the care of the baby. Throughout her duties, she becomes increasingly suspicious of the mother's actions. This growing concern leads her to take the important step of reporting her observatio..."
+    },
+    {
+      "id": "PERUVIAN LADY",
+      "label": "PERUVIAN LADY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Peruvian lady is the wife of the gentleman mentioned in the letter; her foreign background plays a significant role in the situation described."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NURSE",
+      "target": "CHILD",
+      "weight": 10.0,
+      "description": "The nurse plays a vital role in the care and oversight of the child, whose safety is of paramount importance. This responsibility extends beyond basic healthcare, as the nurse is also charged with observing the mother’s suspicious behavior, which raises concerns regarding the child's well-being. The combination of attending to the needs of the child while monitoring the mother's actions underscores the nurse's crucial position in ensuring a safe environment. Therefore, the nurse's vigilance and..."
+    },
+    {
+      "source": "PERUVIAN LADY",
+      "target": "CHILD",
+      "weight": 10.0,
+      "description": "The Peruvian lady is directly involved in the harmful events affecting her own child"
+    },
+    {
+      "source": "HUSBAND",
+      "target": "CHILD",
+      "weight": 10.0,
+      "description": "The husband is the father of the child who is a direct victim of the mother's harmful actions"
+    },
+    {
+      "source": "PERUVIAN LADY",
+      "target": "HUSBAND",
+      "weight": 7.0,
+      "description": "The Peruvian lady is married to the gentleman who is deeply confused and troubled by her actions"
+    },
+    {
+      "source": "HUSBAND",
+      "target": "NURSE",
+      "weight": 6.0,
+      "description": "The husband learns about the nurse's suspicions regarding his wife’s treatment of their child"
+    }
+  ]
+}

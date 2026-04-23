@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 661 - Murder Investigations and Key Entities</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 661 - Murder Investigations and Key Entities</h1>
+    <div class="meta">Level 2 · Community 661 · Original size 10 · Rendered nodes 10 · Rendered edges 9 · Rank 9.00</div>
+    <p class="summary">The community is centered around multiple murder investigations, with key entities including locations of crimes, related objects, and individuals involved. Noteworthy elements such as the &#x27;Scene of the Crime,&#x27; &#x27;Murder,&#x27; and distinctive evidence like &#x27;Pills&#x27; and &#x27;Rache&#x27; highlight the intertwining connections and narratives surrounding these investigations.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 661, "level": 2, "parent": 295, "size": 10, "title": "Murder Investigations and Key Entities", "summary": "The community is centered around multiple murder investigations, with key entities including locations of crimes, related objects, and individuals involved. Noteworthy elements such as the 'Scene of the Crime,' 'Murder,' and distinctive evidence like 'Pills' and 'Rache' highlight the intertwining connections and narratives surrounding these investigations.", "rank": 9.0, "nodes": [{"id": "MURDER", "label": "MURDER", "type": "EVENT", "degree": 41, "frequency": 27, "description": "The entity \"MURDER\" serves as a central and recurring theme within a series of investigations highlighted in the descriptions. Notably, a murder was committed on the doorstep of Horace Harker, which sets into motion a series of events leading to deeper inquiries. The narrative explores several significant murders, including the shooting of Hilton Cubitt and the death of Young Cadogan West, both of which carry implications regarding potential guilt among various characters involved.\n\nThe afterma..."}, {"id": "SCENE OF THE CRIME", "label": "SCENE OF THE CRIME", "type": "EVENT", "degree": 4, "frequency": 1, "description": "A location where a crime occurred, specifically a high, dingy, narrow-chested house mentioned in the text."}, {"id": "CARPET", "label": "CARPET", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The carpet is a significant object in the crime scene, involved in the discovery of evidence related to the murder."}, {"id": "PILLS", "label": "PILLS", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The pills are substances that were analyzed by Sherlock Holmes to determine their nature and relevance to the murder case of Joseph Stangerson.<\/entity_description>"}, {"id": "DEAD MAN", "label": "DEAD MAN", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The unidentified individual who was murdered near Mr. Harker's residence, characterized by a gash in his throat."}, {"id": "RACHE", "label": "RACHE", "type": "EVENT", "degree": 1, "frequency": 2, "description": "RACHE refers to the German word for \"revenge,\" which plays a crucial role in the ongoing murder investigation. The significance of the term is heightened as it was inscribed at the crime scene, written in blood-red letters. This particular detail suggests that revenge is a potential motive behind the murder, offering investigators a poignant clue that may guide their inquiry into the circumstances surrounding the crime. The presence of such a powerful word, coupled with its visual representatio..."}, {"id": "SILVER", "label": "SILVER", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The stolen silver serves as the focus of the investigation and is central to the discussions between Holmes and Hopkins."}, {"id": "SCENE OF THE MURDER", "label": "SCENE OF THE MURDER", "type": "GEO", "degree": 1, "frequency": 1, "description": "The scene of the murder is described as a long, low stone house located in Forest Row, where key events regarding the case unfold."}, {"id": "SHEATH-KNIFE", "label": "SHEATH-KNIFE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The sheath-knife is a significant object found at the murder scene, identified by Mrs. Carey as belonging to her husband."}, {"id": "NEIGHBOURING HOTEL", "label": "NEIGHBOURING HOTEL", "type": "GEO", "degree": 1, "frequency": 1, "description": "A nearby hotel where the young man fled after committing the murder, it plays a role in the timeline of events following the crime."}], "edges": [{"source": "MURDER", "target": "DEAD MAN", "weight": 9.0, "description": "The dead man was found as a result of the murder that needs to be investigated further"}, {"source": "MURDER", "target": "SCENE OF THE CRIME", "weight": 9.0, "description": "The murder is the event that took place at the scene of the crime, which is being investigated."}, {"source": "CARPET", "target": "SCENE OF THE CRIME", "weight": 8.0, "description": "The carpet holds vital clues related to the murder at the crime scene as it was manipulated after the event."}, {"source": "SHEATH-KNIFE", "target": "MURDER", "weight": 8.0, "description": "The sheath-knife is directly associated with the murder, found at the scene where the victim was located."}, {"source": "RACHE", "target": "MURDER", "weight": 1.0, "description": "The word 'Rache' written at the crime scene suggests a motive of revenge linked to the murder case"}, {"source": "PILLS", "target": "MURDER", "weight": 1.0, "description": "The analysis of the pills relates directly to understanding the murder of Joseph Stangerson and identifying the killer."}, {"source": "MURDER", "target": "SILVER", "weight": 1.0, "description": "The stolen silver is associated with the murder because it is part of the ongoing investigation into the gang's activities."}, {"source": "SCENE OF THE MURDER", "target": "MURDER", "weight": 1.0, "description": "The scene of the murder is where the actual crime occurred, pivotal to the investigation by Holmes and Hopkins."}, {"source": "NEIGHBOURING HOTEL", "target": "MURDER", "weight": 1.0, "description": "The young man fled to the neighboring hotel after committing the murder, establishing a sequence of events linked to the crime."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

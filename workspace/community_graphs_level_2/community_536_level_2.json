@@ -1,0 +1,35 @@
+{
+  "community": 536,
+  "level": 2,
+  "parent": 208,
+  "size": 2,
+  "title": "Mary Morstan and Her Quest for Truth",
+  "summary": "The community surrounding Mary Morstan is characterized by her quest for answers regarding her father's mysterious disappearance and the unusual pearls she has been receiving. Mary is intricately linked with the investigative prowess of Sherlock Holmes and the media's role in her search through the publication in The Times, highlighting the interconnectedness of individuals and institutions in her story.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MARY MORSTAN",
+      "label": "MARY MORSTAN",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Mary Morstan is a character intricately woven into the narratives associated with Sherlock Holmes. She is depicted as a young woman with a sweet face, characterized by her small and dainty frame, which complements her sympathetic nature. Mary seeks the assistance of Sherlock Holmes in relation to the mysterious disappearance of her father, Captain Morstan. Since her father's vanishing, she has been receiving a peculiar annual gift of pearls, raising questions about their origin and connection t..."
+    },
+    {
+      "id": "TIMES",
+      "label": "TIMES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Times is a newspaper in which an advertisement seeking Mary Morstan’s whereabouts was published about six years after her father's disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MARY MORSTAN",
+      "target": "TIMES",
+      "weight": 6.0,
+      "description": "Mary Morstan's advertisement published in the Times was a direct response to the request for her address following her father’s disappearance"
+    }
+  ]
+}

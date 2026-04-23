@@ -1,0 +1,35 @@
+{
+  "community": 546,
+  "level": 2,
+  "parent": 211,
+  "size": 2,
+  "title": "Muttra and the Northwest Provinces",
+  "summary": "The community revolves around Muttra, a historic location pivotal to the events of the great mutiny, which is part of the Northwest Provinces. Muttra's significance is emphasized by its central role in historical events, as it is located within the broader context of the Northwest Provinces involved in the mutiny.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "NW PROVINCES",
+      "label": "NW PROVINCES",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Northwest Provinces are the regions involved in the events of the great mutiny, where Muttra is located."
+    },
+    {
+      "id": "MUTTRA",
+      "label": "MUTTRA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Muttra is a place near the border of the Northwest Provinces where significant events during the great mutiny took place."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MUTTRA",
+      "target": "NW PROVINCES",
+      "weight": 6.0,
+      "description": "Muttra is located within the Northwest Provinces, central to the events of the great mutiny"
+    }
+  ]
+}

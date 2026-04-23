@@ -1,0 +1,83 @@
+{
+  "community": 304,
+  "level": 2,
+  "parent": 43,
+  "size": 5,
+  "title": "Norwood Investigation and Key Players",
+  "summary": "The community centers around the troubling dynamics involving key figures such as John McFarlane, Mr. Cornelius, and the intricate events occurring in Norwood. Their relationships and accusations form a web affecting multiple investigations and highlight potential legal and reputational risks.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NORWOOD",
+      "label": "NORWOOD",
+      "type": "GEO",
+      "degree": 11,
+      "frequency": 9,
+      "description": "Norwood is a significant location related to multiple key events and investigations central to the narrative. It is identified as a place that will be visited for an important meeting concerning various discussed events, indicating its importance in the overarching story. The area is notably referenced by Lestrade, who suggests it as a site for further investigation regarding a case, highlighting its relevance in a criminal context.\n\nNorwood is specifically linked to the case of a disappearance..."
+    },
+    {
+      "id": "JOHN MCFARLANE",
+      "label": "JOHN MCFARLANE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "John McFarlane is the individual accused of committing a crime in the Norwood Disappearance Case"
+    },
+    {
+      "id": "CORNELIUS",
+      "label": "CORNELIUS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. Cornelius is a character involved in the narrative, suspected to be using an alias and linked to malicious financial activities."
+    },
+    {
+      "id": "BANK",
+      "label": "BANK",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The BANK is an important financial institution that plays a significant role in the context of an ongoing investigation. Its records are deemed critical, particularly concerning the cheques issued to an individual named Mr. Cornelius. These records may provide vital insights into financial activities and transactions linked to him.\n\nAdditionally, the BANK is identified as the location where a noble miser plans to conduct a financial transaction involving the moving of a plate. This action sugge..."
+    },
+    {
+      "id": "VENGEANCE PLAN",
+      "label": "VENGEANCE PLAN",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A plot involving a gentleman who desires revenge against Mr. McFarlane through a malevolent scheme."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN MCFARLANE",
+      "target": "NORWOOD",
+      "weight": 8.0,
+      "description": "John McFarlane is the key suspect in the crime that occurred in Norwood"
+    },
+    {
+      "source": "CORNELIUS",
+      "target": "JOHN MCFARLANE",
+      "weight": 6.0,
+      "description": "Cornelius may have a crucial link to John McFarlane through the financial transactions being investigated"
+    },
+    {
+      "source": "BANK",
+      "target": "JOHN MCFARLANE",
+      "weight": 5.0,
+      "description": "The bank's records might provide insight into John McFarlane's financial dealings relevant to the case"
+    },
+    {
+      "source": "CORNELIUS",
+      "target": "VENGEANCE PLAN",
+      "weight": 5.0,
+      "description": "Mr. Cornelius is involved in the financial planning of the vengeance scheme, indicating a conspiracy."
+    },
+    {
+      "source": "BANK",
+      "target": "CORNELIUS",
+      "weight": 1.0,
+      "description": "The bank holds financial records that are associated with significant transactions involving Mr. Cornelius"
+    }
+  ]
+}

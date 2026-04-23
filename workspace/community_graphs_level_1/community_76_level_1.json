@@ -1,0 +1,49 @@
+{
+  "community": 76,
+  "level": 1,
+  "parent": 2,
+  "size": 3,
+  "title": "Investigation Surrounding Sir Eustace",
+  "summary": "This community report focuses on the investigation linked to Sir Eustace's demise, highlighting key entities such as Lady Brackenstall and the Lewisham Gang. The relationships among these entities reveal a narrative of crime and inquiry that shapes the overall structure and significance of the case.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "SIR EUSTACE",
+      "label": "SIR EUSTACE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Sir Eustace is a pivotal character associated with a specific investigation undertaken by Holmes. He is believed to be deceased, and it is his death that triggers the unfolding events central to the case. Specifically, Sir Eustace's demise is directly linked to an incident involving a burglary at Abbey Grange, which becomes the focal point of Holmes's inquiries. Thus, Sir Eustace's status as a deceased individual not only establishes his significance in the narrative but also sets the stage for..."
+    },
+    {
+      "id": "BRACKENSTALL",
+      "label": "BRACKENSTALL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lady Brackenstall is a character who witnessed the burglar drinking from three glasses and was involved in the investigation surrounding the death of Sir Eustace."
+    },
+    {
+      "id": "LEWISHAM GANG",
+      "label": "LEWISHAM GANG",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Lewisham Gang refers to a group of burglars believed to be responsible for the crime connected to Sir Eustace."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRACKENSTALL",
+      "target": "SIR EUSTACE",
+      "weight": 8.0,
+      "description": "Lady Brackenstall is tied to Sir Eustace as she witnessed the events surrounding his death and was deeply affected by it."
+    },
+    {
+      "source": "LEWISHAM GANG",
+      "target": "SIR EUSTACE",
+      "weight": 6.0,
+      "description": "The Lewisham Gang is suspected of being involved in the crime that has affected Sir Eustace"
+    }
+  ]
+}

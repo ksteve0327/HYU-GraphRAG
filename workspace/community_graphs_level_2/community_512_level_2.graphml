@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LODGE">
+      <data key="d0">LODGE</data>
+      <data key="d1">ORG</data>
+      <data key="d2">12</data>
+      <data key="d3">1</data>
+      <data key="d4">The lodge is a detached building in the garden that contains two men; it is central to the mystery surrounding Godfrey.</data>
+    </node>
+    <node id="BROTHER MORRIS">
+      <data key="d0">BROTHER MORRIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Brother Morris is a member of a local lodge who voices significant concerns regarding the operations and influence of both the organization itself and larger entities within the community. He has noted the "heavy hand" of the lodge, highlighting the need for caution, particularly in actions associated with James Stanger, suggesting that he perceives potential risks or repercussions for the lodge members involved in such decisions.
+
+Additionally, Brother Morris expresses worries about the impact...</data>
+    </node>
+    <node id="WEST GILMERTON GENERAL MINING COMPANY">
+      <data key="d0">WEST GILMERTON GENERAL MINING COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The West Gilmerton General Mining Company has acquired several mines in the area that were previously owned by smaller operators.</data>
+    </node>
+    <node id="STYLESTOWN">
+      <data key="d0">STYLESTOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Stylestown is a location mentioned in connection with a shooting incident involving lodge members.</data>
+    </node>
+    <node id="OLD MAN CRABBE">
+      <data key="d0">OLD MAN CRABBE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Old man Crabbe is the person whose shooting is contested by members of the lodge, leading to a dispute over head money for the incident.</data>
+    </node>
+    <edge source="LODGE" target="BROTHER MORRIS">
+      <data key="d5">8.0</data>
+      <data key="d6">Brother Morris is a respected figure within the lodge, known for his active involvement and influence on its direction and decisions. He plays an essential role in voicing concerns and advocating for the community's interests, particularly regarding the impact of larger companies on the local economy. His insights reflect a deep commitment to balancing the lodge's goals with the well-being of the local community, highlighting the importance of maintaining economic stability and support for loca...</data>
+    </edge>
+    <edge source="LODGE" target="OLD MAN CRABBE">
+      <data key="d5">5.0</data>
+      <data key="d6">The lodge is involved in a dispute regarding the head money for the shooting of old man Crabbe, indicating their interest in the incident</data>
+    </edge>
+    <edge source="LODGE" target="STYLESTOWN">
+      <data key="d5">1.0</data>
+      <data key="d6">Stylestown is the location associated with the lodge-related incident of the shooting of old man Crabbe</data>
+    </edge>
+    <edge source="BROTHER MORRIS" target="WEST GILMERTON GENERAL MINING COMPANY">
+      <data key="d5">6.0</data>
+      <data key="d6">Brother Morris critiques the effects of the West Gilmerton General Mining Company's acquisition of local mines on the community.</data>
+    </edge>
+  </graph>
+</graphml>

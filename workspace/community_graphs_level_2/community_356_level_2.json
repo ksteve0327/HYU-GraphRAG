@@ -1,0 +1,49 @@
+{
+  "community": 356,
+  "level": 2,
+  "parent": 96,
+  "size": 3,
+  "title": "Elsie's Disturbing Past and Current Threats",
+  "summary": "The community centers around Elsie, a woman grappling with a troubled history influenced by her father Patrick, a former gang leader, and a complicated relationship with Abe Slaney. The looming presence of unknown folk poses a current threat to her well-being, reflecting the interconnectedness of her past and present challenges.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ELSIE",
+      "label": "ELSIE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Elsie is a woman entangled in a tumultuous past marked by fear and unexpected connections. She has recently experienced a fainting episode, triggered by a mysterious paper, which has left her living in a state of terror. This incident appears to rekindle unsettling memories or emotions associated with her past.\n\nElsie is notably linked to Abe Slaney, a man with whom she shares a significant, though complicated, history. They were once engaged, but Elsie chose to marry an Englishman in an effort..."
+    },
+    {
+      "id": "UNKNOWN FOLK",
+      "label": "UNKNOWN FOLK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The group referred to as unknown folk who seem to pose a threat to Elsie and Hilton Cubitt."
+    },
+    {
+      "id": "PATRICK",
+      "label": "PATRICK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Patrick is Elsie's father who was the boss of a gang in Chicago and invented a code used by the gang."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PATRICK",
+      "target": "ELSIE",
+      "weight": 5.0,
+      "description": "Patrick is the father of Elsie and was involved in a criminal gang, influencing her upbringing and choices."
+    },
+    {
+      "source": "UNKNOWN FOLK",
+      "target": "ELSIE",
+      "weight": 1.0,
+      "description": "The unknown folk are believed to be a potential threat to Elsie, causing her distress."
+    }
+  ]
+}

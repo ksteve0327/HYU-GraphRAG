@@ -1,0 +1,105 @@
+{
+  "community": 711,
+  "level": 3,
+  "parent": 567,
+  "size": 7,
+  "title": "The Moor and Its Mysteries",
+  "summary": "The community centered around the moor encompasses significant narrative elements related to the Baskerville family and local folklore. Key entities include the moor itself, the local peasants who uphold its legends, and various landmarks that play crucial roles in the events surrounding the mysterious occurrences and tragedies in the area.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MOOR",
+      "label": "MOOR",
+      "type": "GEO",
+      "degree": 29,
+      "frequency": 21,
+      "description": "The \"moor\" serves as a central and significant geographical feature in the narrative surrounding the events of the Baskerville family, embodying an atmosphere of desolation, mystery, and danger. It is characterized as a rugged, barren landscape, marked by fog and a sense of foreboding, where many crucial events unfold, such as supernatural sightings linked to the Baskerville demon and the tragic occurrences surrounding the deaths of characters like Sir Charles Baskerville and Selden.\n\nThis vast..."
+    },
+    {
+      "id": "PEASANTS",
+      "label": "PEASANTS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The peasants refer to the local inhabitants who have folklore regarding the moor, including tales of the Hound of the Baskervilles."
+    },
+    {
+      "id": "STRANGE CREATURE",
+      "label": "STRANGE CREATURE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The strange creature is an entity mentioned as possibly related to the mysterious occurrences on the moor, rumored to be a spectral hound."
+    },
+    {
+      "id": "STONE HUT",
+      "label": "STONE HUT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stone hut is a specific location among the old houses on the hillside where the mysterious stranger is believed to be hiding."
+    },
+    {
+      "id": "BLACK TOR",
+      "label": "BLACK TOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Black Tor is a landmark on the moor mentioned as part of Frankland's observations."
+    },
+    {
+      "id": "GORSER BUSHES",
+      "label": "GORSER BUSHES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Gorse bushes outline the treacherous terrain of the moor surrounding the location of Sir Henry Baskerville's death."
+    },
+    {
+      "id": "CLIFF",
+      "label": "CLIFF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cliff that overlooks the stone-strewn slope is where Sir Henry Baskerville's body was discovered."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MOOR",
+      "target": "STRANGE CREATURE",
+      "weight": 7.0,
+      "description": "The moor is where rumors about the strange creature, a spectral hound, arise, indicating its presence in local lore."
+    },
+    {
+      "source": "MOOR",
+      "target": "CLIFF",
+      "weight": 7.0,
+      "description": "The cliff is part of the geographical features of the moor where the murder took place."
+    },
+    {
+      "source": "MOOR",
+      "target": "GORSER BUSHES",
+      "weight": 6.0,
+      "description": "Gorse bushes are found on the moor where Sir Henry Baskerville met his fate."
+    },
+    {
+      "source": "PEASANTS",
+      "target": "MOOR",
+      "weight": 4.0,
+      "description": "The peasants have developed stories and beliefs about the phenomena of the moor, illustrating their connection to the land"
+    },
+    {
+      "source": "STONE HUT",
+      "target": "MOOR",
+      "weight": 1.0,
+      "description": "The stone hut is located on the moor where a stranger is believed to be hiding"
+    },
+    {
+      "source": "BLACK TOR",
+      "target": "MOOR",
+      "weight": 1.0,
+      "description": "Black Tor is a prominent feature on the moor that Frankland uses for his observations about the boy and the convict."
+    }
+  ]
+}

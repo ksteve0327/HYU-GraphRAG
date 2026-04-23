@@ -1,0 +1,35 @@
+{
+  "community": 321,
+  "level": 2,
+  "parent": 49,
+  "size": 2,
+  "title": "Lauriston Gardens and the Mystery of Enoch J. Drebber",
+  "summary": "This community centers around Lauriston Gardens, a notable location tied to the mysterious death of Enoch J. Drebber, which has drawn attention for its crime and investigation themes. The relationship between Drebber's death and Lauriston Gardens suggests a significant exploration of unresolved mysteries and could impact public perception.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LAURISTON GARDENS",
+      "label": "LAURISTON GARDENS",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Lauriston Gardens is a notable location associated with a series of events that revolve around mystery and investigation. It is characterized by a collection of houses that became vacant following the death of a previous tenant. This aspect suggests that Lauriston Gardens may be steeped in intrigue and offers a potential focal point for storytelling elements, particularly within the realm of crime and investigation. \n\nIn particular, Lauriston Gardens serves as a backdrop for the investigation c..."
+    },
+    {
+      "id": "ENOCH J. DREBBER",
+      "label": "ENOCH J. DREBBER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Enoch J. Drebber is a gentleman found dead at Lauriston Gardens, originally from Cleveland, Ohio, USA."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ENOCH J. DREBBER",
+      "target": "LAURISTON GARDENS",
+      "weight": 10.0,
+      "description": "Enoch J. Drebber was found dead at Lauriston Gardens, making the location significant in his investigation."
+    }
+  ]
+}

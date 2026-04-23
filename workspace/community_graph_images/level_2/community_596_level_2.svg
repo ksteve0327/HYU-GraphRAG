@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Investigation of Helen&#x27;s Mysterious Death</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 596 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community revolves around the investigation into the mysterious circumstances surrounding Helen&#x27;s death. Key entities include Helen herself, the Speckled Band which alludes to her last words, the county coroner responsible for investigating her death, and...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="584.67" y1="180.00" x2="743.81" y2="557.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="743.81" y1="557.42" x2="1710.00" y2="645.62" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="743.81" y1="557.42" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>HELEN | PERSON | degree 6 | Helen is the sister of the narrator, who dies under mysterious circumstances, expressing terror before her death.</title><circle cx="743.81" cy="557.42" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SPECKLED BAND | EVENT | degree 1 | The Speckled Band is a reference to the mysterious event surrounding Helen&#x27;s death, indicated by her final words.</title><circle cx="1710.00" cy="645.62" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>COUNTY CORONER | PERSON | degree 1 | The county coroner is responsible for investigating Helen&#x27;s death, attempting to determine its cause.</title><circle cx="584.67" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NIGHT-DRESS | EVENT | degree 1 | The night-dress worn by Helen when she was found, indicating she was unprepared for any danger.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="763.64" y="561.42" class="label">HELEN</text></g>
+</svg>

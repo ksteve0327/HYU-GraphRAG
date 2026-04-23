@@ -1,0 +1,55 @@
+{
+  "community": 710,
+  "level": 3,
+  "parent": 563,
+  "size": 3,
+  "title": "Romantic Dilemma in County: Sir Henry's Pursuits",
+  "summary": "This community comprises the intertwined lives of Sir Henry, an unknown woman, and her protective brother, all situated in a county that plays a vital geographical role in their interactions. The relationships hint at underlying tensions stemming from familial protection and romantic pursuit.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "UNKNOWN WOMAN",
+      "label": "UNKNOWN WOMAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unnamed woman is the object of Sir Henry's affections, evoking strong emotions from both Sir Henry and her brother."
+    },
+    {
+      "id": "UNKNOWN BROTHER",
+      "label": "UNKNOWN BROTHER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unnamed brother of the woman who opposes Sir Henry's attentions toward her, displaying anger and hostility during their encounter."
+    },
+    {
+      "id": "COUNTY",
+      "label": "COUNTY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The county serves as the geographical location where Sir Henry experiences his romantic dilemmas and interactions with the unknown woman and her brother."
+    }
+  ],
+  "edges": [
+    {
+      "source": "UNKNOWN WOMAN",
+      "target": "COUNTY",
+      "weight": 3.0,
+      "description": "The unknown woman is a resident of the county where the events surrounding her relationship with Sir Henry unfold."
+    },
+    {
+      "source": "UNKNOWN BROTHER",
+      "target": "COUNTY",
+      "weight": 3.0,
+      "description": "The unknown brother also resides in the county, suggesting that he is involved in local societal dynamics concerning his sister and Sir Henry."
+    },
+    {
+      "source": "UNKNOWN WOMAN",
+      "target": "UNKNOWN BROTHER",
+      "weight": 1.0,
+      "description": "The unknown woman is the sister of the unknown brother, indicating a familial relationship and the reason for the brother's protective behavior."
+    }
+  ]
+}

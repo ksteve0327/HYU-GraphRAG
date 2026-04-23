@@ -1,0 +1,35 @@
+{
+  "community": 649,
+  "level": 2,
+  "parent": 289,
+  "size": 2,
+  "title": "Colonel Moran and the Ronald Adair Case",
+  "summary": "The community surrounding Colonel Moran centers around the infamous murder of Ronald Adair, an incident that has historical significance and draws notable artifacts housed in the Scotland Yard Museum. These entities are interconnected through the murder's implications and the air-gun used in the crime.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "COLONEL MORAN",
+      "label": "COLONEL MORAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Colonel Moran is implicated in the murder of Ronald Adair, previously noted for cheating at cards."
+    },
+    {
+      "id": "SCOTLAND YARD MUSEUM",
+      "label": "SCOTLAND YARD MUSEUM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Scotland Yard Museum houses the infamous air-gun used in the crime involving Colonel Moran."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SCOTLAND YARD MUSEUM",
+      "target": "COLONEL MORAN",
+      "weight": 1.0,
+      "description": "The air-gun used in the murder of Ronald Adair will be displayed at the Scotland Yard Museum"
+    }
+  ]
+}

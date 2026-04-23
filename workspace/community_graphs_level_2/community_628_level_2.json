@@ -1,0 +1,105 @@
+{
+  "community": 628,
+  "level": 2,
+  "parent": 272,
+  "size": 7,
+  "title": "John Openshaw and the Circumstances Surrounding His Death",
+  "summary": "The community centers around John Openshaw, whose tragic death at Waterloo Bridge has revealed a complex web of familial conflicts and mysteries. Key entities include Major Prendergast, Sherlock Holmes, and references to cryptic messages associated with Openshaw's family issues, all intersecting in a chilling narrative of intrigue and danger.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOHN OPENSHAW",
+      "label": "JOHN OPENSHAW",
+      "type": "PERSON",
+      "degree": 18,
+      "frequency": 5,
+      "description": "John Openshaw is a young gentleman whose life tragically came to an end near Waterloo Bridge, where his death is suspected to have been an unfortunate accident while trying to catch a train. His untimely demise has brought to light a series of troubling events within his family that he had sought to address prior to his death. John had engaged the renowned detective Sherlock Holmes in hopes of unraveling these mysterious incidents that seemed to threaten his family’s well-being.\n\nThroughout the..."
+    },
+    {
+      "id": "K. K. K.",
+      "label": "K. K. K.",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "K. K. K. is a mysterious figure mentioned as pursuing the family of John Openshaw."
+    },
+    {
+      "id": "WATERLOO BRIDGE",
+      "label": "WATERLOO BRIDGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Waterloo Bridge is a location in London where John Openshaw was found deceased due to an unfortunate accident."
+    },
+    {
+      "id": "MAJOR PRENDERGAST",
+      "label": "MAJOR PRENDERGAST",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Major Prendergast is an individual whom John Openshaw consulted about his troubles, leading him to seek the help of Sherlock Holmes."
+    },
+    {
+      "id": "MARCH 1869",
+      "label": "MARCH 1869",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A date referenced in a paper that contains significant entries regarding John Openshaw's uncle and possible clues about the family troubles."
+    },
+    {
+      "id": "PIPS",
+      "label": "PIPS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The term 'pips' is referenced in cryptic messages that are believed to be significant in understanding the danger surrounding John Openshaw's family."
+    },
+    {
+      "id": "POLICE-CONSABLE COOK",
+      "label": "POLICE-CONSABLE COOK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Police-Constable Cook was on duty near Waterloo Bridge and first responded to the cries for help before the tragic discovery of John Openshaw's body."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN OPENSHAW",
+      "target": "WATERLOO BRIDGE",
+      "weight": 8.0,
+      "description": "John Openshaw tragically fell near Waterloo Bridge, leading to his accidental death there."
+    },
+    {
+      "source": "MARCH 1869",
+      "target": "JOHN OPENSHAW",
+      "weight": 7.0,
+      "description": "The paper dated March 1869 contains important notes linked to John Openshaw's family history and troubles"
+    },
+    {
+      "source": "JOHN OPENSHAW",
+      "target": "K. K. K.",
+      "weight": 7.0,
+      "description": "John Openshaw is being pursued by the mysterious figure known as K. K. K."
+    },
+    {
+      "source": "MAJOR PRENDERGAST",
+      "target": "JOHN OPENSHAW",
+      "weight": 5.0,
+      "description": "Major Prendergast advised John Openshaw to seek help from Sherlock Holmes regarding his family troubles"
+    },
+    {
+      "source": "PIPS",
+      "target": "JOHN OPENSHAW",
+      "weight": 1.0,
+      "description": "The mysterious messages involving pips are connected to the fears and events that John Openshaw is facing"
+    },
+    {
+      "source": "POLICE-CONSABLE COOK",
+      "target": "WATERLOO BRIDGE",
+      "weight": 1.0,
+      "description": "Police-Constable Cook was on duty near Waterloo Bridge when he responded to the incident involving John Openshaw."
+    }
+  ]
+}

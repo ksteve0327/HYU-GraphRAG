@@ -1,0 +1,119 @@
+{
+  "community": 415,
+  "level": 2,
+  "parent": 132,
+  "size": 8,
+  "title": "Lady St. Simon's Disappearance Investigation",
+  "summary": "This report focuses on the intricate community surrounding the investigation into Lady St. Simon's mysterious disappearance. Key entities include Lady St. Simon and various pieces of evidence linked to her case, such as the wedding dress and wedding ring. The investigation has engaged several locations and individuals, weaving a complex narrative of intrigue and concern over her safety.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "LADY ST. SIMON",
+      "label": "LADY ST. SIMON",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 3,
+      "description": "Lady St. Simon is a prominent figure who has garnered attention due to her recent disappearance. She is described as the bride who returned from her wedding, exhibiting agitation and a strong sense of independence in her actions. This behavior has raised concerns after her mysterious vanishing, leading to suspicions that she may have been lured away by Flora Millar, a person of interest in the case.\n\nAs the wife of Lord St. Simon, her disappearance is particularly alarming, as it disrupts not o..."
+    },
+    {
+      "id": "WEDDING-DRESS",
+      "label": "WEDDING-DRESS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The wedding dress found by Lestrade relates to Lady St. Simon and serves as a crucial piece of evidence in the investigation."
+    },
+    {
+      "id": "LUNCH",
+      "label": "LUNCH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Lunch is a notable aspect within the context of Holmes and Rance's narrative. It is specifically highlighted as a planned activity following their conversation and investigations, suggesting that it serves as a point of continuation in their pursuit of understanding the circumstances surrounding their case. The act of sharing lunch implies a moment of respite and collaboration, where ideas and observations can be exchanged in a more relaxed setting.\n\nAdditionally, lunch is intertwined with the ..."
+    },
+    {
+      "id": "SERPENTINE",
+      "label": "SERPENTINE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Serpentine is a lake in Hyde Park, London, where Lestrade has been searching for evidence related to Lady St. Simon's disappearance."
+    },
+    {
+      "id": "TRAFAALGAR SQUARE",
+      "label": "TRAFAALGAR SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trafalgar Square is a public square in London that Sherlock Holmes jokingly mentions as a location to search for Lady St. Simon's body."
+    },
+    {
+      "id": "WEDDING-RING",
+      "label": "WEDDING-RING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wedding ring found among Lady St. Simon's belongings is a key piece of evidence connected to the mystery of her disappearance"
+    },
+    {
+      "id": "ROOM 8",
+      "label": "ROOM 8",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Room 8 is a location mentioned in the hotel bill that was found, which could provide context to Lady St. Simon's disappearance."
+    },
+    {
+      "id": "COCKTAIL",
+      "label": "COCKTAIL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cocktail is listed in the itemized hotel bill that may link to events surrounding Lady St. Simon’s last known movements."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SERPENTINE",
+      "target": "LADY ST. SIMON",
+      "weight": 9.0,
+      "description": "The Serpentine is the location where Lestrade is searching for evidence related to the disappearance of Lady St. Simon"
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "WEDDING-DRESS",
+      "weight": 8.0,
+      "description": "The wedding dress is a significant piece of evidence related to Lady St. Simon's disappearance, indicating a link to her case"
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "ROOM 8",
+      "weight": 6.0,
+      "description": "Room 8 is associated with Lady St. Simon in the context of her potential whereabouts and activities before her disappearance."
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "COCKTAIL",
+      "weight": 5.0,
+      "description": "The cocktail mentioned in the hotel bill could be related to Lady St. Simon's last activities, which might hold clues to her whereabouts."
+    },
+    {
+      "source": "TRAFAALGAR SQUARE",
+      "target": "LADY ST. SIMON",
+      "weight": 3.0,
+      "description": "Sherlock Holmes mentions Trafalgar Square while discussing the search for Lady St. Simon, indicating locations connected to her case"
+    },
+    {
+      "source": "WEDDING-RING",
+      "target": "LADY ST. SIMON",
+      "weight": 1.0,
+      "description": "The wedding ring found is a piece of evidence related to Lady St. Simon and reflects her marital status"
+    },
+    {
+      "source": "LADY ST. SIMON",
+      "target": "LUNCH",
+      "weight": 1.0,
+      "description": "Lunch referenced in the hotel bill could provide insight into the timeline concerning Lady St. Simon's disappearance."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 605,
+  "level": 2,
+  "parent": 254,
+  "size": 5,
+  "title": "Yoxley Old Place and the Willoughby Smith Murder Case",
+  "summary": "The community centers around Yoxley Old Place, a pivotal country house in Kent, which is the site of the murder of Willoughby Smith. The entities involved include key figures like Sherlock Holmes and Dr. John Watson, who are investigating this murder and its associated events. The complex relationships between the entities highlight the intricate narrative tied to this location, revealing its significance in the investigation.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "WILLOUGHBY SMITH",
+      "label": "WILLOUGHBY SMITH",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 5,
+      "description": "Willoughby Smith is portrayed as a young man who is central to a tragic narrative involving a confrontation in a study and a subsequent shocking death. Initially described as a secretary working for Professor Coram, Smith's circumstances take a darker turn as he is taken from the professor, suggesting a connection to a significant and possibly tragic event—hinting at implications of a suicide. \n\nThe grim fate of Willoughby Smith unfolds when he is discovered dead, with a wound inflicted on his ..."
+    },
+    {
+      "id": "YOXLEY OLD PLACE",
+      "label": "YOXLEY OLD PLACE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Yoxley Old Place is a significant country house located in Kent, notable for its connection to several key events and investigations. It was the residence of Professor Coram and the site of the murder of Willoughby Smith, marking it as a pivotal location in a gripping criminal case. The estate serves as the central focus of the Yoxley case, which is being meticulously investigated by the renowned detectives Sherlock Holmes and Dr. John Watson. \n\nIn addition to the murder, Yoxley Old Place is al..."
+    },
+    {
+      "id": "SUSAN TARLTON",
+      "label": "SUSAN TARLTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Susan Tarlton is a maid at Yoxley Old Place who witnessed events leading up to the murder of Willoughby Smith."
+    },
+    {
+      "id": "CHATHAM",
+      "label": "CHATHAM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Chatham is a small station where Holmes and his companions travel to during their investigation."
+    },
+    {
+      "id": "GOLDEN PINCE-NEZ",
+      "label": "GOLDEN PINCE-NEZ",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A significant piece of evidence related to the murder of Willoughby Smith, found clasped in his dead hand, which helps deduce the characteristics of a potential suspect."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WILLOUGHBY SMITH",
+      "target": "YOXLEY OLD PLACE",
+      "weight": 9.0,
+      "description": "The murder of Willoughby Smith took place in Yoxley Old Place"
+    },
+    {
+      "source": "WILLOUGHBY SMITH",
+      "target": "GOLDEN PINCE-NEZ",
+      "weight": 7.0,
+      "description": "The golden pince-nez found in Willoughby Smith's hand is a critical piece of evidence that may identify his assailant."
+    },
+    {
+      "source": "SUSAN TARLTON",
+      "target": "WILLOUGHBY SMITH",
+      "weight": 6.0,
+      "description": "Susan Tarlton was present in the house at the time of Willoughby Smith's murder and could hear events occurring"
+    },
+    {
+      "source": "CHATHAM",
+      "target": "YOXLEY OLD PLACE",
+      "weight": 5.0,
+      "description": "Chatham is the small station where Holmes arrives before proceeding to Yoxley Old Place in the investigation"
+    }
+  ]
+}

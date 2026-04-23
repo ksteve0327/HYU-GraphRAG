@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="KITTY WINTER">
+      <data key="d0">KITTY WINTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Kitty Winter is a young woman entangled in a significant and tumultuous conflict involving Adelbert Gruner. She has a complex history with him, marked by strong emotions and a desire for retribution, as she expresses a compelling wish to see him punished for his past actions.
+
+In a dramatic turn of events, Kitty Winter is involved in a vitriol attack against the Baron, an act that has led her to be characterized with intense descriptors such as "hell-cat" and "she-devil." These terms highlight ...</data>
+    </node>
+    <node id="SHINWELL JOHNSON">
+      <data key="d0">SHINWELL JOHNSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Shinwell Johnson is a multifaceted character known for his intricate involvement in the world of crime and law enforcement. He serves as an informant and assistant to the famous detective Sherlock Holmes, utilizing his background as a former criminal to navigate the criminal underworld effectively. Johnson's knowledge and experiences offer him unique insights into criminal activities, making him a valuable ally in investigations.
+
+In his interactions, Johnson plays a crucial role in introducing...</data>
+    </node>
+    <node id="THE BARON">
+      <data key="d0">THE BARON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Baron is a character described in a distressed state, associated with a violent confrontation and a vitriol attack.&lt;/entity_description&gt;</data>
+    </node>
+    <node id="MORNING POST">
+      <data key="d0">MORNING POST</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Morning Post is a prominent newspaper known for its coverage of significant events and announcements. Notably, it published the announcement of the marriage between Lord Robert St. Simon and Miss Hatty Doran, providing its readership with details of this social event. In addition to its coverage of marriages, The Morning Post also reported on more controversial issues, such as the cancellation of the marriage involving Lord St. Simon and the subsequent legal proceedings that involved Kitty ...</data>
+    </node>
+    <node id="PARKHURST">
+      <data key="d0">PARKHURST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Parkhurst is a prison where Shinwell Johnson served time.</data>
+    </node>
+    <node id="ADELBERT GRUNER">
+      <data key="d0">ADELBERT GRUNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Adelbert Gruner is portrayed as a dangerous man with a history of murder and manipulation of women.</data>
+    </node>
+    <node id="PORKY SHINWELL">
+      <data key="d0">PORKY SHINWELL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Porky Shinwell is referenced as an acquaintance of Kitty Winter and a figure involved in discussions regarding Adelbert Gruner.</data>
+    </node>
+    <edge source="KITTY WINTER" target="THE BARON">
+      <data key="d5">9.0</data>
+      <data key="d6">Kitty Winter is directly related to the Baron due to her role as the perpetrator in the vitriol attack, which causes significant injury.</data>
+    </edge>
+    <edge source="KITTY WINTER" target="ADELBERT GRUNER">
+      <data key="d5">8.0</data>
+      <data key="d6">Kitty Winter has a history with Adelbert Gruner and describes her experiences and disdain towards him, suggesting a strong emotional connection related to his harmful behavior.</data>
+    </edge>
+    <edge source="KITTY WINTER" target="SHINWELL JOHNSON">
+      <data key="d5">6.0</data>
+      <data key="d6">Shinwell Johnson introduces Kitty Winter to Watson, indicating their acquaintance and her role in providing information about Gruner.</data>
+    </edge>
+    <edge source="KITTY WINTER" target="MORNING POST">
+      <data key="d5">6.0</data>
+      <data key="d6">Kitty Winter's legal proceedings for vitriol-throwing were reported in the Morning Post</data>
+    </edge>
+    <edge source="KITTY WINTER" target="PORKY SHINWELL">
+      <data key="d5">4.0</data>
+      <data key="d6">Kitty Winter refers to her history with Porky Shinwell as an acquaintance, indicating they have a friendship based on shared experiences.</data>
+    </edge>
+    <edge source="SHINWELL JOHNSON" target="PARKHURST">
+      <data key="d5">8.0</data>
+      <data key="d6">Shinwell Johnson has served time at Parkhurst prison due to his prior criminal activities</data>
+    </edge>
+  </graph>
+</graphml>

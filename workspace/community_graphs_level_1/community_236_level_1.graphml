@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ALHAMIA PRISON">
+      <data key="d0">ALHAMIA PRISON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">39</data>
+      <data key="d4">Alhamia Prison is a fictional facility located in Tiruzia, notable for its connection to criminal activities and investigations, particularly surrounding the Mafia. Throughout various narratives, it serves as a significant backdrop for themes of captivity, justice, and the psychological effects of imprisonment on individuals. The prison has been mentioned in relation to various characters including Samuel Namara, who was held there, and Victor Hatherley, alongside James McCarthy, suggesting it ...</data>
+    </node>
+    <node id="FIRUZABAD">
+      <data key="d0">FIRUZABAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Firuzabad is a geographical location known for the recent developments involving the hostage situation and negotiations concerning the Aurelians.</data>
+    </node>
+    <node id="MEGGIE TAZBAH">
+      <data key="d0">MEGGIE TAZBAH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Meggie Tazbah is an environmentalist and a Bratinas national who was held as a hostage in Firuzabad.</data>
+    </node>
+    <node id="DURKE BATAGLANI">
+      <data key="d0">DURKE BATAGLANI</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Durke Bataglani is a journalist from Aurelia who was also held hostage.</data>
+    </node>
+    <node id="SAMUEL NAMARA">
+      <data key="d0">SAMUEL NAMARA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Samuel Namara is a businessman from Aurelia who was taken hostage and later released as part of an exchange.</data>
+    </node>
+    <node id="AURELIA">
+      <data key="d0">AURELIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Aurelia is the home country of the hostages and is actively involved in negotiations for their release.</data>
+    </node>
+    <node id="QUINTARA">
+      <data key="d0">QUINTARA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Quintara is the country facilitating negotiations for the exchange of the hostages held in Firuzabad.</data>
+    </node>
+    <node id="TIRUZIA">
+      <data key="d0">TIRUZIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Tiruzia serves as the capital of Firuzabad where critical events related to the hostage situation are taking place.</data>
+    </node>
+    <edge source="ALHAMIA PRISON" target="SAMUEL NAMARA">
+      <data key="d5">8.0</data>
+      <data key="d6">Samuel Namara was a prisoner held at Alhamia Prison, making him one of the hostages in this exchange.</data>
+    </edge>
+    <edge source="ALHAMIA PRISON" target="TIRUZIA">
+      <data key="d5">5.0</data>
+      <data key="d6">Alhamia Prison is located in Tiruzia, the capital where hostages are detained prior to exchange negotiations.</data>
+    </edge>
+    <edge source="FIRUZABAD" target="QUINTARA">
+      <data key="d5">8.0</data>
+      <data key="d6">Quintara acts as a mediator between Aurelia and Firuzabad to facilitate the release of the hostages.</data>
+    </edge>
+    <edge source="FIRUZABAD" target="AURELIA">
+      <data key="d5">7.0</data>
+      <data key="d6">Firuzabad is involved in holding Aurelians as hostages, and negotiations for their release are taking place between the two regions.</data>
+    </edge>
+    <edge source="FIRUZABAD" target="MEGGIE TAZBAH">
+      <data key="d5">7.0</data>
+      <data key="d6">Meggie Tazbah was held hostage in Firuzabad along with other Aurelians in a kidnapping case.</data>
+    </edge>
+    <edge source="FIRUZABAD" target="DURKE BATAGLANI">
+      <data key="d5">7.0</data>
+      <data key="d6">Durke Bataglani was held hostage in Firuzabad, highlighting the dangers and political tensions involving hostages within the area.</data>
+    </edge>
+    <edge source="MEGGIE TAZBAH" target="DURKE BATAGLANI">
+      <data key="d5">6.0</data>
+      <data key="d6">Meggie Tazbah and Durke Bataglani were both part of the same hostage group during the negotiation processes.</data>
+    </edge>
+    <edge source="MEGGIE TAZBAH" target="SAMUEL NAMARA">
+      <data key="d5">6.0</data>
+      <data key="d6">Samuel Namara and Meggie Tazbah were both hostages released in the same exchange process.</data>
+    </edge>
+    <edge source="DURKE BATAGLANI" target="SAMUEL NAMARA">
+      <data key="d5">1.0</data>
+      <data key="d6">Samuel Namara and Durke Bataglani were both part of the hostage situation in Firuzabad.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. RONDER">
+      <data key="d0">MRS. RONDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Mrs. Ronder is a lodger of Mrs. Merrilow, known for her veiled face and enigmatic background. Her life is marked by a traumatic event in which she was attacked by a lion, leading to a harrowing incident that was characterized by her screams, which were heard during the attack involving her husband. This incident highlights her connection to her husband and the dangers they faced together. In addition to this dramatic event, Mrs. Ronder was actively involved in performing exhibitions within the ...</data>
+    </node>
+    <node id="RONDER">
+      <data key="d0">RONDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">2</data>
+      <data key="d4">Ronder was a man known for his career as a showman, particularly recognized for his wild beast exhibitions. He stood out in the competitive realm of entertainment, where he was a noted rival of other prominent showmen, including Wombwell and Sanger. His contributions to the world of animal exhibitions were significant, drawing audiences and showcasing a variety of exotic creatures. However, Ronder's career was tragically cut short when he suffered a fatal incident involving a lion. This unfortu...</data>
+    </node>
+    <node id="ABBA PARVA">
+      <data key="d0">ABBA PARVA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Abbas Parva is a small village in Berkshire where a tragic incident involving Ronder's wild beast show occurred.</data>
+    </node>
+    <node id="LION">
+      <data key="d0">LION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The lion is a creature that is involved in the tragic climax of Eugenia Ronder's story, resulting in her injury after her husband is killed.</data>
+    </node>
+    <node id="SAHARA KING">
+      <data key="d0">SAHARA KING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Sahara King was a North African lion exhibited by Ronder in his wild beast show.</data>
+    </node>
+    <node id="GRIGGS">
+      <data key="d0">GRIGGS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Griggs is a clown who helped drive the lion back into its cage during the attack on Ronder and Mrs. Ronder.</data>
+    </node>
+    <node id="THE MILKMAN">
+      <data key="d0">THE MILKMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The milkman is a character who saw Mrs. Ronder's veiled face and reacted strongly to her appearance, indicating curiosity and concern within the neighborhood.</data>
+    </node>
+    <edge source="MRS. RONDER" target="RONDER">
+      <data key="d5">17.0</data>
+      <data key="d6">Ronder and Mrs. Ronder were a couple actively engaged in showcasing lion exhibitions, highlighting their involvement in the world of exotic animal presentations. However, their involvement took a dark turn when they faced a tragic incident involving a lion attack. This incident underscores the inherent dangers associated with working with wild animals, even for those who are experienced in performing and exhibiting such creatures. Despite their commitment to their exhibitions, the attack serves...</data>
+    </edge>
+    <edge source="MRS. RONDER" target="LION">
+      <data key="d5">8.0</data>
+      <data key="d6">Mrs. Ronder was attacked by the lion during the incident while trying to defend herself</data>
+    </edge>
+    <edge source="MRS. RONDER" target="GRIGGS">
+      <data key="d5">7.0</data>
+      <data key="d6">Griggs helped drive the lion back into the cage, protecting Mrs. Ronder</data>
+    </edge>
+    <edge source="MRS. RONDER" target="ABBA PARVA">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. Ronder was part of the tragic exhibition in Abbas Parva</data>
+    </edge>
+    <edge source="MRS. RONDER" target="THE MILKMAN">
+      <data key="d5">5.0</data>
+      <data key="d6">The milkman was surprised by Mrs. Ronder's appearance, indicating a notable reaction to her veiled presence</data>
+    </edge>
+    <edge source="MRS. RONDER" target="SAHARA KING">
+      <data key="d5">1.0</data>
+      <data key="d6">Mrs. Ronder sometimes fed and exhibited Sahara King along with her husband</data>
+    </edge>
+    <edge source="RONDER" target="LION">
+      <data key="d5">8.0</data>
+      <data key="d6">Ronder was attacked by the lion after it escaped from its cage</data>
+    </edge>
+    <edge source="RONDER" target="ABBA PARVA">
+      <data key="d5">7.0</data>
+      <data key="d6">Abbas Parva is the location where Ronder's tragedy took place during the wild beast show</data>
+    </edge>
+    <edge source="RONDER" target="SAHARA KING">
+      <data key="d5">7.0</data>
+      <data key="d6">Ronder owned and exhibited Sahara King, a North African lion</data>
+    </edge>
+    <edge source="RONDER" target="GRIGGS">
+      <data key="d5">7.0</data>
+      <data key="d6">Griggs was present and assisted in defending Ronder from the lion</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DUKE OF HOLDERNESSE">
+      <data key="d0">DUKE OF HOLDERNESSE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">The Duke of Holdernesse is a significant figure within the narratives involving Sherlock Holmes, serving as a notable client whose identity, while hinted at, remains undisclosed in the text. He is depicted as a prominent nobleman, previously a Cabinet Minister, indicating his high social standing and influence within society. The Duke's current situation is marked by distress, primarily due to the recent abduction of his son, for which he has offered a substantial reward to anyone who can provi...</data>
+    </node>
+    <node id="THORNEYCROFT HUXTABLE">
+      <data key="d0">THORNEYCROFT HUXTABLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Thorneycroft Huxtable is a visitor to Sherlock Holmes who appears to be in a state of distress and seeks Holmes's help regarding an urgent case involving an abduction.</data>
+    </node>
+    <node id="MACKLETON">
+      <data key="d0">MACKLETON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Mackleton is a location situated in the North of England, identified as the site to which Dr. Huxtable has urgently summoned Sherlock Holmes for a critical matter. The significance of Mackleton is further highlighted by its proximity to the Priory School, although its specific role in the overarching context of the request remains minimal.</data>
+    </node>
+    <node id="ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE">
+      <data key="d0">ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The event refers to the kidnapping of the Duke of Holdernesse's only son, causing distress and urgency for finding him.</data>
+    </node>
+    <edge source="DUKE OF HOLDERNESSE" target="ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE">
+      <data key="d5">9.0</data>
+      <data key="d6">The event is directly related to the Duke of Holdernesse as it involves his son</data>
+    </edge>
+    <edge source="DUKE OF HOLDERNESSE" target="THORNEYCROFT HUXTABLE">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. Huxtable is involved in a case concerning the abduction of the Duke of Holdernesse's son</data>
+    </edge>
+    <edge source="DUKE OF HOLDERNESSE" target="MACKLETON">
+      <data key="d5">6.0</data>
+      <data key="d6">The Duke's son's abduction is the reason for Dr. Huxtable's urgency to travel to Mackleton and seek Sherlock Holmes's assistance</data>
+    </edge>
+    <edge source="THORNEYCROFT HUXTABLE" target="MACKLETON">
+      <data key="d5">7.0</data>
+      <data key="d6">Dr. Huxtable is requesting Holmes to accompany him to Mackleton to discuss the abduction case</data>
+    </edge>
+    <edge source="THORNEYCROFT HUXTABLE" target="ABDUCTION OF THE ONLY SON OF THE DUKE OF HOLDERNESSE">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Huxtable is seeking help from Holmes regarding the abduction of the Duke's son</data>
+    </edge>
+  </graph>
+</graphml>

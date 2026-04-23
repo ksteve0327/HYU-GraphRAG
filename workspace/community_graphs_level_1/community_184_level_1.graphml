@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LADY FRANCES CARFAX">
+      <data key="d0">LADY FRANCES CARFAX</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">20</data>
+      <data key="d3">6</data>
+      <data key="d4">Lady Frances Carfax is a wealthy and beautiful woman known for her unique collection of old Spanish jewelry, which she carries at all times. Recently, she was staying at the Hotel National in Lausanne, where she mysteriously departed, prompting concern over her whereabouts. Her disappearance has sparked intrigue and worry, particularly as she has reportedly been taken by a man named Henry Peters. 
+
+There are indications that Lady Frances is currently on the run, showing signs of fear as she nav...</data>
+    </node>
+    <node id="MARIE">
+      <data key="d0">MARIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Marie is the maid of Lady Frances who left service due to her upcoming marriage and expresses distrust toward the figure following her mistress.</data>
+    </node>
+    <node id="THE MYSTERIOUS MAN">
+      <data key="d0">THE MYSTERIOUS MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">A bulky, bearded Englishman described as sinister, who is pursuing Lady Frances Carfax and is suspected of causing her fear and distress.</data>
+    </node>
+    <node id="MISS DOBNEY">
+      <data key="d0">MISS DOBNEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Dobney is the former governess of Lady Frances Carfax, who has consulted Sherlock Holmes about her disappearance after not receiving letters for nearly five weeks.</data>
+    </node>
+    <node id="LAUSANNE">
+      <data key="d0">LAUSANNE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Lausanne is a city in Switzerland known for its picturesque landscapes and vibrant cultural scene. It gained notable attention through the actions of Philip Green, who visited Lausanne in a determined search for Lady Frances Carfax. His commitment to finding her illustrates the significance of their connection and the urgency of her situation.
+
+In Lausanne, Lady Frances had stayed at the Hotel National, which became a pivotal location in her story. It was from this hotel that she made her sudde...</data>
+    </node>
+    <node id="BADEN">
+      <data key="d0">BADEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">BADEN is a town that plays a significant role in the narrative surrounding Lady Frances Carfax. During his search for her, Philip Green traced her whereabouts to Baden at one point, indicating the town as a critical location in the quest for her safety. Additionally, Baden is noted as the place of origin for a relevant telegram related to the case, underscoring its importance in the unfolding events.
+
+Moreover, Baden is highlighted as the destination to which Lady Frances Carfax and her luggage...</data>
+    </node>
+    <node id="DR. SHLESSINGER">
+      <data key="d0">DR. SHLESSINGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Dr. Shlessinger is a missionary from South America currently recovering from a disease. During this period, he has been accompanying Lady Frances Carfax on her journey. Their relationship began when Lady Frances made his acquaintance while staying in Baden. Throughout their travels together, Dr. Shlessinger has been a supportive presence for Lady Frances, contributing to her experiences during their time together.</data>
+    </node>
+    <node id="HOTEL NATIONAL">
+      <data key="d0">HOTEL NATIONAL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Hotel National is a prominent hotel situated in Lausanne, Switzerland. It is notably recognized as the residence of Lady Frances Carfax, who stayed there for several weeks and was well-liked during her time at the establishment. This hotel serves as a significant location in the narrative surrounding Lady Frances Carfax, as it is reported to be the last known place where she resided before her mysterious disappearance. The Hotel National, with its welcoming atmosphere and comfortable accommodat...</data>
+    </node>
+    <node id="EARL OF RUFTON">
+      <data key="d0">EARL OF RUFTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Earl of Rufton is the deceased head of the family of Lady Frances Carfax, with the estates having been inherited through the male line, leaving her with limited means.</data>
+    </node>
+    <node id="M. MOSER">
+      <data key="d0">M. MOSER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">M. Moser is the well-known manager of the Hotel National, who provided information about Lady Frances's stay.</data>
+    </node>
+    <node id="THE MANAGER">
+      <data key="d0">THE MANAGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The manager is a character who provides information about Lady Frances Carfax and discusses the suspicions surrounding her.</data>
+    </node>
+    <node id="FIFTY POUNDS">
+      <data key="d0">FIFTY POUNDS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fifty pounds was given by Lady Frances to Marie as a wedding present, indicating their relationship and Frances's generosity.</data>
+    </node>
+    <node id="THE PROMENADE BY THE LAKE">
+      <data key="d0">THE PROMENADE BY THE LAKE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The promenade by the lake is a public place where the mysterious man was seen seizing Lady Frances's wrist.</data>
+    </node>
+    <edge source="LADY FRANCES CARFAX" target="HOTEL NATIONAL">
+      <data key="d5">17.0</data>
+      <data key="d6">Lady Frances Carfax, a notable figure, was associated with the Hotel National in Lausanne, where she stayed for several weeks. This hotel became a significant location in the context of her disappearance, as it was the last place she was seen. The duration of her stay and the circumstances surrounding her final days at the Hotel National have made the establishment a focal point in the unfolding narrative of her mysterious vanishing. Thus, the Hotel National holds a prominent role in understand...</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="DR. SHLESSINGER">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Frances Carfax is currently experiencing a difficult time and has received assistance from Dr. Shlessinger. During her period of distress, Dr. Shlessinger has been providing both care and companionship, highlighting the supportive relationship that has developed between them. Their connection began when Lady Frances made the acquaintance of Dr. Shlessinger while staying at Baden, where they likely forged a bond that led to her seeking his help during this challenging phase of her life. Dr....</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="LAUSANNE">
+      <data key="d5">9.0</data>
+      <data key="d6">Lady Frances Carfax is a notable individual whose last known location was Lausanne, a city in Switzerland. It has been reported that she departed from Lausanne after a period of staying there. The information regarding her departure is critical, as it serves as a key reference point for tracing her whereabouts following her disappearance. Lausanne's significance in this context highlights it as the last place where Lady Frances was seen, underscoring its importance in the investigation into her...</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="BADEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Lady Frances Carfax was last known to be in Baden before her disappearance</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="MISS DOBNEY">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Frances has a relationship with Miss Dobney as her former governess, who becomes concerned when she does not receive letters from her for five weeks.</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="THE MYSTERIOUS MAN">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Frances is being pursued by the mysterious man, causing her to flee and hide.</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="M. MOSER">
+      <data key="d5">6.0</data>
+      <data key="d6">M. Moser provided information about Lady Frances Carfax's stay at the Hotel National and her departure.</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="EARL OF RUFTON">
+      <data key="d5">6.0</data>
+      <data key="d6">Lady Frances is the sole survivor of the Earl of Rufton's family, which adds to the mystery of her disappearance due to her limited means and attachment to family heirlooms.</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="MARIE">
+      <data key="d5">5.0</data>
+      <data key="d6">Marie is Lady Frances's maid, who left her service out of fear for her mistress who was being pursued.</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="THE MANAGER">
+      <data key="d5">4.0</data>
+      <data key="d6">The manager knows about Lady Frances's situation and has heard inquiries regarding her whereabouts from others.</data>
+    </edge>
+    <edge source="LADY FRANCES CARFAX" target="FIFTY POUNDS">
+      <data key="d5">1.0</data>
+      <data key="d6">Lady Frances gave fifty pounds to Marie as a wedding gift which shows their close relationship despite the disturbances surrounding Frances.</data>
+    </edge>
+    <edge source="MARIE" target="THE MYSTERIOUS MAN">
+      <data key="d5">6.0</data>
+      <data key="d6">Marie expresses deep distrust for the man following Lady Frances, indicating a sense of danger connected to him.</data>
+    </edge>
+    <edge source="MARIE" target="BADEN">
+      <data key="d5">5.0</data>
+      <data key="d6">Marie left Lady Frances's service in Baden, after seeing the mysterious man's aggressive behavior towards her mistress.</data>
+    </edge>
+    <edge source="MARIE" target="LAUSANNE">
+      <data key="d5">4.0</data>
+      <data key="d6">Marie indicates Lady Frances fled from Lausanne to escape the mysterious man, linking the two.</data>
+    </edge>
+    <edge source="THE MYSTERIOUS MAN" target="THE PROMENADE BY THE LAKE">
+      <data key="d5">7.0</data>
+      <data key="d6">The mysterious man was seen by Marie at the promenade by the lake behaving aggressively toward Lady Frances.</data>
+    </edge>
+    <edge source="THE MYSTERIOUS MAN" target="LAUSANNE">
+      <data key="d5">1.0</data>
+      <data key="d6">The mysterious man is connected to Lady Frances's flight from Lausanne, indicating that he is the reason for her need to escape.</data>
+    </edge>
+  </graph>
+</graphml>

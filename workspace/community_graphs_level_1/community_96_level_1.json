@@ -1,0 +1,181 @@
+{
+  "community": 96,
+  "level": 1,
+  "parent": 3,
+  "size": 12,
+  "title": "Hilton Cubitt and the Mystery of the Dancing Men",
+  "summary": "The community is centered around the intertwined fates of Hilton Cubitt, his wife Elsie, and the threatening figure of Abe Slaney. Their relationships and the surrounding events highlight themes of danger and personal struggle, culminating in a tragic narrative that involves mystery and investigation by Sherlock Holmes.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "HILTON CUBITT",
+      "label": "HILTON CUBITT",
+      "type": "PERSON",
+      "degree": 22,
+      "frequency": 8,
+      "description": "Hilton Cubitt is a Norfolk squire who has been married for a year to Elsie Patrick. He is deeply concerned about Elsie's mysterious past and is troubled by a recent series of threatening messages directed toward her. These messages come from Abe Slaney, a figure linked to the unfolding events surrounding the couple. To address these threats and to seek clarity regarding a perplexing drawing that has brought distress to their lives, Hilton turns to the renowned detective Sherlock Holmes for assi..."
+    },
+    {
+      "id": "ELSIE",
+      "label": "ELSIE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Elsie is a woman entangled in a tumultuous past marked by fear and unexpected connections. She has recently experienced a fainting episode, triggered by a mysterious paper, which has left her living in a state of terror. This incident appears to rekindle unsettling memories or emotions associated with her past.\n\nElsie is notably linked to Abe Slaney, a man with whom she shares a significant, though complicated, history. They were once engaged, but Elsie chose to marry an Englishman in an effort..."
+    },
+    {
+      "id": "ELSIE PATRICK",
+      "label": "ELSIE PATRICK",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Elsie Patrick is an American woman with a secretive past who has been married to Hilton Cubitt for a year and has shown signs of distress following a letter from America."
+    },
+    {
+      "id": "REVOLVER",
+      "label": "REVOLVER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The revolver is a weapon mentioned by Holmes, indicating readiness for potential danger during the investigation."
+    },
+    {
+      "id": "JUBILEE",
+      "label": "JUBILEE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Jubilee was a celebratory event in London during which Hilton Cubitt met and married Elsie Patrick."
+    },
+    {
+      "id": "RIDLING THORPE",
+      "label": "RIDLING THORPE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Ridling Thorpe is a location in Norfolk where Hilton Cubitt's family has resided for five centuries."
+    },
+    {
+      "id": "LIVERPOOL STREET",
+      "label": "LIVERPOOL STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Liverpool Street is a train station where Hilton Cubitt is expected to arrive as he comes to meet Sherlock Holmes for further investigation."
+    },
+    {
+      "id": "UNKNOWN FOLK",
+      "label": "UNKNOWN FOLK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The group referred to as unknown folk who seem to pose a threat to Elsie and Hilton Cubitt."
+    },
+    {
+      "id": "PEBBLE",
+      "label": "PEBBLE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The pebble is referenced as the place where a message was hidden and is part of the events surrounding the mystery of the dancing men."
+    },
+    {
+      "id": "NORTH WALSHAM",
+      "label": "NORTH WALSHAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "North Walsham is the town where Hilton Cubitt's residence is located and where the detectives traveled to investigate."
+    },
+    {
+      "id": "SUN-DIAL",
+      "label": "SUN-DIAL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sun-dial is a noteworthy location mentioned as having a long inscription that may hold significance in the case surrounding Hilton Cubitt."
+    },
+    {
+      "id": "PATRICK",
+      "label": "PATRICK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Patrick is Elsie's father who was the boss of a gang in Chicago and invented a code used by the gang."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HILTON CUBITT",
+      "target": "ELSIE",
+      "weight": 16.0,
+      "description": "Hilton Cubitt is deeply concerned for the safety and well-being of his wife, Elsie. His worries are compounded by threats made against her by a man named Abe Slaney. These threats have not only alarmed Hilton but have also coincided with a series of strange occurrences that have been causing distress to Elsie. The combination of these unsettling events and Slaney's menacing behavior has led Hilton to be increasingly vigilant regarding his wife's safety. Hilton's dedication to protecting Elsie i..."
+    },
+    {
+      "source": "ELSIE PATRICK",
+      "target": "HILTON CUBITT",
+      "weight": 8.0,
+      "description": "Elsie Patrick is the wife of Hilton Cubitt, and their marriage is a central aspect of the narrative"
+    },
+    {
+      "source": "HILTON CUBITT",
+      "target": "ELSIE PATRICK",
+      "weight": 7.0,
+      "description": "Hilton Cubitt and Elsie Patrick are married, with Hilton concerned for Elsie's well-being due to her past and recent distress from a letter"
+    },
+    {
+      "source": "HILTON CUBITT",
+      "target": "PEBBLE",
+      "weight": 7.0,
+      "description": "A message concerning the dancing men was placed under a pebble, indicating a direct link to Hilton Cubitt's investigation."
+    },
+    {
+      "source": "HILTON CUBITT",
+      "target": "NORTH WALSHAM",
+      "weight": 6.0,
+      "description": "Hilton Cubitt is associated with North Walsham as it is the nearest town where the events surrounding his case took place."
+    },
+    {
+      "source": "LIVERPOOL STREET",
+      "target": "HILTON CUBITT",
+      "weight": 5.0,
+      "description": "Hilton Cubitt is expected to arrive at Liverpool Street to discuss his wife's troubles with Sherlock Holmes."
+    },
+    {
+      "source": "HILTON CUBITT",
+      "target": "REVOLVER",
+      "weight": 5.0,
+      "description": "Hilton Cubitt retrieves the revolver to confront the mysterious figure he believes is responsible for the dancing men."
+    },
+    {
+      "source": "PATRICK",
+      "target": "ELSIE",
+      "weight": 5.0,
+      "description": "Patrick is the father of Elsie and was involved in a criminal gang, influencing her upbringing and choices."
+    },
+    {
+      "source": "JUBILEE",
+      "target": "HILTON CUBITT",
+      "weight": 1.0,
+      "description": "Hilton Cubitt traveled to London for the Jubilee, where he met Elsie Patrick and married her"
+    },
+    {
+      "source": "HILTON CUBITT",
+      "target": "RIDLING THORPE",
+      "weight": 1.0,
+      "description": "Hilton Cubitt's family has been residing in Ridling Thorpe for five centuries, highlighting his deep familial ties to the location"
+    },
+    {
+      "source": "UNKNOWN FOLK",
+      "target": "ELSIE",
+      "weight": 1.0,
+      "description": "The unknown folk are believed to be a potential threat to Elsie, causing her distress."
+    },
+    {
+      "source": "SUN-DIAL",
+      "target": "HILTON CUBITT",
+      "weight": 1.0,
+      "description": "The inscription on the sun-dial appeared on the day of the tragic events involving Hilton Cubitt, making it significant in the investigation."
+    }
+  ]
+}

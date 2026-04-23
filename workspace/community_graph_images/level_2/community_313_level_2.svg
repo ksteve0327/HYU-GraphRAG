@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Van Jansen and the Utrecht Mystery</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 313 · Original size 6 · Nodes 6 · Edges 5</text>
+  <text x="82" y="160" class="summary">This community revolves around the mysterious case associated with Van Jansen, a historical figure linked to a murder investigation in 1934 Utrecht. The entities involved include the Guion Steamship Company, E. J. Drebber, and various items related to Van Jan...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="770.12" y1="180.00" x2="931.53" y2="521.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="931.53" y1="521.73" x2="154.74" y2="522.17" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="931.53" y1="521.73" x2="1710.00" y2="332.84" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="931.53" y1="521.73" x2="1551.47" y2="843.55" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="931.53" y1="521.73" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>VAN JANSEN | PERSON | degree 9 | Van Jansen is a notable character referenced in the works of Sherlock Holmes, tied to a previous murder case that captured the attention of the famed detective. The association with Holmes indicates that Van Jansen was involved in a significant investigation, although the details of his involvement and the nature of the murder remain unspecified in the available descriptions. Additionally, Van Jansen is identified as a deceased individual connected to a mysterious case that took place in 1934...</title><circle cx="931.53" cy="521.73" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>E. J. DREBBER | PERSON | degree 2 | E. J. Drebber is a person mentioned whose name appears on letters found in the pockets of the deceased Van Jansen.</title><circle cx="1710.00" cy="332.84" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GUION STEAMSHIP COMPANY | ORGANIZATION | degree 1 | Guion Steamship Company is a business that sent letters to E. J. Drebber and Joseph Stangerson regarding the sailing of their boats from Liverpool.</title><circle cx="770.12" cy="180.00" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BLOOD-RED LETTERS | EVENT | degree 1 | The discovery of the blood-red letters scrawled on the wall is a significant event in the investigation, indicating a potential clue related to the murder.</title><circle cx="154.74" cy="522.17" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ALBERT CHAIN | GEO | degree 1 | The gold Albert chain is an item found among Van Jansen&#x27;s belongings that may relate to his identity or background.</title><circle cx="1551.47" cy="843.55" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GOLD WATCH | GEO | degree 1 | The gold watch discovered in Van Jansen&#x27;s pockets is another item that could provide insights into his life or circumstances before death.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="952.83" y="525.73" class="label">VAN JANSEN</text></g>
+</svg>

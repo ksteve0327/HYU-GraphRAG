@@ -1,0 +1,109 @@
+{
+  "community": 621,
+  "level": 2,
+  "parent": 269,
+  "size": 6,
+  "title": "Aldershot Community and the Barclay Incident",
+  "summary": "The community centered around Aldershot involves key entities including Mrs. Barclay, Colonel Barclay, Miss Morrison, the Guild of St. George, and the Watt Street Chapel. Their relationships and the circumstances surrounding Colonel Barclay's death create a complex narrative of personal and community dynamics, entangled with themes of service, suspicion, and societal expectations.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "ALDERSHOT",
+      "label": "ALDERSHOT",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 5,
+      "description": "Aldershot is a town located in Hampshire, England, which serves as a significant setting in the investigation involving Sherlock Holmes and Dr. Watson. It is referenced as a destination for their journey to further explore the circumstances surrounding the Colonel's death. Notably, Aldershot is where the Royal Munsters are stationed, and it is here that crucial events leading to the inquiry into Colonel Barclay's alleged murder took place.\n\nIn the course of their investigation, Holmes and Watso..."
+    },
+    {
+      "id": "MRS. BARCLAY",
+      "label": "MRS. BARCLAY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 6,
+      "description": "Mrs. Barclay, formerly known as Miss Nancy Devoy, is a key figure embroiled in the serious charge of her husband Colonel Barclay's murder. She is currently at risk of being tried for his death, which has raised significant suspicions due to her mysterious past involving a man named Henry Wood, an old friend of hers. The nature of her relationship with Henry complicates the narrative, as it is suggested that there may have been a quarrel between Mrs. Barclay and Colonel Barclay, potentially link..."
+    },
+    {
+      "id": "MISS MORRISON",
+      "label": "MISS MORRISON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Miss Morrison is a young lady known for her timid eyes and blond hair, and she is a friend and companion of Mrs. Barclay. During a critical period related to a dispute involving Mrs. Barclay, Miss Morrison was present with her, providing insight into the events surrounding the incident that occurred one evening. She attended the Guild meeting alongside Mrs. Barclay, indicating her involvement in the social and community matters pertinent to the situation at hand. Furthermore, Miss Morrison is c..."
+    },
+    {
+      "id": "GUILD OF ST. GEORGE",
+      "label": "GUILD OF ST. GEORGE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Guild of St. George is a charitable organization founded with the purpose of providing the impoverished community with cast-off clothing. This initiative reflects a commitment to aid those in need, emphasizing the importance of supporting the less fortunate. Mrs. Barclay played a significant role in the organization, demonstrating her dedication to its mission and values. Additionally, the Guild of St. George was established in connection with the Watt Street Chapel, indicating a link betwe..."
+    },
+    {
+      "id": "WATT STREET MISSION",
+      "label": "WATT STREET MISSION",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Watt Street Mission is where Miss Morrison and Mrs. Barclay were coming from when they encountered Henry Wood."
+    },
+    {
+      "id": "WATT STREET CHAPEL",
+      "label": "WATT STREET CHAPEL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Watt Street Chapel is associated with the Guild of St. George and is a place where charitable activities are organized."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS MORRISON",
+      "target": "MRS. BARCLAY",
+      "weight": 17.0,
+      "description": "Miss Morrison plays a significant role in understanding the incident involving Mrs. Barclay and Henry Wood. As a key witness, she provides crucial information regarding the events that transpired, shedding light on the circumstances surrounding the situation. \n\nDuring a critical period that profoundly influenced Mrs. Barclay's emotions towards Colonel Barclay, Miss Morrison's presence was notable. Her companionship with Mrs. Barclay prior to the incident is essential for contextualizing Mrs. Ba..."
+    },
+    {
+      "source": "MRS. BARCLAY",
+      "target": "GUILD OF ST. GEORGE",
+      "weight": 13.0,
+      "description": "Mrs. Barclay was a pivotal figure in the establishment of the Guild of St. George, showcasing her dedication to community service. Her active involvement not only contributed to the foundation of the organization but also underscored her commitment to enhancing community engagement and support. In addition to her role in the creation of the Guild, Mrs. Barclay was an engaged member who took part in various activities organized by the Guild of St. George. Her participation highlighted her ongoin..."
+    },
+    {
+      "source": "MRS. BARCLAY",
+      "target": "ALDERSHOT",
+      "weight": 7.0,
+      "description": "Mrs. Barclay's situation and the investigation into it are centered in Aldershot, indicating her direct involvement in this location"
+    },
+    {
+      "source": "MRS. BARCLAY",
+      "target": "MISS MORRISON",
+      "weight": 5.0,
+      "description": "Mrs. Barclay attended the Guild meeting with Miss Morrison"
+    },
+    {
+      "source": "MISS MORRISON",
+      "target": "WATT STREET MISSION",
+      "weight": 5.0,
+      "description": "Miss Morrison and Mrs. Barclay were returning from the Watt Street Mission when they met Henry Wood"
+    },
+    {
+      "source": "MISS MORRISON",
+      "target": "ALDERSHOT",
+      "weight": 5.0,
+      "description": "Miss Morrison's search for the truth about the events related to Mrs. Barclay leads her actions to involve Aldershot"
+    },
+    {
+      "source": "WATT STREET CHAPEL",
+      "target": "GUILD OF ST. GEORGE",
+      "weight": 1.0,
+      "description": "Watt Street Chapel is the location associated with the Guild's charitable activities"
+    },
+    {
+      "source": "MRS. BARCLAY",
+      "target": "WATT STREET MISSION",
+      "weight": 1.0,
+      "description": "Mrs. Barclay was returning from the Watt Street Mission, which implicates her in the events leading to her situation"
+    }
+  ]
+}

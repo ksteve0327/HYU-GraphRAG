@@ -1,0 +1,35 @@
+{
+  "community": 50,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "James Mortimer and C.C.H.",
+  "summary": "The community centers around James Mortimer, a medical practitioner, and his association with C.C.H., a medical organization. This relationship highlights the professional dynamics in the healthcare domain and Mortimer's role within it.",
+  "rank": 3.5,
+  "nodes": [
+    {
+      "id": "JAMES MORTIMER",
+      "label": "JAMES MORTIMER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "James Mortimer is a character in The Hound of the Baskervilles, described as a medical practitioner with notable attributes."
+    },
+    {
+      "id": "C.C.H.",
+      "label": "C.C.H.",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "C.C.H. refers to the organization associated with James Mortimer, presumably a hospital or medical institution."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JAMES MORTIMER",
+      "target": "C.C.H.",
+      "weight": 1.0,
+      "description": "James Mortimer is connected with the C.C.H. as a medical practitioner, likely receiving recognition from them"
+    }
+  ]
+}

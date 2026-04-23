@@ -1,0 +1,111 @@
+{
+  "community": 544,
+  "level": 2,
+  "parent": 211,
+  "size": 7,
+  "title": "Agra and Its Crucial Role in the Great Mutiny",
+  "summary": "The community surrounding Agra consists of key entities involved in the events of the Great Mutiny, notably figures such as Mr. Abelwhite and Dawson, as well as significant locations like Agra, Cawnpore, and Lucknow. These entities are interconnected through relationships reflecting historical tensions, the struggle for power, and survival amid conflict.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "AGRA",
+      "label": "AGRA",
+      "type": "GEO",
+      "degree": 11,
+      "frequency": 5,
+      "description": "AGRA is a city of significant historical and strategic importance, particularly noted during the period of the great mutiny. It served as a crucial destination for a flying column under Colonel Greathed, emphasizing its military relevance during times of conflict. The city is recognized for its grand historical fort, which not only provides impressive architecture but also serves as a sanctuary for individuals seeking safety, most notably English fugitives fleeing turmoil.\n\nThe narrative surrou..."
+    },
+    {
+      "id": "DAWSON",
+      "label": "DAWSON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Dawson is a significant character involved in a narrative that includes both a personal and tragic aspect. He is first introduced as the groom at the Mapleton stables, where he engages with Holmes, establishing an early connection in the storyline. This initial interaction suggests that Dawson plays a role in the unfolding events surrounding the setting of Mapleton.\n\nMoreover, Dawson's background reveals a darker twist to his character. He was a member of the plantation management, indicating h..."
+    },
+    {
+      "id": "MADRAS",
+      "label": "MADRAS",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Madras, a significant geographic location in India, is prominently featured in the context of the narrator's imprisonment. After being transferred from Agra, the narrator was relocated to Madras, marking a critical shift in his circumstances. This city not only served as a backdrop for his confinement but also emerged as a potential site for acquiring yachts, which represented a means for escape from his dire situation. Thus, Madras encompasses essential elements of the narrator's journey withi..."
+    },
+    {
+      "id": "MR. ABELWHITE",
+      "label": "MR. ABELWHITE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Abelwhite was the employer on the plantation who initially underestimated the mutiny's seriousness."
+    },
+    {
+      "id": "LUCKNOW",
+      "label": "LUCKNOW",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lucknow is a city located about a hundred miles east of Agra and was a significant location during the great mutiny."
+    },
+    {
+      "id": "CAWNPORE",
+      "label": "CAWNPORE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cawnpore is a city located about a hundred miles south of Agra, also involved in the events of the great mutiny."
+    },
+    {
+      "id": "FORT",
+      "label": "FORT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The fort in Agra is the location crucial to the plan of obtaining the rajah's treasure."
+    }
+  ],
+  "edges": [
+    {
+      "source": "AGRA",
+      "target": "MADRAS",
+      "weight": 13.0,
+      "description": "Agra is the city from which the narrator was transferred to Madras. This transfer occurred as part of the narrator's imprisonment following a sentence that had been handed down. The move from Agra to Madras signifies a significant change for the narrator, marking a new phase in his confinement. The context of this transfer highlights the link between these two cities in relation to the narrator's experiences during his incarceration."
+    },
+    {
+      "source": "DAWSON",
+      "target": "AGRA",
+      "weight": 7.0,
+      "description": "Dawson was killed in an event related to the mutiny which took place near Agra"
+    },
+    {
+      "source": "AGRA",
+      "target": "LUCKNOW",
+      "weight": 6.0,
+      "description": "Agra is in proximity to Lucknow, which was also affected by the events of the great mutiny"
+    },
+    {
+      "source": "MR. ABELWHITE",
+      "target": "AGRA",
+      "weight": 5.0,
+      "description": "Mr. Abelwhite was based in the plantation, which is located in a region affected by events leading to Agra's siege during the mutiny"
+    },
+    {
+      "source": "DAWSON",
+      "target": "MR. ABELWHITE",
+      "weight": 3.0,
+      "description": "Dawson worked under Mr. Abelwhite as part of the plantation management and faced tragic consequences during the mutiny"
+    },
+    {
+      "source": "AGRA",
+      "target": "CAWNPORE",
+      "weight": 1.0,
+      "description": "Agra and Cawnpore are both significant locations involved in the turmoil of the great mutiny"
+    },
+    {
+      "source": "AGRA",
+      "target": "FORT",
+      "weight": 1.0,
+      "description": "The fort is located in Agra, making it the site of significant actions regarding the treasure"
+    }
+  ]
+}

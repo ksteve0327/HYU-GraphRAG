@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ILLINOIS">
+      <data key="d0">ILLINOIS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Illinois is a state located in the United States, known for its diverse geography and rich history. It is home to the city of Nauvoo, which holds significance in various contexts, particularly within religious communities. The state is often considered a place where a sense of well-being and divine creation is appreciated, as illustrated by a belief expressed by a little girl who thinks God made the country well. This sentiment reflects a broader perspective on Illinois being a land of opportun...</data>
+    </node>
+    <node id="NAUVOO">
+      <data key="d0">NAUVOO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Nauvoo is a city in Illinois where the Mormons founded their temple and sought refuge from violence.</data>
+    </node>
+    <node id="MISSOURI">
+      <data key="d0">MISSOURI</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Missouri is a state in the United States mentioned by the little girl as another place made by God.</data>
+    </node>
+    <edge source="ILLINOIS" target="NAUVOO">
+      <data key="d5">5.0</data>
+      <data key="d6">Nauvoo is a city located in Illinois</data>
+    </edge>
+    <edge source="ILLINOIS" target="MISSOURI">
+      <data key="d5">4.0</data>
+      <data key="d6">Both Illinois and Missouri are mentioned by the little girl as states made by God, indicating her perception of them as nearby significant places.</data>
+    </edge>
+  </graph>
+</graphml>

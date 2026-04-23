@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JIM">
+      <data key="d0">JIM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Jim is the eldest son of Mrs. Smith, who was woken by Mr. Smith before he disappeared.</data>
+    </node>
+    <node id="MRS. SMITH">
+      <data key="d0">MRS. SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Smith is the concerned wife of Mr. Smith, feeling uneasy about his absence while he operates the steam launch.</data>
+    </node>
+    <node id="SHIP">
+      <data key="d0">SHIP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The ship is mentioned in relation to Peter Carey, though it is not named; it is implied to be the Sea Unicorn.</data>
+    </node>
+    <node id="BLUE RIBBON">
+      <data key="d0">BLUE RIBBON</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jim describes a period when he was sober, referred to as "blue ribbon," during which he and Mary experienced happiness together.</data>
+    </node>
+    <edge source="JIM" target="MRS. SMITH">
+      <data key="d5">8.0</data>
+      <data key="d6">Jim is Mrs. Smith's eldest son</data>
+    </edge>
+    <edge source="JIM" target="BLUE RIBBON">
+      <data key="d5">5.0</data>
+      <data key="d6">Jim's sobriety period, marked by "blue ribbon," is significant in highlighting his past happiness and struggles</data>
+    </edge>
+    <edge source="JIM" target="SHIP">
+      <data key="d5">1.0</data>
+      <data key="d6">Jim's work on the ship contributes to his absence and influences the tensions at home</data>
+    </edge>
+  </graph>
+</graphml>

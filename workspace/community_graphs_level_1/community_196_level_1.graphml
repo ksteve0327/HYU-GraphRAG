@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BIRDY EDWARDS">
+      <data key="d0">BIRDY EDWARDS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">7</data>
+      <data key="d4">Birdy Edwards is a prominent detective affiliated with the Pinkerton agency, widely recognized for gathering incriminating evidence in a particular valley. As an esteemed operative within the agency, he has a reputation for handling serious cases with skill and determination. Edwards holds a critical role in investigations concerning the Scowrers, a criminal organization deeply woven into the fabric of the region's illicit activities. His pursuit of justice has positioned him as a key figure in...</data>
+    </node>
+    <node id="SCOWRERS">
+      <data key="d0">SCOWRERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">13</data>
+      <data key="d3">5</data>
+      <data key="d4">The Scowrers are a notorious faction within the Society of Freemen, primarily recognized for their violent deeds and oppressive dominance in the Vermissa district. This group has earned a reputation as a vindictive criminal gang, particularly motivated by a desire for retribution against John Douglas, an individual who has become a focal point of their animosity.
+
+In addition to their personal vendettas, the Scowrers engage in a range of illicit activities tied to the railroad money, indicating...</data>
+    </node>
+    <node id="MENZIES">
+      <data key="d0">MENZIES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Menzies is a significant figure associated with the events surrounding the Crow Hill mine. He serves as the mine engineer, and is characterized as a bearded Scotchman, which adds a distinct personal detail to his identity. Unfortunately, Menzies becomes one of the victims in the tragic occurrences highlighted in this narrative. His fate is tied to the actions of Birdy Edwards, who struggles to save him during the crisis. Menzies' inability to be rescued underscores his tragic role in this story...</data>
+    </node>
+    <node id="PINKERTON">
+      <data key="d0">PINKERTON</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Pinkerton is a prominent private detective agency and security company renowned for its extensive range of investigative and security services. Established with a deep-rooted focus on law enforcement and criminal investigation, Pinkerton has played a vital role in tracking down criminals and safeguarding businesses from various threats. The organization has built a reputation over the years as a trusted provider of security solutions, adept at addressing complex security challenges and ensuring...</data>
+    </node>
+    <node id="CROW HILL">
+      <data key="d0">CROW HILL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Crow Hill is a prominent mining business managed by Josiah H. Dunn, known for maintaining order during times of unrest.</data>
+    </node>
+    <node id="JOSIAH H. DUNN">
+      <data key="d0">JOSIAH H. DUNN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Josiah H. Dunn is the New England manager of Crow Hill, noted for his energetic and disciplined leadership.</data>
+    </node>
+    <node id="PINKERTON'S">
+      <data key="d0">PINKERTON'S</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Pinkerton's is a renowned private detective agency recognized for its effective investigations and formidable presence in various legal matters. Established as a prominent investigative force, the agency has garnered respect and fear alike, especially from groups like the Society of Freemen, who are wary of Pinkerton's relentless pursuit of justice and their capacity to uncover wrongdoing. 
+
+In this context, Birdy Edwards serves as an operative for Pinkerton's, engaged in the critical task of i...</data>
+    </node>
+    <node id="STEVE WILSON">
+      <data key="d0">STEVE WILSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Steve Wilson is the alias used by Birdy Edwards while he is secretly conducting his investigations.</data>
+    </node>
+    <node id="STANGER">
+      <data key="d0">STANGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Old man Stanger is a figure mentioned in the context of being targeted by the Scowrers</data>
+    </node>
+    <node id="DUNN">
+      <data key="d0">DUNN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Dunn is a character referenced as one of the victims of the Scowrers' actions</data>
+    </node>
+    <node id="JOHN MCGINTY">
+      <data key="d0">JOHN MCGINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">John McGinty is a member of the Scowrers who is ultimately executed for his crimes</data>
+    </node>
+    <edge source="BIRDY EDWARDS" target="PINKERTON'S">
+      <data key="d5">10.0</data>
+      <data key="d6">Birdy Edwards is an undercover operative working for Pinkerton's to dismantle the gang</data>
+    </edge>
+    <edge source="BIRDY EDWARDS" target="STEVE WILSON">
+      <data key="d5">9.0</data>
+      <data key="d6">Birdy Edwards is using the alias Steve Wilson while lodging at Hobson's Patch</data>
+    </edge>
+    <edge source="BIRDY EDWARDS" target="SCOWRERS">
+      <data key="d5">4.0</data>
+      <data key="d6">Birdy Edwards is interested in the Scowrers and their potential activities</data>
+    </edge>
+    <edge source="BIRDY EDWARDS" target="STANGER">
+      <data key="d5">8.0</data>
+      <data key="d6">Birdy Edwards could not warn Stanger about the imminent danger posed by the Scowrers</data>
+    </edge>
+    <edge source="BIRDY EDWARDS" target="PINKERTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Birdy Edwards operates under the orders of the Pinkerton organization, effectively linking his actions to the agency.</data>
+    </edge>
+    <edge source="BIRDY EDWARDS" target="DUNN">
+      <data key="d5">7.0</data>
+      <data key="d6">Birdy Edwards was aware of the threats to Dunn but could not intervene</data>
+    </edge>
+    <edge source="BIRDY EDWARDS" target="MENZIES">
+      <data key="d5">7.0</data>
+      <data key="d6">Birdy Edwards acknowledges his inability to save Menzies from the Scowrers</data>
+    </edge>
+    <edge source="SCOWRERS" target="JOHN MCGINTY">
+      <data key="d5">8.0</data>
+      <data key="d6">John McGinty is a prominent member of the Scowrers who meets his fate at the scaffold</data>
+    </edge>
+    <edge source="SCOWRERS" target="STANGER">
+      <data key="d5">8.0</data>
+      <data key="d6">Old man Stanger was targeted by the Scowrers, highlighting their violent actions</data>
+    </edge>
+    <edge source="SCOWRERS" target="DUNN">
+      <data key="d5">8.0</data>
+      <data key="d6">Dunn was a victim of the Scowrers, illustrating their criminal behavior</data>
+    </edge>
+    <edge source="SCOWRERS" target="PINKERTON">
+      <data key="d5">7.0</data>
+      <data key="d6">The Pinkerton organization is involved in addressing the threat posed by the Scowrers, indicating a direct relationship in terms of law enforcement and criminal activity.</data>
+    </edge>
+    <edge source="SCOWRERS" target="MENZIES">
+      <data key="d5">1.0</data>
+      <data key="d6">Menzies was another victim of the Scowrers, showcasing their violent actions</data>
+    </edge>
+    <edge source="MENZIES" target="CROW HILL">
+      <data key="d5">16.0</data>
+      <data key="d6">Menzies was a pivotal figure in the operations at Crow Hill, serving as the mine engineer and playing a key role in the daily management and safety protocols within the mining environment. His expertise was essential in ensuring the efficient functioning of the mine. Unfortunately, Menzies lost his life during a violent incident at Crow Hill, which underscores the significant dangers that miners frequently encounter in their line of work. This tragic event not only highlights the risks associat...</data>
+    </edge>
+    <edge source="CROW HILL" target="JOSIAH H. DUNN">
+      <data key="d5">8.0</data>
+      <data key="d6">Josiah H. Dunn is the manager of Crow Hill, overseeing operations and responsible for its management practices</data>
+    </edge>
+  </graph>
+</graphml>

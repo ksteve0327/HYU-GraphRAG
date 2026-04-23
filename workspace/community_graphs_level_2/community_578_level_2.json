@@ -1,0 +1,91 @@
+{
+  "community": 578,
+  "level": 2,
+  "parent": 225,
+  "size": 6,
+  "title": "Wisteria Lodge Investigative Community",
+  "summary": "The community revolves around Wisteria Lodge, a locale steeped in intrigue and mystery characterized by key figures such as Scott Eccles, Sir, and the Garcias. Their relationships are central to the unfolding narrative of investigation led by the detective Sherlock Holmes, weaving together personal encounters, roles in the lodge, and interactions with institutions such as the Post Office and the Spanish embassy.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "SCOTT ECCLES",
+      "label": "SCOTT ECCLES",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Scott Eccles is a character featured in a narrative that revolves around a mysterious case involving a recent murder and the disappearance of companions. He plays a significant role in the unfolding events at Wisteria Lodge, where his unsettling experiences prompt him to seek the assistance of the renowned detective, Sherlock Holmes. \n\nAs a client in the investigation, Scott Eccles elaborates on his bizarre and distressing encounter at the lodge, which serves as the catalyst for the inquiry int..."
+    },
+    {
+      "id": "SIR",
+      "label": "SIR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The narrator of the tale who experiences the strange events at Wisteria Lodge."
+    },
+    {
+      "id": "GARCIAS",
+      "label": "GARCIAS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Garcias are associated with Wisteria Lodge, where one notable member, identified simply as Garcia, serves as a servant. In this role, Garcia is recognized for his peculiar habit of visiting the narrator's room during the night, hinting at a potentially intriguing aspect of his character or duties within the lodge. This nocturnal activity may suggest a level of secrecy or discretion in his responsibilities.\n\nAdditionally, another figure referred to as Mr. Garcia has been mentioned in connect..."
+    },
+    {
+      "id": "GARCI",
+      "label": "GARCI",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Garcia is a prominent character in the text who is involved in an investigation and is suspected to have a connection to a potential crime, providing a possible alibi for another individual."
+    },
+    {
+      "id": "POST OFFICE",
+      "label": "POST OFFICE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Post Office is a significant institution that serves as a location for the handling of mail and packages. It is where parcels are handed in, identified, and processed for delivery, ensuring that communication and goods can be efficiently exchanged. In addition to its operational role in facilitating the transfer of physical mail, the Post Office also functions as a critical node for communication, highlighted by its mention in a telegram sent by Scott Eccles. This indicates that the Post Of..."
+    },
+    {
+      "id": "SPANISH EMBASSY",
+      "label": "SPANISH EMBASSY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Spanish embassy is where the narrator inquires about Garcia, but finds him to be unknown there."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR",
+      "target": "GARCIAS",
+      "weight": 7.0,
+      "description": "The narrator has an interaction with Garcia during his visit to Wisteria Lodge."
+    },
+    {
+      "source": "GARCIAS",
+      "target": "SCOTT ECCLES",
+      "weight": 7.0,
+      "description": "Garcia's sudden friendship with Scott Eccles is suspicious, suggesting he may want something from Eccles that relates to the murder case."
+    },
+    {
+      "source": "SCOTT ECCLES",
+      "target": "GARCI",
+      "weight": 4.0,
+      "description": "Scott Eccles' activities are linked to Garcia within the context of the alibi and investigation"
+    },
+    {
+      "source": "SCOTT ECCLES",
+      "target": "POST OFFICE",
+      "weight": 1.0,
+      "description": "Scott Eccles sent a telegram through the Post Office to contact Sherlock Holmes, indicating the method of his communication"
+    },
+    {
+      "source": "SIR",
+      "target": "SPANISH EMBASSY",
+      "weight": 1.0,
+      "description": "The narrator goes to the Spanish embassy seeking information about Garcia after leaving Wisteria Lodge."
+    }
+  ]
+}

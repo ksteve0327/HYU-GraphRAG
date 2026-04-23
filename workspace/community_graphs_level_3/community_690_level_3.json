@@ -1,0 +1,35 @@
+{
+  "community": 690,
+  "level": 3,
+  "parent": 335,
+  "size": 2,
+  "title": "Cheeseman's and Lamberley Community Report",
+  "summary": "The community centers around Cheeseman's, a significant location within Lamberley, Sussex, known for its historical architecture and as a site for personal investigations. The relationship between Cheeseman's and Lamberley highlights the area's charm and its importance in the narrative context.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "LAMBERLEY",
+      "label": "LAMBERLEY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Lamberley is a notable locality situated in Sussex, positioned south of Horsham. This area is characterized by its charming old houses, which contribute to its historical and architectural significance. In addition to its picturesque residential features, Lamberley serves as an important setting for various personal endeavors, including investigative pursuits. Notably, it is the location where a character, Holmes, plans to conduct a personal investigation. This dual identity of Lamberley as bot..."
+    },
+    {
+      "id": "CHEESEMAN'S",
+      "label": "CHEESEMAN'S",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cheeseman's is a location in Lamberley, Sussex, where the case unfolds."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHEESEMAN'S",
+      "target": "LAMBERLEY",
+      "weight": 1.0,
+      "description": "Cheeseman's is a specific location within Lamberley, Sussex, relevant to the story"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 578 - Wisteria Lodge Investigative Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 578 - Wisteria Lodge Investigative Community</h1>
+    <div class="meta">Level 2 · Community 578 · Original size 6 · Rendered nodes 6 · Rendered edges 5 · Rank 6.50</div>
+    <p class="summary">The community revolves around Wisteria Lodge, a locale steeped in intrigue and mystery characterized by key figures such as Scott Eccles, Sir, and the Garcias. Their relationships are central to the unfolding narrative of investigation led by the detective Sherlock Holmes, weaving together personal encounters, roles in the lodge, and interactions with institutions such as the Post Office and the Spanish embassy.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 578, "level": 2, "parent": 225, "size": 6, "title": "Wisteria Lodge Investigative Community", "summary": "The community revolves around Wisteria Lodge, a locale steeped in intrigue and mystery characterized by key figures such as Scott Eccles, Sir, and the Garcias. Their relationships are central to the unfolding narrative of investigation led by the detective Sherlock Holmes, weaving together personal encounters, roles in the lodge, and interactions with institutions such as the Post Office and the Spanish embassy.", "rank": 6.5, "nodes": [{"id": "SCOTT ECCLES", "label": "SCOTT ECCLES", "type": "PERSON", "degree": 8, "frequency": 4, "description": "Scott Eccles is a character featured in a narrative that revolves around a mysterious case involving a recent murder and the disappearance of companions. He plays a significant role in the unfolding events at Wisteria Lodge, where his unsettling experiences prompt him to seek the assistance of the renowned detective, Sherlock Holmes. \n\nAs a client in the investigation, Scott Eccles elaborates on his bizarre and distressing encounter at the lodge, which serves as the catalyst for the inquiry int..."}, {"id": "SIR", "label": "SIR", "type": "PERSON", "degree": 5, "frequency": 1, "description": "The narrator of the tale who experiences the strange events at Wisteria Lodge."}, {"id": "GARCIAS", "label": "GARCIAS", "type": "PERSON", "degree": 3, "frequency": 2, "description": "The Garcias are associated with Wisteria Lodge, where one notable member, identified simply as Garcia, serves as a servant. In this role, Garcia is recognized for his peculiar habit of visiting the narrator's room during the night, hinting at a potentially intriguing aspect of his character or duties within the lodge. This nocturnal activity may suggest a level of secrecy or discretion in his responsibilities.\n\nAdditionally, another figure referred to as Mr. Garcia has been mentioned in connect..."}, {"id": "GARCI", "label": "GARCI", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Garcia is a prominent character in the text who is involved in an investigation and is suspected to have a connection to a potential crime, providing a possible alibi for another individual."}, {"id": "POST OFFICE", "label": "POST OFFICE", "type": "ORGANIZATION", "degree": 1, "frequency": 2, "description": "The Post Office is a significant institution that serves as a location for the handling of mail and packages. It is where parcels are handed in, identified, and processed for delivery, ensuring that communication and goods can be efficiently exchanged. In addition to its operational role in facilitating the transfer of physical mail, the Post Office also functions as a critical node for communication, highlighted by its mention in a telegram sent by Scott Eccles. This indicates that the Post Of..."}, {"id": "SPANISH EMBASSY", "label": "SPANISH EMBASSY", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Spanish embassy is where the narrator inquires about Garcia, but finds him to be unknown there."}], "edges": [{"source": "SIR", "target": "GARCIAS", "weight": 7.0, "description": "The narrator has an interaction with Garcia during his visit to Wisteria Lodge."}, {"source": "GARCIAS", "target": "SCOTT ECCLES", "weight": 7.0, "description": "Garcia's sudden friendship with Scott Eccles is suspicious, suggesting he may want something from Eccles that relates to the murder case."}, {"source": "SCOTT ECCLES", "target": "GARCI", "weight": 4.0, "description": "Scott Eccles' activities are linked to Garcia within the context of the alibi and investigation"}, {"source": "SCOTT ECCLES", "target": "POST OFFICE", "weight": 1.0, "description": "Scott Eccles sent a telegram through the Post Office to contact Sherlock Holmes, indicating the method of his communication"}, {"source": "SIR", "target": "SPANISH EMBASSY", "weight": 1.0, "description": "The narrator goes to the Spanish embassy seeking information about Garcia after leaving Wisteria Lodge."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

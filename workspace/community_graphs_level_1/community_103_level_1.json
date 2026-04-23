@@ -1,0 +1,109 @@
+{
+  "community": 103,
+  "level": 1,
+  "parent": 4,
+  "size": 6,
+  "title": "City and Suburban Bank Criminal Network",
+  "summary": "The community is centered around the City and Suburban Bank and its significant link to a criminal plot involving the construction of a tunnel for a robbery scheme, interconnected with various businesses in London including Mortimer's, Vegetarian Restaurant, and McFarlane's. The involvement of an unidentified criminal in a high-profile murder case further complicates the community's narrative.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "CITY AND SUBURBAN BANK",
+      "label": "CITY AND SUBURBAN BANK",
+      "type": "ORGANIZATION",
+      "degree": 6,
+      "frequency": 3,
+      "description": "The City and Suburban Bank is a financial institution involved in a narrative surrounding a criminal plot that includes the construction of a tunnel. The Coburg branch of this bank is particularly significant, as it is highlighted as one of the prominent businesses along the thoroughfare where these events take place. Located in London, the Coburg branch serves as a point of interest within the context of the unfolding plot. This dual context illustrates the bank's integral role not only as a f..."
+    },
+    {
+      "id": "MORTIMER'S",
+      "label": "MORTIMER'S",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Mortimer's is a notable tobacconist shop situated in London, referenced by Sherlock Holmes as he reflects on the sequence of houses in the narrative. Its strategic location near a major traffic artery further emphasizes its significance within the context of the story, as it is positioned close to key locations that play a crucial role in the unfolding events. The shop, therefore, not only serves as a literal tobacconist but also functions as a pivotal point in the plot, contributing to the atm..."
+    },
+    {
+      "id": "VEGETARIAN RESTAURANT",
+      "label": "VEGETARIAN RESTAURANT",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "A restaurant specializing in vegetarian food, located along the main traffic artery in London."
+    },
+    {
+      "id": "MCFARLANE'S",
+      "label": "MCFARLANE'S",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 2,
+      "description": "McFarlane's is a carriage-building depot located in London, positioned on a bustling street within the city. This establishment specializes in the construction and restoration of carriages, serving a variety of clients and contributing to the vibrant atmosphere of its location. The combination of its skilled craftsmanship and its strategic presence in a busy area makes McFarlane's a notable entity in London's carriage-building industry."
+    },
+    {
+      "id": "TUNNEL",
+      "label": "TUNNEL",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The tunnel is an event in the narrative representing the criminal activity aimed at evading law enforcement and facilitating a heist."
+    },
+    {
+      "id": "CRIMINAL",
+      "label": "CRIMINAL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The criminal in question is an unidentified individual linked to a significant murder case. This person plays a crucial role in the discussed crime, which has garnered attention due to its audacity and the elaborate planning involved. Specifically, the criminal is associated with a bold scheme that includes the construction of a tunnel, indicative of a high level of ingenuity and resourcefulness. \n\nCharacterized as one of the coolest and most daring criminals in London, this individual embodies..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TUNNEL",
+      "target": "CITY AND SUBURBAN BANK",
+      "weight": 8.0,
+      "description": "The tunnel is constructed in proximity to the City and Suburban Bank, indicating a direct link to the planned heist"
+    },
+    {
+      "source": "MORTIMER'S",
+      "target": "CITY AND SUBURBAN BANK",
+      "weight": 4.0,
+      "description": "Both are locations mentioned by Holmes as part of his knowledge of the area in London"
+    },
+    {
+      "source": "MORTIMER'S",
+      "target": "VEGETARIAN RESTAURANT",
+      "weight": 4.0,
+      "description": "Both are businesses in close proximity to each other in London"
+    },
+    {
+      "source": "CITY AND SUBURBAN BANK",
+      "target": "VEGETARIAN RESTAURANT",
+      "weight": 4.0,
+      "description": "Both are establishments located within London, referenced by Holmes in the order of locations"
+    },
+    {
+      "source": "MORTIMER'S",
+      "target": "MCFARLANE'S",
+      "weight": 4.0,
+      "description": "Both establishments are part of the route Holmes recalls in London"
+    },
+    {
+      "source": "CITY AND SUBURBAN BANK",
+      "target": "MCFARLANE'S",
+      "weight": 4.0,
+      "description": "Both organizations are part of Holmes's knowledge of locations in London"
+    },
+    {
+      "source": "VEGETARIAN RESTAURANT",
+      "target": "MCFARLANE'S",
+      "weight": 4.0,
+      "description": "Both located in London and mentioned together in the context of the city's environment"
+    },
+    {
+      "source": "CRIMINAL",
+      "target": "TUNNEL",
+      "weight": 1.0,
+      "description": "The criminal is involved in digging the tunnel as part of his scheme to undertake a robbery"
+    }
+  ]
+}

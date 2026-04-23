@@ -1,0 +1,105 @@
+{
+  "community": 281,
+  "level": 1,
+  "parent": 35,
+  "size": 7,
+  "title": "Harding Brothers and Historical Artifacts Investigation",
+  "summary": "The community centers around Harding Brothers, an emporium implicated in the investigation of significant historical artifacts, particularly a bust of Napoleon. Key entities such as Mr. Harker, Mr. Horace Harker, and Becco are interconnected through relationships surrounding the sale and provenance of these artifacts, showcasing the emporium's critical role in the inquiry.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HARDING BROTHERS",
+      "label": "HARDING BROTHERS",
+      "type": "ORGANIZATION",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Harding Brothers is a notable emporium that has gained attention for its involvement in an investigation related to significant historical artifacts, particularly the sale of a bust of Napoleon by the artist Devine. This shop, referenced in the context of the story involving Sherlock Holmes, was instrumental as it sold the last copy of the Napoleon bust to Mr. Sandeford. \n\nIn addition to the sale to Sandeford, Harding Brothers supplied similar busts to other notable individuals, including Mr. H..."
+    },
+    {
+      "id": "MR. HARKER",
+      "label": "MR. HARKER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Harker is a journalist who witnessed the murder and is recounting the events to Holmes and Lestrade."
+    },
+    {
+      "id": "MR. HORACE HARKER",
+      "label": "MR. HORACE HARKER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Horace Harker is a customer of Harding Brothers and has his account published in an article regarding a case."
+    },
+    {
+      "id": "ITALIANS",
+      "label": "ITALIANS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A group of workers at the sculpture works who are responsible for crafting the busts."
+    },
+    {
+      "id": "MR. HARDING",
+      "label": "MR. HARDING",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Harding is associated with Harding Brothers and was absent when the inquiry was made."
+    },
+    {
+      "id": "DEVINE'S HEAD OF NAPOLEON",
+      "label": "DEVINE'S HEAD OF NAPOLEON",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A marble copy from which hundreds of casts have been made at the sculpture works."
+    },
+    {
+      "id": "BECCO",
+      "label": "BECCO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Becco is a piece-work man who worked at the shop and was involved with the bust, known for various jobs including carving."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. HARDING",
+      "target": "HARDING BROTHERS",
+      "weight": 8.0,
+      "description": "Mr. Harding is associated with Harding Brothers, which is a shop he owns or manages."
+    },
+    {
+      "source": "MR. HARKER",
+      "target": "HARDING BROTHERS",
+      "weight": 7.0,
+      "description": "Mr. Harker purchased the bust from Harding Brothers, leading to the series of events including the murder"
+    },
+    {
+      "source": "MR. HORACE HARKER",
+      "target": "HARDING BROTHERS",
+      "weight": 6.0,
+      "description": "Mr. Horace Harker is a customer of Harding Brothers who purchased a bust from them for his account that was later reported in the news."
+    },
+    {
+      "source": "BECCO",
+      "target": "HARDING BROTHERS",
+      "weight": 3.0,
+      "description": "Becco worked at the shop related to Harding Brothers and is connected to the busts through his work."
+    },
+    {
+      "source": "ITALIANS",
+      "target": "DEVINE'S HEAD OF NAPOLEON",
+      "weight": 1.0,
+      "description": "Italians are involved in crafting busts including those originating from the marble copy of Devine's head of Napoleon."
+    },
+    {
+      "source": "HARDING BROTHERS",
+      "target": "ITALIANS",
+      "weight": 1.0,
+      "description": "Harding Brothers employs Italians among its workpeople, indicating a relationship through employment."
+    }
+  ]
+}

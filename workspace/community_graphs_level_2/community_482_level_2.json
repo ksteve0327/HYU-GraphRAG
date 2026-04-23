@@ -1,0 +1,49 @@
+{
+  "community": 482,
+  "level": 2,
+  "parent": 177,
+  "size": 3,
+  "title": "Nauvoo and Its Relation to Illinois and Missouri",
+  "summary": "The community centers around Nauvoo, Illinois, a city with religious significance, along with its connections to the broader context of Illinois and Missouri. The relationships highlight historical and cultural narratives that impact how these places are perceived, particularly within certain religious communities.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ILLINOIS",
+      "label": "ILLINOIS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Illinois is a state located in the United States, known for its diverse geography and rich history. It is home to the city of Nauvoo, which holds significance in various contexts, particularly within religious communities. The state is often considered a place where a sense of well-being and divine creation is appreciated, as illustrated by a belief expressed by a little girl who thinks God made the country well. This sentiment reflects a broader perspective on Illinois being a land of opportun..."
+    },
+    {
+      "id": "NAUVOO",
+      "label": "NAUVOO",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Nauvoo is a city in Illinois where the Mormons founded their temple and sought refuge from violence."
+    },
+    {
+      "id": "MISSOURI",
+      "label": "MISSOURI",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Missouri is a state in the United States mentioned by the little girl as another place made by God."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NAUVOO",
+      "target": "ILLINOIS",
+      "weight": 5.0,
+      "description": "Nauvoo is a city located in Illinois"
+    },
+    {
+      "source": "ILLINOIS",
+      "target": "MISSOURI",
+      "weight": 4.0,
+      "description": "Both Illinois and Missouri are mentioned by the little girl as states made by God, indicating her perception of them as nearby significant places."
+    }
+  ]
+}

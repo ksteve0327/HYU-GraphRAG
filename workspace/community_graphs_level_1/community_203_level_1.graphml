@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DUKE">
+      <data key="d0">DUKE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">8</data>
+      <data key="d4">The Duke is a nobleman of prominent status, recognized for his tall and stately figure, distinguished by his red beard and commanding presence. He is currently embroiled in a distressing situation concerning the disappearance of his son, James Wilder, and the troubling actions of another son, Lord Saltire. As a devoted father, the Duke seeks to bring Lord Saltire back home from the Fighting Cock Inn, aiming to mitigate the scandal that has arisen from his sons' behaviors.
+
+Deeply affected by th...</data>
+    </node>
+    <node id="LORD SALTIRE">
+      <data key="d0">LORD SALTIRE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Lord Saltire, known by his first name Arthur, is the ten-year-old son and legitimate heir of the Duke of Holdernesse. He was initially committed to the Priory School, a decision made by his family. However, shortly after his arrival at the school, Lord Saltire went missing, prompting significant concern from his family and drawing the attention of notable figures, including Sherlock Holmes. 
+
+As the young master of the household, Lord Saltire's disappearance became a pressing issue, with the Du...</data>
+    </node>
+    <node id="JAMES WILDER">
+      <data key="d0">JAMES WILDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">6</data>
+      <data key="d4">James Wilder serves as the private secretary to the Duke, playing a pivotal role within the Duke's household. His demeanor is notably agitated, which attracts the attention of detectives Holmes and Watson during their investigation into various mysterious activities surrounding the Duke's affairs. Wilder is involved in confidential matters and possesses knowledge of significant conversations related to the case at hand.
+
+Throughout the unfolding situation, James Wilder reveals valuable informat...</data>
+    </node>
+    <node id="HOLDERNESE HALL">
+      <data key="d0">HOLDERNESE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">Holdernesse Hall is an Elizabethan estate located approximately ten miles by road from the central area, near Lower Gill Moor. The property is set against a backdrop of a desolate plain, with some small holdings owned by moor farmers in its vicinity. This historic location plays a pivotal role in the investigation led by renowned detectives Sherlock Holmes and Dr. John Watson, serving as the residence of the Duke. Within its confines, significant developments in the case unfold, making Holderne...</data>
+    </node>
+    <node id="DR. HUXTABLE">
+      <data key="d0">DR. HUXTABLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">Dr. Huxtable is a pivotal character intertwined with a complex investigation that holds significant implications surrounding the Duke. He is primarily recognized as a doctor who plays a crucial role in this case and has been consulting with the renowned detective, Mr. Sherlock Holmes. His involvement is marked by a tragic event that has affected the Duke, thereby intensifying the urgency of the investigation.
+
+As a key figure in the search for resolution, Dr. Huxtable has contributed valuable i...</data>
+    </node>
+    <node id="DUCHESS">
+      <data key="d0">DUCHESS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Duchess is a noblewoman closely tied to a significant storyline, particularly regarding a family crisis marked by the disappearance of her son. In her role, she is depicted as a complex character navigating the challenges that arise from her personal and familial circumstances. As the wife of the Duke, she plays a pivotal role in the dynamics of their relationship, which becomes a focal point after the departure of James Wilder. The narrative encourages the Duke to resume his relationship w...</data>
+    </node>
+    <node id="CRICKET CAP">
+      <data key="d0">CRICKET CAP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The blue cricket cap is a significant clue found in the van of gipsies, linked to the investigation of the boy's disappearance.</data>
+    </node>
+    <node id="MORASS">
+      <data key="d0">MORASS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The morass is described as a watercourse across the moor where the search for tracks may yield results.</data>
+    </node>
+    <node id="FIGHTING COCK INN">
+      <data key="d0">FIGHTING COCK INN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Fighting Cock Inn is a location mentioned where the Duke's son was allegedly last seen, situated about two miles from the Duke's park gate.</data>
+    </node>
+    <node id="MAY 1ST">
+      <data key="d0">MAY 1ST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">May 1st is the date when Lord Saltire arrived at the Priory School at the beginning of the summer term.</data>
+    </node>
+    <node id="MAY 13TH">
+      <data key="d0">MAY 13TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">May 13th is the date when Lord Saltire was last seen before his disappearance.</data>
+    </node>
+    <node id="ANOTHER CYCLIST">
+      <data key="d0">ANOTHER CYCLIST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An unspecified cyclist mentioned in relation to the murder investigation, suggesting an alternative narrative.</data>
+    </node>
+    <node id="MACKLETON STATION">
+      <data key="d0">MACKLETON STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mackleton Station is a location where Holmes plans to send telegrams during his investigation</data>
+    </node>
+    <node id="CHEQUE">
+      <data key="d0">CHEQUE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cheque is a monetary transaction involving payment for the reward offered by the Duke to Sherlock Holmes.</data>
+    </node>
+    <edge source="DUKE" target="JAMES WILDER">
+      <data key="d5">8.0</data>
+      <data key="d6">The Duke is the father of James Wilder and is deeply concerned about the repercussions of his son's actions</data>
+    </edge>
+    <edge source="DUKE" target="LORD SALTIRE">
+      <data key="d5">22.0</data>
+      <data key="d6">The Duke is a protective father who is deeply concerned for the well-being of his son, Lord Saltire. Amidst a looming threat of kidnapping, the Duke's primary objective is to ensure Lord Saltire's safety. Recently, it was revealed by Holmes that Lord Saltire has been located, prompting the Duke to intensify his efforts in bringing his son home. The Duke's desire to secure Lord Saltire's safe return from the Fighting Cock Inn highlights his dedication to his son's welfare and his proactive stanc...</data>
+    </edge>
+    <edge source="DUKE" target="DR. HUXTABLE">
+      <data key="d5">10.0</data>
+      <data key="d6">The Duke and Dr. Huxtable are involved in a significant dialogue concerning the Duke’s son and an ongoing investigation, indicating a collaborative relationship between the two, particularly within the framework of a mystery they are navigating. This connection between the Duke and Dr. Huxtable is further emphasized when the Duke receives tragic news from Dr. Huxtable, highlighting the importance of their communications and the gravity of the situation they are both facing. Their discussions re...</data>
+    </edge>
+    <edge source="DUKE" target="HOLDERNESE HALL">
+      <data key="d5">8.0</data>
+      <data key="d6">Holdernesse Hall is the residence of the Duke and serves as a pivotal setting in the unfolding events of the plot and the accompanying investigation. The hall is central to the narrative, providing a backdrop for key developments and interactions among characters. Its significance is underscored by the crucial role it plays in the storyline, making Holdernesse Hall not only the Duke's home but also a focal point of intrigue and drama within the overarching narrative.</data>
+    </edge>
+    <edge source="DUKE" target="FIGHTING COCK INN">
+      <data key="d5">7.0</data>
+      <data key="d6">The Duke intends for the carriage to go to the Fighting Cock Inn to retrieve Lord Saltire.</data>
+    </edge>
+    <edge source="DUKE" target="DUCHESS">
+      <data key="d5">6.0</data>
+      <data key="d6">The Duke is advised to make amends with the Duchess regarding their interrupted relations.</data>
+    </edge>
+    <edge source="DUKE" target="CHEQUE">
+      <data key="d5">1.0</data>
+      <data key="d6">The Duke prepares a cheque as payment to Sherlock Holmes for his investigative services and the information he provides about his son.</data>
+    </edge>
+    <edge source="LORD SALTIRE" target="JAMES WILDER">
+      <data key="d5">9.0</data>
+      <data key="d6">James Wilder planned to kidnap his brother, Lord Saltire, using deception to lure him into a trap</data>
+    </edge>
+    <edge source="LORD SALTIRE" target="MAY 1ST">
+      <data key="d5">3.0</data>
+      <data key="d6">Lord Saltire's arrival at the Priory School marks the beginning of a critical period that culminates in his disappearance.</data>
+    </edge>
+    <edge source="LORD SALTIRE" target="MAY 13TH">
+      <data key="d5">2.0</data>
+      <data key="d6">May 13th is significant as it is the last date Lord Saltire was seen, marking an important event in the narrative of his disappearance.</data>
+    </edge>
+    <edge source="JAMES WILDER" target="DR. HUXTABLE">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Huxtable is responsible for James Wilder's education and safety, as the Duke sent him to the school</data>
+    </edge>
+    <edge source="JAMES WILDER" target="HOLDERNESE HALL">
+      <data key="d5">5.0</data>
+      <data key="d6">James Wilder works at Holdernesse Hall as the Duke's secretary</data>
+    </edge>
+    <edge source="HOLDERNESE HALL" target="MACKLETON STATION">
+      <data key="d5">1.0</data>
+      <data key="d6">Holmes travels from Mackleton Station to Holdernesse Hall to conduct his investigation</data>
+    </edge>
+    <edge source="HOLDERNESE HALL" target="MORASS">
+      <data key="d5">1.0</data>
+      <data key="d6">The morass is positioned between the searchers at Holdernesse Hall, marking an important area for the investigation</data>
+    </edge>
+    <edge source="DR. HUXTABLE" target="CRICKET CAP">
+      <data key="d5">9.0</data>
+      <data key="d6">Dr. Huxtable presented the cricket cap as a clue that indicates they are on the right track to finding the boy</data>
+    </edge>
+    <edge source="MORASS" target="ANOTHER CYCLIST">
+      <data key="d5">1.0</data>
+      <data key="d6">The mention of a cyclist in relation to a potential fall implies a significant inquiry into the murder</data>
+    </edge>
+  </graph>
+</graphml>

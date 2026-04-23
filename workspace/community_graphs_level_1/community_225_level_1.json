@@ -1,0 +1,349 @@
+{
+  "community": 225,
+  "level": 1,
+  "parent": 24,
+  "size": 21,
+  "title": "Wisteria Lodge Mystery Community",
+  "summary": "The community centers around Wisteria Lodge, the site of a murder investigation involving key figures such as Scott Eccles and Aloysius Garcia. The interrelationships among the entities highlight the complex narrative surrounding the events at the lodge, which also connects to Esher and Oxshott, intensifying the mystery and public intrigue.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "WISTERIA LODGE",
+      "label": "WISTERIA LODGE",
+      "type": "ORGANIZATION",
+      "degree": 26,
+      "frequency": 3,
+      "description": "Wisteria Lodge serves as a significant setting in the narrative involving Mr. Scott Eccles. It is characterized as a low and dark house, which contributes to the atmosphere of mystery and intrigue surrounding the events that unfold there. Notably, Wisteria Lodge is the location where Mr. Garcia was discovered deceased, an occurrence that plays a crucial role in the circumstances tied to the Oxshott Mystery. The lodge's enigmatic nature and its associations with crucial plot developments undersc..."
+    },
+    {
+      "id": "SCOTT ECCLES",
+      "label": "SCOTT ECCLES",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Scott Eccles is a character featured in a narrative that revolves around a mysterious case involving a recent murder and the disappearance of companions. He plays a significant role in the unfolding events at Wisteria Lodge, where his unsettling experiences prompt him to seek the assistance of the renowned detective, Sherlock Holmes. \n\nAs a client in the investigation, Scott Eccles elaborates on his bizarre and distressing encounter at the lodge, which serves as the catalyst for the inquiry int..."
+    },
+    {
+      "id": "KITCHEN",
+      "label": "KITCHEN",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 4,
+      "description": "The kitchen serves as a vital space within Thaddeus Sholto's home and is intricately linked to key events and discoveries. As a specific room in the house, it is where meals are traditionally prepared, showcasing its role as a central hub in residential life. Notably, within the context of Wisteria Lodge, the kitchen becomes a focal point for significant discoveries, indicating its importance beyond mere culinary use. \n\nDuring the investigation following a burglary incident, the layout of the r..."
+    },
+    {
+      "id": "SIR",
+      "label": "SIR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The narrator of the tale who experiences the strange events at Wisteria Lodge."
+    },
+    {
+      "id": "GARCI",
+      "label": "GARCI",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Garcia is a prominent character in the text who is involved in an investigation and is suspected to have a connection to a potential crime, providing a possible alibi for another individual."
+    },
+    {
+      "id": "GARCIAS",
+      "label": "GARCIAS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Garcias are associated with Wisteria Lodge, where one notable member, identified simply as Garcia, serves as a servant. In this role, Garcia is recognized for his peculiar habit of visiting the narrator's room during the night, hinting at a potentially intriguing aspect of his character or duties within the lodge. This nocturnal activity may suggest a level of secrecy or discretion in his responsibilities.\n\nAdditionally, another figure referred to as Mr. Garcia has been mentioned in connect..."
+    },
+    {
+      "id": "WALTERS",
+      "label": "WALTERS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Walters is a police-constable who experiences fear while on duty at Wisteria Lodge."
+    },
+    {
+      "id": "ALOYSIUS GARCIA",
+      "label": "ALOYSIUS GARCIA",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Aloysius Garcia is the victim whose death is being investigated, previously living at Wisteria Lodge."
+    },
+    {
+      "id": "ESHER",
+      "label": "ESHER",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Esher is a town located in Surrey, England, notable for its connection to the murder of Aloysius Garcia. During the investigation of this incident, the characters Holmes and Watson find themselves in Esher, which serves as a significant backdrop to the unfolding drama. The town is home to the Wisteria Lodge, a key location pertinent to the events surrounding the murder. In addition to its association with the investigation, Esher became the center of public interest and excitement following the..."
+    },
+    {
+      "id": "EVENT OF VANISHING",
+      "label": "EVENT OF VANISHING",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event where the foreign host and all servants disappeared during the narrator's stay at Wisteria Lodge."
+    },
+    {
+      "id": "REV. JOSHUA STONE",
+      "label": "REV. JOSHUA STONE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rev. Joshua Stone is included in the telegram and may be a key player in the narrative surrounding Wisteria Lodge."
+    },
+    {
+      "id": "MR. JAMES BAKER WILLIAMS",
+      "label": "MR. JAMES BAKER WILLIAMS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. James Baker Williams is mentioned in the telegram, which may link him to the ongoing investigation."
+    },
+    {
+      "id": "MR. HYNES HYNES",
+      "label": "MR. HYNES HYNES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Hynes Hynes, J.P., is another person listed in the telegram, relevant to the investigation surrounding Wisteria Lodge."
+    },
+    {
+      "id": "SIR GEORGE FFOLLIOTT",
+      "label": "SIR GEORGE FFOLLIOTT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sir George Ffolliott is mentioned in the telegram, indicating a possible connection to the events at Wisteria Lodge."
+    },
+    {
+      "id": "SPANISH EMBASSY",
+      "label": "SPANISH EMBASSY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Spanish embassy is where the narrator inquires about Garcia, but finds him to be unknown there."
+    },
+    {
+      "id": "FOREIGN COOK",
+      "label": "FOREIGN COOK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The foreign cook is another unnamed servant at Wisteria Lodge who vanishes with the host and the footman."
+    },
+    {
+      "id": "FOREIGN FOOTMAN",
+      "label": "FOREIGN FOOTMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The foreign footman is the servant at Wisteria Lodge who also disappears alongside the host."
+    },
+    {
+      "id": "ALLAN BROTHERS",
+      "label": "ALLAN BROTHERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Allan Brothers is the chief land agents in Esher who managed the rental of Wisteria Lodge."
+    },
+    {
+      "id": "OXSHOTT",
+      "label": "OXSHOTT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 3,
+      "description": "Oxshott is a village and civil parish situated in Surrey, England, located in proximity to Esher. It is described as being near Wisteria Lodge, which is relevant to an investigation. Additionally, Oxshott is noted to be located approximately a mile on the further side of High Gable, indicating its geographical relationship with other local landmarks. The descriptions collectively underscore Oxshott's significance as a distinct locality within Surrey, highlighting its connections to the surround..."
+    },
+    {
+      "id": "POST OFFICE",
+      "label": "POST OFFICE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Post Office is a significant institution that serves as a location for the handling of mail and packages. It is where parcels are handed in, identified, and processed for delivery, ensuring that communication and goods can be efficiently exchanged. In addition to its operational role in facilitating the transfer of physical mail, the Post Office also functions as a critical node for communication, highlighted by its mention in a telegram sent by Scott Eccles. This indicates that the Post Of..."
+    },
+    {
+      "id": "OXSHOTT MYSTERY",
+      "label": "OXSHOTT MYSTERY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Oxshott Mystery refers to the investigation and events surrounding the murder of Mr. Garcia at Wisteria Lodge, leading to the arrest of a supposed assassin."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GARCIAS",
+      "target": "WISTERIA LODGE",
+      "weight": 14.0,
+      "description": "Garcia is a servant at Wisteria Lodge, where he plays a role in interacting with the narrator of the story. His position suggests that he is an integral part of the daily operations at the lodge, providing service and assistance to the guests or visitors. Additionally, it is noted that Mr. Garcia has a financial connection to Wisteria Lodge, as he is responsible for paying the rent for the property. This detail indicates that Garcia not only works at the lodge but also maintains a stake in its ..."
+    },
+    {
+      "source": "SCOTT ECCLES",
+      "target": "WISTERIA LODGE",
+      "weight": 13.0,
+      "description": "Scott Eccles had a significant and unpleasant experience at Wisteria Lodge, which led him to seek assistance from the renowned detective Sherlock Holmes. The circumstances surrounding his visit to Wisteria Lodge are critical to the events or investigation taking place there. Eccles's encounter at the lodge was troubling enough that he felt compelled to turn to Holmes, indicating that the situation was serious and likely involved deeper issues at the lodge. This connection highlights Eccles's re..."
+    },
+    {
+      "source": "SIR",
+      "target": "WISTERIA LODGE",
+      "weight": 9.0,
+      "description": "The events experienced by the narrator (the 'Sir') occur at Wisteria Lodge."
+    },
+    {
+      "source": "WISTERIA LODGE",
+      "target": "ALOYSIUS GARCIA",
+      "weight": 9.0,
+      "description": "Wisteria Lodge is the residence of Aloysius Garcia, where he was murdered"
+    },
+    {
+      "source": "EVENT OF VANISHING",
+      "target": "WISTERIA LODGE",
+      "weight": 9.0,
+      "description": "The event of vanishing occurred at Wisteria Lodge when the host and servants disappeared."
+    },
+    {
+      "source": "FOREIGN COOK",
+      "target": "WISTERIA LODGE",
+      "weight": 8.0,
+      "description": "The foreign cook worked at Wisteria Lodge at the time of the narrator's stay and disappeared with the other staff."
+    },
+    {
+      "source": "FOREIGN FOOTMAN",
+      "target": "WISTERIA LODGE",
+      "weight": 8.0,
+      "description": "The foreign footman was employed at Wisteria Lodge during the narrator's visit."
+    },
+    {
+      "source": "WISTERIA LODGE",
+      "target": "ESHER",
+      "weight": 8.0,
+      "description": "Wisteria Lodge is located in Esher."
+    },
+    {
+      "source": "WALTERS",
+      "target": "WISTERIA LODGE",
+      "weight": 8.0,
+      "description": "Walters is a constable who has been stationed at Wisteria Lodge, thus relating him directly to the location."
+    },
+    {
+      "source": "SIR",
+      "target": "GARCIAS",
+      "weight": 7.0,
+      "description": "The narrator has an interaction with Garcia during his visit to Wisteria Lodge."
+    },
+    {
+      "source": "GARCIAS",
+      "target": "SCOTT ECCLES",
+      "weight": 7.0,
+      "description": "Garcia's sudden friendship with Scott Eccles is suspicious, suggesting he may want something from Eccles that relates to the murder case."
+    },
+    {
+      "source": "GARCI",
+      "target": "WISTERIA LODGE",
+      "weight": 7.0,
+      "description": "Garcia is associated with activities occurring at Wisteria Lodge that could involve deception or a crime"
+    },
+    {
+      "source": "WALTERS",
+      "target": "KITCHEN",
+      "weight": 6.0,
+      "description": "Walters indicates the kitchen as the location where significant items were found, relating him to this area."
+    },
+    {
+      "source": "WISTERIA LODGE",
+      "target": "SCOTT ECCLES",
+      "weight": 6.0,
+      "description": "Scott Eccles's connection to Wisteria Lodge stems from the investigation of the murder that took place there."
+    },
+    {
+      "source": "WISTERIA LODGE",
+      "target": "OXSHOTT",
+      "weight": 6.0,
+      "description": "Wisteria Lodge is located near Oxshott, making it relevant to the narrative and investigation"
+    },
+    {
+      "source": "ALLAN BROTHERS",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Allan Brothers managed the rental of Wisteria Lodge."
+    },
+    {
+      "source": "MR. HYNES HYNES",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Mr. Hynes Hynes is associated with Wisteria Lodge due to the telegram listing"
+    },
+    {
+      "source": "ESHER",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Esher is a significant location in the investigation, serving as the site where the renowned detective Sherlock Holmes and his associates regroup during their inquiries. This town plays a central role in the narrative, being a strategic meeting point for the characters involved in the case. \n\nWisteria Lodge, on the other hand, is situated in the vicinity of Esher, suggesting that it is likely connected to the events unfolding in the investigation. Its close proximity to Esher implies that Wiste..."
+    },
+    {
+      "source": "MR. JAMES BAKER WILLIAMS",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Mr. James Baker Williams is relevant to the investigation at Wisteria Lodge as suggested by the telegram"
+    },
+    {
+      "source": "SIR GEORGE FFOLLIOTT",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Sir George Ffolliott has a connection to Wisteria Lodge mentioned in the investigation context"
+    },
+    {
+      "source": "SCOTT ECCLES",
+      "target": "GARCI",
+      "weight": 4.0,
+      "description": "Scott Eccles' activities are linked to Garcia within the context of the alibi and investigation"
+    },
+    {
+      "source": "REV. JOSHUA STONE",
+      "target": "WISTERIA LODGE",
+      "weight": 1.0,
+      "description": "Rev. Joshua Stone is included in the telegram, suggesting a link to the events at Wisteria Lodge"
+    },
+    {
+      "source": "EVENT OF VANISHING",
+      "target": "SIR",
+      "weight": 1.0,
+      "description": "The event of vanishing had a direct impact on the narrator's experience and inquiry about the host's whereabouts."
+    },
+    {
+      "source": "WISTERIA LODGE",
+      "target": "GARCIAS",
+      "weight": 1.0,
+      "description": "Garcia's connection to Wisteria Lodge arises from his interaction with Scott Eccles during the events leading up to the murder investigation."
+    },
+    {
+      "source": "SIR",
+      "target": "SPANISH EMBASSY",
+      "weight": 1.0,
+      "description": "The narrator goes to the Spanish embassy seeking information about Garcia after leaving Wisteria Lodge."
+    },
+    {
+      "source": "OXSHOTT",
+      "target": "WISTERIA LODGE",
+      "weight": 1.0,
+      "description": "Wisteria Lodge is situated between Esher and Oxshott"
+    },
+    {
+      "source": "SCOTT ECCLES",
+      "target": "POST OFFICE",
+      "weight": 1.0,
+      "description": "Scott Eccles sent a telegram through the Post Office to contact Sherlock Holmes, indicating the method of his communication"
+    },
+    {
+      "source": "ESHER",
+      "target": "OXSHOTT MYSTERY",
+      "weight": 1.0,
+      "description": "Great excitement was caused in Esher when the arrest in connection with the Oxshott Mystery was announced"
+    }
+  ]
+}

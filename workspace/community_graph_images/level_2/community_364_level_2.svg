@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Kratides and Sophy: Intertwined Lives in Tension</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 364 · Original size 7 · Nodes 7 · Edges 8</text>
+  <text x="82" y="160" class="summary">This community report centers around Kratides and Sophy, whose lives are entangled in a tense scenario marked by emotional struggles, cultural backgrounds, and interpersonal conflicts. The presence of other key figures like Harold and a Grecian priest indicat...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="924.46" y1="202.76" x2="638.28" y2="647.52" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1225.83" y1="748.44" x2="638.28" y2="647.52" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1362.88" y1="180.00" x2="924.46" y2="202.76" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1225.83" y1="748.44" x2="1362.88" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1710.00" y1="1173.97" x2="1225.83" y2="748.44" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="638.28" y1="647.52" x2="257.49" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="638.28" y1="647.52" x2="90.00" y2="351.54" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1225.83" y1="748.44" x2="924.46" y2="202.76" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>SOPHY | PERSON | degree 7 | Sophy is a Greek woman whose name has recently come into the spotlight due to a reward being offered for information regarding her whereabouts. This indicates that her current situation may be of considerable concern and urgency. Additionally, Sophy has been observed interacting with another individual named Kratides, showing evident concern for him. This interaction suggests a significant relationship between Sophy and Kratides, highlighting her emotional investment and connection to his well-...</title><circle cx="924.46" cy="202.76" r="15.60" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HAROLD | PERSON | degree 5 | Harold is a character involved in a tense situation, negotiating with another character in a confrontational manner.</title><circle cx="1225.83" cy="748.44" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>KRATIDES | PERSON | degree 5 | Kratides is a man who is being asked questions and remains obstinate about signing documents that could alter his fate.</title><circle cx="638.28" cy="647.52" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ELDERLY MAN | PERSON | degree 2 | The elderly man is a character who interrogates Mr. Melas in the house and has a nervous demeanor.</title><circle cx="1710.00" cy="1173.97" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>YOUNGER MAN | PERSON | degree 2 | The younger man intervenes during the emotional moment between Sophy and Kratides, indicating a role of aggression and power in the scene.</title><circle cx="1362.88" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ATHENS | GEO | degree 1 | Athens is a significant city with a rich historical and cultural background, serving as the capital of Greece. It is notably referenced as the place of origin for Kratides, which provides additional context to his background. This connection highlights Athens&#x27;s importance not only in contemporary frameworks as a bustling capital but also in ancient narratives where individuals like Kratides are linked to its legacy. Furthermore, the city is noted in a specific incident involving a Greek girl, i...</title><circle cx="257.49" cy="1210.00" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GRECIAN PRIEST | PERSON | degree 1 | The Greek priest is referenced as someone whom Kratides wishes to see officiate the marriage, highlighting Kratides&#x27; ties to cultural traditions.</title><circle cx="90.00" cy="351.54" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="945.06" y="206.76" class="label">SOPHY</text><text x="1245.22" y="752.44" class="label">HAROLD</text><text x="657.66" y="651.52" class="label">KRATIDES</text></g>
+</svg>

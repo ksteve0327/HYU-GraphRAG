@@ -1,0 +1,35 @@
+{
+  "community": 579,
+  "level": 2,
+  "parent": 225,
+  "size": 2,
+  "title": "Wisteria Lodge Community: Investigations and Insights",
+  "summary": "The Wisteria Lodge community is anchored by the significant entities of Walters, a police constable, and the Kitchen within Thaddeus Sholto's home. The relationships between these entities highlight a connection to ongoing investigations, particularly concerning a mysterious affair that draws attention to the Kitchen as a site of crucial events.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "KITCHEN",
+      "label": "KITCHEN",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 4,
+      "description": "The kitchen serves as a vital space within Thaddeus Sholto's home and is intricately linked to key events and discoveries. As a specific room in the house, it is where meals are traditionally prepared, showcasing its role as a central hub in residential life. Notably, within the context of Wisteria Lodge, the kitchen becomes a focal point for significant discoveries, indicating its importance beyond mere culinary use. \n\nDuring the investigation following a burglary incident, the layout of the r..."
+    },
+    {
+      "id": "WALTERS",
+      "label": "WALTERS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Walters is a police-constable who experiences fear while on duty at Wisteria Lodge."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WALTERS",
+      "target": "KITCHEN",
+      "weight": 6.0,
+      "description": "Walters indicates the kitchen as the location where significant items were found, relating him to this area."
+    }
+  ]
+}

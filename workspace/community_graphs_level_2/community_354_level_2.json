@@ -1,0 +1,95 @@
+{
+  "community": 354,
+  "level": 2,
+  "parent": 88,
+  "size": 5,
+  "title": "Impact of the Murder on Widow and Daughter",
+  "summary": "This community report focuses on the impact of the murder incident on key individuals, particularly the widow and her daughter. The entities are interrelated through familial bonds and the emotional turmoil resulting from the murder orchestrated by Black Peter Carey. This case is pivotal in shaping their lives, as well as revealing broader themes of hardship and personal conflict.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "THE MURDER",
+      "label": "THE MURDER",
+      "type": "EVENT",
+      "degree": 6,
+      "frequency": 3,
+      "description": "\"The Murder\" refers to a significant incident characterized by a death that triggers an investigation led by the acclaimed detective Sherlock Holmes, alongside other detectives. This murder serves as the pivotal event of the narrative, fundamentally influencing the actions and decisions of various characters within the story. Central to the plot is the killing of the discoverer of the Indian treasure, which not only propels the investigation forward but also introduces a layer of complexity to ..."
+    },
+    {
+      "id": "WIDOW",
+      "label": "WIDOW",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The widow of the murdered man is portrayed as haggard and bearing the evidence of hardship over the years."
+    },
+    {
+      "id": "DAUGHTER",
+      "label": "DAUGHTER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The daughter of the murdered man is described as a pale, fair-haired girl who expresses gladness about her father's death."
+    },
+    {
+      "id": "BLACK PETER CAREY",
+      "label": "BLACK PETER CAREY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Black Peter Carey is the murderer whose actions have caused a significant impact on the lives of others, particularly the widow and her daughter."
+    },
+    {
+      "id": "HARDSHIP",
+      "label": "HARDSHIP",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Hardship represents the struggles faced by the widow due to her husband's murder, indicating emotional and financial suffering."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BLACK PETER CAREY",
+      "target": "WIDOW",
+      "weight": 9.0,
+      "description": "Black Peter Carey’s actions have caused the widow's hardship and suffering stemming from her husband's murder"
+    },
+    {
+      "source": "WIDOW",
+      "target": "THE MURDER",
+      "weight": 9.0,
+      "description": "The widow is directly affected by the murder, as her husband's death causes her suffering and hardship"
+    },
+    {
+      "source": "WIDOW",
+      "target": "HARDSHIP",
+      "weight": 9.0,
+      "description": "The widow is experiencing hardship because of her husband's murder, clearly linking her personal struggles to the event"
+    },
+    {
+      "source": "DAUGHTER",
+      "target": "HARDSHIP",
+      "weight": 9.0,
+      "description": "The daughter faces emotional turmoil and hardship stemming from the murder of her father"
+    },
+    {
+      "source": "BLACK PETER CAREY",
+      "target": "DAUGHTER",
+      "weight": 8.0,
+      "description": "Black Peter Carey is the father of the girl who experiences turmoil and feels relieved after his death, indicating a troubled relationship"
+    },
+    {
+      "source": "DAUGHTER",
+      "target": "THE MURDER",
+      "weight": 7.0,
+      "description": "The murder significantly impacts the daughter's emotions and views, leading her to express a controversial opinion about her father's death"
+    },
+    {
+      "source": "WIDOW",
+      "target": "DAUGHTER",
+      "weight": 6.0,
+      "description": "The widow and her daughter share a familial bond as they respond to the murder of the husband and father"
+    }
+  ]
+}

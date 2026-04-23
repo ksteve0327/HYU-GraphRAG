@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SOPHY">
+      <data key="d0">SOPHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Sophy is a Greek woman whose name has recently come into the spotlight due to a reward being offered for information regarding her whereabouts. This indicates that her current situation may be of considerable concern and urgency. Additionally, Sophy has been observed interacting with another individual named Kratides, showing evident concern for him. This interaction suggests a significant relationship between Sophy and Kratides, highlighting her emotional investment and connection to his well-...</data>
+    </node>
+    <node id="HAROLD">
+      <data key="d0">HAROLD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Harold is a character involved in a tense situation, negotiating with another character in a confrontational manner.</data>
+    </node>
+    <node id="KRATIDES">
+      <data key="d0">KRATIDES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Kratides is a man who is being asked questions and remains obstinate about signing documents that could alter his fate.</data>
+    </node>
+    <node id="ELDERLY MAN">
+      <data key="d0">ELDERLY MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The elderly man is a character who interrogates Mr. Melas in the house and has a nervous demeanor.</data>
+    </node>
+    <node id="YOUNGER MAN">
+      <data key="d0">YOUNGER MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The younger man intervenes during the emotional moment between Sophy and Kratides, indicating a role of aggression and power in the scene.</data>
+    </node>
+    <node id="ATHENS">
+      <data key="d0">ATHENS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Athens is a significant city with a rich historical and cultural background, serving as the capital of Greece. It is notably referenced as the place of origin for Kratides, which provides additional context to his background. This connection highlights Athens's importance not only in contemporary frameworks as a bustling capital but also in ancient narratives where individuals like Kratides are linked to its legacy. Furthermore, the city is noted in a specific incident involving a Greek girl, i...</data>
+    </node>
+    <node id="GRECIAN PRIEST">
+      <data key="d0">GRECIAN PRIEST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Greek priest is referenced as someone whom Kratides wishes to see officiate the marriage, highlighting Kratides' ties to cultural traditions.</data>
+    </node>
+    <edge source="SOPHY" target="KRATIDES">
+      <data key="d5">8.0</data>
+      <data key="d6">Sophy's sudden entrance shows her emotional connection to Kratides, indicating a close relationship</data>
+    </edge>
+    <edge source="SOPHY" target="YOUNGER MAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The younger man physically intervenes between Sophy and Kratides, showing a conflict of interests and a protective demeanor</data>
+    </edge>
+    <edge source="SOPHY" target="HAROLD">
+      <data key="d5">1.0</data>
+      <data key="d6">Harold's interaction with Sophy indicates a power dynamic as they are both part of the confrontation concerning Kratides</data>
+    </edge>
+    <edge source="HAROLD" target="KRATIDES">
+      <data key="d5">7.0</data>
+      <data key="d6">Harold is interrogating Kratides about his willingness to sign documents affecting his fate</data>
+    </edge>
+    <edge source="HAROLD" target="YOUNGER MAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The younger man’s intervention signifies a potential conflict with Harold, who is orchestrating the situation</data>
+    </edge>
+    <edge source="HAROLD" target="ELDERLY MAN">
+      <data key="d5">5.0</data>
+      <data key="d6">The elderly man instructs Harold on how to treat Mr. Melas during the interrogation</data>
+    </edge>
+    <edge source="KRATIDES" target="ATHENS">
+      <data key="d5">5.0</data>
+      <data key="d6">Kratides states that he is from Athens, providing insight into his identity and background</data>
+    </edge>
+    <edge source="KRATIDES" target="GRECIAN PRIEST">
+      <data key="d5">5.0</data>
+      <data key="d6">Kratides desires to see the Grecian priest marry him and Sophy, indicating his emotional stake in the situation</data>
+    </edge>
+  </graph>
+</graphml>

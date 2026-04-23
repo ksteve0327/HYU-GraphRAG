@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CITY AND SUBURBAN BANK">
+      <data key="d0">CITY AND SUBURBAN BANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">The City and Suburban Bank is a financial institution involved in a narrative surrounding a criminal plot that includes the construction of a tunnel. The Coburg branch of this bank is particularly significant, as it is highlighted as one of the prominent businesses along the thoroughfare where these events take place. Located in London, the Coburg branch serves as a point of interest within the context of the unfolding plot. This dual context illustrates the bank's integral role not only as a f...</data>
+    </node>
+    <node id="MORTIMER'S">
+      <data key="d0">MORTIMER'S</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Mortimer's is a notable tobacconist shop situated in London, referenced by Sherlock Holmes as he reflects on the sequence of houses in the narrative. Its strategic location near a major traffic artery further emphasizes its significance within the context of the story, as it is positioned close to key locations that play a crucial role in the unfolding events. The shop, therefore, not only serves as a literal tobacconist but also functions as a pivotal point in the plot, contributing to the atm...</data>
+    </node>
+    <node id="VEGETARIAN RESTAURANT">
+      <data key="d0">VEGETARIAN RESTAURANT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">A restaurant specializing in vegetarian food, located along the main traffic artery in London.</data>
+    </node>
+    <node id="MCFARLANE'S">
+      <data key="d0">MCFARLANE'S</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">McFarlane's is a carriage-building depot located in London, positioned on a bustling street within the city. This establishment specializes in the construction and restoration of carriages, serving a variety of clients and contributing to the vibrant atmosphere of its location. The combination of its skilled craftsmanship and its strategic presence in a busy area makes McFarlane's a notable entity in London's carriage-building industry.</data>
+    </node>
+    <node id="TUNNEL">
+      <data key="d0">TUNNEL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The tunnel is an event in the narrative representing the criminal activity aimed at evading law enforcement and facilitating a heist.</data>
+    </node>
+    <node id="CRIMINAL">
+      <data key="d0">CRIMINAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The criminal in question is an unidentified individual linked to a significant murder case. This person plays a crucial role in the discussed crime, which has garnered attention due to its audacity and the elaborate planning involved. Specifically, the criminal is associated with a bold scheme that includes the construction of a tunnel, indicative of a high level of ingenuity and resourcefulness. 
+
+Characterized as one of the coolest and most daring criminals in London, this individual embodies...</data>
+    </node>
+    <edge source="CITY AND SUBURBAN BANK" target="TUNNEL">
+      <data key="d5">8.0</data>
+      <data key="d6">The tunnel is constructed in proximity to the City and Suburban Bank, indicating a direct link to the planned heist</data>
+    </edge>
+    <edge source="CITY AND SUBURBAN BANK" target="MORTIMER'S">
+      <data key="d5">4.0</data>
+      <data key="d6">Both are locations mentioned by Holmes as part of his knowledge of the area in London</data>
+    </edge>
+    <edge source="CITY AND SUBURBAN BANK" target="VEGETARIAN RESTAURANT">
+      <data key="d5">4.0</data>
+      <data key="d6">Both are establishments located within London, referenced by Holmes in the order of locations</data>
+    </edge>
+    <edge source="CITY AND SUBURBAN BANK" target="MCFARLANE'S">
+      <data key="d5">4.0</data>
+      <data key="d6">Both organizations are part of Holmes's knowledge of locations in London</data>
+    </edge>
+    <edge source="MORTIMER'S" target="VEGETARIAN RESTAURANT">
+      <data key="d5">4.0</data>
+      <data key="d6">Both are businesses in close proximity to each other in London</data>
+    </edge>
+    <edge source="MORTIMER'S" target="MCFARLANE'S">
+      <data key="d5">4.0</data>
+      <data key="d6">Both establishments are part of the route Holmes recalls in London</data>
+    </edge>
+    <edge source="VEGETARIAN RESTAURANT" target="MCFARLANE'S">
+      <data key="d5">4.0</data>
+      <data key="d6">Both located in London and mentioned together in the context of the city's environment</data>
+    </edge>
+    <edge source="TUNNEL" target="CRIMINAL">
+      <data key="d5">1.0</data>
+      <data key="d6">The criminal is involved in digging the tunnel as part of his scheme to undertake a robbery</data>
+    </edge>
+  </graph>
+</graphml>

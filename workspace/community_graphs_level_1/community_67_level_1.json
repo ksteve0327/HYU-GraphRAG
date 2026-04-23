@@ -1,0 +1,131 @@
+{
+  "community": 67,
+  "level": 1,
+  "parent": 1,
+  "size": 8,
+  "title": "Richmond Community and Associated Inquiries",
+  "summary": "The community revolves around Richmond, a significant location involved in both sporting narratives and ongoing investigations surrounding personal relationships and health crises. Key entities such as Ferguson and his family exhibit complex dynamics, with rugby serving as a crucial bonding aspect while pressing concerns about health and safety dominate their narrative.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "FERGUSON",
+      "label": "FERGUSON",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 6,
+      "description": "Ferguson is a complex character deeply intertwined with the unfolding narrative, particularly concerning the investigation surrounding a lady and her actions. Present throughout the proceedings, he observes alongside Colonel Stark and the narrator, indicating his significant role in the story's development. A key aspect of Ferguson’s character is his profound concern for the well-being of his family, especially his wife, who is ill. He exhibits emotional depth as he expresses fears for her heal..."
+    },
+    {
+      "id": "MRS. FERGUSON",
+      "label": "MRS. FERGUSON",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mrs. Ferguson is a woman experiencing significant physical and mental distress. She is suffering from a high fever, which contributes to her confusion and fear regarding her health and her current situation. This distress seems to have intensified her feelings about her relationship with her husband, Robert Ferguson, whom she loves deeply. Amid her struggles, Mrs. Ferguson has chosen to isolate herself, locking herself away, which may reflect her emotional turmoil as well as her physical condit..."
+    },
+    {
+      "id": "DOLORES",
+      "label": "DOLORES",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 5,
+      "description": "Dolores is a multifaceted character within the narrative, primarily connected to Robert Ferguson and his family. As a loyal confidante, she stands by Robert during turbulent times, showcasing her dedication and support. Dolores is depicted as a maid who has been in the service of Mrs. Ferguson for several years, developing a relationship that transcends mere employer and employee dynamics; she acts more like a friend than a servant, emphasizing the depth of their bond.\n\nIn her role as a servant..."
+    },
+    {
+      "id": "BLACKHEATH",
+      "label": "BLACKHEATH",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 5,
+      "description": "Blackheath is a significant location connected to various circumstances surrounding McFarlane and elements of police investigations. It is notably referenced in discussions led by Lestrade, where it emerges as a potential site for further inquiry regarding McFarlane's situation. Within the context of a particular case, Blackheath figures prominently in police investigations and personal inquiries, highlighting its importance in the narrative.\n\nIn addition to its investigative relevance, Blackhe..."
+    },
+    {
+      "id": "BABY",
+      "label": "BABY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The baby, a beautiful child characterized by dark eyes and golden hair, is a focal point of concern for Ferguson. This child is the daughter of Mrs. Mason, who has been indirectly linked to a series of strange attacks that have raised alarm in their community. The baby’s innocent appearance contrasts sharply with the unsettling events surrounding her mother, suggesting a deeper connection to the ongoing tensions and threats. Ferguson's worry about the baby reflects not only a personal concern f..."
+    },
+    {
+      "id": "RICHMOND",
+      "label": "RICHMOND",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Richmond is a significant location referenced in the context of a sports team in which Ferguson participated in Rugby, showcasing the athletic background of the characters involved. Additionally, Richmond serves as a crucial site for a search party that is engaged in an investigation connected to an individual named Mr. Smith. This dual mention of Richmond highlights its relevance both in a sporting context and in relation to ongoing inquiries, illustrating the location's multifaceted role in t..."
+    },
+    {
+      "id": "RUGBY",
+      "label": "RUGBY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Rugby is a sport that plays a significant role in the backgrounds of both Ferguson and Watson. It serves as a personal connection between the two individuals, highlighting shared experiences and memories associated with the game. In their narratives, rugby is not only a sport but also a meaningful part of their past, shaping their identities and relationships. The references to rugby underscore its importance in their personal histories, illustrating how the sport has influenced their interacti..."
+    },
+    {
+      "id": "LOG FIRE",
+      "label": "LOG FIRE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The log fire is an event occurring within the large central room of Ferguson's farmhouse, providing warmth and ambiance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FERGUSON",
+      "target": "DOLORES",
+      "weight": 12.0,
+      "description": "Dolores has a long-standing connection with Ferguson, primarily due to her important role within the household. This relationship underscores a bond that likely extends beyond mere occupational ties, reflecting a deep trust and mutual respect. Ferguson, reflecting her concerns, is particularly invested in Dolores's well-being and is actively seeking clarity about her situation. This indicates that there is an ongoing communication between them, suggesting that Ferguson values Dolores both as a ..."
+    },
+    {
+      "source": "FERGUSON",
+      "target": "BABY",
+      "weight": 9.0,
+      "description": "Ferguson is the father of the baby and is protective and affectionate towards him"
+    },
+    {
+      "source": "FERGUSON",
+      "target": "MRS. FERGUSON",
+      "weight": 8.0,
+      "description": "Mr. Ferguson is deeply concerned about his wife's health as she lies ill and displays symptoms of delirium."
+    },
+    {
+      "source": "DOLORES",
+      "target": "MRS. FERGUSON",
+      "weight": 7.0,
+      "description": "Dolores is a servant who cares for Mrs. Ferguson and expresses fear for her life due to her illness."
+    },
+    {
+      "source": "MRS. FERGUSON",
+      "target": "DOLORES",
+      "weight": 6.0,
+      "description": "Dolores serves as a maid and friend to Mrs. Ferguson, reflecting a close relationship as she helps in her time of distress."
+    },
+    {
+      "source": "FERGUSON",
+      "target": "BLACKHEATH",
+      "weight": 5.0,
+      "description": "Ferguson played Rugby for Blackheath, showing his involvement in sports and a connection to his past."
+    },
+    {
+      "source": "FERGUSON",
+      "target": "LOG FIRE",
+      "weight": 4.0,
+      "description": "The log fire within the farmhouse is an integral part of the setting as Ferguson discusses the case"
+    },
+    {
+      "source": "FERGUSON",
+      "target": "RICHMOND",
+      "weight": 1.0,
+      "description": "Ferguson recalls playing Rugby for Richmond, which connects his identity to his athletic background."
+    },
+    {
+      "source": "FERGUSON",
+      "target": "RUGBY",
+      "weight": 1.0,
+      "description": "Mr. Ferguson is identified as a player in the sport of Rugby, which connects his personal identity to this geographic and cultural reference."
+    }
+  ]
+}

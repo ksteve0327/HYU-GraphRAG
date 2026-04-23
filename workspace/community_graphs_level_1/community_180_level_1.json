@@ -1,0 +1,49 @@
+{
+  "community": 180,
+  "level": 1,
+  "parent": 17,
+  "size": 3,
+  "title": "Pawnees and Blackfeet in Nebraska",
+  "summary": "This community revolves around the Pawnees, a Native American tribe historically situated in Nebraska, alongside the Blackfeet, known for their traditional way of life. The relationships between these tribes emphasize their historical and cultural connection to the region, highlighting the significance of Nebraska in Native American narratives.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "NEBRASKA",
+      "label": "NEBRASKA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Nebraska is a state in the Midwestern United States, characterized by its flat landscapes and agricultural activity."
+    },
+    {
+      "id": "PAWNEES",
+      "label": "PAWNEES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Pawnees are a Native American tribe historically situated in Nebraska, renowned for their rich cultural heritage. They have a long-standing history that reflects their deep-rooted traditions and customs. Throughout their past, the Pawnees have been significant players in the narratives of explorers and travelers who journeyed through their lands. These travelers often mentioned the Pawnees in their accounts, highlighting the tribe's presence and influence in the region.\n\nThe tribe's history..."
+    },
+    {
+      "id": "BLACKFEET",
+      "label": "BLACKFEET",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Blackfeet are a Native American tribe primarily located in northern Montana, known for their traditional way of life and history."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PAWNEES",
+      "target": "NEBRASKA",
+      "weight": 7.0,
+      "description": "The Pawnees are native to Nebraska and have a strong historical and cultural connection to the land"
+    },
+    {
+      "source": "NEBRASKA",
+      "target": "BLACKFEET",
+      "weight": 3.0,
+      "description": "The Blackfeet historically traversed areas that include parts of Nebraska as they moved between hunting grounds"
+    }
+  ]
+}

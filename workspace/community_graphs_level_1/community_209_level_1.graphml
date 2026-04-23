@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ANDAMAN ISLANDS">
+      <data key="d0">ANDAMAN ISLANDS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">The Andaman Islands are situated in the Bay of Bengal and are recognized for their unique indigenous aboriginal communities and a notably harsh climate. This archipelago holds historical significance as the location where Captain Morstan and Major Sholto were stationed together. Furthermore, it is pertinent to note that Captain Morstan had previously served as the officer in charge of the convict-guard, which provides deeper insight into his background and experiences. The distinctive environme...</data>
+    </node>
+    <node id="BLOW-PIPE">
+      <data key="d0">BLOW-PIPE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The blow-pipe is a tool associated with the indigenous practices of the Andaman Islanders for hunting or defense mechanisms.</data>
+    </node>
+    <node id="CANNIBAL FEAST">
+      <data key="d0">CANNIBAL FEAST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cannibal feast refers to a cultural practice by the Andaman Islanders after a massacre.</data>
+    </node>
+    <node id="PORT BLAIR">
+      <data key="d0">PORT BLAIR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Port Blair is mentioned as a significant location in the Andaman Islands.</data>
+    </node>
+    <edge source="ANDAMAN ISLANDS" target="PORT BLAIR">
+      <data key="d5">7.0</data>
+      <data key="d6">Port Blair is a significant location within the Andaman Islands</data>
+    </edge>
+    <edge source="ANDAMAN ISLANDS" target="BLOW-PIPE">
+      <data key="d5">6.0</data>
+      <data key="d6">The blow-pipe is associated with the practices of the indigenous people living in the Andaman Islands</data>
+    </edge>
+    <edge source="ANDAMAN ISLANDS" target="CANNIBAL FEAST">
+      <data key="d5">6.0</data>
+      <data key="d6">Cannibal feasts are part of the cultural practices of the Andaman Islanders</data>
+    </edge>
+  </graph>
+</graphml>

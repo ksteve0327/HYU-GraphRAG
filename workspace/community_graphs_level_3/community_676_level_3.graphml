@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LESTRADE">
+      <data key="d0">LESTRADE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">44</data>
+      <data key="d3">37</data>
+      <data key="d4">Lestrade is a prominent detective inspector at Scotland Yard, known for his frequent collaborations with the famous detective Sherlock Holmes on various criminal investigations. He serves as a crucial figure in the narrative of many cases, often relying on Holmes' unique expertise to unravel complex mysteries. 
+
+Throughout his role, Lestrade provides valuable insights and perspectives that help to guide the investigations. He is often depicted as a lean and pragmatic officer, who, despite his c...</data>
+    </node>
+    <node id="THE RASCAL">
+      <data key="d0">THE RASCAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The rascal is the unidentified criminal captured by Holmes, noted for his sallow face and violent demeanor.</data>
+    </node>
+    <node id="NIGHT CONSTABLE">
+      <data key="d0">NIGHT CONSTABLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The night constable is a police officer who was on guard at the scene where the crime was committed.</data>
+    </node>
+    <node id="YOUNG CHARPENTIER">
+      <data key="d0">YOUNG CHARPENTIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Young Charpentier is mentioned as a potential suspect but ultimately ruled out in the context of the case.</data>
+    </node>
+    <node id="HEREFORD ARMS">
+      <data key="d0">HEREFORD ARMS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hereford Arms is a hotel where Lestrade has arranged accommodations for the characters</data>
+    </node>
+    <edge source="LESTRADE" target="HEREFORD ARMS">
+      <data key="d5">7.0</data>
+      <data key="d6">Lestrade arranged for the characters to stay at the Hereford Arms during their investigation</data>
+    </edge>
+    <edge source="LESTRADE" target="THE RASCAL">
+      <data key="d5">6.0</data>
+      <data key="d6">Lestrade assists in taking the rascal into custody after Holmes captures him</data>
+    </edge>
+    <edge source="LESTRADE" target="NIGHT CONSTABLE">
+      <data key="d5">5.0</data>
+      <data key="d6">The night constable was assigned to guard the crime scene, indicating a connection to Lestrade’s investigation efforts</data>
+    </edge>
+    <edge source="LESTRADE" target="YOUNG CHARPENTIER">
+      <data key="d5">3.0</data>
+      <data key="d6">Lestrade investigates Young Charpentier but concludes he is not involved in the current affair</data>
+    </edge>
+  </graph>
+</graphml>

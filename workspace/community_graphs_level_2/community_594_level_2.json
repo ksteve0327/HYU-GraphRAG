@@ -1,0 +1,63 @@
+{
+  "community": 594,
+  "level": 2,
+  "parent": 237,
+  "size": 4,
+  "title": "Holmes Investigative Community",
+  "summary": "The community revolves around the investigative efforts led by Sherlock Holmes and Mr. Holmes regarding a mysterious death and related artifacts. Key entities such as the sisters' death, an iron safe, and a camp bed form critical components of the investigation, guiding the interactions and analytical discussions between Holmes and other characters.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "HOMES",
+      "label": "HOMES",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "HOMES refers to the character dynamics surrounding Mr. Holmes and Sherlock Holmes within a narrative context. Mr. Holmes is portrayed as an analytical figure who engages in discussing the case at hand with other present characters, showcasing his ability to scrutinize and interpret the situation critically. \n\nIn the course of the conversation, Sherlock Holmes is introduced as a prominent detective noted for his exceptional observational skills and logical reasoning. His role transcends mere par..."
+    },
+    {
+      "id": "SISTERS DEATH",
+      "label": "SISTERS DEATH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The death of Miss Stoner's sister, which is under investigation by Sherlock Holmes."
+    },
+    {
+      "id": "CAMP-BED",
+      "label": "CAMP-BED",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A camp bed found in Dr. Grimesby Roylott's chamber, contributing to the setting of the mystery."
+    },
+    {
+      "id": "IRON SAFE",
+      "label": "IRON SAFE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A large iron safe located in Dr. Grimesby Roylott's room that contains business papers and is part of the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "IRON SAFE",
+      "target": "HOMES",
+      "weight": 6.0,
+      "description": "Sherlock Holmes examines the iron safe as part of his investigation into Dr. Grimesby Roylott's behavior"
+    },
+    {
+      "source": "SISTERS DEATH",
+      "target": "HOMES",
+      "weight": 1.0,
+      "description": "Sherlock Holmes is investigating the circumstances surrounding Miss Stoner's sister's death"
+    },
+    {
+      "source": "CAMP-BED",
+      "target": "HOMES",
+      "weight": 1.0,
+      "description": "The camp-bed in Dr. Grimesby Roylott's chamber is part of the setting which Holmes examines to understand the occupant's lifestyle"
+    }
+  ]
+}

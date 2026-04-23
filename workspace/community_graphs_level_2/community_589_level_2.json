@@ -1,0 +1,75 @@
+{
+  "community": 589,
+  "level": 2,
+  "parent": 228,
+  "size": 4,
+  "title": "The Garcia Conspiracy Network",
+  "summary": "The community focused on Garcia highlights a web of intrigue and betrayal surrounding significant themes of revenge and assassination, particularly linked to the interactions between Garcia, Signora Victor Durando, Juan Murillo, and Lopez. Each entity plays a critical role in the unraveling conspiracy, leading to Garcia's murder and the retaliatory narratives surrounding his death.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "GARCIA",
+      "label": "GARCIA",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Garcia is a central figure in a narrative marked by intrigue and betrayal. He is depicted as a character whose death serves as the catalyst for a significant investigation, indicating his involvement in a criminal enterprise. This suggests that Garcia may have been entangled in illicit activities that ultimately led to his demise.\n\nAdding depth to Garcia’s backstory, it is revealed that he is the son of the former highest dignitary in San Pedro. This connection to a position of power enhances t..."
+    },
+    {
+      "id": "SIGNORA VICTOR DURANDO",
+      "label": "SIGNORA VICTOR DURANDO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Signora Victor Durando is a woman who has sought vengeance against Juan Murillo for the murder of her husband and suffers deeply due to her loss."
+    },
+    {
+      "id": "LOPEZ",
+      "label": "LOPEZ",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Lopez is a significant character in the unfolding narrative involving a conspiracy against Garcia. He plays a crucial role in the decision-making and strategic planning of the conspirators who aim to execute a plot against Garcia. As the secretary of Juan Murillo, Lopez is intricately linked to the movements and intentions of his employer, providing him with insider knowledge that positions him as a pivotal figure in the conspiracy.\n\nIn addition to his involvement in the machinations against Ga..."
+    },
+    {
+      "id": "JOSE",
+      "label": "JOSE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jose is the servant who delivered a note in the plot involving Lopez and the others."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIGNORA VICTOR DURANDO",
+      "target": "GARCIA",
+      "weight": 8.0,
+      "description": "Signora Victor Durando and Garcia have a common goal of seeking vengeance against Juan Murillo due to their respective tragedies"
+    },
+    {
+      "source": "LOPEZ",
+      "target": "GARCIA",
+      "weight": 8.0,
+      "description": "Lopez is involved in the plot against Garcia, culminating in Garcia's murder."
+    },
+    {
+      "source": "GARCIA",
+      "target": "SIGNORA VICTOR DURANDO",
+      "weight": 6.0,
+      "description": "Garcia and Signora Victor Durando are both driven by a desire for revenge against Juan Murillo"
+    },
+    {
+      "source": "LOPEZ",
+      "target": "SIGNORA VICTOR DURANDO",
+      "weight": 5.0,
+      "description": "Lopez suspects Signora Victor Durando of treachery while plotting against Juan Murillo"
+    },
+    {
+      "source": "JOSE",
+      "target": "LOPEZ",
+      "weight": 5.0,
+      "description": "Jose was used by Lopez to deliver messages related to the conspiracy against Garcia."
+    }
+  ]
+}

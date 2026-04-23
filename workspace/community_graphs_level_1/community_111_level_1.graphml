@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VICTOR TREVOR">
+      <data key="d0">VICTOR TREVOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Victor Trevor was Sherlock Holmes's only friend at college and the son of Trevor senior, involved in the circumstances of the Gloria Scott case.</data>
+    </node>
+    <node id="DONNITHORPE">
+      <data key="d0">DONNITHORPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Donnithorpe is a small hamlet situated in Norfolk, England, notable for its connection to the character Victor Trevor. This quaint locale serves as the residence of Victor Trevor's father and is highlighted as a significant place in the narrative. It is here that the protagonist, referred to as Holmes, paid a visit during his vacation, indicating its role as a backdrop for their interactions.
+
+Furthermore, Donnithorpe is essential for the unfolding of events involving Mr. Trevor and the narrato...</data>
+    </node>
+    <node id="TREVOR SENIOR">
+      <data key="d0">TREVOR SENIOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Trevor senior is Victor Trevor's father, a wealthy landowner with a reputation for kindness, who plays a role in the background of the Gloria Scott case.</data>
+    </node>
+    <edge source="VICTOR TREVOR" target="TREVOR SENIOR">
+      <data key="d5">8.0</data>
+      <data key="d6">Trevor senior is the father of Victor Trevor, tying the two together in a familial relationship</data>
+    </edge>
+    <edge source="VICTOR TREVOR" target="DONNITHORPE">
+      <data key="d5">5.0</data>
+      <data key="d6">Donnithorpe is the residence of Victor Trevor, linking the location to the person</data>
+    </edge>
+  </graph>
+</graphml>

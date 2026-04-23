@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HUDSON">
+      <data key="d0">HUDSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">6</data>
+      <data key="d4">Hudson is a multifaceted individual with a complex background that encompasses various roles and experiences. Formerly employed in domestic service, he had a troubled history while working as a gardener and later as a butler, where his behavior was marked by drunkenness and insubordination. Despite this aspect of his character, Hudson is also depicted as a sailor, an old acquaintance of Mr. Trevor, who reconnects after many years apart.
+
+His maritime history is notably tumultuous; Hudson is ide...</data>
+    </node>
+    <node id="NORFOLK">
+      <data key="d0">NORFOLK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">6</data>
+      <data key="d4">Norfolk is a historic county located in England, renowned for its scenic landscapes and rich cultural heritage. It is particularly significant in the context of several narratives involving key characters such as Hilton Cubitt and Victor Trevor. The county has been home to Hilton Cubitt's family for centuries, and it is where he returned after marrying Elsie Patrick. The events of their story, including strange occurrences surrounding Elsie, take place within this county, highlighting its impor...</data>
+    </node>
+    <node id="VICTOR">
+      <data key="d0">VICTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Victor is the son of Mr. Trevor, who is a governor. During a conversation where Holmes makes deductions, Victor is present and keenly observes his father's reactions. He exhibits a deep concern for his father's well-being, particularly regarding the influence exerted by Hudson on their household. This dual role as both a son and a governor's offspring highlights Victor's involvement in the dynamics of his family and the potential impact of external relationships on their lives. His observations...</data>
+    </node>
+    <node id="EVANS">
+      <data key="d0">EVANS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Evans is a multifaceted individual with a complex background involving crime and transformation. Initially, he was a prisoner who underwent a significant identity change, altering his name and eventually achieving prosperity in the south of England. This reinvention of self appears to be a key aspect of his narrative, suggesting a desire to move beyond his past.
+
+In addition to his transformation, Evans was involved in a counterfeiting operation, during which he claimed to have attempted to sho...</data>
+    </node>
+    <node id="GOVERNOR">
+      <data key="d0">GOVERNOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The governor is Victor's father, who has experienced a significant decline in health and morale due to the troubling influence of Hudson.</data>
+    </node>
+    <node id="FORDERBRIDGE">
+      <data key="d0">FORDERBRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fordingbridge is the location from where a significant letter arrived, marking an important event in the narrative regarding the governor's state.</data>
+    </node>
+    <node id="AFRICAN COAST">
+      <data key="d0">AFRICAN COAST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The African coast is a geographical location that the characters are considering for their escape route after their boat is cut loose.</data>
+    </node>
+    <node id="CAPE DE VERDS">
+      <data key="d0">CAPE DE VERDS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cape de Verds is an island group near the African continent, mentioned as a possible destination approximately five hundred miles away.</data>
+    </node>
+    <node id="SIERRA LEONE">
+      <data key="d0">SIERRA LEONE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Sierra Leone is considered by the characters as a potential location to head towards during their escape.</data>
+    </node>
+    <node id="HOTSPUR">
+      <data key="d0">HOTSPUR</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The brig Hotspur was the ship that rescued Hudson and Evans after the Gloria Scott disaster and was bound for Australia</data>
+    </node>
+    <node id="SAILOR">
+      <data key="d0">SAILOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sailor mentioned was a man who recognized Hudson among the survivors and posed a threat</data>
+    </node>
+    <edge source="HUDSON" target="GOVERNOR">
+      <data key="d5">9.0</data>
+      <data key="d6">Hudson's presence and behavior have contributed to the governor's nervous breakdown and decline in health.</data>
+    </edge>
+    <edge source="HUDSON" target="HOTSPUR">
+      <data key="d5">9.0</data>
+      <data key="d6">The brig Hotspur rescued Hudson and others after the Gloria Scott disaster</data>
+    </edge>
+    <edge source="HUDSON" target="NORFOLK">
+      <data key="d5">8.0</data>
+      <data key="d6">Hudson worked at the governor's household in Norfolk, creating tension and problems.</data>
+    </edge>
+    <edge source="HUDSON" target="VICTOR">
+      <data key="d5">7.0</data>
+      <data key="d6">Victor has had confrontations with Hudson regarding his treatment of his father, showcasing an antagonistic relationship.</data>
+    </edge>
+    <edge source="HUDSON" target="EVANS">
+      <data key="d5">7.0</data>
+      <data key="d6">Hudson and Evans were both survivors of the Gloria Scott and traveled together to start a new life in Australia</data>
+    </edge>
+    <edge source="HUDSON" target="SAILOR">
+      <data key="d5">6.0</data>
+      <data key="d6">The sailor was involved in recognizing and threatening Hudson after the events on the Gloria Scott</data>
+    </edge>
+    <edge source="HUDSON" target="AFRICAN COAST">
+      <data key="d5">5.0</data>
+      <data key="d6">Hudson and his group are considering heading towards the African coast as part of their escape plan</data>
+    </edge>
+    <edge source="HUDSON" target="CAPE DE VERDS">
+      <data key="d5">5.0</data>
+      <data key="d6">Hudson and his group are considering the Cape de Verds as a possible location for their escape</data>
+    </edge>
+    <edge source="HUDSON" target="SIERRA LEONE">
+      <data key="d5">1.0</data>
+      <data key="d6">Hudson and his party are planning to head towards Sierra Leone during their escape from the Gloria Scott</data>
+    </edge>
+    <edge source="VICTOR" target="GOVERNOR">
+      <data key="d5">8.0</data>
+      <data key="d6">Victor is the son of the governor, expressing concern for his father's troubled state due to Hudson's influence.</data>
+    </edge>
+    <edge source="GOVERNOR" target="FORDERBRIDGE">
+      <data key="d5">1.0</data>
+      <data key="d6">The governor received a letter from Fordingbridge, implying a critical moment that affects his mental state and the unfolding events.</data>
+    </edge>
+  </graph>
+</graphml>

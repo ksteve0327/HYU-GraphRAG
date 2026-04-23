@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NEVILLE">
+      <data key="d0">NEVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Neville is a missing person whose case has become a focal point in the investigation conducted by the renowned detective Sherlock Holmes. His disappearance has raised significant concerns, primarily due to the circumstances that suggest he may be in danger. In particular, Neville is identified as the husband of Mrs. St. Clair, who has taken the initiative to communicate her distress through a letter. This correspondence indicates her fear for Neville's safety, further amplifying the urgency of ...</data>
+    </node>
+    <node id="GRAVESEND">
+      <data key="d0">GRAVESEND</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Gravesend is a significant town in England, recognized for its historical context and relevance in postal services, particularly noted for its postmarks. The town serves as a potential location of interest in various narratives connected to individuals such as Mr. Smith, who is contemplating using a steam launch to travel there for work. Additionally, Gravesend is identified as a possible escape route for Small, who may wish to flee to America or the Colonies, highlighting its strategic positio...</data>
+    </node>
+    <node id="OPIUM">
+      <data key="d0">OPIUM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Opium is a substance mentioned in the context of possible influence on Neville's state during his encounter in Swandam Lane.</data>
+    </node>
+    <edge source="NEVILLE" target="GRAVESEND">
+      <data key="d5">13.0</data>
+      <data key="d6">Neville has recently communicated through a letter that he posted from Gravesend. The postmark on the letter confirms the location of Gravesend as the source of this correspondence, suggesting a recent activity in the area. The contents of the letter are noted to provide significant information regarding Neville's whereabouts, indicating that he is currently in Gravesend. This communication could imply his plans, intentions, or any developments in his life that he wishes to share or signify thr...</data>
+    </edge>
+    <edge source="NEVILLE" target="OPIUM">
+      <data key="d5">4.0</data>
+      <data key="d6">Neville's character is questioned regarding possible use of opium, affecting perceptions of his disappearance</data>
+    </edge>
+  </graph>
+</graphml>

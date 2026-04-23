@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SARAH CUSHING">
+      <data key="d0">SARAH CUSHING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Sarah Cushing is a pivotal figure in the narrator's life, whose complex relationship with the narrator is marked by intense emotional fluctuations. Initially, the narrator experienced feelings of love for Sarah; however, these feelings deteriorated into animosity when Sarah began to feel overshadowed by the narrator's wife, Mary. This shift reflects the emotional turmoil and jealousy that can arise in intertwined personal relationships.
+
+In addition to the emotional narrative, there is a troubl...</data>
+    </node>
+    <node id="JIM">
+      <data key="d0">JIM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Jim is the eldest son of Mrs. Smith, who was woken by Mr. Smith before he disappeared.</data>
+    </node>
+    <node id="MAY DAY">
+      <data key="d0">MAY DAY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">The "May Day" is a significant vessel that not only serves as a means of transportation but also plays a crucial role in the unfolding of various events related to maritime activities and personal connections. It is primarily known as a ship that operates across the Thames, ferrying individuals, including several key figures involved in an investigation. Among those associated with the "May Day" is Jim Browner, who is notably linked to the ship and whose life events are intricately woven into i...</data>
+    </node>
+    <node id="MISS S. CUSHING">
+      <data key="d0">MISS S. CUSHING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss S. Cushing is involved in the investigation and is related to the package in question, as her ear matches the ear found in the parcel.</data>
+    </node>
+    <node id="JAMES BROWNER">
+      <data key="d0">JAMES BROWNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">James Browner is a steward on the S.S. May Day who displayed unusual behavior during the voyage, leading to his arrest and statement to the police.</data>
+    </node>
+    <node id="MRS. SMITH">
+      <data key="d0">MRS. SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Smith is the concerned wife of Mr. Smith, feeling uneasy about his absence while he operates the steam launch.</data>
+    </node>
+    <node id="BROWNER">
+      <data key="d0">BROWNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Browner was the husband of one of the sisters and was involved in the events leading to the tragedy discussed in the parcel.</data>
+    </node>
+    <node id="G. LESTRADE">
+      <data key="d0">G. LESTRADE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">G. Lestrade is a detective involved in an investigation concerning James Browner and plays a role in uncovering the details of the case.</data>
+    </node>
+    <node id="SHIP">
+      <data key="d0">SHIP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The ship is mentioned in relation to Peter Carey, though it is not named; it is implied to be the Sea Unicorn.</data>
+    </node>
+    <node id="WALLINGTON">
+      <data key="d0">WALLINGTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Wallington is a significant location in the ongoing investigation involving Miss Sarah Cushing. It is here that the investigation team aims to visit Miss Cushing to gather crucial information regarding a particular package linked to the case they are pursuing. Additionally, Wallington is notable for being the residence of Sarah, Miss Cushing's sister, which adds a layer to the narrative surrounding their family dynamics. This connection between the two sisters and the location of Wallington is ...</data>
+    </node>
+    <node id="SHADWELL POLICE STATION">
+      <data key="d0">SHADWELL POLICE STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Shadwell Police Station is where James Browner gave his verbal statement to Inspector Montgomery, significantly contributing to the investigation.</data>
+    </node>
+    <node id="ANATOMICAL JOURNAL">
+      <data key="d0">ANATOMICAL JOURNAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Anthropological Journal published two monographs by the narrator on distinct anatomical features of the human ear.</data>
+    </node>
+    <node id="INSPECTOR MONTGOMERY">
+      <data key="d0">INSPECTOR MONTGOMERY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Montgomery is the officer at the Shadwell Police Station who received James Browner's statement during the investigation.</data>
+    </node>
+    <node id="BLUE RIBBON">
+      <data key="d0">BLUE RIBBON</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jim describes a period when he was sober, referred to as "blue ribbon," during which he and Mary experienced happiness together.</data>
+    </node>
+    <edge source="SARAH CUSHING" target="MISS S. CUSHING">
+      <data key="d5">8.0</data>
+      <data key="d6">Miss S. Cushing and Sarah Cushing are sisters, which explains their familial connection and the potential for confusion regarding the package.</data>
+    </edge>
+    <edge source="SARAH CUSHING" target="BROWNER">
+      <data key="d5">7.0</data>
+      <data key="d6">Browner was married to Sarah Cushing, indicating a close personal relationship that ties him to the events surrounding the parcel.</data>
+    </edge>
+    <edge source="SARAH CUSHING" target="JIM">
+      <data key="d5">6.0</data>
+      <data key="d6">Jim's interactions with Sarah become strained as her feelings for him evolve into hate</data>
+    </edge>
+    <edge source="SARAH CUSHING" target="JAMES BROWNER">
+      <data key="d5">1.0</data>
+      <data key="d6">James Browner blames Sarah Cushing for his downfall and associates her with his feelings of guilt and pain from his actions</data>
+    </edge>
+    <edge source="JIM" target="MRS. SMITH">
+      <data key="d5">8.0</data>
+      <data key="d6">Jim is Mrs. Smith's eldest son</data>
+    </edge>
+    <edge source="JIM" target="BLUE RIBBON">
+      <data key="d5">5.0</data>
+      <data key="d6">Jim's sobriety period, marked by "blue ribbon," is significant in highlighting his past happiness and struggles</data>
+    </edge>
+    <edge source="JIM" target="SHIP">
+      <data key="d5">1.0</data>
+      <data key="d6">Jim's work on the ship contributes to his absence and influences the tensions at home</data>
+    </edge>
+    <edge source="MAY DAY" target="JAMES BROWNER">
+      <data key="d5">8.0</data>
+      <data key="d6">James Browner is a steward aboard the May Day, and his actions during the voyage led to an investigation concerning his conduct</data>
+    </edge>
+    <edge source="MAY DAY" target="BROWNER">
+      <data key="d5">6.0</data>
+      <data key="d6">Browner is presumed to have taken the May Day steamer after the incidents involving his wife, indicating a direct connection to the event.</data>
+    </edge>
+    <edge source="MISS S. CUSHING" target="ANATOMICAL JOURNAL">
+      <data key="d5">1.0</data>
+      <data key="d6">Miss S. Cushing's ear being inspected by the narrator connects her to the content published in the Anthropological Journal regarding ear anatomy.</data>
+    </edge>
+    <edge source="JAMES BROWNER" target="SHADWELL POLICE STATION">
+      <data key="d5">8.0</data>
+      <data key="d6">James Browner provided a statement at the Shadwell Police Station explaining his actions during the incident</data>
+    </edge>
+    <edge source="JAMES BROWNER" target="G. LESTRADE">
+      <data key="d5">7.0</data>
+      <data key="d6">G. Lestrade is investigating James Browner's case and received a statement from him concerning the events on the May Day</data>
+    </edge>
+    <edge source="BROWNER" target="WALLINGTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Browner's connection to Wallington is through the investigation that involves his wife and her family, suggesting potential legal implications related to the case.</data>
+    </edge>
+    <edge source="G. LESTRADE" target="SHADWELL POLICE STATION">
+      <data key="d5">6.0</data>
+      <data key="d6">G. Lestrade coordinated the investigation of James Browner at the Shadwell Police Station, indicating a link between the officer and the location</data>
+    </edge>
+    <edge source="G. LESTRADE" target="INSPECTOR MONTGOMERY">
+      <data key="d5">1.0</data>
+      <data key="d6">G. Lestrade worked with Inspector Montgomery to address the details of the case involving James Browner</data>
+    </edge>
+  </graph>
+</graphml>

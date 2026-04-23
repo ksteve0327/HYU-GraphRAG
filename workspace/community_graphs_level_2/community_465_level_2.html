@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 465 - Peter Carey and the S.S. Sea Unicorn: A Community of Intrigue</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 465 - Peter Carey and the S.S. Sea Unicorn: A Community of Intrigue</h1>
+    <div class="meta">Level 2 · Community 465 · Original size 9 · Rendered nodes 9 · Rendered edges 10 · Rank 8.50</div>
+    <p class="summary">The community is centered around notable figures such as Captain Peter Carey and the S.S. Sea Unicorn. Their interconnections involve narratives of maritime adventure, personal tragedy, and complex family dynamics, particularly surrounding Carey&#x27;s controversial life and untimely death. The relationships highlight themes of violence, emotional distress, and the darker sides of human experience linked to maritime life.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 465, "level": 2, "parent": 168, "size": 9, "title": "Peter Carey and the S.S. Sea Unicorn: A Community of Intrigue", "summary": "The community is centered around notable figures such as Captain Peter Carey and the S.S. Sea Unicorn. Their interconnections involve narratives of maritime adventure, personal tragedy, and complex family dynamics, particularly surrounding Carey's controversial life and untimely death. The relationships highlight themes of violence, emotional distress, and the darker sides of human experience linked to maritime life.", "rank": 8.5, "nodes": [{"id": "PETER CAREY", "label": "PETER CAREY", "type": "PERSON", "degree": 19, "frequency": 8, "description": "Captain Peter Carey, also known as Black Peter, is a complex and notorious figure characterized by his involvement in various troubling incidents. He was a successful seal and whale fisher, commanding the ship Sea Unicorn, which significantly bolstered his reputation as an accomplished seafarer. However, his success was marred by a violent and controversial nature, leading to animosity from those in his community.\n\nCarey's life took a tragic turn when he was found dead under violent circumstanc..."}, {"id": "HUT", "label": "HUT", "type": "GEO", "degree": 7, "frequency": 3, "description": "The hut is a crucial setting in the narrative, serving multiple significant roles throughout the story. Primarily, it is depicted as the hiding place where Watson conceals himself while awaiting the arrival of the tenant. This act of concealment underscores the tense atmosphere surrounding the events that unfold within its walls. Additionally, the hut is characterized as the refuge of a stranger, further emphasizing its role as a place of secrecy and suspense within the plot. \n\nMoreover, the hu..."}, {"id": "SEA UNICORN", "label": "SEA UNICORN", "type": "ORGANIZATION", "degree": 5, "frequency": 6, "description": "The S.S. Sea Unicorn is a prominent vessel in the narrative, commanded by Captain Peter Carey. This ship plays a crucial role in the central incident of murder within the story. Specifically, it is associated with a harpoon bearing its name, which is linked to a crime that unfolds during the tale.\n\nThe Sea Unicorn was involved in an Arctic expedition in 1883, equipped with a crew of adventurous harpooners. Under Peter Carey's leadership, it engaged in successful fishing voyages, contributing to..."}, {"id": "WOODMAN'S LEE", "label": "WOODMAN'S LEE", "type": "EVENT", "degree": 4, "frequency": 1, "description": "The tragedy of Woodman's Lee is one of the curious cases that Sherlock Holmes investigates."}, {"id": "CAPTAIN BASIL", "label": "CAPTAIN BASIL", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Captain Basil is the leader of the Arctic expedition aboard Sea Unicorn."}, {"id": "HIS WIFE", "label": "HIS WIFE", "type": "PERSON", "degree": 1, "frequency": 2, "description": "His wife refers to Mrs. Ferguson, who is currently experiencing significant emotional distress, leading her to isolate herself from her surroundings. This withdrawal has notably affected the overall situation of the family. Additionally, there are parallels drawn with another individual, Peter Carey's wife, who also faced abuse within her household. She endured Peter Carey's violent behavior and was known to escape during his episodes of aggression. Both women exemplify the impact of abusive re..."}, {"id": "HIS DAUGHTER", "label": "HIS DAUGHTER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Peter Carey's daughter lived with him at Woodman's Lee and heard his fearful yells the night before his death."}, {"id": "RUM", "label": "RUM", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Rum is the alcoholic beverage found at the scene, suggesting a possible motive or context for Peter Carey's murder."}, {"id": "SCOTLAND", "label": "SCOTLAND", "type": "GEO", "degree": 1, "frequency": 1, "description": "Scotland is a country that figures into the narrative of a man waiting for events to unfold regarding a tin box and Peter Carey."}], "edges": [{"source": "PETER CAREY", "target": "SEA UNICORN", "weight": 25.0, "description": "Peter Carey was the master of the Sea Unicorn, a vessel well-known for its successful seal and whale fishing trips. Throughout its voyages, the Sea Unicorn became notably linked to the protagonist's family's narrative, as the ship was at sea during the mysterious disappearance of the protagonist's father. This connection to disappearance marks a significant chapter in the ship's history.\n\nTragically, the Sea Unicorn's legacy is marred by the events leading to Peter Carey's murder. His commandin..."}, {"source": "PETER CAREY", "target": "HUT", "weight": 8.0, "description": "Peter Carey was found dead in the hut, making it a key location in the investigation."}, {"source": "CAPTAIN BASIL", "target": "SEA UNICORN", "weight": 8.0, "description": "Captain Basil is the captain of the Sea Unicorn leading the Arctic expedition"}, {"source": "PETER CAREY", "target": "WOODMAN'S LEE", "weight": 7.0, "description": "Peter Carey lived at Woodman's Lee in Forest Row for six years until his death."}, {"source": "WOODMAN'S LEE", "target": "PETER CAREY", "weight": 7.0, "description": "Woodman's Lee is the location where the fatal encounter between Neligan and Peter Carey occurred"}, {"source": "PETER CAREY", "target": "HIS WIFE", "weight": 6.0, "description": "Peter Carey's wife suffered from his intermittent violent behavior and was part of his tumultuous household."}, {"source": "PETER CAREY", "target": "HIS DAUGHTER", "weight": 6.0, "description": "Peter Carey's daughter lived with him and was affected by his violent outbursts."}, {"source": "HUT", "target": "SEA UNICORN", "weight": 6.0, "description": "The hut contained a harpoon linked to the S.S. Sea Unicorn, establishing a connection between the murder location and the ship."}, {"source": "SCOTLAND", "target": "PETER CAREY", "weight": 5.0, "description": "Peter Carey is associated with Scotland as the narrator discusses events related to him in this geographical context"}, {"source": "RUM", "target": "PETER CAREY", "weight": 4.0, "description": "The presence of rum suggests it may have been involved in the events leading up to Peter Carey's death."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

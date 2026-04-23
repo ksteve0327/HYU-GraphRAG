@@ -1,0 +1,49 @@
+{
+  "community": 712,
+  "level": 3,
+  "parent": 567,
+  "size": 3,
+  "title": "Notting Hill Criminal and Community Impact",
+  "summary": "The community is characterized by the threat posed by the Notting Hill criminal, an escaped convict, which raises safety concerns among local residents, particularly the outlying farmers. Relationships between these entities highlight the potential risks involved and the role of the natural environment in the criminal's escape.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NOTTING HILL CRIMINAL",
+      "label": "NOTTING HILL CRIMINAL",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Notting Hill criminal is an escaped convict causing concern among the local householders, representing a threat in the area."
+    },
+    {
+      "id": "OUTLYING FARMERS",
+      "label": "OUTLYING FARMERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The outlying farmers are local residents who feel relieved with the escape of the convict, representing community concerns about safety in the region."
+    },
+    {
+      "id": "STONE HUTS",
+      "label": "STONE HUTS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stone huts on the moor serve as potential hiding places for the escaped convict, illustrating the rugged living conditions of the area."
+    }
+  ],
+  "edges": [
+    {
+      "source": "OUTLYING FARMERS",
+      "target": "NOTTING HILL CRIMINAL",
+      "weight": 8.0,
+      "description": "The escape of the Notting Hill criminal has a direct impact on the safety concerns of the outlying farmers"
+    },
+    {
+      "source": "NOTTING HILL CRIMINAL",
+      "target": "STONE HUTS",
+      "weight": 6.0,
+      "description": "The Notting Hill criminal could potentially hide in the stone huts, linking his actions to the geographic features of the area"
+    }
+  ]
+}

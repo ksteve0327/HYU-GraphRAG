@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="AURORA">
+      <data key="d0">AURORA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">18</data>
+      <data key="d3">10</data>
+      <data key="d4">Aurora is a significant vessel that plays a crucial role in the narrative concerning Holmes and his companions. This steam launch, owned by Mr. Mordecai Smith, is a fast clipper recognized for its distinctive black design with a white band, highlighting its trim structure. The Aurora, being one of the fastest launches on the Thames, is essential for maritime pursuits within the storyline.
+
+Holmes and his companions are actively pursuing the Aurora as part of their mission, indicating its import...</data>
+    </node>
+    <node id="SMITH">
+      <data key="d0">SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Smith is currently missing and is the husband of Mrs. Smith. He operates a steam launch named The Aurora, which is noted for its speed, establishing his reputation as a skilled waterman. Mr. Smith plays a crucial role in a scheme devised by Holmes to capture him, reflecting a vindictive nature that underpins his actions and character. This combination of his disappearance, his ties to Mrs. Smith, and his involvement in Holmes's plans position Mr. Smith as a significant figure shrouded in in...</data>
+    </node>
+    <node id="JONES">
+      <data key="d0">JONES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Jones is a character participating in a police operation alongside Holmes. In this role, Jones is actively involved in the chase of the Aurora, observing and directing actions during the pursuit. His contributions to the operation are notable, as he works in tandem with Holmes, indicating a collaborative effort in addressing the challenges presented by the ongoing situation. Jones’s involvement emphasizes his role as a pivotal figure in the enforcement actions aimed at apprehending the Aurora, ...</data>
+    </node>
+    <node id="GREENWICH">
+      <data key="d0">GREENWICH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Greenwich is a notable location situated along the River Thames, recognized for its involvement in the pursuit of the mythical Aurora. This area serves as a significant backdrop in the context of searching for Mr. Smith and The Aurora, highlighting its importance in the narrative. The stories associated with Greenwich intertwine the allure of adventure with the mysteries surrounding the pursuit of the legendary Aurora, making it a key site for exploration and intrigue.</data>
+    </node>
+    <node id="ENGINE ROOM">
+      <data key="d0">ENGINE ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The engine room is a crucial part of the pursuing vessel, where commands and control are managed during the chase of the Aurora.</data>
+    </node>
+    <node id="BLACKWALL">
+      <data key="d0">BLACKWALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Blackwall is another location along the Thames involved in the pursuit.</data>
+    </node>
+    <node id="PLUMSTEAD MARSHES">
+      <data key="d0">PLUMSTEAD MARSHES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Plumstead Marshes is a geographical area mentioned in the context of the chase.</data>
+    </node>
+    <node id="WATER">
+      <data key="d0">WATER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "WATER" plays a pivotal role in a significant event characterized by a violent confrontation on the Thames River. In this thrilling sequence, the renowned detective Sherlock Holmes and his companion, Dr. John Watson, engage in a high-stakes pursuit of a man in a boat. The water of the Thames serves not only as the backdrop for this intense chase but also as a critical element emphasized throughout the event. The river's currents and surrounding environment add depth to the encounter,...</data>
+    </node>
+    <node id="OLD SMITH">
+      <data key="d0">OLD SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Smith is a character working in the engine-room of the pursuing vessel, contributing to the overall action of the chase.</data>
+    </node>
+    <node id="ESMERALDA">
+      <data key="d0">ESMERALDA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Esmeralda is a vessel that is mentioned as being outward bound for the Brazils, suggesting its role in travel or cargo transport.</data>
+    </node>
+    <edge source="AURORA" target="SMITH">
+      <data key="d5">14.0</data>
+      <data key="d6">Mr. Smith owns and operates the steam launch named The Aurora. This vessel plays a significant role in Mr. Smith's activities, particularly as a means of escape. The Aurora is not just a boat to him; it serves as an essential asset in his undertakings, possibly indicating that Mr. Smith is involved in activities that require discretion or quick departures. His association with The Aurora highlights his reliance on this steam launch for navigating challenging situations. Through both ownership a...</data>
+    </edge>
+    <edge source="AURORA" target="JONES">
+      <data key="d5">8.0</data>
+      <data key="d6">Jones is also pursuing the Aurora alongside Holmes, showing collaboration in the event of the chase.</data>
+    </edge>
+    <edge source="AURORA" target="ENGINE ROOM">
+      <data key="d5">6.0</data>
+      <data key="d6">The engine room is a part of the Aurora where the action takes place during the chase, linking the two directly.</data>
+    </edge>
+    <edge source="AURORA" target="OLD SMITH">
+      <data key="d5">6.0</data>
+      <data key="d6">Old Smith's actions in the engine-room are directly related to the pursuit of the Aurora, indicating his involvement in the event.</data>
+    </edge>
+    <edge source="AURORA" target="GREENWICH">
+      <data key="d5">5.0</data>
+      <data key="d6">The Aurora was pursued near Greenwich, which is a key geographic location in the narrative.</data>
+    </edge>
+    <edge source="AURORA" target="BLACKWALL">
+      <data key="d5">5.0</data>
+      <data key="d6">The pursuit of the Aurora continues near Blackwall, marking it as a significant location in the event.</data>
+    </edge>
+    <edge source="AURORA" target="PLUMSTEAD MARSHES">
+      <data key="d5">5.0</data>
+      <data key="d6">The Aurora's chase passes by the Plumstead Marshes, indicating its relevance in the event.</data>
+    </edge>
+    <edge source="AURORA" target="ESMERALDA">
+      <data key="d5">3.0</data>
+      <data key="d6">The Esmeralda and Aurora are both vessels involved in maritime activities, indicating a potential interplay in logistics or transport.</data>
+    </edge>
+    <edge source="AURORA" target="WATER">
+      <data key="d5">1.0</data>
+      <data key="d6">The presence of water is essential to the event of the chase, reflecting its environment and context.</data>
+    </edge>
+    <edge source="SMITH" target="GREENWICH">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Smith may have traveled down the river towards Greenwich</data>
+    </edge>
+  </graph>
+</graphml>

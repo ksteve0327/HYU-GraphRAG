@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GLORIA SCOTT">
+      <data key="d0">GLORIA SCOTT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">12</data>
+      <data key="d3">3</data>
+      <data key="d4">The Gloria Scott was a transport ship notable for its tragic history and significant representation in literature. This bark is best known for its fatal explosion while under the command of convicts, which marked a catastrophic end to its voyage. The details of this unfortunate event have been captured in writings from the time, including a letter that chronicles the journey of the Gloria Scott and its eventual destruction in 1855.
+
+The story of the Gloria Scott is also entwined with the litera...</data>
+    </node>
+    <node id="PRENDERGAST">
+      <data key="d0">PRENDERGAST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Prendergast is a notable character depicted as a ruthless leader among convicts, prominently featured in the narrative surrounding the ship Gloria Scott. He is characterized by his violent nature, having orchestrated a brutal mutiny that resulted in the killings of both soldiers and prisoners on board. This violent uprising highlights Prendergast's dominance and influence within the group of convicts, as he effectively leads them in executing their fellow prisoners. His actions not only demonst...</data>
+    </node>
+    <node id="JUSTICE OF THE PEACE TREVOR">
+      <data key="d0">JUSTICE OF THE PEACE TREVOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Justice of the Peace Trevor is the reader of the message that struck him with horror, highlighting his role in the case.</data>
+    </node>
+    <node id="FALMOUTH">
+      <data key="d0">FALMOUTH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Falmouth is a notable port located in the United Kingdom, recognized for its historical maritime significance. It is particularly remembered as the departure point for the bark Gloria Scott, which set sail on October 8, 1855. This event marks an important moment in Falmouth's maritime history, as the Gloria Scott's journey is often cited in various historical accounts related to the sea. Falmouth's strategic position as a port has historically facilitated numerous voyages, making it an essentia...</data>
+    </node>
+    <node id="N. LAT. 15° 20', W. LONG. 25° 14'">
+      <data key="d0">N. LAT. 15° 20', W. LONG. 25° 14'</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Coordinates indicating the location of the destruction of the bark Gloria Scott on November 6, 1855.</data>
+    </node>
+    <node id="BLACK SEA">
+      <data key="d0">BLACK SEA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Black Sea, located between Europe and Asia, was the theater of many military operations during the Crimean War, leading to increased use of convict ships.</data>
+    </node>
+    <node id="THIRD MATE">
+      <data key="d0">THIRD MATE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The third mate was a victim of the convicts' actions, being shot and thrown overboard</data>
+    </node>
+    <node id="FIRST MATE">
+      <data key="d0">FIRST MATE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The first mate was a bold and active man who attempted to defend himself against the convicts</data>
+    </node>
+    <edge source="GLORIA SCOTT" target="PRENDERGAST">
+      <data key="d5">16.0</data>
+      <data key="d6">Prendergast played a pivotal role in the violent events that unfolded aboard the Gloria Scott, a ship that ultimately met a tragic fate due to his actions. He executed prisoners on board, which not only incited chaos but also contributed significantly to the destruction of the vessel. The violence instig</data>
+    </edge>
+    <edge source="GLORIA SCOTT" target="FALMOUTH">
+      <data key="d5">14.0</data>
+      <data key="d6">The Gloria Scott, a bark, set sail from Falmouth on October 8, 1855, marking its departure point for a significant voyage in the transportation of convicts. This journey from Falmouth highlighted the role of the Gloria Scott in the historical context of convict transportation during that era. The vessel's departure was a pivotal moment, commencing a journey that would contribute to the broader narrative of maritime penal transportation.</data>
+    </edge>
+    <edge source="GLORIA SCOTT" target="JUSTICE OF THE PEACE TREVOR">
+      <data key="d5">8.0</data>
+      <data key="d6">Justice of the Peace Trevor was affected by the message related to the Gloria Scott case, indicating a direct impact on him</data>
+    </edge>
+    <edge source="GLORIA SCOTT" target="THIRD MATE">
+      <data key="d5">8.0</data>
+      <data key="d6">The third mate was executed during the mutiny aboard the Gloria Scott</data>
+    </edge>
+    <edge source="GLORIA SCOTT" target="FIRST MATE">
+      <data key="d5">7.0</data>
+      <data key="d6">The first mate attempted to escape and defend himself during the mutiny on the Gloria Scott</data>
+    </edge>
+    <edge source="GLORIA SCOTT" target="N. LAT. 15° 20', W. LONG. 25° 14'">
+      <data key="d5">1.0</data>
+      <data key="d6">The bark Gloria Scott was destroyed at the given coordinates on November 6, 1855.</data>
+    </edge>
+    <edge source="GLORIA SCOTT" target="BLACK SEA">
+      <data key="d5">1.0</data>
+      <data key="d6">The Gloria Scott was one of the convict ships utilized due to the military demands during the Crimean War, which affected the transport operations in the Black Sea.</data>
+    </edge>
+  </graph>
+</graphml>

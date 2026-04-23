@@ -1,0 +1,237 @@
+{
+  "community": 184,
+  "level": 1,
+  "parent": 18,
+  "size": 13,
+  "title": "Lady Frances Carfax Disappearance Community",
+  "summary": "The community centers around Lady Frances Carfax, a wealthy woman whose mysterious disappearance from the Hotel National in Lausanne has drawn significant concern and intrigue. Key entities include her former governess Miss Dobney, her protector Dr. Shlessinger, and others involved in the narrative, such as the mysterious pursuer and those searching for her. Their interrelated efforts emphasize the gravity of the situation and the layered complexity of Lady Frances's plight.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "LADY FRANCES CARFAX",
+      "label": "LADY FRANCES CARFAX",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 6,
+      "description": "Lady Frances Carfax is a wealthy and beautiful woman known for her unique collection of old Spanish jewelry, which she carries at all times. Recently, she was staying at the Hotel National in Lausanne, where she mysteriously departed, prompting concern over her whereabouts. Her disappearance has sparked intrigue and worry, particularly as she has reportedly been taken by a man named Henry Peters. \n\nThere are indications that Lady Frances is currently on the run, showing signs of fear as she nav..."
+    },
+    {
+      "id": "MARIE",
+      "label": "MARIE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Marie is the maid of Lady Frances who left service due to her upcoming marriage and expresses distrust toward the figure following her mistress."
+    },
+    {
+      "id": "THE MYSTERIOUS MAN",
+      "label": "THE MYSTERIOUS MAN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "A bulky, bearded Englishman described as sinister, who is pursuing Lady Frances Carfax and is suspected of causing her fear and distress."
+    },
+    {
+      "id": "MISS DOBNEY",
+      "label": "MISS DOBNEY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Miss Dobney is the former governess of Lady Frances Carfax, who has consulted Sherlock Holmes about her disappearance after not receiving letters for nearly five weeks."
+    },
+    {
+      "id": "LAUSANNE",
+      "label": "LAUSANNE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Lausanne is a city in Switzerland known for its picturesque landscapes and vibrant cultural scene. It gained notable attention through the actions of Philip Green, who visited Lausanne in a determined search for Lady Frances Carfax. His commitment to finding her illustrates the significance of their connection and the urgency of her situation.\n\nIn Lausanne, Lady Frances had stayed at the Hotel National, which became a pivotal location in her story. It was from this hotel that she made her sudde..."
+    },
+    {
+      "id": "BADEN",
+      "label": "BADEN",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "BADEN is a town that plays a significant role in the narrative surrounding Lady Frances Carfax. During his search for her, Philip Green traced her whereabouts to Baden at one point, indicating the town as a critical location in the quest for her safety. Additionally, Baden is noted as the place of origin for a relevant telegram related to the case, underscoring its importance in the unfolding events.\n\nMoreover, Baden is highlighted as the destination to which Lady Frances Carfax and her luggage..."
+    },
+    {
+      "id": "DR. SHLESSINGER",
+      "label": "DR. SHLESSINGER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Dr. Shlessinger is a missionary from South America currently recovering from a disease. During this period, he has been accompanying Lady Frances Carfax on her journey. Their relationship began when Lady Frances made his acquaintance while staying in Baden. Throughout their travels together, Dr. Shlessinger has been a supportive presence for Lady Frances, contributing to her experiences during their time together."
+    },
+    {
+      "id": "HOTEL NATIONAL",
+      "label": "HOTEL NATIONAL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Hotel National is a prominent hotel situated in Lausanne, Switzerland. It is notably recognized as the residence of Lady Frances Carfax, who stayed there for several weeks and was well-liked during her time at the establishment. This hotel serves as a significant location in the narrative surrounding Lady Frances Carfax, as it is reported to be the last known place where she resided before her mysterious disappearance. The Hotel National, with its welcoming atmosphere and comfortable accommodat..."
+    },
+    {
+      "id": "EARL OF RUFTON",
+      "label": "EARL OF RUFTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Earl of Rufton is the deceased head of the family of Lady Frances Carfax, with the estates having been inherited through the male line, leaving her with limited means."
+    },
+    {
+      "id": "M. MOSER",
+      "label": "M. MOSER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "M. Moser is the well-known manager of the Hotel National, who provided information about Lady Frances's stay."
+    },
+    {
+      "id": "THE MANAGER",
+      "label": "THE MANAGER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The manager is a character who provides information about Lady Frances Carfax and discusses the suspicions surrounding her."
+    },
+    {
+      "id": "FIFTY POUNDS",
+      "label": "FIFTY POUNDS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fifty pounds was given by Lady Frances to Marie as a wedding present, indicating their relationship and Frances's generosity."
+    },
+    {
+      "id": "THE PROMENADE BY THE LAKE",
+      "label": "THE PROMENADE BY THE LAKE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The promenade by the lake is a public place where the mysterious man was seen seizing Lady Frances's wrist."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "HOTEL NATIONAL",
+      "weight": 17.0,
+      "description": "Lady Frances Carfax, a notable figure, was associated with the Hotel National in Lausanne, where she stayed for several weeks. This hotel became a significant location in the context of her disappearance, as it was the last place she was seen. The duration of her stay and the circumstances surrounding her final days at the Hotel National have made the establishment a focal point in the unfolding narrative of her mysterious vanishing. Thus, the Hotel National holds a prominent role in understand..."
+    },
+    {
+      "source": "DR. SHLESSINGER",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 12.0,
+      "description": "Dr. Shlessinger is an important figure in the life of Lady Frances Carfax, especially during her time of need. He offers her both protection and support, demonstrating his commitment to her well-being. In addition to his role as a protector, Dr. Shlessinger is also actively involved in the investigation concerning Lady Frances Carfax's whereabouts. His dual role underscores his dedication to ensuring her safety while also seeking to resolve the uncertainties surrounding her situation. Through h..."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "LAUSANNE",
+      "weight": 9.0,
+      "description": "Lady Frances Carfax is a notable individual whose last known location was Lausanne, a city in Switzerland. It has been reported that she departed from Lausanne after a period of staying there. The information regarding her departure is critical, as it serves as a key reference point for tracing her whereabouts following her disappearance. Lausanne's significance in this context highlights it as the last place where Lady Frances was seen, underscoring its importance in the investigation into her..."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "BADEN",
+      "weight": 9.0,
+      "description": "Lady Frances Carfax went to Baden after leaving Lausanne under mysterious circumstances."
+    },
+    {
+      "source": "MISS DOBNEY",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 8.0,
+      "description": "Miss Dobney, as Lady Frances's former governess, is concerned for her well-being after continuous letters went unanswered."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "DR. SHLESSINGER",
+      "weight": 8.0,
+      "description": "Lady Frances Carfax is currently experiencing a difficult time and has received assistance from Dr. Shlessinger. During her period of distress, Dr. Shlessinger has been providing both care and companionship, highlighting the supportive relationship that has developed between them. Their connection began when Lady Frances made the acquaintance of Dr. Shlessinger while staying at Baden, where they likely forged a bond that led to her seeking his help during this challenging phase of her life. Dr...."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "THE MYSTERIOUS MAN",
+      "weight": 8.0,
+      "description": "Lady Frances is being pursued by the mysterious man, causing her to flee and hide."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "MISS DOBNEY",
+      "weight": 8.0,
+      "description": "Lady Frances has a relationship with Miss Dobney as her former governess, who becomes concerned when she does not receive letters from her for five weeks."
+    },
+    {
+      "source": "THE MYSTERIOUS MAN",
+      "target": "THE PROMENADE BY THE LAKE",
+      "weight": 7.0,
+      "description": "The mysterious man was seen by Marie at the promenade by the lake behaving aggressively toward Lady Frances."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "M. MOSER",
+      "weight": 6.0,
+      "description": "M. Moser provided information about Lady Frances Carfax's stay at the Hotel National and her departure."
+    },
+    {
+      "source": "MARIE",
+      "target": "THE MYSTERIOUS MAN",
+      "weight": 6.0,
+      "description": "Marie expresses deep distrust for the man following Lady Frances, indicating a sense of danger connected to him."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "EARL OF RUFTON",
+      "weight": 6.0,
+      "description": "Lady Frances is the sole survivor of the Earl of Rufton's family, which adds to the mystery of her disappearance due to her limited means and attachment to family heirlooms."
+    },
+    {
+      "source": "BADEN",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 6.0,
+      "description": "Lady Frances Carfax was last known to be in Baden before her disappearance"
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "MARIE",
+      "weight": 5.0,
+      "description": "Marie is Lady Frances's maid, who left her service out of fear for her mistress who was being pursued."
+    },
+    {
+      "source": "MARIE",
+      "target": "BADEN",
+      "weight": 5.0,
+      "description": "Marie left Lady Frances's service in Baden, after seeing the mysterious man's aggressive behavior towards her mistress."
+    },
+    {
+      "source": "THE MANAGER",
+      "target": "LADY FRANCES CARFAX",
+      "weight": 5.0,
+      "description": "The manager plays a role in connecting the suspicion surrounding Lady Frances's disappearance, indicating he is a witness to her circumstances."
+    },
+    {
+      "source": "MARIE",
+      "target": "LAUSANNE",
+      "weight": 4.0,
+      "description": "Marie indicates Lady Frances fled from Lausanne to escape the mysterious man, linking the two."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "THE MANAGER",
+      "weight": 4.0,
+      "description": "The manager knows about Lady Frances's situation and has heard inquiries regarding her whereabouts from others."
+    },
+    {
+      "source": "THE MYSTERIOUS MAN",
+      "target": "LAUSANNE",
+      "weight": 1.0,
+      "description": "The mysterious man is connected to Lady Frances's flight from Lausanne, indicating that he is the reason for her need to escape."
+    },
+    {
+      "source": "LADY FRANCES CARFAX",
+      "target": "FIFTY POUNDS",
+      "weight": 1.0,
+      "description": "Lady Frances gave fifty pounds to Marie as a wedding gift which shows their close relationship despite the disturbances surrounding Frances."
+    }
+  ]
+}

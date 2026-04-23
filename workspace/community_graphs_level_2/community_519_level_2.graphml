@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TED BALDWIN">
+      <data key="d0">TED BALDWIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">5</data>
+      <data key="d4">Ted Baldwin is a complex character who plays a significant role in a narrative centered around conflict and power dynamics. He is noted for his involvement in a violent confrontation at the Vermissa Herald, which ultimately leads to his death, marking him as a pivotal figure within this intense setting. 
+
+Baldwin is described as a higher lodge official, recognized for his cruel and handsome appearance. This duality in his character adds depth, as he is not only a figure of authority but also em...</data>
+    </node>
+    <node id="UNION HOUSE">
+      <data key="d0">UNION HOUSE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">7</data>
+      <data key="d3">7</data>
+      <data key="d4">The Union House serves as a significant location within the community of Vermissa, known for its role as a social and organizational hub for miners and members of various groups. It is described as a saloon managed by Jack McGinty, where miners gather to socialize, attend events, and discuss matters of shared interest. The establishment is highlighted for hosting a card party attended by McMurdo and his companions around the time of an alleged assault, underscoring its role as a venue for socia...</data>
+    </node>
+    <node id="THE SCOURERS">
+      <data key="d0">THE SCOURERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Scowers are a dangerous gang involved in criminal activities in the coal district</data>
+    </node>
+    <edge source="TED BALDWIN" target="UNION HOUSE">
+      <data key="d5">10.0</data>
+      <data key="d6">Ted Baldwin is a notable member of the lodge and is recognized for his outspoken support regarding the violence against mine owners, a stance that connects him closely to the Union House. He is not only a participant but also holds a position of higher authority within the Union House, especially during lodge assemblies. Baldwin's activities and influence within the Union House highlight his commitment to the interests of the lodge's members and align with the broader dynamics of labor and mana...</data>
+    </edge>
+    <edge source="UNION HOUSE" target="THE SCOURERS">
+      <data key="d5">6.0</data>
+      <data key="d6">The Scourers conduct their meetings at the Union House</data>
+    </edge>
+  </graph>
+</graphml>

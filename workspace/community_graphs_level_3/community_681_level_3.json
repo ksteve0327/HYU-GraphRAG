@@ -1,0 +1,77 @@
+{
+  "community": 681,
+  "level": 3,
+  "parent": 308,
+  "size": 5,
+  "title": "Tangey Investigation Community",
+  "summary": "The Tangey Investigation Community comprises key entities involved in a criminal investigation centered around Mrs. Tangey and her family, linked through various relationships to Scotland Yard and its operatives. This community's structure indicates a complex web of connections that could impact the investigation's outcome drastically.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MRS. TANGEY",
+      "label": "MRS. TANGEY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Mrs. Tangey is identified as the wife of Tangey, who has been characterized as a questionable individual, widely regarded as a \"bad lot.\" She is under suspicion for potentially possessing more information about an unspecified incident than is currently evident. Furthermore, Mrs. Tangey is linked to the investigation involving stolen papers, as her husband is the commissionaire implicated in this case. This connection raises the possibility that she may have insights or knowledge relevant to the..."
+    },
+    {
+      "id": "MR. PHELPS",
+      "label": "MR. PHELPS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Phelps is a character involved in the investigation, presumably a figure of authority or inquiry."
+    },
+    {
+      "id": "MR. FORBES",
+      "label": "MR. FORBES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Forbes is a detective who is actively involved in handling the case."
+    },
+    {
+      "id": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "label": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "She is referenced as being at the Tangey residence and involved in the investigation."
+    },
+    {
+      "id": "CHARWOMEN",
+      "label": "CHARWOMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The charwomen are mentioned in context to the practice of taking off their muddy boots, indicating their role in the cleaning process in the environment."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. TANGEY",
+      "target": "MR. FORBES",
+      "weight": 7.0,
+      "description": "Mrs. Tangey is directly involved in the case being investigated by Mr. Forbes and his team"
+    },
+    {
+      "source": "MR. PHELPS",
+      "target": "MRS. TANGEY",
+      "weight": 6.0,
+      "description": "Mr. Phelps encountered Mrs. Tangey during the investigation regarding stolen papers"
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "weight": 5.0,
+      "description": "Mrs. Tangey has a familial relationship with her eldest daughter who was present during the investigation"
+    },
+    {
+      "source": "CHARWOMEN",
+      "target": "MRS. TANGEY",
+      "weight": 4.0,
+      "description": "The charwomen are implied to work with or be associated with Mrs. Tangey as part of their cleaning duties"
+    }
+  ]
+}

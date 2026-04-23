@@ -1,0 +1,493 @@
+{
+  "community": 197,
+  "level": 1,
+  "parent": 19,
+  "size": 30,
+  "title": "Vermissa Criminal Underworld: McMurdo and Lodge Dynamics",
+  "summary": "The Vermissa community is structured around key figures like McMurdo, Baldwin, and McGinty, each portraying distinct roles within the criminal underworld. The interrelationships and conflicts among these characters highlight themes of loyalty, power struggles, and law enforcement's response to escalating violence. Significant events, including violent confrontations and political maneuvering within the lodge, underscore the precarious balance of power in this environment.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MCMURDO",
+      "label": "MCMURDO",
+      "type": "PERSON",
+      "degree": 54,
+      "frequency": 21,
+      "description": "Jack McMurdo is a complex character with a multifaceted background, primarily involved in the criminal underworld, especially related to counterfeiting. He hails from Chicago and has accumulated a troubled past, which includes serious offenses such as murder. Residing in a new location, McMurdo is depicted as a fugitive from justice seeking refuge at Shafter's boarding house. Despite his criminal history, he is a well-educated man and possesses a charming personality, which enables him to navig..."
+    },
+    {
+      "id": "MCGINTY",
+      "label": "MCGINTY",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 9,
+      "description": "Councillor McGinty, also known as Jack McGinty, is a formidable figure within the community, serving as the Bodymaster of a lodge of Freemen. He is recognized for his authoritative leadership and his ability to maintain a careful scrutiny of newcomers, establishing a reputation marked by intimidation and vigilance. His presence is notable during meetings, where he oversees discussions and interactions among lodge members, often exerting a domineering influence that reflects his powerful status ..."
+    },
+    {
+      "id": "TED BALDWIN",
+      "label": "TED BALDWIN",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Ted Baldwin is a complex character who plays a significant role in a narrative centered around conflict and power dynamics. He is noted for his involvement in a violent confrontation at the Vermissa Herald, which ultimately leads to his death, marking him as a pivotal figure within this intense setting. \n\nBaldwin is described as a higher lodge official, recognized for his cruel and handsome appearance. This duality in his character adds depth, as he is not only a figure of authority but also em..."
+    },
+    {
+      "id": "CAPTAIN MARVIN",
+      "label": "CAPTAIN MARVIN",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 5,
+      "description": "Captain Marvin is a distinguished member of the Mine Police, functioning within the Mine Constabulary. He plays a pivotal role in maintaining public safety, particularly noted for his efforts in disarming a gang and capturing its members. His dedication to law enforcement is exemplified in his leadership role during the arrest of a notable suspect named McMurdo.\n\nPrior to his service with the Mine Police, Captain Marvin served as a police officer in Chicago, where he garnered experience and rec..."
+    },
+    {
+      "id": "UNION HOUSE",
+      "label": "UNION HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 7,
+      "description": "The Union House serves as a significant location within the community of Vermissa, known for its role as a social and organizational hub for miners and members of various groups. It is described as a saloon managed by Jack McGinty, where miners gather to socialize, attend events, and discuss matters of shared interest. The establishment is highlighted for hosting a card party attended by McMurdo and his companions around the time of an alleged assault, underscoring its role as a venue for socia..."
+    },
+    {
+      "id": "MINE POLICE",
+      "label": "MINE POLICE",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Mine Police are law enforcement agents involved in maintaining order and apprehending criminals in the mining areas."
+    },
+    {
+      "id": "MURDERERS",
+      "label": "MURDERERS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The three murderers are characters involved in the events surrounding the Brook Street Mystery."
+    },
+    {
+      "id": "HOBSON'S PATCH",
+      "label": "HOBSON'S PATCH",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Hobson's Patch is a notable location that plays a significant role within its associated organizational structure. It is recognized as the residence of the County Delegate, highlighting its importance in local governance and decision-making processes. Additionally, Hobson's Patch serves as a crucial meeting point where McMurdo intersects with a reporter, indicating that it is a hub for media interaction related to the activities occurring in the area.\n\nMoreover, Hobson's Patch is associated wit..."
+    },
+    {
+      "id": "ASSEMBLY",
+      "label": "ASSEMBLY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The assembly refers to the meetings held by the lodge's members at the Union House"
+    },
+    {
+      "id": "EDITOR STANGER",
+      "label": "EDITOR STANGER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Editor Stanger is mentioned as a victim of a beating, implying he is associated with local journalism and the Herald office."
+    },
+    {
+      "id": "THE SCOURERS",
+      "label": "THE SCOURERS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Scowers are a dangerous gang involved in criminal activities in the coal district"
+    },
+    {
+      "id": "THE BODYMASTER",
+      "label": "THE BODYMASTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Bodymaster is the authority figure who dictates certain orders during the assembly"
+    },
+    {
+      "id": "LODGE 29",
+      "label": "LODGE 29",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lodge 29 is a lodge in Chicago where Mr. McMurdo was initiated."
+    },
+    {
+      "id": "COAL COUNTRY",
+      "label": "COAL COUNTRY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The coal country refers to a region that is perceived as lawless or accepting of criminal activities, attracting McMurdo."
+    },
+    {
+      "id": "MIKE SCANLAN",
+      "label": "MIKE SCANLAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mike Scanlan is a fellow member of the Eminent Order of Freemen who visits McMurdo to remind him of his obligations."
+    },
+    {
+      "id": "PINKERTON DETECTIVE",
+      "label": "PINKERTON DETECTIVE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Pinkerton detective is the intended target of the violent plans orchestrated by McMurdo and his associates."
+    },
+    {
+      "id": "REILLY",
+      "label": "REILLY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Reilly is a character involved in a violent plot orchestrated by Boss McGinty. As a subordinate of McMurdo, Reilly plays a significant role in the assassination job targeting Chester Wilcox. Selected by McGinty to join McMurdo in this nefarious undertaking, Reilly's participation underscores the collaborative nature of the scheme against Wilcox. Both Reilly and McMurdo are integral to the execution of this plan, highlighting the treacherous dynamics at play within their circle."
+    },
+    {
+      "id": "MANDERS",
+      "label": "MANDERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Manders is a character intricately involved in a plot orchestrated by Boss McGinty, specifically aimed at assassinating Chester Wilcox. As one of McMurdo's subordinates, Manders plays a critical role in the planning of the attack against Wilcox. His alignment with McGinty suggests a deep involvement in the conspiracy, showcasing his commitment to the mission. Manders' character is thus positioned as a key player in the carefully devised scheme, functioning under the directives of McGinty while ..."
+    },
+    {
+      "id": "MURPHY",
+      "label": "MURPHY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Murphy is an individual who provided McMurdo with the address for Shafter's boarding house in Chicago."
+    },
+    {
+      "id": "MINE CONSTABULARY",
+      "label": "MINE CONSTABULARY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Mine Constabulary is the police force operating in Vermissa, enforcing the law and dealing with crime."
+    },
+    {
+      "id": "HERALD OFFICE",
+      "label": "HERALD OFFICE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Herald office is a local news outlet where Editor Stanger works, allegedly linked to the violence against him."
+    },
+    {
+      "id": "VALLEY OF DEATH",
+      "label": "VALLEY OF DEATH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Valley of Death is a term used to describe the perilous conditions that the people live under, contributing to the atmosphere of fear in the area."
+    },
+    {
+      "id": "WIDOW MACNAMARA",
+      "label": "WIDOW MACNAMARA",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Widow MacNamara is depicted as a key figure in the narrative, serving as the landlady where McMurdo finds lodging. She is described as easy-going and accommodating, which suggests she creates a welcoming environment for her tenants. Additionally, Widow MacNamara is the owner of a house that is portrayed as suitable for the planned crime within the story, indicating her property plays a significant role in the unfolding events. \n\nHer characterization as trustworthy further emphasizes her importa..."
+    },
+    {
+      "id": "MILLER HILL",
+      "label": "MILLER HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Miller Hill is a public park situated in the center of the town, making it a popular spot for locals and visitors, especially during the summer months. Its vibrant atmosphere attracts many people who enjoy outdoor activities and relaxation in a natural setting. However, in the winter, the park tends to become desolate, as the colder weather drives visitors away.\n\nIn addition to its recreational significance, Miller Hill also serves as a notable location for important conversations and events. N..."
+    },
+    {
+      "id": "CEREMONY",
+      "label": "CEREMONY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The rites and rituals performed during the lodge meetings, which include initiation processes"
+    },
+    {
+      "id": "BOARDING-HOUSE",
+      "label": "BOARDING-HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The boarding-house keeper provides shelter for McMurdo, indicating social structures and community in the narrative."
+    },
+    {
+      "id": "COUNTY MONAGHAN",
+      "label": "COUNTY MONAGHAN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "County Monaghan is a picturesque region renowned for its sweet valleys and lush landscapes. It serves as the place of origin for the character McMurdo, who hails from this beautiful area. The vivid descriptions of County Monaghan highlight its stunning natural beauty, making it an integral backdrop that reflects the character's roots and enhances the narrative. With its scenic charm, County Monaghan stands out as a significant location, contributing to the character's identity and the overall a..."
+    },
+    {
+      "id": "JONAS PINTO",
+      "label": "JONAS PINTO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Jonas Pinto was a man whose life ended tragically due to gun violence. He was shot by an individual named McMurdo within the confines of a saloon. Pinto was implicated in criminal activities, particularly related to counterfeiting. His death is noted as being closely linked to McMurdo's past, indicating that their histories were intertwined in a way that culminated in this violent encounter. This event highlights the dangerous environment in which Pinto operated and underscores the significance..."
+    },
+    {
+      "id": "MCGINTY'S SALOON",
+      "label": "MCGINTY'S SALOON",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "McGinty's saloon is a local bar known to host a rough community largely comprised of criminals and outlaws."
+    },
+    {
+      "id": "DOWNTOWN",
+      "label": "DOWNTOWN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The downtown area is referenced as the location where Jacob Shafter is expected to return from."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MCMURDO",
+      "target": "MCGINTY",
+      "weight": 35.0,
+      "description": "McMurdo and McGinty are two interconnected figures involved in a narrative centered around membership and acceptance within a lodge. McGinty serves as the Bodymaster, an authoritative role in the lodge, which entails guiding new members and ensuring they meet the necessary standards for acceptance. He plays a critical role in evaluating McMurdo’s potential inclusion into the lodge, scrutinizing him as a newcomer.\n\nThroughout their interactions, McGinty demonstrates his support for McMurdo, part..."
+    },
+    {
+      "source": "CAPTAIN MARVIN",
+      "target": "MCMURDO",
+      "weight": 23.0,
+      "description": "Captain Marvin is a law enforcement officer who acknowledges and recognizes Jack McMurdo, indicating a past relationship that dates back to their time together in Chicago. This familiarity suggests that their history may play a role in the current circumstances surrounding McMurdo. Recently, however, Captain Marvin has shown a heightened interest in McMurdo due to police scrutiny linked to an investigation into a violent incident involving the beating of Editor Stanger. \n\nAs part of this invest..."
+    },
+    {
+      "source": "MCMURDO",
+      "target": "UNION HOUSE",
+      "weight": 17.0,
+      "description": "McMurdo and McGinty convene at the Union House to finalize plans concerning Morris and the Scowrers. This meeting highlights the importance of collaboration between the two as they prepare for a significant event. Furthermore, McMurdo is encouraged to formally register at the Union House, emphasizing his responsibilities as a member of the Eminent Order of Freemen, a fraternal organization that embodies commitment and brotherhood among its members. His participation in an assembly at the Union ..."
+    },
+    {
+      "source": "CAPTAIN MARVIN",
+      "target": "MINE POLICE",
+      "weight": 16.0,
+      "description": "Captain Marvin is a prominent figure who commands the Mine Police, a specialized law enforcement group tasked with maintaining law and order in the township. Under his leadership, the Mine Police are actively involved in efforts to capture and apprehend gang members that threaten the safety and security of the community. Captain Marvin’s role is crucial as he not only oversees operations but also ensures the effective enforcement of the law within the township, demonstrating a commitment to pub..."
+    },
+    {
+      "source": "TED BALDWIN",
+      "target": "UNION HOUSE",
+      "weight": 10.0,
+      "description": "Ted Baldwin is a notable member of the lodge and is recognized for his outspoken support regarding the violence against mine owners, a stance that connects him closely to the Union House. He is not only a participant but also holds a position of higher authority within the Union House, especially during lodge assemblies. Baldwin's activities and influence within the Union House highlight his commitment to the interests of the lodge's members and align with the broader dynamics of labor and mana..."
+    },
+    {
+      "source": "MCMURDO",
+      "target": "JONAS PINTO",
+      "weight": 10.0,
+      "description": "Jonas Pinto's shooting is intricately linked to Jack McMurdo's background, indicating a significant past incident that has shaped both their narratives. The event in question occurred at the Lake Saloon, where McMurdo shot Pinto. This pivotal moment in McMurdo's past not only serves as a key event in the lives of both individuals but also hints at the complexities of their histories and the possible motivations behind McMurdo's actions. The shooting, taking place in a public setting like the La..."
+    },
+    {
+      "source": "THE BODYMASTER",
+      "target": "ASSEMBLY",
+      "weight": 9.0,
+      "description": "The Bodymaster is an important figure during the assembly, giving orders and overseeing proceedings"
+    },
+    {
+      "source": "MURDERERS",
+      "target": "MINE POLICE",
+      "weight": 9.0,
+      "description": "The murderers are confronted by the Mine Police, who have come to apprehend them for their crimes"
+    },
+    {
+      "source": "MCGINTY",
+      "target": "ASSEMBLY",
+      "weight": 8.0,
+      "description": "McGinty presides over the assembly as a leading figure in the lodge"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "MCGINTY'S SALOON",
+      "weight": 8.0,
+      "description": "Jack McMurdo frequently visits McGinty's saloon to socialize with the local community of criminals"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "PINKERTON DETECTIVE",
+      "weight": 8.0,
+      "description": "McMurdo masterminds the plan to trap and murder the Pinkerton detective"
+    },
+    {
+      "source": "MCGINTY",
+      "target": "UNION HOUSE",
+      "weight": 8.0,
+      "description": "McGinty oversees the assembly in the Union House"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "THE SCOURERS",
+      "weight": 7.0,
+      "description": "McMurdo's introduction into the lodge indicates his potential involvement with the Scooters, a gang"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "CEREMONY",
+      "weight": 7.0,
+      "description": "McMurdo undergoes a ceremony related to his initiation into the lodge"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "HOBSON'S PATCH",
+      "weight": 7.0,
+      "description": "McMurdo is going to Hobson's Patch to find the reporter and plan a deceptive interaction"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "MINE POLICE",
+      "weight": 7.0,
+      "description": "Jack McMurdo is under the scrutiny of the Mine Police due to his criminal involvement in the area"
+    },
+    {
+      "source": "MCGINTY",
+      "target": "TED BALDWIN",
+      "weight": 7.0,
+      "description": "McGinty intervenes in the conflict between Baldwin and McMurdo, demonstrating his authority and role in the lodge"
+    },
+    {
+      "source": "HERALD OFFICE",
+      "target": "EDITOR STANGER",
+      "weight": 6.0,
+      "description": "The Herald office is where Editor Stanger works and where the beating incident took place"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "MANDERS",
+      "weight": 6.0,
+      "description": "McMurdo takes Manders with him on a violent mission planned by Boss McGinty, showing a direct collaboration between them."
+    },
+    {
+      "source": "MCMURDO",
+      "target": "REILLY",
+      "weight": 6.0,
+      "description": "McMurdo takes Reilly along with Manders in the assassination plot against Chester Wilcox, indicating teamwork among lodge members."
+    },
+    {
+      "source": "THE SCOURERS",
+      "target": "UNION HOUSE",
+      "weight": 6.0,
+      "description": "The Scourers conduct their meetings at the Union House"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "WIDOW MACNAMARA",
+      "weight": 6.0,
+      "description": "McMurdo is currently residing in the house owned by Widow MacNamara, indicating his dependence on her for his accommodations. Furthermore, McMurdo plans to utilize Widow MacNamara's house as a strategic location for his plans, showcasing a significant reliance on her property for both shelter and operational purposes. The relationship between McMurdo and Widow MacNamara appears to be mutually beneficial, with McMurdo leveraging the resources of Widow MacNamara’s home while possibly providing he..."
+    },
+    {
+      "source": "MCMURDO",
+      "target": "MURPHY",
+      "weight": 6.0,
+      "description": "Murphy is the person who indirectly led McMurdo to Shafter's Boarding House by providing the address."
+    },
+    {
+      "source": "TED BALDWIN",
+      "target": "MCMURDO",
+      "weight": 6.0,
+      "description": "Ted Baldwin feels threatened by McMurdo's presence and expresses hostility towards him"
+    },
+    {
+      "source": "MIKE SCANLAN",
+      "target": "MCMURDO",
+      "weight": 6.0,
+      "description": "Mike Scanlan advises McMurdo to register his name with Boss McGinty, indicating a mentorship or guidance role."
+    },
+    {
+      "source": "REILLY",
+      "target": "MCMURDO",
+      "weight": 5.0,
+      "description": "Reilly accompanies McMurdo on the mission, demonstrating camaraderie and shared intentions"
+    },
+    {
+      "source": "MANDERS",
+      "target": "MCMURDO",
+      "weight": 5.0,
+      "description": "Manders aids McMurdo in the mission against Chester Wilcox, showing loyalty and shared purpose"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "EDITOR STANGER",
+      "weight": 5.0,
+      "description": "McMurdo is accused of being involved in the assault against Editor Stanger"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "LODGE 29",
+      "weight": 5.0,
+      "description": "Mr. McMurdo was initiated in Lodge 29 in Chicago"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "DOWNTOWN",
+      "weight": 4.0,
+      "description": "McMurdo's visit is timed with Jacob Shafter's return from downtown, indicating their interaction with the location."
+    },
+    {
+      "source": "CAPTAIN MARVIN",
+      "target": "MINE CONSTABULARY",
+      "weight": 1.0,
+      "description": "Captain Marvin is a member of the Mine Constabulary, actively enforcing the law in Vermissa"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "BOARDING-HOUSE",
+      "weight": 1.0,
+      "description": "The boarding-house is where McMurdo resides, indicating a level of dependency on the local community for support during his transition."
+    },
+    {
+      "source": "MCMURDO",
+      "target": "COUNTY MONAGHAN",
+      "weight": 1.0,
+      "description": "McMurdo shares his origin from County Monaghan with Ettie, enhancing their conversation and connection."
+    },
+    {
+      "source": "MCGINTY",
+      "target": "CAPTAIN MARVIN",
+      "weight": 1.0,
+      "description": "McGinty confronts Captain Marvin over the way the police are treating McMurdo"
+    },
+    {
+      "source": "THE BODYMASTER",
+      "target": "MCMURDO",
+      "weight": 1.0,
+      "description": "The Bodymaster gives orders to McMurdo as part of his initiation process"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "VALLEY OF DEATH",
+      "weight": 1.0,
+      "description": "McMurdo's comments about the Valley of Death highlight the dire situation that the local community endures, linking him to their struggles"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "MILLER HILL",
+      "weight": 1.0,
+      "description": "McMurdo meets Brother Morris at Miller Hill, a location significant for their conversation."
+    },
+    {
+      "source": "TED BALDWIN",
+      "target": "ASSEMBLY",
+      "weight": 1.0,
+      "description": "Ted Baldwin participates in the assembly events as a higher lodge official"
+    },
+    {
+      "source": "MCMURDO",
+      "target": "COAL COUNTRY",
+      "weight": 1.0,
+      "description": "McMurdo moved to the coal country because he believed they were less particular about criminal activities"
+    },
+    {
+      "source": "MCGINTY",
+      "target": "LODGE 29",
+      "weight": 1.0,
+      "description": "Councillor McGinty is assessing Mr. McMurdo’s ties to Lodge 29 as part of his scrutiny"
+    }
+  ]
+}

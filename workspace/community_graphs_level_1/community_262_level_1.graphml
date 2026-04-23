@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LADY BRACKENSTALL">
+      <data key="d0">LADY BRACKENSTALL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">5</data>
+      <data key="d4">Lady Brackenstall is a pivotal character in a notable case that has garnered considerable attention due to the accuracy of her narrative being called into question. In the aftermath of her husband's tragic death, Lady Brackenstall has found herself navigating a tumultuous emotional landscape, marked by previous mistreatment by her late employer. This history of adversity adds complexity to her character and her circumstances.
+
+As the mistress of the household where a recent burglary occurred, L...</data>
+    </node>
+    <node id="BURGLARS">
+      <data key="d0">BURGLARS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The burglars are the unidentified assailants involved in the attack on Lady Brackenstall, described as three men including an elderly one and younger individuals.</data>
+    </node>
+    <node id="EVIDENCE">
+      <data key="d0">EVIDENCE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">6</data>
+      <data key="d4">"EVIDENCE" plays a crucial role in the investigation being conducted by Holmes and Hopkins, particularly in relation to the murder case involving Lady Brackenstall. It encompasses various properties and characteristics that are pivotal for understanding the case. The nature of evidence includes a wide range of facts, testimonies, and physical materials that are presented during a trial to substantiate the arguments made in legal proceedings.
+
+Throughout the investigation, "EVIDENCE" is repeated...</data>
+    </node>
+    <node id="SIR EUSTACE BRACKENSTALL">
+      <data key="d0">SIR EUSTACE BRACKENSTALL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir Eustace Brackenstall was one of the richest men in Kent who died after being attacked in his home.</data>
+    </node>
+    <node id="ABBIE GRANGE">
+      <data key="d0">ABBIE GRANGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Abbey Grange is the location where a midnight tragedy was enacted, central to the unfolding case.</data>
+    </node>
+    <node id="THERESA">
+      <data key="d0">THERESA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Theresa is a multifaceted character involved in a narrative central to a significant incident. She serves as a nurse and also holds the position of maid to Lady Brackenstall. Her unique role in the household places her in close proximity to the events that unfold, allowing her to provide critical assistance during the incident that occurs in Lady Brackenstall's home.
+
+Theresa's relationship with her late employer is particularly complex, revealing layers of emotional depth and possible motives ...</data>
+    </node>
+    <node id="EUSTACE">
+      <data key="d0">EUSTACE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Eustace is a character involved in a burglary incident, whose nature is revealed through the events described in the text.</data>
+    </node>
+    <node id="SOUTH AUSTRALIA">
+      <data key="d0">SOUTH AUSTRALIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">South Australia is a prominent region in Australia, recognized for its historical and cultural significance. It is particularly noted for its connection to shipping activities, specifically the Adelaide-Southampton line, which highlights the importance of this route in facilitating travel and trade. This shipping line plays a role in the narrative of individuals like Miss Fraser, who undertook journeys that link Australia with the United Kingdom.
+
+Moreover, South Australia holds a unique place ...</data>
+    </node>
+    <node id="WINE-GLASSES">
+      <data key="d0">WINE-GLASSES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Wine-glasses are significant in the case as they hold clues about whether one or two people drank from them.</data>
+    </node>
+    <edge source="LADY BRACKENSTALL" target="THERESA">
+      <data key="d5">7.0</data>
+      <data key="d6">Theresa's relationship with Lady Brackenstall is strained, with potential resentment, which may play into the case dynamics</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="SIR EUSTACE BRACKENSTALL">
+      <data key="d5">9.0</data>
+      <data key="d6">Lady Brackenstall is the wife of Sir Eustace Brackenstall</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="BURGLARS">
+      <data key="d5">9.0</data>
+      <data key="d6">Lady Brackenstall is attacked by the burglars during the burglary at Abbey Grange, marking her as the victim in this incident.</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="EVIDENCE">
+      <data key="d5">8.0</data>
+      <data key="d6">The evidence is required to verify the truthfulness of Lady Brackenstall's story</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="WINE-GLASSES">
+      <data key="d5">8.0</data>
+      <data key="d6">The condition of the wine-glasses raises doubts regarding Lady Brackenstall's account of events</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="ABBIE GRANGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Lady Brackenstall's story about the events at Abbey Grange is significant to the investigation</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="SOUTH AUSTRALIA">
+      <data key="d5">4.0</data>
+      <data key="d6">Lady Brackenstall's upbringing in South Australia contributes to her difficulties in adapting to English life</data>
+    </edge>
+    <edge source="LADY BRACKENSTALL" target="EUSTACE">
+      <data key="d5">4.0</data>
+      <data key="d6">Lady Brackenstall's married relationship with Eustace is significant in the context of the narrative surrounding the burglary.</data>
+    </edge>
+    <edge source="BURGLARS" target="EUSTACE">
+      <data key="d5">9.0</data>
+      <data key="d6">Eustace is attacked and subsequently killed by the elderly burglar during the incident, highlighting the violence of the burglary event.</data>
+    </edge>
+    <edge source="BURGLARS" target="ABBIE GRANGE">
+      <data key="d5">6.0</data>
+      <data key="d6">Burglars are suspected of being involved in the events that took place at Abbey Grange</data>
+    </edge>
+  </graph>
+</graphml>

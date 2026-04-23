@@ -1,0 +1,91 @@
+{
+  "community": 499,
+  "level": 2,
+  "parent": 189,
+  "size": 6,
+  "title": "Lady Frances Carfax Investigation Community",
+  "summary": "The community revolves around the mysterious circumstances surrounding Lady Frances Carfax and involves key entities such as Peters, the Missing Lady, and the Brixton Workhouse, all tied through intricate relationships that highlight the ongoing investigation led by Holmes and Watson.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "COFFIN",
+      "label": "COFFIN",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 1,
+      "description": "The coffin is an ancestral resting place from which Lady Beatrice's body was temporarily removed for concealment."
+    },
+    {
+      "id": "PETERS",
+      "label": "PETERS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Peters is a pivotal character entwined in the mystery surrounding the case of Lady Frances Carfax. He displays a notable sense of authority and frustration, particularly during the confrontation with the renowned detective Holmes. His involvement in the incident regarding the coffin suggests that he plays a significant role in the unfolding drama, hinting at deeper complexities in his character and motivations. As someone closely associated with the investigation of Lady Frances Carfax's disapp..."
+    },
+    {
+      "id": "MISSING LADY",
+      "label": "MISSING LADY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The \"MISSING LADY\" refers to a crucial figure in the ongoing investigation led by Holmes and Watson. This unidentified woman is believed to be connected to a specific house that plays a significant role in the case they are pursuing. Additionally, she was notably present at a wedding party, where she attempted to enter by claiming to be a relation of Lord St. Simon. Her actions at the party have raised suspicions and added intrigue to her circumstances, as she is not only missing but also direc..."
+    },
+    {
+      "id": "BRIXTON WORKHOUSE INFIRMARY",
+      "label": "BRIXTON WORKHOUSE INFIRMARY",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Brixton Workhouse Infirmary is the place where the body of an old nurse, believed to be related to Peters, was found."
+    },
+    {
+      "id": "STIMSON AND CO.",
+      "label": "STIMSON AND CO.",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Stimson and Co. is a funeral service responsible for carrying out the burial of the old nurse found in the workhouse infirmary."
+    },
+    {
+      "id": "BRIXTON WORKHOUSE INN",
+      "label": "BRIXTON WORKHOUSE INN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Brixton Workhouse Infirmary is a facility where elderly and ailing individuals are cared for, located in Brixton, London."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISSING LADY",
+      "target": "COFFIN",
+      "weight": 7.0,
+      "description": "The missing lady's fate is connected to the coffin, which is believed to contain her body or relate to her disappearance"
+    },
+    {
+      "source": "PETERS",
+      "target": "COFFIN",
+      "weight": 6.0,
+      "description": "Peters describes the coffin as being in use and containing a body, specifically that of Rose Spender."
+    },
+    {
+      "source": "BRIXTON WORKHOUSE INN",
+      "target": "COFFIN",
+      "weight": 6.0,
+      "description": "The coffin seems to be linked to an event involving someone from Brixton Workhouse Infirmary, related to the investigation of a missing lady"
+    },
+    {
+      "source": "BRIXTON WORKHOUSE INFIRMARY",
+      "target": "PETERS",
+      "weight": 4.0,
+      "description": "Peters mentioned the Brixton Workhouse Infirmary, which is where the body of an old nurse, closely related to Peters, was found."
+    },
+    {
+      "source": "STIMSON AND CO.",
+      "target": "BRIXTON WORKHOUSE INFIRMARY",
+      "weight": 1.0,
+      "description": "Stimson and Co. is handling the funeral of the old nurse who was discovered in the Brixton Workhouse Infirmary."
+    }
+  ]
+}

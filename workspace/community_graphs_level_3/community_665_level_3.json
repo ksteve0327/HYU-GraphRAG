@@ -1,0 +1,77 @@
+{
+  "community": 665,
+  "level": 3,
+  "parent": 296,
+  "size": 5,
+  "title": "Sherlock Holmes Community: Watson, Hudson and More",
+  "summary": "This community centers around prominent figures in the Sherlock Holmes stories, particularly Dr. John Watson and Mrs. Hudson, who play critical roles in various investigations led by Sherlock Holmes. Their interrelations highlight a collaborative environment where loyalty, support, and assistance are vital, showcasing how these characters contribute to the narrative of detective fiction.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DR. WATSON",
+      "label": "DR. WATSON",
+      "type": "PERSON",
+      "degree": 48,
+      "frequency": 44,
+      "description": "Dr. John Watson is a pivotal character associated with Sherlock Holmes, serving as his close friend, confidant, and biographer. Frequently accompanying Holmes in his investigative endeavors, Watson acts as the narrator of many of their adventures, chronicling the events and providing insights into the cases they tackle. His relationship with Holmes is marked by loyalty and camaraderie, as Watson not only assists in various investigations but also provides vital support in discussions surroundin..."
+    },
+    {
+      "id": "MRS. HUDSON",
+      "label": "MRS. HUDSON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 12,
+      "description": "Mrs. Hudson is a significant character in the Sherlock Holmes stories, primarily serving as the housekeeper and landlady for the famous detective Sherlock Holmes and his companion Dr. Watson at their residence on Baker Street. Her role extends beyond mere household duties; she acts as a servant, caretaker, and a source of support for both Holmes and Watson. \n\nThroughout various narratives, Mrs. Hudson is depicted as responsible for maintaining the day-to-day operations of Holmes and Watson's ho..."
+    },
+    {
+      "id": "RECEPTION OF THE RING",
+      "label": "RECEPTION OF THE RING",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event involves the discovery and handling of a wedding ring found on Brixton Road, which is crucial to the investigation."
+    },
+    {
+      "id": "THE DEATH-CHAMBER",
+      "label": "THE DEATH-CHAMBER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The strong-room where a murder took place and was suspected to be the death-chamber of the victims."
+    },
+    {
+      "id": "THE CORRIDOR",
+      "label": "THE CORRIDOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The corridor in Baskerville Hall is where Dr. Watson examines the room related to Barrymore's activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RECEPTION OF THE RING",
+      "target": "DR. WATSON",
+      "weight": 5.0,
+      "description": "Dr. Watson becomes involved with the reception of the ring as part of the investigative process initiated by Holmes"
+    },
+    {
+      "source": "MRS. HUDSON",
+      "target": "DR. WATSON",
+      "weight": 5.0,
+      "description": "Mrs. Hudson also interacts with Dr. Watson, serving as the caretaker for both men"
+    },
+    {
+      "source": "DR. WATSON",
+      "target": "THE DEATH-CHAMBER",
+      "weight": 1.0,
+      "description": "Dr. Watson assisted Sherlock Holmes in investigating the strong-room, which was suspected to be the death-chamber"
+    },
+    {
+      "source": "DR. WATSON",
+      "target": "THE CORRIDOR",
+      "weight": 1.0,
+      "description": "Dr. Watson examines the corridor for clues related to Barrymore's suspicious movements"
+    }
+  ]
+}

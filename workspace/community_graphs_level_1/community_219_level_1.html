@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 219 - The Baskerville Mystery Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 219 - The Baskerville Mystery Community</h1>
+    <div class="meta">Level 1 · Community 219 · Original size 25 · Rendered nodes 25 · Rendered edges 29 · Rank 8.50</div>
+    <p class="summary">The community is rooted in the complex narrative surrounding the legendary Baskerville estate and key figures intertwined with its dark history, particularly focusing on the events leading to the death of Sir Charles Baskerville. Central entities include the Stapletons, Mrs. Stapleton, local police, and notable characters linked to the investigation, highlighting a mix of intrigue, danger, and moral conflict.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 219, "level": 1, "parent": 23, "size": 25, "title": "The Baskerville Mystery Community", "summary": "The community is rooted in the complex narrative surrounding the legendary Baskerville estate and key figures intertwined with its dark history, particularly focusing on the events leading to the death of Sir Charles Baskerville. Central entities include the Stapletons, Mrs. Stapleton, local police, and notable characters linked to the investigation, highlighting a mix of intrigue, danger, and moral conflict.", "rank": 8.5, "nodes": [{"id": "STAPLETON", "label": "STAPLETON", "type": "PERSON", "degree": 39, "frequency": 24, "description": "Mr. Stapleton is a pivotal character deeply entwined in the intrigue surrounding the deaths of Sir Charles Baskerville and the mysterious occurrences on the moors. His cautious demeanor and manipulative tendencies raise suspicion throughout the investigation led by Sherlock Holmes, who questions Stapleton's true motives and connection to the deceased.\n\nAs a naturalist residing at Merripit House, Stapleton is portrayed as a knowledgeable individual with interests in botany and zoology, which he ..."}, {"id": "GRIMPEN MIRE", "label": "GRIMPEN MIRE", "type": "GEO", "degree": 12, "frequency": 11, "description": "Grimpen Mire is a treacherous bog or marsh located on the moors, prominently featured in Arthur Conan Doyle's tale, \"The Hound of the Baskervilles.\" This perilous area greatly contributes to the story's atmosphere, serving as a significant backdrop against which critical events unfold, particularly those relating to the hound and the tragic fate of Sir Charles Baskerville.\n\nThe mire is notorious for its dangerous conditions, where both animals and unwary travelers can easily become trapped and ..."}, {"id": "MERRIPIT HOUSE", "label": "MERRIPIT HOUSE", "type": "GEO", "degree": 11, "frequency": 9, "description": "Merripit House is a prominent location in Arthur Conan Doyle's \"The Hound of the Baskervilles,\" closely associated with the Stapleton family. It serves as a critical site within the narrative, marked by its connection to various significant events, particularly those surrounding the character Sir Henry. The house is situated on the moor, identifiable by a distinctive plume of smoke, which leads to its mention as a key landmark for safe passage across the treacherous landscape.\n\nWithin the story..."}, {"id": "HOUND", "label": "HOUND", "type": "PERSON", "degree": 9, "frequency": 1, "description": "The hound, referred to as a wolfhound, plays a significant role by exhibiting aggressive behavior towards the professor, leading to a medical emergency."}, {"id": "MORTIMER", "label": "MORTIMER", "type": "PERSON", "degree": 7, "frequency": 4, "description": "Dr. Mortimer is a multifaceted character linked to the narrative of Sir Arthur Conan Doyle's \"The Hound of the Baskervilles.\" He is depicted as a practical and resourceful individual actively engaged in the investigation alongside Sherlock Holmes and Sir Henry Baskerville. His involvement indicates a significant role in uncovering the enigmatic events surrounding the Baskerville estate.\n\nIn his professional capacity, Mortimer is also the gardener at Yoxley Old Place and is characterized as an A..."}, {"id": "MRS. STAPLETON", "label": "MRS. STAPLETON", "type": "PERSON", "degree": 6, "frequency": 3, "description": "Mrs. Stapleton is a pivotal character intricately linked to the unfolding events surrounding her husband. She displays a strong connection to the narrative, particularly in guiding the narrator and his associates to a path through the treacherous bog, an act that underscores her involvement in the events related to Sir Charles. This guidance suggests that she possesses a deep understanding of the dangers entwined with her husband’s actions.\n\nDespite her proactive role, Mrs. Stapleton is portray..."}, {"id": "MISS STAPLETON", "label": "MISS STAPLETON", "type": "PERSON", "degree": 6, "frequency": 6, "description": "Miss Stapleton is a significant character in relation to Sir Henry Baskerville, displaying mutual feelings towards him. As the sister of Stapleton, she shares a strong familial bond with her brother, which plays a crucial role in the narrative. Miss Stapleton engages in intimate conversations with Sir Henry on the moor, indicating a close and burgeoning relationship between the two. \n\nDescribed as an attractive and fascinating woman, she possesses a beauty marked by a proud, finely cut face and..."}, {"id": "CHARLES BASKERVILLE", "label": "CHARLES BASKERVILLE", "type": "PERSON", "degree": 5, "frequency": 1, "description": "Sir Charles Baskerville is a key figure in the mystery surrounding his death and the legend of the hound that haunts his family."}, {"id": "SCHOOLMASTER", "label": "SCHOOLMASTER", "type": "PERSON", "degree": 2, "frequency": 1, "description": "The schoolmaster is described as having a history that contributed to his disappearance with his wife, linking him to the main narrative."}, {"id": "LOCAL POLICE", "label": "LOCAL POLICE", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "The local police play a critical role in maintaining safety and order within the community. Recently, they were called to investigate a burglary that occurred at Abbey Grange, where the incident had been reported, prompting a swift response to assess the situation and gather evidence. In addition to this burglary case, the local police were also summoned to look into the circumstances surrounding the death of Willoughby Smith, indicating their involvement in diverse investigative activities wit..."}, {"id": "LEPIDOPTERA", "label": "LEPIDOPTERA", "type": "EVENT", "degree": 2, "frequency": 1, "description": "Lepidoptera refers to the study and collection of butterflies and moths, an activity that Stapleton is proud of and wishes to share with Dr. Watson."}, {"id": "ABANDONED MINE", "label": "ABANDONED MINE", "type": "GEO", "degree": 2, "frequency": 1, "description": "The abandoned mine is a location in the narrative where clues regarding Stapleton's actions are discovered."}, {"id": "SPANISH BLOOD", "label": "SPANISH BLOOD", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The notion of having Spanish blood is highlighted in the narrative, indicating a cultural and emotional complexity that ties to Mrs. Stapleton's actions and feelings towards Stapleton's betrayal."}, {"id": "FOUR CONSIDERABLE BURGLARIES", "label": "FOUR CONSIDERABLE BURGLARIES", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Four significant burglaries in the West Country are mentioned, suggesting Stapleton's criminal history and forming a backdrop to the ongoing investigation."}, {"id": "MEXBOROUGH PRIVATE HOTEL", "label": "MEXBOROUGH PRIVATE HOTEL", "type": "ORG", "degree": 1, "frequency": 1, "description": "The Mexborough Private Hotel in Craven Street is where Stapleton and his wife lodged during their time in London."}, {"id": "COTTAGES OF THE MINERS", "label": "COTTAGES OF THE MINERS", "type": "GEO", "degree": 1, "frequency": 1, "description": "The cottages where miners once lived are found near the abandoned mine, adding context to the setting and history of the area."}, {"id": "BERYL", "label": "BERYL", "type": "GEO", "degree": 1, "frequency": 1, "description": "Another gemstone referenced in the text highlighting the treasure's variety."}, {"id": "THE CREATURE", "label": "THE CREATURE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The creature refers to the hound that has been terrorizing Sir Henry, depicted as a supernatural entity during the night chase."}, {"id": "MR. STAPLETON'S WIFE", "label": "MR. STAPLETON'S WIFE", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mr. Stapleton's wife is implicated in the investigation as Sherlock Holmes suggests that she is not actually his sister, as previously claimed."}, {"id": "GRIMPEN ROAD", "label": "GRIMPEN ROAD", "type": "GEO", "degree": 1, "frequency": 1, "description": "Grimpen Road is the straight path leading from Merripit House, indicated as the natural way home."}, {"id": "ENTOMOLOGY", "label": "ENTOMOLOGY", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The field of entomology is relevant to the schoolmaster's character, indicating his profession and interests."}, {"id": "UNKNOWN GALLERY", "label": "UNKNOWN GALLERY", "type": "GEO", "degree": 1, "frequency": 1, "description": "The gallery is part of the setting where Stapleton and Sir Henry pursue the mysterious figure."}, {"id": "BUTTERFLY-NET", "label": "BUTTERFLY-NET", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The butterfly-net being carried by Stapleton, which signifies his character and the setting of the moor where the scene takes place."}, {"id": "BITTERN", "label": "BITTERN", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The bittern is a very rare bird, now practically extinct in England, and its call might be mistaken for an unsettling sound coming from the moor."}, {"id": "FURIOUS SCENE", "label": "FURIOUS SCENE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The furious scene between Stapleton and Mrs. Stapleton reveals deep emotional conflicts and pivotal moments that shift the narrative's direction."}], "edges": [{"source": "STAPLETON", "target": "MISS STAPLETON", "weight": 27.0, "description": "Stapleton and Miss Stapleton share a close sibling relationship marked by mutual influence and concern for one another's well-being. Stapleton is depicted as protective of his sister, showing a strong familial bond characterized by his vigilance over her safety and emotional state. This protectiveness becomes particularly evident in situations involving Miss Stapleton's interactions with others, especially with Sir Henry. \n\nOn one occasion, Stapleton interrupts a conversation between his sister..."}, {"source": "MRS. STAPLETON", "target": "STAPLETON", "weight": 21.0, "description": "Mrs. Stapleton is a deeply complex figure in her relationship with Stapleton, characterized by a tumultuous mix of love, fear, and ultimately, betrayal. Married to Stapleton, she finds herself in a precarious situation due to his brutal ill-treatment towards her. This abusive dynamic creates an atmosphere of fear that complicates her position within the case concerning them both. \n\nThroughout their relationship, Mrs. Stapleton experiences a fluctuation of emotions towards Stapleton that oscilla..."}, {"source": "STAPLETON", "target": "MERRIPIT HOUSE", "weight": 19.0, "description": "Merripit House serves as the central location for Stapleton's deceptions involving Sir Henry. The Stapletons, who reside in this house, engage in secretive and potentially malicious activities, making it integral to their scheming. Within the walls of Merripit House, Stapleton interacts directly with Sir Henry, sharing crucial dialogue that drives the plot forward. This setting not only acts as a residence but also becomes a focal point for the unfolding drama and intrigue, highlighting the sin..."}, {"source": "STAPLETON", "target": "HOUND", "weight": 10.0, "description": "Stapleton and the hound are intricately connected within the context of Stapleton's criminal activities, as the hound plays a crucial role in his schemes. Stapleton employs the hound to instill fear, directly utilizing it as a tool to achieve his malevolent goals. This relationship highlights the hound's significance not merely as a passive creature but as an active participant in Stapleton's plots against Sir Henry. The hound serves as a central element in Stapleton's efforts to terrorize Sir ..."}, {"source": "HOUND", "target": "CHARLES BASKERVILLE", "weight": 9.0, "description": "The hound is directly connected to the death of Sir Charles Baskerville, as it is said to be the cause of his demise and the source of the family's legend."}, {"source": "BERYL", "target": "STAPLETON", "weight": 8.0, "description": "Beryl is the sister of Stapleton, supporting each other in their shared life on the moor and their pursuits of nature"}, {"source": "CHARLES BASKERVILLE", "target": "STAPLETON", "weight": 8.0, "description": "Stapleton is suspected of having a direct influence on the circumstances leading to Sir Charles Baskerville's death."}, {"source": "GRIMPEN MIRE", "target": "STAPLETON", "weight": 8.0, "description": "Grimpen Mire is a significant and foreboding location that plays a critical role in the narrative surrounding Stapleton. This desolate moorland is instrumental in revealing the malevolent aspects of Stapleton's character, highlighting his dangerous cunning. Throughout the story, Stapleton leverages Grimpen Mire as part of his calculated strategy, using the treacherous paths marked out for criminal activities to further his schemes. The interplay between Stapleton and Grimpen Mire underscores th..."}, {"source": "HOUND", "target": "THE CREATURE", "weight": 8.0, "description": "The hound is identified as the creature that terrorized Sir Henry, linked through its threatening behavior"}, {"source": "GRIMPEN MIRE", "target": "MRS. STAPLETON", "weight": 7.0, "description": "Mrs. Stapleton indicates that her husband may have fled to Grimpen Mire"}, {"source": "STAPLETON", "target": "GRIMPEN MIRE", "weight": 7.0, "description": "Stapleton warns about the dangers of Grimpen Mire, showing his awareness of its perilous nature on the moor"}, {"source": "ABANDONED MINE", "target": "STAPLETON", "weight": 7.0, "description": "The abandoned mine is associated with Stapleton's hiding place for the hound, indicating his deceitful operations."}, {"source": "MORTIMER", "target": "STAPLETON", "weight": 7.0, "description": "Mortimer introduced Stapleton to the narrator, facilitating their meeting"}, {"source": "STAPLETON", "target": "LEPIDOPTERA", "weight": 6.0, "description": "Stapleton's interest in Lepidoptera indicates his passion for studying and collecting, which he wishes to share with Dr. Watson"}, {"source": "STAPLETON", "target": "FURIOUS SCENE", "weight": 5.0, "description": "The furious scene depicts the breakdown in Stapleton's control over his wife, revealing his volatile character and the consequences of his actions."}, {"source": "STAPLETON", "target": "MEXBOROUGH PRIVATE HOTEL", "weight": 5.0, "description": "Stapleton stayed at the Mexborough Private Hotel with his wife, highlighting a direct link to the unfolding events in London."}, {"source": "MORTIMER", "target": "LOCAL POLICE", "weight": 5.0, "description": "Mortimer was sent to fetch the local police to report the incident involving Willoughby Smith."}, {"source": "SCHOOLMASTER", "target": "STAPLETON", "weight": 5.0, "description": "The schoolmaster's history and disappearance may connect him to Stapleton, who is linked to dubious actions"}, {"source": "STAPLETON", "target": "UNKNOWN GALLERY", "weight": 5.0, "description": "Stapleton's actions and the mystery are linked to the unknown gallery where the pursuit occurs"}, {"source": "MR. STAPLETON'S WIFE", "target": "STAPLETON", "weight": 4.0, "description": "Mr. Stapleton's wife is connected to him in a personal relationship, suggesting implications in the investigation regarding Sir Charles Baskerville."}, {"source": "CHARLES BASKERVILLE", "target": "GRIMPEN MIRE", "weight": 4.0, "description": "The death of Sir Charles Baskerville has a mysterious connection to Grimpen Mire, an area related to the legend of the hound."}, {"source": "GRIMPEN ROAD", "target": "MERRIPIT HOUSE", "weight": 1.0, "description": "Grimpen Road is the designated safe path leading from Merripit House."}, {"source": "MERRIPIT HOUSE", "target": "STAPLETON", "weight": 1.0, "description": "Merripit House is associated with Stapleton, who is a significant player in the investigation"}, {"source": "COTTAGES OF THE MINERS", "target": "ABANDONED MINE", "weight": 1.0, "description": "The cottages mark the location near the abandoned mine, adding to the history of the area connected to Stapleton."}, {"source": "SCHOOLMASTER", "target": "ENTOMOLOGY", "weight": 1.0, "description": "The schoolmaster was devoted to entomology, denoting his profession and interests"}, {"source": "STAPLETON", "target": "BUTTERFLY-NET", "weight": 1.0, "description": "Stapleton carries a butterfly-net while interacting with Sir Henry and Miss Stapleton, showcasing his role in the scene"}, {"source": "STAPLETON", "target": "FOUR CONSIDERABLE BURGLARIES", "weight": 1.0, "description": "Stapleton is suggested to have committed previous burglaries, linking his criminal past to the events of the Baskerville case."}, {"source": "STAPLETON", "target": "BITTERN", "weight": 1.0, "description": "Stapleton references the bittern in relation to the odd sounds coming from the moor, indicating his knowledge about the local fauna"}, {"source": "MRS. STAPLETON", "target": "SPANISH BLOOD", "weight": 1.0, "description": "The notion of Spanish blood adds depth to Mrs. Stapleton's character, influencing her actions and relationships in the storyline."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

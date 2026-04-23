@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NARRATOR">
+      <data key="d0">NARRATOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">39</data>
+      <data key="d3">4</data>
+      <data key="d4">The narrator is a multifaceted character who plays significant roles in various contexts. He is a widower and a father to his son, Arthur, as well as an uncle to Mary. His concern for his son's behavior and its consequences highlights his protective nature and the challenges he faces in his family life. Additionally, the narrator is portrayed as a young lady who is actively seeking employment, indicating a shift in perspective or possibly different characters bearing the same name or title.
+
+Mo...</data>
+    </node>
+    <node id="MARY">
+      <data key="d0">MARY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">21</data>
+      <data key="d3">12</data>
+      <data key="d4">Mary is a complex character intertwined in various familial and romantic relationships, primarily depicted as the niece of Mr. Holder and the daughter of the narrator. After her father's death, she was adopted into the family, showcasing her as a loving, beautiful, and an excellent housekeeper, admired for her tender and gentle nature. 
+
+Mary has a significant connection with Sir George Burnwell, having had a relationship with him that complicates her position, especially as she finds herself p...</data>
+    </node>
+    <node id="LUCY PARR">
+      <data key="d0">LUCY PARR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Lucy Parr is a maid who works for the narrator and has been employed in this capacity for a few months. During her employment, she has garnered attention not only for her duties but also for her beauty and charm. Recently, there have been suspicions surrounding her, particularly regarding her behavior outside of work hours; she is suspected of leaving the house at night. Despite these concerns, her appeal and pleasant demeanor have made a notable impression on the narrator.</data>
+    </node>
+    <node id="ALEC FAIRBAIRN">
+      <data key="d0">ALEC FAIRBAIRN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Alec Fairbairn is depicted as a charismatic man whose presence significantly impacts the narrator's family dynamics. Initially drawn into their lives by his interest in Sarah, he evolves from a visitor to a noteworthy presence within the household. His engaging personality and charm make him a captivating figure, although his involvement is not without complications.
+
+As a sailor, Alec brings a sense of adventure and intrigue to the narrator's life. However, his relationships, particularly with...</data>
+    </node>
+    <node id="CLIMB">
+      <data key="d0">CLIMB</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The climb refers to the narrator's treacherous ascent up the cliffs after Moriarty's fall, highlighting a critical moment of tension and survival.</data>
+    </node>
+    <node id="LEDGE">
+      <data key="d0">LEDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The ledge is a pivotal location where the narrator hides after escaping the confrontation, providing a moment of safety.</data>
+    </node>
+    <node id="MOSS">
+      <data key="d0">MOSS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The moss-covered ledge where the narrator rests plays a crucial role in allowing him to remain unseen during his escape.</data>
+    </node>
+    <node id="PRACTICAL APPLICATION">
+      <data key="d0">PRACTICAL APPLICATION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Refers to the implementation of observation and deduction, as discussed between the characters.</data>
+    </node>
+    <node id="CHURCH">
+      <data key="d0">CHURCH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The church is referred to as a location of significance in the context of the story, where the narrator expresses her confusion about her connection to Hosmer Angel.</data>
+    </node>
+    <node id="LYON PLACE">
+      <data key="d0">LYON PLACE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lyon Place is the address of the narrator, who mentioned it in her conversation with Sherlock Holmes.</data>
+    </node>
+    <node id="CHRONICLE">
+      <data key="d0">CHRONICLE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Chronicle refers to a publication in which the narrator advertised for Hosmer Angel, indicating its role in the search for him.</data>
+    </node>
+    <node id="FENCHURCH STREET">
+      <data key="d0">FENCHURCH STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Fenchurch Street is a significant location in London, notable for being the site of Westhouse &amp; Marbank, a business that plays a key role in the local environment. This street is not only important for commercial activities but also for its connection to the narrator's family. The narrator's father works at a business located on Fenchurch Street, making it relevant for understanding the family's social connections and dynamics. The dual significance of Fenchurch Street—both as a commercial hub ...</data>
+    </node>
+    <node id="SISTER-IN-LAW">
+      <data key="d0">SISTER-IN-LAW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The narrator's sister-in-law is referred to as Sarah, who lives with Jim and Mary, leading to complex emotional dynamics.</data>
+    </node>
+    <node id="NEW BRIGHTON">
+      <data key="d0">NEW BRIGHTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">New Brighton is a notable location referenced in the narrative, serving as a significant point of travel for the characters. It is the destination where Mary and Alec Fairbairn journey together, highlighting a moment of tension and conflict for the narrator. The mention of New Brighton emphasizes its role not only as a geographical location but also as a symbol of the emotional and relational dynamics at play in the story. The act of taking tickets to travel to New Brighton illustrates the char...</data>
+    </node>
+    <node id="OAK STICK">
+      <data key="d0">OAK STICK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The oak stick is a physical object used by the narrator in a moment of rage during the confrontation regarding Mary and Alec Fairbairn.</data>
+    </node>
+    <node id="BILLS">
+      <data key="d0">BILLS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bills present in the narrator's cupboard signify her financial struggles and considerations during her job search.</data>
+    </node>
+    <edge source="NARRATOR" target="MARY">
+      <data key="d5">26.0</data>
+      <data key="d6">Mary is the narrator's niece, whom he adopted following the death of her father. He holds a deep affection for her, viewing her not merely as a niece but as a daughter figure. This strong familial bond is characterized by mutual reliance, with the narrator depending on Mary for emotional and practical support within the household. Their relationship is rooted in care and connection, reflecting a close-knit family dynamic.
+
+However, the narrator's emotional turmoil arises from Mary's interaction...</data>
+    </edge>
+    <edge source="NARRATOR" target="CLIMB">
+      <data key="d5">8.0</data>
+      <data key="d6">The climb represents the narrator's physical struggle to escape Moriarty's attempt on his life and showcases his survival instincts.</data>
+    </edge>
+    <edge source="NARRATOR" target="ALEC FAIRBAIRN">
+      <data key="d5">8.0</data>
+      <data key="d6">The narrator feels a strong animosity towards Alec Fairbairn, who he suspects is involved romantically with his wife</data>
+    </edge>
+    <edge source="NARRATOR" target="NEW BRIGHTON">
+      <data key="d5">7.0</data>
+      <data key="d6">The narrator's pursuit of Mary and Alec Fairbairn leads him to New Brighton, where he confronts them</data>
+    </edge>
+    <edge source="NARRATOR" target="CHRONICLE">
+      <data key="d5">6.0</data>
+      <data key="d6">The narrator advertised for Hosmer Angel in the Chronicle, linking her search efforts to the publication</data>
+    </edge>
+    <edge source="NARRATOR" target="LEDGE">
+      <data key="d5">6.0</data>
+      <data key="d6">The ledge serves as a hiding place for the narrator after the confrontation, indicating a crucial moment of respite and strategy in escaping danger.</data>
+    </edge>
+    <edge source="NARRATOR" target="LUCY PARR">
+      <data key="d5">4.0</data>
+      <data key="d6">Lucy's actions in the household are a concern for the narrator, connecting their roles in the domestic environment.</data>
+    </edge>
+    <edge source="NARRATOR" target="LYON PLACE">
+      <data key="d5">4.0</data>
+      <data key="d6">Lyon Place is the home address of the narrator, linking their personal life to the case discussed</data>
+    </edge>
+    <edge source="NARRATOR" target="PRACTICAL APPLICATION">
+      <data key="d5">4.0</data>
+      <data key="d6">The narrator refers to the practical application of observation and deduction as a matter of interest in the conversation.</data>
+    </edge>
+    <edge source="NARRATOR" target="FENCHURCH STREET">
+      <data key="d5">1.0</data>
+      <data key="d6">The mention of Fenchurch Street is related to the narrator's father's occupation, connecting the narrator's socioeconomic background to the narrative</data>
+    </edge>
+    <edge source="NARRATOR" target="CHURCH">
+      <data key="d5">1.0</data>
+      <data key="d6">The church is mentioned as a significant place concerning Hosmer Angel, indicating the emotional attachment the narrator has</data>
+    </edge>
+    <edge source="NARRATOR" target="MOSS">
+      <data key="d5">1.0</data>
+      <data key="d6">The moss on the ledge signifies the environment aiding in the narrator's concealment from further threats after the fall.</data>
+    </edge>
+    <edge source="NARRATOR" target="OAK STICK">
+      <data key="d5">1.0</data>
+      <data key="d6">The narrator wielded an oak stick in a fit of rage stemming from his jealousy</data>
+    </edge>
+    <edge source="NARRATOR" target="BILLS">
+      <data key="d5">1.0</data>
+      <data key="d6">The bills indicate the narrator's financial issues, influencing her decisions about employment opportunities.</data>
+    </edge>
+    <edge source="MARY" target="ALEC FAIRBAIRN">
+      <data key="d5">5.0</data>
+      <data key="d6">Alec visits the narrator's home frequently and becomes a negative influence in Mary and the narrator's relationship</data>
+    </edge>
+    <edge source="MARY" target="SISTER-IN-LAW">
+      <data key="d5">7.0</data>
+      <data key="d6">Sarah, as Jim's sister-in-law, becomes increasingly close to Mary and plays a significant role in the dynamics of their relationship</data>
+    </edge>
+    <edge source="MARY" target="LUCY PARR">
+      <data key="d5">4.0</data>
+      <data key="d6">Mary is responsible for overseeing household matters, which includes the conduct of Lucy, the maid.</data>
+    </edge>
+  </graph>
+</graphml>

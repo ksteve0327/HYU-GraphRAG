@@ -1,0 +1,181 @@
+{
+  "community": 267,
+  "level": 1,
+  "parent": 33,
+  "size": 12,
+  "title": "Baron Gruner's Circle",
+  "summary": "This community centers around Baron Gruner, a wealthy figure with a dangerous reputation, alongside key associates such as Sir James Damery and Dr. Hill Barton. The entities are tightly interwoven through relationships involving criminal activities, personal connections, and significant artifacts.",
+  "rank": 8.2,
+  "nodes": [
+    {
+      "id": "BARON GRUNER",
+      "label": "BARON GRUNER",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 5,
+      "description": "Baron Gruner is a wealthy and strikingly handsome Austrian man known for his charm and sophisticated demeanor. He possesses a significant collection of Chinese artifacts, showcasing a cultured side to his character. However, underneath this polished exterior lies a far more sinister persona. Gruner is depicted as a dangerous antagonist, heavily involved in shady speculations and criminal activities, marking him as a figure of dubious morality.\n\nHis connections extend into personal relationships..."
+    },
+    {
+      "id": "SIR JAMES DAMERY",
+      "label": "SIR JAMES DAMERY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Sir James Damery is a character who is known for arranging delicate matters and is respected in society."
+    },
+    {
+      "id": "EVENT",
+      "label": "EVENT",
+      "type": "THE MEDERRANEAN YACHTING VOYAGE",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Mediterranean yachting voyage is an event where Baron Gruner and Violet de Merville met, leading to their romantic relationship."
+    },
+    {
+      "id": "ADELERT GRUNER",
+      "label": "ADELERT GRUNER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Adelbert Gruner is a man whose book titled 'Souls I have ruined' is mentioned in the text. He is characterized as precise and tidy in his ways."
+    },
+    {
+      "id": "HILL BARTON",
+      "label": "HILL BARTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dr. Hill Barton is a character involved in the transaction of a Chinese saucer and has expertise in antiques."
+    },
+    {
+      "id": "MING SAUCER",
+      "label": "MING SAUCER",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Ming saucer is an important artifact being considered for a potential sale by Dr. Hill Barton to Baron Gruner."
+    },
+    {
+      "id": "CARLTON CLUB",
+      "label": "CARLTON CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Carlton Club is a venue where Sir James Damery arranged a meeting with Sherlock Holmes."
+    },
+    {
+      "id": "SPLUGEN PASS",
+      "label": "SPLUGEN PASS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Splugen Pass is referenced as the location associated with a tragic incident involving Baron Gruner's wife."
+    },
+    {
+      "id": "KINGSTON",
+      "label": "KINGSTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kingston is a location near London, identified as the residence of Baron Gruner."
+    },
+    {
+      "id": "HURLINGHAM",
+      "label": "HURLINGHAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hurlingham is a location in London where Baron Gruner played polo."
+    },
+    {
+      "id": "SOUTH AFRICAN GOLD KING",
+      "label": "SOUTH AFRICAN GOLD KING",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The South African gold king is referred to as the builder of the Baron Gruner's estate, indicative of wealth during the boom."
+    },
+    {
+      "id": "CHINESE COLLECTION",
+      "label": "CHINESE COLLECTION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The collection of Chinese artifacts owned by Baron Gruner, including significant items like a Tang specimen."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARON GRUNER",
+      "target": "EVENT",
+      "weight": 8.0,
+      "description": "Baron Gruner met Violet de Merville during the Mediterranean yachting voyage, which led to their subsequent relationship"
+    },
+    {
+      "source": "HILL BARTON",
+      "target": "MING SAUCER",
+      "weight": 8.0,
+      "description": "Dr. Hill Barton holds a Ming saucer that he plans to discuss with Baron Gruner for potential sale."
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "SIR JAMES DAMERY",
+      "weight": 7.0,
+      "description": "Sir James Damery discussed Baron Gruner's dangerous nature and criminal background with Sherlock Holmes"
+    },
+    {
+      "source": "SPLUGEN PASS",
+      "target": "BARON GRUNER",
+      "weight": 7.0,
+      "description": "The incident involving Baron Gruner's wife occurred at the Splugen Pass, tying him to a criminal past"
+    },
+    {
+      "source": "HILL BARTON",
+      "target": "BARON GRUNER",
+      "weight": 7.0,
+      "description": "Dr. Hill Barton is trying to sell the Ming saucer to Baron Gruner, who is a renowned collector of Chinese artifacts."
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "CHINESE COLLECTION",
+      "weight": 6.0,
+      "description": "Baron Gruner is known for owning a significant Chinese collection which includes the Tang specimen."
+    },
+    {
+      "source": "SIR JAMES DAMERY",
+      "target": "CARLTON CLUB",
+      "weight": 5.0,
+      "description": "Sir James Damery communicated with Sherlock Holmes through a note sent from the Carlton Club"
+    },
+    {
+      "source": "SOUTH AFRICAN GOLD KING",
+      "target": "BARON GRUNER",
+      "weight": 5.0,
+      "description": "The estate built by the South African gold king belongs to Baron Gruner, linking wealth to his status."
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "KINGSTON",
+      "weight": 4.0,
+      "description": "Baron Gruner resides in Kingston, which is relevant for Holmes's investigation"
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "HURLINGHAM",
+      "weight": 3.0,
+      "description": "Baron Gruner played polo at Hurlingham, indicating his affluent lifestyle"
+    },
+    {
+      "source": "ADELERT GRUNER",
+      "target": "BARON GRUNER",
+      "weight": 1.0,
+      "description": "A connection exists as both names reference the same individual, highlighting their role in different contexts within the text"
+    },
+    {
+      "source": "BARON GRUNER",
+      "target": "MING SAUCER",
+      "weight": 1.0,
+      "description": "Baron Gruner is interested in purchasing the Ming saucer which could enhance his Chinese collection."
+    }
+  ]
+}

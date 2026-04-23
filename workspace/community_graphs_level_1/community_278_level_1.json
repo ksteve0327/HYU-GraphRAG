@@ -1,0 +1,143 @@
+{
+  "community": 278,
+  "level": 1,
+  "parent": 35,
+  "size": 8,
+  "title": "Kennington Community and the Napoleon Bust Investigations",
+  "summary": "The Kennington Community is intricately connected through key entities involved in the investigation surrounding vandalism and theft of Napoleon busts. Central to this community are Dr. Barnicot, a medical practitioner with strong ties to the busts, and Morse Hudson, a shop owner specializing in art. The thefts and damage of these historical artifacts have implications for community safety and cultural heritage.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MORSE HUDSON",
+      "label": "MORSE HUDSON",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Morse Hudson is a shop owner specializing in pictures and statues, notably where the first Napoleon bust was destroyed."
+    },
+    {
+      "id": "DR. BARNICOT",
+      "label": "DR. BARNICOT",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Dr. Barnicot is a medical practitioner based on Kennington Road, noted for his admiration of Napoleon. This admiration is highlighted by the presence of busts of Napoleon, which have recently become the target of burglaries in the area. The connection to these incidents extends to the fact that Dr. Barnicot is associated with a hall where one of these busts was taken before being damaged. His ownership of the bust that was broken provides essential context to the ongoing investigation into thes..."
+    },
+    {
+      "id": "BUST OF NAPOLEON",
+      "label": "BUST OF NAPOLEON",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The \"BUST OF NAPOLEON\" is a notable object central to a recent investigation. It is associated with an incident where a rascal removed the bust from a residence, sparking a deeper inquiry into the circumstances surrounding its removal. The bust is specifically identified as a plaster representation of Napoleon, which, during the narrative, became a target of vandalism. This act of destruction not only highlights the cultural significance of the item but also raises questions about its security ..."
+    },
+    {
+      "id": "KENNINGTON",
+      "label": "KENNINGTON",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Kennington is a notable location associated with a specific context involving the tracing of busts. It signifies a place of interest that may be relevant to historical, artistic, or cultural discussions. However, it is important to clarify that there is another area in London, Kensington, where Dr. Watson's medical practice was situated before its sale. While both locations share similar names and are part of London, they serve different narratives. Kennington is highlighted for its connection ..."
+    },
+    {
+      "id": "NAPOLEON",
+      "label": "NAPOLEON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Napoleon, specifically referring to Napoleon Bonaparte, is described as a significant historical figure connected to the incidents of vandalism involving smashed busts. These acts of destruction highlight a peculiar obsession with the imagery of Napoleon, indicating how his legacy continues to provoke strong feelings and reactions in contemporary contexts. The damaged busts serve as symbols intertwined with his historical prominence, illustrating the ongoing impact of his actions and life on mo..."
+    },
+    {
+      "id": "KENNINGTON ROAD",
+      "label": "KENNINGTON ROAD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Kennington Road is a location in London where several events of the story take place, including the burglaries related to Napoleon busts."
+    },
+    {
+      "id": "LOWER BRIXTON ROAD",
+      "label": "LOWER BRIXTON ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lower Brixton Road is another location associated with Dr. Barnicot, who has a branch surgery there."
+    },
+    {
+      "id": "EMPEROR",
+      "label": "EMPEROR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Emperor is mentioned as the figure associated with the damaged bust, indicating its significance to the crime under investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. BARNICOT",
+      "target": "MORSE HUDSON",
+      "weight": 11.0,
+      "description": "Dr. Barnicot is known for his interest in art and historical figures, having made notable purchases from Morse Hudson's establishment. Specifically, he acquired various statues, including busts of Napoleon, from Morse Hudson's shop. This indicates a selective choice in Dr. Barnicot's collection, as Napoleon's busts are often emblematic of historical significance and artistic craftsmanship. The transactions between Dr. Barnicot and Morse Hudson suggest a professional relationship centered around..."
+    },
+    {
+      "source": "BUST OF NAPOLEON",
+      "target": "DR. BARNICOT",
+      "weight": 9.0,
+      "description": "The bust of Napoleon is directly related to Dr. Barnicot, who owned and cherished them"
+    },
+    {
+      "source": "KENNINGTON ROAD",
+      "target": "MORSE HUDSON",
+      "weight": 7.0,
+      "description": "Morse Hudson's shop is located on Kennington Road, where the first bust was destroyed"
+    },
+    {
+      "source": "DR. BARNICOT",
+      "target": "KENNINGTON ROAD",
+      "weight": 7.0,
+      "description": "Dr. Barnicot's residence is situated on Kennington Road, where the incidents regarding the bust occurred"
+    },
+    {
+      "source": "EMPEROR",
+      "target": "DR. BARNICOT",
+      "weight": 6.0,
+      "description": "The Emperor's bust, owned by Dr. Barnicot, serves as a crucial clue in the murder investigation"
+    },
+    {
+      "source": "DR. BARNICOT",
+      "target": "LOWER BRIXTON ROAD",
+      "weight": 5.0,
+      "description": "Dr. Barnicot has a practice at Lower Brixton Road, which is linked to the second incident"
+    },
+    {
+      "source": "DR. BARNICOT",
+      "target": "NAPOLEON",
+      "weight": 5.0,
+      "description": "Dr. Barnicot is an admirer of Napoleon, which ties him to the events surrounding the vandalism of the busts"
+    },
+    {
+      "source": "MORSE HUDSON",
+      "target": "DR. BARNICOT",
+      "weight": 4.0,
+      "description": "Both are connected through the incident of the busts being smashed, as Dr. Barnicot had busts related to Morse Hudson's purveying shop."
+    },
+    {
+      "source": "MORSE HUDSON",
+      "target": "KENNINGTON",
+      "weight": 4.0,
+      "description": "Morse Hudson's shop is associated with the investigations being conducted related to locations including Kennington."
+    },
+    {
+      "source": "NAPOLEON",
+      "target": "BUST OF NAPOLEON",
+      "weight": 1.0,
+      "description": "The busts represent the figure of Napoleon Bonaparte, who inspired both admiration and hatred"
+    },
+    {
+      "source": "NAPOLEON",
+      "target": "MORSE HUDSON",
+      "weight": 1.0,
+      "description": "Morse Hudson's purveying includes busts of Napoleon, which are relevant to the vandalism cases being investigated."
+    }
+  ]
+}

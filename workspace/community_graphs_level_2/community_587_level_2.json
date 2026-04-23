@@ -1,0 +1,35 @@
+{
+  "community": 587,
+  "level": 2,
+  "parent": 228,
+  "size": 2,
+  "title": "Belgrade and Madrid Diplomatic Relations",
+  "summary": "The community centers on the diplomatic connections between Belgrade and Madrid, highlighting their roles as capital cities involved in international discussions and the significance of events associated with these cities. Together, they represent the interplay of political, cultural, and historical dimensions in the context of European diplomacy.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MADRID",
+      "label": "MADRID",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Madrid is the capital city of Spain and plays a significant role in various diplomatic discussions and correspondence. Its prominence as a national capital reflects its importance in political and cultural affairs within the country and beyond. Furthermore, Madrid is noted for being the site of a tragic event involving the murders of both the Marquess of Montalva and Signor Rulli. This incident suggests deeper implications associated with a conspiracy, adding to the city's historical narrative ..."
+    },
+    {
+      "id": "BELGRADE",
+      "label": "BELGRADE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Belgrade is the capital city of Serbia and mentioned in the context of a memorandum, suggesting diplomatic or international significance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BELGRADE",
+      "target": "MADRID",
+      "weight": 1.0,
+      "description": "Both cities are mentioned in the context of diplomatic notes indicating international relations"
+    }
+  ]
+}

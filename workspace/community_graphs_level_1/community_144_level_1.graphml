@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="FITZROY SIMPSON">
+      <data key="d0">FITZROY SIMPSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">Fitzroy Simpson is a character prominently involved in the narrative surrounding the disappearance of Silver Blaze, a racehorse, and the consequent murder of John Straker. He is depicted as a man of excellent birth and education who has turned to book-making as his means of livelihood. Initially, he emerges as a suspect in this intriguing case, drawing the attention of investigators due to his potential connections to the events leading up to Straker’s death.
+
+Simpson's involvement is primarily...</data>
+    </node>
+    <node id="STRAYER">
+      <data key="d0">STRAYER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Straker is the trainer involved in the incident, who was killed during a struggle.</data>
+    </node>
+    <node id="INSPECTOR GREGORY">
+      <data key="d0">INSPECTOR GREGORY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Inspector Gregory is a competent police officer recognized for his rising star status within the English detective service. He is tasked with investigating a complex case involving the disappearance of a horse alongside a murder investigation. His collaboration with renowned detective Sherlock Holmes highlights his skills and dedication to solving challenging cases. Gregory's investigative fervor and professionalism make him a valuable asset in the pursuit of justice, as he navigates the intric...</data>
+    </node>
+    <node id="STRAKER">
+      <data key="d0">STRAKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Straker is a victim who was murdered, in the context of a case involving a missing horse.</data>
+    </node>
+    <node id="GYPSIES">
+      <data key="d0">GYPSIES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A group that encamped near the scene of the murder and is suspected to have a connection with the case.</data>
+    </node>
+    <node id="KING'S PYLAND HORSES">
+      <data key="d0">KING'S PYLAND HORSES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The King's Pyland horses are referenced by Fitzroy Simpson in his inquiry during the investigation.</data>
+    </node>
+    <edge source="FITZROY SIMPSON" target="STRAYER">
+      <data key="d5">9.0</data>
+      <data key="d6">Straker was killed during a struggle with Fitzroy Simpson, indicating a direct relationship between the two.</data>
+    </edge>
+    <edge source="FITZROY SIMPSON" target="INSPECTOR GREGORY">
+      <data key="d5">7.0</data>
+      <data key="d6">Inspector Gregory is investigating Fitzroy Simpson for his involvement in the death of the trainer and the disappearance of the horse.</data>
+    </edge>
+    <edge source="FITZROY SIMPSON" target="STRAKER">
+      <data key="d5">7.0</data>
+      <data key="d6">Fitzroy Simpson is a suspect in the murder case involving Straker.</data>
+    </edge>
+    <edge source="FITZROY SIMPSON" target="GYPSIES">
+      <data key="d5">5.0</data>
+      <data key="d6">There is suspicion that Fitzroy Simpson might have had an agreement with the gypsies regarding the horse's disappearance.</data>
+    </edge>
+    <edge source="FITZROY SIMPSON" target="KING'S PYLAND HORSES">
+      <data key="d5">4.0</data>
+      <data key="d6">Fitzroy Simpson was seeking information about the King's Pyland horses, showing his direct involvement in the case.</data>
+    </edge>
+  </graph>
+</graphml>

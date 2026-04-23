@@ -1,0 +1,63 @@
+{
+  "community": 158,
+  "level": 1,
+  "parent": 13,
+  "size": 4,
+  "title": "Dr. Percy Trevelyan and the Russian Nobleman",
+  "summary": "This community is centered around the interactions between an elderly Russian nobleman and Dr. Percy Trevelyan, a medical expert specializing in cataleptic attacks. The relationships indicate a progression from the nobleman's health issues to medical consultations, representing a critical doctor-patient dynamic that is significant for their respective well-being.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "DR. PERCY TREVELYAN",
+      "label": "DR. PERCY TREVELYAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Dr. Percy Trevelyan is a medical professional who specializes in cataleptic attacks and provides consultations for patients regarding their health."
+    },
+    {
+      "id": "RUSSIAN NOBLEMAN",
+      "label": "RUSSIAN NOBLEMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "An elderly man described as a Russian nobleman, who is a patient seeking assistance for his health issues related to cataleptic attacks."
+    },
+    {
+      "id": "CONSULTING-ROOM",
+      "label": "CONSULTING-ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The consulting-room is the place where Dr. Percy Trevelyan conducts patient consultations, particularly important for his practice."
+    },
+    {
+      "id": "CATALEPTIC ATTACKS",
+      "label": "CATALEPTIC ATTACKS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cataleptic attacks are episodes experienced by the Russian nobleman, for which he seeks the expertise of Dr. Percy Trevelyan."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. PERCY TREVELYAN",
+      "target": "CATALEPTIC ATTACKS",
+      "weight": 9.0,
+      "description": "Dr. Percy Trevelyan specializes in treating patients suffering from cataleptic attacks, which is the medical issue of the Russian nobleman"
+    },
+    {
+      "source": "RUSSIAN NOBLEMAN",
+      "target": "DR. PERCY TREVELYAN",
+      "weight": 8.0,
+      "description": "The Russian nobleman is a patient seeking consultation from Dr. Percy Trevelyan for his cataleptic attacks, highlighting a doctor-patient relationship"
+    },
+    {
+      "source": "RUSSIAN NOBLEMAN",
+      "target": "CONSULTING-ROOM",
+      "weight": 1.0,
+      "description": "The Russian nobleman comes to the consulting-room for a medical consultation with Dr. Percy Trevelyan"
+    }
+  ]
+}

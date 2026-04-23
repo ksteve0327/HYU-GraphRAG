@@ -1,0 +1,139 @@
+{
+  "community": 240,
+  "level": 1,
+  "parent": 26,
+  "size": 9,
+  "title": "Stoke Moran and Miss Stoner Investigation",
+  "summary": "The community is centered around Stoke Moran, the ancestral home of the Roylott family, where significant events unfurl surrounding Miss Stoner and the mysterious death of her sister. The interconnected relationships between the key entities highlight a narrative steeped in family intrigue, danger, and detective efforts led by Sherlock Holmes.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MISS STONER",
+      "label": "MISS STONER",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 6,
+      "description": "Miss Stoner is a pivotal character in a narrative involving her entanglement with Sherlock Holmes and a series of ominous events surrounding her family. She seeks Holmes’s assistance due to her fears related to her stepfather, Dr. Grimesby Roylott. This concern stems from a threatening situation that has arisen in her life, particularly in light of the mysterious circumstances surrounding the death of her sister, which has left her deeply troubled and in distress.\n\nAs the stepdaughter of Dr. Ro..."
+    },
+    {
+      "id": "STOKE MORAN",
+      "label": "STOKE MORAN",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 6,
+      "description": "Stoke Moran is the ancestral home of the Roylott family and is primarily identified as the residence of Dr. Grimesby Roylott. This location is significant in the context of the investigation surrounding the events leading to the tragic death of Helen Stoner's sister. Helen Stoner, who resides at Stoke Moran with her stepfather, is central to these events, which unfold within the confines of this house.\n\nThe descriptions indicate that Stoke Moran serves as not only a familial home but also a piv..."
+    },
+    {
+      "id": "CROWN INN",
+      "label": "CROWN INN",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Crown Inn is a notable establishment prominently featured in the narratives involving Sherlock Holmes and Dr. Watson. It is the location where these famous detectives stayed during one of their investigations. This inn serves as a critical setting for events that unfold in the story, providing a backdrop for their sleuthing activities.\n\nIn addition to being the lodging for Holmes and Watson, the Crown Inn is strategically located near significant locations relevant to the plot. It is situated o..."
+    },
+    {
+      "id": "LEATHERHEAD",
+      "label": "LEATHERHEAD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Leatherhead is a locality situated in Surrey, England, notable for its connections to the iconic detective Sherlock Holmes and his companion Dr. John Watson. In the context of their adventures, Leatherhead serves as a key location from which Holmes and Watson traveled to conduct investigations. It is depicted as a place of significance in the narrative, as it is also where a lady traveled to seek the assistance of Sherlock Holmes. This dual role highlights Leatherhead's importance not just as a..."
+    },
+    {
+      "id": "HARROW",
+      "label": "HARROW",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Harrow is a locality that serves as a place of refuge for Miss Stoner, providing her with safety amidst various threats. It is also recognized as an area tied to the dangers faced by the renowned detective Sherlock Holmes. The significance of Harrow in this context stems from its association with events that unfold in the narrative involving Holmes and the threats directed towards him and those close to him, including Miss Stoner. This dual role of Harrow as both a safe haven and a location lin..."
+    },
+    {
+      "id": "THE ROOM",
+      "label": "THE ROOM",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The investigation in the room where Miss Stoner is now sleeping involves examining its features and any possible clues related to her sister's death."
+    },
+    {
+      "id": "THE CHAMBER",
+      "label": "THE CHAMBER",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The chamber in which Miss Stoner is sleeping is under examination as it relates to the mystery of her sister's death."
+    },
+    {
+      "id": "MRS. ROYLOTT",
+      "label": "MRS. ROYLOTT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Roylott is referred to indirectly through the character of Miss Roylott and is the sister who has passed away under mysterious circumstances."
+    },
+    {
+      "id": "THE HOUSEKEEPER",
+      "label": "THE HOUSEKEEPER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The housekeeper is responsible for the maintenance of the rooms, and there is a bell communication from Miss Stoner's room to her."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS STONER",
+      "target": "THE ROOM",
+      "weight": 9.0,
+      "description": "Miss Stoner currently lives in the room where her sister met her fate, making it central to the investigation."
+    },
+    {
+      "source": "MISS STONER",
+      "target": "THE CHAMBER",
+      "weight": 9.0,
+      "description": "The chamber is where Miss Stoner currently sleeps and involves key details in the ongoing investigation regarding her sister."
+    },
+    {
+      "source": "MISS STONER",
+      "target": "STOKE MORAN",
+      "weight": 7.0,
+      "description": "Miss Stoner's residence is Stoke Moran, where her stepfather, Dr. Roylott, resides."
+    },
+    {
+      "source": "LEATHERHEAD",
+      "target": "STOKE MORAN",
+      "weight": 6.0,
+      "description": "Sherlock Holmes and Watson travel from Leatherhead to Stoke Moran to investigate the situation"
+    },
+    {
+      "source": "MISS STONER",
+      "target": "THE HOUSEKEEPER",
+      "weight": 6.0,
+      "description": "The housekeeper maintains the room Miss Stoner resides in, and Miss Stoner describes her role during the investigation."
+    },
+    {
+      "source": "CROWN INN",
+      "target": "LEATHERHEAD",
+      "weight": 5.0,
+      "description": "The lady used the Crown Inn in Leatherhead to hire a dog-cart to travel towards Sherlock Holmes"
+    },
+    {
+      "source": "CROWN INN",
+      "target": "MISS STONER",
+      "weight": 5.0,
+      "description": "The Crown Inn is mentioned as a location where Holmes plans to observe Miss Stoner's stepfather"
+    },
+    {
+      "source": "MRS. ROYLOTT",
+      "target": "STOKE MORAN",
+      "weight": 1.0,
+      "description": "Miss Roylott's sister (Mrs. Roylott) died at Stoke Moran, leading to the current investigation"
+    },
+    {
+      "source": "MISS STONER",
+      "target": "HARROW",
+      "weight": 1.0,
+      "description": "Miss Stoner may be taken to Harrow for safety from Dr. Roylott"
+    }
+  ]
+}

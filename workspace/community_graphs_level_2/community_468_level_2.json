@@ -1,0 +1,119 @@
+{
+  "community": 468,
+  "level": 2,
+  "parent": 169,
+  "size": 8,
+  "title": "Carruthers and the Girl: A Community of Love and Loss",
+  "summary": "The community is centered around Mr. Carruthers, a protective figure deeply involved in the emotional turmoil surrounding the girl suffering from societal pressures and death. Their interconnected relationships reflect themes of love, rivalry, and mortality, resulting in a narrative rich with complex interactions and implications for each character's fate.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "CARRUTHERS",
+      "label": "CARRUTHERS",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 3,
+      "description": "CARRUTHERS is a notable character who plays a significant role in a narrative involving themes of love and societal expectations. He is depicted as being deeply invested in a plot concerning a forced marriage, where he expresses genuine affection for a girl he has been protecting. This involvement indicates a degree of complexity in his character, showcasing both his protective instincts and emotional depth.\n\nIn addition to his romantic inclinations, Mr. Carruthers is characterized as an older ..."
+    },
+    {
+      "id": "GIRL",
+      "label": "GIRL",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The girl is a central character who is suffering and who has passed away by the end of the text."
+    },
+    {
+      "id": "DEATH",
+      "label": "DEATH",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 4,
+      "description": "The concept of \"Death\" serves as a critical theme within the narratives surrounding various entities, each illustrating the profound impact and significance of the end of life. In the first instance, death is portrayed as a release from suffering for a young girl within the story, marking a transformative moment that reveals the depth of her struggles and the emotional landscape of her journey. This particular event underscores how death can act as a form of relief, bringing closure to prolonge..."
+    },
+    {
+      "id": "CHILTERN GRANGE",
+      "label": "CHILTERN GRANGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Chiltern Grange is the location where Mr. Carruthers lives and where the narrator accepted the teaching position."
+    },
+    {
+      "id": "FARENHAM",
+      "label": "FARENHAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Farnham is a nearby town where the narrator travels to catch a train back to the city."
+    },
+    {
+      "id": "MRS. DIXON",
+      "label": "MRS. DIXON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Dixon is the lady-housekeeper engaged by Mr. Carruthers to manage his home while he cares for his daughter."
+    },
+    {
+      "id": "CHARLINGTON HEATH",
+      "label": "CHARLINGTON HEATH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Charlington Heath is a location along the lonely road the narrator travels from Chiltern Grange to Farnham Station."
+    },
+    {
+      "id": "CROOKSBURY HILL",
+      "label": "CROOKSBURY HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Crooksbury Hill is a high road near the narrator's journey towards Farnham Station."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DEATH",
+      "target": "GIRL",
+      "weight": 10.0,
+      "description": "The event of death marks the end of the girl's suffering"
+    },
+    {
+      "source": "CARRUTHERS",
+      "target": "CHILTERN GRANGE",
+      "weight": 9.0,
+      "description": "Mr. Carruthers offered a position to the narrator in his home at Chiltern Grange"
+    },
+    {
+      "source": "CARRUTHERS",
+      "target": "GIRL",
+      "weight": 8.0,
+      "description": "Carruthers has feelings for the girl and is motivated to protect her from Woodley."
+    },
+    {
+      "source": "MRS. DIXON",
+      "target": "CARRUTHERS",
+      "weight": 5.0,
+      "description": "Mrs. Dixon is employed by Mr. Carruthers to manage his household in Chiltern Grange"
+    },
+    {
+      "source": "CARRUTHERS",
+      "target": "CHARLINGTON HEATH",
+      "weight": 3.0,
+      "description": "Mr. Carruthers' residence is near Charlington Heath, along the road the narrator travels"
+    },
+    {
+      "source": "CARRUTHERS",
+      "target": "FARENHAM",
+      "weight": 1.0,
+      "description": "Mr. Carruthers is associated with the narrator's commute to Farnham Station for travel"
+    },
+    {
+      "source": "CARRUTHERS",
+      "target": "CROOKSBURY HILL",
+      "weight": 1.0,
+      "description": "Mr. Carruthers is connected to the narrator's journey towards Crooksbury Hill as part of her commute to Farnham"
+    }
+  ]
+}

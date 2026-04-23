@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RALPH">
+      <data key="d0">RALPH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">6</data>
+      <data key="d4">Ralph is an elderly butler who has served at Tuxbury Old Hall for a considerable time, essentially paralleling the age of the house itself. As a long-standing member of the household, Ralph has become an integral part of the life of Godfrey Emsworth, whom he claims to have fostered and has expressed ongoing concern for his well-being. He plays a significant role in welcoming visitors by opening the door and engaging in the interactions that take place within the home.
+
+In addition to his duties...</data>
+    </node>
+    <node id="RALPH SMITH">
+      <data key="d0">RALPH SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Ralph Smith is a notable figure in his family's history, primarily recognized as the uncle of Violet. Twenty-five years ago, Ralph embarked on a journey to Africa, during which he severed all communication with his family, leaving them in uncertainty regarding his well-being and whereabouts. His enigmatic absence has been a topic of concern and speculation among his relatives.
+
+In addition to his mysterious departure, Ralph Smith is also known as the deceased man whose fortune has become a sign...</data>
+    </node>
+    <node id="AFRICA">
+      <data key="d0">AFRICA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">5</data>
+      <data key="d4">Africa is a continent rich in diversity and history, referenced by various individuals in different contexts. Notably, it serves as a backdrop for personal and professional experiences. Sterndale, for instance, mentioned Africa in relation to both his property plans and his emotional connection to Brenda Tregennis. This highlights the complexity of his ties to the land, intertwining both practical and personal elements.
+
+Ralph Smith spent an extensive period of twenty-five years in Africa, whic...</data>
+    </node>
+    <node id="JAMES M. DODD">
+      <data key="d0">JAMES M. DODD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">James M. Dodd is an associate accompanying the narrator on the mission to Bedfordshire.</data>
+    </node>
+    <node id="SULTAN OF TURKEY">
+      <data key="d0">SULTAN OF TURKEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sultan of Turkey is mentioned as a figure requiring immediate action, hinting at political significance in the narrative.</data>
+    </node>
+    <node id="MARRIAGE">
+      <data key="d0">MARRIAGE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">The marriages described are key elements in the narrative, particularly the union between the Baron and Kitty Winter. This marriage serves as a focal point, with its outcome deeply influencing the surrounding circumstances and character dynamics within the story. Additionally, this union is not merely a romantic entanglement but also a strategic arrangement; it is portrayed as a forced union, designed to secure an inheritance from Ralph Smith. This aspect underlines the themes of obligation and...</data>
+    </node>
+    <node id="JOHANNESBURG">
+      <data key="d0">JOHANNESBURG</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Johannesburg is a prominent city located in South Africa, known for its significant role in the country's history and economy. It was the residence of Ralph Smith, who spent his final days there. His life ended in poverty, highlighting the socio-economic challenges that can afflict individuals despite residing in such an influential urban center. The city serves as a backdrop to Ralph's story, emphasizing its dual nature as a place of both opportunity and hardship. Ultimately, Johannesburg is r...</data>
+    </node>
+    <node id="ABBEY SCHOOL">
+      <data key="d0">ABBEY SCHOOL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An event described where the Duke of Greyminster was involved, adding complexity to the ongoing narrative around the characters.</data>
+    </node>
+    <node id="DETAINED HOUSE">
+      <data key="d0">DETAINED HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The house mentioned as having served as the location of interest for the case.</data>
+    </node>
+    <edge source="RALPH" target="JOHANNESBURG">
+      <data key="d5">6.0</data>
+      <data key="d6">Ralph lived in Johannesburg before his death</data>
+    </edge>
+    <edge source="RALPH" target="AFRICA">
+      <data key="d5">5.0</data>
+      <data key="d6">Ralph discusses Godfrey's past experiences in Africa, linking Godfrey's history with the continent</data>
+    </edge>
+    <edge source="RALPH" target="JAMES M. DODD">
+      <data key="d5">3.0</data>
+      <data key="d6">James M. Dodd and Ralph interact in the course of conducting inquiries related to Godfrey Emsworth</data>
+    </edge>
+    <edge source="RALPH" target="DETAINED HOUSE">
+      <data key="d5">1.0</data>
+      <data key="d6">Ralph serves in the house where significant events related to the investigation occur</data>
+    </edge>
+    <edge source="RALPH SMITH" target="MARRIAGE">
+      <data key="d5">9.0</data>
+      <data key="d6">Ralph Smith's death initiates the marriage plot as his niece is targeted for her inheritance.</data>
+    </edge>
+    <edge source="RALPH SMITH" target="JOHANNESBURG">
+      <data key="d5">7.0</data>
+      <data key="d6">Ralph Smith died in Johannesburg, leaving Violet Smith and her mother without familial support.</data>
+    </edge>
+    <edge source="RALPH SMITH" target="AFRICA">
+      <data key="d5">6.0</data>
+      <data key="d6">Ralph Smith moved to Africa twenty-five years ago and has not communicated with his family since.</data>
+    </edge>
+    <edge source="JAMES M. DODD" target="SULTAN OF TURKEY">
+      <data key="d5">5.0</data>
+      <data key="d6">The Sultan's commission adds urgency to James M. Dodd's mission alongside Godfrey Emsworth's case</data>
+    </edge>
+    <edge source="SULTAN OF TURKEY" target="ABBEY SCHOOL">
+      <data key="d5">1.0</data>
+      <data key="d6">The investigation related to the Abbey School may have political implications relevant to the Sultan</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THOR BRIDGE">
+      <data key="d0">THOR BRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Thor Bridge is a site of notable significance due to its association with key events in both Miss Dunbar's case and Mrs. Gibson's death. The location became particularly relevant during the investigation of Miss Dunbar, where a tragic incident unfolded, prompting a thorough examination of the circumstances surrounding her demise. Additionally, Thor Bridge was tied to the events leading up to Mrs. Gibson's death, marking it as a focal point in the respective murder investigations. This connectio...</data>
+    </node>
+    <node id="MRS. GIBSON">
+      <data key="d0">MRS. GIBSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Gibson is the central figure in a case that has garnered significant attention due to the circumstances surrounding her death. Her demise acts as the catalyst for an ongoing investigation that delves into the events leading to her untimely end. The investigation closely ties her to both Neil Gibson and Miss Dunbar, suggesting that their relationships or interactions may be pivotal in uncovering the truth about what transpired.
+
+The particulars of Mrs. Gibson's death are shrouded in mystery...</data>
+    </node>
+    <node id="PISTOL">
+      <data key="d0">PISTOL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The pistol found in Miss Dunbar's room is a crucial piece of evidence related to the investigation of Mrs. Gibson's death.</data>
+    </node>
+    <node id="BRIDGE">
+      <data key="d0">BRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">The bridge plays a pivotal role in the context of the Thor Bridge mystery, serving as a crucial setting for key events within the case. It is identified as a significant meeting point for the characters Miss Dunbar and Mrs. Gibson, where they engage with each other relevant to the unfolding narrative. Additionally, this bridge is directly tied to the timeline of the murder, as it is revealed that it was raised by six during critical moments when a suspect might have escaped. 
+
+This setting not ...</data>
+    </node>
+    <node id="GAME-KEEPER">
+      <data key="d0">GAME-KEEPER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The game-keeper discovered the body of the deceased woman near Thor Bridge, playing a role in the investigation by providing witnesses' accounts.</data>
+    </node>
+    <node id="STONE BRIDGE">
+      <data key="d0">STONE BRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stone bridge is a notable geographical feature at Thor Place, where significant events of the investigation occurred, including the location of Mrs. Gibson's body.</data>
+    </node>
+    <edge source="THOR BRIDGE" target="MRS. GIBSON">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. Gibson's death occurred at Thor Bridge, making it a key location in the case</data>
+    </edge>
+    <edge source="THOR BRIDGE" target="BRIDGE">
+      <data key="d5">7.0</data>
+      <data key="d6">The bridge serves as the geographical location of the events in the Thor Bridge case, making it a focal point of the investigation</data>
+    </edge>
+    <edge source="THOR BRIDGE" target="GAME-KEEPER">
+      <data key="d5">6.0</data>
+      <data key="d6">The game-keeper found the deceased at Thor Bridge, making him a key witness in the murder investigation.</data>
+    </edge>
+    <edge source="MRS. GIBSON" target="PISTOL">
+      <data key="d5">9.0</data>
+      <data key="d6">The pistol is directly linked to Mrs. Gibson's tragic death, serving as a piece of evidence in the case</data>
+    </edge>
+    <edge source="MRS. GIBSON" target="STONE BRIDGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Gibson's body was discovered near the stone bridge at Thor Place, marking a key location in the investigation</data>
+    </edge>
+  </graph>
+</graphml>

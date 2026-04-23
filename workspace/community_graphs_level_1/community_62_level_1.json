@@ -1,0 +1,35 @@
+{
+  "community": 62,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Cyril and Miss Smith",
+  "summary": "The community centers around Cyril, who is engaged to the female protagonist, and Miss Smith, who is in a delicate situation due to her employer’s proposal of marriage, fostering personal and social dynamics that could have significant implications.",
+  "rank": 5.0,
+  "nodes": [
+    {
+      "id": "CYRIL",
+      "label": "CYRIL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Cyril is the engaged man of the female protagonist, mentioned during her discussion of other admirers."
+    },
+    {
+      "id": "MISS SMITH",
+      "label": "MISS SMITH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Miss Smith is a character who is in a delicate situation due to her employer's proposal of marriage."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS SMITH",
+      "target": "CYRIL",
+      "weight": 8.0,
+      "description": "Miss Smith is engaged to Cyril, creating a personal connection between them"
+    }
+  ]
+}

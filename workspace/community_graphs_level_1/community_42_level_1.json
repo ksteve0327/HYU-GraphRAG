@@ -1,0 +1,49 @@
+{
+  "community": 42,
+  "level": 1,
+  "parent": 0,
+  "size": 3,
+  "title": "The Complex Interplay of Miss Winter, Miss de Merville, and Adelbert",
+  "summary": "This community revolves around key figures Miss Winter, Miss de Merville, and Adelbert, outlining a narrative steeped in intrigue, personal motives, and complex relationships. The connections between these entities highlight potential dangers stemming from past controversies, emotional dependencies, and the quest for justice.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MISS WINTER",
+      "label": "MISS WINTER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Miss Winter is a complex character who plays a significant role in the narrative surrounding Adelbert and Sherlock Holmes. She claims to be the last mistress of Adelbert and expresses grave concern for Miss de Merville, warning her about the potential dangers of marrying him. This implication suggests that Miss Winter has a deep understanding of Adelbert's character and possibly his past, positioning her as a woman who has endured the repercussions of her association with him.\n\nIn addition to h..."
+    },
+    {
+      "id": "MISS DE MERVILLE",
+      "label": "MISS DE MERVILLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Miss de Merville is the fiancée of Adelbert and believes in his noble character, despite previous incidents in his life."
+    },
+    {
+      "id": "ADELBERT",
+      "label": "ADELBERT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Adelbert is the man whom Miss de Merville intends to marry and who has a controversial past."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS DE MERVILLE",
+      "target": "ADELBERT",
+      "weight": 8.0,
+      "description": "Miss de Merville is engaged to Adelbert and believes in his love and potential for goodness despite past controversies."
+    },
+    {
+      "source": "MISS WINTER",
+      "target": "ADELBERT",
+      "weight": 7.0,
+      "description": "Miss Winter claims to have been one of many who have suffered due to Adelbert's actions and warns Miss de Merville against marrying him."
+    }
+  ]
+}

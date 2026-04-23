@@ -1,0 +1,119 @@
+{
+  "community": 469,
+  "level": 2,
+  "parent": 169,
+  "size": 8,
+  "title": "Violet Smith and Her Associated Network",
+  "summary": "The community revolves around Violet Smith, a prominent musician embroiled in a precarious situation involving her abduction. Key entities include her husband Cyril Morton, the detective Sherlock Holmes, and various locations that play critical roles in her narrative. Their interconnections highlight a web of intrigue linked to Violet's vulnerabilities, her inheritance, and the societal expectations she faces.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "VIOLET SMITH",
+      "label": "VIOLET SMITH",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 3,
+      "description": "Violet Smith is a prominent character depicted in various circumstances that highlight her vulnerability and strength. Initially described as a young and beautiful musician, she captures attention not only for her physical appearance but also for her musical talents. Despite her artistic pursuits, Violet finds herself in a perilous situation, which is underscored by her mention of being abducted while in a dog-cart driven by another individual. This aspect of her story suggests that she is in s..."
+    },
+    {
+      "id": "CYRIL MORTON",
+      "label": "CYRIL MORTON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Cyril Morton is the senior partner of Morton & Kennedy, a well-known firm of electricians in Westminster and the husband of Violet Smith."
+    },
+    {
+      "id": "JAMES SMITH",
+      "label": "JAMES SMITH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "James Smith is Violet Smith's deceased father who conducted the orchestra at the old Imperial Theatre."
+    },
+    {
+      "id": "PETER",
+      "label": "PETER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Peter is the groom who drove Violet Smith and was assaulted during her abduction; he is described as insensible but alive."
+    },
+    {
+      "id": "IMPERIAL THEATRE",
+      "label": "IMPERIAL THEATRE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Imperial Theatre is the place where Violet's father, James Smith, conducted the orchestra before his death."
+    },
+    {
+      "id": "CHARLINGTON",
+      "label": "CHARLINGTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 3,
+      "description": "Charlington is a significant location referenced in the context of the events surrounding the abduction of Violet Smith. It serves as a geographical point that the client may pass before arriving at their meeting destination. The relevance of Charlington is further underscored by its connection to Miss Violet Smith's case, indicating that it plays a critical role in understanding the circumstances and backdrop of her abduction. This location is integral to the narrative and highlights the route..."
+    },
+    {
+      "id": "BOWLING ALLEY",
+      "label": "BOWLING ALLEY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bowling alley is a location where a scream is heard, suggesting a place of urgency and potential danger connected to Violet Smith's situation."
+    },
+    {
+      "id": "MORTON & KENNEDY",
+      "label": "MORTON & KENNEDY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Morton & Kennedy is a renowned electrical company based in Westminster, associated with Cyril Morton."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VIOLET SMITH",
+      "target": "CHARLINGTON",
+      "weight": 10.0,
+      "description": "Violet Smith is currently embroiled in a case that is closely linked to Charlington, suggesting significant challenges and troubles that she is facing as a result of this association. The nature of her difficulties appears to be compounded by her geographical proximity to Charlington, which is directly connected to her abduction. This connection indicates that the events surrounding her situation are not isolated but rather rooted in the dynamics of Charlington, making it a pivotal element in u..."
+    },
+    {
+      "source": "VIOLET SMITH",
+      "target": "CYRIL MORTON",
+      "weight": 9.0,
+      "description": "Violet Smith is married to Cyril Morton, who is a significant figure in her life as her husband and as the senior partner at Morton & Kennedy."
+    },
+    {
+      "source": "CYRIL MORTON",
+      "target": "MORTON & KENNEDY",
+      "weight": 8.0,
+      "description": "Cyril Morton is the senior partner at Morton & Kennedy, linking him to the organization’s operations and reputation."
+    },
+    {
+      "source": "JAMES SMITH",
+      "target": "IMPERIAL THEATRE",
+      "weight": 7.0,
+      "description": "James Smith worked as an orchestra conductor at the Imperial Theatre before his death."
+    },
+    {
+      "source": "VIOLET SMITH",
+      "target": "JAMES SMITH",
+      "weight": 7.0,
+      "description": "Violet is the daughter of James Smith, highlighting the personal connection to her father's legacy and struggles."
+    },
+    {
+      "source": "PETER",
+      "target": "VIOLET SMITH",
+      "weight": 7.0,
+      "description": "Peter was driving the dog-cart that Violet Smith was last seen in before her abduction"
+    },
+    {
+      "source": "VIOLET SMITH",
+      "target": "BOWLING ALLEY",
+      "weight": 1.0,
+      "description": "Violet's situation escalates to a location near the bowling alley where a scream is heard, indicating immediate danger"
+    }
+  ]
+}

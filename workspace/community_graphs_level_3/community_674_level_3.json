@@ -1,0 +1,49 @@
+{
+  "community": 674,
+  "level": 3,
+  "parent": 301,
+  "size": 3,
+  "title": "Napoleon Bust Investigation Community",
+  "summary": "This community centers around the investigation of the broken bust of Napoleon, which has been tied to a murder case. Key entities include the bust itself, the location of its discovery on Campden House Road, and the seller located at High Street Station. These entities are interconnected through a murder case that has garnered significant investigative focus and public interest.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "NAPOLEON BUST",
+      "label": "NAPOLEON BUST",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The affair involving the bust of Napoleon led to the discovery of a murder and a series of investigative actions surrounding it."
+    },
+    {
+      "id": "CAMPDEN HOUSE ROAD",
+      "label": "CAMPDEN HOUSE ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The location where the broken bust of Napoleon was found in the front garden of an empty house."
+    },
+    {
+      "id": "HIGH STREET STATION",
+      "label": "HIGH STREET STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The nearby location where Harding Brothers, the seller of the bust, is situated."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CAMPDEN HOUSE ROAD",
+      "target": "NAPOLEON BUST",
+      "weight": 6.0,
+      "description": "The Napoleon bust was discovered in fragments in the front garden of a house located on Campden House Road"
+    },
+    {
+      "source": "HIGH STREET STATION",
+      "target": "NAPOLEON BUST",
+      "weight": 1.0,
+      "description": "The seller of the Napoleon bust, Harding Brothers, is located two doors from High Street Station"
+    }
+  ]
+}

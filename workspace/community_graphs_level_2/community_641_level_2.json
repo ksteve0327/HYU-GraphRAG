@@ -1,0 +1,49 @@
+{
+  "community": 641,
+  "level": 2,
+  "parent": 282,
+  "size": 3,
+  "title": "Jacobson's Yard and Police Operations",
+  "summary": "The community centers around Jacobson's Yard, which serves as a key location for police operations involving a police launch (Craft) pursuing a river vessel (Aurora). The relationships between these entities indicate a focused law enforcement effort in this area, demonstrating its significance in ongoing operations and community interactions.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "CRAFT",
+      "label": "CRAFT",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The craft is the police launch used by Holmes and Jones to pursue the Aurora."
+    },
+    {
+      "id": "JACOBSON'S YARD",
+      "label": "JACOBSON'S YARD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Jacobson's Yard is a specific location noted for being a gathering spot for individuals, which has drawn the attention of law enforcement and been mentioned within the framework of a police operation. The area is significant enough to be designated as a police-boat stop, indicating its relevance in ongoing police activities. This designation suggests that Jacobson's Yard is not only a site of interest for community interactions but also a focal point in terms of security and law enforcement pre..."
+    },
+    {
+      "id": "WESTMINSTER WHARF",
+      "label": "WESTMINSTER WHARF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Westminster Wharf is the location where Holmes and his companions meet their launch."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WESTMINSTER WHARF",
+      "target": "CRAFT",
+      "weight": 6.0,
+      "description": "The launch is waiting at Westminster Wharf for the departure of Holmes and Jones."
+    },
+    {
+      "source": "JACOBSON'S YARD",
+      "target": "CRAFT",
+      "weight": 5.0,
+      "description": "The craft is scheduled to stop opposite Jacobson's Yard while pursuing its mission."
+    }
+  ]
+}

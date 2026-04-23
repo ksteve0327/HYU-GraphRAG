@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PROFESSOR">
+      <data key="d0">PROFESSOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">20</data>
+      <data key="d3">5</data>
+      <data key="d4">The Professor, who refers to Moriarty, is a pivotal character in the narrative, recognized as the leader of a group intent on killing the narrator. He is depicted as a central figure engaged in various compelling and peculiar activities that include climbing and provoking a wolfhound, showcasing his adventurous yet confrontational nature. Within the academic community, the Professor holds a notable reputation, suggesting a background of intelligence and skill.
+
+His character is further characte...</data>
+    </node>
+    <node id="PROFESSOR PRESBURY">
+      <data key="d0">PROFESSOR PRESBURY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">17</data>
+      <data key="d3">4</data>
+      <data key="d4">Professor Presbury is a notable physiologist and well-respected scientist within the academic community, known for his significant contributions to the field. His reputation has been somewhat overshadowed by a peculiar case involving his dog, which has drawn the attention of the famous detective Sherlock Holmes. This unusual situation, along with Presbury's own erratic behavior, has piqued the interest of Holmes and his companion Dr. Watson, leading them to investigate further.
+
+Despite his sta...</data>
+    </node>
+    <node id="BENNETT">
+      <data key="d0">BENNETT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">8</data>
+      <data key="d4">Bennett is a multifaceted character deeply intertwined in a narrative involving a professor, Sherlock Holmes, and various events of intrigue and concern. He holds a medical degree, which enables him to assist in treating the professor's injuries and raises his alarm about the secrecy surrounding the incident that has afflicted the professor. This concern reflects his medical background and commitment to ensuring the professor's well-being amidst troubling circumstances.
+
+In addition to his medi...</data>
+    </node>
+    <node id="A. DORAK">
+      <data key="d0">A. DORAK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">A. Dorak is an individual associated with the professor, sending invoices and receipts related to his case, suggesting a professional relationship.</data>
+    </node>
+    <node id="ROY">
+      <data key="d0">ROY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Roy is a wolfhound owned by Professor Presbury, and his behavior has sparked concern and prompted an investigation by Holmes. This affectionate dog, cherished by his owner, exhibited actions that ultimately led to his banishment due to rising questions about his conduct. Specifically, Roy is noted for barking furiously at night, coinciding with strange occurrences that have raised alarm among the professor's family and neighbors. Furthermore, Roy is also recognized as the canine companion of Ed...</data>
+    </node>
+    <node id="MISS PRESBURY">
+      <data key="d0">MISS PRESBURY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Miss Presbury is a young woman whose life is currently overshadowed by the troubling circumstances surrounding her father, a professor who appears to be experiencing significant memory issues. These memory problems have raised concerns not only for her father’s wellbeing but also for Miss Presbury’s safety, as she is potentially in danger due to her father's erratic behavior. The precarious situation has attracted the attention of the renowned detectives, Holmes and Watson, who are actively inv...</data>
+    </node>
+    <node id="DORAK">
+      <data key="d0">DORAK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Dorak is described as a suave, bohemian elderly man who owns a large general store and is connected to Holmes's investigation.</data>
+    </node>
+    <node id="EDITH PRESBURY">
+      <data key="d0">EDITH PRESBURY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Edith Presbury is Mr. Bennett's fiancée, deeply worried about her father's wellbeing and seeking help from Holmes.</data>
+    </node>
+    <node id="LANGUR">
+      <data key="d0">LANGUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Langur is referred to as a great black-faced monkey of the Himalayan slopes, mentioned by Bennett as an important specimen in their conversation about rejuvenation.</data>
+    </node>
+    <node id="ALICE MORPHY">
+      <data key="d0">ALICE MORPHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Alice Morphy is the daughter of Professor Morphy and is engaged to Professor Presbury</data>
+    </node>
+    <node id="CAMFORD">
+      <data key="d0">CAMFORD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">6</data>
+      <data key="d4">Camford is a prominent university town known for its academic excellence and as the residence of the esteemed Professor Presbury, a renowned physiologist integral to both the academic and scientific communities. This town is characterized by its connections to important figures in science and education, establishing a rich intellectual environment.
+
+In addition to its academic reputation, Camford is set to be the site of a significant event scheduled for the upcoming Tuesday, indicating its dyn...</data>
+    </node>
+    <node id="TREVOR BENNET">
+      <data key="d0">TREVOR BENNET</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Trevor Bennett is the professional assistant to Professor Presbury and is engaged to Presbury's daughter, Edith</data>
+    </node>
+    <node id="SEPTEMBER 4TH">
+      <data key="d0">SEPTEMBER 4TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The date when Mr. Bennett observed the professor crawling down the passage in a terrifying manner.</data>
+    </node>
+    <node id="MR. BENNETT">
+      <data key="d0">MR. BENNETT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Bennett is a client who seeks the assistance of Holmes regarding a delicate matter involving Professor Presbury</data>
+    </node>
+    <node id="EDITH">
+      <data key="d0">EDITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Edith is the daughter of Professor Presbury</data>
+    </node>
+    <node id="JULY 2D">
+      <data key="d0">JULY 2D</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An important date in the narrative when Roy attacked the professor as he came from his study.</data>
+    </node>
+    <node id="IVY-COVERED WALL">
+      <data key="d0">IVY-COVERED WALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A wall at the professor's house that is covered with ivy, significant in the professor's climbing behavior observed by Holmes and Watson.</data>
+    </node>
+    <node id="COMMERCIAL ROAD">
+      <data key="d0">COMMERCIAL ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Commercial Road is the location related to the invoices concerning Professor Presbury, signifying an aspect of his ongoing case.</data>
+    </node>
+    <node id="WOLFOUND">
+      <data key="d0">WOLFOUND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The wolfhound is a dog that exhibited aggressive behavior towards the professor and was involved in a dangerous encounter with him.</data>
+    </node>
+    <node id="BOHEMIAN DEALER">
+      <data key="d0">BOHEMIAN DEALER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bohemian dealer in London is noted as representing someone in Prague and is associated with Professor Presbury's suspicious activities.</data>
+    </node>
+    <node id="DATE AUGUST 26TH">
+      <data key="d0">DATE AUGUST 26TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">August 26th is referenced as a date of excitement which is relevant to Professor Presbury's memory issues.</data>
+    </node>
+    <node id="GENERAL STORE">
+      <data key="d0">GENERAL STORE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The general store is owned by Dorak and is referenced as part of the background information regarding the situation surrounding the professor.</data>
+    </node>
+    <node id="JULY 11TH">
+      <data key="d0">JULY 11TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A date noted by Mr. Bennett where there was another incident involving the professor and Roy's behavior.</data>
+    </node>
+    <node id="DATE SEPTEMBER 5TH">
+      <data key="d0">DATE SEPTEMBER 5TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">September 5th is a significant date mentioned in the context of Professor Presbury's memory issues related to the case.</data>
+    </node>
+    <node id="JULY 20TH">
+      <data key="d0">JULY 20TH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Yet another date of significant incidents related to the professor's behavior and the actions involving Roy.</data>
+    </node>
+    <node id="WOODEN BOX">
+      <data key="d0">WOODEN BOX</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A little wooden box brought back by the professor from his travels, which is associated with secrecy and curiosity.</data>
+    </node>
+    <edge source="PROFESSOR" target="BENNETT">
+      <data key="d5">8.0</data>
+      <data key="d6">Bennett is assisting the professor with his injuries and the surrounding medical concerns, demonstrating a professional relationship</data>
+    </edge>
+    <edge source="PROFESSOR" target="MISS PRESBURY">
+      <data key="d5">9.0</data>
+      <data key="d6">Miss Presbury is the professor's daughter, indicating a familial relationship</data>
+    </edge>
+    <edge source="PROFESSOR" target="WOLFOUND">
+      <data key="d5">7.0</data>
+      <data key="d6">The wolfhound attacked the professor, creating a dangerous situation that resulted in medical treatment being required</data>
+    </edge>
+    <edge source="PROFESSOR" target="DORAK">
+      <data key="d5">6.0</data>
+      <data key="d6">Dorak corresponds with the professor, indicating a professional relationship related to the investigation</data>
+    </edge>
+    <edge source="PROFESSOR" target="LANGUR">
+      <data key="d5">6.0</data>
+      <data key="d6">The professor's actions related to rejuvenation may have been influenced by the langur's qualities and behavior</data>
+    </edge>
+    <edge source="PROFESSOR" target="ROY">
+      <data key="d5">5.0</data>
+      <data key="d6">The professor had a relationship with Roy, as Roy was his pet, whose behavior led to issues resulting in its banishment.</data>
+    </edge>
+    <edge source="PROFESSOR" target="A. DORAK">
+      <data key="d5">5.0</data>
+      <data key="d6">A. Dorak sends invoices and receipts related to the professor's condition, indicating a professional transaction and relationship</data>
+    </edge>
+    <edge source="PROFESSOR" target="WOODEN BOX">
+      <data key="d5">5.0</data>
+      <data key="d6">The professor's wooden box is an object of curiosity that prompted a strong reaction from him when handled by Mr. Bennett.</data>
+    </edge>
+    <edge source="PROFESSOR" target="JULY 2D">
+      <data key="d5">4.0</data>
+      <data key="d6">The event on July 2nd is significant as it marks an incident involving the professor and an attack by Roy.</data>
+    </edge>
+    <edge source="PROFESSOR" target="JULY 11TH">
+      <data key="d5">4.0</data>
+      <data key="d6">The incident on July 11th highlights further problems regarding the professor's relationship with Roy.</data>
+    </edge>
+    <edge source="PROFESSOR" target="JULY 20TH">
+      <data key="d5">4.0</data>
+      <data key="d6">The events of July 20th illustrate the continuing troubling behavior of the professor, alongside tensions with Roy.</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="EDITH">
+      <data key="d5">10.0</data>
+      <data key="d6">Professor Presbury is the father of Edith</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="TREVOR BENNET">
+      <data key="d5">8.0</data>
+      <data key="d6">Trevor Bennett is the professional assistant to Professor Presbury and lives under his roof</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="MISS PRESBURY">
+      <data key="d5">8.0</data>
+      <data key="d6">Miss Presbury is the daughter of Professor Presbury, who struggles with memory loss</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="ROY">
+      <data key="d5">6.0</data>
+      <data key="d6">Roy is Presbury's wolfhound and the center of the investigation regarding his aggressive behavior</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="DATE SEPTEMBER 5TH">
+      <data key="d5">6.0</data>
+      <data key="d6">The date September 5th may have a direct impact on Professor Presbury's memory issues as alluded to in their investigation</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="ALICE MORPHY">
+      <data key="d5">6.0</data>
+      <data key="d6">Professor Presbury is engaged to Alice Morphy, the daughter of his colleague</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="MR. BENNETT">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Bennett is concerned about the behavior and actions of Professor Presbury, indicating a close personal connection</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="BOHEMIAN DEALER">
+      <data key="d5">5.0</data>
+      <data key="d6">Professor Presbury has secret correspondence with a Bohemian dealer in London, indicating a connection to his actions</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="CAMFORD">
+      <data key="d5">1.0</data>
+      <data key="d6">Professor Presbury is associated with Camford as a famous physiologist, indicating his professional background</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="BENNETT">
+      <data key="d5">3.0</data>
+      <data key="d6">Mr. Bennett is involved in the situation concerning Professor Presbury and provides information to Holmes and Watson</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="DATE AUGUST 26TH">
+      <data key="d5">1.0</data>
+      <data key="d6">August 26th is mentioned by Holmes as a period of excitement that could relate to Professor Presbury's memory issues</data>
+    </edge>
+    <edge source="PROFESSOR PRESBURY" target="IVY-COVERED WALL">
+      <data key="d5">1.0</data>
+      <data key="d6">Professor Presbury climbs the ivy-covered wall, demonstrating unusual behavior that is under observation</data>
+    </edge>
+    <edge source="BENNETT" target="EDITH PRESBURY">
+      <data key="d5">8.0</data>
+      <data key="d6">Edith Presbury is engaged to Mr. Bennett and shows concern for his father's situation, indicating a close personal relationship.</data>
+    </edge>
+    <edge source="BENNETT" target="LANGUR">
+      <data key="d5">6.0</data>
+      <data key="d6">Bennett referenced langur in his readings regarding zoology, indicating its significance in their investigation</data>
+    </edge>
+    <edge source="BENNETT" target="MISS PRESBURY">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Bennett trusts Miss Presbury's intuition about her father's memory issues which might be related to their investigation</data>
+    </edge>
+    <edge source="BENNETT" target="A. DORAK">
+      <data key="d5">4.0</data>
+      <data key="d6">Bennett is concerned about the professor's situation regarding the invoices from A. Dorak, suggesting their involvement in the professor's care</data>
+    </edge>
+    <edge source="BENNETT" target="ROY">
+      <data key="d5">1.0</data>
+      <data key="d6">Roy's barking prompts Edith to be alerted about her father's strange behavior, suggesting a link between the dog and the events surrounding Mr. Bennett's father.</data>
+    </edge>
+    <edge source="BENNETT" target="SEPTEMBER 4TH">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Bennett witnessed a significant event on September 4th that involved the professor’s strange behavior.</data>
+    </edge>
+    <edge source="A. DORAK" target="COMMERCIAL ROAD">
+      <data key="d5">3.0</data>
+      <data key="d6">Invoices from A. Dorak are dated from Commercial Road, indicating the location associated with his financial dealings with the professor</data>
+    </edge>
+    <edge source="DORAK" target="GENERAL STORE">
+      <data key="d5">5.0</data>
+      <data key="d6">Dorak owns and manages the general store, which serves as a local business in the narrative.</data>
+    </edge>
+    <edge source="ALICE MORPHY" target="TREVOR BENNET">
+      <data key="d5">7.0</data>
+      <data key="d6">Trevor Bennett is engaged to Alice Morphy, the daughter of Professor Morphy</data>
+    </edge>
+    <edge source="ALICE MORPHY" target="EDITH">
+      <data key="d5">5.0</data>
+      <data key="d6">Edith is the daughter of Professor Presbury and is indirectly affected by the engagement of her father to Alice Morphy</data>
+    </edge>
+    <edge source="TREVOR BENNET" target="MR. BENNETT">
+      <data key="d5">1.0</data>
+      <data key="d6">Trevor Bennett is mentioned as a client discussing the situation with Mr. Bennett, indicating they are involved in the same matter</data>
+    </edge>
+  </graph>
+</graphml>

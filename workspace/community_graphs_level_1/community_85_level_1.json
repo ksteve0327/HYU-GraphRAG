@@ -1,0 +1,35 @@
+{
+  "community": 85,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Tibet and the Travels of Sherlock Holmes",
+  "summary": "This community focuses on Tibet, particularly its significance in the travels of Sherlock Holmes, who explored and researched the region during his adventures. The report identifies key relationships between Holmes, the region of Tibet, and the city of Lhassa, highlighting the importance of these connections in understanding the context of his travels.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "TIBET",
+      "label": "TIBET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tibet is a region where Sherlock Holmes traveled for two years, possibly for exploration and research."
+    },
+    {
+      "id": "LHASAA",
+      "label": "LHASAA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lhassa is a city in Tibet that Holmes visited during his travels."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LHASAA",
+      "target": "TIBET",
+      "weight": 6.0,
+      "description": "Lhassa is a significant city within Tibet that Holmes visited"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Espionage Network Involving Steiner and American Influences</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 456 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">This community comprises key entities involved in espionage activities, notably Steiner, who is currently imprisoned in Portsmouth Jail, and an influential American character. The relationships among these entities suggest a complex web of influences and acti...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1113.82" y1="624.60" x2="1710.00" y2="672.21" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="544.19" y1="948.64" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="544.19" y1="948.64" x2="1113.82" y2="624.60" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1096.29" y1="180.00" x2="1113.82" y2="624.60" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>AMERICAN | PERSON | degree 5 | The entity &quot;AMERICAN&quot; refers to an unspecified individual who has potentially played a significant role in influencing a woman&#x27;s change of heart regarding a wedding. While precise details about this American remain undisclosed, the narrative suggests that this individual&#x27;s presence or actions were impactful enough to alter her decision. Furthermore, there is an emphasis on the identity of this man, as he is distinctly characterized as an American within the context of the case. Despite the lack...</title><circle cx="544.19" cy="948.64" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>STEINER | PERSON | degree 4 | Steiner is a man who has recently been arrested and is currently being held in Portsmouth jail. His arrest has drawn attention due to his designation as a significant figure, as indicated by Von Bork, a key individual involved in espionage activities. The mention of Steiner in connection with Von Bork highlights his importance within the context of espionage operations, suggesting that his activities may have had implications for intelligence and security matters. This connection has elicited a...</title><circle cx="1113.82" cy="624.60" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HOLLIS | PERSON | degree 3 | Hollis is a character depicted as a man who experienced madness under pressure, particularly in high-stress situations. His struggles with mental instability are emphasized through the challenges he faced while conducting espionage tasks. The narrative illustrates Hollis&#x27;s deterioration as he grapples with the intense demands of his role, ultimately leading to a mental breakdown. This portrayal highlights the psychological toll that such high-stakes activities can impose on individuals, especia...</title><circle cx="1096.29" cy="180.00" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHECK | EVENT | degree 2 | The check is a financial document created by Von Bork as part of a transaction involving the release of a parcel, showcasing a business-related event.</title><circle cx="90.00" cy="1210.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PORTSMOUTH JAIL | GEO | degree 1 | Portsmouth jail is the place where Steiner and his papers are currently held.</title><circle cx="1710.00" cy="672.21" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="564.01" y="952.64" class="label">AMERICAN</text><text x="1133.21" y="628.60" class="label">STEINER</text><text x="1115.21" y="184.00" class="label">HOLLIS</text></g>
+</svg>

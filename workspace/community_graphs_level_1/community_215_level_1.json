@@ -1,0 +1,35 @@
+{
+  "community": 215,
+  "level": 1,
+  "parent": 21,
+  "size": 2,
+  "title": "Pursuit Route of Jonathan Small",
+  "summary": "The community consists of significant locations associated with the pursuit of Jonathan Small, primarily centered around Miles Street and Knight's Place. These entities are intertwined through their geographical and narrative connections, which illustrate the dynamics of the chase.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MILES STREET",
+      "label": "MILES STREET",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Miles Street is another location referenced along the route of the pursued individuals."
+    },
+    {
+      "id": "KNIGHT'S PLACE",
+      "label": "KNIGHT'S PLACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Knight's Place is where Toby, the dog, stopped during the pursuit."
+    }
+  ],
+  "edges": [
+    {
+      "source": "KNIGHT'S PLACE",
+      "target": "MILES STREET",
+      "weight": 4.0,
+      "description": "Knight's Place is where Toby was tracking and relates to Miles Street in their pursuit route."
+    }
+  ]
+}

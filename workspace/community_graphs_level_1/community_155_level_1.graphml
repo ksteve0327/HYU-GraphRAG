@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CARTWRIGHT">
+      <data key="d0">CARTWRIGHT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">5</data>
+      <data key="d4">Cartwright is a multifaceted character immersed in various roles within a narrative surrounding investigations and criminal activities. He plays a significant part as an assistant to the renowned detective Sherlock Holmes, often bringing supplies and observing pertinent developments throughout the case. Additionally, Cartwright is actively engaged in conducting inquiries under Holmes's direction, specifically to trace crucial information that is instrumental to the ongoing investigation.
+
+Cartw...</data>
+    </node>
+    <node id="BLESINGTON">
+      <data key="d0">BLESINGTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Blesington was a member of a gang who became an informer, leading to the hanging of Cartwright.</data>
+    </node>
+    <node id="SUTTON">
+      <data key="d0">SUTTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Sutton was a member of the gang and known for being the worst among them.</data>
+    </node>
+    <node id="BROOK STREET MYSTERY">
+      <data key="d0">BROOK STREET MYSTERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Brook Street Mystery pertains to the unresolved case involving the three murderers mentioned in the text.</data>
+    </node>
+    <edge source="CARTWRIGHT" target="BLESINGTON">
+      <data key="d5">9.0</data>
+      <data key="d6">Blesington informed on Cartwright, leading to his hanging.</data>
+    </edge>
+    <edge source="CARTWRIGHT" target="SUTTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Sutton, a member of the gang, was involved in the events surrounding Cartwright's hanging.</data>
+    </edge>
+    <edge source="CARTWRIGHT" target="BROOK STREET MYSTERY">
+      <data key="d5">1.0</data>
+      <data key="d6">Cartwright's hanging is a significant event in the Brook Street Mystery.</data>
+    </edge>
+    <edge source="BLESINGTON" target="SUTTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Sutton and Blesington were both part of the gang that aimed to avenge Cartwright's death.</data>
+    </edge>
+    <edge source="BLESINGTON" target="BROOK STREET MYSTERY">
+      <data key="d5">5.0</data>
+      <data key="d6">Blesington's betrayal is central to the Brook Street Mystery narrative.</data>
+    </edge>
+    <edge source="SUTTON" target="BROOK STREET MYSTERY">
+      <data key="d5">5.0</data>
+      <data key="d6">Sutton's involvement is part of the unresolved Brook Street Mystery.</data>
+    </edge>
+  </graph>
+</graphml>

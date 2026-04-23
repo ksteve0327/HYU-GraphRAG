@@ -1,0 +1,35 @@
+{
+  "community": 432,
+  "level": 2,
+  "parent": 136,
+  "size": 2,
+  "title": "Moulton Family Dynamics and Historical Ties",
+  "summary": "The community revolves around the Moulton family, specifically Mrs. Moulton and her relationship with Mr. Francis Hay Moulton, alongside her historical connection with another individual named Frank. Their interconnected narratives reveal a complex web of personal relationships that may have implications on their social standing and familial dynamics.",
+  "rank": 3.5,
+  "nodes": [
+    {
+      "id": "MRS. MOULTON",
+      "label": "MRS. MOULTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mrs. Moulton is the wife of Mr. Francis Hay Moulton, who has a history with Frank and discusses her past engagement to him."
+    },
+    {
+      "id": "FRANCIS HAY MOULTON",
+      "label": "FRANCIS HAY MOULTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Francis Hay Moulton is a gentleman present during the discussion about Lord St. Simon's grievances, introducing his wife to him."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FRANCIS HAY MOULTON",
+      "target": "MRS. MOULTON",
+      "weight": 9.0,
+      "description": "Francis Hay Moulton is married to Mrs. Moulton, clearly indicating a relationship of partnership"
+    }
+  ]
+}

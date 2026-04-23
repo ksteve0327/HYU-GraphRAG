@@ -1,0 +1,49 @@
+{
+  "community": 496,
+  "level": 2,
+  "parent": 187,
+  "size": 3,
+  "title": "Mystery of the Garridebs: The Adventure of Three",
+  "summary": "This community centers around 'The Adventure of the Three Garridebs', a mystery narrative by Arthur Conan Doyle, featuring key entities such as John Garrideb and the town of Moorville. The interconnectedness of these entities creates a plot filled with intrigue and legal complexities, reflecting the duality of character and narrative depth within the story.",
+  "rank": 5.5,
+  "nodes": [
+    {
+      "id": "JOHN GARRIDEB",
+      "label": "JOHN GARRIDEB",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "John Garrideb is a character depicted in a mystery narrative, recognizable as a Counsellor at Law hailing from Moorville, Kansas. He plays a crucial role in unraveling the enigmatic elements intertwined with the name \"Garrideb.\" The character is not merely a legal professional; he is also implicated in a storyline involving a criminal background, suggesting layers of complexity in his persona. This duality adds depth to the character, as his legal expertise is juxtaposed with potential nefariou..."
+    },
+    {
+      "id": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "label": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "A story written by Arthur Conan Doyle featuring the characters Sherlock Holmes and Dr. Watson, centered around the mysterious name of Garrideb and the implications surrounding it"
+    },
+    {
+      "id": "MOORVILLE",
+      "label": "MOORVILLE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moorville is the town in Kansas, USA, where John Garrideb is associated"
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN GARRIDEB",
+      "target": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "weight": 7.0,
+      "description": "John Garrideb is a character involved in the events of \"The Adventure of the Three Garridebs\""
+    },
+    {
+      "source": "MOORVILLE",
+      "target": "JOHN GARRIDEB",
+      "weight": 1.0,
+      "description": "Moorville is the hometown of John Garrideb, indicating his origin"
+    }
+  ]
+}

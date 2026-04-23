@@ -1,0 +1,77 @@
+{
+  "community": 339,
+  "level": 2,
+  "parent": 78,
+  "size": 5,
+  "title": "Hampstead and the Haunting Presence of Milverton",
+  "summary": "This community centers around Hampstead, a critical location in London linked to the nefarious activities of Charles Milverton, a notorious blackmailer. The intertwined stories of Milverton, Hampstead, and the consequences of his actions reveal a complex narrative filled with danger and intrigue.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MILVERTON",
+      "label": "MILVERTON",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 6,
+      "description": "Charles Milverton is a notorious character depicted in literature as one of the most dangerous men in London. He is primarily known for his proclivity towards blackmail, ruthlessly exploiting the secrets of individuals for financial gain. Milverton employs his collection of sensitive legal documents and letters to threaten and manipulate his victims, often targeting vulnerable individuals whose reputations are at stake.\n\nDescribed as a villain, Milverton embodies a comfortable yet indolent life..."
+    },
+    {
+      "id": "HAMPSTEAD",
+      "label": "HAMPSTEAD",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 6,
+      "description": "Hampstead is a notable location in London that plays a significant role in a series of events involving intriguing characters and investigations. It is identified as the area where Milverton conducts his business, which draws the attention of Holmes and his companion as they travel to Hampstead to carry out their inquiry. The significance of Hampstead is further underscored by its connection to Hall Pycroft, who was living there during his job search. \n\nAdditionally, Hampstead is marked as the ..."
+    },
+    {
+      "id": "BED-CHAMBER",
+      "label": "BED-CHAMBER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bed-chamber is Milverton's private sleeping area, adjacent to the study, which poses a challenge for Holmes's investigation."
+    },
+    {
+      "id": "PAPER PACKETS",
+      "label": "PAPER PACKETS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The paper packets inside the safe are tied, sealed, and inscribed, possibly containing critical information relevant to the narrative."
+    },
+    {
+      "id": "LEGAL DOCUMENT",
+      "label": "LEGAL DOCUMENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Milverton is reading a long legal document, which may be crucial to understanding his character and intentions."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HAMPSTEAD",
+      "target": "MILVERTON",
+      "weight": 8.0,
+      "description": "The murder of Milverton occurred in Hampstead, making it a key location in the investigation"
+    },
+    {
+      "source": "MILVERTON",
+      "target": "PAPER PACKETS",
+      "weight": 6.0,
+      "description": "Milverton is possibly reading or handling the paper packets that contain critical information"
+    },
+    {
+      "source": "MILVERTON",
+      "target": "LEGAL DOCUMENT",
+      "weight": 6.0,
+      "description": "Milverton is engaged with a legal document that he is reading leisurely, which is relevant to his character"
+    },
+    {
+      "source": "MILVERTON",
+      "target": "BED-CHAMBER",
+      "weight": 1.0,
+      "description": "The bed-chamber is located next to Milverton's study, impacting the plans Holmes has for retrieving the documents"
+    }
+  ]
+}

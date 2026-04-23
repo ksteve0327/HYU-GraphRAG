@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VERMISSA HERALD">
+      <data key="d0">VERMISSA HERALD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The Vermissa Herald is a newspaper office where an editor was attacked during the events described.</data>
+    </node>
+    <node id="UNION BAR">
+      <data key="d0">UNION BAR</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Union Bar is a location where Baldwin and others gather before executing their plan.</data>
+    </node>
+    <node id="DAILY HERALD">
+      <data key="d0">DAILY HERALD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Daily Herald publishes news that includes the report of the attack on the editor of the Vermissa Herald.</data>
+    </node>
+    <node id="COLD NIGHT">
+      <data key="d0">COLD NIGHT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A bitterly cold night when the events at the Vermissa Herald occurred, including the attack on the editor.</data>
+    </node>
+    <node id="ARTHUR WILLABY">
+      <data key="d0">ARTHUR WILLABY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Arthur Willaby is a character who was present during the encounter at the Vermissa Herald office.</data>
+    </node>
+    <edge source="VERMISSA HERALD" target="UNION BAR">
+      <data key="d5">4.0</data>
+      <data key="d6">The Union Bar was where Ted Baldwin and others met before they attacked the Vermissa Herald.</data>
+    </edge>
+    <edge source="VERMISSA HERALD" target="ARTHUR WILLABY">
+      <data key="d5">3.0</data>
+      <data key="d6">Arthur Willaby was present during the tumultuous events at the Vermissa Herald.</data>
+    </edge>
+    <edge source="VERMISSA HERALD" target="DAILY HERALD">
+      <data key="d5">1.0</data>
+      <data key="d6">The Daily Herald reported the incident that took place at the Vermissa Herald.</data>
+    </edge>
+    <edge source="VERMISSA HERALD" target="COLD NIGHT">
+      <data key="d5">1.0</data>
+      <data key="d6">The attack on the Vermissa Herald occurred on a cold night, influencing the atmosphere and urgency of the events.</data>
+    </edge>
+  </graph>
+</graphml>

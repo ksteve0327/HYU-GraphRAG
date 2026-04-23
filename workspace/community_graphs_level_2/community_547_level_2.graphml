@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ACHMET">
+      <data key="d0">ACHMET</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">4</data>
+      <data key="d4">Achmet is a merchant who plays a pivotal role in a narrative centered around intrigue and tragedy. Entrusted by a rajah, he is given a valuable package containing jewels, emphasizing his significance within the royal sphere and the weight of responsibility placed upon him. Unfortunately, this trust leads to his downfall, as he becomes a victim of murder, an event that catalyzes a trial investigating the circumstances surrounding his death.
+
+During his travels, Achmet faces adversity, having bee...</data>
+    </node>
+    <node id="THE SIKHS">
+      <data key="d0">THE SIKHS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sikhs are the group involved in the capture and execution of Achmet, showcasing violence and loyalty to their cause.</data>
+    </node>
+    <node id="AKBAR">
+      <data key="d0">AKBAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Akbar is a significant figure involved in two distinct activities related to a violent incident and a subsequent agreement concerning treasure. In one context, Akbar is identified as a Sikh who participated in a violent act against a merchant. His role in this incident involved assisting in the capture of the merchant and the disposal of his body, highlighting Akbar's involvement in a serious criminal act.
+
+In another context, Akbar is listed as one</data>
+    </node>
+    <node id="SIKHS">
+      <data key="d0">SIKHS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A group of individuals involved in the trial of the narrator and accused of murder, receiving penal servitude for life.</data>
+    </node>
+    <node id="ABDELLAH">
+      <data key="d0">ABDELLAH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Abdellah is one of the Sikhs involved in the violent act against the merchant, who assists in carrying him away.</data>
+    </node>
+    <node id="THE BRICK WALLS">
+      <data key="d0">THE BRICK WALLS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The brick walls are described as crumbling in the great empty hall where Achmet was left, adding to the atmosphere of decay and violence.</data>
+    </node>
+    <node id="THE BOX">
+      <data key="d0">THE BOX</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The iron box is the item Achmet carries, containing family matters and treasures, becoming a focal point during his fate.</data>
+    </node>
+    <edge source="ACHMET" target="THE SIKHS">
+      <data key="d5">9.0</data>
+      <data key="d6">The Sikhs were involved in the violent act of capturing and killing Achmet, indicating a clear relationship of executioner to victim</data>
+    </edge>
+    <edge source="ACHMET" target="THE BRICK WALLS">
+      <data key="d5">9.0</data>
+      <data key="d6">Achmet was left buried under the loose bricks within the crumbling walls of the hall, creating a direct link to his fate</data>
+    </edge>
+    <edge source="ACHMET" target="ABDELLAH">
+      <data key="d5">8.0</data>
+      <data key="d6">Abdellah participated in the capture and execution of Achmet, demonstrating direct involvement</data>
+    </edge>
+    <edge source="ACHMET" target="AKBAR">
+      <data key="d5">8.0</data>
+      <data key="d6">Akbar was involved alongside Abdellah in capturing and executing Achmet</data>
+    </edge>
+    <edge source="ACHMET" target="SIKHS">
+      <data key="d5">6.0</data>
+      <data key="d6">The Sikhs were involved in the situation surrounding Achmet's murder leading to their sentencing.</data>
+    </edge>
+    <edge source="ACHMET" target="THE BOX">
+      <data key="d5">1.0</data>
+      <data key="d6">Achmet's desire to protect the contents of the iron box contributes to his actions and decisions in the narrative, showing its importance to his character</data>
+    </edge>
+    <edge source="THE SIKHS" target="ABDELLAH">
+      <data key="d5">7.0</data>
+      <data key="d6">Abdellah is part of the Sikh group that executed Achmet</data>
+    </edge>
+    <edge source="THE SIKHS" target="AKBAR">
+      <data key="d5">7.0</data>
+      <data key="d6">Akbar is also a member of the Sikh group that captured and executed Achmet</data>
+    </edge>
+  </graph>
+</graphml>

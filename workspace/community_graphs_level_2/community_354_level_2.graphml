@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE MURDER">
+      <data key="d0">THE MURDER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">"The Murder" refers to a significant incident characterized by a death that triggers an investigation led by the acclaimed detective Sherlock Holmes, alongside other detectives. This murder serves as the pivotal event of the narrative, fundamentally influencing the actions and decisions of various characters within the story. Central to the plot is the killing of the discoverer of the Indian treasure, which not only propels the investigation forward but also introduces a layer of complexity to ...</data>
+    </node>
+    <node id="WIDOW">
+      <data key="d0">WIDOW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The widow of the murdered man is portrayed as haggard and bearing the evidence of hardship over the years.</data>
+    </node>
+    <node id="DAUGHTER">
+      <data key="d0">DAUGHTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The daughter of the murdered man is described as a pale, fair-haired girl who expresses gladness about her father's death.</data>
+    </node>
+    <node id="BLACK PETER CAREY">
+      <data key="d0">BLACK PETER CAREY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Black Peter Carey is the murderer whose actions have caused a significant impact on the lives of others, particularly the widow and her daughter.</data>
+    </node>
+    <node id="HARDSHIP">
+      <data key="d0">HARDSHIP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Hardship represents the struggles faced by the widow due to her husband's murder, indicating emotional and financial suffering.</data>
+    </node>
+    <edge source="THE MURDER" target="WIDOW">
+      <data key="d5">9.0</data>
+      <data key="d6">The widow is directly affected by the murder, as her husband's death causes her suffering and hardship</data>
+    </edge>
+    <edge source="THE MURDER" target="DAUGHTER">
+      <data key="d5">7.0</data>
+      <data key="d6">The murder significantly impacts the daughter's emotions and views, leading her to express a controversial opinion about her father's death</data>
+    </edge>
+    <edge source="WIDOW" target="BLACK PETER CAREY">
+      <data key="d5">9.0</data>
+      <data key="d6">Black Peter Carey’s actions have caused the widow's hardship and suffering stemming from her husband's murder</data>
+    </edge>
+    <edge source="WIDOW" target="HARDSHIP">
+      <data key="d5">9.0</data>
+      <data key="d6">The widow is experiencing hardship because of her husband's murder, clearly linking her personal struggles to the event</data>
+    </edge>
+    <edge source="WIDOW" target="DAUGHTER">
+      <data key="d5">6.0</data>
+      <data key="d6">The widow and her daughter share a familial bond as they respond to the murder of the husband and father</data>
+    </edge>
+    <edge source="DAUGHTER" target="HARDSHIP">
+      <data key="d5">9.0</data>
+      <data key="d6">The daughter faces emotional turmoil and hardship stemming from the murder of her father</data>
+    </edge>
+    <edge source="DAUGHTER" target="BLACK PETER CAREY">
+      <data key="d5">8.0</data>
+      <data key="d6">Black Peter Carey is the father of the girl who experiences turmoil and feels relieved after his death, indicating a troubled relationship</data>
+    </edge>
+  </graph>
+</graphml>

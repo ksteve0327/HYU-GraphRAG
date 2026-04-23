@@ -1,0 +1,91 @@
+{
+  "community": 607,
+  "level": 2,
+  "parent": 256,
+  "size": 6,
+  "title": "Complex Intertwining of Justice and Desperation",
+  "summary": "The community revolves around key characters involved in a dramatic narrative characterized by vengeance, personal vendettas, and intricate relationships. The unnamed woman is central to the unfolding events involving Professor Coram, Milverton, and the Countess d'Albert, influencing the narrative through her tumultuous emotions and struggles.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "WOMAN",
+      "label": "WOMAN",
+      "type": "PERSON",
+      "degree": 24,
+      "frequency": 7,
+      "description": "The unidentified woman serves as a pivotal figure in a series of intertwining narratives that showcase themes of vengeance, tragedy, love, and loss. This woman confronts Milverton, a character whose actions have instigated a confrontation, indicative of a personal vendetta against him. Her motivations appear to be deeply rooted in a desire for justice related to the repercussions of Milverton's deeds.\n\nWhile the specific identity of the woman remains unnamed, she plays a crucial role in the eve..."
+    },
+    {
+      "id": "COUNTESS D'ALBERT",
+      "label": "COUNTESS D'ALBERT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Countess d'Albert is a character whose compromising letters are sought for sale to Milverton, indicating her involvement in a scandal."
+    },
+    {
+      "id": "HIDING-PLACE",
+      "label": "HIDING-PLACE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The hiding-place is a secret location known only to Professor Coram, utilized by the woman to escape detection."
+    },
+    {
+      "id": "PRUSSIC ACID",
+      "label": "PRUSSIC ACID",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Prussic acid is a poison that the woman sent to Holmes as a temptation, symbolizing her desperation and emotional state."
+    },
+    {
+      "id": "MAN WITH WOODEN LEG",
+      "label": "MAN WITH WOODEN LEG",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The man with a wooden leg is mentioned as having talked with the woman at the scene, impacting the investigation."
+    },
+    {
+      "id": "CASE",
+      "label": "CASE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The case refers to the mysterious situation involving Mr. Bennett's father, who exhibits unusual behavior and has troubling episodes at home."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WOMAN",
+      "target": "PRUSSIC ACID",
+      "weight": 9.0,
+      "description": "The woman sent the poison to Holmes as a representation of her tumultuous emotions and as a symbolic act of desperation"
+    },
+    {
+      "source": "WOMAN",
+      "target": "HIDING-PLACE",
+      "weight": 9.0,
+      "description": "The woman was concealed in the hiding-place, which only Professor Coram knew about"
+    },
+    {
+      "source": "WOMAN",
+      "target": "CASE",
+      "weight": 8.0,
+      "description": "The woman’s story and struggles are central to the case that Holmes is addressing"
+    },
+    {
+      "source": "WOMAN",
+      "target": "MAN WITH WOODEN LEG",
+      "weight": 5.0,
+      "description": "The woman spoke with the man with the wooden leg, which is significant to the context of the investigation"
+    },
+    {
+      "source": "WOMAN",
+      "target": "COUNTESS D'ALBERT",
+      "weight": 1.0,
+      "description": "The woman is motivated by the disastrous impact of Milverton's actions regarding the Countess d'Albert, indicating a connection based on shared grievances against Milverton"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE CREW">
+      <data key="d0">THE CREW</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">The crew aboard the ship were a set of ruffians specially picked for the job, and they were involved in the conspiracy.</data>
+    </node>
+    <node id="THE CABIN">
+      <data key="d0">THE CABIN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The captain's cabin is where the final confrontation occurred leading to the captain's death.</data>
+    </node>
+    <node id="LIEUTENANT MARTIN">
+      <data key="d0">LIEUTENANT MARTIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lieutenant Martin is one of the soldiers present during the uprising aboard the ship.</data>
+    </node>
+    <node id="THE CAPTAIN">
+      <data key="d0">THE CAPTAIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The captain of the ship was one of the individuals who opposed the conspiracy but ultimately fell victim to it.</data>
+    </node>
+    <node id="THE STATE-ROOM">
+      <data key="d0">THE STATE-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The state-room is the area adjacent to the captain's cabin where the prisoners gathered after taking control of the ship.</data>
+    </node>
+    <node id="MUSKETS">
+      <data key="d0">MUSKETS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The muskets were used during the uprising, representing a critical moment of conflict when the crew took action against the soldiers.</data>
+    </node>
+    <edge source="THE CREW" target="THE CABIN">
+      <data key="d5">9.0</data>
+      <data key="d6">The cabin is where the final confrontation happened, resulting in the captain's death at the hands of the crew.</data>
+    </edge>
+    <edge source="THE CREW" target="THE CAPTAIN">
+      <data key="d5">7.0</data>
+      <data key="d6">The captain is in direct opposition to the crew's uprising, representing authority against rebellion.</data>
+    </edge>
+    <edge source="THE CREW" target="MUSKETS">
+      <data key="d5">7.0</data>
+      <data key="d6">The crew used muskets in their uprising against the captain and the soldiers.</data>
+    </edge>
+    <edge source="THE CREW" target="LIEUTENANT MARTIN">
+      <data key="d5">3.0</data>
+      <data key="d6">Lieutenant Martin is one of the soldiers facing off against the crew during the uprising, indicating a conflict relationship.</data>
+    </edge>
+    <edge source="THE CABIN" target="THE STATE-ROOM">
+      <data key="d5">4.0</data>
+      <data key="d6">The state-room is adjacent to the captain's cabin where significant events occurred during the uprising.</data>
+    </edge>
+  </graph>
+</graphml>

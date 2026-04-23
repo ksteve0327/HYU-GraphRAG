@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Naval Treaty and Its Protagonists</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 279 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community revolves around the significant plot points associated with the Naval Treaty, a critical event within the narrative of Sherlock Holmes. Key entities such as Mr. Phelps, Miss Harrison, and Joseph are interconnected through their relationships an...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="582.16" y1="680.42" x2="90.00" y2="540.32" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="872.38" y1="983.80" x2="217.96" y2="1110.88" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="872.38" y1="983.80" x2="1086.77" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="582.16" y1="680.42" x2="872.38" y2="983.80" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="872.38" y1="983.80" x2="1710.00" y2="996.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="582.16" y1="680.42" x2="872.40" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>PHELPS | PERSON | degree 11 | Mr. Phelps is a central character entangled in a challenging predicament, often described as being in &quot;very deep water.&quot; He exhibits significant anxiety regarding his circumstances, particularly concerning the progress of Sherlock Holmes on a case that revolves around a lost treaty. This concern highlights his reliance on Holmes&#x27;s investigative prowess to navigate the complexities of the situation. In addition to his worries about the treaty, Phelps&#x27;s character reveals a deeper level of distre....</title><circle cx="872.38" cy="983.80" r="17.80" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NAVAL TREATY | EVENT | degree 3 | The Naval Treaty is a significant event within the narrative, recognized as one of the three noteworthy cases associated with the famous detective Sherlock Holmes. This treaty represents a serious international complication which requires Holmes&#x27;s intervention, emphasizing its importance in the unfolding plot. In this story, the Naval Treaty is described as a critical document that becomes lost, thereby creating major concerns among the involved characters. The nature of the treaty and its im...</title><circle cx="1710.00" cy="996.73" r="14.39" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HARRISON | PERSON | degree 3 | Miss Harrison is described as a girl of strong character and the only child of an iron-master in Northumberland who was engaged during the winter.</title><circle cx="582.16" cy="680.42" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CAB | ORGANIZATION | degree 2 | The &quot;cab&quot; serves as a versatile mode of transportation featured in various contexts throughout the narrative involving characters like Rance, Holmes, and Watson. It plays a significant role not only in the communication and travel of the characters but also as a crucial element in advancing the plot. For Rance and Holmes, the cab symbolizes the dynamic nature of their interactions and the environment in which they operate, reflecting the urban setting of their adventures. The cab acts as a ve...</title><circle cx="217.96" cy="1110.88" r="14.39" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CONSPIRACY | EVENT | degree 2 | The conspiracy refers to the potential plot that Phelps begins to suspect is aimed at him, discussing fears related to his life and honor.</title><circle cx="1086.77" cy="1210.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JOSEPH | PERSON | degree 1 | Joseph is the brother of Miss Harrison who accompanied her to meet her fiancé&#x27;s family.</title><circle cx="90.00" cy="540.32" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CIVILIZATION | EVENT | degree 1 | The mention of civilization is implied in the context of societal development and its depiction in the narrative.</title><circle cx="872.40" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="895.18" y="987.80" class="label">PHELPS</text><text x="1729.39" y="1000.73" class="label">NAVAL TREATY</text><text x="600.56" y="684.42" class="label">HARRISON</text><text x="237.35" y="1114.88" class="label">CAB</text></g>
+</svg>

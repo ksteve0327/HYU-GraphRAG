@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COLONEL">
+      <data key="d0">COLONEL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">26</data>
+      <data key="d3">9</data>
+      <data key="d4">The title "Colonel" is attributed to multiple figures within a narrative context, each embodying different roles and attributes. 
+
+Firstly, Elias Openshaw is identified as Colonel during his military service in Jackson's army and later under Hood during the American Civil War. His rank reflects a significant position within the military hierarchy of the time. Additionally, the title of Colonel is held by Sir James Damery, signifying both a military rank and a notable level of social standing, i...</data>
+    </node>
+    <node id="MAJOR MURPHY">
+      <data key="d0">MAJOR MURPHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Major Murphy is a character associated with the investigation involving Sherlock Holmes and the circumstances surrounding the death of Colonel Barclay. He is portrayed as a fellow officer serving in the Royal Munsters, highlighting a sense of camaraderie among the officers. Major Murphy plays a significant role in the narrative, as he not only interacts with Sherlock Holmes but also provides valuable insights into Colonel Barclay's character and family life, suggesting that he has a personal co...</data>
+    </node>
+    <node id="HORSE">
+      <data key="d0">HORSE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The horse is a crucial element in the ongoing investigation related to the murder of Straker. This particular horse has gone missing and is intricately tied to the case, suggesting that it played a significant role in the events surrounding the murder. Furthermore, physical evidence suggests that the horse had three old shoes and one new shoe on its off fore leg. This detail indicates that the horse was likely involved in transporting vital evidence or individuals away from the crime scene. The...</data>
+    </node>
+    <node id="CLAPHAM JUNCTION">
+      <data key="d0">CLAPHAM JUNCTION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Clapham Junction is a significant railway station located in London, renowned for its extensive and busy transport links that connect various parts of the city. It serves as a vital hub in the London rail network, making it one of the busiest stations in the UK. In the context of an investigation, Clapham Junction also relates to the conclusion of the events discussed, suggesting a pivotal role in the narrative. Furthermore, within the storyline, the protagonist is specifically advised to walk ...</data>
+    </node>
+    <node id="JANE STEWART">
+      <data key="d0">JANE STEWART</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Jane Stewart is a housemaid who played a significant role in the events surrounding the Colonel's death. On the night of this tragic incident, she was present in the household and has vivid recollections of the circumstances leading up to the fatal confrontation. Notably, Jane remembers overhearing a quarrel, which suggests that she was privy to the tensions that unfolded prior to the Colonel's demise.
+
+Additionally, Jane Stewart served tea to Mrs. Barclay just moments before the altercation, p...</data>
+    </node>
+    <node id="DOOR-KEY">
+      <data key="d0">DOOR-KEY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The missing door-key is a crucial aspect of the investigation, as its disappearance suggests that a third party may have entered the room where the murder took place.</data>
+    </node>
+    <node id="BACK OF HIS HEAD">
+      <data key="d0">BACK OF HIS HEAD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The location of the wound on the Colonel's head is significant in determining the circumstances of his death, which involved a blow from behind.</data>
+    </node>
+    <node id="FORWARDING ADDRESS">
+      <data key="d0">FORWARDING ADDRESS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The letter received by the Colonel has a postmark from Pondicherry, India, indicating its place of origin.</data>
+    </node>
+    <node id="MARCH 1883">
+      <data key="d0">MARCH 1883</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A specific time when the Colonel received a letter containing orange pips, marking an important moment in the story.</data>
+    </node>
+    <node id="FORDHAM">
+      <data key="d0">FORDHAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fordham is a lawyer summoned by the Colonel to assist with his will.</data>
+    </node>
+    <node id="UNNAMED ESTATE">
+      <data key="d0">UNNAMED ESTATE</data>
+      <data key="d1">ORG</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The estate referred to by the Colonel in his will which he leaves to his brother.</data>
+    </node>
+    <edge source="COLONEL" target="DOOR-KEY">
+      <data key="d5">8.0</data>
+      <data key="d6">The missing door-key indicates that someone other than the Colonel or Mrs. Barclay was involved in the incident, linking these two elements in the investigation</data>
+    </edge>
+    <edge source="COLONEL" target="FORDHAM">
+      <data key="d5">8.0</data>
+      <data key="d6">The Colonel has Fordham, the lawyer, prepare his will, establishing a legal relationship</data>
+    </edge>
+    <edge source="COLONEL" target="FORWARDING ADDRESS">
+      <data key="d5">7.0</data>
+      <data key="d6">The Colonel received a letter from Pondicherry, indicating a connection with the geographical location mentioned</data>
+    </edge>
+    <edge source="COLONEL" target="CLAPHAM JUNCTION">
+      <data key="d5">6.0</data>
+      <data key="d6">The Colonel references Clapham Junction, indicating a connection to the transportation situation in their discussion.</data>
+    </edge>
+    <edge source="COLONEL" target="JANE STEWART">
+      <data key="d5">6.0</data>
+      <data key="d6">Jane Stewart is aware of the Colonel's domestic issues and the quarrel, linking her to the circumstances of his death</data>
+    </edge>
+    <edge source="COLONEL" target="MARCH 1883">
+      <data key="d5">6.0</data>
+      <data key="d6">The letter was received in March 1883, marking a timeline for the Colonel's experiences</data>
+    </edge>
+    <edge source="COLONEL" target="HORSE">
+      <data key="d5">5.0</data>
+      <data key="d6">The Colonel inquires about the horse's whereabouts after it bolted, indicating a concern for the animal's well-being in the context of the story.</data>
+    </edge>
+    <edge source="COLONEL" target="MAJOR MURPHY">
+      <data key="d5">5.0</data>
+      <data key="d6">Major Murphy requested Watson's help in investigating the Colonel's mysterious death, indicating a professional relationship</data>
+    </edge>
+    <edge source="COLONEL" target="BACK OF HIS HEAD">
+      <data key="d5">1.0</data>
+      <data key="d6">The Colonel suffered an injury to the back of his head, indicating specific circumstances regarding the murder and the nature of the attack</data>
+    </edge>
+    <edge source="COLONEL" target="UNNAMED ESTATE">
+      <data key="d5">1.0</data>
+      <data key="d6">The Colonel leaves his unnamed estate to his brother as part of his will</data>
+    </edge>
+  </graph>
+</graphml>

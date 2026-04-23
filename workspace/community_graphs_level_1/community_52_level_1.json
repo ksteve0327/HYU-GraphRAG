@@ -1,0 +1,35 @@
+{
+  "community": 52,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Silas Brown and Desborough in Horse Racing",
+  "summary": "The community centers around Silas Brown, a significant horse trainer intertwined with the horse Desborough, particularly in the context of the Wessex Cup. Their relationship is crucial as it raises potential concerns regarding gambling irregularities tied to race outcomes and their reputations within the sporting community.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SILAS BROWN",
+      "label": "SILAS BROWN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Silas Brown is a horse trainer prominently involved in the horse racing scene, known for placing substantial bets on the outcomes of races. Recently, he has come under scrutiny due to his large wagers on a particular race featuring the favorite horse, which has raised suspicions regarding his potential involvement in any irregularities or wrongdoing connected to that race. As a result, he has become a significant subject of investigation.\n\nIn the context of this inquiry, Silas Brown was introdu..."
+    },
+    {
+      "id": "DESBOROUGH",
+      "label": "DESBOROUGH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Desborough is a competing horse owned by Lord Backwater, notable for its participation in the Wessex Cup event. In this context, Desborough has emerged as the second favorite horse, which heightens its significance in the ongoing inquiries led by Fitzroy Simpson. The horse’s status within the racing scene is an important factor for the investigation, suggesting that its performance and reputation may hold key insights into the dynamics of the event and any potential irregularities being scrutin..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SILAS BROWN",
+      "target": "DESBOROUGH",
+      "weight": 6.0,
+      "description": "Silas Brown is a key figure associated with the horse Desborough, establishing a significant connection between them. He manages Desborough, which highlights his direct involvement in the care and oversight of the horse. This relationship is particularly relevant within the context of betting, suggesting that Silas Brown’s management of Desborough plays a crucial role in the betting landscape surrounding the horse. Overall, Silas Brown's responsibilities and his association with Desborough indi..."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. DOUGLAS">
+      <data key="d0">MRS. DOUGLAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">21</data>
+      <data key="d3">13</data>
+      <data key="d4">Mrs. Douglas is a central character in the narrative surrounding the murder investigation of her husband, Mr. Douglas. As his wife, she is depicted as a tall, beautiful, and composed English lady who deeply cares for her husband, demonstrating concern for his safety and the secrets of his life. Despite the tragic circumstances of his death, she navigates a complicated emotional landscape, at times expressing grief and distress, particularly upon hearing the news of her husband's demise, and at ...</data>
+    </node>
+    <node id="BAKER">
+      <data key="d0">BAKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Baker is a significant character entwined in a complex conspiracy surrounding a murder. Initially portrayed as a suspect in the ongoing investigation, Baker's involvement raises questions about his true role in the events leading up to the crime. Following the murder, Baker arrives at the scene where the conflict has unfolded. His swift assessment of the situation suggests that he possesses critical information and insight into the circumstances surrounding the incident. 
+
+Despite being implica...</data>
+    </node>
+    <node id="ALEN">
+      <data key="d0">ALEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Alen is mentioned as the housekeeper giving evidence regarding the timeline of events related to the murder.</data>
+    </node>
+    <node id="MRS. ALLEN">
+      <data key="d0">MRS. ALLEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Mrs. Allen is the housekeeper at the Manor House, known for her dedicated and supportive nature in times of crisis. Following the shocking discovery of a murder, she played a crucial role in providing assistance to Mrs. Douglas, who was in a state of distress. Mrs. Allen attended to Mrs. Douglas personally, offering comfort and companionship during a challenging moment. Furthermore, she took proactive measures by removing Mrs. Douglas from the immediate vicinity of the crime scene, ensuring her...</data>
+    </node>
+    <node id="DINNER ROOM">
+      <data key="d0">DINNER ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dining room is where Mrs. Douglas initially appears to be discreet and grieving before her encounter with Barker in the garden.</data>
+    </node>
+    <node id="MRS. BAKER">
+      <data key="d0">MRS. BAKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Baker is mentioned as the wife of Baker, who was advised not to see the scene of the conflict.</data>
+    </node>
+    <edge source="MRS. DOUGLAS" target="BAKER">
+      <data key="d5">15.0</data>
+      <data key="d6">Baker and Mrs. Douglas are both implicated in a conspiracy related to the murder of Douglas. Their involvement has raised suspicions among investigators, primarily due to their testimonies and the actions they took during the course of the investigation. Both individuals have been scrutinized as potential conspirators in the case, indicating a deeper connection to the circumstances surrounding Douglas's death. The investigation has revealed that their statements may not fully align with other g...</data>
+    </edge>
+    <edge source="MRS. DOUGLAS" target="MRS. ALLEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. Allen helped Mrs. Douglas after the murder, indicating her role in the immediate aftermath of the event</data>
+    </edge>
+    <edge source="MRS. DOUGLAS" target="DINNER ROOM">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Douglas's emotional state in the dining room contrasts with her later demeanor in the garden, illustrating her character complexity.</data>
+    </edge>
+    <edge source="MRS. DOUGLAS" target="ALEN">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Douglas's actions and reactions are observed and commented upon by Alen, who provides insights into the situation surrounding the murder.</data>
+    </edge>
+    <edge source="BAKER" target="MRS. BAKER">
+      <data key="d5">1.0</data>
+      <data key="d6">Baker communicates with his wife to prevent her from seeing the aftermath of the violent encounter</data>
+    </edge>
+  </graph>
+</graphml>

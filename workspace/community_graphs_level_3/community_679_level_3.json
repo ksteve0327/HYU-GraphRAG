@@ -1,0 +1,125 @@
+{
+  "community": 679,
+  "level": 3,
+  "parent": 306,
+  "size": 8,
+  "title": "Investigative Community Surrounding Fires Related to Jonas Oldacre",
+  "summary": "This community revolves around several significant fires linked to various entities and events, primarily the mysterious disappearance of Jonas Oldacre. The primary entities include the UNKNOWN ENGINEER, whose injury is tied to the fires, FIRE, which represents multiple fire incidents, and DR. BECHER, who is involved through the fire at his residence. Other critical locations, like EYFORD STATION, play key roles in the reporting and response to these incidents. The intricate relationships among these entities highlight the broader narrative of investigation and destruction.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "FIRE",
+      "label": "FIRE",
+      "type": "EVENT",
+      "degree": 10,
+      "frequency": 7,
+      "description": "The entity \"FIRE\" encompasses a series of significant events that are intricately linked to various contexts and investigations, particularly surrounding the mysterious disappearance of Jonas Oldacre. \n\nInitially, a fire erupted at the timber-yard situated behind Oldacre’s home, which is crucial to understanding the circumstances surrounding his vanishing. This fire did not only lead to extensive damage, prompting the intervention of firefighters to extinguish the flames, but it also plays a pi..."
+    },
+    {
+      "id": "UNKNOWN ENGINEER",
+      "label": "UNKNOWN ENGINEER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The engineer is an unnamed hydraulic expert who lost his thumb during the strange events being investigated."
+    },
+    {
+      "id": "EYFORD STATION",
+      "label": "EYFORD STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Eyford Station is the location mentioned where characters witness a column of smoke from a fire."
+    },
+    {
+      "id": "DR. BECHER",
+      "label": "DR. BECHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Becher is an Englishman and a resident whose house is on fire, involved in the narrative as part of the investigation."
+    },
+    {
+      "id": "FIRE-ENGINES",
+      "label": "FIRE-ENGINES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fire-engines are the equipment used by firefighters to combat the blaze at Dr. Becher's house, representing the efforts to control the fire."
+    },
+    {
+      "id": "NICKEL",
+      "label": "NICKEL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Nickel is a substance that was discovered stored in large masses during the investigation of the fire."
+    },
+    {
+      "id": "TIN",
+      "label": "TIN",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Tin is another substance found during the investigation, indicating the presence of material relevant to the engineer’s work."
+    },
+    {
+      "id": "FIREMEN",
+      "label": "FIREMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The firemen responded to the fire at Deep Dene House and witnessed the aftermath, which is relevant to the investigation of Oldacre's disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FIRE",
+      "target": "FIRE-ENGINES",
+      "weight": 9.0,
+      "description": "Fire-engines were dispatched to handle the fire incident at Dr. Becher's house, showing a relationship between the equipment and the event"
+    },
+    {
+      "source": "FIRE",
+      "target": "FIREMEN",
+      "weight": 9.0,
+      "description": "The firemen were directly involved in combating the fire that occurred, reflecting their role in the event"
+    },
+    {
+      "source": "UNKNOWN ENGINEER",
+      "target": "FIRE",
+      "weight": 8.0,
+      "description": "The engineer lost his thumb during the events surrounding the fire, which was central to the investigation"
+    },
+    {
+      "source": "DR. BECHER",
+      "target": "FIRE",
+      "weight": 7.0,
+      "description": "Dr. Becher's house is the location where the fire occurred, connecting him to the event of the fire"
+    },
+    {
+      "source": "FIREMEN",
+      "target": "FIRE",
+      "weight": 7.0,
+      "description": "The firemen were involved in extinguishing the fire at Deep Dene House, witnessing first-hand its destruction and its implications for the investigation."
+    },
+    {
+      "source": "EYFORD STATION",
+      "target": "FIRE",
+      "weight": 5.0,
+      "description": "Eyford Station serves as the location where the fire at Dr. Becher's house is reported, creating a response from the characters"
+    },
+    {
+      "source": "NICKEL",
+      "target": "UNKNOWN ENGINEER",
+      "weight": 3.0,
+      "description": "Nickel was part of the material relevant to the work of the engineer who experienced the incident"
+    },
+    {
+      "source": "TIN",
+      "target": "UNKNOWN ENGINEER",
+      "weight": 1.0,
+      "description": "Tin was part of the material relevant to the work of the engineer who experienced the incident"
+    }
+  ]
+}

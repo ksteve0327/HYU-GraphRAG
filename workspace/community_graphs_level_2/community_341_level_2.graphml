@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BIRMINGHAM">
+      <data key="d0">BIRMINGHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">7</data>
+      <data key="d4">Birmingham is a prominent city located in England, specifically within the United Kingdom, and serves as a significant setting for various events related to certain characters and plot developments. The city is featured in the narrative as a destination for a case undertaken by the characters, indicating its importance in the storyline. Additionally, Nathan Garrideb is advised to travel to Birmingham for business purposes, suggesting that the city is a hub for commercial activities and transact...</data>
+    </node>
+    <node id="HALL PYSCROFT">
+      <data key="d0">HALL PYSCROFT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Hall Pycroft is a young City man who previously worked at Coxon &amp; Woodhouse's and is seeking employment at Mawson &amp; Williams's stock-broking firm.</data>
+    </node>
+    <node id="COXON &amp; WOODHOUSE">
+      <data key="d0">COXON &amp; WOODHOUSE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Coxon &amp; Woodhouse was a stock-broking firm that employed Hall Pycroft prior to its bankruptcy. The firm was managed by an individual named Parker. As Hall Pycroft's previous employer, Coxon &amp; Woodhouse played a significant role in his professional history before its eventual financial failure.</data>
+    </node>
+    <node id="ARTHUR PINNER">
+      <data key="d0">ARTHUR PINNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Arthur Pinner is a financial agent who approached Hall Pycroft with an unknown purpose.</data>
+    </node>
+    <edge source="BIRMINGHAM" target="HALL PYSCROFT">
+      <data key="d5">5.0</data>
+      <data key="d6">Hall Pycroft is traveling to Birmingham by train.</data>
+    </edge>
+    <edge source="HALL PYSCROFT" target="COXON &amp; WOODHOUSE">
+      <data key="d5">8.0</data>
+      <data key="d6">Hall Pycroft worked at Coxon &amp; Woodhouse until it went bankrupt</data>
+    </edge>
+    <edge source="HALL PYSCROFT" target="ARTHUR PINNER">
+      <data key="d5">1.0</data>
+      <data key="d6">Arthur Pinner visited Hall Pycroft at his residence to discuss something related to financial matters</data>
+    </edge>
+  </graph>
+</graphml>

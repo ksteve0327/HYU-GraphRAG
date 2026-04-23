@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COUNTESS OF MORCAR">
+      <data key="d0">COUNTESS OF MORCAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">The Countess of Morcar is a prominent figure known for her ownership of the blue carbuncle, a valuable gemstone that has become central to a significant jewel robbery plot. This illustrious gem, referred to as a blue stone, is of considerable worth, prompting the Countess to offer a substantial reward for its recovery. The theft of the blue carbuncle has highlighted her status as not only a victim of crime but also a person of wealth and influence in society. The events surrounding the robbery ...</data>
+    </node>
+    <node id="RYDER">
+      <data key="d0">RYDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Ryder is a character involved in a jewel robbery case, accused of tampering with evidence and attempting to blame another man, Horner, for his crime.</data>
+    </node>
+    <node id="JAMES RYDER">
+      <data key="d0">JAMES RYDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">James Ryder is the upper-attendant at the Hotel Cosmopolitan, where he plays a significant role in managing the operations and services of the establishment. In addition to his duties at the hotel, he has shown a keen interest in tracing some geese that were previously sold by Mrs. Oakshott. This personal pursuit indicates a curiosity and concern for the well-being of the animals, highlighting Ryder's multifaceted character beyond his professional responsibilities.
+
+Furthermore, Ryder's positio...</data>
+    </node>
+    <node id="JOHN HORNER">
+      <data key="d0">JOHN HORNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">John Horner is a 26-year-old plumber who has been accused of stealing a valuable gem known as the blue carbuncle from the jewel-case of the Countess of Morcar. The allegations against him center around this theft, which has drawn significant attention due to the prominence of the Countess and the value of the gem in question.</data>
+    </node>
+    <node id="CATHERINE CUSACK">
+      <data key="d0">CATHERINE CUSACK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Catherine Cusack serves as the waiting-maid for the Countess of Morcar. In this capacity, she plays a significant role in the unfolding events surrounding a robbery. Specifically, she is instrumental in informing Ryder about a blue stone that is linked to the crime. Additionally, Catherine was present to witness the aftermath of the robbery, indicating her proximity to the incident and her potential insights into the details surrounding the event. Her observations and knowledge make her a key f...</data>
+    </node>
+    <node id="THE ASSIZES">
+      <data key="d0">THE ASSIZES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Assizes refer to historical courts that were responsible for trying serious criminal cases, playing a significant role in the legal proceedings that follow investigations. These courts were instrumental in the judiciary system, serving as venues for the adjudication of significant offenses. In particular, The Assizes have been noted as the court proceedings to which the case of John Horner has been referred for further legal action. This indicates that John Horner's case will undergo seriou...</data>
+    </node>
+    <node id="HORNER">
+      <data key="d0">HORNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Horner is a plumber who has been falsely accused of a crime related to the jewel robbery and placed in court proceedings against him.</data>
+    </node>
+    <node id="HOTEL COSMOPOLITAN">
+      <data key="d0">HOTEL COSMOPOLITAN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Hotel Cosmopolitan is a notable hotel that gained attention due to the high-profile robbery involving the Countess of Morcar's jewel. Specifically, it was at this establishment where the Countess lost her valuable blue carbuncle. The incidents associated with the hotel highlight its association with significant criminal events, drawing interest from both the public and law enforcement. The Hotel Cosmopolitan serves as a backdrop for intriguing narratives surrounding loss and theft, cementin...</data>
+    </node>
+    <node id="BLUE CARBUNCLE">
+      <data key="d0">BLUE CARBUNCLE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The blue carbuncle is the stolen gem that belonged to the Countess of Morcar, central to the robbery case.</data>
+    </node>
+    <node id="GAS-LIGHT">
+      <data key="d0">GAS-LIGHT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gas-light is a source of illumination in the market-place where the initial inquiry took place.</data>
+    </node>
+    <edge source="COUNTESS OF MORCAR" target="JOHN HORNER">
+      <data key="d5">16.0</data>
+      <data key="d6">John Horner is a character embroiled in a controversy involving the theft of a valuable gemstone known as the blue carbuncle. He faces accusations of having stolen this particular jewel from the jewel-case of the Countess of Morcar. The incident reportedly took place at the Hotel Cosmopolitan, where the Countess had been staying. The case highlights the tension and intrigue surrounding the Countess as a prominent figure connected to the theft, and John Horner is at the center of the allegations...</data>
+    </edge>
+    <edge source="COUNTESS OF MORCAR" target="RYDER">
+      <data key="d5">7.0</data>
+      <data key="d6">Ryder's actions directly relate to the theft of the Countess's blue stone, which is a pivotal element in the narrative.</data>
+    </edge>
+    <edge source="COUNTESS OF MORCAR" target="HOTEL COSMOPOLITAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The Hotel Cosmopolitan is the location where the Countess lost her blue carbuncle.</data>
+    </edge>
+    <edge source="COUNTESS OF MORCAR" target="CATHERINE CUSACK">
+      <data key="d5">5.0</data>
+      <data key="d6">Catherine Cusack is employed by the Countess of Morcar, which ties her directly to the situation surrounding the stolen blue stone.</data>
+    </edge>
+    <edge source="COUNTESS OF MORCAR" target="BLUE CARBUNCLE">
+      <data key="d5">1.0</data>
+      <data key="d6">The blue carbuncle is the gem that belonged to the Countess of Morcar and was stolen from her</data>
+    </edge>
+    <edge source="RYDER" target="HORNER">
+      <data key="d5">8.0</data>
+      <data key="d6">Ryder attempts to frame Horner for the jewel robbery, leading to Horner's arrest and the central conflict of the case.</data>
+    </edge>
+    <edge source="RYDER" target="CATHERINE CUSACK">
+      <data key="d5">6.0</data>
+      <data key="d6">Catherine Cusack informs Ryder about the blue stone, triggering his involvement in the jewel theft plan.</data>
+    </edge>
+    <edge source="JAMES RYDER" target="JOHN HORNER">
+      <data key="d5">7.0</data>
+      <data key="d6">James Ryder provided evidence against John Horner regarding his presence at the scene of the crime</data>
+    </edge>
+    <edge source="JAMES RYDER" target="CATHERINE CUSACK">
+      <data key="d5">5.0</data>
+      <data key="d6">Catherine Cusack witnessed the aftermath of the robbery after James Ryder raised the alarm</data>
+    </edge>
+    <edge source="JAMES RYDER" target="GAS-LIGHT">
+      <data key="d5">3.0</data>
+      <data key="d6">James Ryder was initially questioned under the light of the gas-light in the market-place</data>
+    </edge>
+    <edge source="JOHN HORNER" target="THE ASSIZES">
+      <data key="d5">6.0</data>
+      <data key="d6">The case against John Horner has been referred to the Assizes for further proceedings</data>
+    </edge>
+  </graph>
+</graphml>

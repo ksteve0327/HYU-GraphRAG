@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="INSPECTOR GREGSON">
+      <data key="d0">INSPECTOR GREGSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">Inspector Gregson is a capable and energetic officer from Scotland Yard, known for his gallant approach to investigations. As a police inspector, he plays a crucial role in law enforcement, particularly in the ongoing investigation into the circumstances surrounding Mr. Garcia's death. Inspector Gregson's investigative skills have gained him recognition, making him a valuable collaborator with renowned detective Sherlock Holmes. In this specific case, Mycroft Holmes intends to reach out to Insp...</data>
+    </node>
+    <node id="INSPECTOR BAYNES">
+      <data key="d0">INSPECTOR BAYNES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">Inspector Baynes is a pivotal character who serves as a colleague to Inspector Gregson within the investigative team. He is a dedicated detective who actively collaborates with Sherlock Holmes and Dr. John Watson during their inquiries, particularly involved in a significant case that revolves around the murder of Mr. Garcia. Baynes is not only a law enforcement officer but also a nuanced investigator marked by his own distinctive investigative techniques.
+
+Characterized by his astuteness, Insp...</data>
+    </node>
+    <node id="MR. GARCIA">
+      <data key="d0">MR. GARCIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Garcia is the deceased individual whose murder is currently under investigation. He was found dead on Oxshott Common, a discovery that has prompted a thorough police inquiry into the circumstances surrounding his death. The investigation seeks to uncover details about the events leading to Mr. Garcia's demise and any potential suspects involved in the case. His death has raised significant concerns within the community, as authorities work diligently to bring clarity to this tragic incident.</data>
+    </node>
+    <node id="JOHN SCOTT ECCLES">
+      <data key="d0">JOHN SCOTT ECCLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">John Scott Eccles is a client seeking advice from Sherlock Holmes regarding his involvement in a potential murder investigation.</data>
+    </node>
+    <node id="THE COOK">
+      <data key="d0">THE COOK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The cook associated with Mr. Garcia's household is characterized by a notable and remarkable appearance. This individual was present in the house during a critical incident involving a commotion between Colonel and Mrs. Barclay. Following the altercation, the cook is suspected of fleeing the scene, raising questions about their potential involvement in the events that transpired. This combination of traits and actions positions the cook as a significant figure within the context of the incident...</data>
+    </node>
+    <node id="MELAS">
+      <data key="d0">MELAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Melas is a character mentioned in relation to being terrorized and possibly in need of rescue in the story.</data>
+    </node>
+    <node id="CARBON MONOXIDE POISONING">
+      <data key="d0">CARBON MONOXIDE POISONING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Carbon monoxide poisoning occurs when Holmes and the others encounter a dangerous atmosphere in the apartment.</data>
+    </node>
+    <node id="POISONOUS EXHALATION">
+      <data key="d0">POISONOUS EXHALATION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Poisonous exhalation is an incident in the narrative that poses a danger to Holmes and the inspector when they investigate the apartment.</data>
+    </node>
+    <node id="MR. SCOTT ECCLES">
+      <data key="d0">MR. SCOTT ECCLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Scott Eccles is a character involved in the investigation of Mr. Garcia's death, who was expected to meet him on the night of the incident.</data>
+    </node>
+    <node id="THE MYRTLES">
+      <data key="d0">THE MYRTLES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Myrtles is described as a large, dark house where important events in the narrative take place.</data>
+    </node>
+    <node id="MELVILLE">
+      <data key="d0">MELVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Melville is a retired brewer and a friend of John Scott Eccles, who hosted him at his house in Kensington.</data>
+    </node>
+    <node id="CONSTABLE WALTERS">
+      <data key="d0">CONSTABLE WALTERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Constable Walters is a police officer who pursued the fugitive connected to the Oxshott Mystery, highlighting his involvement in the case.</data>
+    </node>
+    <node id="CONSTABLE DOWNING">
+      <data key="d0">CONSTABLE DOWNING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Constable Downing is a police officer who was involved in the capture of the suspect in the Oxshott Mystery.</data>
+    </node>
+    <node id="THE SERVANT">
+      <data key="d0">THE SERVANT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The servant associated with Mr. Garcia is suspected of involvement in the murder as he fled on the same night Mr. Garcia was killed.</data>
+    </node>
+    <node id="OXSHOTT COMMON">
+      <data key="d0">OXSHOTT COMMON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Oxshott Common is a location where Mr. Garcia was found dead, described as a lonely area nearly a mile from his home.</data>
+    </node>
+    <edge source="INSPECTOR GREGSON" target="MR. GARCIA">
+      <data key="d5">9.0</data>
+      <data key="d6">Inspector Gregson is investigating the death of Mr. Garcia, who was found dead under suspicious circumstances.</data>
+    </edge>
+    <edge source="INSPECTOR GREGSON" target="JOHN SCOTT ECCLES">
+      <data key="d5">9.0</data>
+      <data key="d6">John Scott Eccles is questioned by Inspector Gregson as part of the investigation into Aloysius Garcia's death</data>
+    </edge>
+    <edge source="INSPECTOR GREGSON" target="CARBON MONOXIDE POISONING">
+      <data key="d5">8.0</data>
+      <data key="d6">Gregson also faces the threat of carbon monoxide poisoning in the apartment</data>
+    </edge>
+    <edge source="INSPECTOR GREGSON" target="POISONOUS EXHALATION">
+      <data key="d5">8.0</data>
+      <data key="d6">Inspector Gregson is present and affected by the poisonous exhalation during the investigation</data>
+    </edge>
+    <edge source="INSPECTOR GREGSON" target="MELAS">
+      <data key="d5">6.0</data>
+      <data key="d6">Gregson is part of the investigation involving Melas</data>
+    </edge>
+    <edge source="INSPECTOR GREGSON" target="MR. SCOTT ECCLES">
+      <data key="d5">6.0</data>
+      <data key="d6">Inspector Gregson and Mr. Scott Eccles are connected through the investigation concerning Mr. Garcia's death.</data>
+    </edge>
+    <edge source="INSPECTOR GREGSON" target="THE MYRTLES">
+      <data key="d5">6.0</data>
+      <data key="d6">Gregson is investigating events happening at The Myrtles</data>
+    </edge>
+    <edge source="INSPECTOR BAYNES" target="JOHN SCOTT ECCLES">
+      <data key="d5">9.0</data>
+      <data key="d6">John Scott Eccles is questioned by Inspector Baynes alongside Inspector Gregson regarding the events leading to Garcia's death</data>
+    </edge>
+    <edge source="INSPECTOR BAYNES" target="MR. GARCIA">
+      <data key="d5">8.0</data>
+      <data key="d6">Inspector Baynes is investigating the murder of Mr. Garcia, making a direct connection between the two</data>
+    </edge>
+    <edge source="INSPECTOR BAYNES" target="CONSTABLE WALTERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Inspector Baynes directed the investigation which involved Constable Walters pursuing the suspect related to the Oxshott Mystery</data>
+    </edge>
+    <edge source="INSPECTOR BAYNES" target="CONSTABLE DOWNING">
+      <data key="d5">6.0</data>
+      <data key="d6">Inspector Baynes oversaw the investigation efforts that led to Constable Downing capturing the suspect</data>
+    </edge>
+    <edge source="MR. GARCIA" target="OXSHOTT COMMON">
+      <data key="d5">17.0</data>
+      <data key="d6">Mr. Garcia was discovered deceased on Oxshott Common, creating a prominent geographical connection to the ongoing murder investigation. The circumstances surrounding his death have drawn immediate attention to the location, as it serves as a pivotal site in understanding the events leading up to and including the tragic incident. The confirmation of Mr. Garcia’s body being found at Oxshott Common firmly establishes the area as a critical component of the murder case, underscoring its relevance ...</data>
+    </edge>
+    <edge source="MR. GARCIA" target="MR. SCOTT ECCLES">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Scott Eccles had an appointment with Mr. Garcia on the night of his death, indicated by the letter found in Garcia's pocket.</data>
+    </edge>
+    <edge source="MR. GARCIA" target="THE COOK">
+      <data key="d5">7.0</data>
+      <data key="d6">The cook fled after Mr. Garcia's murder, suggesting his potential involvement in the crime</data>
+    </edge>
+    <edge source="MR. GARCIA" target="THE SERVANT">
+      <data key="d5">7.0</data>
+      <data key="d6">The servant's fleeing on the night of Mr. Garcia's murder suggests potential participation in the crime</data>
+    </edge>
+    <edge source="JOHN SCOTT ECCLES" target="MELVILLE">
+      <data key="d5">6.0</data>
+      <data key="d6">Melville is a friend of John Scott Eccles, having hosted him and introduced him to Aloysius Garcia</data>
+    </edge>
+    <edge source="THE COOK" target="CONSTABLE WALTERS">
+      <data key="d5">5.0</data>
+      <data key="d6">Constable Walters pursued the cook after the murder of Mr. Garcia as part of the police investigation</data>
+    </edge>
+    <edge source="THE COOK" target="CONSTABLE DOWNING">
+      <data key="d5">5.0</data>
+      <data key="d6">Constable Downing was involved in capturing the cook, who is connected to the murder case</data>
+    </edge>
+    <edge source="MELAS" target="POISONOUS EXHALATION">
+      <data key="d5">1.0</data>
+      <data key="d6">Melas is potentially in danger because of the poisonous exhalation in the apartment</data>
+    </edge>
+    <edge source="MELAS" target="CARBON MONOXIDE POISONING">
+      <data key="d5">1.0</data>
+      <data key="d6">Melas is indirectly involved as the incident poses a threat to him, prompting Holmes to act</data>
+    </edge>
+  </graph>
+</graphml>

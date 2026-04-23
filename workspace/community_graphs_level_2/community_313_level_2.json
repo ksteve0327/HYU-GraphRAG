@@ -1,0 +1,91 @@
+{
+  "community": 313,
+  "level": 2,
+  "parent": 46,
+  "size": 6,
+  "title": "Van Jansen and the Utrecht Mystery",
+  "summary": "This community revolves around the mysterious case associated with Van Jansen, a historical figure linked to a murder investigation in 1934 Utrecht. The entities involved include the Guion Steamship Company, E. J. Drebber, and various items related to Van Jansen that are significant to understanding his identity and the circumstances of his death.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "VAN JANSEN",
+      "label": "VAN JANSEN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Van Jansen is a notable character referenced in the works of Sherlock Holmes, tied to a previous murder case that captured the attention of the famed detective. The association with Holmes indicates that Van Jansen was involved in a significant investigation, although the details of his involvement and the nature of the murder remain unspecified in the available descriptions. \n\nAdditionally, Van Jansen is identified as a deceased individual connected to a mysterious case that took place in 1934..."
+    },
+    {
+      "id": "E. J. DREBBER",
+      "label": "E. J. DREBBER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "E. J. Drebber is a person mentioned whose name appears on letters found in the pockets of the deceased Van Jansen."
+    },
+    {
+      "id": "GUION STEAMSHIP COMPANY",
+      "label": "GUION STEAMSHIP COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Guion Steamship Company is a business that sent letters to E. J. Drebber and Joseph Stangerson regarding the sailing of their boats from Liverpool."
+    },
+    {
+      "id": "BLOOD-RED LETTERS",
+      "label": "BLOOD-RED LETTERS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The discovery of the blood-red letters scrawled on the wall is a significant event in the investigation, indicating a potential clue related to the murder."
+    },
+    {
+      "id": "ALBERT CHAIN",
+      "label": "ALBERT CHAIN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gold Albert chain is an item found among Van Jansen's belongings that may relate to his identity or background."
+    },
+    {
+      "id": "GOLD WATCH",
+      "label": "GOLD WATCH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gold watch discovered in Van Jansen's pockets is another item that could provide insights into his life or circumstances before death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GUION STEAMSHIP COMPANY",
+      "target": "VAN JANSEN",
+      "weight": 7.0,
+      "description": "Letters from the Guion Steamship Company were found in Van Jansen's pockets, indicating he was likely a customer or had some business with them"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "BLOOD-RED LETTERS",
+      "weight": 6.0,
+      "description": "The blood-red letters may relate to the circumstances surrounding Van Jansen’s death, suggesting they are evidence in the investigation"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "E. J. DREBBER",
+      "weight": 5.0,
+      "description": "Van Jansen had items belonging to E. J. Drebber, indicating a connection possibly through correspondence or business"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "ALBERT CHAIN",
+      "weight": 4.0,
+      "description": "The Albert chain found with Van Jansen may belong to him, indicating aspects of his identity"
+    },
+    {
+      "source": "VAN JANSEN",
+      "target": "GOLD WATCH",
+      "weight": 1.0,
+      "description": "The gold watch found in the possession of Van Jansen is significant as it belonged to him, potentially hinting at his lifestyle"
+    }
+  ]
+}

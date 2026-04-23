@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HELEN">
+      <data key="d0">HELEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Helen is the sister of the narrator, who dies under mysterious circumstances, expressing terror before her death.</data>
+    </node>
+    <node id="SPECKLED BAND">
+      <data key="d0">SPECKLED BAND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Speckled Band is a reference to the mysterious event surrounding Helen's death, indicated by her final words.</data>
+    </node>
+    <node id="COUNTY CORONER">
+      <data key="d0">COUNTY CORONER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The county coroner is responsible for investigating Helen's death, attempting to determine its cause.</data>
+    </node>
+    <node id="NIGHT-DRESS">
+      <data key="d0">NIGHT-DRESS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The night-dress worn by Helen when she was found, indicating she was unprepared for any danger.</data>
+    </node>
+    <edge source="HELEN" target="COUNTY CORONER">
+      <data key="d5">7.0</data>
+      <data key="d6">The county coroner examined Helen's death to determine if any foul play was involved</data>
+    </edge>
+    <edge source="HELEN" target="SPECKLED BAND">
+      <data key="d5">1.0</data>
+      <data key="d6">Helen's last words were about the "speckled band," suggesting a direct connection between her death and this event</data>
+    </edge>
+    <edge source="HELEN" target="NIGHT-DRESS">
+      <data key="d5">1.0</data>
+      <data key="d6">Helen was found in her night-dress when she died, symbolizing her vulnerability</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,185 @@
+{
+  "community": 336,
+  "level": 2,
+  "parent": 74,
+  "size": 11,
+  "title": "Camford Community: Professor Presbury and His Circle",
+  "summary": "The Camford Community revolves around significant figures such as Professor Presbury and his wolfhound Roy, whose behavior has prompted an investigation led by Sherlock Holmes. The relationships among Professor Presbury, his family, and associates highlight serious concerns about behavior and memory issues, creating a complex web of intrigue and potential ramifications for those involved.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PROFESSOR PRESBURY",
+      "label": "PROFESSOR PRESBURY",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 4,
+      "description": "Professor Presbury is a notable physiologist and well-respected scientist within the academic community, known for his significant contributions to the field. His reputation has been somewhat overshadowed by a peculiar case involving his dog, which has drawn the attention of the famous detective Sherlock Holmes. This unusual situation, along with Presbury's own erratic behavior, has piqued the interest of Holmes and his companion Dr. Watson, leading them to investigate further.\n\nDespite his sta..."
+    },
+    {
+      "id": "ROY",
+      "label": "ROY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Roy is a wolfhound owned by Professor Presbury, and his behavior has sparked concern and prompted an investigation by Holmes. This affectionate dog, cherished by his owner, exhibited actions that ultimately led to his banishment due to rising questions about his conduct. Specifically, Roy is noted for barking furiously at night, coinciding with strange occurrences that have raised alarm among the professor's family and neighbors. Furthermore, Roy is also recognized as the canine companion of Ed..."
+    },
+    {
+      "id": "CAMFORD",
+      "label": "CAMFORD",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 6,
+      "description": "Camford is a prominent university town known for its academic excellence and as the residence of the esteemed Professor Presbury, a renowned physiologist integral to both the academic and scientific communities. This town is characterized by its connections to important figures in science and education, establishing a rich intellectual environment.\n\nIn addition to its academic reputation, Camford is set to be the site of a significant event scheduled for the upcoming Tuesday, indicating its dyn..."
+    },
+    {
+      "id": "TREVOR BENNET",
+      "label": "TREVOR BENNET",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Trevor Bennett is the professional assistant to Professor Presbury and is engaged to Presbury's daughter, Edith"
+    },
+    {
+      "id": "ALICE MORPHY",
+      "label": "ALICE MORPHY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alice Morphy is the daughter of Professor Morphy and is engaged to Professor Presbury"
+    },
+    {
+      "id": "EDITH",
+      "label": "EDITH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Edith is the daughter of Professor Presbury"
+    },
+    {
+      "id": "MR. BENNETT",
+      "label": "MR. BENNETT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Bennett is a client who seeks the assistance of Holmes regarding a delicate matter involving Professor Presbury"
+    },
+    {
+      "id": "DATE SEPTEMBER 5TH",
+      "label": "DATE SEPTEMBER 5TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "September 5th is a significant date mentioned in the context of Professor Presbury's memory issues related to the case."
+    },
+    {
+      "id": "DATE AUGUST 26TH",
+      "label": "DATE AUGUST 26TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "August 26th is referenced as a date of excitement which is relevant to Professor Presbury's memory issues."
+    },
+    {
+      "id": "IVY-COVERED WALL",
+      "label": "IVY-COVERED WALL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A wall at the professor's house that is covered with ivy, significant in the professor's climbing behavior observed by Holmes and Watson."
+    },
+    {
+      "id": "BOHEMIAN DEALER",
+      "label": "BOHEMIAN DEALER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Bohemian dealer in London is noted as representing someone in Prague and is associated with Professor Presbury's suspicious activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PROFESSOR PRESBURY",
+      "target": "EDITH",
+      "weight": 10.0,
+      "description": "Professor Presbury is the father of Edith"
+    },
+    {
+      "source": "TREVOR BENNET",
+      "target": "PROFESSOR PRESBURY",
+      "weight": 8.0,
+      "description": "Trevor Bennett is the professional assistant to Professor Presbury and lives under his roof"
+    },
+    {
+      "source": "TREVOR BENNET",
+      "target": "ALICE MORPHY",
+      "weight": 7.0,
+      "description": "Trevor Bennett is engaged to Alice Morphy, the daughter of Professor Morphy"
+    },
+    {
+      "source": "PROFESSOR PRESBURY",
+      "target": "ROY",
+      "weight": 6.0,
+      "description": "Roy is Presbury's wolfhound and the center of the investigation regarding his aggressive behavior"
+    },
+    {
+      "source": "PROFESSOR PRESBURY",
+      "target": "ALICE MORPHY",
+      "weight": 6.0,
+      "description": "Professor Presbury is engaged to Alice Morphy, the daughter of his colleague"
+    },
+    {
+      "source": "DATE SEPTEMBER 5TH",
+      "target": "PROFESSOR PRESBURY",
+      "weight": 6.0,
+      "description": "The date September 5th may have a direct impact on Professor Presbury's memory issues as alluded to in their investigation"
+    },
+    {
+      "source": "EDITH",
+      "target": "ALICE MORPHY",
+      "weight": 5.0,
+      "description": "Edith is the daughter of Professor Presbury and is indirectly affected by the engagement of her father to Alice Morphy"
+    },
+    {
+      "source": "MR. BENNETT",
+      "target": "PROFESSOR PRESBURY",
+      "weight": 5.0,
+      "description": "Mr. Bennett is concerned about the behavior and actions of Professor Presbury, indicating a close personal connection"
+    },
+    {
+      "source": "CAMFORD",
+      "target": "PROFESSOR PRESBURY",
+      "weight": 5.0,
+      "description": "Professor Presbury works at Camford university, which is relevant to the investigation"
+    },
+    {
+      "source": "PROFESSOR PRESBURY",
+      "target": "BOHEMIAN DEALER",
+      "weight": 5.0,
+      "description": "Professor Presbury has secret correspondence with a Bohemian dealer in London, indicating a connection to his actions"
+    },
+    {
+      "source": "PROFESSOR PRESBURY",
+      "target": "CAMFORD",
+      "weight": 1.0,
+      "description": "Professor Presbury is associated with Camford as a famous physiologist, indicating his professional background"
+    },
+    {
+      "source": "TREVOR BENNET",
+      "target": "MR. BENNETT",
+      "weight": 1.0,
+      "description": "Trevor Bennett is mentioned as a client discussing the situation with Mr. Bennett, indicating they are involved in the same matter"
+    },
+    {
+      "source": "DATE AUGUST 26TH",
+      "target": "PROFESSOR PRESBURY",
+      "weight": 1.0,
+      "description": "August 26th is mentioned by Holmes as a period of excitement that could relate to Professor Presbury's memory issues"
+    },
+    {
+      "source": "PROFESSOR PRESBURY",
+      "target": "IVY-COVERED WALL",
+      "weight": 1.0,
+      "description": "Professor Presbury climbs the ivy-covered wall, demonstrating unusual behavior that is under observation"
+    }
+  ]
+}

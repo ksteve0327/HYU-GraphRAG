@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Study and the Death of Willoughby Smith</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 612 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community centers around the study, a pivotal location connected to the mysterious death of Willoughby Smith. The relationships between the study, the key entities involved in the investigation such as Inspector Martin and the village policeman, and the ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1373.06" y1="754.20" x2="1109.88" y2="574.15" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="856.76" y1="390.04" x2="1109.88" y2="574.15" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1710.00" y1="810.45" x2="1373.06" y2="754.20" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="838.90" y1="180.00" x2="856.76" y2="390.04" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1526.91" y1="1210.00" x2="1373.06" y2="754.20" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="856.76" y1="390.04" x2="90.00" y2="213.94" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>STUDY | GEO | degree 12 | The study serves as a pivotal location within the narrative, encompassing several significant events and details that contribute to its importance to the storyline. This room is situated in the character&#x27;s house and features a large writing-table, indicative of its sparse furnishings. It is where a bloodstained figure emerges during a crucial event, hinting at the drama that unfolds within its confines. Notably, the study is the scene of a confrontation with Ted Baldwin, suggesting it is a set....</title><circle cx="1109.88" cy="574.15" r="18.07" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DEATH OF WILLOUGHBY SMITH | EVENT | degree 5 | The incident involving the death of Willoughby Smith, characterized by a deep wound in his neck and subsequent investigation.</title><circle cx="1373.06" cy="754.20" r="14.39" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MARTIN | PERSON | degree 3 | Inspector Martin is an investigator involved in the case concerning a deadly incident in a study.</title><circle cx="856.76" cy="390.04" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BULLET | EVENT | degree 1 | The entity &quot;BULLET&quot; is central to the narrative surrounding a tragic shooting incident. A bullet was utilized in the event that led to the death of the squire and injuries sustained by his wife. This incident marks a significant turning point within the story, emphasizing the seriousness of the violence depicted. Furthermore, the bullets fired by a woman into Milverton are pivotal as they signify the climactic moment of his murder, reinforcing the narrative&#x27;s tension and highlighting the emotio...</title><circle cx="90.00" cy="213.94" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GARDEN PATH | GEO | degree 1 | The &quot;GARDEN PATH&quot; refers to a specific location that plays a crucial role in the investigation surrounding the death of Willoughby Smith. It is described as a potential route utilized by the murderer for both entering and exiting the crime scene. Investigators are particularly focused on this garden path while seeking any traces that may provide insights relating to the presence of a woman, believed to be connected to the case. The significance of the garden path in the investigation is undersc...</title><circle cx="1710.00" cy="810.45" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>IVORY HANDLE KNIFE | EVENT | degree 1 | The ivory handle knife is the instrument that inflicted the fatal wound on Willoughby Smith.</title><circle cx="1526.91" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>VILLAGE POLICEMAN | PERSON | degree 1 | The village policeman is a member of law enforcement who is present at the scene of the incident.</title><circle cx="838.90" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1132.95" y="578.15" class="label">STUDY</text><text x="1392.45" y="758.20" class="label">DEATH OF WILLOUGHBY SMI...</text><text x="875.16" y="394.04" class="label">MARTIN</text></g>
+</svg>

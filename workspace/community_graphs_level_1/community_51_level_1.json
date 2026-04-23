@@ -1,0 +1,49 @@
+{
+  "community": 51,
+  "level": 1,
+  "parent": 0,
+  "size": 3,
+  "title": "Sophy Anderson and the Camberwell Poisoning Case",
+  "summary": "This community centers around the relationships between the British barque Sophy Anderson, the notable Camberwell poisoning case, and the Island of Uffa. The connections hint at maritime themes and detective work, revealing the narrative complexity of the involved entities.",
+  "rank": 5.0,
+  "nodes": [
+    {
+      "id": "SOPHY ANDERSON",
+      "label": "SOPHY ANDERSON",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The British barque \"Sophy Anderson\" is mentioned in a case that was lost and potentially involved in maritime matters."
+    },
+    {
+      "id": "CAMBERWELL POISONING CASE",
+      "label": "CAMBERWELL POISONING CASE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Camberwell poisoning case is a notable case that Sherlock Holmes investigated, notable for its peculiar deduction involving a winding watch."
+    },
+    {
+      "id": "ISLAND OF UFFA",
+      "label": "ISLAND OF UFFA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The island of Uffa is mentioned in the narrative and is associated with the adventures of the Grice Patersons."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SOPHY ANDERSON",
+      "target": "CAMBERWELL POISONING CASE",
+      "weight": 4.0,
+      "description": "The case of the lost British barque \"Sophy Anderson\" is part of the exploration of the details surrounding the Camberwell poisoning case"
+    },
+    {
+      "source": "ISLAND OF UFFA",
+      "target": "SOPHY ANDERSON",
+      "weight": 1.0,
+      "description": "The adventures of the Grice Patersons are linked to the case involving the Sophy Anderson, indicating maritime geographical connections in the storyline"
+    }
+  ]
+}

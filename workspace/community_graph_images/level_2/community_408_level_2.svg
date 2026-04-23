@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Holmes Investigation Community Dynamics</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 408 · Original size 9 · Nodes 9 · Edges 8</text>
+  <text x="82" y="160" class="summary">The community surrounding the Sherlock Holmes narrative consists of key figures engaged in intricate investigations, particularly the tension-filled dynamics between characters like Lord Cantlemere and Holmes, peer relationships influenced by investigations, ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1288.29" y1="771.71" x2="1009.31" y2="576.68" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1218.32" y1="451.44" x2="1009.31" y2="576.68" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="637.39" y1="584.40" x2="1009.31" y2="576.68" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1288.29" y1="771.71" x2="1710.00" y2="796.89" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1288.29" y1="771.71" x2="1347.02" y2="1006.91" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1347.02" y1="1006.91" x2="1419.74" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="1098.05" y1="180.00" x2="1009.31" y2="576.68" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1009.31" y1="576.68" x2="90.00" y2="422.19" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>MR. HOLMES | PERSON | degree 36 | Mr. Holmes refers to Sherlock Holmes, the iconic fictional detective created by Arthur Conan Doyle, renowned for his exceptional investigative skills and sharp intellect. Mr. Holmes is characterized by his extraordinary insight into complex cases, often involving the recovery of vital documents or the resolution of perplexing mysteries. His analytical methods and logical reasoning set him apart, as he employs keen observational skills to uncover truths that others might overlook. Throughout hi....</title><circle cx="1009.31" cy="576.68" r="25.17" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE PREMIER | PERSON | degree 3 | The Premier is a central character in the story who is engaged in a critical diplomatic exchange with Mr. Holmes.</title><circle cx="1288.29" cy="771.71" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD CANTLEMERE | PERSON | degree 3 | Lord Cantlemere is a prominent character associated with the Crown diamond case, characterized by his disapproval and skepticism towards Sherlock Holmes and his investigative methods. As an eminent peer, Lord Cantlemere has a distinguished background, having held significant official duties and representing high interests within society. His skepticism is evident in his public expressions of disbelief about Mr. Holmes’s capabilities, particularly when he is perplexed to discover that the Mazari...</title><circle cx="1218.32" cy="451.44" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD MERROW | PERSON | degree 2 | Lord Merrow is a character referenced in a letter within the context of the narrative, likely related to a diplomatic or governmental matter.</title><circle cx="1347.02" cy="1006.91" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. WHITE MASON | PERSON | degree 2 | Mr. White Mason is a notable character involved in a complex investigation, where he plays a crucial role in shedding light on various details surrounding the case. As a country detective, he possesses a wealth of knowledge that aids in understanding the intricacies of the situation. However, his experience is juxtaposed with a sense of bewilderment towards the unconventional methods employed by the legendary detective, Sherlock Holmes. This contrast highlights both Mr. White Mason&#x27;s competent ...</title><circle cx="637.39" cy="584.40" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SIR CHARLES HARDY | PERSON | degree 1 | Sir Charles Hardy is mentioned in a report linked to the diplomatic exchanges between entities.</title><circle cx="1419.74" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD FLOWERS | PERSON | degree 1 | Lord Flowers is mentioned in a note within a diplomatic context, suggesting a role in governance or diplomacy.</title><circle cx="1710.00" cy="796.89" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. AMES | PERSON | degree 1 | Mr. Ames is associated with the Manor House, who interacted with Holmes during his visit and is part of the investigation.</title><circle cx="1098.05" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WAYSSIDE PUBLIC-HOUSE | GEO | degree 1 | A location where Holmes and Watson stopped before reaching the Copper Beeches to investigate the kidnapping case.</title><circle cx="90.00" cy="422.19" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1039.48" y="580.68" class="label">MR. HOLMES</text><text x="1306.69" y="775.71" class="label">THE PREMIER</text><text x="1237.71" y="455.44" class="label">LORD CANTLEMERE</text><text x="655.79" y="588.40" class="label">MR. WHITE MASON</text></g>
+</svg>

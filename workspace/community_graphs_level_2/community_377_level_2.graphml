@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VICTOR">
+      <data key="d0">VICTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Victor is the son of Mr. Trevor, who is a governor. During a conversation where Holmes makes deductions, Victor is present and keenly observes his father's reactions. He exhibits a deep concern for his father's well-being, particularly regarding the influence exerted by Hudson on their household. This dual role as both a son and a governor's offspring highlights Victor's involvement in the dynamics of his family and the potential impact of external relationships on their lives. His observations...</data>
+    </node>
+    <node id="GOVERNOR">
+      <data key="d0">GOVERNOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The governor is Victor's father, who has experienced a significant decline in health and morale due to the troubling influence of Hudson.</data>
+    </node>
+    <node id="FORDERBRIDGE">
+      <data key="d0">FORDERBRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fordingbridge is the location from where a significant letter arrived, marking an important event in the narrative regarding the governor's state.</data>
+    </node>
+    <edge source="VICTOR" target="GOVERNOR">
+      <data key="d5">8.0</data>
+      <data key="d6">Victor is the son of the governor, expressing concern for his father's troubled state due to Hudson's influence.</data>
+    </edge>
+    <edge source="GOVERNOR" target="FORDERBRIDGE">
+      <data key="d5">1.0</data>
+      <data key="d6">The governor received a letter from Fordingbridge, implying a critical moment that affects his mental state and the unfolding events.</data>
+    </edge>
+  </graph>
+</graphml>

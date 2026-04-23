@@ -1,0 +1,119 @@
+{
+  "community": 564,
+  "level": 2,
+  "parent": 221,
+  "size": 8,
+  "title": "Princetown and the Mystery of Selden",
+  "summary": "The community centers around Princetown, a significant location tied to the investigation of a missing convict, Selden. The entities within this narrative—Holmes, Barrymore, and Selden—intertwine through their roles in the events revolving around criminal activity and the repercussions of Selden's escape, indicating a complex relationship fueled by mystery and tension.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BARRYMORE",
+      "label": "BARRYMORE",
+      "type": "PERSON",
+      "degree": 29,
+      "frequency": 17,
+      "description": "Barrymore is a significant character in the narrative surrounding Sir Charles Baskerville's mysterious death and the events that follow. He serves as the butler of Baskerville Hall, where he has dutifully served the Baskerville family, exhibiting a respectable demeanor characterized by his full black beard. In this role, Barrymore is responsible for overseeing the household and its functions, and he possesses considerable knowledge about the family's history and the estate itself.\n\nHis involvem..."
+    },
+    {
+      "id": "SELEN",
+      "label": "SELEN",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 5,
+      "description": "Selden is a pivotal character in the ongoing narrative, central to the investigation concerning a mysterious stranger and the death of Sir Charles. He is identified as an escaped convict from Princetown, which adds a layer of complexity to his portrayal. His death, which occurred on the moor, is reported to have significant implications for the case, making him a person of interest in the unfolding events. Additionally, Selden's connection to Sir Charles is emphasized, as he is mentioned in rel..."
+    },
+    {
+      "id": "BARONET",
+      "label": "BARONET",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "The Baronet is a character woven into a narrative featuring themes of mystery and intrigue. He is involved in investigating a conspiracy linked to a mysterious signal that is transmitted at night, which adds an element of suspense to the storyline. The Baronet's noble status is reflective of the social dynamics present in the tale, highlighting the significance of class and position in the unfolding events.\n\nResiding in Baskerville Hall, the Baronet is characterized as an unnamed nobleman who p..."
+    },
+    {
+      "id": "PRINCETOWN",
+      "label": "PRINCETOWN",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Princetown is a significant location linked to various events, particularly concerning a missing convict. It serves as a critical point of interest in the investigation surrounding this incident. Authorities have been advised to notify the situation in Princetown, emphasizing its relevance in the case.\n\nAdditionally, Princetown is associated with Holmes, who has sent a report from this location regarding the ongoing investigation. This highlights Princetown's role not only as a geographical mar..."
+    },
+    {
+      "id": "BLACKNESS OF THE MOOR",
+      "label": "BLACKNESS OF THE MOOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The blackness of the moor is a geographical feature that adds to the eerie setting where Barrymore is seen acting suspiciously."
+    },
+    {
+      "id": "BOX-ROOM",
+      "label": "BOX-ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The box-room is a location within the setting where significant activities take place, influencing the dynamics between the characters."
+    },
+    {
+      "id": "CLEFT TOR",
+      "label": "CLEFT TOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cleft Tor is a geographical feature mentioned as the location where Selden may be hiding."
+    },
+    {
+      "id": "THE NIGHT",
+      "label": "THE NIGHT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The events described take place during a dark and windy night, creating a tense atmosphere for the characters involved."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARRYMORE",
+      "target": "SELEN",
+      "weight": 21.0,
+      "description": "In the narrative involving the characters Barrymore and Selden, the two individuals share a significant connection marked by Barrymore's assistance and support for Selden. Barrymore plays a pivotal role in facilitating Selden's escape, as he provides clothing that enables Selden to evade capture. This act establishes a bond of loyalty and trust between the two characters amidst a tense backdrop.\n\nAdditionally, Barrymore demonstrates his commitment to Selden's well-being by relaying critical inf..."
+    },
+    {
+      "source": "SELEN",
+      "target": "PRINCETOWN",
+      "weight": 8.0,
+      "description": "Selden escaped from Princetown, making it a key location in the narrative"
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "BARONET",
+      "weight": 7.0,
+      "description": "Barrymore is the butler serving the Baronet and is involved in a secretive matter concerning a signal he is sending at night"
+    },
+    {
+      "source": "BOX-ROOM",
+      "target": "BARRYMORE",
+      "weight": 5.0,
+      "description": "Barrymore's presence in the box-room suggests a secretive behavior tied to the character's motivations in the storyline."
+    },
+    {
+      "source": "BARRYMORE",
+      "target": "BLACKNESS OF THE MOOR",
+      "weight": 4.0,
+      "description": "Barrymore's actions in the midst of the blackness of the moor indicate a secretive and possibly ominous intent related to the geography."
+    },
+    {
+      "source": "CLEFT TOR",
+      "target": "SELEN",
+      "weight": 3.0,
+      "description": "Selden is believed to be hiding near Cleft Tor, making it a focal point for the search."
+    },
+    {
+      "source": "THE NIGHT",
+      "target": "SELEN",
+      "weight": 1.0,
+      "description": "The events of the night are critical as they involve the attempt to capture Selden while he is hiding."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "community": 227,
+  "level": 1,
+  "parent": 24,
+  "size": 12,
+  "title": "Henderson and High Gable Community Investigation",
+  "summary": "The community surrounding High Gable and its key figures revolves around complex interpersonal relationships and a significant legal intrigue. Mr. Henderson, along with Miss Burnet and other individuals linked to High Gable, highlight connections that lead to an ongoing investigation into a murder case. This intertwined web of characters and their relationships to the notable events at High Gable and Wisteria Lodge sheds light on the dynamics at play in this community.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MISS BURNET",
+      "label": "MISS BURNET",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Miss Burnet is a pivotal figure in the investigation conducted by Sherlock Holmes and Dr. John Watson. She serves as the governess to the Henderson children, providing her with a unique insight into the household dynamics and the events that have unfolded within it. As an Englishwoman of approximately forty years of age, Miss Burnet’s role transcends that of a mere caretaker; she is central to understanding the mysterious circumstances surrounding the Henderson family. Her experience and perspe..."
+    },
+    {
+      "id": "HENDERSON",
+      "label": "HENDERSON",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Henderson, also known as Don Murillo, is a complex character characterized by his wealth and frequent travels. He resides at High Gable, where he is recognized for his peculiar household dynamics that set him apart from others. Additionally, he holds the title of the Tiger of San Pedro, serving as a significant antagonist within the narrative. This juxtaposition of his affluent lifestyle and antagonistic role adds depth to his character, revealing the multifaceted nature of Henderson's interact..."
+    },
+    {
+      "id": "HIGH GABLE",
+      "label": "HIGH GABLE",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 4,
+      "description": "High Gable is a notable old Jacobean grange located near the site of the tragic events involving a character named Garcia. The house is distinctive for its curious inhabitants and serves as the residence of Henderson and his household. This English country house is marked by a large staff and intricate family dynamics, which contribute to its unique atmosphere.\n\nMoreover, High Gable plays a central role in a legal case surrounding the murder of Garcia, indicating its significance beyond just be..."
+    },
+    {
+      "id": "MR. HENDERSON",
+      "label": "MR. HENDERSON",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mr. Henderson is the owner of High Gable, a property characterized by its curious nature, suggesting that he is a man likely involved in unusual adventures. His interests and activities remain somewhat enigmatic, indicating that he may engage in pursuits that others might find unconventional. Furthermore, Mr. Henderson's name appears in a telegram that hints at a potential connection to events or activities surrounding Wisteria Lodge. This suggests that he may have relevance in a broader contex..."
+    },
+    {
+      "id": "SAN PEDRO",
+      "label": "SAN PEDRO",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "San Pedro is a location known for its tumultuous history, particularly under the tyrannical rule of dictator Juan Murillo. The area has been marked by significant violence and oppression, leading to widespread suffering, torture, and death among its inhabitants. This dark legacy is closely tied to Don Murillo, whose brutal governing style has left a lasting impact on the region’s reputation.\n\nAlongside this historical context, San Pedro has also been characterized in some descriptions as a site..."
+    },
+    {
+      "id": "CHILDREN",
+      "label": "CHILDREN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Children are an integral part of the caravan, symbolizing family units that are embarking on a journey toward a new life in the West. This indicates that families are seeking opportunities and safety in this new territory, highlighting the importance of children within these familial structures during times of transition and hardship. Additionally, the term \"children\" is specifically referenced in the context of a soldier, who is observed to have at least two offspring. This suggests a personal..."
+    },
+    {
+      "id": "JOHN WARNER",
+      "label": "JOHN WARNER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "John Warner is a former gardener of High Gable who has insights into the household's secrets after being dismissed by Henderson."
+    },
+    {
+      "id": "MR. LUCAS",
+      "label": "MR. LUCAS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Lucas is described as Henderson's wily and suave secretary, potentially linked to the mysteries surrounding Garcia's death."
+    },
+    {
+      "id": "THE GAPS",
+      "label": "THE GAPS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The phrase \"the gaps are closing\" indicates the progression of the investigation into Miss Burnet's situation and the actions being taken to apprehend Henderson."
+    },
+    {
+      "id": "VILLAGE GOSSIP",
+      "label": "VILLAGE GOSSIP",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Village gossip is a collection of rumors and conversations that provided insights into Henderson's household and the dynamics within it."
+    },
+    {
+      "id": "CENTRAL AMERICA",
+      "label": "CENTRAL AMERICA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Central America is a geographic region that has experienced significant historical turmoil, notably marked by the tyranny of Don Murillo, which led to widespread civil unrest. This civil strife reflects the broader challenges faced by the region’s countries, as they navigated political instability and authoritarian rule. \n\nIn addition to its historical struggles, Central America is also notable for the story of Rodger Baskerville, who sought refuge in the region after fleeing from underlying th..."
+    },
+    {
+      "id": "GUILDHORD ASSIZES",
+      "label": "GUILDHORD ASSIZES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Guildford Assizes is the legal event mentioned where the case regarding the conspiracy and murder may be tried."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. HENDERSON",
+      "target": "HIGH GABLE",
+      "weight": 9.0,
+      "description": "Mr. Henderson is the owner of High Gable, which is central to the investigation and linked to Garcia's death."
+    },
+    {
+      "source": "HENDERSON",
+      "target": "CHILDREN",
+      "weight": 8.0,
+      "description": "Henderson is the father of the two daughters who make up his immediate family."
+    },
+    {
+      "source": "HENDERSON",
+      "target": "MISS BURNET",
+      "weight": 8.0,
+      "description": "Miss Burnet is the governess to Henderson's children, forming a crucial link between him and the children in the household."
+    },
+    {
+      "source": "HENDERSON",
+      "target": "SAN PEDRO",
+      "weight": 8.0,
+      "description": "Henderson (Don Murillo) is known for his tyrannical rule over San Pedro"
+    },
+    {
+      "source": "HIGH GABLE",
+      "target": "GUILDHORD ASSIZES",
+      "weight": 7.0,
+      "description": "The legal proceedings concerning the events surrounding Garcia will take place at the Guildford Assizes involving the tenants of High Gable."
+    },
+    {
+      "source": "HENDERSON",
+      "target": "HIGH GABLE",
+      "weight": 7.0,
+      "description": "Henderson lives in High Gable, which serves not only as his residence but also as the setting for the mysterious events described."
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "CHILDREN",
+      "weight": 7.0,
+      "description": "Miss Burnet is the governess for Henderson's daughters, directly responsible for their care and education."
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "THE GAPS",
+      "weight": 6.0,
+      "description": "The closing gaps in the investigation are directly related to Miss Burnet’s situation and the urgency to protect her"
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "HENDERSON",
+      "weight": 6.0,
+      "description": "Miss Burnet is the target of Henderson, leading to her escape and the subsequent investigation"
+    },
+    {
+      "source": "MR. LUCAS",
+      "target": "MR. HENDERSON",
+      "weight": 6.0,
+      "description": "Mr. Lucas is closely associated with Mr. Henderson, indicating a potential collaboration in dealings at High Gable."
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "HIGH GABLE",
+      "weight": 6.0,
+      "description": "Miss Burnet operates within High Gable, caring for Henderson's children while entangled in the household intrigue."
+    },
+    {
+      "source": "JOHN WARNER",
+      "target": "HIGH GABLE",
+      "weight": 5.0,
+      "description": "John Warner's insights into High Gable come from his former role as a gardener, where he learned about the family's secrets."
+    },
+    {
+      "source": "VILLAGE GOSSIP",
+      "target": "HENDERSON",
+      "weight": 5.0,
+      "description": "Village gossip reflects the opinions and observations of the community regarding Henderson and his household dynamics."
+    },
+    {
+      "source": "JOHN WARNER",
+      "target": "HENDERSON",
+      "weight": 5.0,
+      "description": "John Warner was previously employed by Henderson and provides information about the dynamics of the household."
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "MR. HENDERSON",
+      "weight": 1.0,
+      "description": "Miss Burnet, being part of Mr. Henderson's household as the governess, has a close relationship with him."
+    },
+    {
+      "source": "SAN PEDRO",
+      "target": "CENTRAL AMERICA",
+      "weight": 1.0,
+      "description": "San Pedro is a location in Central America that was significantly impacted by Don Murillo's tyranny"
+    },
+    {
+      "source": "HIGH GABLE",
+      "target": "MR. LUCAS",
+      "weight": 1.0,
+      "description": "Mr. Lucas, being part of the High Gable household, is likely involved in the mysteries linked to the case surrounding Garcia's death."
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "JOHN WARNER",
+      "weight": 1.0,
+      "description": "Miss Burnet and John Warner have a connection through their roles in Henderson's household and may have knowledge about the family's inner workings."
+    }
+  ]
+}

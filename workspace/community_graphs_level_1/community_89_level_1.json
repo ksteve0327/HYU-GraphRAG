@@ -1,0 +1,35 @@
+{
+  "community": 89,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Bedroom and Narrow Corridor in Mystery Narrative",
+  "summary": "The community centers around the key settings of a bedroom and a narrow corridor, both of which hold significant narrative importance in a mystery context. The bedroom is not only a site of confinement and confrontation but also a strategic location for investigation, while the narrow corridor serves as a pathway that heightens tension and danger.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "BEDROOM",
+      "label": "BEDROOM",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "The bedroom serves as a significant setting within the narrative, acting as a pivotal location for key events. It is depicted as a confined space from which the protagonist is attempting to escape, having a window that provides a view and potential access to the garden outside. This element emphasizes the themes of confinement and the desire for freedom.\n\nMoreover, the bedroom is not only a site of escape but also a setting for confrontation. In this space, Sherlock Holmes meets with Count Sylv..."
+    },
+    {
+      "id": "NARROW CORRIDOR",
+      "label": "NARROW CORRIDOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The narrow corridor is where the protagonist and Elise are in danger of being caught."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NARROW CORRIDOR",
+      "target": "BEDROOM",
+      "weight": 6.0,
+      "description": "The narrow corridor leads to the bedroom where the protagonist initially seeks safety"
+    }
+  ]
+}

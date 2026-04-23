@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PRISONER">
+      <data key="d0">PRISONER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">1</data>
+      <data key="d4">The prisoner refers to an unidentified individual whose actions are being investigated, crucial to the narrative surrounding Professor Coram.</data>
+    </node>
+    <node id="ACTOR">
+      <data key="d0">ACTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The prisoner mentions having taken to the stage in his youth, indicating he had a background in acting before becoming a reporter.</data>
+    </node>
+    <node id="REPORTER">
+      <data key="d0">REPORTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The prisoner worked as a reporter on an evening newspaper in London, which was his occupation before he began begging.</data>
+    </node>
+    <node id="BEGGING AS AN AMATEUR">
+      <data key="d0">BEGGING AS AN AMATEUR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Begging as an amateur was a pivotal moment for the prisoner as it allowed him to gather facts for his articles on the subject.</data>
+    </node>
+    <node id="FAMILY SECRET">
+      <data key="d0">FAMILY SECRET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The family secret refers to the prisoner's hidden life and the shame he feels about it, impacting his interactions with his family.</data>
+    </node>
+    <node id="MATCH-SELLER">
+      <data key="d0">MATCH-SELLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">During his disguise, the prisoner pretended to be a match-seller in the City, using this guise to beg.</data>
+    </node>
+    <node id="DRESSING IN DISGUISE">
+      <data key="d0">DRESSING IN DISGUISE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Dressing in disguise refers to the prisoner's transformation process he undergoes to beg in the streets without revealing his identity.</data>
+    </node>
+    <edge source="PRISONER" target="FAMILY SECRET">
+      <data key="d5">8.0</data>
+      <data key="d6">The prisoner feels deeply concerned about the potential exposure of his dual life, which he considers a shameful secret from his family</data>
+    </edge>
+    <edge source="PRISONER" target="REPORTER">
+      <data key="d5">7.0</data>
+      <data key="d6">The prisoner was a reporter before turning to begging, showcasing a shift in his career due to financial pressures</data>
+    </edge>
+    <edge source="PRISONER" target="BEGGING AS AN AMATEUR">
+      <data key="d5">6.0</data>
+      <data key="d6">The prisoner's experience of begging as an amateur provided crucial insights that informed his writing</data>
+    </edge>
+    <edge source="PRISONER" target="ACTOR">
+      <data key="d5">5.0</data>
+      <data key="d6">The prisoner previously worked as an actor, which contributed to his ability to disguise himself effectively</data>
+    </edge>
+    <edge source="PRISONER" target="MATCH-SELLER">
+      <data key="d5">4.0</data>
+      <data key="d6">As a match-seller, the prisoner used this disguise to blend into the street life of begging</data>
+    </edge>
+    <edge source="PRISONER" target="DRESSING IN DISGUISE">
+      <data key="d5">1.0</data>
+      <data key="d6">Dressing in disguise was a routine for the prisoner, allowing him to navigate both identities he created</data>
+    </edge>
+  </graph>
+</graphml>

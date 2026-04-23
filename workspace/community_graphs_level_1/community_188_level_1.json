@@ -1,0 +1,111 @@
+{
+  "community": 188,
+  "level": 1,
+  "parent": 18,
+  "size": 7,
+  "title": "Killer Evans and Counterfeit Crime Network",
+  "summary": "This community centers around key criminal figures such as Killer Evans and Prescott, who are deeply intertwined in a network of crime associated with counterfeiting and violent incidents. Their relationships underscore a web of illegal activities, with significant implications for public safety and law enforcement.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "KILLER EVANS",
+      "label": "KILLER EVANS",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 3,
+      "description": "Killer Evans is a complex character prominently associated with Prescott, having gained notoriety for his criminal activities. Infamously known for having shot Prescott, Killer Evans is recognized as a dangerous figure within criminal circles. He is infamous not only for his violent tendencies but also for his exceptional skill in counterfeiting, showcasing a multifaceted approach to his criminal endeavors.\n\nIn addition to his violent acts, Killer Evans has a reputation for involvement in attem..."
+    },
+    {
+      "id": "PRESCOTT",
+      "label": "PRESCOTT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Prescott is identified as a significant figure within the realm of crime, particularly as a counterfeiter associated with an illegal printing operation in London. His involvement in nefarious activities positions him as a notable player in the criminal underworld. This American criminal is intricately linked to a broader conspiracy, having connections to a dark man who was shot by Killer Evans, indicating his pivotal role in the unfolding events surrounding these illicit dealings. The incident ..."
+    },
+    {
+      "id": "PRINTING PRESS",
+      "label": "PRINTING PRESS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A counterfeiter's printing press is discovered in the story, used to produce fake currency."
+    },
+    {
+      "id": "RODGER PRESCOTT",
+      "label": "RODGER PRESCOTT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rodger Prescott is a deceased man shot by Killer Evans, identified as a forger and coiner in Chicago.\""
+    },
+    {
+      "id": "PENITENTIARY",
+      "label": "PENITENTIARY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The penitentiary refers to the prison from which Killer Evans escaped, highlighting his criminal record."
+    },
+    {
+      "id": "NIGHT-CLUB",
+      "label": "NIGHT-CLUB",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The night-club is the location where Killer Evans shot a man over cards, indicating his history of violence."
+    },
+    {
+      "id": "THREE GARRIDEBS",
+      "label": "THREE GARRIDEBS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The three Garridebs event refers to a significant incident involving Killer Evans and his counterfeiting invention."
+    }
+  ],
+  "edges": [
+    {
+      "source": "KILLER EVANS",
+      "target": "RODGER PRESCOTT",
+      "weight": 8.0,
+      "description": "Killer Evans shot Rodger Prescott, connecting them through a historical violent incident"
+    },
+    {
+      "source": "KILLER EVANS",
+      "target": "PENITENTIARY",
+      "weight": 8.0,
+      "description": "Killer Evans escaped from the penitentiary, linking him to this significant aspect of his criminal history"
+    },
+    {
+      "source": "PRESCOTT",
+      "target": "KILLER EVANS",
+      "weight": 8.0,
+      "description": "Killer Evans is directly related to Prescott as he shot him, making him a crucial figure in the investigation"
+    },
+    {
+      "source": "KILLER EVANS",
+      "target": "PRINTING PRESS",
+      "weight": 7.0,
+      "description": "Killer Evans is associated with a printing press used for counterfeiting"
+    },
+    {
+      "source": "KILLER EVANS",
+      "target": "NIGHT-CLUB",
+      "weight": 1.0,
+      "description": "Killer Evans shot a man in the night-club, connecting him to violent incidents there"
+    },
+    {
+      "source": "PRESCOTT",
+      "target": "PRINTING PRESS",
+      "weight": 1.0,
+      "description": "Prescott is linked to the operation of the printing press as the creator of counterfeit notes"
+    },
+    {
+      "source": "KILLER EVANS",
+      "target": "THREE GARRIDEBS",
+      "weight": 1.0,
+      "description": "Killer Evans is involved in the significant event of the three Garridebs related to his counterfeiting activities"
+    }
+  ]
+}

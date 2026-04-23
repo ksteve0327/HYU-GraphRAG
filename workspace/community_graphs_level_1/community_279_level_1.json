@@ -1,0 +1,105 @@
+{
+  "community": 279,
+  "level": 1,
+  "parent": 35,
+  "size": 7,
+  "title": "The Naval Treaty and Its Protagonists",
+  "summary": "This community revolves around the significant plot points associated with the Naval Treaty, a critical event within the narrative of Sherlock Holmes. Key entities such as Mr. Phelps, Miss Harrison, and Joseph are interconnected through their relationships and experiences surrounding this treaty, demonstrating the tension and urgency it introduces into their lives.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "PHELPS",
+      "label": "PHELPS",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 5,
+      "description": "Mr. Phelps is a central character entangled in a challenging predicament, often described as being in \"very deep water.\" He exhibits significant anxiety regarding his circumstances, particularly concerning the progress of Sherlock Holmes on a case that revolves around a lost treaty. This concern highlights his reliance on Holmes's investigative prowess to navigate the complexities of the situation.\n\nIn addition to his worries about the treaty, Phelps's character reveals a deeper level of distre..."
+    },
+    {
+      "id": "NAVAL TREATY",
+      "label": "NAVAL TREATY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 3,
+      "description": "The Naval Treaty is a significant event within the narrative, recognized as one of the three noteworthy cases associated with the famous detective Sherlock Holmes. This treaty represents a serious international complication which requires Holmes's intervention, emphasizing its importance in the unfolding plot. \n\nIn this story, the Naval Treaty is described as a critical document that becomes lost, thereby creating major concerns among the involved characters. The nature of the treaty and its im..."
+    },
+    {
+      "id": "HARRISON",
+      "label": "HARRISON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Miss Harrison is described as a girl of strong character and the only child of an iron-master in Northumberland who was engaged during the winter."
+    },
+    {
+      "id": "CAB",
+      "label": "CAB",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 4,
+      "description": "The \"cab\" serves as a versatile mode of transportation featured in various contexts throughout the narrative involving characters like Rance, Holmes, and Watson. It plays a significant role not only in the communication and travel of the characters but also as a crucial element in advancing the plot. \n\nFor Rance and Holmes, the cab symbolizes the dynamic nature of their interactions and the environment in which they operate, reflecting the urban setting of their adventures. The cab acts as a ve..."
+    },
+    {
+      "id": "CONSPIRACY",
+      "label": "CONSPIRACY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The conspiracy refers to the potential plot that Phelps begins to suspect is aimed at him, discussing fears related to his life and honor."
+    },
+    {
+      "id": "JOSEPH",
+      "label": "JOSEPH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Joseph is the brother of Miss Harrison who accompanied her to meet her fiancé's family."
+    },
+    {
+      "id": "CIVILIZATION",
+      "label": "CIVILIZATION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mention of civilization is implied in the context of societal development and its depiction in the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HARRISON",
+      "target": "JOSEPH",
+      "weight": 8.0,
+      "description": "Miss Harrison and her brother Joseph share a familial relationship as siblings who attended meetings together."
+    },
+    {
+      "source": "PHELPS",
+      "target": "CAB",
+      "weight": 7.0,
+      "description": "Phelps is associated with the cab as the transportation method believed to have been used during the crime."
+    },
+    {
+      "source": "PHELPS",
+      "target": "CONSPIRACY",
+      "weight": 7.0,
+      "description": "Phelps believes he is the target of a conspiracy that could affect his life and honor, linking his concerns directly to this event"
+    },
+    {
+      "source": "HARRISON",
+      "target": "PHELPS",
+      "weight": 6.0,
+      "description": "Harrison is concerned about Phelps's situation, indicating a personal connection or an interest in his well-being."
+    },
+    {
+      "source": "PHELPS",
+      "target": "NAVAL TREATY",
+      "weight": 6.0,
+      "description": "Phelps is anxious about the status of the naval treaty, reflecting his emotional state"
+    },
+    {
+      "source": "HARRISON",
+      "target": "CIVILIZATION",
+      "weight": 1.0,
+      "description": "Miss Harrison's strong character implies a contribution to societal progress or civilization, as discussed in the narrative."
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "community": 44,
+  "level": 1,
+  "parent": 0,
+  "size": 37,
+  "title": "Scotland Yard Investigations Community",
+  "summary": "The Scotland Yard Investigations community centers around a complex network of characters involved in solving high-profile murder cases, including Black Gorgiano and Mr. Drebber. Key figures such as detectives Gregson and Lestrade collaborate with Sherlock Holmes, exhibiting diverse professional relationships that influence crime-solving dynamics. The community is significant for its high stakes investigations and the intricate interplay of law enforcement and real-life cases.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SCOTLAND YARD",
+      "label": "SCOTLAND YARD",
+      "type": "ORGANIZATION",
+      "degree": 51,
+      "frequency": 50,
+      "description": "Scotland Yard, the headquarters of the Metropolitan Police Service in London, serves as a pivotal law enforcement agency responsible for criminal investigations across Greater London. Recognized for its investigative authority, Scotland Yard plays a significant role in high-profile crime cases, illustrating its reputation as a critical organization in the realm of crime detection and prevention.\n\nEstablished as the national police service of England, Scotland Yard is not only involved in local ..."
+    },
+    {
+      "id": "GREGSON",
+      "label": "GREGSON",
+      "type": "PERSON",
+      "degree": 18,
+      "frequency": 13,
+      "description": "Gregson is a prominent character and detective from Scotland Yard, intricately involved in several investigations throughout the story. He is depicted as a professional detective who plays a key role in examining various cases, including notable murders. Among these cases are the mysterious death of Van Jansen and the investigation related to Black Gorgiano. Gregson's relationship with Sherlock Holmes is significant; he often collaborates and engages alongside Holmes in solving crimes. However,..."
+    },
+    {
+      "id": "JOHN CLAY",
+      "label": "JOHN CLAY",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 2,
+      "description": "John Clay is portrayed as a complex character, embodying the duality of having royal blood while engaging in a life of crime. He is most notably involved in an attempted bank robbery, where his cool demeanor stands out amidst the chaos of criminal activity. This blend of nobility and villainy contributes to his intriguing persona.\n\nAs a clever and notorious criminal in London, John Clay has earned a reputation for his exceptional skills as a master thief. His intelligence and resourcefulness en..."
+    },
+    {
+      "id": "MAN",
+      "label": "MAN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "The entity in question is an unspecified man who exhibits contrasting characteristics based on different circumstances. Initially, he is depicted as a hardened adventurer, embodying resilience and a protective nature, particularly demonstrated in his relationship with a little girl. This man appears to take care of the girl, participating in her prayer, which suggests a nurturing and compassionate side, indicative of his ability to connect emotionally with others.\n\nHowever, this same man is als..."
+    },
+    {
+      "id": "MISS CUSHING",
+      "label": "MISS CUSHING",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Miss Cushing is a central character in the narrative, characterized by her relationships and family dynamics, particularly notable in her interactions with Holmes. She embodies a placid demeanor and resides in Croydon, leading a quiet and retired life. Despite her tranquil existence, she has found herself embroiled in a police investigation. This involvement is particularly alarming as it stems from her receiving a mysterious parcel containing cut-off ears, an unsettling incident that she attri..."
+    },
+    {
+      "id": "MR. LESTRADE",
+      "label": "MR. LESTRADE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Mr. Lestrade is a notable detective from Scotland Yard, recognized for his frequent consultations with the renowned detective Sherlock Holmes. He serves as an officer engaged in multiple high-profile investigations, including a peculiar case involving a parcel sent to a woman named Susan Cushing. Additionally, Mr. Lestrade plays a significant role in the investigation surrounding Mr. Drebber's case, highlighting his involvement in notable criminal inquiries.\n\nAs an acquaintance of Sherlock Holm..."
+    },
+    {
+      "id": "CROYDON",
+      "label": "CROYDON",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 6,
+      "description": "Croydon is a town located in South London, UK, notable for its community engagement and as a significant backdrop for various personal stories. The town served as a residence for Miss Cushing and her sister Sarah before their separation, highlighting a shared history between the two. After facing difficulties in making a living in Liverpool, Sarah moved to Croydon, demonstrating the town's role as a place of refuge and new beginnings.\n\nIn addition to its importance in personal narratives, Croyd..."
+    },
+    {
+      "id": "MRS. TANGEY",
+      "label": "MRS. TANGEY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Mrs. Tangey is identified as the wife of Tangey, who has been characterized as a questionable individual, widely regarded as a \"bad lot.\" She is under suspicion for potentially possessing more information about an unspecified incident than is currently evident. Furthermore, Mrs. Tangey is linked to the investigation involving stolen papers, as her husband is the commissionaire implicated in this case. This connection raises the possibility that she may have insights or knowledge relevant to the..."
+    },
+    {
+      "id": "DETECTIVE",
+      "label": "DETECTIVE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "An unnamed detective, possibly Sherlock Holmes, is investigating the case surrounding Jonas Oldacre."
+    },
+    {
+      "id": "MYSTERIOUS AFFAIR",
+      "label": "MYSTERIOUS AFFAIR",
+      "type": "EVENT",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The mysterious affair refers to the incident that led to the examination of the body found in the dining room."
+    },
+    {
+      "id": "MR. GREGSON",
+      "label": "MR. GREGSON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mr. Gregson is a detective from Scotland Yard who plays a pivotal role in the investigation concerning Mr. Drebber. Known for his keen sense of duty, Mr. Gregson is characterized by his impatience with Sherlock Holmes, often expressing frustration at Holmes' unconventional methods. This impatience stems from his desire to effectively capture a suspect linked to the case they are working on, reflecting his determination to uphold law and order.\n\nIn addition to his work on the Drebber case, Mr. G..."
+    },
+    {
+      "id": "SARAH",
+      "label": "SARAH",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Sarah is depicted as a multifaceted individual with varying relationships and circumstances. She is identified as the sister of both Mary and Miss Cushing, suggesting a family connection that is central to her identity. Sarah's role in her community includes operating a house that she rents out as lodgings specifically to sailors, including a character named Alec Fairbairn. This aspect of her life indicates that she is engaged in a form of hospitality or accommodation that caters to transient i..."
+    },
+    {
+      "id": "SUSAN CUSHING",
+      "label": "SUSAN CUSHING",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Susan Cushing is a maiden lady living at Cross Street, Croydon who became the victim of a disturbing practical joke involving a gruesome parcel.</code>"
+    },
+    {
+      "id": "INSPECTOR LESTRADE",
+      "label": "INSPECTOR LESTRADE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Inspector Lestrade is a detective from Scotland Yard overseeing the murder investigation of Jonas Oldacre."
+    },
+    {
+      "id": "NORTHUMBERLAND AVENUE",
+      "label": "NORTHUMBERLAND AVENUE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Northumberland Avenue is a prominent street located in London, recognized for its significant role in the city's hospitality and cultural landscape. It is particularly known for its close proximity to various hotels, making it a desirable location for visitors to the capital. The avenue provides convenient access to several key landmarks, enhancing its appeal among tourists and residents alike.\n\nAdditionally, Northumberland Avenue is associated with Mr. Melas, who offers interpreting services p..."
+    },
+    {
+      "id": "BLACK GORGIANO",
+      "label": "BLACK GORGIANO",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Black Gorgiano is a man found dead, notable for his enormous size and the violent nature of his murder"
+    },
+    {
+      "id": "FRANCIS H. MOULTON",
+      "label": "FRANCIS H. MOULTON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Francis H. Moulton is an American gentleman featured prominently in the narrative. His activities prior to the events described have stirred interest and raised questions related to an ongoing investigation. Moulton’s recent stay at a hotel in London adds a layer of intrigue, as he had departed just one day before the narrator's visit to the location. The timing of his exit, coupled with his previous dealings, positions him as a significant figure in the unfolding story."
+    },
+    {
+      "id": "BELFAST",
+      "label": "BELFAST",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Belfast is a city located in Northern Ireland, known for its rich history and significance in various narratives. In a particular context, it is identified as the origin point from which a character sent a packet, suggesting a role in a story that involves communication or the dispatch of items. Furthermore, Belfast is mentioned specifically as the location from where a parcel containing human ears was sent, implying a more dark or sinister narrative element. This dual mention highlights the ci..."
+    },
+    {
+      "id": "ALEC MACDONALD",
+      "label": "ALEC MACDONALD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Alec MacDonald is a young detective with a notable reputation at Scotland Yard. He is recognized for his exceptional intelligence and physical strength, which make him a formidable investigator. MacDonald often finds himself relying on the guidance and assistance of the renowned detective Sherlock Holmes in his cases. Together, they tackle various investigations, with MacDonald bringing his own strengths to the partnership, while also benefiting from Holmes's extraordinary deductive skills. Thi..."
+    },
+    {
+      "id": "NORAH CREINA",
+      "label": "NORAH CREINA",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Norah Creina was an ill-fated steamer lost along the Portuguese coast with all hands."
+    },
+    {
+      "id": "MR. FORBES",
+      "label": "MR. FORBES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Forbes is a detective who is actively involved in handling the case."
+    },
+    {
+      "id": "MR. JONES",
+      "label": "MR. JONES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Jones is a police agent associated with Scotland Yard, portrayed as having a consequential and authoritative demeanor"
+    },
+    {
+      "id": "GREAGSON",
+      "label": "GREAGSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Gregson is also a notable detective with Scotland Yard, recognized for his contributions to solving various cases."
+    },
+    {
+      "id": "BUZZARDS",
+      "label": "BUZZARDS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Buzzards are large brown birds that signify impending death, appearing ominously over the wanderers."
+    },
+    {
+      "id": "TOBIAS GREGSON",
+      "label": "TOBIAS GREGSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tobias Gregson is a detective at Scotland Yard, recognized for his intelligence and effectiveness in solving crimes."
+    },
+    {
+      "id": "MR. PHELPS",
+      "label": "MR. PHELPS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Phelps is a character involved in the investigation, presumably a figure of authority or inquiry."
+    },
+    {
+      "id": "JEREMIAH HAYLING",
+      "label": "JEREMIAH HAYLING",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jeremiah Hayling is a hydraulic engineer who went missing under mysterious circumstances, as detailed in an advertisement for his disappearance."
+    },
+    {
+      "id": "LITTLE GIRL",
+      "label": "LITTLE GIRL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The little girl is a cheerful child who wonders about the creation of the country and initiates a prayer."
+    },
+    {
+      "id": "DINING ROOM",
+      "label": "DINING ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dining room is the scene of the mysterious affair being investigated."
+    },
+    {
+      "id": "CROSS STREET",
+      "label": "CROSS STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cross Street is the specific location in Croydon where Susan Cushing resides."
+    },
+    {
+      "id": "SHOLTO MURDER",
+      "label": "SHOLTO MURDER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Sholto murder is a notable case referenced wherein Holmes demonstrated his detective skills"
+    },
+    {
+      "id": "HANDCUFFS",
+      "label": "HANDCUFFS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Handcuffs are a significant symbol within the context of law enforcement and criminal apprehension, as highlighted in their use in two notable cases involving Abe Slaney and John Clay. In the case of Abe Slaney, handcuffs are described as a method employed by law enforcement to restrain him during his arrest. This action reflects the initiation of legal proceedings against Slaney, marking a pivotal moment in the pursuit of justice. The use of handcuffs in this instance serves not only as a phys..."
+    },
+    {
+      "id": "PAWNBROKER",
+      "label": "PAWNBROKER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The pawnbroker is an unnamed character who becomes the target of John Clay's plan, manipulated through the Red-Headed League."
+    },
+    {
+      "id": "OPORTO",
+      "label": "OPORTO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oporto is a coastal city in Portugal located to the north of where the steamer Norah Creina sank."
+    },
+    {
+      "id": "CHARWOMEN",
+      "label": "CHARWOMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The charwomen are mentioned in context to the practice of taking off their muddy boots, indicating their role in the cleaning process in the environment."
+    },
+    {
+      "id": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "label": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "She is referenced as being at the Tangey residence and involved in the investigation."
+    },
+    {
+      "id": "THE YARD",
+      "label": "THE YARD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Yard refers to Scotland Yard, the headquarters of the Metropolitan Police Service in London, suggesting a connection to law enforcement activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 21.0,
+      "description": "Gregson is a detective affiliated with Scotland Yard, actively engaged in various criminal investigations. As an official of Scotland Yard, his role prominently includes participation in murder investigations, showcasing his dedication to solving serious crimes. His duties are closely aligned with the overarching operations of Scotland Yard, emphasizing his importance within the organization. Through his work, Gregson exemplifies the role of a detective by contributing to law enforcement effort..."
+    },
+    {
+      "source": "MR. LESTRADE",
+      "target": "SCOTLAND YARD",
+      "weight": 20.0,
+      "description": "Mr. Lestrade is a detective affiliated with Scotland Yard, which is the territorial police force responsible for several areas of Greater London, including its criminal investigation and enforcement operations. In his role, Mr. Lestrade is tasked with investigating crimes and reporting on criminal activities that occur within his jurisdiction. His work is integral to the operations at Scotland Yard, as he plays a crucial role in the organization’s efforts to maintain law and order and address c..."
+    },
+    {
+      "source": "MAN",
+      "target": "MYSTERIOUS AFFAIR",
+      "weight": 9.0,
+      "description": "The man is directly involved in the mysterious affair as the deceased individual found in the dining room"
+    },
+    {
+      "source": "MR. LESTRADE",
+      "target": "SUSAN CUSHING",
+      "weight": 9.0,
+      "description": "Mr. Lestrade is investigating the case involving Susan Cushing and the parcel she received."
+    },
+    {
+      "source": "JOHN CLAY",
+      "target": "DETECTIVE",
+      "weight": 9.0,
+      "description": "John Clay was apprehended by the detective while attempting to execute his robbery plan."
+    },
+    {
+      "source": "TOBIAS GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 9.0,
+      "description": "Tobias Gregson works for Scotland Yard, which enables him to investigate the crime scene and manage cases effectively."
+    },
+    {
+      "source": "GREGSON",
+      "target": "BLACK GORGIANO",
+      "weight": 9.0,
+      "description": "Gregson is investigating the murder of Black Gorgiano, leading to their direct relation in the context of the case"
+    },
+    {
+      "source": "MR. FORBES",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Mr. Forbes operates under the jurisdiction of Scotland Yard, taking charge of the investigation"
+    },
+    {
+      "source": "ALEC MACDONALD",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Alec MacDonald is an inspector working at Scotland Yard, highlighting his association with the organization investigating Douglas's murder."
+    },
+    {
+      "source": "MISS CUSHING",
+      "target": "SARAH",
+      "weight": 8.0,
+      "description": "Miss Cushing is Sarah's sister, and they had a strained relationship which led to them parting ways while living together."
+    },
+    {
+      "source": "SUSAN CUSHING",
+      "target": "BELFAST",
+      "weight": 8.0,
+      "description": "Susan Cushing received a disturbing parcel sent from Belfast containing human ears, leading to a police investigation."
+    },
+    {
+      "source": "DETECTIVE",
+      "target": "HANDCUFFS",
+      "weight": 8.0,
+      "description": "The detective used handcuffs to secure John Clay after his capture, which signifies the end of the robbery attempt."
+    },
+    {
+      "source": "MR. JONES",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Mr. Jones is a police agent representing Scotland Yard, intertwining his role with the organization's investigative efforts"
+    },
+    {
+      "source": "INSPECTOR LESTRADE",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Inspector Lestrade works for Scotland Yard and is leading the investigation into Oldacre's murder"
+    },
+    {
+      "source": "JEREMIAH HAYLING",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Scotland Yard is investigating the disappearance of Jeremiah Hayling after he went missing under mysterious circumstances"
+    },
+    {
+      "source": "MYSTERIOUS AFFAIR",
+      "target": "DINING ROOM",
+      "weight": 8.0,
+      "description": "The mysterious affair occurred in the dining room, which is central to the investigation"
+    },
+    {
+      "source": "GREAGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Gregson is a detective affiliated with Scotland Yard, assisting in the investigation of criminal cases"
+    },
+    {
+      "source": "MR. GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Mr. Gregson is also part of Scotland Yard and involved in the investigation of Mr. Drebber"
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "SCOTLAND YARD",
+      "weight": 7.0,
+      "description": "Mrs. Tangey is suspected of having stolen important papers related to the investigation handled by Scotland Yard"
+    },
+    {
+      "source": "FRANCIS H. MOULTON",
+      "target": "NORTHUMBERLAND AVENUE",
+      "weight": 7.0,
+      "description": "Francis H. Moulton stayed at a hotel located on Northumberland Avenue before leaving for his next destination"
+    },
+    {
+      "source": "MR. JONES",
+      "target": "JOHN CLAY",
+      "weight": 7.0,
+      "description": "Mr. Jones is on the pursuit to capture John Clay, who is sought by the police"
+    },
+    {
+      "source": "MAN",
+      "target": "GREGSON",
+      "weight": 7.0,
+      "description": "Gregson is investigating the case related to the man who has been found dead"
+    },
+    {
+      "source": "JOHN CLAY",
+      "target": "PAWNBROKER",
+      "weight": 7.0,
+      "description": "John Clay's criminal plan revolved around manipulating the pawnbroker through the Red-Headed League."
+    },
+    {
+      "source": "SUSAN CUSHING",
+      "target": "CROYDON",
+      "weight": 7.0,
+      "description": "Susan Cushing lives in Croydon where the parcel was delivered."
+    },
+    {
+      "source": "LITTLE GIRL",
+      "target": "MAN",
+      "weight": 7.0,
+      "description": "The man is the protector of the little girl, taking care of her during their journey and participating in prayer together."
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "MR. FORBES",
+      "weight": 7.0,
+      "description": "Mrs. Tangey is directly involved in the case being investigated by Mr. Forbes and his team"
+    },
+    {
+      "source": "NORAH CREINA",
+      "target": "OPORTO",
+      "weight": 7.0,
+      "description": "The Norah Creina sank off the coast of Oporto."
+    },
+    {
+      "source": "MISS CUSHING",
+      "target": "SCOTLAND YARD",
+      "weight": 6.0,
+      "description": "Miss Cushing has communicated with Scotland Yard regarding the parcel she received, which she believes was a mistake"
+    },
+    {
+      "source": "MR. LESTRADE",
+      "target": "CROYDON",
+      "weight": 6.0,
+      "description": "Mr. Lestrade's investigation leads him to Croydon, where Susan Cushing resides and received the parcel."
+    },
+    {
+      "source": "MR. LESTRADE",
+      "target": "BELFAST",
+      "weight": 6.0,
+      "description": "Mr. Lestrade has wired the Belfast post-office as part of the investigation into the parcel's sender."
+    },
+    {
+      "source": "GREGSON",
+      "target": "MYSTERIOUS AFFAIR",
+      "weight": 6.0,
+      "description": "Gregson is investigating the mysterious affair that took place in the dining room"
+    },
+    {
+      "source": "MR. PHELPS",
+      "target": "SCOTLAND YARD",
+      "weight": 6.0,
+      "description": "Mr. Phelps is associated with or collaborates with Scotland Yard in the investigation"
+    },
+    {
+      "source": "SCOTLAND YARD",
+      "target": "NORAH CREINA",
+      "weight": 6.0,
+      "description": "Scotland Yard speculated that the murderers might have been among the passengers of the Norah Creina."
+    },
+    {
+      "source": "MR. PHELPS",
+      "target": "MRS. TANGEY",
+      "weight": 6.0,
+      "description": "Mr. Phelps encountered Mrs. Tangey during the investigation regarding stolen papers"
+    },
+    {
+      "source": "FRANCIS H. MOULTON",
+      "target": "SCOTLAND YARD",
+      "weight": 5.0,
+      "description": "Francis H. Moulton's actions led investigators at Scotland Yard to seek information regarding his recent activities."
+    },
+    {
+      "source": "JOHN CLAY",
+      "target": "SHOLTO MURDER",
+      "weight": 5.0,
+      "description": "John Clay's criminal activities are referenced in relation to significant past cases like the Sholto murder, linking him to other notable crimes"
+    },
+    {
+      "source": "CROSS STREET",
+      "target": "CROYDON",
+      "weight": 5.0,
+      "description": "Cross Street is located within the town of Croydon, where the events of the investigation take place."
+    },
+    {
+      "source": "SARAH",
+      "target": "CROYDON",
+      "weight": 5.0,
+      "description": "Sarah moved to Croydon after leaving Liverpool due to financial difficulties"
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "weight": 5.0,
+      "description": "Mrs. Tangey has a familial relationship with her eldest daughter who was present during the investigation"
+    },
+    {
+      "source": "MAN",
+      "target": "DETECTIVE",
+      "weight": 5.0,
+      "description": "The man caught during the robbery attempt was likely under the watch of the detective who apprehended John Clay."
+    },
+    {
+      "source": "CHARWOMEN",
+      "target": "MRS. TANGEY",
+      "weight": 4.0,
+      "description": "The charwomen are implied to work with or be associated with Mrs. Tangey as part of their cleaning duties"
+    },
+    {
+      "source": "BUZZARDS",
+      "target": "MAN",
+      "weight": 3.0,
+      "description": "The man's awareness of the buzzards and their ominous presence suggests a connection to the themes of mortality and survival."
+    },
+    {
+      "source": "GREGSON",
+      "target": "THE YARD",
+      "weight": 1.0,
+      "description": "Gregson's character indicates a strong affiliation with The Yard as he handles the arrest and investigation of Gennaro."
+    },
+    {
+      "source": "CROYDON",
+      "target": "MISS CUSHING",
+      "weight": 1.0,
+      "description": "Miss Cushing lives in Croydon, which serves as the location for the investigation."
+    },
+    {
+      "source": "MISS CUSHING",
+      "target": "CROYDON",
+      "weight": 1.0,
+      "description": "Miss Cushing mentions living in Croydon with her sister Sarah, indicating a shared past location and familial interactions."
+    }
+  ]
+}

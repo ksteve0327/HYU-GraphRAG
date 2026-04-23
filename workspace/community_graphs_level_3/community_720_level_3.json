@@ -1,0 +1,35 @@
+{
+  "community": 720,
+  "level": 3,
+  "parent": 661,
+  "size": 2,
+  "title": "Investigation at the Scene of the Crime",
+  "summary": "This community focuses on the investigation surrounding a crime that took place at a specific location identified as the Scene of the Crime, where key entities such as Holmes and a significant carpet exist. These entities are interconnected with the investigation process, revealing critical insights into the murder case.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SCENE OF THE CRIME",
+      "label": "SCENE OF THE CRIME",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "A location where a crime occurred, specifically a high, dingy, narrow-chested house mentioned in the text."
+    },
+    {
+      "id": "CARPET",
+      "label": "CARPET",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The carpet is a significant object in the crime scene, involved in the discovery of evidence related to the murder."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CARPET",
+      "target": "SCENE OF THE CRIME",
+      "weight": 8.0,
+      "description": "The carpet holds vital clues related to the murder at the crime scene as it was manipulated after the event."
+    }
+  ]
+}

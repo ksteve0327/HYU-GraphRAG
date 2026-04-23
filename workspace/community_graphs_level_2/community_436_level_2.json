@@ -1,0 +1,35 @@
+{
+  "community": 436,
+  "level": 2,
+  "parent": 139,
+  "size": 2,
+  "title": "John Hopley Neligan and the Mystery of Norway",
+  "summary": "The community centers around John Hopley Neligan, with significant ties to Norway due to the mysterious disappearance of his father during an attempt to reach the location by yacht. The connection to the yacht marks a pivotal moment causing ongoing intrigue and investigation within Neligan's narrative.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "NORWAY",
+      "label": "NORWAY",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Norway is a significant location connected to John Hopley Neligan's father, who embarked on a journey there on his yacht, leading to his mysterious disappearance. This event has left a notable mark on Neligan's life and storytelling. Additionally, the narrative suggests that Norway is a place of further intrigue, as Holmes plans to send additional particulars there later in the story. This duality positions Norway not only as a backdrop for a personal family tragedy but also as a site of potent..."
+    },
+    {
+      "id": "YACHT",
+      "label": "YACHT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The yacht is the vessel used by John Hopley Neligan's father to attempt to escape to Norway before his disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "YACHT",
+      "target": "NORWAY",
+      "weight": 1.0,
+      "description": "The yacht was used by John Hopley Neligan's father to travel to Norway before he ultimately disappeared"
+    }
+  ]
+}

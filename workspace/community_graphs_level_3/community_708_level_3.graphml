@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. JAMES MORTIMER">
+      <data key="d0">DR. JAMES MORTIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Dr. James Mortimer is a medical doctor and a close personal friend of Sir Charles Baskerville. He possesses a manuscript that pertains to the Baskerville family legend, which adds a layer of intrigue to his character and potential involvement in the supernatural elements surrounding Sir Charles's lineage. In addition to his connection to the Baskerville family, Dr. Mortimer is a practicing physician who recently left Charing Cross Hospital. He has approached the renowned detective Sherlock Holm...</data>
+    </node>
+    <node id="M. R. C. S.">
+      <data key="d0">M. R. C. S.</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">M.R.C.S. is a designation indicating Dr. Mortimer's qualification as a Member of the Royal College of Surgeons, which signifies his professional status in the medical field.</data>
+    </node>
+    <edge source="DR. JAMES MORTIMER" target="M. R. C. S.">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Mortimer holds the title of Member of the Royal College of Surgeons, which establishes his credentials as a medical professional</data>
+    </edge>
+  </graph>
+</graphml>

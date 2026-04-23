@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Violet Hunter and Westaway&#x27;s Employment Network</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 294 · Original size 8 · Nodes 8 · Edges 9</text>
+  <text x="82" y="160" class="summary">The community revolves around Violet Hunter&#x27;s search for employment as a governess, with significant interactions involving Westaway&#x27;s agency, Miss Stoper, and a Mystery Gentleman who offers her a job. Key relationships highlight the employment dynamics and s...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1071.63" y1="797.20" x2="895.46" y2="626.55" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1071.63" y1="797.20" x2="1396.96" y2="946.64" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1396.96" y1="946.64" x2="1710.00" y2="1080.12" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="603.74" y1="489.46" x2="895.46" y2="626.55" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="895.46" y1="626.55" x2="1193.06" y2="564.25" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="1071.63" y1="797.20" x2="1193.06" y2="564.25" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="1071.63" y1="797.20" x2="697.76" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1071.63" y1="797.20" x2="603.74" y2="489.46" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="603.74" y1="489.46" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>VIOLET HUNTER | PERSON | degree 7 | Violet Hunter is a young lady currently in search of employment as a governess. She has recently lost her previous position due to the relocation of her employer, Colonel Spence Munro. In her pursuit of a new role, Violet has received an offer for a new position as a governess. To ensure that she is making the right decision, she seeks the advice of the renowned detective Sherlock Holmes regarding her situation. This indicates her desire to secure a stable future and highlights her proactive ap...</title><circle cx="1071.63" cy="797.20" r="15.60" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WESTAWAY&#x27;S | ORGANIZATION | degree 3 | Westaway&#x27;s is a well-known agency for governesses located in the West End, where Violet Hunter sought employment.</title><circle cx="895.46" cy="626.55" r="13.40" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MISS STOPER | PERSON | degree 3 | Miss Stoper is the manager of Westaway&#x27;s agency, where she plays a crucial role in assisting women seeking employment. As the manageress, she is responsible for overseeing the agency&#x27;s operations and is actively involved in consulting with job-seeking ladies. Her position indicates that she not only manages the administrative aspects of the agency but also engages directly with clients, providing guidance and support during their job search process. The narrator of the story visits this agency ...</title><circle cx="1193.06" cy="564.25" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MYSTERY GENTLEMAN | PERSON | degree 3 | A stout, smiling gentleman at Westaway&#x27;s who is enthusiastic about hiring Violet Hunter as a governess.</title><circle cx="603.74" cy="489.46" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>COLONEL SPENCE MUNRO | PERSON | degree 2 | Colonel Spence Munro is a military officer who previously employed Violet Hunter as a governess before moving to Halifax, Nova Scotia.</title><circle cx="1396.96" cy="946.64" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MONTAGUE PLACE | GEO | degree 1 | Montague Place is the location from which a letter was sent to Sherlock Holmes, concerning a governess&#x27;s job offer to Violet Hunter.</title><circle cx="697.76" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HALIFAX | GEO | degree 1 | Halifax is a city in Nova Scotia, Canada, where Colonel Spence Munro moved along with his children.</title><circle cx="1710.00" cy="1080.12" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OFFER | EVENT | degree 1 | The offer made by the Mystery Gentleman to hire Violet Hunter at a salary of £100 a year, which she considers too good to be true.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1092.23" y="801.20" class="label">VIOLET HUNTER</text><text x="913.86" y="630.55" class="label">WESTAWAY&#x27;S</text><text x="1211.98" y="568.25" class="label">MISS STOPER</text><text x="622.14" y="493.46" class="label">MYSTERY GENTLEMAN</text></g>
+</svg>

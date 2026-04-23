@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 601 - Musgrave Mystery Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 601 - Musgrave Mystery Community</h1>
+    <div class="meta">Level 2 · Community 601 · Original size 6 · Rendered nodes 6 · Rendered edges 6 · Rank 8.00</div>
+    <p class="summary">The community encapsulates a complex narrative focused on the unsolved mystery surrounding the Musgrave family, particularly involving significant individuals like Musgrave, Howells, and Brunton. These entities interrelate through a web of potential secrets, authority, and historical customs tied to royal relics, suggesting a multifaceted investigation into historical disappearances and murders.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 601, "level": 2, "parent": 246, "size": 6, "title": "Musgrave Mystery Community", "summary": "The community encapsulates a complex narrative focused on the unsolved mystery surrounding the Musgrave family, particularly involving significant individuals like Musgrave, Howells, and Brunton. These entities interrelate through a web of potential secrets, authority, and historical customs tied to royal relics, suggesting a multifaceted investigation into historical disappearances and murders.", "rank": 8.0, "nodes": [{"id": "MYSTERY", "label": "MYSTERY", "type": "EVENT", "degree": 15, "frequency": 5, "description": "The \"MYSTERY\" encompasses a complex narrative steeped in suspense and intrigue, primarily revolving around the suspicious death of Adair and the underlying circumstances that contribute to the investigation. The central theme of this mystery is intertwined with murder and the potential for theft, which Sherlock Holmes meticulously explores throughout the story.\n\nThe plot thickens as details emerge surrounding the death of Sir James Walter, which serves as a pivotal point in understanding the ov..."}, {"id": "MUSGRAVE", "label": "MUSGRAVE", "type": "PERSON", "degree": 8, "frequency": 4, "description": "Musgrave is a character deeply entwined in a complex mystery that revolves around an old family custom and significant historical relics. Possessing specialized knowledge, Musgrave engages in discussions that illuminate the historical context and implications of the royal relics that are central to the unfolding events. This character's insights are not only valuable in understanding the relics themselves but also shed light on the disappearances tied to these relics and the rituals linked to t..."}, {"id": "HOWELLS", "label": "HOWELLS", "type": "PERSON", "degree": 4, "frequency": 2, "description": "Howells is a young woman who played a significant role in the intricate mystery surrounding Brunton's disappearance. Described as devoted to Brunton, her connection to him suggests that she may have been involved in his plans prior to his vanishing. Additionally, Howells is identified as a maid, indicating her lower social standing in comparison to those investigating the case. This maid's involvement is crucial to the unfolding mystery that Musgrave and others are attempting to solve, hinting ..."}, {"id": "LIGHT", "label": "LIGHT", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The light of the lantern is used to illuminate the scene, aiding the investigation and revealing critical details surrounding the death."}, {"id": "OAK", "label": "OAK", "type": "GEO", "degree": 1, "frequency": 1, "description": "The oak is a significant tree mentioned in relation to the Musgrave Ritual, serving as one of the reference points for the mystery."}, {"id": "ELM", "label": "ELM", "type": "GEO", "degree": 1, "frequency": 1, "description": "The elm is another significant tree related to the Musgrave Ritual, although it was struck by lightning and cut down years prior to the events discussed."}], "edges": [{"source": "MUSGRAVE", "target": "MYSTERY", "weight": 8.0, "description": "Musgrave is deeply involved in solving the mystery that centers around the Musgrave Ritual and its potential implications"}, {"source": "OAK", "target": "MYSTERY", "weight": 7.0, "description": "The oak tree serves as a fixed reference point in understanding the mystery connected to the Musgrave Ritual"}, {"source": "MYSTERY", "target": "HOWELLS", "weight": 6.0, "description": "The mystery involves both Howells and the significance of the Musgrave Ritual in relation to her fate"}, {"source": "MUSGRAVE", "target": "HOWELLS", "weight": 5.0, "description": "Musgrave believes that understanding the Musgrave Ritual will clarify the fate of both Brunton and Howells"}, {"source": "ELM", "target": "MYSTERY", "weight": 4.0, "description": "The elm tree, though no longer present, is referenced in the context of the mystery surrounding the Musgrave Ritual"}, {"source": "MUSGRAVE", "target": "LIGHT", "weight": 1.0, "description": "Mr. Musgrave used the light from the taper to examine the paper taken from the bureau"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

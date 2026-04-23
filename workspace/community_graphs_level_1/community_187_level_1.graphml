@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ARTHUR CONAN DOYLE">
+      <data key="d0">ARTHUR CONAN DOYLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">24</data>
+      <data key="d3">39</data>
+      <data key="d4">Arthur Conan Doyle was a British author and physician renowned for his pivotal role in the development of detective fiction. He is best known for creating the iconic detective character Sherlock Holmes, whose adventures captivated readers and set a standard in the genre. Doyle's contributions include a multitude of stories, novels, and cases that showcase the investigative prowess of Holmes alongside his loyal companion, Dr. John Watson.
+
+Doyle initially introduced Sherlock Holmes in his novel ...</data>
+    </node>
+    <node id="JOHN GARRIDEB">
+      <data key="d0">JOHN GARRIDEB</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">John Garrideb is a character depicted in a mystery narrative, recognizable as a Counsellor at Law hailing from Moorville, Kansas. He plays a crucial role in unraveling the enigmatic elements intertwined with the name "Garrideb." The character is not merely a legal professional; he is also implicated in a storyline involving a criminal background, suggesting layers of complexity in his persona. This duality adds depth to the character, as his legal expertise is juxtaposed with potential nefariou...</data>
+    </node>
+    <node id="THE ADVENTURE OF THE THREE GARRIDEBS">
+      <data key="d0">THE ADVENTURE OF THE THREE GARRIDEBS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">A story written by Arthur Conan Doyle featuring the characters Sherlock Holmes and Dr. Watson, centered around the mysterious name of Garrideb and the implications surrounding it</data>
+    </node>
+    <node id="VICTOR HATHERLEY">
+      <data key="d0">VICTOR HATHERLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Victor Hatherley is a hydraulic engineer and the central character who seeks help after a serious accident.</data>
+    </node>
+    <node id="NEW FOREST">
+      <data key="d0">NEW FOREST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The New Forest is a national park located in southern England, distinguished by its stunning landscapes and diverse wildlife. It serves as a cherished destination for those seeking natural beauty and outdoor experiences. Its unique ecosystems include ancient woodlands, heathlands, and grasslands, which are home to various species of flora and fauna, attracting visitors year-round. The New Forest holds personal significance for many, including individuals like the narrator, who express a longing...</data>
+    </node>
+    <node id="SOUTHSEA">
+      <data key="d0">SOUTHSEA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Southsea is a charming seaside resort located in England, well-regarded for its beautiful coastal scenery. It has been highlighted as a desired destination by a narrator, indicating its appeal as a vacation spot. Additionally, Southsea has been referenced by Doyle, suggesting that it holds significance in literary contexts as well. This combination of natural beauty and cultural references contributes to Southsea's reputation as a notable location, making it an attractive choice for visitors se...</data>
+    </node>
+    <node id="CADOGEN WEST">
+      <data key="d0">CADOGEN WEST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Cadogen West is a location mentioned in a telegram from Mycroft indicating a meeting about an urgent matter.</data>
+    </node>
+    <node id="PADDDINGTON STATION">
+      <data key="d0">PADDDINGTON STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Paddington Station is the railway station where Victor Hatherley arrives and seeks assistance to find a doctor.</data>
+    </node>
+    <node id="WOODHOUSE">
+      <data key="d0">WOODHOUSE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Woodhouse is another individual mentioned that might have a motive against Sherlock Holmes, reinforcing the theme of danger and criminal interest in his life.</data>
+    </node>
+    <node id="MOORVILLE">
+      <data key="d0">MOORVILLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Moorville is the town in Kansas, USA, where John Garrideb is associated</data>
+    </node>
+    <node id="THE ADVENTURE OF THE LION'S MANE">
+      <data key="d0">THE ADVENTURE OF THE LION'S MANE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Adventure of the Lion's Mane is the title of the story around which this narrative revolves.</data>
+    </node>
+    <edge source="ARTHUR CONAN DOYLE" target="THE ADVENTURE OF THE THREE GARRIDEBS">
+      <data key="d5">9.0</data>
+      <data key="d6">Arthur Conan Doyle is the author of the story "The Adventure of the Three Garridebs"</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="THE ADVENTURE OF THE LION'S MANE">
+      <data key="d5">9.0</data>
+      <data key="d6">Arthur Conan Doyle is the author of "The Adventure of the Lion's Mane," hence directly related.</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="VICTOR HATHERLEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Victor Hatherley is the protagonist of 'The Adventure of the Engineer's Thumb' written by Arthur Conan Doyle.</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="JOHN GARRIDEB">
+      <data key="d5">5.0</data>
+      <data key="d6">John Garrideb is a fictional character created by Arthur Conan Doyle as part of "The Adventure of the Three Garridebs"</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="NEW FOREST">
+      <data key="d5">4.0</data>
+      <data key="d6">Arthur Conan Doyle expresses a desire to visit the New Forest, indicating a personal connection to this location.</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="CADOGEN WEST">
+      <data key="d5">4.0</data>
+      <data key="d6">Cadogen West is a significant location related to the events in the story written by Arthur Conan Doyle.</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="WOODHOUSE">
+      <data key="d5">4.0</data>
+      <data key="d6">Woodhouse is another character included in Arthur Conan Doyle's narrative related to potential malevolent intentions towards Holmes.</data>
+    </edge>
+    <edge source="ARTHUR CONAN DOYLE" target="SOUTHSEA">
+      <data key="d5">1.0</data>
+      <data key="d6">Arthur Conan Doyle mentions Southsea as a place he yearns to visit, demonstrating his connection to the area.</data>
+    </edge>
+    <edge source="JOHN GARRIDEB" target="THE ADVENTURE OF THE THREE GARRIDEBS">
+      <data key="d5">7.0</data>
+      <data key="d6">John Garrideb is a character involved in the events of "The Adventure of the Three Garridebs"</data>
+    </edge>
+    <edge source="JOHN GARRIDEB" target="MOORVILLE">
+      <data key="d5">1.0</data>
+      <data key="d6">Moorville is the hometown of John Garrideb, indicating his origin</data>
+    </edge>
+    <edge source="VICTOR HATHERLEY" target="PADDDINGTON STATION">
+      <data key="d5">6.0</data>
+      <data key="d6">Victor Hatherley arrives at Paddington Station where he encounters the situation leading to his injury.</data>
+    </edge>
+    <edge source="NEW FOREST" target="SOUTHSEA">
+      <data key="d5">4.0</data>
+      <data key="d6">Both the New Forest and Southsea are places that Watson yearns to visit, indicating a desire for nature and relaxation</data>
+    </edge>
+  </graph>
+</graphml>

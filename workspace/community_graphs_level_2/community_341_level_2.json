@@ -1,0 +1,63 @@
+{
+  "community": 341,
+  "level": 2,
+  "parent": 78,
+  "size": 4,
+  "title": "Birmingham: Hub of Financial Transactions",
+  "summary": "The Birmingham community consists of key entities intertwined in business and personal affairs, notably involving Hall Pycroft and financial agents. Birmingham serves as a pivotal setting for various activities and is significant to the narrative surrounding these entities, particularly in connection to Coxon & Woodhouse.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "BIRMINGHAM",
+      "label": "BIRMINGHAM",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 7,
+      "description": "Birmingham is a prominent city located in England, specifically within the United Kingdom, and serves as a significant setting for various events related to certain characters and plot developments. The city is featured in the narrative as a destination for a case undertaken by the characters, indicating its importance in the storyline. Additionally, Nathan Garrideb is advised to travel to Birmingham for business purposes, suggesting that the city is a hub for commercial activities and transact..."
+    },
+    {
+      "id": "HALL PYSCROFT",
+      "label": "HALL PYSCROFT",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Hall Pycroft is a young City man who previously worked at Coxon & Woodhouse's and is seeking employment at Mawson & Williams's stock-broking firm."
+    },
+    {
+      "id": "COXON & WOODHOUSE",
+      "label": "COXON & WOODHOUSE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Coxon & Woodhouse was a stock-broking firm that employed Hall Pycroft prior to its bankruptcy. The firm was managed by an individual named Parker. As Hall Pycroft's previous employer, Coxon & Woodhouse played a significant role in his professional history before its eventual financial failure."
+    },
+    {
+      "id": "ARTHUR PINNER",
+      "label": "ARTHUR PINNER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Arthur Pinner is a financial agent who approached Hall Pycroft with an unknown purpose."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HALL PYSCROFT",
+      "target": "COXON & WOODHOUSE",
+      "weight": 8.0,
+      "description": "Hall Pycroft worked at Coxon & Woodhouse until it went bankrupt"
+    },
+    {
+      "source": "HALL PYSCROFT",
+      "target": "BIRMINGHAM",
+      "weight": 5.0,
+      "description": "Hall Pycroft is traveling to Birmingham by train."
+    },
+    {
+      "source": "ARTHUR PINNER",
+      "target": "HALL PYSCROFT",
+      "weight": 1.0,
+      "description": "Arthur Pinner visited Hall Pycroft at his residence to discuss something related to financial matters"
+    }
+  ]
+}

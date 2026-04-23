@@ -1,0 +1,83 @@
+{
+  "community": 118,
+  "level": 1,
+  "parent": 7,
+  "size": 5,
+  "title": "Mr. Pycroft and the Dynamics of Paris",
+  "summary": "The community centers on Mr. Pycroft, who is engaged in business dealings in Paris amid significant historical and economic contexts. The connections between Mr. Pycroft, Paris, and other entities highlight complex interactions, weaving a narrative of commercial activities and personal relationships against a backdrop of potential intrigue and danger.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MR. PYCROFT",
+      "label": "MR. PYCROFT",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Mr. Pycroft is a character engaged in business dealings, impressed by an acquaintance's brother's judgment."
+    },
+    {
+      "id": "PARIS",
+      "label": "PARIS",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Paris is a significant city intricately connected to several key individuals and events, particularly surrounding Juan Murillo. This city is noted for its association with Murillo's past, including a series of attempts to reach him, one of which involved an assassination attempt. The implications of these attempts highlight Paris as a pivotal backdrop in the narrative involving Murillo.\n\nAdditionally, Paris is linked to Madame Henri Fournaye, who had recently returned from the city shortly befo..."
+    },
+    {
+      "id": "MR. HARRY PINNER",
+      "label": "MR. HARRY PINNER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Harry Pinner is Mr. Pycroft's employer who appreciates the work done by Mr. Pycroft."
+    },
+    {
+      "id": "DAY'S MUSIC HALL",
+      "label": "DAY'S MUSIC HALL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Day's Music Hall is a venue in Birmingham suggested to Mr. Pycroft for leisure activities amidst his work."
+    },
+    {
+      "id": "DIRECTORY OF PARIS",
+      "label": "DIRECTORY OF PARIS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The directory of Paris is a significant book that lists tradespeople, which is essential for Mr. Pycroft's task to identify hardware sellers."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. PYCROFT",
+      "target": "MR. HARRY PINNER",
+      "weight": 8.0,
+      "description": "Mr. Harry Pinner is Mr. Pycroft's employer, indicating a professional relationship."
+    },
+    {
+      "source": "DIRECTORY OF PARIS",
+      "target": "MR. PYCROFT",
+      "weight": 7.0,
+      "description": "Mr. Pycroft is tasked with using the directory of Paris to find hardware sellers, linking his responsibilities with the directory."
+    },
+    {
+      "source": "PARIS",
+      "target": "MR. PYCROFT",
+      "weight": 6.0,
+      "description": "Mr. Pycroft will be managing a depot in Paris, indicating a future professional responsibility."
+    },
+    {
+      "source": "MR. HARRY PINNER",
+      "target": "PARIS",
+      "weight": 6.0,
+      "description": "Mr. Harry Pinner tasks Mr. Pycroft to prepare for operations in Paris, linking their roles."
+    },
+    {
+      "source": "DAY'S MUSIC HALL",
+      "target": "MR. PYCROFT",
+      "weight": 1.0,
+      "description": "Mr. Pycroft is advised to visit Day's Music Hall for relaxation, reflecting his work-life balance concerns."
+    }
+  ]
+}

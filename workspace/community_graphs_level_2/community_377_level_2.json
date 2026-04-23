@@ -1,0 +1,49 @@
+{
+  "community": 377,
+  "level": 2,
+  "parent": 109,
+  "size": 3,
+  "title": "Victor and the Governor's Dilemma",
+  "summary": "This community centers around Victor, the son of a troubled governor, exploring their complex familial dynamics and the influence of external factors such as Hudson and the letter from Fordingbridge. Victor's concern for his father's well-being plays a crucial role in understanding the potential impact of these relationships.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "VICTOR",
+      "label": "VICTOR",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Victor is the son of Mr. Trevor, who is a governor. During a conversation where Holmes makes deductions, Victor is present and keenly observes his father's reactions. He exhibits a deep concern for his father's well-being, particularly regarding the influence exerted by Hudson on their household. This dual role as both a son and a governor's offspring highlights Victor's involvement in the dynamics of his family and the potential impact of external relationships on their lives. His observations..."
+    },
+    {
+      "id": "GOVERNOR",
+      "label": "GOVERNOR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The governor is Victor's father, who has experienced a significant decline in health and morale due to the troubling influence of Hudson."
+    },
+    {
+      "id": "FORDERBRIDGE",
+      "label": "FORDERBRIDGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fordingbridge is the location from where a significant letter arrived, marking an important event in the narrative regarding the governor's state."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VICTOR",
+      "target": "GOVERNOR",
+      "weight": 8.0,
+      "description": "Victor is the son of the governor, expressing concern for his father's troubled state due to Hudson's influence."
+    },
+    {
+      "source": "GOVERNOR",
+      "target": "FORDERBRIDGE",
+      "weight": 1.0,
+      "description": "The governor received a letter from Fordingbridge, implying a critical moment that affects his mental state and the unfolding events."
+    }
+  ]
+}

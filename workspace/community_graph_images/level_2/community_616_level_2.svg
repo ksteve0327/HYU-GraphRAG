@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Baron Gruner and His Associates</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 616 · Original size 8 · Nodes 8 · Edges 7</text>
+  <text x="82" y="160" class="summary">The community centers around Baron Gruner, a wealthy and enigmatic figure entangled in criminal activities, alongside his relationships and significant possessions. Entities within this community illustrate a network of personal connections, events, and theme...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="891.51" y1="808.37" x2="1710.00" y2="806.72" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="90.00" y1="916.02" x2="891.51" y2="808.37" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="891.51" y1="808.37" x2="162.73" y2="636.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1464.05" y1="540.35" x2="891.51" y2="808.37" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="891.51" y1="808.37" x2="1664.10" y2="1091.04" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="891.51" y1="808.37" x2="485.98" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="241.71" y1="180.00" x2="891.51" y2="808.37" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>BARON GRUNER | PERSON | degree 17 | Baron Gruner is a wealthy and strikingly handsome Austrian man known for his charm and sophisticated demeanor. He possesses a significant collection of Chinese artifacts, showcasing a cultured side to his character. However, underneath this polished exterior lies a far more sinister persona. Gruner is depicted as a dangerous antagonist, heavily involved in shady speculations and criminal activities, marking him as a figure of dubious morality. His connections extend into personal relationships....</title><circle cx="891.51" cy="808.37" r="19.32" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>EVENT | THE MEDERRANEAN YACHTING VOYAGE | degree 2 | The Mediterranean yachting voyage is an event where Baron Gruner and Violet de Merville met, leading to their romantic relationship.</title><circle cx="1710.00" cy="806.72" r="12.81" fill="#c4b5fd" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ADELERT GRUNER | PERSON | degree 2 | Adelbert Gruner is a man whose book titled &#x27;Souls I have ruined&#x27; is mentioned in the text. He is characterized as precise and tidy in his ways.</title><circle cx="241.71" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SPLUGEN PASS | GEO | degree 1 | The Splugen Pass is referenced as the location associated with a tragic incident involving Baron Gruner&#x27;s wife.</title><circle cx="90.00" cy="916.02" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>KINGSTON | GEO | degree 1 | Kingston is a location near London, identified as the residence of Baron Gruner.</title><circle cx="1664.10" cy="1091.04" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HURLINGHAM | GEO | degree 1 | Hurlingham is a location in London where Baron Gruner played polo.</title><circle cx="485.98" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SOUTH AFRICAN GOLD KING | PERSON | degree 1 | The South African gold king is referred to as the builder of the Baron Gruner&#x27;s estate, indicative of wealth during the boom.</title><circle cx="1464.05" cy="540.35" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHINESE COLLECTION | EVENT | degree 1 | The collection of Chinese artifacts owned by Baron Gruner, including significant items like a Tang specimen.</title><circle cx="162.73" cy="636.83" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="915.83" y="812.37" class="label">BARON GRUNER</text></g>
+</svg>

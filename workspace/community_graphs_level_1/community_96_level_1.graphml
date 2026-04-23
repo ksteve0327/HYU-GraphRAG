@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HILTON CUBITT">
+      <data key="d0">HILTON CUBITT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">22</data>
+      <data key="d3">8</data>
+      <data key="d4">Hilton Cubitt is a Norfolk squire who has been married for a year to Elsie Patrick. He is deeply concerned about Elsie's mysterious past and is troubled by a recent series of threatening messages directed toward her. These messages come from Abe Slaney, a figure linked to the unfolding events surrounding the couple. To address these threats and to seek clarity regarding a perplexing drawing that has brought distress to their lives, Hilton turns to the renowned detective Sherlock Holmes for assi...</data>
+    </node>
+    <node id="ELSIE">
+      <data key="d0">ELSIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Elsie is a woman entangled in a tumultuous past marked by fear and unexpected connections. She has recently experienced a fainting episode, triggered by a mysterious paper, which has left her living in a state of terror. This incident appears to rekindle unsettling memories or emotions associated with her past.
+
+Elsie is notably linked to Abe Slaney, a man with whom she shares a significant, though complicated, history. They were once engaged, but Elsie chose to marry an Englishman in an effort...</data>
+    </node>
+    <node id="ELSIE PATRICK">
+      <data key="d0">ELSIE PATRICK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Elsie Patrick is an American woman with a secretive past who has been married to Hilton Cubitt for a year and has shown signs of distress following a letter from America.</data>
+    </node>
+    <node id="REVOLVER">
+      <data key="d0">REVOLVER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The revolver is a weapon mentioned by Holmes, indicating readiness for potential danger during the investigation.</data>
+    </node>
+    <node id="JUBILEE">
+      <data key="d0">JUBILEE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Jubilee was a celebratory event in London during which Hilton Cubitt met and married Elsie Patrick.</data>
+    </node>
+    <node id="RIDLING THORPE">
+      <data key="d0">RIDLING THORPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Ridling Thorpe is a location in Norfolk where Hilton Cubitt's family has resided for five centuries.</data>
+    </node>
+    <node id="LIVERPOOL STREET">
+      <data key="d0">LIVERPOOL STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Liverpool Street is a train station where Hilton Cubitt is expected to arrive as he comes to meet Sherlock Holmes for further investigation.</data>
+    </node>
+    <node id="UNKNOWN FOLK">
+      <data key="d0">UNKNOWN FOLK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The group referred to as unknown folk who seem to pose a threat to Elsie and Hilton Cubitt.</data>
+    </node>
+    <node id="PEBBLE">
+      <data key="d0">PEBBLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The pebble is referenced as the place where a message was hidden and is part of the events surrounding the mystery of the dancing men.</data>
+    </node>
+    <node id="NORTH WALSHAM">
+      <data key="d0">NORTH WALSHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">North Walsham is the town where Hilton Cubitt's residence is located and where the detectives traveled to investigate.</data>
+    </node>
+    <node id="SUN-DIAL">
+      <data key="d0">SUN-DIAL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sun-dial is a noteworthy location mentioned as having a long inscription that may hold significance in the case surrounding Hilton Cubitt.</data>
+    </node>
+    <node id="PATRICK">
+      <data key="d0">PATRICK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Patrick is Elsie's father who was the boss of a gang in Chicago and invented a code used by the gang.</data>
+    </node>
+    <edge source="HILTON CUBITT" target="ELSIE">
+      <data key="d5">16.0</data>
+      <data key="d6">Hilton Cubitt is deeply concerned for the safety and well-being of his wife, Elsie. His worries are compounded by threats made against her by a man named Abe Slaney. These threats have not only alarmed Hilton but have also coincided with a series of strange occurrences that have been causing distress to Elsie. The combination of these unsettling events and Slaney's menacing behavior has led Hilton to be increasingly vigilant regarding his wife's safety. Hilton's dedication to protecting Elsie i...</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="ELSIE PATRICK">
+      <data key="d5">7.0</data>
+      <data key="d6">Hilton Cubitt and Elsie Patrick are married, with Hilton concerned for Elsie's well-being due to her past and recent distress from a letter</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="PEBBLE">
+      <data key="d5">7.0</data>
+      <data key="d6">A message concerning the dancing men was placed under a pebble, indicating a direct link to Hilton Cubitt's investigation.</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="NORTH WALSHAM">
+      <data key="d5">6.0</data>
+      <data key="d6">Hilton Cubitt is associated with North Walsham as it is the nearest town where the events surrounding his case took place.</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="LIVERPOOL STREET">
+      <data key="d5">5.0</data>
+      <data key="d6">Hilton Cubitt is expected to arrive at Liverpool Street to discuss his wife's troubles with Sherlock Holmes.</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="REVOLVER">
+      <data key="d5">5.0</data>
+      <data key="d6">Hilton Cubitt retrieves the revolver to confront the mysterious figure he believes is responsible for the dancing men.</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="JUBILEE">
+      <data key="d5">1.0</data>
+      <data key="d6">Hilton Cubitt traveled to London for the Jubilee, where he met Elsie Patrick and married her</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="RIDLING THORPE">
+      <data key="d5">1.0</data>
+      <data key="d6">Hilton Cubitt's family has been residing in Ridling Thorpe for five centuries, highlighting his deep familial ties to the location</data>
+    </edge>
+    <edge source="HILTON CUBITT" target="SUN-DIAL">
+      <data key="d5">1.0</data>
+      <data key="d6">The inscription on the sun-dial appeared on the day of the tragic events involving Hilton Cubitt, making it significant in the investigation.</data>
+    </edge>
+    <edge source="ELSIE" target="PATRICK">
+      <data key="d5">5.0</data>
+      <data key="d6">Patrick is the father of Elsie and was involved in a criminal gang, influencing her upbringing and choices.</data>
+    </edge>
+    <edge source="ELSIE" target="UNKNOWN FOLK">
+      <data key="d5">1.0</data>
+      <data key="d6">The unknown folk are believed to be a potential threat to Elsie, causing her distress.</data>
+    </edge>
+  </graph>
+</graphml>

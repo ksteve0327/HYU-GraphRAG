@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="EFFIE">
+      <data key="d0">EFFIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">6</data>
+      <data key="d4">Effie is a complex character intertwined in the lives of various individuals, particularly her husband, Grant Munro, and the narrator, Jack. As Grant Munro's wife, Effie's relationship with him is marked by a lack of appreciation for his efforts to improve himself, as he feels she does not recognize him as a better man than she perceives. This disconnect suggests an underlying tension in their marriage. 
+
+Additionally, Effie harbors a mysterious secret from her past, which has further strained ...</data>
+    </node>
+    <node id="GRANT MUNRO">
+      <data key="d0">GRANT MUNRO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">Grant Munro is a complex character who navigates various personal and familial challenges throughout his narrative. He is married to Effie, and their relationship takes center stage as he grapples with significant revelations, including the existence of Effie's child, Lucy. This news reveals a layer of family dynamics that complicates his understanding of his marriage and paternity.
+
+Despite the tensions arising from learning about Lucy, Grant demonstrates a caring disposition, particularly in ...</data>
+    </node>
+    <node id="MR. MUNRO">
+      <data key="d0">MR. MUNRO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Munro is a hop merchant and Effie's husband who seeks help to understand the secret affecting their relationship.</data>
+    </node>
+    <node id="JOHN HEBRON">
+      <data key="d0">JOHN HEBRON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">John Hebron was a strikingly handsome and intelligent man of African descent who was married to the lady and passed away</data>
+    </node>
+    <node id="DOMESTIC AFFAIRS">
+      <data key="d0">DOMESTIC AFFAIRS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Domestic affairs refer to personal issues within Grant Munro's marriage that he finds difficult to discuss.</data>
+    </node>
+    <node id="HOP MERCHANT">
+      <data key="d0">HOP MERCHANT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Munro is a hop merchant, indicating his profession and contributing to their economic stability.</data>
+    </node>
+    <node id="MANTLE">
+      <data key="d0">MANTLE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The mantle is worn by Effie as she secretly leaves the house, suggesting it has a role in her mysterious nighttime actions.</data>
+    </node>
+    <node id="BONNET">
+      <data key="d0">BONNET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bonnet is worn by Effie, contributing to her appearance when she is seen by the narrator during her nighttime exit.</data>
+    </node>
+    <edge source="EFFIE" target="GRANT MUNRO">
+      <data key="d5">8.0</data>
+      <data key="d6">Effie and Grant Munro are central figures in a narrative that explores personal conflict and hidden truths. Initially, Effie conceals the existence of her child from Grant Munro, creating a significant emotional tension between the two characters. This secret highlights Effie's protective instincts and her complicated feelings surrounding motherhood and her relationship with Grant. 
+
+The situation escalates when Grant discovers the truth about Effie's child, leading to a critical turning point ...</data>
+    </edge>
+    <edge source="EFFIE" target="JOHN HEBRON">
+      <data key="d5">9.0</data>
+      <data key="d6">Effie was married to John Hebron and they had a child together, Lucy</data>
+    </edge>
+    <edge source="EFFIE" target="MR. MUNRO">
+      <data key="d5">7.0</data>
+      <data key="d6">Effie loves Mr. Munro with her whole heart and soul, but a mysterious secret threatens their happiness.</data>
+    </edge>
+    <edge source="EFFIE" target="MANTLE">
+      <data key="d5">8.0</data>
+      <data key="d6">Effie wears her mantle as she sneaks out of the house, indicating her intention to leave quietly</data>
+    </edge>
+    <edge source="EFFIE" target="BONNET">
+      <data key="d5">6.0</data>
+      <data key="d6">Effie's bonnet is part of her attire as she prepares to leave the house at a late hour</data>
+    </edge>
+    <edge source="GRANT MUNRO" target="DOMESTIC AFFAIRS">
+      <data key="d5">1.0</data>
+      <data key="d6">Grant Munro's visit to Holmes is about his domestic affairs</data>
+    </edge>
+    <edge source="MR. MUNRO" target="HOP MERCHANT">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Munro's profession as a hop merchant is foundational to his identity and livelihood, impacting his relationship with Effie.</data>
+    </edge>
+  </graph>
+</graphml>

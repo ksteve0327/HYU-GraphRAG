@@ -1,0 +1,35 @@
+{
+  "community": 457,
+  "level": 2,
+  "parent": 164,
+  "size": 2,
+  "title": "Europe and the Great Britain Conflict Context",
+  "summary": "The community highlights Europe as the significant geographical and political context for various narratives, particularly regarding Great Britain's involvement in international political tensions connected to a lost document. The relationships between these entities underscore the complexities and dangers that shape the region's political landscape and narratives.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "EUROPE",
+      "label": "EUROPE",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 6,
+      "description": "Europe is a continent that plays a significant role in various contexts, particularly in relation to the characters and events described. It is noted that Douglas left Europe suddenly, suggesting a pivotal change in his life circumstances. This departure highlights the continent as a backdrop for personal transformations and decisions.\n\nAdditionally, Europe serves as a broader geographical context in discussions about criminal activities, particularly concerning threats posed by individuals suc..."
+    },
+    {
+      "id": "GREAT BRITAIN",
+      "label": "GREAT BRITAIN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Great Britain is a country connected to the international political tensions discussed in relation to the lost document."
+    }
+  ],
+  "edges": [
+    {
+      "source": "EUROPE",
+      "target": "GREAT BRITAIN",
+      "weight": 6.0,
+      "description": "Great Britain is positioned in the broader European political situation concerning the lost document and impending conflict"
+    }
+  ]
+}

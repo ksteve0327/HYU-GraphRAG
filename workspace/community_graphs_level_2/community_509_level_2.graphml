@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="STATE &amp; MERTON COUNTY RAILROAD COMPANY">
+      <data key="d0">STATE &amp; MERTON COUNTY RAILROAD COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The State &amp; Merton County Railroad Company is involved in purchasing property vacated by local individuals, including Archie Swindon.</data>
+    </node>
+    <node id="WEST SECTION COALING COMPANY">
+      <data key="d0">WEST SECTION COALING COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The West Section Coaling Company is a firm that operates in the coal supply industry. As part of its corporate responsibilities, the company has made its annual financial contribution to the lodge. This contribution is a testament to the company's commitment to fulfilling its obligations and supporting community initiatives. Through its operations in coal supply, the West Section Coaling Company plays a role in the energy sector, while also engaging in financial participation that benefits loca...</data>
+    </node>
+    <node id="ARCHIE SWINDON">
+      <data key="d0">ARCHIE SWINDON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Archie Swindon is a former local mine owner who sold his property and left the district due to pressure from a ring of blackmailers.</data>
+    </node>
+    <edge source="STATE &amp; MERTON COUNTY RAILROAD COMPANY" target="ARCHIE SWINDON">
+      <data key="d5">5.0</data>
+      <data key="d6">Archie Swindon sold his property which was then bought by the State &amp; Merton County Railroad Company.</data>
+    </edge>
+    <edge source="STATE &amp; MERTON COUNTY RAILROAD COMPANY" target="WEST SECTION COALING COMPANY">
+      <data key="d5">4.0</data>
+      <data key="d6">Both companies are involved in local coal and railroad operations, indicating a possible market interaction.</data>
+    </edge>
+  </graph>
+</graphml>

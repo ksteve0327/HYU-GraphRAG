@@ -1,0 +1,35 @@
+{
+  "community": 218,
+  "level": 1,
+  "parent": 21,
+  "size": 2,
+  "title": "Pinchin Lane and Sherlock Holmes' Mystery",
+  "summary": "The community centers around Pinchin Lane, a notable location in London associated with legendary detective Sherlock Holmes and his adventures. Key entities include Pinchin Lane as the backdrop of events and Mr. Sherman, whose eccentricities intertwine with the storyline involving other characters within the larger narrative.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "PINCHIN LANE",
+      "label": "PINCHIN LANE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Pinchin Lane is a notable location in London, specifically situated in the Lambeth district. It is characterized by a series of shabby two-storied brick houses, which serve as a backdrop for the unfolding of a story's mystery. Within the narrative, Pinchin Lane holds particular significance as it is where the renowned detective Sherlock Holmes directs his companion, Dr. John Watson, to locate a bird-stuffer named Sherman. This intersection of a distinct physical location and its role within the..."
+    },
+    {
+      "id": "MR. SHERMAN",
+      "label": "MR. SHERMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Sherman is an eccentric old man residing on Pinchin Lane who has connections to the adventures of Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PINCHIN LANE",
+      "target": "MR. SHERMAN",
+      "weight": 7.0,
+      "description": "Mr. Sherman resides on Pinchin Lane, establishing a geographical link to the character"
+    }
+  ]
+}

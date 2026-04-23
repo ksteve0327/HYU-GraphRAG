@@ -1,0 +1,167 @@
+{
+  "community": 715,
+  "level": 3,
+  "parent": 577,
+  "size": 11,
+  "title": "Wisteria Lodge and the Oxshott Mystery",
+  "summary": "The community surrounding Wisteria Lodge centers on the mysterious events related to Aloysius Garcia's death and the vanishing incident involving the lodge's staff. Key entities include the lodge itself, the victim, and various individuals pivotal to the unfolding narrative, which highlights a complex web of relationships intertwined with mystery and intrigue.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "WISTERIA LODGE",
+      "label": "WISTERIA LODGE",
+      "type": "ORGANIZATION",
+      "degree": 26,
+      "frequency": 3,
+      "description": "Wisteria Lodge serves as a significant setting in the narrative involving Mr. Scott Eccles. It is characterized as a low and dark house, which contributes to the atmosphere of mystery and intrigue surrounding the events that unfold there. Notably, Wisteria Lodge is the location where Mr. Garcia was discovered deceased, an occurrence that plays a crucial role in the circumstances tied to the Oxshott Mystery. The lodge's enigmatic nature and its associations with crucial plot developments undersc..."
+    },
+    {
+      "id": "ALOYSIUS GARCIA",
+      "label": "ALOYSIUS GARCIA",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Aloysius Garcia is the victim whose death is being investigated, previously living at Wisteria Lodge."
+    },
+    {
+      "id": "EVENT OF VANISHING",
+      "label": "EVENT OF VANISHING",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event where the foreign host and all servants disappeared during the narrator's stay at Wisteria Lodge."
+    },
+    {
+      "id": "OXSHOTT",
+      "label": "OXSHOTT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 3,
+      "description": "Oxshott is a village and civil parish situated in Surrey, England, located in proximity to Esher. It is described as being near Wisteria Lodge, which is relevant to an investigation. Additionally, Oxshott is noted to be located approximately a mile on the further side of High Gable, indicating its geographical relationship with other local landmarks. The descriptions collectively underscore Oxshott's significance as a distinct locality within Surrey, highlighting its connections to the surround..."
+    },
+    {
+      "id": "ALLAN BROTHERS",
+      "label": "ALLAN BROTHERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Allan Brothers is the chief land agents in Esher who managed the rental of Wisteria Lodge."
+    },
+    {
+      "id": "FOREIGN FOOTMAN",
+      "label": "FOREIGN FOOTMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The foreign footman is the servant at Wisteria Lodge who also disappears alongside the host."
+    },
+    {
+      "id": "FOREIGN COOK",
+      "label": "FOREIGN COOK",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The foreign cook is another unnamed servant at Wisteria Lodge who vanishes with the host and the footman."
+    },
+    {
+      "id": "SIR GEORGE FFOLLIOTT",
+      "label": "SIR GEORGE FFOLLIOTT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sir George Ffolliott is mentioned in the telegram, indicating a possible connection to the events at Wisteria Lodge."
+    },
+    {
+      "id": "MR. HYNES HYNES",
+      "label": "MR. HYNES HYNES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Hynes Hynes, J.P., is another person listed in the telegram, relevant to the investigation surrounding Wisteria Lodge."
+    },
+    {
+      "id": "MR. JAMES BAKER WILLIAMS",
+      "label": "MR. JAMES BAKER WILLIAMS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. James Baker Williams is mentioned in the telegram, which may link him to the ongoing investigation."
+    },
+    {
+      "id": "REV. JOSHUA STONE",
+      "label": "REV. JOSHUA STONE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rev. Joshua Stone is included in the telegram and may be a key player in the narrative surrounding Wisteria Lodge."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WISTERIA LODGE",
+      "target": "ALOYSIUS GARCIA",
+      "weight": 9.0,
+      "description": "Wisteria Lodge is the residence of Aloysius Garcia, where he was murdered"
+    },
+    {
+      "source": "EVENT OF VANISHING",
+      "target": "WISTERIA LODGE",
+      "weight": 9.0,
+      "description": "The event of vanishing occurred at Wisteria Lodge when the host and servants disappeared."
+    },
+    {
+      "source": "FOREIGN FOOTMAN",
+      "target": "WISTERIA LODGE",
+      "weight": 8.0,
+      "description": "The foreign footman was employed at Wisteria Lodge during the narrator's visit."
+    },
+    {
+      "source": "FOREIGN COOK",
+      "target": "WISTERIA LODGE",
+      "weight": 8.0,
+      "description": "The foreign cook worked at Wisteria Lodge at the time of the narrator's stay and disappeared with the other staff."
+    },
+    {
+      "source": "WISTERIA LODGE",
+      "target": "OXSHOTT",
+      "weight": 6.0,
+      "description": "Wisteria Lodge is located near Oxshott, making it relevant to the narrative and investigation"
+    },
+    {
+      "source": "ALLAN BROTHERS",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Allan Brothers managed the rental of Wisteria Lodge."
+    },
+    {
+      "source": "SIR GEORGE FFOLLIOTT",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Sir George Ffolliott has a connection to Wisteria Lodge mentioned in the investigation context"
+    },
+    {
+      "source": "MR. HYNES HYNES",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Mr. Hynes Hynes is associated with Wisteria Lodge due to the telegram listing"
+    },
+    {
+      "source": "MR. JAMES BAKER WILLIAMS",
+      "target": "WISTERIA LODGE",
+      "weight": 5.0,
+      "description": "Mr. James Baker Williams is relevant to the investigation at Wisteria Lodge as suggested by the telegram"
+    },
+    {
+      "source": "OXSHOTT",
+      "target": "WISTERIA LODGE",
+      "weight": 1.0,
+      "description": "Wisteria Lodge is situated between Esher and Oxshott"
+    },
+    {
+      "source": "REV. JOSHUA STONE",
+      "target": "WISTERIA LODGE",
+      "weight": 1.0,
+      "description": "Rev. Joshua Stone is included in the telegram, suggesting a link to the events at Wisteria Lodge"
+    }
+  ]
+}

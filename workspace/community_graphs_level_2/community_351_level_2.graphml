@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="INSPECTOR">
+      <data key="d0">INSPECTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">32</data>
+      <data key="d3">18</data>
+      <data key="d4">The Inspector is a seasoned law enforcement officer, characterized by twenty-five years of experience in handling various criminal cases. He plays a pivotal role during multiple investigations, often collaborating closely with renowned detective Sherlock Holmes. The Inspector is prominently involved in the inquiries surrounding significant criminal events, including the murder of William Kirwan and the disappearance of Neville St. Clair.
+
+Throughout his assignments, the Inspector is depicted as...</data>
+    </node>
+    <node id="ALEC CUNNINGHAM">
+      <data key="d0">ALEC CUNNINGHAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">6</data>
+      <data key="d4">Alec Cunningham is a pivotal character entwined in a complex narrative surrounding a burglary case. He is portrayed as both dangerous and cunning, adept at navigating through the murky waters of crime and deceit. As a young man embroiled in this criminal episode, Alec is not only implicated in the original burglary but also hints at a larger web of familial deceit that adds layers to his character.
+
+He is identified as the son of Mr. Cunningham, who himself has witnessed significant events tied...</data>
+    </node>
+    <node id="MR. CUNNINGHAM">
+      <data key="d0">MR. CUNNINGHAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Cunningham is a notable character within the narrative, known for his involvement in the investigation surrounding the murder of William Kirwan. He is depicted as an elderly gentleman who was present at the crime scene, suggesting that he holds valuable eyewitness accounts that could be crucial for solving the case.
+
+During the inquiry into the circumstances of the crime, Mr. Cunningham displayed signs of impatience, reflecting a sense of urgency or perhaps frustration regarding the investi...</data>
+    </node>
+    <node id="MR. ACTON">
+      <data key="d0">MR. ACTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Acton is a gentleman who has recently become a victim of a burglary, which has led him to pursue legal action against the Cunninghams concerning the stolen property. His house was the site of the original burglary, marking him at the center of this unfortunate event. In a situation that highlights both his misfortune and the investigative acumen of others, Mr. Acton is present during the demonstration of Sherlock Holmes's analysis related to the crime. This involvement not only places him d...</data>
+    </node>
+    <node id="CUNNINGHAMS">
+      <data key="d0">CUNNINGHAMS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cunninghams, father and son, are suspected of writing a letter concerning a crime and their involvement in a burglary.</data>
+    </node>
+    <node id="THE LAGOON">
+      <data key="d0">THE LAGOON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The lagoon mentioned is the location where the jellyfish was found, which posed a danger to swimmers.</data>
+    </node>
+    <node id="DRESSING-GOWN">
+      <data key="d0">DRESSING-GOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The dressing-gown belonging to the dead man is crucial to the investigation as it contained a missing part of a note related to the case.</data>
+    </node>
+    <node id="TWENTY-FIVE YEARS">
+      <data key="d0">TWENTY-FIVE YEARS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A significant timeframe representing the inspector's long experience in law enforcement.</data>
+    </node>
+    <edge source="INSPECTOR" target="CUNNINGHAMS">
+      <data key="d5">7.0</data>
+      <data key="d6">The Inspector is investigating the Cunninghams in relation to the crime at Mr. Acton's library.</data>
+    </edge>
+    <edge source="INSPECTOR" target="TWENTY-FIVE YEARS">
+      <data key="d5">6.0</data>
+      <data key="d6">The inspector's twenty-five years of experience inform his interactions and advice given to Holmes during the investigation.</data>
+    </edge>
+    <edge source="INSPECTOR" target="THE LAGOON">
+      <data key="d5">6.0</data>
+      <data key="d6">The Inspector takes part in investigating the dangers present in the lagoon where the jellyfish resides</data>
+    </edge>
+    <edge source="INSPECTOR" target="ALEC CUNNINGHAM">
+      <data key="d5">5.0</data>
+      <data key="d6">The Inspector suspects Alec Cunningham may have a role in the investigation</data>
+    </edge>
+    <edge source="ALEC CUNNINGHAM" target="MR. CUNNINGHAM">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Cunningham and Alec Cunningham are a father-son pair involved in the legal case concerning the murder of William Kirwan. This relationship is made clear by the descriptions provided, which confirm that Mr. Cunningham is the father of Alec Cunningham, establishing a direct familial connection between them. Their involvement in the case signifies that both may have relevant information or roles related to the investigation or trial surrounding Kirwan's murder.</data>
+    </edge>
+    <edge source="ALEC CUNNINGHAM" target="DRESSING-GOWN">
+      <data key="d5">7.0</data>
+      <data key="d6">Alec Cunningham is tied to the investigation for taking the note from the dressing-gown of the dead man which is vital for the case</data>
+    </edge>
+    <edge source="ALEC CUNNINGHAM" target="CUNNINGHAMS">
+      <data key="d5">6.0</data>
+      <data key="d6">Alec Cunningham is part of the Cunningham family involved in the crime.</data>
+    </edge>
+    <edge source="MR. ACTON" target="CUNNINGHAMS">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Acton is in a lawsuit against the Cunninghams concerning their actions during the crime.</data>
+    </edge>
+  </graph>
+</graphml>

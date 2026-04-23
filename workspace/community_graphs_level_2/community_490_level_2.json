@@ -1,0 +1,83 @@
+{
+  "community": 490,
+  "level": 2,
+  "parent": 184,
+  "size": 5,
+  "title": "Lausanne and the Mystery of Lady Frances Carfax",
+  "summary": "The community centers around significant entities linked to Lady Frances Carfax's troubling situation, primarily involving Lausanne, where she was last seen, and a mysterious man whose pursuit instills fear. The relationships reveal critical locations and individuals tied to her disappearance, shaping the overall narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MARIE",
+      "label": "MARIE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Marie is the maid of Lady Frances who left service due to her upcoming marriage and expresses distrust toward the figure following her mistress."
+    },
+    {
+      "id": "THE MYSTERIOUS MAN",
+      "label": "THE MYSTERIOUS MAN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "A bulky, bearded Englishman described as sinister, who is pursuing Lady Frances Carfax and is suspected of causing her fear and distress."
+    },
+    {
+      "id": "LAUSANNE",
+      "label": "LAUSANNE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Lausanne is a city in Switzerland known for its picturesque landscapes and vibrant cultural scene. It gained notable attention through the actions of Philip Green, who visited Lausanne in a determined search for Lady Frances Carfax. His commitment to finding her illustrates the significance of their connection and the urgency of her situation.\n\nIn Lausanne, Lady Frances had stayed at the Hotel National, which became a pivotal location in her story. It was from this hotel that she made her sudde..."
+    },
+    {
+      "id": "BADEN",
+      "label": "BADEN",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "BADEN is a town that plays a significant role in the narrative surrounding Lady Frances Carfax. During his search for her, Philip Green traced her whereabouts to Baden at one point, indicating the town as a critical location in the quest for her safety. Additionally, Baden is noted as the place of origin for a relevant telegram related to the case, underscoring its importance in the unfolding events.\n\nMoreover, Baden is highlighted as the destination to which Lady Frances Carfax and her luggage..."
+    },
+    {
+      "id": "THE PROMENADE BY THE LAKE",
+      "label": "THE PROMENADE BY THE LAKE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The promenade by the lake is a public place where the mysterious man was seen seizing Lady Frances's wrist."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE MYSTERIOUS MAN",
+      "target": "THE PROMENADE BY THE LAKE",
+      "weight": 7.0,
+      "description": "The mysterious man was seen by Marie at the promenade by the lake behaving aggressively toward Lady Frances."
+    },
+    {
+      "source": "MARIE",
+      "target": "THE MYSTERIOUS MAN",
+      "weight": 6.0,
+      "description": "Marie expresses deep distrust for the man following Lady Frances, indicating a sense of danger connected to him."
+    },
+    {
+      "source": "MARIE",
+      "target": "BADEN",
+      "weight": 5.0,
+      "description": "Marie left Lady Frances's service in Baden, after seeing the mysterious man's aggressive behavior towards her mistress."
+    },
+    {
+      "source": "MARIE",
+      "target": "LAUSANNE",
+      "weight": 4.0,
+      "description": "Marie indicates Lady Frances fled from Lausanne to escape the mysterious man, linking the two."
+    },
+    {
+      "source": "THE MYSTERIOUS MAN",
+      "target": "LAUSANNE",
+      "weight": 1.0,
+      "description": "The mysterious man is connected to Lady Frances's flight from Lausanne, indicating that he is the reason for her need to escape."
+    }
+  ]
+}

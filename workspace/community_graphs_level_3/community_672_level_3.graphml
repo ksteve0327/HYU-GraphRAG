@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE TIMES">
+      <data key="d0">THE TIMES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">"The Times" is a well-respected newspaper known for its thorough reporting and distinct style of articles. It plays a significant role in the narrative surrounding the mysterious death of Sir Charles, as it is mentioned in relation to a warning article that has been clipped and is linked to the investigation. The newspaper serves as a crucial source of information, particularly when Sherlock Holmes employs its articles to deduce the origin of a critical message related to the case. Through its ...</data>
+    </node>
+    <node id="THE LEADING ARTICLE">
+      <data key="d0">THE LEADING ARTICLE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The leading article from yesterday's Times discusses the implications of protective tariffs and economic conditions in the island referred to by Holmes.</data>
+    </node>
+    <edge source="THE TIMES" target="THE LEADING ARTICLE">
+      <data key="d5">1.0</data>
+      <data key="d6">The leading article is a specific piece from The Times that discusses economic issues</data>
+    </edge>
+  </graph>
+</graphml>

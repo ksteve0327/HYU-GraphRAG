@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MOOR">
+      <data key="d0">MOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">29</data>
+      <data key="d3">21</data>
+      <data key="d4">The "moor" serves as a central and significant geographical feature in the narrative surrounding the events of the Baskerville family, embodying an atmosphere of desolation, mystery, and danger. It is characterized as a rugged, barren landscape, marked by fog and a sense of foreboding, where many crucial events unfold, such as supernatural sightings linked to the Baskerville demon and the tragic occurrences surrounding the deaths of characters like Sir Charles Baskerville and Selden.
+
+This vast...</data>
+    </node>
+    <node id="NOTTING HILL CRIMINAL">
+      <data key="d0">NOTTING HILL CRIMINAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Notting Hill criminal is an escaped convict causing concern among the local householders, representing a threat in the area.</data>
+    </node>
+    <node id="PEASANTS">
+      <data key="d0">PEASANTS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The peasants refer to the local inhabitants who have folklore regarding the moor, including tales of the Hound of the Baskervilles.</data>
+    </node>
+    <node id="OUTLYING FARMERS">
+      <data key="d0">OUTLYING FARMERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The outlying farmers are local residents who feel relieved with the escape of the convict, representing community concerns about safety in the region.</data>
+    </node>
+    <node id="STONE HUTS">
+      <data key="d0">STONE HUTS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stone huts on the moor serve as potential hiding places for the escaped convict, illustrating the rugged living conditions of the area.</data>
+    </node>
+    <node id="STRANGE CREATURE">
+      <data key="d0">STRANGE CREATURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The strange creature is an entity mentioned as possibly related to the mysterious occurrences on the moor, rumored to be a spectral hound.</data>
+    </node>
+    <node id="STONE HUT">
+      <data key="d0">STONE HUT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stone hut is a specific location among the old houses on the hillside where the mysterious stranger is believed to be hiding.</data>
+    </node>
+    <node id="BLACK TOR">
+      <data key="d0">BLACK TOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Black Tor is a landmark on the moor mentioned as part of Frankland's observations.</data>
+    </node>
+    <node id="GORSER BUSHES">
+      <data key="d0">GORSER BUSHES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Gorse bushes outline the treacherous terrain of the moor surrounding the location of Sir Henry Baskerville's death.</data>
+    </node>
+    <node id="CLIFF">
+      <data key="d0">CLIFF</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cliff that overlooks the stone-strewn slope is where Sir Henry Baskerville's body was discovered.</data>
+    </node>
+    <edge source="MOOR" target="NOTTING HILL CRIMINAL">
+      <data key="d5">9.0</data>
+      <data key="d6">The Notting Hill criminal is believed to be hiding in the moor, posing a threat to the local residents</data>
+    </edge>
+    <edge source="MOOR" target="STRANGE CREATURE">
+      <data key="d5">7.0</data>
+      <data key="d6">The moor is where rumors about the strange creature, a spectral hound, arise, indicating its presence in local lore.</data>
+    </edge>
+    <edge source="MOOR" target="CLIFF">
+      <data key="d5">7.0</data>
+      <data key="d6">The cliff is part of the geographical features of the moor where the murder took place.</data>
+    </edge>
+    <edge source="MOOR" target="GORSER BUSHES">
+      <data key="d5">6.0</data>
+      <data key="d6">Gorse bushes are found on the moor where Sir Henry Baskerville met his fate.</data>
+    </edge>
+    <edge source="MOOR" target="PEASANTS">
+      <data key="d5">4.0</data>
+      <data key="d6">The peasants have developed stories and beliefs about the phenomena of the moor, illustrating their connection to the land</data>
+    </edge>
+    <edge source="MOOR" target="STONE HUT">
+      <data key="d5">1.0</data>
+      <data key="d6">The stone hut is located on the moor where a stranger is believed to be hiding</data>
+    </edge>
+    <edge source="MOOR" target="BLACK TOR">
+      <data key="d5">1.0</data>
+      <data key="d6">Black Tor is a prominent feature on the moor that Frankland uses for his observations about the boy and the convict.</data>
+    </edge>
+    <edge source="NOTTING HILL CRIMINAL" target="OUTLYING FARMERS">
+      <data key="d5">8.0</data>
+      <data key="d6">The escape of the Notting Hill criminal has a direct impact on the safety concerns of the outlying farmers</data>
+    </edge>
+    <edge source="NOTTING HILL CRIMINAL" target="STONE HUTS">
+      <data key="d5">6.0</data>
+      <data key="d6">The Notting Hill criminal could potentially hide in the stone huts, linking his actions to the geographic features of the area</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Baskerville Investigation at Northumberland Hotel</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 570 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community centers around Baskerville and the Northumberland Hotel, which plays a crucial role in the ongoing investigation led by Holmes. The relationships involve key figures connected to Baskerville, highlighting the intersection of personal and investi...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="802.78" y1="747.10" x2="1710.00" y2="833.45" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="90.00" y1="1210.00" x2="802.78" y2="747.10" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="423.59" y1="180.00" x2="802.78" y2="747.10" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>BASKERVILLE | PERSON | degree 10 | Baskerville is an individual who is being closely followed and is central to the plot, hinting at mystery surrounding his character.</title><circle cx="1710.00" cy="833.45" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NORTHUMBERLAND HOTEL | ORGANIZATION | degree 6 | The Northumberland Hotel is a lodging establishment prominently associated with Sir Henry Baskerville, who is currently staying there during his time in London. This hotel serves as a significant location in the narrative concerning Sir Henry, particularly in the context of an investigation where it is highlighted as a site of interest. Prior to his journey to Devonshire, Sir Henry has chosen the Northumberland Hotel as his temporary residence, indicating its role not only as a place for accomm...</title><circle cx="802.78" cy="747.10" r="15.60" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. OLDMORE | PERSON | degree 3 | Mrs. Oldmore is an invalid lady who resides at the Northumberland Hotel. She is notably mentioned in connection with her husband, who was a former mayor, highlighting her ties to local history and stature. Although she primarily stays at the hotel when she is in town, her circumstances as an invalid indicate she may require assistance and support during her visits. Despite her health challenges, Mrs. Oldmore&#x27;s presence at the hotel suggests she maintains a level of engagement with the community...</title><circle cx="423.59" cy="180.00" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THEOPHILUS JOHNSON | PERSON | degree 1 | Theophilus Johnson is a coal-owner and guest at the Northumberland Hotel.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1731.30" y="837.45" class="label">BASKERVILLE</text><text x="823.38" y="751.10" class="label">NORTHUMBERLAND HOTEL</text><text x="442.51" y="184.00" class="label">MRS. OLDMORE</text></g>
+</svg>

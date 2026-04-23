@@ -1,0 +1,35 @@
+{
+  "community": 481,
+  "level": 2,
+  "parent": 177,
+  "size": 2,
+  "title": "Utah Community and the Danite Band",
+  "summary": "The Utah community is deeply intertwined with the Mormon Church's history, characterized by its significance as the settlement for Mormons seeking religious freedom. The Danite Band, a violent organization operating within this state, adds an element of threat to its societal structure, showcasing the complex dynamics of faith, loyalty, and conflict that shape Utah's historical narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "UTAH",
+      "label": "UTAH",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 5,
+      "description": "Utah is a state located in the western United States, recognized for its significant historical and cultural connections to the Mormon Church, also known as the LDS Church. The state is often referred to as the \"Land of the Saints,\" highlighting its role as a promised land for Mormons who migrated there in search of religious freedom. This migration reflects the broader narrative of the church’s history, including its establishment in the region following strife and societal pressures experienc..."
+    },
+    {
+      "id": "DANITE BAND",
+      "label": "DANITE BAND",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Danite Band, also known as the Avenging Angels, is a secretive and feared organization within Utah associated with violence and retribution under the guise of religion."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DANITE BAND",
+      "target": "UTAH",
+      "weight": 8.0,
+      "description": "The Danite Band operates within Utah, striking fear into its residents through violent acts performed in the name of religion"
+    }
+  ]
+}

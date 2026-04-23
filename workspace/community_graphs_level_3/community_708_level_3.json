@@ -1,0 +1,35 @@
+{
+  "community": 708,
+  "level": 3,
+  "parent": 561,
+  "size": 2,
+  "title": "Dr. James Mortimer and Sherlock Holmes",
+  "summary": "The community centers around Dr. James Mortimer, a physician with ties to the Baskerville family legend, and his relationship with the detective Sherlock Holmes. Mortimer seeks Holmes's expertise in addressing a serious personal issue, intertwining themes of legacy, friendship, and professional integrity within the narrative.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "DR. JAMES MORTIMER",
+      "label": "DR. JAMES MORTIMER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Dr. James Mortimer is a medical doctor and a close personal friend of Sir Charles Baskerville. He possesses a manuscript that pertains to the Baskerville family legend, which adds a layer of intrigue to his character and potential involvement in the supernatural elements surrounding Sir Charles's lineage. In addition to his connection to the Baskerville family, Dr. Mortimer is a practicing physician who recently left Charing Cross Hospital. He has approached the renowned detective Sherlock Holm..."
+    },
+    {
+      "id": "M. R. C. S.",
+      "label": "M. R. C. S.",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "M.R.C.S. is a designation indicating Dr. Mortimer's qualification as a Member of the Royal College of Surgeons, which signifies his professional status in the medical field."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. JAMES MORTIMER",
+      "target": "M. R. C. S.",
+      "weight": 6.0,
+      "description": "Dr. Mortimer holds the title of Member of the Royal College of Surgeons, which establishes his credentials as a medical professional"
+    }
+  ]
+}

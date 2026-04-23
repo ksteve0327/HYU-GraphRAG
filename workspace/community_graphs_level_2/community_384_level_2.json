@@ -1,0 +1,35 @@
+{
+  "community": 384,
+  "level": 2,
+  "parent": 114,
+  "size": 2,
+  "title": "Sir George Burnwell and His Entourage",
+  "summary": "The community surrounding Sir George Burnwell is marked by questionable alliances and morally ambiguous actions, particularly in relation to Arthur and a receiver involved with stolen gems. Burnwell's influence is predominantly negative, as his relationships suggest manipulation and potential criminal activities, notably involving theft and the exploitation of vulnerable individuals.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "SIR GEORGE BURNWELL",
+      "label": "SIR GEORGE BURNWELL",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 6,
+      "description": "Sir George Burnwell is a complex and unsavory character entwined in a narrative marked by ambition, intrigue, and moral ambiguity. He is embroiled in a struggle over a significant coronet, suggesting a desire for status or wealth, and has attempted to escape the repercussions of his actions. Burnwell has been a frequent visitor to Arthur, indicating a close relationship that may influence Arthur's circumstances. This connection points to Burnwell's active role within the social circle that enco..."
+    },
+    {
+      "id": "RECEIVER",
+      "label": "RECEIVER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The receiver is a person mentioned regarding the location of the stolen gems that Sir George Burnwell had sold."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR GEORGE BURNWELL",
+      "target": "RECEIVER",
+      "weight": 7.0,
+      "description": "Sir George Burnwell negotiated with the receiver of the stolen gems to sell them, indicating a financial relationship."
+    }
+  ]
+}

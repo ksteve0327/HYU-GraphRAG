@@ -1,0 +1,77 @@
+{
+  "community": 153,
+  "level": 1,
+  "parent": 13,
+  "size": 5,
+  "title": "Worthingdon Bank Heist Community",
+  "summary": "The community surrounding the Worthingdon Bank heist features several key entities, notably Biddle, Hayward, Moffat as assailants, and Tobin, the murdered caretaker. These individuals are interconnected through their roles in the heist, which has historical implications and highlights significant criminal activity.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "WORTHINGDON BANK",
+      "label": "WORTHINGDON BANK",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The Worthingdon Bank is linked with a historical crime involving Blessington and the gang of robbers."
+    },
+    {
+      "id": "BIDDLE",
+      "label": "BIDDLE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Biddle is identified as one of the assailants involved in the case against Blessington."
+    },
+    {
+      "id": "HAYWARD",
+      "label": "HAYWARD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hayward is another assailant associated with the case against Blessington."
+    },
+    {
+      "id": "MOFFAT",
+      "label": "MOFFAT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moffat is also one of the individuals mentioned as an assailant in the case against Blessington."
+    },
+    {
+      "id": "TOBIN",
+      "label": "TOBIN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Tobin is the caretaker who was murdered during the Worthingdon Bank heist."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BIDDLE",
+      "target": "WORTHINGDON BANK",
+      "weight": 5.0,
+      "description": "Biddle is connected to the Worthingdon Bank heist, as he is one of the assailants"
+    },
+    {
+      "source": "HAYWARD",
+      "target": "WORTHINGDON BANK",
+      "weight": 5.0,
+      "description": "Hayward is associated with the Worthingdon Bank heist, being one of the criminals involved"
+    },
+    {
+      "source": "MOFFAT",
+      "target": "WORTHINGDON BANK",
+      "weight": 5.0,
+      "description": "Moffat is implicated in the Worthingdon Bank crime being one of its notorious assailants"
+    },
+    {
+      "source": "TOBIN",
+      "target": "WORTHINGDON BANK",
+      "weight": 1.0,
+      "description": "Tobin was murdered during the event of the Worthingdon Bank heist"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 531,
+  "level": 2,
+  "parent": 203,
+  "size": 2,
+  "title": "Dr. Huxtable and the Mystery of the Cricket Cap",
+  "summary": "The community is centered around Dr. Huxtable, a pivotal figure in an investigation linked to the Duke, and the significant clue of the blue cricket cap. The primary entities, Dr. Huxtable and the cricket cap, are deeply interconnected through a professional relationship with Sherlock Holmes, highlighting the urgency and complexity of the ongoing investigation.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "DR. HUXTABLE",
+      "label": "DR. HUXTABLE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 4,
+      "description": "Dr. Huxtable is a pivotal character intertwined with a complex investigation that holds significant implications surrounding the Duke. He is primarily recognized as a doctor who plays a crucial role in this case and has been consulting with the renowned detective, Mr. Sherlock Holmes. His involvement is marked by a tragic event that has affected the Duke, thereby intensifying the urgency of the investigation.\n\nAs a key figure in the search for resolution, Dr. Huxtable has contributed valuable i..."
+    },
+    {
+      "id": "CRICKET CAP",
+      "label": "CRICKET CAP",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The blue cricket cap is a significant clue found in the van of gipsies, linked to the investigation of the boy's disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. HUXTABLE",
+      "target": "CRICKET CAP",
+      "weight": 9.0,
+      "description": "Dr. Huxtable presented the cricket cap as a clue that indicates they are on the right track to finding the boy"
+    }
+  ]
+}

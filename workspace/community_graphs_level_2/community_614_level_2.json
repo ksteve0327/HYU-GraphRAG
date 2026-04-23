@@ -1,0 +1,49 @@
+{
+  "community": 614,
+  "level": 2,
+  "parent": 266,
+  "size": 3,
+  "title": "Isadora Klein and Grosvenor Square Community",
+  "summary": "This report explores the intricate relationships between Isadora Klein, a notable figure in London society, and Grosvenor Square, a key location wherein significant narrative events unfold. The community dynamics are underscored by emotional entanglements and cultural heritage relevant to Klein's identity.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ISADORA KLEIN",
+      "label": "ISADORA KLEIN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Isadora Klein is a celebrated beauty and widow of a sugar king, known for her adventurous life and relationships."
+    },
+    {
+      "id": "GROSVENOR SQUARE",
+      "label": "GROSVENOR SQUARE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Grosvenor Square is a prominent location situated in central London. It serves as a significant site where Holmes intends to confront Isadora Klein, indicating its relevance in a narrative involving tension and strategic encounters. Additionally, Grosvenor Square is connected to an inquiry concerning a furniture van, which is intertwined with the unfolding events related to a wedding. This dual mention highlights the square's importance not only as a backdrop for key confrontations but also as ..."
+    },
+    {
+      "id": "PERNAMBUCO",
+      "label": "PERNAMBUCO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Pernambuco is a region in Brazil known for its historical significance and connection to Isadora Klein's ancestry."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GROSVENOR SQUARE",
+      "target": "ISADORA KLEIN",
+      "weight": 5.0,
+      "description": "Grosvenor Square is the location where Holmes plans to confront Isadora, linking the place to her actions and reputation."
+    },
+    {
+      "source": "ISADORA KLEIN",
+      "target": "PERNAMBUCO",
+      "weight": 1.0,
+      "description": "Isadora Klein's heritage from Pernambuco connects her cultural background to her character and actions, illustrating her historical ties."
+    }
+  ]
+}

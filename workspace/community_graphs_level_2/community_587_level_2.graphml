@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MADRID">
+      <data key="d0">MADRID</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Madrid is the capital city of Spain and plays a significant role in various diplomatic discussions and correspondence. Its prominence as a national capital reflects its importance in political and cultural affairs within the country and beyond. Furthermore, Madrid is noted for being the site of a tragic event involving the murders of both the Marquess of Montalva and Signor Rulli. This incident suggests deeper implications associated with a conspiracy, adding to the city's historical narrative ...</data>
+    </node>
+    <node id="BELGRADE">
+      <data key="d0">BELGRADE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Belgrade is the capital city of Serbia and mentioned in the context of a memorandum, suggesting diplomatic or international significance.</data>
+    </node>
+    <edge source="MADRID" target="BELGRADE">
+      <data key="d5">1.0</data>
+      <data key="d6">Both cities are mentioned in the context of diplomatic notes indicating international relations</data>
+    </edge>
+  </graph>
+</graphml>

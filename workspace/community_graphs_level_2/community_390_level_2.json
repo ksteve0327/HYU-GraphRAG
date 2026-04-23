@@ -1,0 +1,63 @@
+{
+  "community": 390,
+  "level": 2,
+  "parent": 120,
+  "size": 4,
+  "title": "Jim and the Smith Family Dynamics",
+  "summary": "The community centers around Jim and the challenging circumstances faced by the Smith family, particularly concerning Mr. Smith's disappearance and Jim's struggles with sobriety. Relationships among family members reflect deeper tensions stemming from Jim's past and his current situation.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "JIM",
+      "label": "JIM",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Jim is the eldest son of Mrs. Smith, who was woken by Mr. Smith before he disappeared."
+    },
+    {
+      "id": "MRS. SMITH",
+      "label": "MRS. SMITH",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mrs. Smith is the concerned wife of Mr. Smith, feeling uneasy about his absence while he operates the steam launch."
+    },
+    {
+      "id": "SHIP",
+      "label": "SHIP",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The ship is mentioned in relation to Peter Carey, though it is not named; it is implied to be the Sea Unicorn."
+    },
+    {
+      "id": "BLUE RIBBON",
+      "label": "BLUE RIBBON",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jim describes a period when he was sober, referred to as \"blue ribbon,\" during which he and Mary experienced happiness together."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. SMITH",
+      "target": "JIM",
+      "weight": 8.0,
+      "description": "Jim is Mrs. Smith's eldest son"
+    },
+    {
+      "source": "BLUE RIBBON",
+      "target": "JIM",
+      "weight": 5.0,
+      "description": "Jim's sobriety period, marked by \"blue ribbon,\" is significant in highlighting his past happiness and struggles"
+    },
+    {
+      "source": "SHIP",
+      "target": "JIM",
+      "weight": 1.0,
+      "description": "Jim's work on the ship contributes to his absence and influences the tensions at home"
+    }
+  ]
+}

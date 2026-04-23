@@ -1,0 +1,125 @@
+{
+  "community": 138,
+  "level": 1,
+  "parent": 10,
+  "size": 8,
+  "title": "The Tragedy of the Tregennis Family",
+  "summary": "The community centers around the Tregennis family, particularly the tragic events involving Brenda Tregennis, who was found dead under mysterious circumstances closely linked to her family members. The relationships within the family are marked by tension and grief, notably involving her brother Mortimer, who is suspected to be connected to her demise, and the broader repercussions of past family tragedies.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "BRENDA TREGENNIS",
+      "label": "BRENDA TREGENNIS",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 4,
+      "description": "Brenda Tregennis is a strikingly beautiful woman who elicits deep emotions from those around her, including Dr. Sterndale, who loves her and whose actions are significantly influenced by his feelings for her. Tragically, Brenda's life comes to a harrowing end when she is found dead in the sitting-room, her facial expression reflecting a look of horror. \n\nIn addition to her beauty, Brenda's familial ties are noteworthy; she is the sister of Mortimer Tregennis. Mortimer is enveloped in a cloud of..."
+    },
+    {
+      "id": "MR. MORTIMER TREGENNIS",
+      "label": "MR. MORTIMER TREGENNIS",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Mr. Mortimer Tregennis is a deceased individual whose passing is notable due to the shared symptoms observed among several family members, which has significant implications for the ongoing investigation into the circumstances surrounding his death. Prior to his demise, Mr. Tregennis was characterized as an independent gentleman residing as a lodger at the vicarage. He was known for his reticent demeanor and an underlying sense of sadness that marked his interactions. These personal traits, com..."
+    },
+    {
+      "id": "GEORGE TREGENNIS",
+      "label": "GEORGE TREGENNIS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "George Tregennis is the elder brother of Mortimer Tregennis, and he played a significant role in the events surrounding a particular incident at Tredannick Wartha. On the night of the incident, George proposed a game of whist, which indicates his involvement in the activities taking place at the time. In addition to being Mortimer's elder brother, George is noted as the other brother in the Tregennis family, reinforcing the close familial ties that characterize their relationship. His presence ..."
+    },
+    {
+      "id": "MRS. PORTER",
+      "label": "MRS. PORTER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mrs. Porter is the elderly Cornish housekeeper who looked after the family and was present during the tragic event."
+    },
+    {
+      "id": "ST. IVES",
+      "label": "ST. IVES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "St. Ives is where Mrs. Porter intended to rejoin her family after the incident."
+    },
+    {
+      "id": "OWEN",
+      "label": "OWEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Owen is another brother of Brenda Tregennis who was among those affected by the traumatic event."
+    },
+    {
+      "id": "DREADFUL ROOM",
+      "label": "DREADFUL ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dreadful room refers to the location where Brenda Tregennis was found dead, marked by a sense of horror and tragedy."
+    },
+    {
+      "id": "MRS. TREGENNIS",
+      "label": "MRS. TREGENNIS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Tregennis is the deceased sister of Mr. Mortimer Tregennis, who suffered a similar fate, appearing in the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. MORTIMER TREGENNIS",
+      "target": "BRENDA TREGENNIS",
+      "weight": 9.0,
+      "description": "Mortimer Tregennis is the brother of Brenda Tregennis, who tragically died during the incident"
+    },
+    {
+      "source": "MR. MORTIMER TREGENNIS",
+      "target": "GEORGE TREGENNIS",
+      "weight": 8.0,
+      "description": "Mortimer Tregennis is the brother of George Tregennis, both were present at Tredannick Wartha during the incident"
+    },
+    {
+      "source": "GEORGE TREGENNIS",
+      "target": "BRENDA TREGENNIS",
+      "weight": 7.0,
+      "description": "George Tregennis is the brother of Brenda Tregennis, who died during the incident"
+    },
+    {
+      "source": "MRS. PORTER",
+      "target": "BRENDA TREGENNIS",
+      "weight": 7.0,
+      "description": "Mrs. Porter was the housekeeper who discovered Brenda Tregennis's body and was shocked at the sight."
+    },
+    {
+      "source": "MR. MORTIMER TREGENNIS",
+      "target": "MRS. TREGENNIS",
+      "weight": 7.0,
+      "description": "Mr. Mortimer Tregennis and Mrs. Tregennis are siblings, both afflicted with a mysterious illness leading to their deaths."
+    },
+    {
+      "source": "BRENDA TREGENNIS",
+      "target": "OWEN",
+      "weight": 6.0,
+      "description": "Owen is a brother of Brenda Tregennis and similarly was affected by the tragic circumstances surrounding her death."
+    },
+    {
+      "source": "MRS. PORTER",
+      "target": "ST. IVES",
+      "weight": 5.0,
+      "description": "Mrs. Porter intended to leave the house and rejoin her family in St. Ives after the traumatic event."
+    },
+    {
+      "source": "MRS. PORTER",
+      "target": "DREADFUL ROOM",
+      "weight": 1.0,
+      "description": "Mrs. Porter was shocked when she saw the dreadful room where Brenda Tregennis was discovered."
+    }
+  ]
+}

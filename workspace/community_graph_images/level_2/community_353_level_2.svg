@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">London Bank Security and Potential Theft</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 353 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community centers around the London Bank, which is currently at risk of gold theft. This involves key entities including the Bank of France, law enforcement officers, and the golden Napoleons. The relationships indicate a significant risk tied to the bank...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="439.91" y1="1210.00" x2="698.95" y2="642.57" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="90.00" y1="180.00" x2="698.95" y2="642.57" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1710.00" y1="491.90" x2="698.95" y2="642.57" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>LONDON BANK | ORGANIZATION | degree 7 | The London bank is where the events are taking place, and it currently holds a significant amount of gold that is at risk of theft.</title><circle cx="698.95" cy="642.57" r="15.22" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BANK OF FRANCE | ORGANIZATION | degree 1 | The Bank of France is the financial institution from which Mr. Merryweather&#x27;s bank borrowed funds, specifically gold, indicating a historical financial relationship.</title><circle cx="1710.00" cy="491.90" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OFFICERS | PERSON | degree 1 | The officers are law enforcement personnel who are assisting the Inspector in securing the area around the London bank.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NAPOLEONS | EVENT | degree 1 | Napoleons are gold coins that were borrowed by the London bank from the Bank of France, significant in the current investigation, as the quantity and value are a concern for potential theft.</title><circle cx="439.91" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="719.18" y="646.57" class="label">LONDON BANK</text></g>
+</svg>

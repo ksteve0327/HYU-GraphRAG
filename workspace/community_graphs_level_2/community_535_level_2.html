@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 535 - The Community of Miss Morstan and Sherlock Holmes</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 535 - The Community of Miss Morstan and Sherlock Holmes</h1>
+    <div class="meta">Level 2 · Community 535 · Original size 6 · Rendered nodes 6 · Rendered edges 6 · Rank 6.50</div>
+    <p class="summary">This community centers around key figures in a mystery narrative, namely Miss Morstan and Sherlock Holmes, along with significant locations such as Camberwell and the Lyceum Theatre. Their interconnected relationships and the unfolding mystery surrounding her father&#x27;s death and the associated pearls drive the narrative&#x27;s emotional depth and investigative intrigue.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 535, "level": 2, "parent": 208, "size": 6, "title": "The Community of Miss Morstan and Sherlock Holmes", "summary": "This community centers around key figures in a mystery narrative, namely Miss Morstan and Sherlock Holmes, along with significant locations such as Camberwell and the Lyceum Theatre. Their interconnected relationships and the unfolding mystery surrounding her father's death and the associated pearls drive the narrative's emotional depth and investigative intrigue.", "rank": 6.5, "nodes": [{"id": "MISS MORSTAN", "label": "MISS MORSTAN", "type": "PERSON", "degree": 18, "frequency": 11, "description": "Miss Morstan is a significant character intertwined with mystery and emotional depth in the narrative. As the daughter of Captain Morstan, she seeks assistance from Sherlock Holmes concerning the strange circumstances surrounding her father's death and the subsequent treasure linked to him. Her quest for truth becomes a source of emotional tension, not only drawing Holmes and others into her plight but also revealing the deep implications of her father's legacy.\n\nThroughout the story, Miss Mors..."}, {"id": "CAMBERWELL", "label": "CAMBERWELL", "type": "GEO", "degree": 6, "frequency": 7, "description": "Camberwell is a significant district located in London, known for its various connections to key events and characters within a narrative framework. Notably, it serves as the residence of the narrator, specifically highlighting Lyon Place, which gives geographical context to their living situation. Additionally, Camberwell plays a pivotal role in the investigations undertaken by various characters, including Dr. John Watson, who visited this area to update certain ladies on the lack of progress..."}, {"id": "MRS. CECIL FORRESTER", "label": "MRS. CECIL FORRESTER", "type": "PERSON", "degree": 4, "frequency": 6, "description": "Mrs. Cecil Forrester is a middle-aged and graceful woman who plays a significant role as a character in the narrative. She is presented as an honored friend and guardian of Miss Morstan, demonstrating a motherly affection towards her. Mrs. Forrester's home is of particular interest within the storyline, suggesting her social status and connection to the unfolding events.\n\nIn addition to her relationship with Miss Morstan, Mrs. Cecil Forrester is also portrayed as an employer of Mary Morstan, in..."}, {"id": "LYCEUM THEATRE", "label": "LYCEUM THEATRE", "type": "ORGANIZATION", "degree": 3, "frequency": 2, "description": "The Lyceum Theatre is a prominent performance venue located in London, known for attracting large crowds for various forms of entertainment. Within the context of a narrative, it serves as an important location where significant events unfold. The theatre is also mentioned as the site for an upcoming meeting, as referenced in a letter received by the character Miss Morstan. This dual significance of the Lyceum Theatre underscores its role not only as a cultural hub for performances but also as ..."}, {"id": "JULY 7", "label": "JULY 7", "type": "EVENT", "degree": 1, "frequency": 1, "description": "July 7 is the date mentioned in the letter received by Miss Morstan, which is significant for the planned meeting."}, {"id": "VAUXHALL BRIDGE", "label": "VAUXHALL BRIDGE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Vauxhall Bridge is a location in London where a significant part of the narrative takes place, particularly concerning the transfer of valuable items."}], "edges": [{"source": "MRS. CECIL FORRESTER", "target": "MISS MORSTAN", "weight": 14.0, "description": "Mrs. Cecil Forrester and Miss Morstan share a close and affectionate relationship, as evidenced by the context of their living arrangements and social interactions. Mrs. Forrester serves as Miss Morstan's guardian, which suggests a protective and nurturing role in her life. Their bond is characterized by a familial warmth, with Mrs. Forrester displaying motherly affection towards Miss Morstan, indicative of a strong personal connection between them.\n\nThe relationship is further reinforced throu..."}, {"source": "MISS MORSTAN", "target": "LYCEUM THEATRE", "weight": 6.0, "description": "Miss Morstan leads her companions, including Holmes, to the Lyceum Theatre for an important meeting"}, {"source": "LYCEUM THEATRE", "target": "MISS MORSTAN", "weight": 5.0, "description": "The meeting concerning the mystery is planned to take place at the Lyceum Theatre, where Miss Morstan is invited to go"}, {"source": "CAMBERWELL", "target": "MISS MORSTAN", "weight": 4.0, "description": "Miss Morstan is located in Camberwell where discussions concerning Mr. Sholto take place"}, {"source": "VAUXHALL BRIDGE", "target": "MISS MORSTAN", "weight": 4.0, "description": "Miss Morstan's connection to Vauxhall Bridge comes through the context of social gatherings, highlighting significant locations in their interactions."}, {"source": "JULY 7", "target": "MISS MORSTAN", "weight": 1.0, "description": "The letter that Miss Morstan received is dated July 7, indicating when the events related to the mystery are relevant"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

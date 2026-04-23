@@ -1,0 +1,49 @@
+{
+  "community": 586,
+  "level": 2,
+  "parent": 228,
+  "size": 3,
+  "title": "Juan Murillo and Victor Durando: A Community of Violence and Revenge",
+  "summary": "The community centers around Juan Murillo, a dictator implicated in numerous murders, including the assassination of his rival, Victor Durando. This web of violence and evasion reveals the impact of Murillo's actions not only in the local context but also internationally, particularly in places like Rome where his activities continue to raise concerns about justice.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "JUAN MURILLO",
+      "label": "JUAN MURILLO",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Juan Murillo is a dictator who has been implicated in numerous murders and has escaped from justice, seeking revenge from those who oppose him."
+    },
+    {
+      "id": "VICTOR DURANDO",
+      "label": "VICTOR DURANDO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Victor Durando was the San Pedro minister in London and the husband of Signora Victor Durando, who was murdered on orders from Juan Murillo."
+    },
+    {
+      "id": "ROME",
+      "label": "ROME",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Rome is another location where assailants may have traced Juan Murillo, indicating his movements across Europe."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JUAN MURILLO",
+      "target": "VICTOR DURANDO",
+      "weight": 8.0,
+      "description": "Juan Murillo had Victor Durando murdered to eliminate him as a rival, which deeply affected Signora Victor Durando"
+    },
+    {
+      "source": "ROME",
+      "target": "JUAN MURILLO",
+      "weight": 1.0,
+      "description": "Juan Murillo's activities included evasion in Rome, showing the international pursuit for justice against him"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THAMES">
+      <data key="d0">THAMES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">8</data>
+      <data key="d3">7</data>
+      <data key="d4">The Thames is a significant river in England, renowned for its scenic views, historical relevance, and central role in various narratives, particularly in the context of investigations. Flowing through London, the Thames serves as a vital geographical feature that not only defines the landscape but also plays a crucial part in the pursuits of characters, specifically Holmes and Hopkins, during their investigative journeys.
+
+In the narrative context, the Thames is highlighted as the site where p...</data>
+    </node>
+    <node id="ST. PAUL'S">
+      <data key="d0">ST. PAUL'S</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">St. Paul's is a historic cathedral in London noted for its architectural beauty, referenced as observed during the characters' journey.</data>
+    </node>
+    <node id="TOWER">
+      <data key="d0">TOWER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Tower referred to is likely the Tower of London, a historic castle located on the banks of the Thames.</data>
+    </node>
+    <node id="MARSH-LAND">
+      <data key="d0">MARSH-LAND</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Marsh-land is described as a wild and desolate place where the events unfold, filled with stagnant water and decaying vegetation.</data>
+    </node>
+    <edge source="THAMES" target="ST. PAUL'S">
+      <data key="d5">5.0</data>
+      <data key="d6">St. Paul's is observed near the Thames, linking these two geographical entities in the context of the narrative.</data>
+    </edge>
+    <edge source="THAMES" target="TOWER">
+      <data key="d5">1.0</data>
+      <data key="d6">The Tower is positioned on the banks of the Thames, indicating a geographical connection with the river.</data>
+    </edge>
+    <edge source="THAMES" target="MARSH-LAND">
+      <data key="d5">1.0</data>
+      <data key="d6">The Thames flows alongside marsh-land, creating a geographic relationship that contextualizes the setting of the events described.</data>
+    </edge>
+  </graph>
+</graphml>

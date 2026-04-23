@@ -1,0 +1,49 @@
+{
+  "community": 412,
+  "level": 2,
+  "parent": 131,
+  "size": 3,
+  "title": "Copper Beeches Community: Key Entities and Implications",
+  "summary": "The Copper Beeches community is defined by its connection to key figures involved in a possible kidnapping incident, including Mrs. Toller, who has critical information, Carlo, a dog at the location, and Toller, a servant in the household. Their interrelated roles suggest significant implications for unraveling the associated mystery.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "TOLLER",
+      "label": "TOLLER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Toller is a rough man characterized by his grizzled hair and whiskers, working as a servant in the household of Mr. Rucastle. His demeanor suggests a ruggedness that aligns with his role as a servant. In addition to his physical appearance, Toller displays a level of concern regarding the situation involving Mr. Rucastle and a dog, indicating that he is not only attentive to the household's dynamics but also aware of potential issues that may arise within it. His dual attributes of being a roug..."
+    },
+    {
+      "id": "MRS. TOLLER",
+      "label": "MRS. TOLLER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Mrs. Toller is a character associated with the Copper Beeches, a location that may be linked to a kidnapping incident. She claims to possess important information concerning Miss Alice and her circumstances, suggesting that she plays a crucial role in unraveling the mystery surrounding this situation. Furthermore, Mrs. Toller offers insights about Mr. Rucastle, characterizing him as a kind-spoken gentleman, which adds complexity to her involvement and perspective on the individuals tied to the ..."
+    },
+    {
+      "id": "CARLO",
+      "label": "CARLO",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Carlo is a spaniel belonging to Mr. Ferguson, who is suffering from a sort of paralysis."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. TOLLER",
+      "target": "TOLLER",
+      "weight": 11.0,
+      "description": "Mrs. Toller and Toller are a married couple, both deeply involved in the events concerning Mr. Rucastle and a dog at the Copper Beeches. Their familial bond underscores their shared concerns and stakes in the situation, highlighting the dynamics and challenges they face as they navigate this troubling matter together. Mrs. Toller plays a significant role alongside her husband, Toller, as they address the complexities that arise from the scenario involving Mr. Rucastle. Together, they reflect a ..."
+    },
+    {
+      "source": "TOLLER",
+      "target": "CARLO",
+      "weight": 6.0,
+      "description": "Toller is the only person who can control Carlo, highlighting the unique relationship between a person and the dog"
+    }
+  ]
+}

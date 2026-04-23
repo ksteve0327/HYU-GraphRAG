@@ -1,0 +1,49 @@
+{
+  "community": 433,
+  "level": 2,
+  "parent": 139,
+  "size": 3,
+  "title": "The Cornish Horror and Tredannick Wartha",
+  "summary": "The community focuses on the mysterious events classified as the 'Cornish Horror' which occurred at Tredannick Wartha, the site of a tragic incident that has drawn public attention and involved medical investigation by Dr. Richards.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "TREDANNICK WARTHA",
+      "label": "TREDANNICK WARTHA",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Tredannick Wartha is a notable location that became the focal point of investigation for Holmes and his companion due to its association with a peculiar case. It is also identified as the site of a tragic incident involving Mr. Tregennis's family, underscoring its significance in the narrative. The events surrounding Tredannick Wartha are steeped in mystery and marked by sorrow, providing a compelling backdrop for the investigation led by Holmes. Through their exploration of this location, they..."
+    },
+    {
+      "id": "THE CORNISH HORROR",
+      "label": "THE CORNISH HORROR",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Cornish Horror refers to a series of mysterious and intense events occurring in Cornwall, drawing significant public attention."
+    },
+    {
+      "id": "DR. RICHARDS",
+      "label": "DR. RICHARDS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Richards is a medical professional who was called urgently to Tredannick Wartha to investigate the incident."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE CORNISH HORROR",
+      "target": "TREDANNICK WARTHA",
+      "weight": 10.0,
+      "description": "The Cornish Horror event took place at Tredannick Wartha, marking it as a site of tragedy"
+    },
+    {
+      "source": "DR. RICHARDS",
+      "target": "TREDANNICK WARTHA",
+      "weight": 8.0,
+      "description": "Dr. Richards was called to Tredannick Wartha to assess the situation after the incident occurred"
+    }
+  ]
+}

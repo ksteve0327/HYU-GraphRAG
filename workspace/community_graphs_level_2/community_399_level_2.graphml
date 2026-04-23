@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN DOUGLAS">
+      <data key="d0">JOHN DOUGLAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">23</data>
+      <data key="d3">6</data>
+      <data key="d4">John Douglas is a complex character central to a mysterious narrative set primarily around Birlstone Manor. He emerges as both a prominent figure in the local community and a tragic victim in a murder investigation. Initially described as a man of strong character and social generosity, John Douglas has a background that includes significant experiences in America, particularly in the California gold fields. This past shapes his persona, highlighting resilience and depth.
+
+However, beneath this...</data>
+    </node>
+    <node id="CECIL JAMES BARKER">
+      <data key="d0">CECIL JAMES BARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Cecil James Barker is a frequent visitor at the Manor House and an acquaintance from John Douglas's past, known to be wealthy and a bachelor.</data>
+    </node>
+    <node id="BIRLSTONE MANOR">
+      <data key="d0">BIRLSTONE MANOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Birlstone Manor is the location where John Douglas is hiding, providing a setting for the investigation.</data>
+    </node>
+    <node id="IVY DOUGLAS">
+      <data key="d0">IVY DOUGLAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Ivy Douglas is the wife of John Douglas who communicated important news about his fate.</data>
+    </node>
+    <node id="DOUGLAS' MURDER">
+      <data key="d0">DOUGLAS' MURDER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The murder of John Douglas is a key event concerning the investigation which presents perplexing features.</data>
+    </node>
+    <node id="DOUGLAS'S PAST">
+      <data key="d0">DOUGLAS'S PAST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">John Douglas's past includes living in America and gaining wealth in the California gold fields, which influences his current reputation.</data>
+    </node>
+    <node id="KING CHARLES">
+      <data key="d0">KING CHARLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">King Charles is referenced as part of the historical context of hiding places, implying the need for clever concealment during dangerous times.</data>
+    </node>
+    <node id="DEVILS">
+      <data key="d0">DEVILS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The term "devils" is used figuratively by John Douglas to describe his enemies, indicating a metaphor for the dangers he faces.</data>
+    </node>
+    <edge source="JOHN DOUGLAS" target="BIRLSTONE MANOR">
+      <data key="d5">8.0</data>
+      <data key="d6">John Douglas is concealing himself at Birlstone Manor to avoid his enemies.</data>
+    </edge>
+    <edge source="JOHN DOUGLAS" target="IVY DOUGLAS">
+      <data key="d5">8.0</data>
+      <data key="d6">Ivy Douglas is the wife of John Douglas and communicates crucial information about him.</data>
+    </edge>
+    <edge source="JOHN DOUGLAS" target="DOUGLAS'S PAST">
+      <data key="d5">7.0</data>
+      <data key="d6">John Douglas's past experiences in America have significantly shaped his identity and social standing in Birlstone</data>
+    </edge>
+    <edge source="JOHN DOUGLAS" target="DEVILS">
+      <data key="d5">7.0</data>
+      <data key="d6">John Douglas refers to his enemies as "devils," illustrating the depth of his fear and the dangers he perceives in his circumstances.</data>
+    </edge>
+    <edge source="JOHN DOUGLAS" target="DOUGLAS' MURDER">
+      <data key="d5">1.0</data>
+      <data key="d6">John Douglas is the victim of the murder that is being investigated</data>
+    </edge>
+    <edge source="JOHN DOUGLAS" target="CECIL JAMES BARKER">
+      <data key="d5">1.0</data>
+      <data key="d6">Cecil Barker is a friend from John Douglas's past, frequently visiting and connected to his life prior to settling in Birlstone</data>
+    </edge>
+    <edge source="BIRLSTONE MANOR" target="KING CHARLES">
+      <data key="d5">1.0</data>
+      <data key="d6">The hiding of King Charles is an analogy made by Sherlock Holmes regarding the concealment of Mr. John Douglas in Birlstone Manor.</data>
+    </edge>
+  </graph>
+</graphml>

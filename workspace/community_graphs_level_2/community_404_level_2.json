@@ -1,0 +1,63 @@
+{
+  "community": 404,
+  "level": 2,
+  "parent": 129,
+  "size": 4,
+  "title": "Leprosy, Dermatology, and South Africa Community Insights",
+  "summary": "The community centers around the medical condition leprosy, its implications, and its treatment as discussed within a narrative involving South Africa. The key entities include leprosy as a disease, a dermatologist providing insights on skin conditions, and South Africa as a significant geographical and cultural context that links these elements.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LEPROSY",
+      "label": "LEPROSY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Leprosy is highlighted as a significant concern in the context of a case discussion involving a young man. This diagnosis raises important considerations regarding the patient's health and the implications of the illness. Additionally, leprosy is identified as the ailment affecting patients within a hospital setting, underscored by the mention of a leper’s bed. The profound impact of this realization is illustrated by Godfrey's shock upon discovering that he is in a leper hospital. This combina..."
+    },
+    {
+      "id": "DERMATOLOGIST",
+      "label": "DERMATOLOGIST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The great dermatologist is a character who comes to provide a diagnosis regarding the young man’s skin condition."
+    },
+    {
+      "id": "SOUTH AFRICA",
+      "label": "SOUTH AFRICA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "South Africa is a significant country in the narrative context provided, featuring prominently in the backstories and motivations of various characters. Philip Green mentions having traveled to South Africa, highlighting its relevance to his personal journey. The country is also the origin of characters Carruthers, Williamson, and Woodley, whose heritage and backgrounds are interwoven with the storyline, particularly concerning issues related to inheritance and legacy.\n\nAdditionally, South Afri..."
+    },
+    {
+      "id": "PSYCHO-LEPROSY",
+      "label": "PSYCHO-LEPROSY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Pseudo-leprosy or ichthyosis is revealed by the dermatologist as a misdiagnosis for the young man's skin condition."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DERMATOLOGIST",
+      "target": "PSYCHO-LEPROSY",
+      "weight": 9.0,
+      "description": "The dermatologist provides the correct diagnosis of pseudo-leprosy after ruling out leprosy"
+    },
+    {
+      "source": "DERMATOLOGIST",
+      "target": "LEPROSY",
+      "weight": 6.0,
+      "description": "The dermatologist discusses leprosy in the context of diagnosing the young man's skin condition"
+    },
+    {
+      "source": "SOUTH AFRICA",
+      "target": "LEPROSY",
+      "weight": 1.0,
+      "description": "South Africa is mentioned in relation to the concerns about the potential of leprosy being contracted"
+    }
+  ]
+}

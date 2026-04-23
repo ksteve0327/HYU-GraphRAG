@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 145 - Silver Blaze and John Straker Investigation</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 145 - Silver Blaze and John Straker Investigation</h1>
+    <div class="meta">Level 1 · Community 145 · Original size 9 · Rendered nodes 9 · Rendered edges 13 · Rank 8.00</div>
+    <p class="summary">This community centers around the investigation of John Straker&#x27;s murder and the mysterious disappearance of the racehorse Silver Blaze. Key entities include Colonel Ross, the horse&#x27;s owner, and other associated individuals who are deeply intertwined in a narrative that signifies the dark side of horse racing.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 145, "level": 1, "parent": 11, "size": 9, "title": "Silver Blaze and John Straker Investigation", "summary": "This community centers around the investigation of John Straker's murder and the mysterious disappearance of the racehorse Silver Blaze. Key entities include Colonel Ross, the horse's owner, and other associated individuals who are deeply intertwined in a narrative that signifies the dark side of horse racing.", "rank": 8.0, "nodes": [{"id": "JOHN STRAKER", "label": "JOHN STRAKER", "type": "PERSON", "degree": 14, "frequency": 7, "description": "John Straker is a pivotal figure in a murder investigation connected to the infamous horse Silver Blaze. He is identified as the deceased whose body was discovered, marking him central to the ongoing inquiry. Descriptions reveal that Straker led a double life, engaging in illicit activities related to horse racing, which ultimately resulted in harm to horses for personal gain. He has been depicted as a man lacking in confidence and trustworthiness, reinforcing the notion that his character is c..."}, {"id": "SILVER BLAZE", "label": "SILVER BLAZE", "type": "EVENT", "degree": 11, "frequency": 4, "description": "Silver Blaze is a renowned racehorse owned by Colonel Ross, recognized for his impressive pedigree from the Somomy stock and celebrated for his brilliant racing record. As one of the favorites to win the prestigious Wessex Cup, Silver Blaze's reputation extends beyond his track performances. The racehorse became the focal point of a gripping mystery involving his unexplained disappearance and the murder of his trainer, John Straker. This incident is not only pivotal to the narrative surrounding..."}, {"id": "COLONEL ROSS", "label": "COLONEL ROSS", "type": "PERSON", "degree": 10, "frequency": 9, "description": "Colonel Ross is a prominent character in the investigation concerning the mysterious disappearance of his racehorse, Silver Blaze, as well as the murder of John Straker, who was involved with the horse. As a well-known sportsman and owner of racehorses, Colonel Ross has a vested interest in the success and welfare of Silver Blaze, whose potential participation in the Cup raises concerns about public perception amidst the ongoing investigation.\n\nHis involvement in the case is multifaceted. Colon..."}, {"id": "MASTER SILAS BROWN", "label": "MASTER SILAS BROWN", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Master Silas Brown is a character described by Holmes as a bully, coward, and sneak, involved in dubious horse dealings."}, {"id": "EDITH BAXTER", "label": "EDITH BAXTER", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Edith Baxter is the maid who carried supper to the stable-boy and encountered a mysterious stranger on her way."}, {"id": "NED HUNTER", "label": "NED HUNTER", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Ned Hunter is the stable-boy who stayed on guard at King's Pyland training-stables during the night."}, {"id": "CURRIED MUTTON", "label": "CURRIED MUTTON", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Curried mutton is the dish mentioned that played a crucial role in the investigation, serving as a medium for the opium that contributed to the crime."}, {"id": "MILLINER", "label": "MILLINER", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The milliner is a business involved in selling fashionable hats and dresses, relevant to the investigation regarding John Straker's debts."}, {"id": "SHEEP", "label": "SHEEP", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The sheep are mentioned in context to the practice by John Straker for his illicit activities involving the horse Silver Blaze."}], "edges": [{"source": "JOHN STRAKER", "target": "SILVER BLAZE", "weight": 38.0, "description": "John Straker is a pivotal figure in the story surrounding the racehorse Silver Blaze. As the trainer of Silver Blaze, Straker was directly responsible for the horse's training and well-being, which places him at the center of various events related to the horse. His close association with Silver Blaze underscores his significant role in the circumstances that unfolded, particularly regarding the horse's death.\n\nStraker's actions, however, have raised serious ethical concerns. He attempted to in..."}, {"source": "COLONEL ROSS", "target": "SILVER BLAZE", "weight": 27.0, "description": "Colonel Ross is the owner of Silver Blaze, a horse that is competing in the prestigious Wessex Cup. He has a deep personal stake in the welfare of Silver Blaze, particularly as it pertains to the ongoing investigation involving John Straker, who is connected to a crime that has raised suspicions surrounding the horse. Colonel Ross is concerned not only with the immediate well-being of Silver Blaze but also with unraveling the mystery of the horse's potential involvement in the criminal activiti..."}, {"source": "COLONEL ROSS", "target": "JOHN STRAKER", "weight": 20.0, "description": "Colonel Ross is actively involved in the investigation regarding the murder of John Straker, who was a key figure in the events surrounding the racehorse Silver Blaze. His engagement in this case is not merely professional; he is emotionally invested in the fallout from Straker's actions and their implications. Straker's involvement with Silver Blaze has raised many questions, particularly concerning his suspicious behavior leading up to his demise. As the investigation unfolds, Colonel Ross se..."}, {"source": "SILVER BLAZE", "target": "COLONEL ROSS", "weight": 8.0, "description": "Colonel Ross is the owner of Silver Blaze, who is deeply invested in the horse's racing career"}, {"source": "JOHN STRAKER", "target": "MASTER SILAS BROWN", "weight": 8.0, "description": "John Straker's murder is related to his interactions and dealings with Master Silas Brown"}, {"source": "CURRIED MUTTON", "target": "JOHN STRAKER", "weight": 7.0, "description": "Curried mutton is linked to John Straker's actions and is an important clue in the investigation of his murder"}, {"source": "EDITH BAXTER", "target": "NED HUNTER", "weight": 6.0, "description": "Edith Baxter brings supper to Ned Hunter, who is on guard at the stables"}, {"source": "NED HUNTER", "target": "JOHN STRAKER", "weight": 6.0, "description": "Ned Hunter works under John Straker at King's Pyland, following his instructions as stable-boy"}, {"source": "MASTER SILAS BROWN", "target": "COLONEL ROSS", "weight": 6.0, "description": "Silas Brown is a character tied to the colonel in a context of horse racing and possibly unethical behavior"}, {"source": "EDITH BAXTER", "target": "SILVER BLAZE", "weight": 5.0, "description": "Edith Baxter’s duties include serving the horses, including Silver Blaze, by bringing food to the stable"}, {"source": "JOHN STRAKER", "target": "MILLINER", "weight": 5.0, "description": "John Straker was a customer of the milliner, indicating his financial struggles due to debts incurred for his lifestyle."}, {"source": "JOHN STRAKER", "target": "COLONEL ROSS", "weight": 2.0, "description": "John Straker is a key figure in the world of horse racing, notably serving Colonel Ross, who is the owner of the celebrated racehorse Silver Blaze. Straker's deep-rooted connection to Colonel Ross began in his earlier career, where he originally worked as Ross's jockey. His experience in this role not only provided him with valuable insights into the racing world but also established a strong professional rapport with Ross.\n\nAfter transitioning from a jockey to a trainer, John Straker took on t..."}, {"source": "JOHN STRAKER", "target": "SHEEP", "weight": 1.0, "description": "John Straker practiced his technique of tendon-nicking on sheep prior to attempting it on Silver Blaze."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

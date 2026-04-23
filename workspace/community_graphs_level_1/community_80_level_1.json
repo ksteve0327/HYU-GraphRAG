@@ -1,0 +1,403 @@
+{
+  "community": 80,
+  "level": 1,
+  "parent": 2,
+  "size": 21,
+  "title": "University Examination Integrity Community",
+  "summary": "The community centers around the University and its examination processes, involving key figures such as Mr. Soames, Gilchrist, Bannister, and others interconnected through allegations of exam tampering. This situation highlights the stakes tied to academic integrity and the individuals involved in a complex narrative of scandal and investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "GILCHRIST",
+      "label": "GILCHRIST",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 4,
+      "description": "Gilchrist is a student involved in a significant incident at college, where he was caught cheating on an exam. This incident has drawn attention as he was preparing to leave for a commission in the Rhodesian Police in South Africa. Despite this cheating incident, Gilchrist is known as a fine scholar and athlete, which adds depth to his character beyond the current controversy. He is one of three students residing in the college, suggesting that he is part of a small community where interactions..."
+    },
+    {
+      "id": "SOAMES",
+      "label": "SOAMES",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 6,
+      "description": "Mr. Soames is a character deeply involved in a complex narrative surrounding suspicious events related to an examination at the University. He serves multiple roles in this context, primarily as a tutor who is anxious about the integrity of the examination process. His concerns are heightened by an incident involving tampered papers, which he brings to the attention of the famed detective Sherlock Holmes, presenting himself as a client seeking assistance in resolving the issue.\n\nIn the course o..."
+    },
+    {
+      "id": "UNIVERSITY",
+      "label": "UNIVERSITY",
+      "type": "ORGANIZATION",
+      "degree": 10,
+      "frequency": 4,
+      "description": "The University is an academic institution characterized by its role in facilitating education and examinations for its students. It serves as the educational foundation for individuals like Gilchrist, Daulat Ras, and Miles McLaren, who engage in learning and preparation for their examinations within its environment. The institution is recognized as a broader entity that encompasses various colleges, indicating that its influence and operations extend beyond individual departments or faculties.\n..."
+    },
+    {
+      "id": "EXAMINATION",
+      "label": "EXAMINATION",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 5,
+      "description": "The upcoming examination, an important academic event at the University, is currently under serious threat due to allegations of paper tampering. This situation is causing significant distress among both students and staff, as concerns mount over the integrity of the assessment process. The examination in question is critical, not only as a measure of students' academic abilities but also because it is central to an ongoing investigation into potential misconduct.\n\nThree students, specifically ..."
+    },
+    {
+      "id": "BANISTER",
+      "label": "BANISTER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Bannister is a significant character portrayed as a butler with deep ties to the family of Gilchrist. He becomes notably distressed due to the tampering of important papers, which contributes to a situation of turmoil around him. As a result of the stress and the unfolding events, he is described as having collapsed in a chair, a moment that highlights his emotional state during this critical time. Bannister's prior connections to the Gilchrist family position him as an integral figure who inte..."
+    },
+    {
+      "id": "PAPERS",
+      "label": "PAPERS",
+      "type": "EVENT",
+      "degree": 6,
+      "frequency": 5,
+      "description": "The \"PAPERS\" serve as crucial evidence in an ongoing investigation concerning the circumstances surrounding Mr. Oldacre's disappearance. These documents are central to the inquiry being conducted by Holmes, as they may contain vital information that could shed light on Mr. Oldacre's affairs and the events leading to his mysterious vanishing.\n\nDuring the investigation, significant scrutiny has been focused on the papers found in Mr. Soames's room, which are believed to be essential in uncovering..."
+    },
+    {
+      "id": "BANNISTER",
+      "label": "BANNISTER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Bannister is a servant in the employ of Mr. Soames, who plays a significant role in an intriguing incident involving both Soames and another individual named Gilchrist. As the investigation unfolds, Bannister becomes a person of interest, as he is suspected of possessing crucial knowledge that could illuminate the circumstances surrounding the incident in question. Sherlock Holmes, the renowned detective, takes it upon himself to question Bannister in an effort to uncover the truth about what t..."
+    },
+    {
+      "id": "DAULAT RAS",
+      "label": "DAULAT RAS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Daulat Ras is an Indian student who shares a living space on the same stair as the speaker. He is characterized as a quiet and methodical individual, suggesting that he approaches his studies and daily activities with careful attention and organization. Recently, Daulat sought to inquire about the examination, indicating his proactive attitude towards his academic responsibilities and his willingness to engage with others about important school matters. Overall, Daulat Ras embodies the traits o..."
+    },
+    {
+      "id": "MILES MCLAREN",
+      "label": "MILES MCLAREN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Miles McLaren is the third floor resident who is bright but has a reputation for being dissipated and unprincipled."
+    },
+    {
+      "id": "ROOM",
+      "label": "ROOM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The entity \"ROOM\" refers to the specific location that plays a pivotal role in the unfolding mystery investigated by Holmes. This room, belonging to Mr. Soames, is not only the scene of unusual occurrences but also serves as the crucial site where Blessington was discovered hanging. The investigation centers around this room, making it a key element in understanding the events that transpired, leading to the investigation's focus on the mysterious circumstances associated with Blessington's dea..."
+    },
+    {
+      "id": "COLLEGE",
+      "label": "COLLEGE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The college is the educational institution connected to Holmes and Soames, where the papers were tampered with."
+    },
+    {
+      "id": "THE OLD COLLEGE",
+      "label": "THE OLD COLLEGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The old college is the setting of the investigation, which features a Gothic architecture and is associated with the tutoring of students."
+    },
+    {
+      "id": "THE TUTOR'S ROOM",
+      "label": "THE TUTOR'S ROOM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The tutor's room is a specific location in the old college where the characters gather to discuss the situation."
+    },
+    {
+      "id": "OLD SIR JABEZ GILCHRIST",
+      "label": "OLD SIR JABEZ GILCHRIST",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Old Sir Jabez Gilchrist is the father of the student Gilchrist, who was once wealthy but ended up ruined, influencing Bannister's actions."
+    },
+    {
+      "id": "RUGBY TEAM",
+      "label": "RUGBY TEAM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Rugby team represents the college where Gilchrist plays and is associated with athletic competition."
+    },
+    {
+      "id": "CRICKET TEAM",
+      "label": "CRICKET TEAM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Cricket team also represents the college where Gilchrist participates in sports."
+    },
+    {
+      "id": "TUTOR",
+      "label": "TUTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The tutor is a character involved in the examination situation, concerned with maintaining its integrity."
+    },
+    {
+      "id": "RHODESIAN POLICE",
+      "label": "RHODESIAN POLICE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Rhodesian Police was an authority in South Africa that Gilchrist intended to join."
+    },
+    {
+      "id": "ATHLETIC GROUNDS",
+      "label": "ATHLETIC GROUNDS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The athletic grounds are where Gilchrist practiced long-distance jumping, which led to his involvement in the incident."
+    },
+    {
+      "id": "CLASSROOM",
+      "label": "CLASSROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The classroom is where the incident of cheating occurred and where Bannister was responsible for the students."
+    },
+    {
+      "id": "PRACTICING THE JUMP",
+      "label": "PRACTICING THE JUMP",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Practicing the jump refers to the activity Gilchrist was engaged in at the athletic grounds prior to the incident of cheating."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SOAMES",
+      "target": "EXAMINATION",
+      "weight": 14.0,
+      "description": "Soames is deeply concerned about the upcoming examination, particularly regarding its security and the potential for tampering. This concern highlights Soames' commitment to maintaining the integrity of the examination process. He prioritizes ensuring that the standards and reliability associated with the examination are upheld, underscoring his direct involvement in safeguarding the examination's authenticity. Soames recognizes the critical importance of preventing any form of interference tha..."
+    },
+    {
+      "source": "BANNISTER",
+      "target": "SOAMES",
+      "weight": 9.0,
+      "description": "Bannister is a servant working for Mr. Soames and is currently being questioned by Soames regarding an incident involving a third party named Gilchrist. This questioning is part of the broader context of an investigation into unusual occurrences that have taken place in Soames's room. Given his role as a servant, Bannister is directly involved in this investigation, which suggests that his insights or knowledge may be crucial to understanding the situation surrounding Gilchrist and the peculiar..."
+    },
+    {
+      "source": "SOAMES",
+      "target": "ROOM",
+      "weight": 8.0,
+      "description": "The room is owned and inhabited by Mr. Soames, making him directly linked to the investigation occurring there."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "EXAMINATION",
+      "weight": 8.0,
+      "description": "Gilchrist is a resident currently embroiled in a critical examination scenario. Initially, he intended to take the examination but had plans to cheat on it, demonstrating a willingness to engage in dishonest practices. However, he was caught in the act, which indicates a significant turning point in his approach to the examination. Despite his earlier intentions to resort to cheating, Gilchrist is also preparing for the examination, suggesting that he is under academic obligations and pressures..."
+    },
+    {
+      "source": "SOAMES",
+      "target": "GILCHRIST",
+      "weight": 8.0,
+      "description": "Soames is questioning Gilchrist about his involvement in an incident involving missing papers"
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "RUGBY TEAM",
+      "weight": 7.0,
+      "description": "Gilchrist is a player on the Rugby team representing the University."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "BANISTER",
+      "weight": 7.0,
+      "description": "Bannister had a prior connection with Gilchrist's family and influenced Gilchrist's decision to abandon his cheating plan"
+    },
+    {
+      "source": "SOAMES",
+      "target": "THE OLD COLLEGE",
+      "weight": 7.0,
+      "description": "Mr. Soames is guiding Holmes through the old college during the investigation"
+    },
+    {
+      "source": "BANNISTER",
+      "target": "ROOM",
+      "weight": 7.0,
+      "description": "Bannister, being the servant of Mr. Soames, is associated with the upkeep and security of the room under investigation."
+    },
+    {
+      "source": "SOAMES",
+      "target": "PAPERS",
+      "weight": 7.0,
+      "description": "Soames is concerned about the tampering of the papers that could lead to a scandal at the college."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "SOAMES",
+      "weight": 7.0,
+      "description": "Soames is the tutor who confronted Gilchrist regarding his actions"
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "CRICKET TEAM",
+      "weight": 7.0,
+      "description": "Gilchrist also participates in the Cricket team along with his representation in Rugby."
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "EXAMINATION",
+      "weight": 6.0,
+      "description": "Miles McLaren faces pressure from the upcoming examination which contributes to the narrative of the story."
+    },
+    {
+      "source": "DAULAT RAS",
+      "target": "EXAMINATION",
+      "weight": 6.0,
+      "description": "Daulat Ras is also preparing for the same examination, creating a shared connection with Gilchrist."
+    },
+    {
+      "source": "BANISTER",
+      "target": "CLASSROOM",
+      "weight": 6.0,
+      "description": "Bannister serves in the classroom where he is responsible for managing students, including Gilchrist"
+    },
+    {
+      "source": "BANNISTER",
+      "target": "GILCHRIST",
+      "weight": 6.0,
+      "description": "Bannister is trying to distance himself from the accusation against Gilchrist during the questioning"
+    },
+    {
+      "source": "DAULAT RAS",
+      "target": "UNIVERSITY",
+      "weight": 6.0,
+      "description": "Daulat Ras is also a student at the University, continuing his academic work."
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "UNIVERSITY",
+      "weight": 6.0,
+      "description": "Miles McLaren studies at the University, where he is well-regarded for his intelligence, albeit with a questionable reputation."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "UNIVERSITY",
+      "weight": 6.0,
+      "description": "Gilchrist is a student at the University and participates in its athletic teams."
+    },
+    {
+      "source": "BANISTER",
+      "target": "PAPERS",
+      "weight": 6.0,
+      "description": "Bannister was deeply affected by the tampering of the papers, leading to his significant distress."
+    },
+    {
+      "source": "SOAMES",
+      "target": "THE TUTOR'S ROOM",
+      "weight": 6.0,
+      "description": "Mr. Soames leads Holmes into the tutor's room to further discuss the investigation"
+    },
+    {
+      "source": "BANISTER",
+      "target": "GILCHRIST",
+      "weight": 6.0,
+      "description": "Bannister was instrumental in encouraging Gilchrist to reconsider his unethical choices"
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "RHODESIAN POLICE",
+      "weight": 5.0,
+      "description": "Gilchrist applied to join the Rhodesian Police before being caught cheating"
+    },
+    {
+      "source": "BANISTER",
+      "target": "OLD SIR JABEZ GILCHRIST",
+      "weight": 5.0,
+      "description": "Bannister had once served Old Sir Jabez Gilchrist as a butler, creating a personal connection"
+    },
+    {
+      "source": "BANISTER",
+      "target": "SOAMES",
+      "weight": 5.0,
+      "description": "Bannister is affected by the tampering incident involving the papers, which is the subject of Soames's concern."
+    },
+    {
+      "source": "COLLEGE",
+      "target": "EXAMINATION",
+      "weight": 5.0,
+      "description": "The college is associated with the examination being conducted, which is related to the papers in question."
+    },
+    {
+      "source": "DAULAT RAS",
+      "target": "PAPERS",
+      "weight": 5.0,
+      "description": "Daulat Ras's inquiry to Soames was about particulars related to the examination involving the papers."
+    },
+    {
+      "source": "DAULAT RAS",
+      "target": "SOAMES",
+      "weight": 4.0,
+      "description": "Daulat Ras visited Soames to inquire about the examination, indicating he is a fellow student connected to the college."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "OLD SIR JABEZ GILCHRIST",
+      "weight": 4.0,
+      "description": "Gilchrist is the son of Old Sir Jabez Gilchrist, which influences Bannister's sympathy towards him"
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "GILCHRIST",
+      "weight": 3.0,
+      "description": "Miles McLaren and Gilchrist are both students living in the same college accommodations and preparing for their examinations."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "ATHLETIC GROUNDS",
+      "weight": 3.0,
+      "description": "Gilchrist practiced at the athletic grounds where he prepared for the long jump"
+    },
+    {
+      "source": "TUTOR",
+      "target": "EXAMINATION",
+      "weight": 1.0,
+      "description": "The tutor is responsible for overseeing the examination and ensuring it is conducted fairly"
+    },
+    {
+      "source": "BANNISTER",
+      "target": "PAPERS",
+      "weight": 1.0,
+      "description": "Bannister’s actions regarding the papers are relevant to the investigation as they might provide insight into the events that transpired."
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "DAULAT RAS",
+      "weight": 1.0,
+      "description": "Miles McLaren and Daulat Ras are also fellow students living together and are all under scrutiny from Holmes."
+    },
+    {
+      "source": "UNIVERSITY",
+      "target": "EXAMINATION",
+      "weight": 1.0,
+      "description": "The university oversees the examination process at the college, making it an institution involved in the situation surrounding the papers."
+    },
+    {
+      "source": "COLLEGE",
+      "target": "UNIVERSITY",
+      "weight": 1.0,
+      "description": "The college is part of the university, and the scandal involving the tampered papers poses a risk to the university's reputation."
+    },
+    {
+      "source": "GILCHRIST",
+      "target": "PRACTICING THE JUMP",
+      "weight": 1.0,
+      "description": "Gilchrist's activity of practicing the jump directly relates to the evidence found during the investigation"
+    }
+  ]
+}

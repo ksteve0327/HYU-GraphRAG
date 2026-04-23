@@ -1,0 +1,77 @@
+{
+  "community": 456,
+  "level": 2,
+  "parent": 164,
+  "size": 5,
+  "title": "Espionage Network Involving Steiner and American Influences",
+  "summary": "This community comprises key entities involved in espionage activities, notably Steiner, who is currently imprisoned in Portsmouth Jail, and an influential American character. The relationships among these entities suggest a complex web of influences and actions related to a critical wedding decision and financial transactions tied to espionage operations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "AMERICAN",
+      "label": "AMERICAN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The entity \"AMERICAN\" refers to an unspecified individual who has potentially played a significant role in influencing a woman's change of heart regarding a wedding. While precise details about this American remain undisclosed, the narrative suggests that this individual's presence or actions were impactful enough to alter her decision. Furthermore, there is an emphasis on the identity of this man, as he is distinctly characterized as an American within the context of the case. Despite the lack..."
+    },
+    {
+      "id": "STEINER",
+      "label": "STEINER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Steiner is a man who has recently been arrested and is currently being held in Portsmouth jail. His arrest has drawn attention due to his designation as a significant figure, as indicated by Von Bork, a key individual involved in espionage activities. The mention of Steiner in connection with Von Bork highlights his importance within the context of espionage operations, suggesting that his activities may have had implications for intelligence and security matters. This connection has elicited a..."
+    },
+    {
+      "id": "HOLLIS",
+      "label": "HOLLIS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Hollis is a character depicted as a man who experienced madness under pressure, particularly in high-stress situations. His struggles with mental instability are emphasized through the challenges he faced while conducting espionage tasks. The narrative illustrates Hollis's deterioration as he grapples with the intense demands of his role, ultimately leading to a mental breakdown. This portrayal highlights the psychological toll that such high-stakes activities can impose on individuals, especia..."
+    },
+    {
+      "id": "CHECK",
+      "label": "CHECK",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The check is a financial document created by Von Bork as part of a transaction involving the release of a parcel, showcasing a business-related event."
+    },
+    {
+      "id": "PORTSMOUTH JAIL",
+      "label": "PORTSMOUTH JAIL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Portsmouth jail is the place where Steiner and his papers are currently held."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STEINER",
+      "target": "PORTSMOUTH JAIL",
+      "weight": 8.0,
+      "description": "Steiner is currently imprisoned in Portsmouth Jail after being captured."
+    },
+    {
+      "source": "AMERICAN",
+      "target": "CHECK",
+      "weight": 7.0,
+      "description": "The American's demand for payment is tied to the check Von Bork writes, demonstrating a transactional relationship regarding a reward."
+    },
+    {
+      "source": "AMERICAN",
+      "target": "STEINER",
+      "weight": 6.0,
+      "description": "The American discusses the fate of Steiner with Von Bork, indicating that he is concerned about his colleague's capture."
+    },
+    {
+      "source": "HOLLIS",
+      "target": "STEINER",
+      "weight": 5.0,
+      "description": "Hollis refers to Steiner while discussing the implications of his capture with Von Bork, showing they are both involved in the same network."
+    }
+  ]
+}

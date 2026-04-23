@@ -1,0 +1,63 @@
+{
+  "community": 403,
+  "level": 2,
+  "parent": 129,
+  "size": 4,
+  "title": "Emsworth Family Dynamics and Medical Overtones",
+  "summary": "This community is centered around Colonel Emsworth, his relationship with his son Godfrey, and key figures like Mr. Kent and Sir James Saunders who play vital roles in the medical discussions concerning Godfrey's health. The interconnections highlight a mixture of familial concern and professional medical engagement, revealing significant societal themes regarding health, authority, and ethical considerations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COLONEL EMSWORTH",
+      "label": "COLONEL EMSWORTH",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 5,
+      "description": "Colonel Emsworth is a notable character characterized by his military background and his authoritative demeanor. He is recognized as a martinet, demonstrating a strict and somewhat rigid approach to both his personal and professional affairs. Colonel Emsworth is the father of Godfrey Emsworth, which places him at the center of familial concerns, particularly regarding Godfrey's treatment and the surrounding circumstances that involve medical attention.\n\nIn the context of the narrative, Colonel ..."
+    },
+    {
+      "id": "MR. KENT",
+      "label": "MR. KENT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Mr. Kent is a multifaceted individual known for his roles as both a hospitable host and a skilled surgeon. In one context, he serves as a welcoming host, particularly in a situation where Colonel Emsworth and other guests are invited into his home to meet a patient named Godfrey. This denotes Mr. Kent's role as an engaging and accommodating figure who facilitates social interactions and gatherings.\n\nIn another important aspect of his character, Mr. Kent is also a dedicated surgeon. He has provi..."
+    },
+    {
+      "id": "MYSTERY HOUSE",
+      "label": "MYSTERY HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The mystery house is the setting where the characters gather to discuss critical matters related to Godfrey."
+    },
+    {
+      "id": "SIR JAMES SAUNDERS",
+      "label": "SIR JAMES SAUNDERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sir James Saunders is a medical professional brought in to provide a second opinion on a patient believed to have leprosy."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. KENT",
+      "target": "COLONEL EMSWORTH",
+      "weight": 11.0,
+      "description": "Colonel Emsworth is engaged in discussions regarding a patient's treatment, which he conducts with Mr. Kent, who plays a vital role in the case. Mr. Kent not only communicates critical treatment details but also acts as a mediator between Colonel Emsworth and other parties involved. This positions Mr. Kent as a key figure in facilitating negotiations, highlighting his significance in ensuring that the necessary information flows smoothly between Colonel Emsworth and others involved in the patie..."
+    },
+    {
+      "source": "COLONEL EMSWORTH",
+      "target": "MYSTERY HOUSE",
+      "weight": 9.0,
+      "description": "Colonel Emsworth is the owner of the mystery house, illustrating his authority and control over the environment."
+    },
+    {
+      "source": "SIR JAMES SAUNDERS",
+      "target": "COLONEL EMSWORTH",
+      "weight": 6.0,
+      "description": "Sir James is consulted by Colonel Emsworth for a second opinion regarding the patient's condition."
+    }
+  ]
+}

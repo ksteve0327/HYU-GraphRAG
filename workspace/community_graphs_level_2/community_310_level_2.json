@@ -1,0 +1,35 @@
+{
+  "community": 310,
+  "level": 2,
+  "parent": 44,
+  "size": 2,
+  "title": "Norah Creina and Oporto Maritime Incident",
+  "summary": "The community centers around the historical maritime incident involving the Norah Creina, an ill-fated steamer that sank near Oporto, Portugal. The available data highlights the geographical and historical links between the Norah Creina and the coastal city of Oporto, which is crucial for understanding the incident's impact.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "NORAH CREINA",
+      "label": "NORAH CREINA",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Norah Creina was an ill-fated steamer lost along the Portuguese coast with all hands."
+    },
+    {
+      "id": "OPORTO",
+      "label": "OPORTO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oporto is a coastal city in Portugal located to the north of where the steamer Norah Creina sank."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NORAH CREINA",
+      "target": "OPORTO",
+      "weight": 7.0,
+      "description": "The Norah Creina sank off the coast of Oporto."
+    }
+  ]
+}

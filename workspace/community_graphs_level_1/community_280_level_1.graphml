@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="FOREIGN OFFICE">
+      <data key="d0">FOREIGN OFFICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">The Foreign Office is a critical government department in England, primarily responsible for managing the country's foreign affairs and treaties. It has recently come under scrutiny due to serious incidents involving the possible theft of important documents. Notably, the Foreign Office has been mentioned in connection to the theft of valuable papers, including a significant State document allegedly linked to an individual named Joseph Harrison. This incident raises questions regarding the secu...</data>
+    </node>
+    <node id="TREATY">
+      <data key="d0">TREATY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">The treaty is a confidential document that plays a pivotal role in diplomatic relations, particularly concerning England's stance toward the Triple Alliance. It encompasses detailed naval strategies involving Italy and France, highlighting the intricate balance of power and military preparedness among these nations. This treaty is not merely a strategic outline; it stands at the heart of the narrative, making its preservation crucial to maintaining England's diplomatic interests. The potential ...</data>
+    </node>
+    <node id="LORD HOLDHURST">
+      <data key="d0">LORD HOLDHURST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">7</data>
+      <data key="d4">Lord Holdhurst is a prominent figure in the political landscape of England, serving as a cabinet minister and a high-ranking official in the Foreign Office. As Percy Phelps's uncle, he plays a critical role in Phelps's life and career, offering him valuable connections and influence within society. Lord Holdhurst is characterized by his noble character and honorable record, which enhances his reputation as a significant conservative politician and a future premier of England.
+
+In his capacity a...</data>
+    </node>
+    <node id="CHARLES STREET">
+      <data key="d0">CHARLES STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Charles Street is a notable location mentioned in several contexts, primarily related to significant events that have attracted attention. Firstly, it is referenced in connection with Mrs. Tangey's hurried departure, which was significant enough to draw the attention of a police constable, indicating that something urgent or suspicious occurred there. Secondly, Charles Street is also identified as a site relevant to events surrounding a theft, suggesting that it has been the backdrop for crimin...</data>
+    </node>
+    <node id="FRENCH EMBASSY">
+      <data key="d0">FRENCH EMBASSY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The French Embassy has been identified as a significant location in relation to a diplomatic incident involving stolen documents. Joseph Harrison allegedly intended to sell these documents at the French Embassy, indicating a possible breach of security and diplomacy. Furthermore, the French Embassy is noted for its potential interest in the contents of a treaty relevant to the situation, highlighting its role in international diplomacy. This dual involvement underscores the embassy's function n...</data>
+    </node>
+    <node id="COMMISSIONAIRE">
+      <data key="d0">COMMISSIONAIRE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A commissionaire who serves at the Foreign Office and assists in identifying a potential robbery.</data>
+    </node>
+    <node id="THE CABINET">
+      <data key="d0">THE CABINET</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cabinet is a body of high-ranking officials in the government, typically consisting of the heads of government departments, which is involved in decision-making at the highest level.</data>
+    </node>
+    <node id="MAY 23">
+      <data key="d0">MAY 23</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The date of the crime involving the theft at the Foreign Office.</data>
+    </node>
+    <node id="STATE DOCUMENT">
+      <data key="d0">STATE DOCUMENT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The state document is the valuable item that Joseph Harrison attempted to steal from the Foreign Office, which is central to the plot.</data>
+    </node>
+    <edge source="FOREIGN OFFICE" target="CHARLES STREET">
+      <data key="d5">13.0</data>
+      <data key="d6">Charles Street is a significant location linked to events involving the Foreign Office. Notably, it is where a commissionaire observed a robbery being reported, indicating that the area is a site of criminal activity associated with the Foreign Office. This robbery suggests there is a serious security concern regarding the Foreign Office's operations or its exterior. In addition, Joseph Harrison is mentioned as having used the Charles Street entrance to gain access to the Foreign Office, implic...</data>
+    </edge>
+    <edge source="FOREIGN OFFICE" target="STATE DOCUMENT">
+      <data key="d5">9.0</data>
+      <data key="d6">The state document was stolen from the Foreign Office by Joseph Harrison, making it integral to the narrative.</data>
+    </edge>
+    <edge source="FOREIGN OFFICE" target="LORD HOLDHURST">
+      <data key="d5">8.0</data>
+      <data key="d6">Lord Holdhurst is the foreign minister and oversees the operations of the Foreign Office regarding international relationships and treaties</data>
+    </edge>
+    <edge source="FOREIGN OFFICE" target="TREATY">
+      <data key="d5">1.0</data>
+      <data key="d6">The Foreign Office is the entity responsible for the creation and management of the treaty between England and Italy</data>
+    </edge>
+    <edge source="FOREIGN OFFICE" target="COMMISSIONAIRE">
+      <data key="d5">7.0</data>
+      <data key="d6">The commissionaire works at the Foreign Office where the robbery occurred.</data>
+    </edge>
+    <edge source="FOREIGN OFFICE" target="THE CABINET">
+      <data key="d5">6.0</data>
+      <data key="d6">The Cabinet oversees the Foreign Office and is involved in matters regarding the treaty's significance and its diplomatic implications.</data>
+    </edge>
+    <edge source="TREATY" target="LORD HOLDHURST">
+      <data key="d5">8.0</data>
+      <data key="d6">Lord Holdhurst is responsible for the treaty and fears the implications of its details becoming public</data>
+    </edge>
+    <edge source="TREATY" target="FRENCH EMBASSY">
+      <data key="d5">6.0</data>
+      <data key="d6">The French Embassy's interest in the treaty indicates its relevance to the diplomatic tensions involving England and Italy</data>
+    </edge>
+    <edge source="CHARLES STREET" target="MAY 23">
+      <data key="d5">9.0</data>
+      <data key="d6">The crime occurred on May 23 at the Foreign Office located on Charles Street.</data>
+    </edge>
+  </graph>
+</graphml>

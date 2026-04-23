@@ -1,0 +1,35 @@
+{
+  "community": 75,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Count Negretto Sylvius and the Mazarin Stone",
+  "summary": "The community centers around Count Negretto Sylvius, a suspected murderer and thief, and the Mazarin stone, a precious gem linked to significant criminal activities. Their relationship underscores a complex narrative involving crime, intrigue, and ongoing investigations by authorities, indicating a high level of impact due to potential legal ramifications and public interest.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "COUNT NEGRETT0 SYLVIUS",
+      "label": "COUNT NEGRETT0 SYLVIUS",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Count Negretto Sylvius is a suspected murderer associated with significant criminal activities, likely involved in the theft of the Mazarin stone. He is known for his charm but also for his dangerous nature, described as a \"devil incarnate\" when in a bad mood."
+    },
+    {
+      "id": "MAZARIN STONE",
+      "label": "MAZARIN STONE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Mazarin stone is a significant and precious gem that plays a central role in the dramatic narrative involving the character Mr. Holmes and Lord Cantlemere. Esteemed for its value, the Mazarin stone is identified as the missing crown jewel, intricately linked to a theft orchestrated by Count Sylvius. This captivating jewel serves not only as a focal point for the ongoing investigation led by Holmes but also intertwines with themes of crime and intrigue, underscoring its importance within the..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COUNT NEGRETT0 SYLVIUS",
+      "target": "MAZARIN STONE",
+      "weight": 9.0,
+      "description": "Count Sylvius is suspected of being involved in the theft of the Mazarin stone, thus making it a key event related to him."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "community": 116,
+  "level": 1,
+  "parent": 7,
+  "size": 7,
+  "title": "Lord St. Simon's Weddings and Community Dynamics",
+  "summary": "This community revolves around significant weddings involving Lord St. Simon, notably including his marriage to Miss Hatty Doran and a corresponding investigation into her mysterious disappearance. Key relationships with the Duke of Balmoral, Lady Eva, and Aloysius Doran demonstrate the intricate intertwining of personal relationships and pressing events, forming a web of intrigue and emotional turbulence.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "WEDDING",
+      "label": "WEDDING",
+      "type": "EVENT",
+      "degree": 9,
+      "frequency": 4,
+      "description": "The weddings referenced involve notable events surrounding Lord St. Simon and Lady Eva, with significant implications stemming from circumstances surrounding the ceremonies. \n\nThe wedding for Lady Eva is particularly jeopardized by sensitive letters in the possession of Milverton, which could potentially disrupt the proceedings. This event marks a pivotal moment for Lady Eva, linking her fate to the complications introduced by Milverton. \n\nAdditionally, there is a noteworthy wedding between Lor..."
+    },
+    {
+      "id": "ROBERT WALSINGHAM DE VERE ST. SIMON",
+      "label": "ROBERT WALSINGHAM DE VERE ST. SIMON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Robert Walsingham de Vere St. Simon is the second son of the Duke of Balmoral, born in 1846, and was formerly Under-Secretary for the colonies."
+    },
+    {
+      "id": "HATTY DORAN",
+      "label": "HATTY DORAN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Miss Hatty Doran is the only daughter of Aloysius Doran, Esq., and is engaged to Lord Robert St. Simon."
+    },
+    {
+      "id": "DUKE OF BALMORAL",
+      "label": "DUKE OF BALMORAL",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 3,
+      "description": "The Duke of Balmoral is a prominent figure known for both his political and personal endeavors. He is the father of Robert Walsingham de Vere St. Simon, also recognized as Lord St. Simon. The Duke has a notable political background, having served as Secretary for Foreign Affairs, where he likely engaged in various significant diplomatic initiatives and foreign policy matters during his tenure.\n\nIn addition to his political career, the Duke is also involved in equestrian pursuits. He is the prou..."
+    },
+    {
+      "id": "ALOYSIUS DORAN",
+      "label": "ALOYSIUS DORAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Aloysius Doran is a resident of San Francisco, California, U.S.A., and he is the father of Hatty Doran. He played an important role in his daughter's life, notably by taking on the responsibility of hosting the wedding breakfast at his home, indicating his active involvement in significant family events. This highlights his supportive nature and commitment to family traditions, particularly in relation to celebrations such as weddings."
+    },
+    {
+      "id": "WEDDING BREAKFAST",
+      "label": "WEDDING BREAKFAST",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wedding breakfast is the social gathering that occurred immediately after the marriage ceremony of Lord Robert St. Simon and Miss Hatty Doran."
+    },
+    {
+      "id": "BRIDAL PARTY",
+      "label": "BRIDAL PARTY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gathering that included the bride, groom, and the family during the post-ceremony breakfast."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ROBERT WALSINGHAM DE VERE ST. SIMON",
+      "target": "DUKE OF BALMORAL",
+      "weight": 9.0,
+      "description": "The Duke of Balmoral is the father of Robert Walsingham de Vere St. Simon, providing familial relations."
+    },
+    {
+      "source": "HATTY DORAN",
+      "target": "ALOYSIUS DORAN",
+      "weight": 9.0,
+      "description": "Hatty Doran is the daughter of Aloysius Doran."
+    },
+    {
+      "source": "ROBERT WALSINGHAM DE VERE ST. SIMON",
+      "target": "HATTY DORAN",
+      "weight": 8.0,
+      "description": "Robert Walsingham de Vere St. Simon is engaged to Miss Hatty Doran."
+    },
+    {
+      "source": "HATTY DORAN",
+      "target": "WEDDING",
+      "weight": 8.0,
+      "description": "Miss Hatty Doran is the bride in the wedding of Lord Robert St. Simon."
+    },
+    {
+      "source": "ROBERT WALSINGHAM DE VERE ST. SIMON",
+      "target": "WEDDING",
+      "weight": 8.0,
+      "description": "Lord Robert St. Simon is the groom in the wedding to Miss Hatty Doran."
+    },
+    {
+      "source": "BRIDAL PARTY",
+      "target": "WEDDING",
+      "weight": 8.0,
+      "description": "The bridal party is directly associated with the wedding ceremony and its social events"
+    },
+    {
+      "source": "WEDDING",
+      "target": "WEDDING BREAKFAST",
+      "weight": 7.0,
+      "description": "The wedding breakfast followed the wedding ceremony of Lord Robert St. Simon and Miss Hatty Doran."
+    }
+  ]
+}

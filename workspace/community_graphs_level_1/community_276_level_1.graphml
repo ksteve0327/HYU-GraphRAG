@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOSEPH HARRISON">
+      <data key="d0">JOSEPH HARRISON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">19</data>
+      <data key="d3">6</data>
+      <data key="d4">Joseph Harrison is a complex character intricately involved in a narrative marked by suspicion and concern. He plays a dual role as both an informant and a suspect in the context of a burglary investigation. During the investigation, Harrison provides critical information regarding the theft, revealing his worries about the situation and his sister Annie, indicating his protective nature despite his dubious reputation.
+
+Physically, Joseph is characterized as a stout young man. He is notably the...</data>
+    </node>
+    <node id="PERCY PHELPS">
+      <data key="d0">PERCY PHELPS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">Percy Phelps is a character embroiled in a complex and mysterious situation, prompting him to seek the assistance of the detective Sherlock Holmes. He is depicted as being engaged to Miss Harrison, and it is clear that he is in a state of distress concerning an ongoing investigation that directly affects his personal and professional life.
+
+Phelps, who is well-connected and has secured a position at the Foreign Office, finds himself facing a significant personal crisis that has driven him to se...</data>
+    </node>
+    <node id="MISS HARRISON">
+      <data key="d0">MISS HARRISON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">8</data>
+      <data key="d4">Miss Harrison is a significant character in the narrative surrounding the investigation led by Sherlock Holmes. She is identified as the sister of Joseph Harrison, and her concern for her brother and the unfolding mystery is evident throughout the events. During the investigation, Miss Harrison displays visible displeasure when asked to stay put, indicating her desire to be actively involved. 
+
+She is depicted as a thoughtful character, often found reading before retiring for the night, suggest...</data>
+    </node>
+    <node id="WOKING">
+      <data key="d0">WOKING</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">8</data>
+      <data key="d4">Woking is a town located in Surrey, England, that serves as a significant setting in the narrative. It is referenced multiple times as the site of various activities related to investigations, particularly those conducted by the character Sherlock Holmes. The town becomes crucial to the plot as Holmes travels there in connection with his inquiry into the theft of a treaty. During this investigation, Holmes opts to remain in Woking, indicating its importance to the development of the storyline a...</data>
+    </node>
+    <node id="ANNE">
+      <data key="d0">ANNE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Annie is mentioned as a family member of the narrator, indicating concern for his well-being.</data>
+    </node>
+    <node id="BRIARBARE">
+      <data key="d0">BRIARBARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Briarbrae is a prominent large detached house situated in Woking, recognized as the site of a significant meeting. It serves as the residence of Percy Phelps, who lives there and is known for penning a letter to Sherlock Holmes in which he requests the detective's assistance. This dwelling, central to the narrative, underscores its importance in both the physical and thematic landscapes of the story. With its strategic location and the events it hosts, Briarbrae plays a crucial role in the unfo...</data>
+    </node>
+    <node id="PERCY">
+      <data key="d0">PERCY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Percy is a young man engaged to marry Annie, who is currently recovering from an undisclosed misfortune."</data>
+    </node>
+    <node id="ANNIE">
+      <data key="d0">ANNIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Annie is the sister of Joseph Harrison and is taking care of Percy during his illness, indicating her close relationship with him."</data>
+    </node>
+    <node id="RHODODENDRONS">
+      <data key="d0">RHODODENDRONS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The rhododendrons are a location where the narrator squatted and observed the events unfold.</data>
+    </node>
+    <node id="CANDLES">
+      <data key="d0">CANDLES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Candles are lit by Joseph Harrison upon entering the room, indicating he is preparing for an action.</data>
+    </node>
+    <node id="CLOTH">
+      <data key="d0">CLOTH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The carpet is disturbed by Joseph Harrison as he seeks to access a hidden item beneath it, representing an action within the narrative.</data>
+    </node>
+    <node id="THEFT">
+      <data key="d0">THEFT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The act of theft by Joseph Harrison is a central event that drives the plot and impacts the characters involved.</data>
+    </node>
+    <edge source="JOSEPH HARRISON" target="MISS HARRISON">
+      <data key="d5">8.0</data>
+      <data key="d6">Joseph Harrison exhibits concern for his sister Miss Harrison, suggesting a protective brotherly relationship</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="PERCY">
+      <data key="d5">7.0</data>
+      <data key="d6">Joseph Harrison indicates a familial bond with Percy as his future brother-in-law, providing personal context within the narrative</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="PERCY PHELPS">
+      <data key="d5">7.0</data>
+      <data key="d6">Joseph Harrison's theft impacts Percy Phelps, causing him emotional turmoil as the client</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="CLOTH">
+      <data key="d5">6.0</data>
+      <data key="d6">Joseph's actions of rearranging the carpet reveal his intentions to retrieve a hidden object</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="CANDLES">
+      <data key="d5">6.0</data>
+      <data key="d6">Joseph Harrison lights candles as part of his clandestine actions during the theft</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="WOKING">
+      <data key="d5">4.0</data>
+      <data key="d6">Joseph Harrison's travel plans include a visit to Woking, which plays a significant role in anchoring his personal journey to historical events surrounding a treaty. This connection highlights the importance of place in understanding his experiences and the contextual backdrop of his actions. Additionally, the presence of the church-clock in Woking serves to establish a temporal setting that frames Joseph Harrison's narrative. The church-clock not only symbolizes the passage of time but also se...</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="ANNE">
+      <data key="d5">1.0</data>
+      <data key="d6">Joseph Harrison expresses concern for Annie's well-being, indicating a caring sibling relationship</data>
+    </edge>
+    <edge source="JOSEPH HARRISON" target="THEFT">
+      <data key="d5">1.0</data>
+      <data key="d6">Joseph Harrison's actions culminate in the significant event of a theft which affects multiple characters</data>
+    </edge>
+    <edge source="PERCY PHELPS" target="ANNE">
+      <data key="d5">9.0</data>
+      <data key="d6">Percy Phelps expresses affection and concern for Annie, indicating they share a close personal relationship</data>
+    </edge>
+    <edge source="PERCY PHELPS" target="MISS HARRISON">
+      <data key="d5">6.0</data>
+      <data key="d6">Miss Harrison is concerned about the progress of the mystery investigation involving Percy Phelps.</data>
+    </edge>
+    <edge source="PERCY PHELPS" target="WOKING">
+      <data key="d5">7.0</data>
+      <data key="d6">Percy Phelps is involved in an ongoing investigation in Woking, a town that serves as the geographical backdrop for the case being examined by Holmes. His presence in Woking is significant, as his activities and commission are closely tied to the location, suggesting that the developments in the investigation are pertinent to both his role and the strategic unfolding of the case in this specific area.</data>
+    </edge>
+    <edge source="PERCY PHELPS" target="BRIARBARE">
+      <data key="d5">6.0</data>
+      <data key="d6">Percy Phelps lives at Briarbrae in Woking, where he writes to Watson seeking Holmes's help</data>
+    </edge>
+    <edge source="MISS HARRISON" target="ANNE">
+      <data key="d5">4.0</data>
+      <data key="d6">Annie and Miss Harrison are both referenced in the same context, indicating they may have a familial relationship</data>
+    </edge>
+    <edge source="MISS HARRISON" target="RHODODENDRONS">
+      <data key="d5">3.0</data>
+      <data key="d6">The location of the rhododendrons is pivotal in observing Miss Harrison's activities</data>
+    </edge>
+    <edge source="WOKING" target="BRIARBARE">
+      <data key="d5">6.0</data>
+      <data key="d6">Briarbrae is located in Woking, suggesting a geographical relationship between the town and the house</data>
+    </edge>
+    <edge source="PERCY" target="ANNIE">
+      <data key="d5">9.0</data>
+      <data key="d6">Annie is engaged to Percy and has been caring for him during his illness, indicating a strong emotional bond</data>
+    </edge>
+  </graph>
+</graphml>

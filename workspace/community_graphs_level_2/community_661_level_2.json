@@ -1,0 +1,147 @@
+{
+  "community": 661,
+  "level": 2,
+  "parent": 295,
+  "size": 10,
+  "title": "Murder Investigations and Key Entities",
+  "summary": "The community is centered around multiple murder investigations, with key entities including locations of crimes, related objects, and individuals involved. Noteworthy elements such as the 'Scene of the Crime,' 'Murder,' and distinctive evidence like 'Pills' and 'Rache' highlight the intertwining connections and narratives surrounding these investigations.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "MURDER",
+      "label": "MURDER",
+      "type": "EVENT",
+      "degree": 41,
+      "frequency": 27,
+      "description": "The entity \"MURDER\" serves as a central and recurring theme within a series of investigations highlighted in the descriptions. Notably, a murder was committed on the doorstep of Horace Harker, which sets into motion a series of events leading to deeper inquiries. The narrative explores several significant murders, including the shooting of Hilton Cubitt and the death of Young Cadogan West, both of which carry implications regarding potential guilt among various characters involved.\n\nThe afterma..."
+    },
+    {
+      "id": "SCENE OF THE CRIME",
+      "label": "SCENE OF THE CRIME",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "A location where a crime occurred, specifically a high, dingy, narrow-chested house mentioned in the text."
+    },
+    {
+      "id": "CARPET",
+      "label": "CARPET",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The carpet is a significant object in the crime scene, involved in the discovery of evidence related to the murder."
+    },
+    {
+      "id": "PILLS",
+      "label": "PILLS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The pills are substances that were analyzed by Sherlock Holmes to determine their nature and relevance to the murder case of Joseph Stangerson.</entity_description>"
+    },
+    {
+      "id": "DEAD MAN",
+      "label": "DEAD MAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The unidentified individual who was murdered near Mr. Harker's residence, characterized by a gash in his throat."
+    },
+    {
+      "id": "RACHE",
+      "label": "RACHE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "RACHE refers to the German word for \"revenge,\" which plays a crucial role in the ongoing murder investigation. The significance of the term is heightened as it was inscribed at the crime scene, written in blood-red letters. This particular detail suggests that revenge is a potential motive behind the murder, offering investigators a poignant clue that may guide their inquiry into the circumstances surrounding the crime. The presence of such a powerful word, coupled with its visual representatio..."
+    },
+    {
+      "id": "SILVER",
+      "label": "SILVER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The stolen silver serves as the focus of the investigation and is central to the discussions between Holmes and Hopkins."
+    },
+    {
+      "id": "SCENE OF THE MURDER",
+      "label": "SCENE OF THE MURDER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The scene of the murder is described as a long, low stone house located in Forest Row, where key events regarding the case unfold."
+    },
+    {
+      "id": "SHEATH-KNIFE",
+      "label": "SHEATH-KNIFE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sheath-knife is a significant object found at the murder scene, identified by Mrs. Carey as belonging to her husband."
+    },
+    {
+      "id": "NEIGHBOURING HOTEL",
+      "label": "NEIGHBOURING HOTEL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A nearby hotel where the young man fled after committing the murder, it plays a role in the timeline of events following the crime."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MURDER",
+      "target": "DEAD MAN",
+      "weight": 9.0,
+      "description": "The dead man was found as a result of the murder that needs to be investigated further"
+    },
+    {
+      "source": "MURDER",
+      "target": "SCENE OF THE CRIME",
+      "weight": 9.0,
+      "description": "The murder is the event that took place at the scene of the crime, which is being investigated."
+    },
+    {
+      "source": "CARPET",
+      "target": "SCENE OF THE CRIME",
+      "weight": 8.0,
+      "description": "The carpet holds vital clues related to the murder at the crime scene as it was manipulated after the event."
+    },
+    {
+      "source": "SHEATH-KNIFE",
+      "target": "MURDER",
+      "weight": 8.0,
+      "description": "The sheath-knife is directly associated with the murder, found at the scene where the victim was located."
+    },
+    {
+      "source": "RACHE",
+      "target": "MURDER",
+      "weight": 1.0,
+      "description": "The word 'Rache' written at the crime scene suggests a motive of revenge linked to the murder case"
+    },
+    {
+      "source": "PILLS",
+      "target": "MURDER",
+      "weight": 1.0,
+      "description": "The analysis of the pills relates directly to understanding the murder of Joseph Stangerson and identifying the killer."
+    },
+    {
+      "source": "MURDER",
+      "target": "SILVER",
+      "weight": 1.0,
+      "description": "The stolen silver is associated with the murder because it is part of the ongoing investigation into the gang's activities."
+    },
+    {
+      "source": "SCENE OF THE MURDER",
+      "target": "MURDER",
+      "weight": 1.0,
+      "description": "The scene of the murder is where the actual crime occurred, pivotal to the investigation by Holmes and Hopkins."
+    },
+    {
+      "source": "NEIGHBOURING HOTEL",
+      "target": "MURDER",
+      "weight": 1.0,
+      "description": "The young man fled to the neighboring hotel after committing the murder, establishing a sequence of events linked to the crime."
+    }
+  ]
+}

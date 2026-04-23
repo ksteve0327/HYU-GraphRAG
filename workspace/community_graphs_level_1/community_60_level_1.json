@@ -1,0 +1,49 @@
+{
+  "community": 60,
+  "level": 1,
+  "parent": 0,
+  "size": 3,
+  "title": "Miss Roylott and the Armitage Family",
+  "summary": "The community centers around Miss Roylott, who is engaged to Percy Armitage, the second son of Mr. Armitage. Their connection unfolds through the backdrop of Crane Water, the familial estate, and highlights intricate relationships among the involved entities, hinting at mystery linked to the death of Miss Roylott's sister.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MISS ROYLOTT",
+      "label": "MISS ROYLOTT",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The lady visiting Holmes seeking advice is Miss Roylott, who is troubled by her sister's mysterious death."
+    },
+    {
+      "id": "ARMITAGE",
+      "label": "ARMITAGE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Percy Armitage is the second son of Mr. Armitage, of Crane Water, near Reading, and has proposed marriage to the lady in the narrative."
+    },
+    {
+      "id": "CRANE WATER",
+      "label": "CRANE WATER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Crane Water is the location near Reading where Mr. Armitage, Percy Armitage's father, resides."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS ROYLOTT",
+      "target": "ARMITAGE",
+      "weight": 7.0,
+      "description": "Miss Roylott is engaged to Percy Armitage, who has proposed marriage to her"
+    },
+    {
+      "source": "ARMITAGE",
+      "target": "CRANE WATER",
+      "weight": 5.0,
+      "description": "Percy Armitage is the son of Mr. Armitage, who resides in Crane Water"
+    }
+  ]
+}

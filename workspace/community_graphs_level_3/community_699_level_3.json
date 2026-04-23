@@ -1,0 +1,161 @@
+{
+  "community": 699,
+  "level": 3,
+  "parent": 478,
+  "size": 11,
+  "title": "John Ferrier and the Mormon Community",
+  "summary": "This report explores the complex dynamics between key figures in a Mormon settlement, focusing on John Ferrier, his interactions with community leaders like Young, and the pressures surrounding marriage customs and authority within the group. The relationships highlight the tensions between individual aspirations and communal traditions, especially concerning Ferrier's daughter and the expectations placed upon them.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOHN FERRIER",
+      "label": "JOHN FERRIER",
+      "type": "PERSON",
+      "degree": 25,
+      "frequency": 12,
+      "description": "John Ferrier is a significant character in a narrative marked by themes of longing and vengeance. He is known primarily as the father of Lucy Ferrier and has played a crucial role in her life. As a farmer, he has cultivated a successful and prosperous existence in Salt Lake City, where he is recognized for his substantial log house and extensive landholdings. His background reveals a life of resilience; he endured harsh conditions alongside Lucy during their earlier struggles, emerging as both ..."
+    },
+    {
+      "id": "YOUNG",
+      "label": "YOUNG",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Young is an authority figure representing the Elders who issues a warning to John Ferrier."
+    },
+    {
+      "id": "ANGEL MERONA",
+      "label": "ANGEL MERONA",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Angel Merona is referred to by a member of the rescuing group as a divine figure guiding them, suggesting a religious context to their journey."
+    },
+    {
+      "id": "ELDER STANGERSON",
+      "label": "ELDER STANGERSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Elder Stangerson is a member of the Mormon community and is mentioned as a companion of John Ferrier during their journey."
+    },
+    {
+      "id": "KEMBALL",
+      "label": "KEMBALL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kemball is one of the four principal Elders involved in the early settlement of the region."
+    },
+    {
+      "id": "JOHNSTON",
+      "label": "JOHNSTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Johnston is another of the four principal Elders of the settlement, playing a significant role in the community's development."
+    },
+    {
+      "id": "SACRED COUNCIL OF FOUR",
+      "label": "SACRED COUNCIL OF FOUR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Sacred Council of Four is the governing body within the Mormon faith that decides on important matters, such as marriage rules."
+    },
+    {
+      "id": "JEFFERSON",
+      "label": "JEFFERSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jefferson is a young hunter from Nevada expected to provide advice and help to John Ferrier."
+    },
+    {
+      "id": "TWENTY-NINE DAYS",
+      "label": "TWENTY-NINE DAYS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An event marked by a warning giving John Ferrier a time limit for compliance to avoid punishment."
+    },
+    {
+      "id": "TWENTY-EIGHT",
+      "label": "TWENTY-EIGHT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An event represented by the number scrawled on the ceiling, indicating time remaining for John Ferrier."
+    },
+    {
+      "id": "TWENTY-SEVEN",
+      "label": "TWENTY-SEVEN",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An event that marks another day counting down the time given to John Ferrier."
+    }
+  ],
+  "edges": [
+    {
+      "source": "YOUNG",
+      "target": "JOHN FERRIER",
+      "weight": 26.0,
+      "description": "Young is a prominent figure within the community, embodying a leadership role that reflects the values and traditions of the group. He takes a firm stance in addressing issues related to marriage customs particularly regarding John Ferrier's daughter. Young confronts Ferrier directly about his perceived neglect of these customs, indicating a concern for maintaining the cultural practices that define their community.\n\nDespite this confrontation, Young also recognizes the contributions that John ..."
+    },
+    {
+      "source": "TWENTY-NINE DAYS",
+      "target": "JOHN FERRIER",
+      "weight": 9.0,
+      "description": "The warning of twenty-nine days was directly issued to John Ferrier, indicating time for amendment to avoid punishment"
+    },
+    {
+      "source": "SACRED COUNCIL OF FOUR",
+      "target": "YOUNG",
+      "weight": 7.0,
+      "description": "The Sacred Council of Four is a governing body for which Young acts in representation"
+    },
+    {
+      "source": "JOHN FERRIER",
+      "target": "ELDER STANGERSON",
+      "weight": 6.0,
+      "description": "John Ferrier is associated with Elder Stangerson in their communal life as Mormons and during their journey"
+    },
+    {
+      "source": "JOHN FERRIER",
+      "target": "KEMBALL",
+      "weight": 6.0,
+      "description": "John Ferrier is a contemporary and equal to Kemball within the Mormon settlement, both contributing significantly to its development"
+    },
+    {
+      "source": "JOHN FERRIER",
+      "target": "JOHNSTON",
+      "weight": 6.0,
+      "description": "John Ferrier and Johnston are part of the same community of settlers, impacting each other's lives through their shared experiences"
+    },
+    {
+      "source": "TWENTY-EIGHT",
+      "target": "JOHN FERRIER",
+      "weight": 6.0,
+      "description": "The appearance of the number twenty-eight represents the countdown to the deadline given to John Ferrier"
+    },
+    {
+      "source": "JEFFERSON",
+      "target": "JOHN FERRIER",
+      "weight": 5.0,
+      "description": "Jefferson is expected by John Ferrier to arrive and help him deal with the situation involving the Elders"
+    },
+    {
+      "source": "JOHN FERRIER",
+      "target": "ANGEL MERONA",
+      "weight": 1.0,
+      "description": "John Ferrier's rescue by the group may be seen as an act of divine intervention, reflecting his connection to the Angel Merona by being part of the chosen people"
+    },
+    {
+      "source": "TWENTY-SEVEN",
+      "target": "JOHN FERRIER",
+      "weight": 1.0,
+      "description": "The appearance of the number twenty-seven signifies another day of the countdown and adds to John Ferrier's anxiety"
+    }
+  ]
+}

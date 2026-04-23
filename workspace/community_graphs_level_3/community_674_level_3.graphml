@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NAPOLEON BUST">
+      <data key="d0">NAPOLEON BUST</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The affair involving the bust of Napoleon led to the discovery of a murder and a series of investigative actions surrounding it.</data>
+    </node>
+    <node id="CAMPDEN HOUSE ROAD">
+      <data key="d0">CAMPDEN HOUSE ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The location where the broken bust of Napoleon was found in the front garden of an empty house.</data>
+    </node>
+    <node id="HIGH STREET STATION">
+      <data key="d0">HIGH STREET STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The nearby location where Harding Brothers, the seller of the bust, is situated.</data>
+    </node>
+    <edge source="NAPOLEON BUST" target="CAMPDEN HOUSE ROAD">
+      <data key="d5">6.0</data>
+      <data key="d6">The Napoleon bust was discovered in fragments in the front garden of a house located on Campden House Road</data>
+    </edge>
+    <edge source="NAPOLEON BUST" target="HIGH STREET STATION">
+      <data key="d5">1.0</data>
+      <data key="d6">The seller of the Napoleon bust, Harding Brothers, is located two doors from High Street Station</data>
+    </edge>
+  </graph>
+</graphml>

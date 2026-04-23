@@ -1,0 +1,35 @@
+{
+  "community": 493,
+  "level": 2,
+  "parent": 186,
+  "size": 2,
+  "title": "Howard Garrideb and Grosvenor Buildings",
+  "summary": "The community centers around Howard Garrideb, a constructor of agricultural machinery, and Grosvenor Buildings, where his business operates. The entities are interconnected through Howard's professional dealings with Nathan Garrideb, highlighting the importance of their relationships in the agricultural machinery sector.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "HOWARD GARRIDEB",
+      "label": "HOWARD GARRIDEB",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Howard Garrideb is mentioned as a constructor of agricultural machinery, associated with Nathan Garrideb's dealings in the narrative."
+    },
+    {
+      "id": "GROSVENOR BUILDINGS",
+      "label": "GROSVENOR BUILDINGS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Grosvenor Buildings is the location where Howard Garrideb operates, linked to the agricultural machinery business."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOWARD GARRIDEB",
+      "target": "GROSVENOR BUILDINGS",
+      "weight": 1.0,
+      "description": "Howard Garrideb operates his agricultural machinery business from Grosvenor Buildings"
+    }
+  ]
+}

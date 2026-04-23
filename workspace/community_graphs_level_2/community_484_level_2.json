@@ -1,0 +1,63 @@
+{
+  "community": 484,
+  "level": 2,
+  "parent": 181,
+  "size": 4,
+  "title": "Joseph Stangerson and the Murder Investigation",
+  "summary": "This community is centered around Joseph Stangerson, a pivotal figure in a murder investigation that intertwines with themes of romantic rivalry and societal issues linked to Mormonism. Key entities include the murder weapon, evidence from the crime scene, and relationships suggesting deeper ties to locations and individuals involved in the investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOSEPH STANGERSON",
+      "label": "JOSEPH STANGERSON",
+      "type": "PERSON",
+      "degree": 21,
+      "frequency": 9,
+      "description": "Joseph Stangerson is a pivotal figure in a murder investigation that Sherlock Holmes is working on. His death marks him as a victim of a series of events related to notable figures in the case, specifically connected to the notorious murderer Jefferson Hope. Stangerson, in addition to Enoch Drebber, is implicated as a victim of Hope's murderous spree. His involvement extends beyond being merely a victim; he is also noted as a young Mormon who was competing for the affection of Lucy.\n\nProfession..."
+    },
+    {
+      "id": "LADDER",
+      "label": "LADDER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ladder was positioned against the hotel window and is associated with the suspect's escape after the murder of Joseph Stangerson."
+    },
+    {
+      "id": "BLOOD-STAINED WATER",
+      "label": "BLOOD-STAINED WATER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The blood-stained water is evidence found at the crime scene that indicates the presence of the murderer.</entity_description>"
+    },
+    {
+      "id": "MORMONISM",
+      "label": "MORMONISM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mormonism plays a role in the romantic feud that led to the murders of Drebber and Stangerson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BLOOD-STAINED WATER",
+      "target": "JOSEPH STANGERSON",
+      "weight": 8.0,
+      "description": "The blood-stained water found indicates that the murderer was present at the scene after the murder of Joseph Stangerson."
+    },
+    {
+      "source": "LADDER",
+      "target": "JOSEPH STANGERSON",
+      "weight": 1.0,
+      "description": "The ladder was used by the suspect to escape after murdering Joseph Stangerson."
+    },
+    {
+      "source": "MORMONISM",
+      "target": "JOSEPH STANGERSON",
+      "weight": 1.0,
+      "description": "The feud involving Mormonism is linked to the motivations behind the murders of Drebber and Stangerson"
+    }
+  ]
+}

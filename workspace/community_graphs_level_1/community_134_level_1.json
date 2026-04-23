@@ -1,0 +1,229 @@
+{
+  "community": 134,
+  "level": 1,
+  "parent": 9,
+  "size": 15,
+  "title": "McCarthy Family and the Boscombe Case",
+  "summary": "The community centers around the intertwined lives of the McCarthy family, particularly focusing on the dramatic events surrounding Charles McCarthy's murder case. Key entities include Young McCarthy, John Turner, and various pivotal locations such as Boscombe Pool, which plays a crucial role in the narrative dynamics and investigation of the murder, reflecting themes of familial bonds, justice, and community conflict.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MCCARTHY",
+      "label": "MCCARTHY",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "McCarthy is a central character within a narrative that unfolds around a complex father-son relationship and a mysterious murder case. The story involves Young McCarthy, who plays a significant role in the investigation surrounding the murder. While he is a suspect in the case, he is portrayed as innocent in the eyes of Holmes, a character who seems to take on the role of detective or investigator.\n\nHolmes's belief in Young McCarthy's innocence adds depth to the narrative, indicating that there..."
+    },
+    {
+      "id": "BOSCOMBE POOL",
+      "label": "BOSCOMBE POOL",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 5,
+      "description": "Boscombe Pool is a significant location associated with a murder investigation involving the McCarthy family. It is described as a small body of water located at the boundary between Hatherley Farm and Mr. Turner's private park. The area surrounding Boscombe Pool is wooded, providing a secluded setting where crucial events transpired.\n\nNotably, Boscombe Pool is the last place where Charles McCarthy was seen alive before his alleged murder. The location is marked by tragedy, as it is also where ..."
+    },
+    {
+      "id": "MR. TURNER",
+      "label": "MR. TURNER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Mr. Turner is a prominent figure characterized as a wealthy landowner, possessing property adjacent to Boscombe Pool. His status and resources make him a significant player in the local community. In addition to his wealth, Mr. Turner has a vested interest in managing the land, as he employs a game-keeper named William Crowder, who likely plays a crucial role in overseeing the maintenance of the estate and its natural resources.\n\nFurthermore, Mr. Turner is also identified as the lodge-keeper, a..."
+    },
+    {
+      "id": "YOUNG MCCARTHY",
+      "label": "YOUNG MCCARTHY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Young McCarthy is the son who witnessed his father being fatally injured and gave testimony about the event."
+    },
+    {
+      "id": "JOHN TURNER",
+      "label": "JOHN TURNER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "John Turner is a significant figure in the murder case mentioned in the discussions led by Sherlock Holmes. He is identified as the suspected culprit, which positions him at the center of the investigation. In addition to his involvement in this criminal case, John Turner is also known as the largest landowner in Boscombe Valley. His wealth was initially acquired during his time in Australia, highlighting his background as a successful expatriate. Moreover, he has a daughter, which adds a perso..."
+    },
+    {
+      "id": "CHARLES MCCARTHY",
+      "label": "CHARLES MCCARTHY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Charles McCarthy was a tenant of John Turner, an ex-Australian, and had a son of eighteen."
+    },
+    {
+      "id": "POOL",
+      "label": "POOL",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The \"POOL\" serves as a crucial meeting point within the narrative, specifically between the characters Old Turner and James McCarthy. This location is significant not only for their discussions regarding the unfolding situation involving Alice but also as the site of a pivotal interview. It is here that McCarthy's father engaged with the potential murderer, making the pool a central element in the exploration of the story's themes and conflicts. The interactions that occur at the pool highlight..."
+    },
+    {
+      "id": "CIGAR",
+      "label": "CIGAR",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The entity \"CIGAR\" pertains to a significant element in an investigative narrative, serving both as physical evidence and as a representation of character behavior. An Indian cigar found at the crime scene serves a crucial role by linking the suspect directly to the incident, indicating his presence at a pivotal moment in the investigation. This piece of evidence not only suggests the suspect's involvement but also confirms that he was present during key interactions crucial to the case.\n\nAddit..."
+    },
+    {
+      "id": "CORONER",
+      "label": "CORONER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Coroner plays a critical role in investigating and examining the circumstances surrounding various deaths. In one particular case, the Coroner conducted an examination of Young McCarthy to ascertain the details surrounding his father's death. This investigation highlights the Coroner's responsibilities in understanding the causes and context of fatalities, ensuring that any relevant information is carefully examined.\n\nAdditionally, the Coroner is also involved in probing the mysterious circ..."
+    },
+    {
+      "id": "HESTHER FARM",
+      "label": "HESTHER FARM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Hatherley Farm is a comfortable-looking building associated with a mysterious death case"
+    },
+    {
+      "id": "CLOAK",
+      "label": "CLOAK",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The cloak was an object that Old Turner dropped during his escape after an encounter with McCarthy."
+    },
+    {
+      "id": "FAITHFUL DOG",
+      "label": "FAITHFUL DOG",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Refers to a potential signal or gesture that could have been involved in the events leading to the father's death, though details were vague."
+    },
+    {
+      "id": "DIE",
+      "label": "DIE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The act of Young McCarthy's father expiring shortly after being injured."
+    },
+    {
+      "id": "BRISTOL",
+      "label": "BRISTOL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Bristol is a city that plays a significant role in the context of McCarthy's story. It is noted as the location where McCarthy's son was believed to be, indicating a personal connection to the city. Furthermore, Bristol serves as the home of McCarthy's barmaid wife, highlighting its importance in McCarthy's life. Notably, he spent the last three days there prior to the initiation of the investigation. This suggests that Bristol is not only a geographical setting but also a crucial backdrop for ..."
+    },
+    {
+      "id": "AUSTRALIA",
+      "label": "AUSTRALIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Australia is mentioned as the homeland associated with the cry 'Cooee!', indicating a cultural background."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHARLES MCCARTHY",
+      "target": "BOSCOMBE POOL",
+      "weight": 8.0,
+      "description": "Charles McCarthy was last seen walking to Boscombe Pool before his disappearance"
+    },
+    {
+      "source": "CORONER",
+      "target": "YOUNG MCCARTHY",
+      "weight": 8.0,
+      "description": "The Coroner examined Young McCarthy's testimony in relation to the cause of his father's death"
+    },
+    {
+      "source": "YOUNG MCCARTHY",
+      "target": "DIE",
+      "weight": 8.0,
+      "description": "Young McCarthy's father died shortly after the confrontation"
+    },
+    {
+      "source": "MCCARTHY",
+      "target": "BRISTOL",
+      "weight": 8.0,
+      "description": "McCarthy recently spent three days in Bristol with his barmaid wife, an event that is considered significant to the ongoing investigation. Additionally, it is believed that McCarthy's son is also in Bristol, further connecting the family through both their familial ties and their shared location. This would suggest that the presence of McCarthy and his family in Bristol might be more than coincidental, potentially providing crucial context to the investigation being conducted."
+    },
+    {
+      "source": "BOSCOMBE POOL",
+      "target": "HESTHER FARM",
+      "weight": 7.0,
+      "description": "Boscombe Pool is located at the boundary of Hatherley Farm and Mr. Turner's property"
+    },
+    {
+      "source": "JOHN TURNER",
+      "target": "CLOAK",
+      "weight": 7.0,
+      "description": "The grey cloak is identified as a crucial piece of evidence potentially connecting John Turner to the murder case"
+    },
+    {
+      "source": "CIGAR",
+      "target": "JOHN TURNER",
+      "weight": 7.0,
+      "description": "The Indian cigar links John Turner to the scene of the crime, implying his involvement"
+    },
+    {
+      "source": "MR. TURNER",
+      "target": "YOUNG MCCARTHY",
+      "weight": 6.0,
+      "description": "Mr. Turner was contacted by Young McCarthy for help after finding his father injured"
+    },
+    {
+      "source": "JOHN TURNER",
+      "target": "CHARLES MCCARTHY",
+      "weight": 5.0,
+      "description": "John Turner is the landlord of Charles McCarthy, who is his tenant at Hatherley farm"
+    },
+    {
+      "source": "MR. TURNER",
+      "target": "BOSCOMBE POOL",
+      "weight": 5.0,
+      "description": "Mr. Turner's property is next to Boscombe Pool, where the investigation is taking place"
+    },
+    {
+      "source": "POOL",
+      "target": "MCCARTHY",
+      "weight": 5.0,
+      "description": "The pool is a significant location relating to the narrative about McCarthy's father and the murder investigation"
+    },
+    {
+      "source": "YOUNG MCCARTHY",
+      "target": "POOL",
+      "weight": 4.0,
+      "description": "Young McCarthy found his father standing by the pool before the conflict escalated"
+    },
+    {
+      "source": "MCCARTHY",
+      "target": "AUSTRALIA",
+      "weight": 4.0,
+      "description": "The cry 'Cooee!' from McCarthy's father connects him to Australian culture"
+    },
+    {
+      "source": "YOUNG MCCARTHY",
+      "target": "FAITHFUL DOG",
+      "weight": 1.0,
+      "description": "The relationship between the signal and the events leading to the father's injury may imply a connection"
+    },
+    {
+      "source": "MCCARTHY",
+      "target": "BOSCOMBE POOL",
+      "weight": 1.0,
+      "description": "The murder event related to McCarthy took place near Boscombe Pool, making it a crucial location"
+    },
+    {
+      "source": "MR. TURNER",
+      "target": "HESTHER FARM",
+      "weight": 1.0,
+      "description": "Hatherley Farm is the site associated with Mr. Turner's property"
+    }
+  ]
+}

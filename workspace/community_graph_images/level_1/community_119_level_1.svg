@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Man and His Journey</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 119 · Original size 9 · Nodes 9 · Edges 9</text>
+  <text x="82" y="160" class="summary">The community centers around The Man, a central figure who navigates a desolate landscape alongside a little girl while dealing with the hardships of survival. The relationships with other entities such as companions who have perished during their journey hig...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="744.27" y1="531.27" x2="1048.43" y2="829.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1458.65" y1="1061.90" x2="1710.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="924.85" y1="1090.05" x2="1048.43" y2="829.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="744.27" y1="531.27" x2="463.31" y2="717.76" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="744.27" y1="531.27" x2="918.12" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="744.27" y1="531.27" x2="584.29" y2="185.36" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1048.43" y1="829.67" x2="1458.65" y2="1061.90" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="744.27" y1="531.27" x2="924.85" y2="1090.05" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="744.27" y1="531.27" x2="90.00" y2="211.29" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>THE MAN | PERSON | degree 6 | The Man is depicted as a central figure in two distinct yet interconnected narratives. In one scenario, he navigates a desolate landscape while caring for a little girl, highlighting his role as a guardian amidst adversity. This portrayal emphasizes their challenging journey, suggesting themes of survival, protection, and the emotional bond between them as they face the hardships of their barren environment. In another context, The Man engages with Hall Pycroft in the course of an investigatio....</title><circle cx="744.27" cy="531.27" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>NED | PERSON | degree 4 | Ned is the uncle of the speaker and the person who left the inheritance.</title><circle cx="1458.65" cy="1061.90" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MOTHER | PERSON | degree 3 | The speaker&#x27;s mother is referenced as someone who benefits from the financial arrangements made by Mr. Windibank.</title><circle cx="1048.43" cy="829.67" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE LITTLE GIRL | PERSON | degree 2 | A five-year-old girl who is traveling with the man and is worried about her mother and their lack of water and food.</title><circle cx="924.85" cy="1090.05" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>AUCKLAND | GEO | degree 2 | Auckland is a city located in New Zealand, notable for its geographical significance and association with personal narratives. It is mentioned as a location related to the inheritance of the speaker, indicating its importance in familial connections and heritage. Additionally, Auckland is highlighted as the residence of Mary Sutherland&#x27;s uncle, further establishing its relevance in personal histories. Through these descriptions, Auckland emerges not only as a vibrant urban center but also as a ...</title><circle cx="1710.00" cy="1210.00" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. BENDER | PERSON | degree 1 | One of the individuals who succumbed during the harsh conditions of the journey.</title><circle cx="463.31" cy="717.76" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>INDIAN PETE | PERSON | degree 1 | Another person who did not survive during the journey with the man and the little girl.</title><circle cx="918.12" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. MCGREGOR | PERSON | degree 1 | One of the companions of the man and little girl who passed away during their travels.</title><circle cx="584.29" cy="185.36" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JOHNNY HONES | PERSON | degree 1 | Another individual who died during the difficult trek alongside the man and the little girl.</title><circle cx="90.00" cy="211.29" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="764.49" y="535.27" class="label">THE MAN</text><text x="1477.57" y="1065.90" class="label">NED</text><text x="1066.83" y="833.67" class="label">MOTHER</text><text x="1728.40" y="1214.00" class="label">AUCKLAND</text></g>
+</svg>

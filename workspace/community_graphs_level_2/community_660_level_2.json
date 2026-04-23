@@ -1,0 +1,111 @@
+{
+  "community": 660,
+  "level": 2,
+  "parent": 295,
+  "size": 7,
+  "title": "Oberstein, Colonel Walter, and the Bruce-Partington Plans Community",
+  "summary": "The community is centered around the significant figures Oberstein, Colonel Walter, and Young Cadogan West, all entangled in a narrative involving crime, deceit, and the coveted Bruce-Partington plans. The relationships among these entities highlight a complex interplay of criminal motives and tragic outcomes, demonstrating the severe implications of their actions.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "OBERSTEIN",
+      "label": "OBERSTEIN",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "Oberstein is a significant character embroiled in a pivotal transaction concerning the missing Bruce-Partington plans. His involvement indicates a critical role in a larger narrative that revolves around this important set of blueprints. Additionally, Oberstein's character is complex and morally ambiguous, as he has been implicated in criminal activities, notably alongside Colonel Walter. Their relationship is marked by financial transactions and darker deeds, including participation in a murde..."
+    },
+    {
+      "id": "COLONEL WALTER",
+      "label": "COLONEL WALTER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Colonel Walter is the younger brother of Sir James Walter and was involved in questionable acts related to theft and murder."
+    },
+    {
+      "id": "YOUNG CADOGAN WEST",
+      "label": "YOUNG CADOGAN WEST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Young Cadogan West was a character who suspected Colonel Walter and intervened during a theft, ultimately leading to his own death."
+    },
+    {
+      "id": "BRUCE-PARTINGTON PLANS",
+      "label": "BRUCE-PARTINGTON PLANS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Bruce-Partington plans are invaluable secrets related to naval strategy that were sought after in Europe."
+    },
+    {
+      "id": "HÔTEL DU LOUVRE",
+      "label": "HÔTEL DU LOUVRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Hôtel du Louvre in Paris is where letters intended for Oberstein would eventually reach him."
+    },
+    {
+      "id": "WALTER",
+      "label": "WALTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Colonel Walter was imprisoned for his role in the events surrounding the Bruce-Partington plans and died in prison."
+    },
+    {
+      "id": "BRITISH PRISON",
+      "label": "BRITISH PRISON",
+      "type": "ORGANIATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A British prison where Oberstein was imprisoned after being apprehended."
+    }
+  ],
+  "edges": [
+    {
+      "source": "OBERSTEIN",
+      "target": "HÔTEL DU LOUVRE",
+      "weight": 11.0,
+      "description": "Oberstein is associated with the Hôtel du Louvre, as all correspondence intended for him is directed to this prestigious hotel. The Hôtel du Louvre serves as the designated address for Oberstein's communications, indicating that it is the primary means through which he can be contacted. This connection suggests that Oberstein may either reside at or frequently visit the hotel, reflecting its role in facilitating his correspondence and possibly other interactions. The Hôtel du Louvre, known for ..."
+    },
+    {
+      "source": "COLONEL WALTER",
+      "target": "YOUNG CADOGAN WEST",
+      "weight": 9.0,
+      "description": "Colonel Walter's actions in the theft led to a confrontation with Young Cadogan West, resulting in West's death."
+    },
+    {
+      "source": "COLONEL WALTER",
+      "target": "OBERSTEIN",
+      "weight": 8.0,
+      "description": "Colonel Walter collaborated with Oberstein in criminal endeavors featuring theft and murder."
+    },
+    {
+      "source": "YOUNG CADOGAN WEST",
+      "target": "OBERSTEIN",
+      "weight": 7.0,
+      "description": "Young Cadogan West's death was caused by Oberstein during a fatal confrontation."
+    },
+    {
+      "source": "OBERSTEIN",
+      "target": "BRUCE-PARTINGTON PLANS",
+      "weight": 6.0,
+      "description": "Oberstein was involved in transactions concerning the Bruce-Partington plans"
+    },
+    {
+      "source": "WALTER",
+      "target": "BRUCE-PARTINGTON PLANS",
+      "weight": 1.0,
+      "description": "Colonel Walter's imprisonment is directly linked to the events surrounding the Bruce-Partington plans"
+    },
+    {
+      "source": "OBERSTEIN",
+      "target": "BRITISH PRISON",
+      "weight": 1.0,
+      "description": "Oberstein was incarcerated in a British prison as a result of his actions regarding the Bruce-Partington plans"
+    }
+  ]
+}

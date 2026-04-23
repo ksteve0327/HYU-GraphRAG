@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Investigation into Mr. Garcia&#x27;s Murder</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 582 · Original size 4 · Nodes 4 · Edges 3</text>
+  <text x="82" y="160" class="summary">The community centers around the investigation of Mr. Garcia&#x27;s murder, involving key entities such as Mr. Scott Eccles, the servant, Oxshott Common, and Mr. Garcia himself, who was found dead in a significant location. These entities and their relationships h...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="620.91" y1="835.19" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="4.12" /><line x1="1710.00" y1="959.52" x2="620.91" y2="835.19" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="213.03" y1="180.00" x2="620.91" y2="835.19" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /></g>
+  <g><g><title>MR. GARCIA | PERSON | degree 8 | Mr. Garcia is the deceased individual whose murder is currently under investigation. He was found dead on Oxshott Common, a discovery that has prompted a thorough police inquiry into the circumstances surrounding his death. The investigation seeks to uncover details about the events leading to Mr. Garcia&#x27;s demise and any potential suspects involved in the case. His death has raised significant concerns within the community, as authorities work diligently to bring clarity to this tragic incident.</title><circle cx="620.91" cy="835.19" r="15.96" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. SCOTT ECCLES | PERSON | degree 3 | Mr. Scott Eccles is a character involved in the investigation of Mr. Garcia&#x27;s death, who was expected to meet him on the night of the incident.</title><circle cx="1710.00" cy="959.52" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE SERVANT | PERSON | degree 2 | The servant associated with Mr. Garcia is suspected of involvement in the murder as he fled on the same night Mr. Garcia was killed.</title><circle cx="213.03" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OXSHOTT COMMON | GEO | degree 1 | Oxshott Common is a location where Mr. Garcia was found dead, described as a lonely area nearly a mile from his home.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="641.87" y="839.19" class="label">MR. GARCIA</text><text x="1728.40" y="963.52" class="label">MR. SCOTT ECCLES</text></g>
+</svg>

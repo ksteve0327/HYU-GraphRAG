@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DUMB-BELL">
+      <data key="d0">DUMB-BELL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The dumb-bell is a significant piece of evidence in a murder investigation, linked to potential foul play. It was raised from the moat, highlighting its relevance to the case. In the context of this investigation, according to the detective Sherlock Holmes, the missing dumb-bell is considered crucial and needs to be meticulously traced to uncover its connections to the crime. The presence and disappearance of the dumb-bell underscore its importance in piecing together the circumstances surround...</data>
+    </node>
+    <node id="KNIFE">
+      <data key="d0">KNIFE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity in focus is the "KNIFE," which plays a crucial role in the investigation surrounding the murder of Willoughby Smith. A long, deadly knife was discovered at a location some distance away from the victim's body. This find is significant as it contributes to the examination of whether the fatal injuries might have been self-inflicted. The presence of the knife not only raises questions about the possibility of suicide but also indicates a higher level of violence and severity in the cir...</data>
+    </node>
+    <node id="MOAT">
+      <data key="d0">MOAT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The "MOAT" refers to the water body that encircles the Manor House, serving multiple significant roles in the context of a criminal investigation. It acts as a physical barrier that complicates any potential escape routes, particularly in relation to a murder that has occurred in the vicinity. The moat is not merely a decorative feature; it is integral to understanding the suspicious activities that have been observed around the old house. 
+
+Several reports have indicated that the area surround...</data>
+    </node>
+    <node id="BUNDLE">
+      <data key="d0">BUNDLE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The bundle extracted from the moat contains crucial evidence tied to the ongoing investigation and was intentionally hidden.</data>
+    </node>
+    <node id="AMERICAN BOOTS">
+      <data key="d0">AMERICAN BOOTS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A pair of American boots found among the evidence retrieved from the moat, suggesting the presence of an unknown individual.</data>
+    </node>
+    <node id="CLOTHING">
+      <data key="d0">CLOTHING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A set of clothing retrieved from the bundle serves as key evidence, with particular features that suggest its significance to the case.</data>
+    </node>
+    <edge source="DUMB-BELL" target="MOAT">
+      <data key="d5">9.0</data>
+      <data key="d6">The dumb-bell was hidden in the moat, indicating it is a significant piece of evidence related to the investigation</data>
+    </edge>
+    <edge source="DUMB-BELL" target="BUNDLE">
+      <data key="d5">8.0</data>
+      <data key="d6">The dumb-bell is part of the bundle of evidence that was hidden, indicating it is significant for the case</data>
+    </edge>
+    <edge source="DUMB-BELL" target="AMERICAN BOOTS">
+      <data key="d5">6.0</data>
+      <data key="d6">American boots were found alongside the dumb-bell, suggesting they belong to an individual relevant to the investigation</data>
+    </edge>
+    <edge source="KNIFE" target="BUNDLE">
+      <data key="d5">1.0</data>
+      <data key="d6">The knife was displayed alongside other items in the bundle, indicating it is related to the outcomes of the investigation</data>
+    </edge>
+    <edge source="BUNDLE" target="CLOTHING">
+      <data key="d5">7.0</data>
+      <data key="d6">The clothing found in the bundle is integral to the investigation, suggesting connections to the case</data>
+    </edge>
+  </graph>
+</graphml>

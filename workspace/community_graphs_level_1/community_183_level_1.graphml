@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CITY OF THE ELECT">
+      <data key="d0">CITY OF THE ELECT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The City of the Elect is a bustling location where various people converge, including miners and immigrants.</data>
+    </node>
+    <node id="CATTLE">
+      <data key="d0">CATTLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Cattle are integral to various aspects of rural life and have deep historical significance. They are depicted in a scenario where a drove of cattle obstructs the path of Lucy Ferrier during her journey, illustrating the lively and bustling nature of rural activities. This vivid imagery highlights the role cattle play in the everyday life of rural communities, serving as both a source of livelihood and an emblem of pastoral life.
+
+Furthermore, cattle have been a central part of agriculture for m...</data>
+    </node>
+    <node id="CALIFORNIA GOLD FEVER">
+      <data key="d0">CALIFORNIA GOLD FEVER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The California Gold Fever is an event that drives many individuals to travel through the City of the Elect in search of fortune.</data>
+    </node>
+    <node id="IMMIGRANTS">
+      <data key="d0">IMMIGRANTS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Immigrants are individuals who are weary from their long journey and are seen traveling through the City of the Elect, drawn by the opportunities presented by the California Gold Fever.</data>
+    </node>
+    <node id="HERDSMEN">
+      <data key="d0">HERDSMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Herdsmen are wild-looking individuals driving cattle through the streets of the City of the Elect.</data>
+    </node>
+    <edge source="CITY OF THE ELECT" target="CATTLE">
+      <data key="d5">6.0</data>
+      <data key="d6">Cattle contribute to the busy atmosphere of the City of the Elect during the California Gold Fever</data>
+    </edge>
+    <edge source="CITY OF THE ELECT" target="IMMIGRANTS">
+      <data key="d5">5.0</data>
+      <data key="d6">Immigrants are part of the bustling crowd in the City of the Elect seeking fortunes during the California Gold Fever</data>
+    </edge>
+    <edge source="CITY OF THE ELECT" target="CALIFORNIA GOLD FEVER">
+      <data key="d5">1.0</data>
+      <data key="d6">The California Gold Fever is a driving force that influences the activities in the City of the Elect, as many individuals seek to partake in it</data>
+    </edge>
+    <edge source="CATTLE" target="HERDSMEN">
+      <data key="d5">7.0</data>
+      <data key="d6">Herdsmen are responsible for driving the cattle through the streets of the City of the Elect</data>
+    </edge>
+  </graph>
+</graphml>

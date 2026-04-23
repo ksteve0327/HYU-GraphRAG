@@ -1,0 +1,131 @@
+{
+  "community": 643,
+  "level": 2,
+  "parent": 283,
+  "size": 8,
+  "title": "The Disappearance of Neville St. Clair",
+  "summary": "This community revolves around the mysterious disappearance of Neville St. Clair and the entities involved in the investigation, notably Boone, who is under scrutiny for his alleged connection to the case. The web of interactions between St. Clair, Boone, and the investigative authorities paints a complex narrative filled with intrigue and criminal implications.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NEVILLE ST. CLAIR",
+      "label": "NEVILLE ST. CLAIR",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 6,
+      "description": "Neville St. Clair is a character intricately linked to a series of mysterious and criminal events, primarily revolving around his puzzling disappearance. He hails from Lee in Kent, where he is portrayed as a gentleman of considerable means who forged connections within the local community. Married to the daughter of a local brewer, Neville is described as a devoted husband and an affectionate father to his two children, known for his temperate habits.\n\nHowever, the façade of a respectable life ..."
+    },
+    {
+      "id": "BOONE",
+      "label": "BOONE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Boone is a professional beggar who has been charged in connection with the disappearance of Neville St. Clair. His involvement in this case has led to inquiries suggesting potential criminal activity. The circumstances surrounding St. Clair's disappearance have brought Boone under scrutiny, as he has been linked to the incident through various investigative efforts. The nature of Boone's profession as a beggar adds complexity to the case, raising questions about his motives and actions. Overall..."
+    },
+    {
+      "id": "LEE",
+      "label": "LEE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Lee is a geographical location situated in Kent, England. It is notably referenced in connection with Neville St. Clair, a key figure in a mystery investigation. This town is where Neville St. Clair lived and where the incidents surrounding his disappearance unfolded. In the context of this investigation, Sherlock Holmes conducts inquiries in Lee, highlighting its significance in the case.\n\nMoreover, Lee is home to The Cedars, a notable location within this town. The Cedars not only serves as a..."
+    },
+    {
+      "id": "INSPECTOR BARTON",
+      "label": "INSPECTOR BARTON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Inspector Barton is the police officer who led the investigation into the disappearance of Neville St. Clair"
+    },
+    {
+      "id": "CONSTABLES",
+      "label": "CONSTABLES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Constables are police officers who rush up the stairs during the investigation of Neville St. Clair's alleged murder."
+    },
+    {
+      "id": "CAPITAL AND COUNTIES BANK",
+      "label": "CAPITAL AND COUNTIES BANK",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Capital and Counties Bank is a financial institution recognized for its role as an agent for the Duke in matters pertaining to payment discussions. Additionally, this bank is associated with an individual named Neville St. Clair, who holds an account there with a credit balance of £220. This dual role as both an agent of the Duke and a banking institution for personal accounts highlights its significance in financial transactions and connections within the context it operates."
+    },
+    {
+      "id": "CLOTHES",
+      "label": "CLOTHES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Clothes are mentioned as a possible investigative detail, but they do not fit the specified entity types and thus are not included."
+    },
+    {
+      "id": "BOW STREET CELLS",
+      "label": "BOW STREET CELLS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bow Street Cells is a detention center where prisoners are held, including Neville St. Clair and Boone."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BOONE",
+      "target": "NEVILLE ST. CLAIR",
+      "weight": 16.0,
+      "description": "Boone is currently charged in connection with the disappearance of Neville St. Clair, establishing a direct link to this criminal case. Additionally, Boone has been arrested relating to Neville St. Clair's disappearance, further emphasizing the seriousness of the allegations and the ongoing investigation. This situation suggests that Boone may have pivotal information regarding St. Clair's unknown whereabouts."
+    },
+    {
+      "source": "INSPECTOR BARTON",
+      "target": "NEVILLE ST. CLAIR",
+      "weight": 8.0,
+      "description": "Inspector Barton is investigating the case related to Neville St. Clair's disappearance"
+    },
+    {
+      "source": "NEVILLE ST. CLAIR",
+      "target": "BOW STREET CELLS",
+      "weight": 8.0,
+      "description": "Neville St. Clair was found detained in the Bow Street Cells"
+    },
+    {
+      "source": "CONSTABLES",
+      "target": "NEVILLE ST. CLAIR",
+      "weight": 8.0,
+      "description": "Constables rush to apprehend Neville St. Clair, mistaking him for a murderer"
+    },
+    {
+      "source": "NEVILLE ST. CLAIR",
+      "target": "LEE",
+      "weight": 7.0,
+      "description": "Neville St. Clair resides in Lee, where significant events related to his disappearance occurred"
+    },
+    {
+      "source": "INSPECTOR BARTON",
+      "target": "BOONE",
+      "weight": 7.0,
+      "description": "Inspector Barton had Boone arrested for questioning about Neville St. Clair"
+    },
+    {
+      "source": "NEVILLE ST. CLAIR",
+      "target": "BOONE",
+      "weight": 7.0,
+      "description": "Boone is involved in the investigation regarding Neville St. Clair's disappearance"
+    },
+    {
+      "source": "NEVILLE ST. CLAIR",
+      "target": "CAPITAL AND COUNTIES BANK",
+      "weight": 5.0,
+      "description": "Neville St. Clair has a bank account at the Capital and Counties Bank with a significant balance."
+    },
+    {
+      "source": "NEVILLE ST. CLAIR",
+      "target": "CLOTHES",
+      "weight": 1.0,
+      "description": "Neville St. Clair's clothing is relevant to the circumstances of his disappearance and disguise"
+    }
+  ]
+}

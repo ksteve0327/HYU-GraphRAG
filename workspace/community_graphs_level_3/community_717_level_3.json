@@ -1,0 +1,35 @@
+{
+  "community": 717,
+  "level": 3,
+  "parent": 650,
+  "size": 2,
+  "title": "Earl of Maynooth and Australian Colonies",
+  "summary": "This community focuses on the Earl of Maynooth, who served as the governor of one of the Australian Colonies, and his son Ronald Adair. Their relationship highlights the familial and governance connections within the historical context of Australian colonial administration.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "EARL OF MAYNOOTH",
+      "label": "EARL OF MAYNOOTH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Earl of Maynooth was the governor of one of the Australian colonies and father of Ronald Adair."
+    },
+    {
+      "id": "AUSTRALIAN COLONIES",
+      "label": "AUSTRALIAN COLONIES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Australian Colonies are regions governed by the Earl of Maynooth, Ronald Adair's father."
+    }
+  ],
+  "edges": [
+    {
+      "source": "AUSTRALIAN COLONIES",
+      "target": "EARL OF MAYNOOTH",
+      "weight": 1.0,
+      "description": "The Earl of Maynooth served as the governor of one of the Australian Colonies"
+    }
+  ]
+}

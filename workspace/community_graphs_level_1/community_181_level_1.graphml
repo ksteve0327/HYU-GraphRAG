@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOSEPH STANGERSON">
+      <data key="d0">JOSEPH STANGERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">21</data>
+      <data key="d3">9</data>
+      <data key="d4">Joseph Stangerson is a pivotal figure in a murder investigation that Sherlock Holmes is working on. His death marks him as a victim of a series of events related to notable figures in the case, specifically connected to the notorious murderer Jefferson Hope. Stangerson, in addition to Enoch Drebber, is implicated as a victim of Hope's murderous spree. His involvement extends beyond being merely a victim; he is also noted as a young Mormon who was competing for the affection of Lucy.
+
+Profession...</data>
+    </node>
+    <node id="ENOCH DREBBER">
+      <data key="d0">ENOCH DREBBER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Enoch Drebber is a pivotal character who embodies themes of accountability and consequence. He is confronted by the speaker, who attributes significant responsibility for the tragic fate of Lucy Ferrier to Drebber. This confrontation highlights Drebber's central role in the events that led to Lucy's demise, indicating a deep moral implication associated with his actions.
+
+Additionally, Enoch Drebber is noted as a murder victim, which adds an intricate layer to his character. Prior to his death,...</data>
+    </node>
+    <node id="CLEVELAND">
+      <data key="d0">CLEVELAND</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">5</data>
+      <data key="d4">Cleveland is a city that plays a significant role in a series of events surrounding a murder investigation. It is the location where inquiries related to the murder of Enoch J. Drebber were directed, highlighting its importance in the criminal narrative. Cleveland is mentioned in a telegram that contains a message pertaining to Joseph Stangerson, suggesting a connection between these individuals and events unfolding within the city.
+
+Additionally, Cleveland serves as the backdrop where Jefferso...</data>
+    </node>
+    <node id="BLOOD">
+      <data key="d0">BLOOD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">6</data>
+      <data key="d4">The entity "BLOOD" is explored in various significant contexts, reflecting both its literal and metaphorical implications in crime and investigation narratives. 
+
+Drawing blood encompasses both emotional and narrative weight, serving as a powerful symbol throughout the descriptions. Notably, blood found in a zinc pail under the sink is critical to an investigation, hinting at foul play that necessitates further inquiry. Furthermore, the presence of blood from a mother and child starkly highligh...</data>
+    </node>
+    <node id="ENOC J. DREBBER">
+      <data key="d0">ENOC J. DREBBER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Enoch J. Drebber was a murdered man whose features bespoke vice of a malignant type, sparking investigation and discussion among the characters.</data>
+    </node>
+    <node id="THE BODY">
+      <data key="d0">THE BODY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The body refers to the unfortunate baronet whose death is central to the investigation carried out by Sherlock Holmes</data>
+    </node>
+    <node id="ROMANTIC FEUD">
+      <data key="d0">ROMANTIC FEUD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The romantic feud refers to the longstanding rivalry related to love, which is associated with the murders of Drebber and Stangerson involving Jefferson Hope.</data>
+    </node>
+    <node id="LADDER">
+      <data key="d0">LADDER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The ladder was positioned against the hotel window and is associated with the suspect's escape after the murder of Joseph Stangerson.</data>
+    </node>
+    <node id="BLOOD-STAINED WATER">
+      <data key="d0">BLOOD-STAINED WATER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The blood-stained water is evidence found at the crime scene that indicates the presence of the murderer.&lt;/entity_description&gt;</data>
+    </node>
+    <node id="MORMONISM">
+      <data key="d0">MORMONISM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mormonism plays a role in the romantic feud that led to the murders of Drebber and Stangerson.</data>
+    </node>
+    <node id="HANDKERCHIEF">
+      <data key="d0">HANDKERCHIEF</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The handkerchief is used by the narrator in an attempt to stop the bleeding from their wounded thumb following an injury.</data>
+    </node>
+    <edge source="JOSEPH STANGERSON" target="BLOOD">
+      <data key="d5">9.0</data>
+      <data key="d6">The blood found at the scene is direct evidence of the murder of Joseph Stangerson.</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="CLEVELAND">
+      <data key="d5">8.0</data>
+      <data key="d6">Joseph Stangerson was the recipient of a telegram from Cleveland, which pertained to an important message related to his circumstances prior to his death. This communication implies that there was a significant connection between Stangerson and Cleveland, indicating that the events surrounding his demise were tied to this location. Additionally, Stangerson's association with E. J. Drebber hints at a deeper relationship that may involve both individuals’ ties to Cleveland, as inquiries regarding...</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="BLOOD-STAINED WATER">
+      <data key="d5">8.0</data>
+      <data key="d6">The blood-stained water found indicates that the murderer was present at the scene after the murder of Joseph Stangerson.</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="LADDER">
+      <data key="d5">1.0</data>
+      <data key="d6">The ladder was used by the suspect to escape after murdering Joseph Stangerson.</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="MORMONISM">
+      <data key="d5">1.0</data>
+      <data key="d6">The feud involving Mormonism is linked to the motivations behind the murders of Drebber and Stangerson</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="ROMANTIC FEUD">
+      <data key="d5">1.0</data>
+      <data key="d6">Joseph Stangerson is involved in a romantic feud that is linked to his murder along with Enoch Drebber</data>
+    </edge>
+    <edge source="ENOCH DREBBER" target="ROMANTIC FEUD">
+      <data key="d5">8.0</data>
+      <data key="d6">Enoch Drebber is involved in a romantic feud that led to his murder, connected with Jefferson Hope</data>
+    </edge>
+    <edge source="ENOCH DREBBER" target="CLEVELAND">
+      <data key="d5">7.0</data>
+      <data key="d6">An enquiry about Enoch Drebber was communicated to the police in Cleveland</data>
+    </edge>
+    <edge source="CLEVELAND" target="ENOC J. DREBBER">
+      <data key="d5">8.0</data>
+      <data key="d6">Cleveland is noted as the place associated with the murdered man Enoch J. Drebber</data>
+    </edge>
+    <edge source="BLOOD" target="THE BODY">
+      <data key="d5">9.0</data>
+      <data key="d6">The blood found on the chair is directly related to the body of the deceased Sir, providing evidence in the case</data>
+    </edge>
+    <edge source="BLOOD" target="HANDKERCHIEF">
+      <data key="d5">6.0</data>
+      <data key="d6">The handkerchief was used to help control the bleeding from the wound on the narrator's hand</data>
+    </edge>
+  </graph>
+</graphml>

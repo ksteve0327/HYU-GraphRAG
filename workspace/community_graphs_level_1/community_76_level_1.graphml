@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR EUSTACE">
+      <data key="d0">SIR EUSTACE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Sir Eustace is a pivotal character associated with a specific investigation undertaken by Holmes. He is believed to be deceased, and it is his death that triggers the unfolding events central to the case. Specifically, Sir Eustace's demise is directly linked to an incident involving a burglary at Abbey Grange, which becomes the focal point of Holmes's inquiries. Thus, Sir Eustace's status as a deceased individual not only establishes his significance in the narrative but also sets the stage for...</data>
+    </node>
+    <node id="BRACKENSTALL">
+      <data key="d0">BRACKENSTALL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lady Brackenstall is a character who witnessed the burglar drinking from three glasses and was involved in the investigation surrounding the death of Sir Eustace.</data>
+    </node>
+    <node id="LEWISHAM GANG">
+      <data key="d0">LEWISHAM GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Lewisham Gang refers to a group of burglars believed to be responsible for the crime connected to Sir Eustace.</data>
+    </node>
+    <edge source="SIR EUSTACE" target="BRACKENSTALL">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Brackenstall is tied to Sir Eustace as she witnessed the events surrounding his death and was deeply affected by it.</data>
+    </edge>
+    <edge source="SIR EUSTACE" target="LEWISHAM GANG">
+      <data key="d5">6.0</data>
+      <data key="d6">The Lewisham Gang is suspected of being involved in the crime that has affected Sir Eustace</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,105 @@
+{
+  "community": 532,
+  "level": 2,
+  "parent": 203,
+  "size": 7,
+  "title": "Duke's Mystery: The Disappearance of Lord Saltire",
+  "summary": "The community is centered around the Duke of Holdernesse and the troubling circumstances surrounding the disappearance of his ten-year-old son, Lord Saltire. Key figures in this community include the Duchess, who is navigating the emotional turmoil of the situation, and Sherlock Holmes, who is investigating the matter. The relationships between these entities portray a narrative of aristocratic duty, familial distress, and the quest for truth amidst scandal.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "DUKE",
+      "label": "DUKE",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 8,
+      "description": "The Duke is a nobleman of prominent status, recognized for his tall and stately figure, distinguished by his red beard and commanding presence. He is currently embroiled in a distressing situation concerning the disappearance of his son, James Wilder, and the troubling actions of another son, Lord Saltire. As a devoted father, the Duke seeks to bring Lord Saltire back home from the Fighting Cock Inn, aiming to mitigate the scandal that has arisen from his sons' behaviors.\n\nDeeply affected by th..."
+    },
+    {
+      "id": "LORD SALTIRE",
+      "label": "LORD SALTIRE",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Lord Saltire, known by his first name Arthur, is the ten-year-old son and legitimate heir of the Duke of Holdernesse. He was initially committed to the Priory School, a decision made by his family. However, shortly after his arrival at the school, Lord Saltire went missing, prompting significant concern from his family and drawing the attention of notable figures, including Sherlock Holmes. \n\nAs the young master of the household, Lord Saltire's disappearance became a pressing issue, with the Du..."
+    },
+    {
+      "id": "DUCHESS",
+      "label": "DUCHESS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Duchess is a noblewoman closely tied to a significant storyline, particularly regarding a family crisis marked by the disappearance of her son. In her role, she is depicted as a complex character navigating the challenges that arise from her personal and familial circumstances. As the wife of the Duke, she plays a pivotal role in the dynamics of their relationship, which becomes a focal point after the departure of James Wilder. The narrative encourages the Duke to resume his relationship w..."
+    },
+    {
+      "id": "FIGHTING COCK INN",
+      "label": "FIGHTING COCK INN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Fighting Cock Inn is a location mentioned where the Duke's son was allegedly last seen, situated about two miles from the Duke's park gate."
+    },
+    {
+      "id": "MAY 1ST",
+      "label": "MAY 1ST",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "May 1st is the date when Lord Saltire arrived at the Priory School at the beginning of the summer term."
+    },
+    {
+      "id": "MAY 13TH",
+      "label": "MAY 13TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "May 13th is the date when Lord Saltire was last seen before his disappearance."
+    },
+    {
+      "id": "CHEQUE",
+      "label": "CHEQUE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cheque is a monetary transaction involving payment for the reward offered by the Duke to Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DUKE",
+      "target": "LORD SALTIRE",
+      "weight": 22.0,
+      "description": "The Duke is a protective father who is deeply concerned for the well-being of his son, Lord Saltire. Amidst a looming threat of kidnapping, the Duke's primary objective is to ensure Lord Saltire's safety. Recently, it was revealed by Holmes that Lord Saltire has been located, prompting the Duke to intensify his efforts in bringing his son home. The Duke's desire to secure Lord Saltire's safe return from the Fighting Cock Inn highlights his dedication to his son's welfare and his proactive stanc..."
+    },
+    {
+      "source": "DUKE",
+      "target": "FIGHTING COCK INN",
+      "weight": 7.0,
+      "description": "The Duke intends for the carriage to go to the Fighting Cock Inn to retrieve Lord Saltire."
+    },
+    {
+      "source": "DUKE",
+      "target": "DUCHESS",
+      "weight": 6.0,
+      "description": "The Duke is advised to make amends with the Duchess regarding their interrupted relations."
+    },
+    {
+      "source": "LORD SALTIRE",
+      "target": "MAY 1ST",
+      "weight": 3.0,
+      "description": "Lord Saltire's arrival at the Priory School marks the beginning of a critical period that culminates in his disappearance."
+    },
+    {
+      "source": "LORD SALTIRE",
+      "target": "MAY 13TH",
+      "weight": 2.0,
+      "description": "May 13th is significant as it is the last date Lord Saltire was seen, marking an important event in the narrative of his disappearance."
+    },
+    {
+      "source": "DUKE",
+      "target": "CHEQUE",
+      "weight": 1.0,
+      "description": "The Duke prepares a cheque as payment to Sherlock Holmes for his investigative services and the information he provides about his son."
+    }
+  ]
+}

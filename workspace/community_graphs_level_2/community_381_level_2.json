@@ -1,0 +1,91 @@
+{
+  "community": 381,
+  "level": 2,
+  "parent": 114,
+  "size": 6,
+  "title": "Mr. Holder and the Coronets' Dilemma",
+  "summary": "The community is anchored by Mr. Holder, whose life is intertwined with a stolen coronet, his familial relations, and the quest for justice assisted by Sherlock Holmes. The primary entities highlight the emotional and investigative dimensions surrounding the theft, emphasizing familial ties and moral complexities.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MR. HOLDER",
+      "label": "MR. HOLDER",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 5,
+      "description": "Mr. Holder is a prominent banker who becomes embroiled in a mysterious case involving the theft of a coronet, prompting him to seek the expertise of the renowned detective Sherlock Holmes. He is characterized by a deep concern for his family and the safety of his son, whom he suspects may be implicated in the crime. As a father figure, Mr. Holder is also the father of Mary Holder, a character whose recent departure adds to his distress and highlights the troubling times the family is facing.\n\nT..."
+    },
+    {
+      "id": "CORONET",
+      "label": "CORONET",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 6,
+      "description": "The \"CORONET\" is a significant national treasure that plays a crucial role in a narrative filled with intrigue and conflict. This valuable item has been damaged, and notably, three gems are missing from it, leading to a central conflict in the storyline. The coronet serves as the focus of a struggle between two characters, Arthur and Sir George, around whom the story revolves.\n\nAs a precious piece of jewelry, the coronet is not just a symbol of wealth, but also an item that incites suspicion, p..."
+    },
+    {
+      "id": "FAIRBANK",
+      "label": "FAIRBANK",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Fairbank is the modest residence of the great financier, Mr. Holder, located a little back from the road."
+    },
+    {
+      "id": "GEMS",
+      "label": "GEMS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "GEMS refers to the valuable stones that were stolen from a coronet, which are at the center of an ongoing investigation. These gems are not only significant due to their monetary worth but also play a crucial role in the various financial transactions related to the theft. The focus of the inquiry revolves around these precious stones, as they are integral to understanding both the criminal act of theft and the broader implications of the financial dealings associated with the incident. The inv..."
+    },
+    {
+      "id": "THE CORONET",
+      "label": "THE CORONET",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Coronet is a stolen piece of jewelry that plays a pivotal role in the narrative, serving as the focal point of a central conflict. Specifically, it is identified as a diadem, which adds to its significance both as an object of value and as a symbol within the story. The theft of The Coronet leads to serious implications, particularly as Arthur, a character in the narrative, finds himself accused of committing this crime. This accusation not only propels the plot forward but also invites an ..."
+    },
+    {
+      "id": "MISS HOLDER",
+      "label": "MISS HOLDER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Miss Holder is Mr. Holder's relative who shares his concerns regarding the dark business that occurred in their house."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CORONET",
+      "target": "MR. HOLDER",
+      "weight": 9.0,
+      "description": "The coronet is the key element in the case involving Mr. Holder's accusations against his son"
+    },
+    {
+      "source": "GEMS",
+      "target": "CORONET",
+      "weight": 9.0,
+      "description": "The gems are part of the coronet that was stolen, central to the accusations against Arthur"
+    },
+    {
+      "source": "FAIRBANK",
+      "target": "MR. HOLDER",
+      "weight": 5.0,
+      "description": "Fairbank is Mr. Holder's residence, where significant discussions regarding the case take place"
+    },
+    {
+      "source": "MISS HOLDER",
+      "target": "MR. HOLDER",
+      "weight": 5.0,
+      "description": "Miss Holder is related to Mr. Holder and shares his concerns about the events that transpired in their home."
+    },
+    {
+      "source": "MR. HOLDER",
+      "target": "THE CORONET",
+      "weight": 1.0,
+      "description": "Mr. Holder is the owner of the coronet that was stolen, which is the central focus of the investigation."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 154,
+  "level": 1,
+  "parent": 13,
+  "size": 5,
+  "title": "Investigation of Mr. Blessington's Death",
+  "summary": "The community revolves around the investigation of Mr. Blessington's mysterious death, involving key entities such as Dr. Trevelyan, Sherlock Holmes, and the evidence collected, including cigar ends and a significant black box. The relationships among these entities contribute to unraveling the circumstances surrounding Blessington's untimely demise.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DR. TREVELYAN",
+      "label": "DR. TREVELYAN",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 5,
+      "description": "Dr. Trevelyan is a significant character involved in the investigation surrounding the mysterious death of Mr. Blessington. He is depicted as a physician who plays a critical role in the narrative by accompanying renowned detective Sherlock Holmes and Lanner to the crime scene to provide vital insights regarding the circumstances of Blessington's demise. Throughout the unfolding of the case, Dr. Trevelyan engages in discussions with Holmes, expressing his confusion regarding the perplexing even..."
+    },
+    {
+      "id": "MR. BLESSINGTON",
+      "label": "MR. BLESSINGTON",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mr. Blessington is a resident patient who demonstrates significant signs of anxiety, panic, and fear. His distress primarily stems from the unsettling discovery of unknown footprints in his room, which has heightened his feelings of intrusion and vulnerability. Concerned about the possibility of someone entering his personal space, Mr. Blessington actively seeks assistance from Sherlock Holmes, hoping to alleviate his fears and uncover the mystery behind the footprints. His situation highlights..."
+    },
+    {
+      "id": "WAITING-ROOM",
+      "label": "WAITING-ROOM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The waiting-room is where Dr. Trevelyan and Holmes encounter the aftermath of Blessington's death."
+    },
+    {
+      "id": "CIGARS",
+      "label": "CIGARS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The discovery of cigar ends in the fireplace becomes a clue during the investigation into Blessington's death."
+    },
+    {
+      "id": "BLACK BOX",
+      "label": "BLACK BOX",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The black box mentioned by Mr. Blessington symbolizes his wealth, which he fears losing due to the intrusion."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. TREVELYAN",
+      "target": "MR. BLESSINGTON",
+      "weight": 7.0,
+      "description": "Dr. Trevelyan is there to assist Mr. Blessington, who is troubled by the intrusion into his rooms"
+    },
+    {
+      "source": "DR. TREVELYAN",
+      "target": "WAITING-ROOM",
+      "weight": 6.0,
+      "description": "Dr. Trevelyan interacts with Holmes and Watson in the waiting-room where the investigation unfolds"
+    },
+    {
+      "source": "DR. TREVELYAN",
+      "target": "CIGARS",
+      "weight": 5.0,
+      "description": "Dr. Trevelyan notes evidence of cigar smoking which may relate to the events leading to Blessington's death"
+    },
+    {
+      "source": "MR. BLESSINGTON",
+      "target": "BLACK BOX",
+      "weight": 1.0,
+      "description": "Mr. Blessington emphasizes the importance of the black box, as it contains his life's savings and the intrusion threatens it"
+    }
+  ]
+}

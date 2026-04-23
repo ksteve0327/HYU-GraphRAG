@@ -1,0 +1,231 @@
+{
+  "community": 186,
+  "level": 1,
+  "parent": 18,
+  "size": 16,
+  "title": "Garrideb Estate and Legal Intrigue",
+  "summary": "The community centers around Nathan Garrideb, who is embroiled in a complex legal matter regarding the will of Alexander Hamilton Garrideb. Key relationships involve legal obligations to find two other men sharing the 'Garrideb' name, interactions with an American gentleman for business dealings, and various auction houses that play roles in Nathan's obsession with collecting specimens. The community illustrates the intersections of eccentric interests, legal challenges, and interpersonal dynamics in a narrative steeped in mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NATHAN GARRIDEB",
+      "label": "NATHAN GARRIDEB",
+      "type": "PERSON",
+      "degree": 19,
+      "frequency": 6,
+      "description": "Nathan Garrideb is a notable character entangled in a complex legal matter concerning the will of Alexander Hamilton Garrideb. His peculiar situation draws the attention of the renowned detectives Sherlock Holmes and Dr. Watson, who are conducting an investigation at his apartment, which may hold connections to a larger criminal scheme. \n\nNathan is characterized by his eccentric appearance and demeanor, which adds to the intrigue of his character. He is depicted as a collector with a keen fasci..."
+    },
+    {
+      "id": "ALEXANDER HAMILTON GARRIDEB",
+      "label": "ALEXANDER HAMILTON GARRIDEB",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alexander Hamilton Garrideb is a deceased individual who made his fortune in real estate and established a will that requires three men with his name to inherit his wealth."
+    },
+    {
+      "id": "HOWARD GARRIDEB",
+      "label": "HOWARD GARRIDEB",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Howard Garrideb is mentioned as a constructor of agricultural machinery, associated with Nathan Garrideb's dealings in the narrative."
+    },
+    {
+      "id": "KANSAS",
+      "label": "KANSAS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Kansas is a state in the United States where Alexander Hamilton Garrideb's will was filed and where significant events unfolded regarding his legacy."
+    },
+    {
+      "id": "LITTLE RYDER STREET",
+      "label": "LITTLE RYDER STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Little Ryder Street is a location in London, indicating a specific area where a client resides."
+    },
+    {
+      "id": "AMERICAN GENTLEMAN",
+      "label": "AMERICAN GENTLEMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unnamed American gentleman who is involved in a business transaction with Nathan Garrideb regarding the acquisition of an estate in America and a large sum of money."
+    },
+    {
+      "id": "SOTHEBY'S",
+      "label": "SOTHEBY'S",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sotheby's is an auction house where Nathan Garrideb occasionally drives to and is known for selling valuable collections."
+    },
+    {
+      "id": "CHRISTIE'S",
+      "label": "CHRISTIE'S",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Christie's is an auction house similar to Sotheby's where Nathan Garrideb occasionally drives to during his rare outings."
+    },
+    {
+      "id": "ANATOMICAL SPECIMENS",
+      "label": "ANATOMICAL SPECIMENS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Anatomical specimens are part of Nathan Garrideb's collection, illustrating his studies in anatomy and biology."
+    },
+    {
+      "id": "BUTTERFLIES",
+      "label": "BUTTERFLIES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Butterflies are included in Nathan Garrideb's collection and reflect his interest in entomology."
+    },
+    {
+      "id": "MOTHS",
+      "label": "MOTHS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moths are part of Nathan Garrideb's collection, indicating his engagement with entomological studies."
+    },
+    {
+      "id": "PLASTER SKULLS",
+      "label": "PLASTER SKULLS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Plaster skulls labeled with names like \"Neanderthal,\" \"Heidelberg,\" and \"Cro-Magnon\" are part of Nathan Garrideb's collection, showcasing his interest in human evolution."
+    },
+    {
+      "id": "GARRIDEB ESTATE",
+      "label": "GARRIDEB ESTATE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Garrideb estate represents a potential acquisition that Nathan Garrideb is discussing with the American gentleman related to his collection."
+    },
+    {
+      "id": "GROSVENOR BUILDINGS",
+      "label": "GROSVENOR BUILDINGS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Grosvenor Buildings is the location where Howard Garrideb operates, linked to the agricultural machinery business."
+    },
+    {
+      "id": "AMERICAN LAWYER",
+      "label": "AMERICAN LAWYER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unspecified American lawyer has a role in facilitating communication and negotiations regarding Nathan Garrideb's business."
+    },
+    {
+      "id": "MRS. SAUNDERS",
+      "label": "MRS. SAUNDERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Saunders is a character referenced in relation to a house-agent inquiry.\""
+    }
+  ],
+  "edges": [
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "ALEXANDER HAMILTON GARRIDEB",
+      "weight": 8.0,
+      "description": "Nathan Garrideb seeks to fulfill the conditions of Alexander Hamilton Garrideb's will by finding two other men with the surname Garrideb"
+    },
+    {
+      "source": "KANSAS",
+      "target": "ALEXANDER HAMILTON GARRIDEB",
+      "weight": 6.0,
+      "description": "Kansas is significant as the location where Alexander Hamilton Garrideb’s will was filed and is central to the legal matter regarding his estate."
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "AMERICAN GENTLEMAN",
+      "weight": 6.0,
+      "description": "Nathan Garrideb is interacting with an American gentleman regarding the potential sale of an estate and financial matters"
+    },
+    {
+      "source": "HOWARD GARRIDEB",
+      "target": "NATHAN GARRIDEB",
+      "weight": 6.0,
+      "description": "Howard Garrideb is the person whose business dealings Nathan Garrideb is interested in pursuing"
+    },
+    {
+      "source": "MRS. SAUNDERS",
+      "target": "NATHAN GARRIDEB",
+      "weight": 6.0,
+      "description": "Mrs. Saunders facilitates Nathan Garrideb's access to his collection and assists in his dealings"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "AMERICAN LAWYER",
+      "weight": 5.0,
+      "description": "The American lawyer communicates important information regarding Nathan Garrideb's business acquisition"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "ANATOMICAL SPECIMENS",
+      "weight": 4.0,
+      "description": "Garrideb's collection includes anatomical specimens, which indicate his studies in various scientific fields"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "BUTTERFLIES",
+      "weight": 4.0,
+      "description": "Garrideb collects butterflies, indicating an interest in entomology"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "MOTHS",
+      "weight": 4.0,
+      "description": "Garrideb collects moths, indicating an interest in entomology"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "PLASTER SKULLS",
+      "weight": 4.0,
+      "description": "Garrideb's collection of plaster skulls illustrates his interest in anthropology and human evolution"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "SOTHEBY'S",
+      "weight": 3.0,
+      "description": "Nathan Garrideb has mentioned visiting Sotheby's, indicating his involvement in the collection of specimens"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "LITTLE RYDER STREET",
+      "weight": 1.0,
+      "description": "Nathan Garrideb lives on Little Ryder Street, specifying his residence within London."
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "CHRISTIE'S",
+      "weight": 1.0,
+      "description": "Nathan Garrideb has also mentioned visiting Christie's, indicating his involvement in the collection of specimens"
+    },
+    {
+      "source": "NATHAN GARRIDEB",
+      "target": "GARRIDEB ESTATE",
+      "weight": 1.0,
+      "description": "The Garrideb estate is a focal point of discussion related to the acquisition and financial transaction Nathan Garrideb is considering"
+    },
+    {
+      "source": "HOWARD GARRIDEB",
+      "target": "GROSVENOR BUILDINGS",
+      "weight": 1.0,
+      "description": "Howard Garrideb operates his agricultural machinery business from Grosvenor Buildings"
+    }
+  ]
+}

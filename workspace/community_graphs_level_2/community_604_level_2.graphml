@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. MARKER">
+      <data key="d0">MRS. MARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">5</data>
+      <data key="d4">Mrs. Marker is an elderly housekeeper who has been employed at Yoxley Old Place since Professor Coram's arrival. Her long-standing relationship with the professor highlights her loyalty and commitment to her role. As the housekeeper, she plays a crucial part in maintaining the household, particularly the study, which is central to the investigation being conducted there.
+
+During a significant incident involving the death of Willoughby Smith, Mrs. Marker was one of the first individuals to arriv...</data>
+    </node>
+    <node id="THE PROFESSOR">
+      <data key="d0">THE PROFESSOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">The Professor is a significant character associated with the investigation surrounding Willoughby Smith's death. He is the owner of a remarkable-looking house that contains crucial evidence pertaining to the case, specifically linked to the circumstances of Smith's demise. The Professor is depicted as having piercing dark eyes and white hair, coupled with a notable tobacco habit, which adds to his distinctive presence.
+
+In addition to his striking appearance, The Professor has been exhibiting p...</data>
+    </node>
+    <node id="BOHEMIA">
+      <data key="d0">BOHEMIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Bohemia is a historical and geographical entity with multiple noteworthy associations. Primarily, it is a kingdom referenced in literature, specifically in connection with a royal scandal involving a character named Irene Adler and the king. This fictional portrayal highlights Bohemia's significance in narrative contexts, particularly in tales of romance and intrigue.
+
+In a broader geographical sense, Bohemia is a region located in the Czech Republic, renowned for its rich cultural history and ...</data>
+    </node>
+    <edge source="MRS. MARKER" target="THE PROFESSOR">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. Marker works in the house of the Professor, and her role as a housekeeper connects her directly to the events surrounding the Professor</data>
+    </edge>
+    <edge source="THE PROFESSOR" target="BOHEMIA">
+      <data key="d5">5.0</data>
+      <data key="d6">The professor's drug habits and behavior have ties to his past in Bohemia.</data>
+    </edge>
+  </graph>
+</graphml>

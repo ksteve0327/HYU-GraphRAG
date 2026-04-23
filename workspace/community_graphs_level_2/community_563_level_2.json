@@ -1,0 +1,199 @@
+{
+  "community": 563,
+  "level": 2,
+  "parent": 221,
+  "size": 12,
+  "title": "Baskerville Community: Sir Henry and the Mystery",
+  "summary": "This community centers around Sir Henry Baskerville, who is intertwined with a network of characters and events that raise themes of danger, intrigue, and emotional conflict. Key entities include the Stapletons, the unknown woman, and the convict, all contributing to both personal and supernatural tensions surrounding Baskerville Hall and its legacy.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SIR HENRY",
+      "label": "SIR HENRY",
+      "type": "PERSON",
+      "degree": 47,
+      "frequency": 33,
+      "description": "Sir Henry is a prominent character and the new baronet of the Baskerville family, deeply embroiled in a complex web of mystery and danger associated with his ancestral home, Baskerville Hall. He returns to his estate filled with unease and a sense of foreboding, largely due to the infamous legend of the Hound of the Baskervilles, which has been intertwined with his family's legacy. Concerned for his safety, Sir Henry grapples with both supernatural fears and tangible threats from dangerous indi..."
+    },
+    {
+      "id": "THE MOOR",
+      "label": "THE MOOR",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "The Moor is a pivotal geographical area central to the narrative, particularly regarding the character Selden, who is believed to be in hiding there. This region is marked by its bleak, cold, and shelterless landscape, which adds an atmosphere of desolation and intrigue to the story. The harsh environment of the moor serves as both a physical setting and a metaphorical backdrop for significant thoughts and imaginings that arise during the investigation.\n\nThe danger posed by Selden's presence in..."
+    },
+    {
+      "id": "CONVICT",
+      "label": "CONVICT",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The convict is a pivotal character within the narrative, playing a crucial role in the unfolding events. Initially, he is depicted as a figure being pursued by Sir Henry and another character, navigating through the expansive moor landscape in an attempt to escape. This pursuit establishes a tense atmosphere, heightening the stakes surrounding the convict's fate.\n\nHowever, the convict's significance extends beyond the immediate chase. He is also described as a deceased character whose death has..."
+    },
+    {
+      "id": "UNKNOWN WOMAN",
+      "label": "UNKNOWN WOMAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unnamed woman is the object of Sir Henry's affections, evoking strong emotions from both Sir Henry and her brother."
+    },
+    {
+      "id": "UNKNOWN BROTHER",
+      "label": "UNKNOWN BROTHER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unnamed brother of the woman who opposes Sir Henry's attentions toward her, displaying anger and hostility during their encounter."
+    },
+    {
+      "id": "COUNTY",
+      "label": "COUNTY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The county serves as the geographical location where Sir Henry experiences his romantic dilemmas and interactions with the unknown woman and her brother."
+    },
+    {
+      "id": "STAPLETONS",
+      "label": "STAPLETONS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Stapletons are individuals referenced in the narrative, potentially linked to the unfolding events surrounding the mysteries and tensions present."
+    },
+    {
+      "id": "TOR",
+      "label": "TOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The tor is the jagged granite pinnacle mentioned in the text, playing a mysterious role in the narrative.\""
+    },
+    {
+      "id": "SOUTH AFRICAN GOLD",
+      "label": "SOUTH AFRICAN GOLD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "South African gold refers to the wealth that Sir Charles Baskerville received from South Africa, influencing the current state of Baskerville Hall."
+    },
+    {
+      "id": "FAMILY",
+      "label": "FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The family referred to is the Baskerville family who has lived in Baskerville Hall for five hundred years"
+    },
+    {
+      "id": "CHAPTER XIII",
+      "label": "CHAPTER XIII",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Chapter XIII captures the ongoing investigation led by Holmes and Watson as they confront the details around Selden's death."
+    },
+    {
+      "id": "LES HUGUENOTS",
+      "label": "LES HUGUENOTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Les Huguenots is an opera for which Watson and Henry plan to attend, signaling a desire to unwind after their stressful experiences."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR HENRY",
+      "target": "CONVICT",
+      "weight": 14.0,
+      "description": "Sir Henry is engaged in the pursuit of a convict, demonstrating his active role in the narrative alongside his companion, Watson. This pursuit signifies a direct relationship between Sir Henry's actions and the convict's character, indicating an intense focus on capturing or confronting the convict in their journey. Both Sir Henry and Watson's relentless chase highlights the significance of their actions within the storyline, driving the plot forward through their determination and commitment t..."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "FAMILY",
+      "weight": 9.0,
+      "description": "Sir Henry is a member of the Baskerville family who has a long-standing history with Baskerville Hall"
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "THE MOOR",
+      "weight": 9.0,
+      "description": "Sir Henry decides to search the Moor to capture Selden, indicating his intent to address the threat posed by the convict."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "UNKNOWN WOMAN",
+      "weight": 8.0,
+      "description": "Sir Henry is in love with the unknown woman and wishes to marry her, expressing his feelings directly despite opposition from her brother."
+    },
+    {
+      "source": "UNKNOWN BROTHER",
+      "target": "SIR HENRY",
+      "weight": 7.0,
+      "description": "The unknown brother exhibits hostility towards Sir Henry for his romantic interest in his sister, which suggests a protective nature."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "STAPLETONS",
+      "weight": 5.0,
+      "description": "Sir Henry is familiar with the Stapletons, indicating a relationship based on shared knowledge of the events occurring in the story."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "TOR",
+      "weight": 5.0,
+      "description": "Sir Henry observes the figure on the tor while chasing the convict, highlighting the tor's significance in the narrative"
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "LES HUGUENOTS",
+      "weight": 5.0,
+      "description": "Sir Henry plans to attend the opera Les Huguenots with Dr. Watson, indicating a desire to engage in more normal and pleasant activities."
+    },
+    {
+      "source": "UNKNOWN WOMAN",
+      "target": "COUNTY",
+      "weight": 3.0,
+      "description": "The unknown woman is a resident of the county where the events surrounding her relationship with Sir Henry unfold."
+    },
+    {
+      "source": "UNKNOWN BROTHER",
+      "target": "COUNTY",
+      "weight": 3.0,
+      "description": "The unknown brother also resides in the county, suggesting that he is involved in local societal dynamics concerning his sister and Sir Henry."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "SOUTH AFRICAN GOLD",
+      "weight": 1.0,
+      "description": "Sir Henry’s renovation efforts at Baskerville Hall have been financially supported by the wealth obtained from South African gold."
+    },
+    {
+      "source": "UNKNOWN WOMAN",
+      "target": "UNKNOWN BROTHER",
+      "weight": 1.0,
+      "description": "The unknown woman is the sister of the unknown brother, indicating a familial relationship and the reason for the brother's protective behavior."
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "COUNTY",
+      "weight": 1.0,
+      "description": "Sir Henry is a baronet within the county and experiences personal conflict related to societal expectations and love interests there."
+    },
+    {
+      "source": "CONVICT",
+      "target": "TOR",
+      "weight": 1.0,
+      "description": "The convict's escape takes him away from the tor, indicating the area is a part of his flight"
+    },
+    {
+      "source": "SIR HENRY",
+      "target": "CHAPTER XIII",
+      "weight": 1.0,
+      "description": "Chapter XIII provides key insights into Sir Henry's circumstances and ongoing investigation."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Agra and Its Crucial Role in the Great Mutiny</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 544 · Original size 7 · Nodes 7 · Edges 7</text>
+  <text x="82" y="160" class="summary">The community surrounding Agra consists of key entities involved in the events of the Great Mutiny, notably figures such as Mr. Abelwhite and Dawson, as well as significant locations like Agra, Cawnpore, and Lucknow. These entities are interconnected through ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="581.30" y1="521.15" x2="292.10" y2="671.92" stroke="rgba(148,163,184,0.42)" stroke-width="3.61" /><line x1="528.51" y1="232.49" x2="581.30" y2="521.15" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="581.30" y1="521.15" x2="1075.39" y2="682.11" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="90.00" y1="297.34" x2="581.30" y2="521.15" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="528.51" y1="232.49" x2="90.00" y2="297.34" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="581.30" y1="521.15" x2="248.73" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="581.30" y1="521.15" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>AGRA | GEO | degree 11 | AGRA is a city of significant historical and strategic importance, particularly noted during the period of the great mutiny. It served as a crucial destination for a flying column under Colonel Greathed, emphasizing its military relevance during times of conflict. The city is recognized for its grand historical fort, which not only provides impressive architecture but also serves as a sanctuary for individuals seeking safety, most notably English fugitives fleeing turmoil. The narrative surrou....</title><circle cx="581.30" cy="521.15" r="17.80" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DAWSON | PERSON | degree 4 | Dawson is a significant character involved in a narrative that includes both a personal and tragic aspect. He is first introduced as the groom at the Mapleton stables, where he engages with Holmes, establishing an early connection in the storyline. This initial interaction suggests that Dawson plays a role in the unfolding events surrounding the setting of Mapleton. Moreover, Dawson&#x27;s background reveals a darker twist to his character. He was a member of the plantation management, indicating h....</title><circle cx="528.51" cy="232.49" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MADRAS | GEO | degree 3 | Madras, a significant geographic location in India, is prominently featured in the context of the narrator&#x27;s imprisonment. After being transferred from Agra, the narrator was relocated to Madras, marking a critical shift in his circumstances. This city not only served as a backdrop for his confinement but also emerged as a potential site for acquiring yachts, which represented a means for escape from his dire situation. Thus, Madras encompasses essential elements of the narrator&#x27;s journey withi...</title><circle cx="292.10" cy="671.92" r="14.39" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. ABELWHITE | PERSON | degree 2 | Mr. Abelwhite was the employer on the plantation who initially underestimated the mutiny&#x27;s seriousness.</title><circle cx="90.00" cy="297.34" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LUCKNOW | GEO | degree 1 | Lucknow is a city located about a hundred miles east of Agra and was a significant location during the great mutiny.</title><circle cx="1075.39" cy="682.11" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CAWNPORE | GEO | degree 1 | Cawnpore is a city located about a hundred miles south of Agra, also involved in the events of the great mutiny.</title><circle cx="248.73" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FORT | GEO | degree 1 | The fort in Agra is the location crucial to the plan of obtaining the rajah&#x27;s treasure.</title><circle cx="1710.00" cy="180.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="604.10" y="525.15" class="label">AGRA</text><text x="547.89" y="236.49" class="label">DAWSON</text><text x="311.49" y="675.92" class="label">MADRAS</text></g>
+</svg>

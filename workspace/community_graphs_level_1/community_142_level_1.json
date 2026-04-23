@@ -1,0 +1,105 @@
+{
+  "community": 142,
+  "level": 1,
+  "parent": 11,
+  "size": 7,
+  "title": "Dartmoor and the Wessex Cup Community",
+  "summary": "This community centers around Dartmoor, a picturesque moorland, and the Wessex Cup, a pivotal horse racing event featuring notable horses like Silver Blaze. The interconnectedness of these entities highlights their significance within the narrative of mystery and competition surrounding them.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "DARTMOOR",
+      "label": "DARTMOOR",
+      "type": "GEO",
+      "degree": 13,
+      "frequency": 11,
+      "description": "Dartmoor is a vast expanse of open moorland situated in southern Devon, England, characterized by its rugged terrain and stunning natural beauty. This sparsely populated region is well-known for its wild ponies, which roam freely across its diverse landscape. Dartmoor serves as an important backdrop in various narratives, particularly in the context of mystery and investigation. \n\nIn literary works, Dartmoor is notably mentioned in relation to the fate of Mr. Sholto, adding a layer of intrigue ..."
+    },
+    {
+      "id": "WESSEX CUP",
+      "label": "WESSEX CUP",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 3,
+      "description": "The Wessex Cup is a notable horse racing event that showcases a variety of competitors in the equestrian sports scene. Among the horses featured in this competition are prominent contenders like Silver Blaze and Bayard. Silver Blaze, in particular, was regarded as the favorite prior to a significant catastrophe that impacted the event. This highlights both the competitive nature of the Wessex Cup and the prominence of Silver Blaze within this race. The event serves as a platform for various hor..."
+    },
+    {
+      "id": "TAVISTOCK",
+      "label": "TAVISTOCK",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 5,
+      "description": "Tavistock is a town situated in Devon, England, characterized by its distinct steeples and close proximity to Dartmoor. It is noted for its relevance to an ongoing investigation, serving as a central hub for the operations conducted by authorities involved in the case. The Colonel and the Inspector have plans to travel to Tavistock together upon completing their work at the scene of the investigation, indicating its significance in their collaborative efforts.\n\nGeographically, Tavistock lies ap..."
+    },
+    {
+      "id": "HEATH NEWTON",
+      "label": "HEATH NEWTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Heath Newton is the owner of one of the competing horses, The Negro, in the Wessex Cup."
+    },
+    {
+      "id": "COLONEL WARDLAW",
+      "label": "COLONEL WARDLAW",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Colonel Wardlaw is the owner of the horse Pugilist, which is competing in the Wessex Cup."
+    },
+    {
+      "id": "LORD SINGLEFORD",
+      "label": "LORD SINGLEFORD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lord Singleford is the owner of the horse Rasper, which is competing in the Wessex Cup."
+    },
+    {
+      "id": "PULLMAN CAR",
+      "label": "PULLMAN CAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Pullman car is the location where Colonel Ross and Holmes traveled back to London after resolving the mystery."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DARTMOOR",
+      "target": "TAVISTOCK",
+      "weight": 6.0,
+      "description": "Tavistock is located within the Dartmoor area, serving as the location for events surrounding the investigation."
+    },
+    {
+      "source": "HEATH NEWTON",
+      "target": "WESSEX CUP",
+      "weight": 5.0,
+      "description": "Heath Newton is an owner of a horse competing in the Wessex Cup, which adds to the competitive context of the event."
+    },
+    {
+      "source": "COLONEL WARDLAW",
+      "target": "WESSEX CUP",
+      "weight": 5.0,
+      "description": "Colonel Wardlaw is the owner of a horse (Pugilist) that is competing in the Wessex Cup."
+    },
+    {
+      "source": "DARTMOOR",
+      "target": "WESSEX CUP",
+      "weight": 4.0,
+      "description": "The Wessex Cup is a horse racing event that is held within the Dartmoor region"
+    },
+    {
+      "source": "LORD SINGLEFORD",
+      "target": "WESSEX CUP",
+      "weight": 1.0,
+      "description": "Lord Singleford is the owner of a horse (Rasper) that is competing in the Wessex Cup."
+    },
+    {
+      "source": "PULLMAN CAR",
+      "target": "DARTMOOR",
+      "weight": 1.0,
+      "description": "The Pullman car was used for travel back from Dartmoor after the investigation, connecting two key locations"
+    }
+  ]
+}

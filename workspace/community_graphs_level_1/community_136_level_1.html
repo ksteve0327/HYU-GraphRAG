@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 136 - Frank, Mrs. Moulton, and Historical Context</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 136 - Frank, Mrs. Moulton, and Historical Context</h1>
+    <div class="meta">Level 1 · Community 136 · Original size 10 · Rendered nodes 10 · Rendered edges 9 · Rank 7.50</div>
+    <p class="summary">This community is centered around the intertwined lives of Frank and Mrs. Moulton, exploring themes of love, loss, and survival amidst historical events involving Apache Indians. The relationships amongst key entities highlight significant moments of personal and historical importance within their narratives.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 136, "level": 1, "parent": 9, "size": 10, "title": "Frank, Mrs. Moulton, and Historical Context", "summary": "This community is centered around the intertwined lives of Frank and Mrs. Moulton, exploring themes of love, loss, and survival amidst historical events involving Apache Indians. The relationships amongst key entities highlight significant moments of personal and historical importance within their narratives.", "rank": 7.5, "nodes": [{"id": "FRANK", "label": "FRANK", "type": "PERSON", "degree": 9, "frequency": 3, "description": "Frank is a character intricately woven into the backstory of Mrs. Moulton, as he was once engaged to her. Following their engagement, Frank embarked on a journey to seek his fortune in various locations, demonstrating a spirit of adventure and ambition. However, his life took a dire turn when he was believed to have perished in an attack by Apache Indians at a miners' camp, leaving those who knew him to mourn his loss and speculate about his fate.\n\nDespite the uncertainty surrounding Frank, he ..."}, {"id": "MRS. MOULTON", "label": "MRS. MOULTON", "type": "PERSON", "degree": 4, "frequency": 1, "description": "Mrs. Moulton is the wife of Mr. Francis Hay Moulton, who has a history with Frank and discusses her past engagement to him."}, {"id": "FRANCIS HAY MOULTON", "label": "FRANCIS HAY MOULTON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mr. Francis Hay Moulton is a gentleman present during the discussion about Lord St. Simon's grievances, introducing his wife to him."}, {"id": "MCGUIRE'S CAMP", "label": "MCGUIRE'S CAMP", "type": "GEO", "degree": 1, "frequency": 1, "description": "McQuire's camp is the location where Mrs. Moulton and Frank met in '84, situated near the Rockies."}, {"id": "APACHE INDIANS", "label": "APACHE INDIANS", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Apache Indians are mentioned in the context of a newspaper story that affected Frank, indicating a past event involving danger to miners."}, {"id": "MONTANA", "label": "MONTANA", "type": "GEO", "degree": 1, "frequency": 1, "description": "Montana is a U.S. state where Frank was reported to have been before moving on prospecting to Arizona and then New Mexico."}, {"id": "ARIZONA", "label": "ARIZONA", "type": "GEO", "degree": 1, "frequency": 1, "description": "Arizona is a U.S. state where Frank went prospecting after being in Montana."}, {"id": "NEW MEXICO", "label": "NEW MEXICO", "type": "GEO", "degree": 1, "frequency": 1, "description": "New Mexico is a U.S. state where Frank was reported to have been after Arizona."}, {"id": "GORDON SQUARE", "label": "GORDON SQUARE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Gordon Square is the location where Frank had taken lodgings, marking the place of his reunion with the protagonist."}, {"id": "PRISONER AMONG APACHES", "label": "PRISONER AMONG APACHES", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Frank was a prisoner among the Apaches before escaping and traveling to find the protagonist."}], "edges": [{"source": "FRANCIS HAY MOULTON", "target": "MRS. MOULTON", "weight": 9.0, "description": "Francis Hay Moulton is married to Mrs. Moulton, clearly indicating a relationship of partnership"}, {"source": "MRS. MOULTON", "target": "FRANK", "weight": 8.0, "description": "Mrs. Moulton discusses her history with Frank, indicating they were once engaged to each other"}, {"source": "FRANK", "target": "APACHE INDIANS", "weight": 8.0, "description": "Frank's journey is closely tied to significant events involving the Apache Indians, a matter serious enough to warrant media coverage. During these tumultuous events, Frank's name was unfortunately mentioned among those who were killed in an attack attributed to the Apache Indians. This tragic incident highlights the intense and often violent interactions between Frank and the Apache, reflecting a broader historical context of conflict. The news reports surrounding these events illustrate the g..."}, {"source": "FRANK", "target": "GORDON SQUARE", "weight": 8.0, "description": "Frank took lodgings in Gordon Square where he reunited with the protagonist"}, {"source": "FRANK", "target": "MCGUIRE'S CAMP", "weight": 7.0, "description": "Frank is tied to McQuire's camp as the place where he and Mrs. Moulton initially met"}, {"source": "FRANK", "target": "MONTANA", "weight": 5.0, "description": "Frank was in Montana at one point in his life while seeking his fortune"}, {"source": "FRANK", "target": "ARIZONA", "weight": 5.0, "description": "Frank went prospecting in Arizona after being in Montana"}, {"source": "FRANK", "target": "NEW MEXICO", "weight": 5.0, "description": "Frank was reported to have traveled to New Mexico after Arizona"}, {"source": "FRANK", "target": "PRISONER AMONG APACHES", "weight": 1.0, "description": "Frank was once a prisoner among the Apaches before escaping and returning to the protagonist"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

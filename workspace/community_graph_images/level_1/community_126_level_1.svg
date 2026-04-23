@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Tunbridge Wells, Birlstone and the Valley of Fear</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 126 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community centers around Tunbridge Wells and Birlstone, two pivotal settings in the narrative involving John Douglas and the ensuing crime connected to him. The intertwined histories of these locales shape the backdrop of the intrigue in Arthur Conan Doy...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1264.94" y1="762.07" x2="1643.78" y2="910.06" stroke="rgba(148,163,184,0.42)" stroke-width="3.32" /><line x1="612.08" y1="510.18" x2="422.41" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="612.08" y1="510.18" x2="90.00" y2="574.81" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1264.94" y1="762.07" x2="612.08" y2="510.18" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1264.94" y1="762.07" x2="1710.00" y2="498.14" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1264.94" y1="762.07" x2="1216.25" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /></g>
+  <g><g><title>BIRLSTONE | GEO | degree 12 | Birlstone is a fictional village in England, specifically situated on the northern border of Sussex. It is characterized by its picturesque cottages and an increasing number of affluent residents, contributing to its charm and historical significance as a small, ancient village. The village serves as a critical setting for Arthur Conan Doyle&#x27;s novel &quot;The Valley of Fear,&quot; where it becomes the focal point of a mysterious crime involving the murder of Mr. John Douglas. In Birlstone, the Manor Hou....</title><circle cx="1264.94" cy="762.07" r="18.59" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TUNBRIDGE WELLS | GEO | degree 5 | Tunbridge Wells is a notable town that serves as a pivotal setting in the narrative surrounding John Douglas. It is marked by several significant events that are crucial to Douglas&#x27;s case. Among these events, Tunbridge Wells is identified as the location where Douglas experienced a critical confrontation with an enemy, underscoring the town&#x27;s importance in the unfolding of the plot. The town becomes particularly relevant not only as a site of personal encounter for Douglas but also as the back....</title><circle cx="1643.78" cy="910.06" r="15.96" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MANOR HOUSE OF BIRLSTONE | GEO | degree 3 | The Manor House of Birlstone is an ancient building dating back to the crusades, now a significant site in the murder investigation.</title><circle cx="612.08" cy="510.18" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WEALD FOREST | GEO | degree 1 | Weald Forest is a historic forest region whose edge is believed to be near Birlstone, contributing to the picturesque landscape of the area.</title><circle cx="1216.25" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CRUSADES | EVENT | degree 1 | The Crusades were a series of religious wars occurring in the Middle Ages, during which the original Manor House in Birlstone was built.</title><circle cx="422.41" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JACOBEAN PERIOD | EVENT | degree 1 | The Jacobean period refers to the era during the reign of King James I of England when the later brick house was constructed upon the ruins of the original Manor House.</title><circle cx="90.00" cy="574.81" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>VILLAS | ORGANIZATION | degree 1 | Villas are modern residential structures that have recently been constructed in Birlstone to accommodate the new affluent residents.</title><circle cx="1710.00" cy="498.14" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1288.53" y="766.07" class="label">BIRLSTONE</text><text x="1664.73" y="914.06" class="label">TUNBRIDGE WELLS</text><text x="630.48" y="514.18" class="label">MANOR HOUSE OF BIRLSTONE</text></g>
+</svg>

@@ -1,0 +1,35 @@
+{
+  "community": 382,
+  "level": 2,
+  "parent": 114,
+  "size": 2,
+  "title": "Violet Westbury and Arthur Cadogan West Incident",
+  "summary": "The community centers around Violet Westbury, who is deeply connected to the mysterious circumstances surrounding the disappearance and death of Arthur Cadogan West, her fiancé. The Theatre serves as a significant location linked to both Violet and Arthur's last planned outing, providing contextual relevance to the tragic events.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "VIOLET WESTBURY",
+      "label": "VIOLET WESTBURY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Violet Westbury is a significant figure in the events surrounding the mysterious disappearance and subsequent death of Arthur Cadogan West. She was his fiancée and was the last person to see him alive, creating a profound connection to the tragedy that unfolded. Deeply distraught by the circumstances of Arthur's death, Violet finds herself perpetually consumed by thoughts of that fateful night and the events leading up to his disappearance. Her emotional turmoil highlights her intimate involvem..."
+    },
+    {
+      "id": "THE THEATRE",
+      "label": "THE THEATRE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The theatre is where Violet and Arthur were supposed to go on the night of his disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "VIOLET WESTBURY",
+      "target": "THE THEATRE",
+      "weight": 8.0,
+      "description": "Violet intended to go to the theatre with Arthur, giving her a personal connection to the events of that night"
+    }
+  ]
+}

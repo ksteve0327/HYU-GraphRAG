@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MURDER">
+      <data key="d0">MURDER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">41</data>
+      <data key="d3">27</data>
+      <data key="d4">The entity "MURDER" serves as a central and recurring theme within a series of investigations highlighted in the descriptions. Notably, a murder was committed on the doorstep of Horace Harker, which sets into motion a series of events leading to deeper inquiries. The narrative explores several significant murders, including the shooting of Hilton Cubitt and the death of Young Cadogan West, both of which carry implications regarding potential guilt among various characters involved.
+
+The afterma...</data>
+    </node>
+    <node id="OBERSTEIN">
+      <data key="d0">OBERSTEIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">2</data>
+      <data key="d4">Oberstein is a significant character embroiled in a pivotal transaction concerning the missing Bruce-Partington plans. His involvement indicates a critical role in a larger narrative that revolves around this important set of blueprints. Additionally, Oberstein's character is complex and morally ambiguous, as he has been implicated in criminal activities, notably alongside Colonel Walter. Their relationship is marked by financial transactions and darker deeds, including participation in a murde...</data>
+    </node>
+    <node id="COLONEL WALTER">
+      <data key="d0">COLONEL WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Walter is the younger brother of Sir James Walter and was involved in questionable acts related to theft and murder.</data>
+    </node>
+    <node id="SCENE OF THE CRIME">
+      <data key="d0">SCENE OF THE CRIME</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">A location where a crime occurred, specifically a high, dingy, narrow-chested house mentioned in the text.</data>
+    </node>
+    <node id="YOUNG CADOGAN WEST">
+      <data key="d0">YOUNG CADOGAN WEST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Young Cadogan West was a character who suspected Colonel Walter and intervened during a theft, ultimately leading to his own death.</data>
+    </node>
+    <node id="FOREST ROW">
+      <data key="d0">FOREST ROW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Forest Row is a notable location in Sussex, England, renowned for its picturesque landscapes and historical significance. It is home to Woodman's Lee, a small property previously owned by the esteemed author Peter Carey. This quaint residence reflects the tranquility and charm that Forest Row offers, making it an ideal retreat for those seeking inspiration in nature.
+
+In addition to its literary connections, Forest Row also serves as a setting for fictional investigations, notably featuring in ...</data>
+    </node>
+    <node id="MRS. CAREY">
+      <data key="d0">MRS. CAREY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Carey is the widow of the murdered man and provides identification of the murder weapon.</data>
+    </node>
+    <node id="CARPET">
+      <data key="d0">CARPET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The carpet is a significant object in the crime scene, involved in the discovery of evidence related to the murder.</data>
+    </node>
+    <node id="PILLS">
+      <data key="d0">PILLS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The pills are substances that were analyzed by Sherlock Holmes to determine their nature and relevance to the murder case of Joseph Stangerson.&lt;/entity_description&gt;</data>
+    </node>
+    <node id="BRUCE-PARTINGTON PLANS">
+      <data key="d0">BRUCE-PARTINGTON PLANS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bruce-Partington plans are invaluable secrets related to naval strategy that were sought after in Europe.</data>
+    </node>
+    <node id="BRITISH PRISON">
+      <data key="d0">BRITISH PRISON</data>
+      <data key="d1">ORGANIATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A British prison where Oberstein was imprisoned after being apprehended.</data>
+    </node>
+    <node id="WALTER">
+      <data key="d0">WALTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Walter was imprisoned for his role in the events surrounding the Bruce-Partington plans and died in prison.</data>
+    </node>
+    <node id="HÔTEL DU LOUVRE">
+      <data key="d0">HÔTEL DU LOUVRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hôtel du Louvre in Paris is where letters intended for Oberstein would eventually reach him.</data>
+    </node>
+    <node id="SCENE OF THE MURDER">
+      <data key="d0">SCENE OF THE MURDER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The scene of the murder is described as a long, low stone house located in Forest Row, where key events regarding the case unfold.</data>
+    </node>
+    <node id="SHEATH-KNIFE">
+      <data key="d0">SHEATH-KNIFE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The sheath-knife is a significant object found at the murder scene, identified by Mrs. Carey as belonging to her husband.</data>
+    </node>
+    <node id="DEAD MAN">
+      <data key="d0">DEAD MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The unidentified individual who was murdered near Mr. Harker's residence, characterized by a gash in his throat.</data>
+    </node>
+    <node id="SAXON INVADERS">
+      <data key="d0">SAXON INVADERS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Saxon invaders are a historical group referenced for contextual purposes as having previously affected the area where the murder took place.</data>
+    </node>
+    <node id="SILVER">
+      <data key="d0">SILVER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The stolen silver serves as the focus of the investigation and is central to the discussions between Holmes and Hopkins.</data>
+    </node>
+    <node id="RACHE">
+      <data key="d0">RACHE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">RACHE refers to the German word for "revenge," which plays a crucial role in the ongoing murder investigation. The significance of the term is heightened as it was inscribed at the crime scene, written in blood-red letters. This particular detail suggests that revenge is a potential motive behind the murder, offering investigators a poignant clue that may guide their inquiry into the circumstances surrounding the crime. The presence of such a powerful word, coupled with its visual representatio...</data>
+    </node>
+    <node id="NEIGHBOURING HOTEL">
+      <data key="d0">NEIGHBOURING HOTEL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A nearby hotel where the young man fled after committing the murder, it plays a role in the timeline of events following the crime.</data>
+    </node>
+    <edge source="MURDER" target="DEAD MAN">
+      <data key="d5">9.0</data>
+      <data key="d6">The dead man was found as a result of the murder that needs to be investigated further</data>
+    </edge>
+    <edge source="MURDER" target="OBERSTEIN">
+      <data key="d5">9.0</data>
+      <data key="d6">Oberstein committed the murder of Young Cadogan West during a confrontation regarding the stolen papers.</data>
+    </edge>
+    <edge source="MURDER" target="MRS. CAREY">
+      <data key="d5">9.0</data>
+      <data key="d6">The murder refers to the crime involving Mrs. Carey's husband, which she identifies and discusses with the investigators.</data>
+    </edge>
+    <edge source="MURDER" target="SCENE OF THE CRIME">
+      <data key="d5">9.0</data>
+      <data key="d6">The murder is the event that took place at the scene of the crime, which is being investigated.</data>
+    </edge>
+    <edge source="MURDER" target="COLONEL WALTER">
+      <data key="d5">9.0</data>
+      <data key="d6">Colonel Walter was implicated in the murder of Young Cadogan West through his actions and subsequent collaboration with Oberstein.</data>
+    </edge>
+    <edge source="MURDER" target="SHEATH-KNIFE">
+      <data key="d5">8.0</data>
+      <data key="d6">The sheath-knife is directly associated with the murder, found at the scene where the victim was located.</data>
+    </edge>
+    <edge source="MURDER" target="SCENE OF THE MURDER">
+      <data key="d5">1.0</data>
+      <data key="d6">The scene of the murder is where the actual crime occurred, pivotal to the investigation by Holmes and Hopkins.</data>
+    </edge>
+    <edge source="MURDER" target="SILVER">
+      <data key="d5">1.0</data>
+      <data key="d6">The stolen silver is associated with the murder because it is part of the ongoing investigation into the gang's activities.</data>
+    </edge>
+    <edge source="MURDER" target="PILLS">
+      <data key="d5">1.0</data>
+      <data key="d6">The analysis of the pills relates directly to understanding the murder of Joseph Stangerson and identifying the killer.</data>
+    </edge>
+    <edge source="MURDER" target="RACHE">
+      <data key="d5">1.0</data>
+      <data key="d6">The word 'Rache' written at the crime scene suggests a motive of revenge linked to the murder case</data>
+    </edge>
+    <edge source="MURDER" target="NEIGHBOURING HOTEL">
+      <data key="d5">1.0</data>
+      <data key="d6">The young man fled to the neighboring hotel after committing the murder, establishing a sequence of events linked to the crime.</data>
+    </edge>
+    <edge source="OBERSTEIN" target="HÔTEL DU LOUVRE">
+      <data key="d5">11.0</data>
+      <data key="d6">Oberstein is associated with the Hôtel du Louvre, as all correspondence intended for him is directed to this prestigious hotel. The Hôtel du Louvre serves as the designated address for Oberstein's communications, indicating that it is the primary means through which he can be contacted. This connection suggests that Oberstein may either reside at or frequently visit the hotel, reflecting its role in facilitating his correspondence and possibly other interactions. The Hôtel du Louvre, known for ...</data>
+    </edge>
+    <edge source="OBERSTEIN" target="COLONEL WALTER">
+      <data key="d5">8.0</data>
+      <data key="d6">Colonel Walter collaborated with Oberstein in criminal endeavors featuring theft and murder.</data>
+    </edge>
+    <edge source="OBERSTEIN" target="YOUNG CADOGAN WEST">
+      <data key="d5">7.0</data>
+      <data key="d6">Young Cadogan West's death was caused by Oberstein during a fatal confrontation.</data>
+    </edge>
+    <edge source="OBERSTEIN" target="BRUCE-PARTINGTON PLANS">
+      <data key="d5">6.0</data>
+      <data key="d6">Oberstein was involved in transactions concerning the Bruce-Partington plans</data>
+    </edge>
+    <edge source="OBERSTEIN" target="BRITISH PRISON">
+      <data key="d5">1.0</data>
+      <data key="d6">Oberstein was incarcerated in a British prison as a result of his actions regarding the Bruce-Partington plans</data>
+    </edge>
+    <edge source="COLONEL WALTER" target="YOUNG CADOGAN WEST">
+      <data key="d5">9.0</data>
+      <data key="d6">Colonel Walter's actions in the theft led to a confrontation with Young Cadogan West, resulting in West's death.</data>
+    </edge>
+    <edge source="SCENE OF THE CRIME" target="CARPET">
+      <data key="d5">8.0</data>
+      <data key="d6">The carpet holds vital clues related to the murder at the crime scene as it was manipulated after the event.</data>
+    </edge>
+    <edge source="FOREST ROW" target="MRS. CAREY">
+      <data key="d5">6.0</data>
+      <data key="d6">The murder took place at a location in Forest Row, where Mrs. Carey identifies her husband's property involved in the case.</data>
+    </edge>
+    <edge source="FOREST ROW" target="SAXON INVADERS">
+      <data key="d5">3.0</data>
+      <data key="d6">The presence of Saxon invaders historically impacts the area of Forest Row, providing a background for the events taking place.</data>
+    </edge>
+    <edge source="BRUCE-PARTINGTON PLANS" target="WALTER">
+      <data key="d5">1.0</data>
+      <data key="d6">Colonel Walter's imprisonment is directly linked to the events surrounding the Bruce-Partington plans</data>
+    </edge>
+  </graph>
+</graphml>

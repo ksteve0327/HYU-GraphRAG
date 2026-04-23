@@ -1,0 +1,49 @@
+{
+  "community": 64,
+  "level": 1,
+  "parent": 0,
+  "size": 3,
+  "title": "Inspector MacKinnon and the Haven Horror Investigation",
+  "summary": "The community centers around Inspector MacKinnon, who is investigating the Haven Horror incident reported by the North Surrey Observer. The relationships among these entities highlight the intertwining of law enforcement and media in addressing a serious criminal case.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "INSPECTOR MACKINNON",
+      "label": "INSPECTOR MACKINNON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Inspector MacKinnon is a professional detective who collaborates with Sherlock Holmes on a case."
+    },
+    {
+      "id": "THE HAVEN HORROR",
+      "label": "THE HAVEN HORROR",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "An event referenced in the North Surrey Observer, highlighting a grisly incident that has led to a police investigation."
+    },
+    {
+      "id": "NORTH SURREY OBSERVER",
+      "label": "NORTH SURREY OBSERVER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A bi-weekly publication that reported on the \"Haven Horror\" and the police investigation surrounding it."
+    }
+  ],
+  "edges": [
+    {
+      "source": "INSPECTOR MACKINNON",
+      "target": "THE HAVEN HORROR",
+      "weight": 9.0,
+      "description": "Inspector MacKinnon led the investigation into the Haven Horror and uncovered key evidence"
+    },
+    {
+      "source": "THE HAVEN HORROR",
+      "target": "NORTH SURREY OBSERVER",
+      "weight": 1.0,
+      "description": "The North Surrey Observer reported on the event known as the Haven Horror"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 299,
+  "level": 2,
+  "parent": 40,
+  "size": 2,
+  "title": "Letters, Billy, and Sherlock Holmes",
+  "summary": "The community revolves around critical letters and the character Billy, who assists Sherlock Holmes in his investigations. These letters are pivotal in advancing mysteries and shaping events, while Billy plays a significant supporting role, reflecting the interconnectedness of communication and action in Holmes's world.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LETTER",
+      "label": "LETTER",
+      "type": "EVENT",
+      "degree": 9,
+      "frequency": 11,
+      "description": "The entity \"LETTER\" encompasses various significant communications that play crucial roles in different narratives. \n\nFirstly, a letter received by Mrs. St. Clair from Neville raises alarming questions regarding his status after his mysterious disappearance. This letter was intended to offer reassurance to his wife but was delayed in its delivery, subsequently heightening her anxiety during a troubling time. In another instance, Mrs. Hilton Cubitt writes a letter inviting Abe Slaney to a specif..."
+    },
+    {
+      "id": "BILLY",
+      "label": "BILLY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 5,
+      "description": "Billy is a minor yet pivotal character within Arthur Conan Doyle's Sherlock Holmes universe, particularly in the narratives directed by Mr. Holmes. Serving primarily as a helper in Holmes's investigations, Billy is deeply involved in the logistical aspects of these inquiries, keeping Holmes updated on suspects and various developments related to ongoing cases.\n\nActing as a messenger, Billy is often tasked with delivering crucial information or summons during key moments in the stories. For inst..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BILLY",
+      "target": "LETTER",
+      "weight": 7.0,
+      "description": "Billy delivers the letter, which contains essential information for Sherlock Holmes regarding the case."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "community": 680,
+  "level": 3,
+  "parent": 308,
+  "size": 7,
+  "title": "Scotland Yard and Its Detective Network",
+  "summary": "The community centers around Scotland Yard, the headquarters of the Metropolitan Police Service in London, and its key figures, including detectives like Inspector Lestrade and Mr. Gregson. This community is built on interdependent relationships between Scotland Yard and influential detectives who partake in critical criminal investigations, reflecting their combined efforts in law enforcement and crime-solving. Their collaborative approach, particularly involving renowned detective Sherlock Holmes, enhances the efficacy of criminal investigations in London.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "SCOTLAND YARD",
+      "label": "SCOTLAND YARD",
+      "type": "ORGANIZATION",
+      "degree": 51,
+      "frequency": 50,
+      "description": "Scotland Yard, the headquarters of the Metropolitan Police Service in London, serves as a pivotal law enforcement agency responsible for criminal investigations across Greater London. Recognized for its investigative authority, Scotland Yard plays a significant role in high-profile crime cases, illustrating its reputation as a critical organization in the realm of crime detection and prevention.\n\nEstablished as the national police service of England, Scotland Yard is not only involved in local ..."
+    },
+    {
+      "id": "MR. GREGSON",
+      "label": "MR. GREGSON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mr. Gregson is a detective from Scotland Yard who plays a pivotal role in the investigation concerning Mr. Drebber. Known for his keen sense of duty, Mr. Gregson is characterized by his impatience with Sherlock Holmes, often expressing frustration at Holmes' unconventional methods. This impatience stems from his desire to effectively capture a suspect linked to the case they are working on, reflecting his determination to uphold law and order.\n\nIn addition to his work on the Drebber case, Mr. G..."
+    },
+    {
+      "id": "INSPECTOR LESTRADE",
+      "label": "INSPECTOR LESTRADE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Inspector Lestrade is a detective from Scotland Yard overseeing the murder investigation of Jonas Oldacre."
+    },
+    {
+      "id": "ALEC MACDONALD",
+      "label": "ALEC MACDONALD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Alec MacDonald is a young detective with a notable reputation at Scotland Yard. He is recognized for his exceptional intelligence and physical strength, which make him a formidable investigator. MacDonald often finds himself relying on the guidance and assistance of the renowned detective Sherlock Holmes in his cases. Together, they tackle various investigations, with MacDonald bringing his own strengths to the partnership, while also benefiting from Holmes's extraordinary deductive skills. Thi..."
+    },
+    {
+      "id": "TOBIAS GREGSON",
+      "label": "TOBIAS GREGSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tobias Gregson is a detective at Scotland Yard, recognized for his intelligence and effectiveness in solving crimes."
+    },
+    {
+      "id": "GREAGSON",
+      "label": "GREAGSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Gregson is also a notable detective with Scotland Yard, recognized for his contributions to solving various cases."
+    },
+    {
+      "id": "JEREMIAH HAYLING",
+      "label": "JEREMIAH HAYLING",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jeremiah Hayling is a hydraulic engineer who went missing under mysterious circumstances, as detailed in an advertisement for his disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TOBIAS GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 9.0,
+      "description": "Tobias Gregson works for Scotland Yard, which enables him to investigate the crime scene and manage cases effectively."
+    },
+    {
+      "source": "MR. GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Mr. Gregson is also part of Scotland Yard and involved in the investigation of Mr. Drebber"
+    },
+    {
+      "source": "GREAGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Gregson is a detective affiliated with Scotland Yard, assisting in the investigation of criminal cases"
+    },
+    {
+      "source": "JEREMIAH HAYLING",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Scotland Yard is investigating the disappearance of Jeremiah Hayling after he went missing under mysterious circumstances"
+    },
+    {
+      "source": "ALEC MACDONALD",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Alec MacDonald is an inspector working at Scotland Yard, highlighting his association with the organization investigating Douglas's murder."
+    },
+    {
+      "source": "INSPECTOR LESTRADE",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Inspector Lestrade works for Scotland Yard and is leading the investigation into Oldacre's murder"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "community": 632,
+  "level": 2,
+  "parent": 276,
+  "size": 4,
+  "title": "Joseph Harrison: Informant and Suspect",
+  "summary": "The community revolves around Joseph Harrison, whose dual role as an informant and suspect in a burglary investigation ties him closely to the significant event of theft that impacts the individuals around him, particularly his future brother-in-law, Percy. The relationships and actions of Harrison dominate the narrative, reflecting on themes of morality and trust.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOSEPH HARRISON",
+      "label": "JOSEPH HARRISON",
+      "type": "PERSON",
+      "degree": 19,
+      "frequency": 6,
+      "description": "Joseph Harrison is a complex character intricately involved in a narrative marked by suspicion and concern. He plays a dual role as both an informant and a suspect in the context of a burglary investigation. During the investigation, Harrison provides critical information regarding the theft, revealing his worries about the situation and his sister Annie, indicating his protective nature despite his dubious reputation.\n\nPhysically, Joseph is characterized as a stout young man. He is notably the..."
+    },
+    {
+      "id": "CANDLES",
+      "label": "CANDLES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Candles are lit by Joseph Harrison upon entering the room, indicating he is preparing for an action."
+    },
+    {
+      "id": "CLOTH",
+      "label": "CLOTH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The carpet is disturbed by Joseph Harrison as he seeks to access a hidden item beneath it, representing an action within the narrative."
+    },
+    {
+      "id": "THEFT",
+      "label": "THEFT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The act of theft by Joseph Harrison is a central event that drives the plot and impacts the characters involved."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOSEPH HARRISON",
+      "target": "CANDLES",
+      "weight": 6.0,
+      "description": "Joseph Harrison lights candles as part of his clandestine actions during the theft"
+    },
+    {
+      "source": "JOSEPH HARRISON",
+      "target": "CLOTH",
+      "weight": 6.0,
+      "description": "Joseph's actions of rearranging the carpet reveal his intentions to retrieve a hidden object"
+    },
+    {
+      "source": "JOSEPH HARRISON",
+      "target": "THEFT",
+      "weight": 1.0,
+      "description": "Joseph Harrison's actions culminate in the significant event of a theft which affects multiple characters"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "community": 526,
+  "level": 2,
+  "parent": 199,
+  "size": 4,
+  "title": "The Mystery of the House and the Treasure",
+  "summary": "This community revolves around the murder mystery involving the master of the house and the subsequent investigation by the police into the murder and the theft of a treasure. The entities are interrelated, creating a complex narrative of crime, investigation, and societal implications.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "THE POLICE",
+      "label": "THE POLICE",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The police serve as the primary law enforcement agency responsible for maintaining public order and enforcing the law. In a recent case, they took on the significant role of arresting an individual named McMurdo and his companions, an action that later attracted scrutiny and criticism during their subsequent trial. This incident highlights the challenges faced by law enforcement, as the police often find themselves in the spotlight for their decisions and the handling of various situations. \n\nA..."
+    },
+    {
+      "id": "THE TREASURE",
+      "label": "THE TREASURE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 2,
+      "description": "\"The Treasure\" refers to a collection of gems and valuables that were discovered and taken by the Sikhs following their encounter with Achmet. This treasure is not only significant for its material value but also carries a narrative of intrigue, as it has been associated with a theft that has resulted in a murder mystery. The dual aspects of the treasure highlight its importance, with one facet focusing on its tangible riches and the other emphasizing the dark and suspenseful events that have u..."
+    },
+    {
+      "id": "THE MYSTERY",
+      "label": "THE MYSTERY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The mystery involves the circumstances surrounding the master of the house's death and the disappearance of the treasure."
+    },
+    {
+      "id": "THE MASTER OF THE HOUSE",
+      "label": "THE MASTER OF THE HOUSE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The master of the house is a deceased individual found by Holmes and Watson, who appears to have been murdered."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE TREASURE",
+      "target": "THE MYSTERY",
+      "weight": 9.0,
+      "description": "The treasure's disappearance is a central element of the mystery, as it is directly related to the death of the master of the house."
+    },
+    {
+      "source": "THE POLICE",
+      "target": "THE MYSTERY",
+      "weight": 8.0,
+      "description": "The police will be investigating the mystery of the master's death and the missing treasure."
+    },
+    {
+      "source": "THE MASTER OF THE HOUSE",
+      "target": "THE TREASURE",
+      "weight": 7.0,
+      "description": "The master of the house is linked to the treasure as it was stolen around the same time of his death, indicating a motive for the murder."
+    }
+  ]
+}

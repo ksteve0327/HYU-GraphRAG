@@ -1,0 +1,77 @@
+{
+  "community": 667,
+  "level": 3,
+  "parent": 297,
+  "size": 5,
+  "title": "Baker Street and Its Investigative Network",
+  "summary": "The community centers around Baker Street and other significant locations tied to Sherlock Holmes's investigations, including Coombe Tracey and Oxford Street. The entities are intricately linked through relationships reflecting movement and strategic observation, underscoring the narrative connections that drive the inquiries central to the stories.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BAKER STREET",
+      "label": "BAKER STREET",
+      "type": "GEO",
+      "degree": 31,
+      "frequency": 63,
+      "description": "Baker Street is a renowned street in London, most famously known as the fictional residence of the legendary detective Sherlock Holmes. At 221b Baker Street, Holmes is depicted as conducting numerous investigations, making it a significant location in both detective fiction and the broader literary landscape. This iconic address serves not only as Holmes’s home but also as the operational base from which he and his companion, Dr. John Watson, embark on various cases.\n\nThe significance of Baker ..."
+    },
+    {
+      "id": "COOMBE TRACEY",
+      "label": "COOMBE TRACEY",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 9,
+      "description": "Coombe Tracey is a significant location in Devonshire that plays a pivotal role in the unfolding narrative involving a series of investigations. It serves as a central hub where various characters interact and devise plans related to the ongoing inquiry. Notably, Coombe Tracey is where the wagonette was instructed to return after dropping off Sherlock Holmes and his companions, underlining its importance as a point of arrival and departure for the characters involved.\n\nFurthermore, it is at Coo..."
+    },
+    {
+      "id": "OXFORD STREET",
+      "label": "OXFORD STREET",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Oxford Street is a prominent and renowned thoroughfare in London, celebrated primarily for its vibrant shopping scene. This iconic street serves as a vital location for various characters, including Sherlock Holmes, Dr. Watson, and Dr. Trevelyan, who traverse its length during their respective journeys. \n\nIn the narratives involving these characters, Oxford Street is not just a backdrop but an integral part of the storyline. It is depicted as a bustling area where onlookers frequently gather, s..."
+    },
+    {
+      "id": "CAMDEN HOUSE",
+      "label": "CAMDEN HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Camden House is a location in London that provides a view of Baker Street, where Holmes and Watson have their adventures."
+    },
+    {
+      "id": "FEBRUARY MORNING",
+      "label": "FEBRUARY MORNING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "This February morning sets the backdrop of the story as Alexander Holder arrives in a state of urgency to consult Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CAMDEN HOUSE",
+      "target": "BAKER STREET",
+      "weight": 7.0,
+      "description": "Camden House stands opposite Baker Street, allowing Holmes to observe their old quarters"
+    },
+    {
+      "source": "OXFORD STREET",
+      "target": "BAKER STREET",
+      "weight": 5.0,
+      "description": "Watson travels from Oxford Street to Baker Street, indicating a specific route in London"
+    },
+    {
+      "source": "BAKER STREET",
+      "target": "COOMBE TRACEY",
+      "weight": 5.0,
+      "description": "Reports from Baker Street provide crucial information to the narrator while they operate from Coombe Tracey."
+    },
+    {
+      "source": "FEBRUARY MORNING",
+      "target": "BAKER STREET",
+      "weight": 1.0,
+      "description": "The events occurring on that February morning lead to Alexander Holder’s visit to Baker Street, linking the setting to the action"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="REGENT STREET">
+      <data key="d0">REGENT STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">5</data>
+      <data key="d4">Regent Street is a well-known and prominent shopping street in London, renowned for its cultural significance and vibrant atmosphere. It plays a vital role in various narratives, particularly in the context of an investigation involving the famous detective, Mr. Sherlock Holmes. 
+
+In the story, Regent Street serves as a key location where significant events unfold. Notably, it is where Mr. Sherlock Holmes, accompanied by a cabman, pursued two gentlemen, hinting at its centrality to the unfoldin...</data>
+    </node>
+    <node id="JOHN CLAYTON">
+      <data key="d0">JOHN CLAYTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">John Clayton is a cabman who plays a significant role in assisting the famed detective Sherlock Holmes in his investigations. He provides valuable information regarding his cab and its operational use, which can be crucial in unraveling the details of a case. Specifically, John Clayton serves as a source of insight into Mr. Sherlock Holmes's activities during a particular investigation, offering details that can help piece together the narrative of the events. His contributions may not only she...</data>
+    </node>
+    <node id="CAFE ROYAL">
+      <data key="d0">CAFE ROYAL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cafe Royal is the establishment near Regent Street where the attackers escaped after assaulting Holmes.</data>
+    </node>
+    <node id="TRAFALGAR SQUARE">
+      <data key="d0">TRAFALGAR SQUARE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Trafalgar Square is a public space in London where John Clayton picked up Mr. Sherlock Holmes.</data>
+    </node>
+    <edge source="REGENT STREET" target="JOHN CLAYTON">
+      <data key="d5">6.0</data>
+      <data key="d6">John Clayton followed two gentlemen down Regent Street under the instructions of Sherlock Holmes</data>
+    </edge>
+    <edge source="REGENT STREET" target="CAFE ROYAL">
+      <data key="d5">1.0</data>
+      <data key="d6">Cafe Royal is located near Regent Street, where the assailants escaped after attacking Sherlock Holmes</data>
+    </edge>
+    <edge source="JOHN CLAYTON" target="TRAFALGAR SQUARE">
+      <data key="d5">6.0</data>
+      <data key="d6">John Clayton picked up Sherlock Holmes at Trafalgar Square for the cab ride</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,77 @@
+{
+  "community": 638,
+  "level": 2,
+  "parent": 282,
+  "size": 5,
+  "title": "Mordecai Smith and the Disappearance of the Aurora",
+  "summary": "The community centers around Mordecai Smith, a boatman and owner of the steam launch Aurora, which is pivotal to an ongoing investigation into his disappearance and that of his son, Jim Smith. The associated entities include locations such as Smith's Wharf and Millbank, where critical actions related to their case took place.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MORDECAI SMITH",
+      "label": "MORDECAI SMITH",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 5,
+      "description": "Mordecai Smith is a boatman and the owner of the steam launch named Aurora, which plays a central role in an ongoing investigation led by Sherlock Holmes. He operates a boat rental service adjacent to a wooden wharf, indicating his deep involvement in local maritime activities. \n\nRecently, Smith went missing alongside his son, Jim, shortly after they launched the Aurora. Their disappearance has drawn significant attention, and the circumstances surrounding it are being actively investigated. Re..."
+    },
+    {
+      "id": "SMALL BRICK HOUSE",
+      "label": "SMALL BRICK HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A small brick house located close to the wooden wharf where boats are rented."
+    },
+    {
+      "id": "MILLBANK",
+      "label": "MILLBANK",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Millbank is the location mentioned where the launch Aurora is thought to dock, opposite to Mordecai Smith's landing-stage"
+    },
+    {
+      "id": "SMITH'S WHARF",
+      "label": "SMITH'S WHARF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Smith's Wharf is the location from which Mordecai Smith and his son Jim departed in the steam launch Aurora."
+    },
+    {
+      "id": "JIM SMITH",
+      "label": "JIM SMITH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jim Smith is the son of Mordecai Smith, who also went missing with his father in the steam launch Aurora."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JIM SMITH",
+      "target": "MORDECAI SMITH",
+      "weight": 9.0,
+      "description": "Jim Smith is the son of Mordecai Smith, accompanying him on the Aurora at the time of their disappearance"
+    },
+    {
+      "source": "MORDECAI SMITH",
+      "target": "SMALL BRICK HOUSE",
+      "weight": 1.0,
+      "description": "The small brick house is the residence of Mordecai Smith, who operates the boat rental service"
+    },
+    {
+      "source": "MORDECAI SMITH",
+      "target": "MILLBANK",
+      "weight": 1.0,
+      "description": "Mordecai Smith's landing-stage is located at Millbank, where the Aurora is to be watched"
+    },
+    {
+      "source": "MORDECAI SMITH",
+      "target": "SMITH'S WHARF",
+      "weight": 1.0,
+      "description": "Mordecai Smith departed from Smith's Wharf with his son in the steam launch Aurora"
+    }
+  ]
+}

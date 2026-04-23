@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 110 - Trevor Community and Key Entities</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 110 - Trevor Community and Key Entities</h1>
+    <div class="meta">Level 1 · Community 110 · Original size 9 · Rendered nodes 9 · Rendered edges 9 · Rank 6.50</div>
+    <p class="summary">The community surrounding Mr. Trevor reveals intricate relationships among key figures such as Victor Trevor, Dr. Fordham, and elements that symbolize their historical and emotional struggles. The interactions highlight themes of trust, betrayal, health crises, and familial legacy, all shaping the depth and complexity of their narratives.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 110, "level": 1, "parent": 5, "size": 9, "title": "Trevor Community and Key Entities", "summary": "The community surrounding Mr. Trevor reveals intricate relationships among key figures such as Victor Trevor, Dr. Fordham, and elements that symbolize their historical and emotional struggles. The interactions highlight themes of trust, betrayal, health crises, and familial legacy, all shaping the depth and complexity of their narratives.", "rank": 6.5, "nodes": [{"id": "TREVOR", "label": "TREVOR", "type": "PERSON", "degree": 15, "frequency": 5, "description": "Mr. Trevor is a complex character marked by suspicion, concern for secrets, and emotional turmoil. Throughout the accounts, he displays a notable wariness towards the narrator, often preoccupied with the preservation of confidential matters. This characteristic is highlighted in his interactions, particularly after a conversation with Holmes, where his cordial demeanor is juxtaposed with an underlying sense of distrust. \n\nAdditionally, Mr. Trevor is depicted as a young man who bears the weight ..."}, {"id": "BEDDOES", "label": "BEDDOES", "type": "PERSON", "degree": 2, "frequency": 4, "description": "Beddoes is a significant figure connected to Trevor and his family history. He is described as a person who received an invitation from Trevor's father to hunt on his preserves every autumn, establishing a bond with the Trevor family. This connection highlights Beddoes' longstanding relationship with the Trevors and suggests he has been a part of their narrative for some time.\n\nIn addition to his ties to the Trevor family, Beddoes is also associated with a more mysterious aspect of their story,..."}, {"id": "DR. FORDHAM", "label": "DR. FORDHAM", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Doctor who attended to Victor Trevor's father during his illness following the shocking news delivered by a letter."}, {"id": "STROKE", "label": "STROKE", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The stroke suffered by Trevor's father as a result of the shocking news in the letter, representing a critical medical condition triggered by emotional distress."}, {"id": "BILLIARD-ROOM", "label": "BILLIARD-ROOM", "type": "GEO", "degree": 1, "frequency": 2, "description": "The billiard-room is a notable location in Hurlstone, primarily associated with Reginald Musgrave, who visited this space to retrieve a novel. This room serves not only as a functional area for leisure activities but also highlights the social dynamics present in the narrative. It is also a setting within Mr. Trevor's residence, where he invites Sherlock Holmes and Victor for a cigar, reinforcing its role as a space of relaxation and social engagement. Thus, the billiard-room operates as both a..."}, {"id": "NORTH", "label": "NORTH", "type": "GEO", "degree": 1, "frequency": 1, "description": "The North is referred to as the region where the narrator travels back to assist Mr. Trevor."}, {"id": "FORDINGBRIDGE", "label": "FORDINGBRIDGE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Fordingbridge is the location from which a crucial letter arrived, instigating a series of distressing events for Victor Trevor."}, {"id": "JAPANESE CABINET", "label": "JAPANESE CABINET", "type": "GEO", "degree": 1, "frequency": 2, "description": "The Japanese cabinet serves as a vital element in the narrative, functioning both as a piece of furniture and a repository of important documents. Specifically, it is a location where Trevor's father meticulously stored significant papers associated with his past. Within this cabinet, the papers not only hold historical relevance but also serve as a crucial clue that helps propel the storyline forward. The dual role of the Japanese cabinet as a storage space and a narrative device underscores i..."}, {"id": "TERAI", "label": "TERAI", "type": "GEO", "degree": 1, "frequency": 1, "description": "The Terai is mentioned as a location where Trevor moved to engage in tea planting"}], "edges": [{"source": "TREVOR", "target": "BEDDOES", "weight": 13.0, "description": "Trevor and Beddoes share a significant connection that is rooted in their past and intertwined with the figure of Hudson. Multiple descriptions highlight that Beddoes is linked to Trevor's history, particularly regarding Trevor's challenges. The suggested implication is that Beddoes may play a role in the problems Trevor is currently facing.\n\nFurthermore, both Mr. Trevor and Mr. Beddoes have established ties through Hudson, a mutual acquaintance who is familiar with both individuals. This conne..."}, {"source": "TREVOR", "target": "NORTH", "weight": 7.0, "description": "The narrator travels North to assist Mr. Trevor after being called for help"}, {"source": "TREVOR", "target": "FORDINGBRIDGE", "weight": 7.0, "description": "Trevor's father received a distressing letter bearing the Fordingbridge post-mark that had severe implications for Trevor and led to his father's illness."}, {"source": "DR. FORDHAM", "target": "STROKE", "weight": 7.0, "description": "Dr. Fordham treated Trevor's father following his stroke, indicating a significant medical event directly impacting the family."}, {"source": "TREVOR", "target": "DR. FORDHAM", "weight": 6.0, "description": "Dr. Fordham attended to Trevor's father, indicating a professional relationship in the context of a medical emergency following the traumatic events."}, {"source": "TREVOR", "target": "BILLIARD-ROOM", "weight": 5.0, "description": "Mr. Trevor invites Holmes and Victor to the billiard-room after discussing sensitive topics, suggesting a transition from tension to a more relaxed social setting."}, {"source": "TREVOR", "target": "JAPANESE CABINET", "weight": 5.0, "description": "The Japanese cabinet holds significant historical and personal relevance to Trevor. This cabinet is not merely a piece of furniture; it contains important papers and documents that could provide crucial insights into Trevor's current crisis. The contents of the cabinet are intertwined with another facet of Trevor’s life, suggesting that understanding these documents may illuminate the causes or background of his troubles. \n\nFurthermore, it is revealed that Trevor’s father stored vital documents..."}, {"source": "TREVOR", "target": "STROKE", "weight": 1.0, "description": "The stroke of Trevor's father represents a critical point of distress for Trevor, intertwining the emotional threads of Trevor's narrative with his father's health."}, {"source": "TREVOR", "target": "TERAI", "weight": 1.0, "description": "Trevor moved to the Terai to engage in tea planting after hearing Hudson's story"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

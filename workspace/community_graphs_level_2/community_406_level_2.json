@@ -1,0 +1,91 @@
+{
+  "community": 406,
+  "level": 2,
+  "parent": 130,
+  "size": 6,
+  "title": "Miss Hunter and the Rucastle Household",
+  "summary": "The community centered around Miss Hunter and the Rucastle household involves a complex interplay of relationships marked by danger and curiosity, primarily revolving around Miss Hunter's imprisonment, her role in the investigation of a kidnapping, and the influences of other characters like Mr. Fowler and Jephro Rucastle.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MISS HUNTER",
+      "label": "MISS HUNTER",
+      "type": "PERSON",
+      "degree": 17,
+      "frequency": 6,
+      "description": "Miss Hunter is a brave and sensible young woman who finds herself embroiled in a mysterious and dangerous situation involving a kidnapping. Characterized by her courage and inquisitiveness, she seeks to unravel the complexities surrounding Mr. Rucastle's actions, which are at the heart of the kidnapping incident. Despite being imprisoned by Mr. Rucastle, Miss Hunter plays a crucial role in the investigation and is ultimately escorted back to Winchester, where she hopes to gain clarity about her..."
+    },
+    {
+      "id": "MR. FOWLER",
+      "label": "MR. FOWLER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Fowler is a persevering man who blockaded the house and was instrumental in convincing others to assist him regarding Miss Hunter's situation."
+    },
+    {
+      "id": "EDWARD",
+      "label": "EDWARD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Edward is a child in the nursery under the care of the household staff, specifically Miss Hunter."
+    },
+    {
+      "id": "ELECTRIC-BLUE DRESS",
+      "label": "ELECTRIC-BLUE DRESS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The electric-blue dress is a peculiar item chosen by Mr. Rucastle for Miss Hunter to wear, highlighting his unusual whims regarding her appearance."
+    },
+    {
+      "id": "HAIR",
+      "label": "HAIR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hair mentioned in the narrative is a personal belonging of Miss Hunter that plays a significant role in the plot."
+    },
+    {
+      "id": "PRIVATE SCHOOL AT WALSALL",
+      "label": "PRIVATE SCHOOL AT WALSALL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The private school at Walsall is where Miss Violet Hunter has become the head and has met with considerable success."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS HUNTER",
+      "target": "EDWARD",
+      "weight": 9.0,
+      "description": "Miss Hunter is responsible for taking care of Edward in the nursery."
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "HAIR",
+      "weight": 9.0,
+      "description": "Miss Hunter found her own hair locked in a drawer, creating a mysterious connection between her and the circumstances at the Copper Beeches"
+    },
+    {
+      "source": "MR. FOWLER",
+      "target": "MISS HUNTER",
+      "weight": 8.0,
+      "description": "Mr. Fowler blocked the house regarding Miss Hunter's situation and played a central role in facilitating her return"
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "ELECTRIC-BLUE DRESS",
+      "weight": 7.0,
+      "description": "Mr. Rucastle requests Miss Hunter to wear the electric-blue dress, showcasing his control over her attire and appearance."
+    },
+    {
+      "source": "MISS HUNTER",
+      "target": "PRIVATE SCHOOL AT WALSALL",
+      "weight": 5.0,
+      "description": "Miss Hunter has become successful as the head of a private school at Walsall after the events of the story."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Investigation Surrounding Professor Presbury and Roy the Wolfhound</text>
+  <text x="82" y="128" class="subtitle">Level 3 · Community 692 · Original size 8 · Nodes 8 · Edges 8</text>
+  <text x="82" y="160" class="summary">The report analyzes a complex community involving Professor Presbury, his wolfhound Roy, and various entities linked to an ongoing investigation led by Sherlock Holmes. It highlights the intricate relationships among the entities, particularly focusing on beh...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="713.91" y1="687.86" x2="1132.54" y2="777.94" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="727.91" y1="957.03" x2="713.91" y2="687.86" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="241.31" y1="671.43" x2="713.91" y2="687.86" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="90.00" y1="180.00" x2="713.91" y2="687.86" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="713.91" y1="687.86" x2="827.98" y2="408.39" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="713.91" y1="687.86" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="106.55" y1="1210.00" x2="713.91" y2="687.86" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="713.91" y1="687.86" x2="1710.00" y2="484.74" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>PROFESSOR PRESBURY | PERSON | degree 17 | Professor Presbury is a notable physiologist and well-respected scientist within the academic community, known for his significant contributions to the field. His reputation has been somewhat overshadowed by a peculiar case involving his dog, which has drawn the attention of the famous detective Sherlock Holmes. This unusual situation, along with Presbury&#x27;s own erratic behavior, has piqued the interest of Holmes and his companion Dr. Watson, leading them to investigate further. Despite his sta....</title><circle cx="713.91" cy="687.86" r="19.08" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ROY | PERSON | degree 4 | Roy is a wolfhound owned by Professor Presbury, and his behavior has sparked concern and prompted an investigation by Holmes. This affectionate dog, cherished by his owner, exhibited actions that ultimately led to his banishment due to rising questions about his conduct. Specifically, Roy is noted for barking furiously at night, coinciding with strange occurrences that have raised alarm among the professor&#x27;s family and neighbors. Furthermore, Roy is also recognized as the canine companion of Ed...</title><circle cx="1132.54" cy="777.94" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CAMFORD | GEO | degree 3 | Camford is a prominent university town known for its academic excellence and as the residence of the esteemed Professor Presbury, a renowned physiologist integral to both the academic and scientific communities. This town is characterized by its connections to important figures in science and education, establishing a rich intellectual environment. In addition to its academic reputation, Camford is set to be the site of a significant event scheduled for the upcoming Tuesday, indicating its dyn....</title><circle cx="90.00" cy="180.00" r="15.60" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. BENNETT | PERSON | degree 2 | Mr. Bennett is a client who seeks the assistance of Holmes regarding a delicate matter involving Professor Presbury</title><circle cx="241.31" cy="671.43" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DATE SEPTEMBER 5TH | EVENT | degree 1 | September 5th is a significant date mentioned in the context of Professor Presbury&#x27;s memory issues related to the case.</title><circle cx="727.91" cy="957.03" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DATE AUGUST 26TH | EVENT | degree 1 | August 26th is referenced as a date of excitement which is relevant to Professor Presbury&#x27;s memory issues.</title><circle cx="106.55" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>IVY-COVERED WALL | GEO | degree 1 | A wall at the professor&#x27;s house that is covered with ivy, significant in the professor&#x27;s climbing behavior observed by Holmes and Watson.</title><circle cx="1710.00" cy="484.74" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BOHEMIAN DEALER | PERSON | degree 1 | The Bohemian dealer in London is noted as representing someone in Prague and is associated with Professor Presbury&#x27;s suspicious activities.</title><circle cx="827.98" cy="408.39" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="737.99" y="691.86" class="label">PROFESSOR PRESBURY</text><text x="1152.36" y="781.94" class="label">ROY</text><text x="110.60" y="184.00" class="label">CAMFORD</text></g>
+</svg>

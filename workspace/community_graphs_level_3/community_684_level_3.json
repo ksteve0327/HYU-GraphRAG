@@ -1,0 +1,35 @@
+{
+  "community": 684,
+  "level": 3,
+  "parent": 334,
+  "size": 2,
+  "title": "John Rance and Law Enforcement Investigations",
+  "summary": "The community revolves around Constable John Rance and his role in law enforcement investigations, particularly through his collaborations with notable detectives such as Lestrade and Holmes. The interconnectedness of these entities underscores the importance of local law enforcement in criminal investigations.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "CONSTABLE",
+      "label": "CONSTABLE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "The constable is a law enforcement officer who plays a crucial role as part of the investigative team in various scenarios. Specifically identified as John Rance, the constable assists renowned detectives such as Lestrade and Holmes during their inquiries. His responsibilities include providing local law enforcement support, especially in investigations like that at Yoxley Old Place, where he collaborates with both Holmes and another officer named Hopkins. Through his involvement, the constable..."
+    },
+    {
+      "id": "CHARGE",
+      "label": "CHARGE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The charge refers to the investigation process and work done by the constable in charge at the scene of the crime."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CONSTABLE",
+      "target": "CHARGE",
+      "weight": 1.0,
+      "description": "The constable is responsible for maintaining the charge at the scene of the crime during the investigation."
+    }
+  ]
+}

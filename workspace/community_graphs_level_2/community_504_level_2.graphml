@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CROW HILL MINE">
+      <data key="d0">CROW HILL MINE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Crow Hill mine is the site of a recent brutal murder which has intensified conflict in the region.</data>
+    </node>
+    <node id="GILMERTON">
+      <data key="d0">GILMERTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Gilmerton is a district where the tensions among miners and mine owners have escalated to violence.</data>
+    </node>
+    <edge source="CROW HILL MINE" target="GILMERTON">
+      <data key="d5">6.0</data>
+      <data key="d6">The Crow Hill mine is located in Gilmerton, where tensions and actions against mine workers are taking place.</data>
+    </edge>
+  </graph>
+</graphml>

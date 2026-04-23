@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. HOLMES">
+      <data key="d0">MR. HOLMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">36</data>
+      <data key="d3">18</data>
+      <data key="d4">Mr. Holmes refers to Sherlock Holmes, the iconic fictional detective created by Arthur Conan Doyle, renowned for his exceptional investigative skills and sharp intellect. Mr. Holmes is characterized by his extraordinary insight into complex cases, often involving the recovery of vital documents or the resolution of perplexing mysteries. His analytical methods and logical reasoning set him apart, as he employs keen observational skills to uncover truths that others might overlook.
+
+Throughout hi...</data>
+    </node>
+    <node id="THE PREMIER">
+      <data key="d0">THE PREMIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Premier is a central character in the story who is engaged in a critical diplomatic exchange with Mr. Holmes.</data>
+    </node>
+    <node id="LORD CANTLEMERE">
+      <data key="d0">LORD CANTLEMERE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Lord Cantlemere is a prominent character associated with the Crown diamond case, characterized by his disapproval and skepticism towards Sherlock Holmes and his investigative methods. As an eminent peer, Lord Cantlemere has a distinguished background, having held significant official duties and representing high interests within society. His skepticism is evident in his public expressions of disbelief about Mr. Holmes’s capabilities, particularly when he is perplexed to discover that the Mazari...</data>
+    </node>
+    <node id="LORD MERROW">
+      <data key="d0">LORD MERROW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Merrow is a character referenced in a letter within the context of the narrative, likely related to a diplomatic or governmental matter.</data>
+    </node>
+    <node id="MR. WHITE MASON">
+      <data key="d0">MR. WHITE MASON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. White Mason is a notable character involved in a complex investigation, where he plays a crucial role in shedding light on various details surrounding the case. As a country detective, he possesses a wealth of knowledge that aids in understanding the intricacies of the situation. However, his experience is juxtaposed with a sense of bewilderment towards the unconventional methods employed by the legendary detective, Sherlock Holmes. This contrast highlights both Mr. White Mason's competent ...</data>
+    </node>
+    <node id="SIR CHARLES HARDY">
+      <data key="d0">SIR CHARLES HARDY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir Charles Hardy is mentioned in a report linked to the diplomatic exchanges between entities.</data>
+    </node>
+    <node id="LORD FLOWERS">
+      <data key="d0">LORD FLOWERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Flowers is mentioned in a note within a diplomatic context, suggesting a role in governance or diplomacy.</data>
+    </node>
+    <node id="MR. AMES">
+      <data key="d0">MR. AMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Ames is associated with the Manor House, who interacted with Holmes during his visit and is part of the investigation.</data>
+    </node>
+    <node id="WAYSSIDE PUBLIC-HOUSE">
+      <data key="d0">WAYSSIDE PUBLIC-HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A location where Holmes and Watson stopped before reaching the Copper Beeches to investigate the kidnapping case.</data>
+    </node>
+    <edge source="MR. HOLMES" target="THE PREMIER">
+      <data key="d5">8.0</data>
+      <data key="d6">The Premier consults Mr. Holmes for his expertise in retrieving a vital letter</data>
+    </edge>
+    <edge source="MR. HOLMES" target="LORD CANTLEMERE">
+      <data key="d5">7.0</data>
+      <data key="d6">Lord Cantlemere initially doubts Mr. Holmes's abilities but later acknowledges his skills after the Mazarin stone is revealed</data>
+    </edge>
+    <edge source="MR. HOLMES" target="MR. WHITE MASON">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. White Mason provides key information to Mr. Holmes regarding the case, indicating his collaboration</data>
+    </edge>
+    <edge source="MR. HOLMES" target="MR. AMES">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Ames provided information to Mr. Holmes regarding the case, thus participating in the investigation.</data>
+    </edge>
+    <edge source="MR. HOLMES" target="WAYSSIDE PUBLIC-HOUSE">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Holmes visited the wayside public-house before arriving at the Copper Beeches</data>
+    </edge>
+    <edge source="THE PREMIER" target="LORD FLOWERS">
+      <data key="d5">6.0</data>
+      <data key="d6">The Premier is likely in communication with Lord Flowers concerning the letters that have diplomatic implications</data>
+    </edge>
+    <edge source="THE PREMIER" target="LORD MERROW">
+      <data key="d5">5.0</data>
+      <data key="d6">The Premier is involved in a correspondence with Lord Merrow regarding diplomatic matters</data>
+    </edge>
+    <edge source="LORD MERROW" target="SIR CHARLES HARDY">
+      <data key="d5">4.0</data>
+      <data key="d6">Both characters are part of a correspondence indicative of diplomatic engagement</data>
+    </edge>
+  </graph>
+</graphml>

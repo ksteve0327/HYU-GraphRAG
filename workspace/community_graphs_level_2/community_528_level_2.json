@@ -1,0 +1,69 @@
+{
+  "community": 528,
+  "level": 2,
+  "parent": 200,
+  "size": 4,
+  "title": "Jack McMurdo and the Eminent Order of Freemen",
+  "summary": "The community centers around Jack McMurdo, a character deeply entwined with the Eminent Order of Freemen and complexities of love, rivalry, and societal expectations in Vermissa. Key relationships between McMurdo, Ettie, and Teddy Baldwin depict the emotional tensions and conflicts arising from personal desires intersecting with external pressures.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "JACK MCMURDO",
+      "label": "JACK MCMURDO",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Jack McMurdo is a complex character from \"The Valley of Fear,\" who plays a prominent role within the narrative. He is a member of the Eminent Order of Freemen, a secretive and possibly contentious society, which highlights his connection to deeper themes of loyalty and honor. Jack experiences intense emotions, particularly regarding his affection for Ettie, showcasing his capacity for love amid a backdrop of societal stigma, particularly the prejudices linked to the Scowrers, a group he is asso..."
+    },
+    {
+      "id": "ETTIE",
+      "label": "ETTIE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Ettie is a significant character associated with Jack McMurdo in the narrative, representing both love and internal conflict. She is depicted as McMurdo's sweetheart, deeply concerned for his safety, particularly given his involvement in criminal activities and the dangers posed by Baldwin and his associates. Ettie's affection for McMurdo is evident as she not only fears for his well-being but also expresses a strong willingness to accompany him during perilous times, highlighting her loyalty a..."
+    },
+    {
+      "id": "EMINENT ORDER OF FREEMEN",
+      "label": "EMINENT ORDER OF FREEMEN",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 3,
+      "description": "The Eminent Order of Freemen is a fraternal organization that offers a sense of community and support for its members across various locations. The organization is marked by its rituals and interactions, which hint at a level of secrecy and seriousness. A notable character, McMurdo, is a member of this society, which is known for promoting charity and good fellowship among its members. However, in the context involving McMurdo, the reputation of the Eminent Order of Freemen is somewhat tarnishe..."
+    },
+    {
+      "id": "TEDDY BALDWIN",
+      "label": "TEDDY BALDWIN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Teddy Baldwin is a rival for Ettie's affections and associated with the Scowrers, creating tension in the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ETTIE",
+      "target": "JACK MCMURDO",
+      "weight": 16.0,
+      "description": "Ettie and Jack McMurdo share a hopeful and complex relationship characterized by their aspirations for escape from the Valley of Fear and their uncertain future. Ettie harbors deep feelings for Jack, which adds emotional depth to her character and complicates her situation. Despite her affection for Jack, she is bound by a promise to marry another man, leading to an internal conflict that heightens the emotional tension between them. This tension underscores their relationship as they navigate ..."
+    },
+    {
+      "source": "JACK MCMURDO",
+      "target": "ETTIE",
+      "weight": 9.0,
+      "description": "Jack McMurdo loves Ettie and wishes to be with her despite the challenges posed by her father's disapproval"
+    },
+    {
+      "source": "JACK MCMURDO",
+      "target": "EMINENT ORDER OF FREEMEN",
+      "weight": 8.0,
+      "description": "Jack McMurdo is a member of the Eminent Order of Freemen, which is part of his identity and the societal conflict he faces"
+    },
+    {
+      "source": "TEDDY BALDWIN",
+      "target": "ETTIE",
+      "weight": 7.0,
+      "description": "Teddy Baldwin is a rival for Ettie's affections, creating conflict in McMurdo's pursuit of her."
+    }
+  ]
+}

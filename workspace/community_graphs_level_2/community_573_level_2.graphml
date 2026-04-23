@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOUND OF THE BASKERVILLES">
+      <data key="d0">HOUND OF THE BASKERVILLES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">The "Hound of the Baskervilles" is a legendary creature rooted in folklore and literature, particularly associated with the character Sherlock Holmes, created by Sir Arthur Conan Doyle. This mythical hound is depicted as a supernatural entity that roams the desolate moors of Dartmoor, enveloping the area in an aura of danger and fear. Locals recount stories of its terrifying call, which contributes to the pervasive sense of dread surrounding the creature.
+
+At the heart of the tale is the myster...</data>
+    </node>
+    <node id="BAKRVILLE HALL">
+      <data key="d0">BAKRVILLE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The ancestral home associated with the Baskerville family, which is central to the legend of the Hound of the Baskervilles.</data>
+    </node>
+    <node id="SIR WILLIAM BASKERVILLE">
+      <data key="d0">SIR WILLIAM BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir William Baskerville was the Chairman of Committees of the House of Commons under Pitt and is part of the Baskerville family history.</data>
+    </node>
+    <node id="EVIL">
+      <data key="d0">EVIL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The concept of evil is invoked during the discussion of the hound and during their pursuit, symbolizing the fear stemming from the legend and the dark atmosphere of the night.</data>
+    </node>
+    <node id="REAR-ADMIRAL BASKERVILLE">
+      <data key="d0">REAR-ADMIRAL BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Rear-Admiral Baskerville served under Rodney in the West Indies and is a character portrayed in Historical legends.</data>
+    </node>
+    <edge source="HOUND OF THE BASKERVILLES" target="BAKRVILLE HALL">
+      <data key="d5">9.0</data>
+      <data key="d6">Baskerville Hall is linked to the legend of the Hound of the Baskervilles, as it is the setting where the legend originates</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="EVIL">
+      <data key="d5">8.0</data>
+      <data key="d6">The concept of evil is tied to the legend of the Hound, emphasizing the terrifying presence they are dealing with</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="SIR WILLIAM BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir William Baskerville is part of the family lineage affected by the events surrounding the Hound of the Baskervilles.</data>
+    </edge>
+    <edge source="HOUND OF THE BASKERVILLES" target="REAR-ADMIRAL BASKERVILLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Rear-Admiral Baskerville's historical character links to the legacy of the Baskerville family involved in the supernatural mystery.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,49 @@
+{
+  "community": 347,
+  "level": 2,
+  "parent": 81,
+  "size": 3,
+  "title": "Reichenbach Fall and Associated Literary Legacy",
+  "summary": "The community centers around Reichenbach Fall, a renowned waterfall in Switzerland that holds significant cultural and literary importance, particularly linked to the rivalry between Sherlock Holmes and Moriarty. The entities include Meiringen, a village near the fall, and the Englischer Hof hotel, which served as accommodations for the iconic characters. The interconnectedness of these entities amplifies their collective relevance to both tourism and literary history.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "REICHENBACH FALL",
+      "label": "REICHENBACH FALL",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Reichenbach Fall is a renowned waterfall situated in Switzerland, celebrated not only for its breathtaking scenic beauty but also for its perilous and dramatic landscape. The site holds significant cultural and literary importance, particularly related to the iconic rivalry between the fictional detective Sherlock Holmes and his arch-nemesis, Professor Moriarty.\n\nThe backdrop of Reichenbach Fall became famous in the Sherlock Holmes stories as the site of a crucial confrontation between Holmes a..."
+    },
+    {
+      "id": "MEIRINGEN",
+      "label": "MEIRINGEN",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Meiringen is a picturesque village located in Switzerland, notably situated near the famous Reichenbach Falls, a popular tourist destination. The village serves as a significant point for visitors exploring the natural beauty of the falls. Additionally, Meiringen is linked to the fictional world of Sherlock Holmes, as it is mentioned in connection with Holmes's case in a letter that was later deemed a hoax. This adds a layer of intrigue to the village's appeal, attracting both mystery enthusias..."
+    },
+    {
+      "id": "ENGLISCHER HOF",
+      "label": "ENGLISCHER HOF",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Englischer Hof is a prominent hotel located in Baden, renowned for its historical significance and role in various narratives. Notably, it is the establishment where Lady Frances Carfax resided for two weeks following her departure from Lausanne. This aspect underscores the hotel's association with notable characters and events. Additionally, the Englischer Hof is referenced in the search for information regarding the Rev. Dr. Shlessinger, highlighting its function as a hub for inquiries and co..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MEIRINGEN",
+      "target": "REICHENBACH FALL",
+      "weight": 6.0,
+      "description": "Meiringen is located near the Reichenbach Fall, making it an important location for tourists visiting the fall."
+    },
+    {
+      "source": "ENGLISCHER HOF",
+      "target": "MEIRINGEN",
+      "weight": 5.0,
+      "description": "The Englischer Hof is located in Meiringen, where Holmes and Watson have accommodations."
+    }
+  ]
+}

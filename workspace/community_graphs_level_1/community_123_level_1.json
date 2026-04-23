@@ -1,0 +1,379 @@
+{
+  "community": 123,
+  "level": 1,
+  "parent": 8,
+  "size": 24,
+  "title": "Douglas Murder Investigation Community",
+  "summary": "The community revolves around the investigation into the murder of Mr. Douglas, encompassing key entities including Barker, Mrs. Douglas, and various other witnesses and suspects. The interconnected relationships among these characters depict a web of emotional ties, rivalries, and potential conspiracies critical to unraveling the crime.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MR. DOUGLAS",
+      "label": "MR. DOUGLAS",
+      "type": "PERSON",
+      "degree": 22,
+      "frequency": 5,
+      "description": "Mr. Douglas is a pivotal character within the narrative, deeply intertwined with a significant event characterized as a 'secret.' His life comes to a tragic end, as he is identified as the deceased individual at the center of an ongoing murder investigation. The circumstances surrounding his death involve him being shot, making him the primary victim in this case. \n\nFurthermore, Mr. Douglas is depicted as a husband to Mrs. Douglas, who possesses a mysterious past in America that he kept hidden...."
+    },
+    {
+      "id": "MRS. DOUGLAS",
+      "label": "MRS. DOUGLAS",
+      "type": "PERSON",
+      "degree": 21,
+      "frequency": 13,
+      "description": "Mrs. Douglas is a central character in the narrative surrounding the murder investigation of her husband, Mr. Douglas. As his wife, she is depicted as a tall, beautiful, and composed English lady who deeply cares for her husband, demonstrating concern for his safety and the secrets of his life. Despite the tragic circumstances of his death, she navigates a complicated emotional landscape, at times expressing grief and distress, particularly upon hearing the news of her husband's demise, and at ..."
+    },
+    {
+      "id": "VALLEY OF FEAR",
+      "label": "VALLEY OF FEAR",
+      "type": "EVENT",
+      "degree": 11,
+      "frequency": 2,
+      "description": "The Valley of Fear refers to a significant narrative element within the context of a broader mystery surrounding various characters. It is specifically associated with Mr. Douglas, who uses this term to describe a perilous aspect of his past experiences in America. The reference implies a backdrop characterized by danger, fear, and potentially violent circumstances, enriching the dramatic tension within the unfolding story. Throughout the narrative, this evocative phrase serves as a crucial mar..."
+    },
+    {
+      "id": "BARKER",
+      "label": "BARKER",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Barker is a multifaceted character deeply entwined in the investigation surrounding the murder of Douglas. He plays a critical role by actively providing observations and theories about the circumstances of the crime, showcasing his engagement and investment in seeking the truth. As a close friend of Douglas, who honored Barker by choosing him as the best man at his wedding, Barker's personal connection to the victim adds a layer of emotional complexity to his involvement in the case.\n\nIn addit..."
+    },
+    {
+      "id": "AMES",
+      "label": "AMES",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Ames is a prominent servant in the household, fulfilling the role of butler at the Manor House. During a critical murder investigation, he becomes a key figure as he is present to witness and gather information about the unfolding events. Ames plays a vital role in the household's operations, including the critical task of lowering the drawbridge, which is significant to the narrative of the investigation.\n\nHis responsibilities extend beyond mere duties; he actively participates in the inquiry ..."
+    },
+    {
+      "id": "SERGEANT",
+      "label": "SERGEANT",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 5,
+      "description": "The Sergeant is a multifaceted character who embodies a blend of military and law enforcement backgrounds. He is recognized as a retired soldier from the Royal Marine Light Infantry, showcasing a distinct military demeanor and often found in uniform, which adds a layer of authority to his presence. Throughout his career, the Sergeant has been marked by his involvement in various significant events, including a harrowing experience during a conflict aboard the ship Gloria Scott, where he sustain..."
+    },
+    {
+      "id": "BAKER",
+      "label": "BAKER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Baker is a significant character entwined in a complex conspiracy surrounding a murder. Initially portrayed as a suspect in the ongoing investigation, Baker's involvement raises questions about his true role in the events leading up to the crime. Following the murder, Baker arrives at the scene where the conflict has unfolded. His swift assessment of the situation suggests that he possesses critical information and insight into the circumstances surrounding the incident. \n\nDespite being implica..."
+    },
+    {
+      "id": "ALEN",
+      "label": "ALEN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alen is mentioned as the housekeeper giving evidence regarding the timeline of events related to the murder."
+    },
+    {
+      "id": "HAMMER",
+      "label": "HAMMER",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The hammer was found at the crime scene, indicating potential clues related to the murder of Mr. Douglas."
+    },
+    {
+      "id": "AIMS",
+      "label": "AIMS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Aims is the butler who is questioned by Holmes about Mr. Douglas's habits and injuries."
+    },
+    {
+      "id": "BOARDING HOUSE",
+      "label": "BOARDING HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The boarding house run by Mrs. Charpentier where Mr. Drebber was staying until his notice to leave."
+    },
+    {
+      "id": "MRS. ALLEN",
+      "label": "MRS. ALLEN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Mrs. Allen is the housekeeper at the Manor House, known for her dedicated and supportive nature in times of crisis. Following the shocking discovery of a murder, she played a crucial role in providing assistance to Mrs. Douglas, who was in a state of distress. Mrs. Allen attended to Mrs. Douglas personally, offering comfort and companionship during a challenging moment. Furthermore, she took proactive measures by removing Mrs. Douglas from the immediate vicinity of the crime scene, ensuring her..."
+    },
+    {
+      "id": "THE SCENE OF THE CRIME",
+      "label": "THE SCENE OF THE CRIME",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The scene of the crime is a crucial location within the investigation that Holmes and Watson are approaching to gather evidence."
+    },
+    {
+      "id": "BARKER'S ANGER",
+      "label": "BARKER'S ANGER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Barker's impotent anger reflects his emotional response to the ongoing situation involving the king-devil, showcasing his desperation."
+    },
+    {
+      "id": "MRS. BAKER",
+      "label": "MRS. BAKER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Baker is mentioned as the wife of Baker, who was advised not to see the scene of the conflict."
+    },
+    {
+      "id": "RAT TRAP",
+      "label": "RAT TRAP",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A metaphorical term used to describe the confinement or situation that Mr. Douglas experienced before providing his account."
+    },
+    {
+      "id": "BLOODSTAINED SLIPPER",
+      "label": "BLOODSTAINED SLIPPER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bloodstained slipper is evidence placed by Barker to support their version of events."
+    },
+    {
+      "id": "BODYMASTER MCGINTY",
+      "label": "BODYMASTER MCGINTY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Bodymaster McGinty is a person from Mr. Douglas's past, mentioned in relation to his history and significant enough to invoke anger and horror during his delirium."
+    },
+    {
+      "id": "DINNER ROOM",
+      "label": "DINNER ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dining room is where Mrs. Douglas initially appears to be discreet and grieving before her encounter with Barker in the garden."
+    },
+    {
+      "id": "HUNTING ACCIDENT",
+      "label": "HUNTING ACCIDENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The hunting accident is an event from Mr. Douglas's past that caused him to be delirious and speak of Bodymaster McGinty."
+    },
+    {
+      "id": "THEFT OF WEDDING RING",
+      "label": "THEFT OF WEDDING RING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The act of taking Mr. Douglas's wedding ring is a crucial element in the murder investigation, suggesting robbery as a motive."
+    },
+    {
+      "id": "THE ROOM OF FATE",
+      "label": "THE ROOM OF FATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The room where the sergeant holds vigil regarding the investigation into Mr. Douglas's death."
+    },
+    {
+      "id": "BIRLSTONE RAILWAY SMASH",
+      "label": "BIRLSTONE RAILWAY SMASH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Refers to a tragic accident that is mentioned as a point of reference for the severity of injuries observed in Mr. Douglas's murder."
+    },
+    {
+      "id": "LIGHTS",
+      "label": "LIGHTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The flickering lights observed by the sergeant indicate possible activity in the house connected to the missing lady's case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. DOUGLAS",
+      "target": "MR. DOUGLAS",
+      "weight": 34.0,
+      "description": "Mrs. Douglas is the wife of Mr. Douglas, indicating a deeply personal relationship characterized by love and care. The couple shared a close bond, which became increasingly evident following the tragic event of Mr. Douglas's murder. This devastating incident has profoundly affected Mrs. Douglas, marking a significant turning point in her life. \n\nIn addition to coping with her grief, Mrs. Douglas is actively involved in the investigation surrounding her husband's death. Her commitment to finding..."
+    },
+    {
+      "source": "BAKER",
+      "target": "MRS. DOUGLAS",
+      "weight": 15.0,
+      "description": "Baker and Mrs. Douglas are both implicated in a conspiracy related to the murder of Douglas. Their involvement has raised suspicions among investigators, primarily due to their testimonies and the actions they took during the course of the investigation. Both individuals have been scrutinized as potential conspirators in the case, indicating a deeper connection to the circumstances surrounding Douglas's death. The investigation has revealed that their statements may not fully align with other g..."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "THE ROOM OF FATE",
+      "weight": 9.0,
+      "description": "Mr. Douglas's body is central to the events occurring in the room of Fate, tying him directly to the investigation"
+    },
+    {
+      "source": "BARKER",
+      "target": "MR. DOUGLAS",
+      "weight": 9.0,
+      "description": "Barker is investigating the circumstances of Mr. Douglas's murder, which establishes a direct relationship through the investigation"
+    },
+    {
+      "source": "SERGEANT",
+      "target": "BARKER",
+      "weight": 8.0,
+      "description": "The sergeant works alongside Barker to solve the murder case, indicating a partnership in the investigation"
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "BODYMASTER MCGINTY",
+      "weight": 7.0,
+      "description": "Mr. Douglas has a past connection with Bodymaster McGinty, indicating a potentially dangerous relationship that causes distress for Mr. Douglas."
+    },
+    {
+      "source": "MRS. DOUGLAS",
+      "target": "MRS. ALLEN",
+      "weight": 7.0,
+      "description": "Mrs. Allen stays with Mrs. Douglas to provide comfort during her distress over Jack's death"
+    },
+    {
+      "source": "AIMS",
+      "target": "MR. DOUGLAS",
+      "weight": 7.0,
+      "description": "Aims provides insights about Mr. Douglas's habits and injuries, linking him directly to the victim."
+    },
+    {
+      "source": "BARKER",
+      "target": "MRS. DOUGLAS",
+      "weight": 7.0,
+      "description": "Barker is a key figure involved in the ongoing situation concerning Mrs. Douglas. He brings Dr. Watson to meet her, indicating that he is actively engaged in the circumstances surrounding her plight. The context suggests that his presence is significant to the unfolding events, as he serves as a bridge between Mrs. Douglas and Dr. Watson, who may be instrumental in addressing or resolving her concerns.\n\nAdditionally, Barker has a personal connection to Mrs. Douglas through his friendship with h..."
+    },
+    {
+      "source": "AMES",
+      "target": "MR. DOUGLAS",
+      "weight": 7.0,
+      "description": "Ames, as the butler, has insights about Mr. Douglas's activities prior to the murder, linking him to the victim"
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "HUNTING ACCIDENT",
+      "weight": 6.0,
+      "description": "Mr. Douglas's hunting accident is a significant event in his life that led to his delirious state and mention of possible enemies."
+    },
+    {
+      "source": "AMES",
+      "target": "MRS. DOUGLAS",
+      "weight": 6.0,
+      "description": "Ames measures the emotional and situational context of Mrs. Douglas's reaction during the chaotic moments after Mr. Douglas's death is revealed."
+    },
+    {
+      "source": "BARKER",
+      "target": "AMES",
+      "weight": 6.0,
+      "description": "Barker is shown to rely on Ames for details of the events surrounding Mr. Douglas's murder, establishing a knowledge relationship"
+    },
+    {
+      "source": "MRS. ALLEN",
+      "target": "MRS. DOUGLAS",
+      "weight": 6.0,
+      "description": "Mrs. Allen helped Mrs. Douglas after the murder, indicating her role in the immediate aftermath of the event"
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "VALLEY OF FEAR",
+      "weight": 6.0,
+      "description": "Mr. Douglas associates the Valley of Fear with a past danger that he has experienced, making it a significant part of his life's narrative."
+    },
+    {
+      "source": "BLOODSTAINED SLIPPER",
+      "target": "BARKER",
+      "weight": 6.0,
+      "description": "Barker placed the bloodstained slipper as part of a cover-up for the escape of the murderer"
+    },
+    {
+      "source": "DINNER ROOM",
+      "target": "MRS. DOUGLAS",
+      "weight": 5.0,
+      "description": "Mrs. Douglas's emotional state in the dining room contrasts with her later demeanor in the garden, illustrating her character complexity."
+    },
+    {
+      "source": "SERGEANT",
+      "target": "THE SCENE OF THE CRIME",
+      "weight": 5.0,
+      "description": "The sergeant guides Holmes and Watson to the scene of the crime, showing an operational connection"
+    },
+    {
+      "source": "BARKER",
+      "target": "BARKER'S ANGER",
+      "weight": 5.0,
+      "description": "Barker's anger is a reaction to the overwhelming situation he faces, reflecting a relationship between his emotions and the pressing crisis"
+    },
+    {
+      "source": "MRS. DOUGLAS",
+      "target": "ALEN",
+      "weight": 5.0,
+      "description": "Mrs. Douglas's actions and reactions are observed and commented upon by Alen, who provides insights into the situation surrounding the murder."
+    },
+    {
+      "source": "HAMMER",
+      "target": "MR. DOUGLAS",
+      "weight": 5.0,
+      "description": "The hammer is connected to Mr. Douglas as it was used in the context of altering pictures, indicating activities that happened prior to the murder"
+    },
+    {
+      "source": "MRS. DOUGLAS",
+      "target": "VALLEY OF FEAR",
+      "weight": 5.0,
+      "description": "Mrs. Douglas knows about the Valley of Fear from her husband, indicating a connection between their relationship and the mysterious past that troubles Mr. Douglas."
+    },
+    {
+      "source": "BIRLSTONE RAILWAY SMASH",
+      "target": "MR. DOUGLAS",
+      "weight": 4.0,
+      "description": "The reference to the Birlstone railway smash compares the severity of Mr. Douglas's injuries, connecting them symbolically"
+    },
+    {
+      "source": "SERGEANT",
+      "target": "AMES",
+      "weight": 1.0,
+      "description": "The sergeant questions Ames for information, creating a direct link in the investigation"
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "BOARDING HOUSE",
+      "weight": 1.0,
+      "description": "Mr. Douglas and Mrs. Douglas met at the boarding house, marking it as a significant place in their romantic history."
+    },
+    {
+      "source": "MR. DOUGLAS",
+      "target": "RAT TRAP",
+      "weight": 1.0,
+      "description": "Mr. Douglas refers to his previous confinement conditions metaphorically as a \"rat trap,\" implying he was trapped in an unfortunate situation"
+    },
+    {
+      "source": "BAKER",
+      "target": "MRS. BAKER",
+      "weight": 1.0,
+      "description": "Baker communicates with his wife to prevent her from seeing the aftermath of the violent encounter"
+    },
+    {
+      "source": "THEFT OF WEDDING RING",
+      "target": "MR. DOUGLAS",
+      "weight": 1.0,
+      "description": "The theft of Mr. Douglas's wedding ring is a significant part of the motive behind his murder."
+    },
+    {
+      "source": "SERGEANT",
+      "target": "LIGHTS",
+      "weight": 1.0,
+      "description": "The Sergeant reports seeing flickering lights where the activity is possibly related to the case of the missing lady"
+    }
+  ]
+}

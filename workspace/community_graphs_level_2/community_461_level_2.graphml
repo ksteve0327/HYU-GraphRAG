@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LEPER HOSPITAL">
+      <data key="d0">LEPER HOSPITAL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The Leper Hospital is a specialized medical facility dedicated to the treatment and care of individuals affected by leprosy, a chronic infectious disease that historically has been met with significant stigma. Within this hospital, patients are provided with essential medical attention and are often isolated from the general population to prevent the spread of the disease and to offer a space where they can receive both physical and emotional support without fear of discrimination.
+
+In a signif...</data>
+    </node>
+    <node id="DISEASE">
+      <data key="d0">DISEASE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Disease refers to any condition that disrupts the normal functioning of the body, impacting physical, mental, or social well-being. It encompasses a wide range of ailments, some of which can be communicable and spread among populations. Notably, the concept of disease is illustrated in the context of leprosy, which serves as an example of a condition that has historically posed significant public health challenges.
+
+In this particular case, the disease in question is significant for its unique ...</data>
+    </node>
+    <node id="PRETORIA">
+      <data key="d0">PRETORIA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Pretoria is a city located in South Africa, recognized as one of the country's three capital cities. It serves as the administrative capital, where significant government institutions are established. Additionally, Pretoria is noted for its historical significance, including being near the site of notable battles in South Africa's history. The city is also home to important medical facilities, including a general hospital, which plays a crucial role in serving the local population. With its uni...</data>
+    </node>
+    <edge source="LEPER HOSPITAL" target="DISEASE">
+      <data key="d5">9.0</data>
+      <data key="d6">The Leper Hospital specializes in the treatment of diseases like leprosy.</data>
+    </edge>
+    <edge source="LEPER HOSPITAL" target="PRETORIA">
+      <data key="d5">7.0</data>
+      <data key="d6">The Leper Hospital is located in Pretoria where patients with leprosy receive treatment.</data>
+    </edge>
+  </graph>
+</graphml>

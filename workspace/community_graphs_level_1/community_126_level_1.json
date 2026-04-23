@@ -1,0 +1,105 @@
+{
+  "community": 126,
+  "level": 1,
+  "parent": 8,
+  "size": 7,
+  "title": "Tunbridge Wells, Birlstone and the Valley of Fear",
+  "summary": "This community centers around Tunbridge Wells and Birlstone, two pivotal settings in the narrative involving John Douglas and the ensuing crime connected to him. The intertwined histories of these locales shape the backdrop of the intrigue in Arthur Conan Doyle's 'The Valley of Fear'. The connections between these entities underlie significant events, with Tunbridge Wells serving as a place of encounter and Birlstone as a site of mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BIRLSTONE",
+      "label": "BIRLSTONE",
+      "type": "GEO",
+      "degree": 12,
+      "frequency": 7,
+      "description": "Birlstone is a fictional village in England, specifically situated on the northern border of Sussex. It is characterized by its picturesque cottages and an increasing number of affluent residents, contributing to its charm and historical significance as a small, ancient village. The village serves as a critical setting for Arthur Conan Doyle's novel \"The Valley of Fear,\" where it becomes the focal point of a mysterious crime involving the murder of Mr. John Douglas.\n\nIn Birlstone, the Manor Hou..."
+    },
+    {
+      "id": "TUNBRIDGE WELLS",
+      "label": "TUNBRIDGE WELLS",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 5,
+      "description": "Tunbridge Wells is a notable town that serves as a pivotal setting in the narrative surrounding John Douglas. It is marked by several significant events that are crucial to Douglas's case. Among these events, Tunbridge Wells is identified as the location where Douglas experienced a critical confrontation with an enemy, underscoring the town's importance in the unfolding of the plot.\n\nThe town becomes particularly relevant not only as a site of personal encounter for Douglas but also as the back..."
+    },
+    {
+      "id": "MANOR HOUSE OF BIRLSTONE",
+      "label": "MANOR HOUSE OF BIRLSTONE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Manor House of Birlstone is an ancient building dating back to the crusades, now a significant site in the murder investigation."
+    },
+    {
+      "id": "WEALD FOREST",
+      "label": "WEALD FOREST",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Weald Forest is a historic forest region whose edge is believed to be near Birlstone, contributing to the picturesque landscape of the area."
+    },
+    {
+      "id": "CRUSADES",
+      "label": "CRUSADES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Crusades were a series of religious wars occurring in the Middle Ages, during which the original Manor House in Birlstone was built."
+    },
+    {
+      "id": "JACOBEAN PERIOD",
+      "label": "JACOBEAN PERIOD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Jacobean period refers to the era during the reign of King James I of England when the later brick house was constructed upon the ruins of the original Manor House."
+    },
+    {
+      "id": "VILLAS",
+      "label": "VILLAS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Villas are modern residential structures that have recently been constructed in Birlstone to accommodate the new affluent residents."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BIRLSTONE",
+      "target": "TUNBRIDGE WELLS",
+      "weight": 11.0,
+      "description": "Birlstone is a notable location situated to the west of Tunbridge Wells, providing context for its geographical orientation. This positioning is significant as it indicates that Birlstone serves as a point of reference in relation to Tunbridge Wells. Furthermore, Birlstone is highlighted for its relevance to a narrative involving Mr. Holmes, who was traveling from Tunbridge Wells to Birlstone. This detail emphasizes the proximity between the two locations, suggesting that Birlstone is not only ..."
+    },
+    {
+      "source": "MANOR HOUSE OF BIRLSTONE",
+      "target": "CRUSADES",
+      "weight": 8.0,
+      "description": "The Manor House of Birlstone dates back to the time of the Crusades when it was originally built"
+    },
+    {
+      "source": "MANOR HOUSE OF BIRLSTONE",
+      "target": "JACOBEAN PERIOD",
+      "weight": 7.0,
+      "description": "The current form of the Manor House was built during the Jacobean period upon earlier ruins."
+    },
+    {
+      "source": "BIRLSTONE",
+      "target": "MANOR HOUSE OF BIRLSTONE",
+      "weight": 6.0,
+      "description": "The Manor House is a significant site located in Birlstone, where part of the murder investigation occurs"
+    },
+    {
+      "source": "BIRLSTONE",
+      "target": "VILLAS",
+      "weight": 6.0,
+      "description": "Birlstone has seen the construction of new villas due to an increase in its affluent residents."
+    },
+    {
+      "source": "BIRLSTONE",
+      "target": "WEALD FOREST",
+      "weight": 5.0,
+      "description": "The edge of Weald Forest is nearby Birlstone, adding to its scenic charm"
+    }
+  ]
+}

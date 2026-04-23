@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DARTMOOR">
+      <data key="d0">DARTMOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">13</data>
+      <data key="d3">11</data>
+      <data key="d4">Dartmoor is a vast expanse of open moorland situated in southern Devon, England, characterized by its rugged terrain and stunning natural beauty. This sparsely populated region is well-known for its wild ponies, which roam freely across its diverse landscape. Dartmoor serves as an important backdrop in various narratives, particularly in the context of mystery and investigation. 
+
+In literary works, Dartmoor is notably mentioned in relation to the fate of Mr. Sholto, adding a layer of intrigue ...</data>
+    </node>
+    <node id="WESSEX CUP">
+      <data key="d0">WESSEX CUP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">The Wessex Cup is a notable horse racing event that showcases a variety of competitors in the equestrian sports scene. Among the horses featured in this competition are prominent contenders like Silver Blaze and Bayard. Silver Blaze, in particular, was regarded as the favorite prior to a significant catastrophe that impacted the event. This highlights both the competitive nature of the Wessex Cup and the prominence of Silver Blaze within this race. The event serves as a platform for various hor...</data>
+    </node>
+    <node id="TAVISTOCK">
+      <data key="d0">TAVISTOCK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">5</data>
+      <data key="d4">Tavistock is a town situated in Devon, England, characterized by its distinct steeples and close proximity to Dartmoor. It is noted for its relevance to an ongoing investigation, serving as a central hub for the operations conducted by authorities involved in the case. The Colonel and the Inspector have plans to travel to Tavistock together upon completing their work at the scene of the investigation, indicating its significance in their collaborative efforts.
+
+Geographically, Tavistock lies ap...</data>
+    </node>
+    <node id="HEATH NEWTON">
+      <data key="d0">HEATH NEWTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Heath Newton is the owner of one of the competing horses, The Negro, in the Wessex Cup.</data>
+    </node>
+    <node id="COLONEL WARDLAW">
+      <data key="d0">COLONEL WARDLAW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Wardlaw is the owner of the horse Pugilist, which is competing in the Wessex Cup.</data>
+    </node>
+    <node id="LORD SINGLEFORD">
+      <data key="d0">LORD SINGLEFORD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Singleford is the owner of the horse Rasper, which is competing in the Wessex Cup.</data>
+    </node>
+    <node id="PULLMAN CAR">
+      <data key="d0">PULLMAN CAR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Pullman car is the location where Colonel Ross and Holmes traveled back to London after resolving the mystery.</data>
+    </node>
+    <edge source="DARTMOOR" target="TAVISTOCK">
+      <data key="d5">6.0</data>
+      <data key="d6">Tavistock is located within the Dartmoor area, serving as the location for events surrounding the investigation.</data>
+    </edge>
+    <edge source="DARTMOOR" target="WESSEX CUP">
+      <data key="d5">4.0</data>
+      <data key="d6">The Wessex Cup is a horse racing event that is held within the Dartmoor region</data>
+    </edge>
+    <edge source="DARTMOOR" target="PULLMAN CAR">
+      <data key="d5">1.0</data>
+      <data key="d6">The Pullman car was used for travel back from Dartmoor after the investigation, connecting two key locations</data>
+    </edge>
+    <edge source="WESSEX CUP" target="HEATH NEWTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Heath Newton is an owner of a horse competing in the Wessex Cup, which adds to the competitive context of the event.</data>
+    </edge>
+    <edge source="WESSEX CUP" target="COLONEL WARDLAW">
+      <data key="d5">5.0</data>
+      <data key="d6">Colonel Wardlaw is the owner of a horse (Pugilist) that is competing in the Wessex Cup.</data>
+    </edge>
+    <edge source="WESSEX CUP" target="LORD SINGLEFORD">
+      <data key="d5">1.0</data>
+      <data key="d6">Lord Singleford is the owner of a horse (Rasper) that is competing in the Wessex Cup.</data>
+    </edge>
+  </graph>
+</graphml>

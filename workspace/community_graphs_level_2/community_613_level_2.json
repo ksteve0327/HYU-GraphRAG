@@ -1,0 +1,91 @@
+{
+  "community": 613,
+  "level": 2,
+  "parent": 266,
+  "size": 6,
+  "title": "Mary Maberley and The Three Gables Investigation",
+  "summary": "This community centers around Mary Maberley, who seeks assistance from detective Sherlock Holmes regarding strange incidents at her residence, The Three Gables. The relationships among entities such as Mary Maberley, her deceased husband Mortimer, lawyer Sutro, and a house agent proposing to buy her house indicate complexities involving legal and emotional stakes tied to the property, exacerbated by the mysteries associated with it.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MARY MABERLEY",
+      "label": "MARY MABERLEY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Mary Maberley is a character reaching out to Sherlock Holmes for advice regarding strange incidents at her house."
+    },
+    {
+      "id": "THE THREE GABLES",
+      "label": "THE THREE GABLES",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The Three Gables is a house located in Harrow Weald, owned by Mrs. Mary Maberley. This residence has become a focal point of an investigation, drawing the attention of Sherlock Holmes. Mrs. Maberley sought Holmes's assistance regarding concerns tied to her property, indicating that there may be significant issues or events stemming from her ownership of the house. The Three Gables, therefore, serves not only as her residence but also as a central element in the unfolding mystery that involves M..."
+    },
+    {
+      "id": "HARROW WEALD",
+      "label": "HARROW WEALD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Harrow Weald is a significant location involved in the discussions surrounding a particular case characterized by criminal activities and investigations. It serves as a focal point for the characters as they examine various aspects of the case. Additionally, the esteemed detective, Holmes, indicates that he must travel to Harrow Weald in connection with this case, underscoring its importance in his investigative efforts. The location stands out as a central element in the narrative, linking the..."
+    },
+    {
+      "id": "MORTIMER MABERLEY",
+      "label": "MORTIMER MABERLEY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mortimer Maberley is the late husband of Mary Maberley and was once a client of Sherlock Holmes."
+    },
+    {
+      "id": "SUTRO",
+      "label": "SUTRO",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "SUTRO is a lawyer who has taken on significant roles in various legal matters. One of his clients is Mary Maberley, for whom he provides legal counsel regarding a peculiar real estate agreement she is contemplating. His expertise and advice are crucial as Mary navigates the complexities of this agreement, ensuring she makes informed decisions.\n\nIn addition to his work with Mary, SUTRO is also representing a client involved in a burglary case. This further showcases his versatility and proficien..."
+    },
+    {
+      "id": "HOUSE AGENT",
+      "label": "HOUSE AGENT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The house agent is a character that approached Mary Maberley proposing to buy her house and furniture."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MARY MABERLEY",
+      "target": "THE THREE GABLES",
+      "weight": 9.0,
+      "description": "Mary Maberley lives at The Three Gables, the site of strange incidents"
+    },
+    {
+      "source": "MARY MABERLEY",
+      "target": "MORTIMER MABERLEY",
+      "weight": 8.0,
+      "description": "Mary Maberley is the wife of Mortimer Maberley, who is now deceased and was a client of Holmes"
+    },
+    {
+      "source": "MARY MABERLEY",
+      "target": "SUTRO",
+      "weight": 8.0,
+      "description": "Mary Maberley seeks legal advice from Mr. Sutro regarding the document presented by the house agent"
+    },
+    {
+      "source": "HARROW WEALD",
+      "target": "MARY MABERLEY",
+      "weight": 1.0,
+      "description": "Harrow Weald is the location related to Mary Maberley's request for Holmes's assistance"
+    },
+    {
+      "source": "HOUSE AGENT",
+      "target": "MARY MABERLEY",
+      "weight": 1.0,
+      "description": "The house agent approached Mary Maberley with an offer concerning the sale of her house"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Aldershot Community and the Barclay Incident</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 621 · Original size 6 · Nodes 6 · Edges 8</text>
+  <text x="82" y="160" class="summary">The community centered around Aldershot involves key entities including Mrs. Barclay, Colonel Barclay, Miss Morrison, the Guild of St. George, and the Watt Street Chapel. Their relationships and the circumstances surrounding Colonel Barclay&#x27;s death create a c...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="960.64" y1="342.45" x2="985.09" y2="571.02" stroke="rgba(148,163,184,0.42)" stroke-width="4.12" /><line x1="985.09" y1="571.02" x2="1225.05" y2="760.91" stroke="rgba(148,163,184,0.42)" stroke-width="3.61" /><line x1="985.09" y1="571.02" x2="90.00" y2="457.32" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="985.09" y1="571.02" x2="960.64" y2="342.45" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="960.64" y1="342.45" x2="1643.99" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="960.64" y1="342.45" x2="90.00" y2="457.32" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1710.00" y1="1210.00" x2="1225.05" y2="760.91" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="985.09" y1="571.02" x2="1643.99" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>ALDERSHOT | GEO | degree 7 | Aldershot is a town located in Hampshire, England, which serves as a significant setting in the investigation involving Sherlock Holmes and Dr. Watson. It is referenced as a destination for their journey to further explore the circumstances surrounding the Colonel&#x27;s death. Notably, Aldershot is where the Royal Munsters are stationed, and it is here that crucial events leading to the inquiry into Colonel Barclay&#x27;s alleged murder took place. In the course of their investigation, Holmes and Watso....</title><circle cx="90.00" cy="457.32" r="16.62" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. BARCLAY | PERSON | degree 7 | Mrs. Barclay, formerly known as Miss Nancy Devoy, is a key figure embroiled in the serious charge of her husband Colonel Barclay&#x27;s murder. She is currently at risk of being tried for his death, which has raised significant suspicions due to her mysterious past involving a man named Henry Wood, an old friend of hers. The nature of her relationship with Henry complicates the narrative, as it is suggested that there may have been a quarrel between Mrs. Barclay and Colonel Barclay, potentially link...</title><circle cx="985.09" cy="571.02" r="16.93" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MISS MORRISON | PERSON | degree 4 | Miss Morrison is a young lady known for her timid eyes and blond hair, and she is a friend and companion of Mrs. Barclay. During a critical period related to a dispute involving Mrs. Barclay, Miss Morrison was present with her, providing insight into the events surrounding the incident that occurred one evening. She attended the Guild meeting alongside Mrs. Barclay, indicating her involvement in the social and community matters pertinent to the situation at hand. Furthermore, Miss Morrison is c...</title><circle cx="960.64" cy="342.45" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GUILD OF ST. GEORGE | ORGANIZATION | degree 2 | The Guild of St. George is a charitable organization founded with the purpose of providing the impoverished community with cast-off clothing. This initiative reflects a commitment to aid those in need, emphasizing the importance of supporting the less fortunate. Mrs. Barclay played a significant role in the organization, demonstrating her dedication to its mission and values. Additionally, the Guild of St. George was established in connection with the Watt Street Chapel, indicating a link betwe...</title><circle cx="1225.05" cy="760.91" r="13.40" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WATT STREET MISSION | EVENT | degree 2 | The Watt Street Mission is where Miss Morrison and Mrs. Barclay were coming from when they encountered Henry Wood.</title><circle cx="1643.99" cy="180.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WATT STREET CHAPEL | ORGANIZATION | degree 1 | Watt Street Chapel is associated with the Guild of St. George and is a place where charitable activities are organized.</title><circle cx="1710.00" cy="1210.00" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="111.62" y="461.32" class="label">ALDERSHOT</text><text x="1007.02" y="575.02" class="label">MRS. BARCLAY</text><text x="980.86" y="346.45" class="label">MISS MORRISON</text><text x="1243.45" y="764.91" class="label">GUILD OF ST. GEORGE</text></g>
+</svg>

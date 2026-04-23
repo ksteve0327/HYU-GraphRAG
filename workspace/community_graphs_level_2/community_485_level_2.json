@@ -1,0 +1,49 @@
+{
+  "community": 485,
+  "level": 2,
+  "parent": 181,
+  "size": 3,
+  "title": "The Body and Blood Investigation Community",
+  "summary": "The community centers around the investigation of a murder involving the unfortunate baronet's death. Key entities include Sherlock Holmes, whose analytical skills play a crucial role, and elements like blood and a handkerchief, which carry significant implications for understanding the crime narrative.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "BLOOD",
+      "label": "BLOOD",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 6,
+      "description": "The entity \"BLOOD\" is explored in various significant contexts, reflecting both its literal and metaphorical implications in crime and investigation narratives. \n\nDrawing blood encompasses both emotional and narrative weight, serving as a powerful symbol throughout the descriptions. Notably, blood found in a zinc pail under the sink is critical to an investigation, hinting at foul play that necessitates further inquiry. Furthermore, the presence of blood from a mother and child starkly highligh..."
+    },
+    {
+      "id": "THE BODY",
+      "label": "THE BODY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The body refers to the unfortunate baronet whose death is central to the investigation carried out by Sherlock Holmes"
+    },
+    {
+      "id": "HANDKERCHIEF",
+      "label": "HANDKERCHIEF",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The handkerchief is used by the narrator in an attempt to stop the bleeding from their wounded thumb following an injury."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BLOOD",
+      "target": "THE BODY",
+      "weight": 9.0,
+      "description": "The blood found on the chair is directly related to the body of the deceased Sir, providing evidence in the case"
+    },
+    {
+      "source": "BLOOD",
+      "target": "HANDKERCHIEF",
+      "weight": 6.0,
+      "description": "The handkerchief was used to help control the bleeding from the wound on the narrator's hand"
+    }
+  ]
+}

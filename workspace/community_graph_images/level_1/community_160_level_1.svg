@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Sherlock Holmes Community: Sir James, Admiral Sinclair, and Colonel Walter</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 160 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">This community centers around key characters involved in a complex narrative concerning maritime affairs and a significant investigation, with strong ties between Sir James, Admiral Sinclair, and Colonel Walter. Their interrelationships highlight the intertwi...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="985.99" y1="505.60" x2="621.99" y2="504.10" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="621.99" y1="504.10" x2="389.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="621.99" y1="504.10" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="985.99" y1="505.60" x2="1710.00" y2="464.55" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>SIR JAMES | PERSON | degree 7 | Sir James is portrayed as a gentleman who plays a significant role in assisting Sherlock Holmes and Dr. John Watson. He arrives in their vicinity to contribute to the unfolding narrative, keen to learn about the events that have transpired. His involvement is marked by a critical situation surrounding stolen plans, which highlights his importance in the intricate web of relationships and events that comprise the story. He is noted to have left for London, armed with a key to a safe that may hol...</title><circle cx="621.99" cy="504.10" r="15.96" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>COLONEL VALENTINE WALTER | PERSON | degree 3 | Colonel Valentine Walter is a character who plays a potentially significant role in the overarching plot, particularly highlighted during the climactic moments of an investigation. He is depicted as a figure entwined in the narrative&#x27;s central conflict, adding depth to the unfolding story. Moreover, Colonel Walter is established as the brother of Sir James, which provides an important familial connection that may influence character dynamics and plot development. Sir James&#x27;s acknowledgment of h...</title><circle cx="985.99" cy="505.60" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ADMIRAL SINCLAIR | PERSON | degree 2 | Admiral Sinclair is a respected and significant naval officer known for his associations with notable figures, particularly Mycroft Holmes. He has a distinguished reputation in maritime affairs and plays a crucial role in important government discussions. One of his notable actions includes receiving Sir James at his residence situated in Barclay Square, further illustrating his stature and influence within both naval and political circles. His position not only highlights his prominence in mil...</title><circle cx="389.00" cy="180.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BROUGHAM | ORG | degree 1 | The brougham is a carriage that Sir James uses to leave quickly after receiving sensitive information</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#c4b5fd" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SUBMARINE DEPARTMENT | ORGANIZATION | degree 1 | The Submarine Department is a governmental body related to maritime activities, connected to Colonel Valentine Walter.</title><circle cx="1710.00" cy="464.55" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="642.94" y="508.10" class="label">SIR JAMES</text><text x="1004.91" y="509.60" class="label">COLONEL VALENTINE WALTER</text><text x="407.40" y="184.00" class="label">ADMIRAL SINCLAIR</text></g>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOUND">
+      <data key="d0">HOUND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">1</data>
+      <data key="d4">The hound, referred to as a wolfhound, plays a significant role by exhibiting aggressive behavior towards the professor, leading to a medical emergency.</data>
+    </node>
+    <node id="CHARLES BASKERVILLE">
+      <data key="d0">CHARLES BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir Charles Baskerville is a key figure in the mystery surrounding his death and the legend of the hound that haunts his family.</data>
+    </node>
+    <node id="THE CREATURE">
+      <data key="d0">THE CREATURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The creature refers to the hound that has been terrorizing Sir Henry, depicted as a supernatural entity during the night chase.</data>
+    </node>
+    <edge source="HOUND" target="CHARLES BASKERVILLE">
+      <data key="d5">9.0</data>
+      <data key="d6">The hound is directly connected to the death of Sir Charles Baskerville, as it is said to be the cause of his demise and the source of the family's legend.</data>
+    </edge>
+    <edge source="HOUND" target="THE CREATURE">
+      <data key="d5">8.0</data>
+      <data key="d6">The hound is identified as the creature that terrorized Sir Henry, linked through its threatening behavior</data>
+    </edge>
+  </graph>
+</graphml>

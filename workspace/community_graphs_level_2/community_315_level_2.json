@@ -1,0 +1,35 @@
+{
+  "community": 315,
+  "level": 2,
+  "parent": 46,
+  "size": 2,
+  "title": "Horace Harker and Central Press Syndicate",
+  "summary": "The community centers around Horace Harker, a key witness in a murder investigation, and his connection to the Central Press Syndicate, a fictional news organization covering the events associated with him. Their relationship highlights the intersection of media and personal involvement in significant incidents.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "HORACE HARKER",
+      "label": "HORACE HARKER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Horace Harker is a character centrally involved in the investigation of a murder that took place on his property, specifically at his residence located at 131 Pitt Street. As the owner of the house, Harker emerged as a potentially key witness in the ongoing investigation surrounding this incident. His connection to the scene of the crime underscores the significant role he may play in unraveling the details and circumstances leading up to the murder."
+    },
+    {
+      "id": "CENTRAL PRESS SYNDICATE",
+      "label": "CENTRAL PRESS SYNDICATE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Central Press Syndicate is a fictional news organization that plays a notable role in the context of Horace Harker's article. This entity is linked directly to Harker, suggesting its involvement in media or press reporting, particularly concerning a series of incidents referred to as the bust incidents. The references underscore the Central Press Syndicate's fictional nature while highlighting its function within the narrative as a source of information or commentary related to the reportin..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HORACE HARKER",
+      "target": "CENTRAL PRESS SYNDICATE",
+      "weight": 10.0,
+      "description": "Horace Harker is a writer affiliated with the Central Press Syndicate, a media organization that appears to be investigating recent events. His work, particularly an article he has authored, has garnered attention from the Central Press Syndicate, indicating its relevance to ongoing inquiries. The nature of Harker's investigation or the specific events under scrutiny remains unspecified, but his connection with the Central Press Syndicate highlights his role in the dissemination of information ..."
+    }
+  ]
+}

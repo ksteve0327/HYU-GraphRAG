@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ABDULLAH KHAN">
+      <data key="d0">ABDULLAH KHAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">5</data>
+      <data key="d4">Abdullah Khan is a significant character known for his multifaceted role in a narrative involving themes of loyalty and treasure. He is depicted as a Sikh trooper whose commanding officer is a raw recruit. This background sets a tone of fierce loyalty and determination, as Abdullah Khan is responsible for guarding the Old Fort. His fierce demeanor marks him as a character who is not easily intimidated, suggesting a strong personality capable of facing challenges head-on.
+
+In addition to his rol...</data>
+    </node>
+    <node id="MAHOMET SINGH">
+      <data key="d0">MAHOMET SINGH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">7</data>
+      <data key="d4">Mahomet Singh is a notable character in the narrative, primarily defined by his role as a Sikh trooper assigned to guard an isolated door at the Old Fort. He is intricately involved in the plot surrounding a hidden treasure, participating in discussions about its sharing and playing a pivotal role during a key incident involving a merchant. 
+
+Throughout the story, Mahomet Singh is depicted as vigilant and duty-oriented, particularly in his task of watching for the arrival of a merchant alongsid...</data>
+    </node>
+    <node id="DOST AKBAR">
+      <data key="d0">DOST AKBAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Dost Akbar is a significant figure in the context of a treasure hunt involving a conspiracy alongside Abdullah Khan. He is identified as a foster-brother of Abdullah Khan and plays a crucial role in the plot to obtain the treasure. His association with other key characters, including Jonathan Small and Mahomet Singh, highlights his relevance to the unfolding mystery.
+
+As the third companion of Jonathan Small, Dost Akbar participates actively in discussions regarding their escape plan and the st...</data>
+    </node>
+    <node id="SIGN OF THE FOUR">
+      <data key="d0">SIGN OF THE FOUR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sign of the Four is a key concept and title related to a significant mystery in the narrative, involving various characters and a plot.</data>
+    </node>
+    <node id="OLD FORT">
+      <data key="d0">OLD FORT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Old Fort is described as an enormous, mysterious place with a modern and a deserted quarter, full of winding passages and great halls, where soldiers were stationed to guard against attacks.</data>
+    </node>
+    <node id="RIVER">
+      <data key="d0">RIVER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The river washes along the front of the Old Fort, providing natural protection against enemies.</data>
+    </node>
+    <node id="COMPANY">
+      <data key="d0">COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Company is referred to as a controlling authority in the region, against which the rajah and the sepoys are in conflict.</data>
+    </node>
+    <node id="CITIZENS">
+      <data key="d0">CITIZENS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The citizens of the great city are described as having a tumultuous background, with sounds of rebels and drums reminding troops of their dangers.</data>
+    </node>
+    <node id="SAAHIB">
+      <data key="d0">SAAHIB</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Sahib is the title used by the narrator, indicating his role in the plan with Abdullah Khan and the Punjaubees.</data>
+    </node>
+    <edge source="ABDULLAH KHAN" target="MAHOMET SINGH">
+      <data key="d5">5.0</data>
+      <data key="d6">Mahomet Singh is involved in the plan devised by Abdullah Khan, linking their roles in the narrative.</data>
+    </edge>
+    <edge source="ABDULLAH KHAN" target="OLD FORT">
+      <data key="d5">8.0</data>
+      <data key="d6">Abdullah Khan was a guard stationed at the Old Fort, tasked with protecting it from potential threats</data>
+    </edge>
+    <edge source="ABDULLAH KHAN" target="DOST AKBAR">
+      <data key="d5">8.0</data>
+      <data key="d6">Abdullah Khan trusts Dost Akbar to accompany Achmet and knows his secret</data>
+    </edge>
+    <edge source="ABDULLAH KHAN" target="COMPANY">
+      <data key="d5">8.0</data>
+      <data key="d6">Abdullah Khan's plans directly oppose the interests of the Company</data>
+    </edge>
+    <edge source="ABDULLAH KHAN" target="SIGN OF THE FOUR">
+      <data key="d5">5.0</data>
+      <data key="d6">Abdullah Khan is linked to the Sign of the Four, indicating his participation in the associated events</data>
+    </edge>
+    <edge source="ABDULLAH KHAN" target="SAAHIB">
+      <data key="d5">1.0</data>
+      <data key="d6">Abdullah Khan seeks to gain the support of Sahib for the plot against Achmet, showing their interconnected roles.</data>
+    </edge>
+    <edge source="MAHOMET SINGH" target="OLD FORT">
+      <data key="d5">8.0</data>
+      <data key="d6">Mahamet Singh was assigned to guard the Old Fort, indicating a direct relationship between the two</data>
+    </edge>
+    <edge source="MAHOMET SINGH" target="SIGN OF THE FOUR">
+      <data key="d5">5.0</data>
+      <data key="d6">Mahomet Singh is associated with the Sign of the Four, suggesting his involvement in the narrative's plot</data>
+    </edge>
+    <edge source="MAHOMET SINGH" target="COMPANY">
+      <data key="d5">1.0</data>
+      <data key="d6">Mahomet Singh's actions are also in opposition to the Company due to the planned treachery</data>
+    </edge>
+    <edge source="DOST AKBAR" target="SIGN OF THE FOUR">
+      <data key="d5">1.0</data>
+      <data key="d6">Dost Akbar is named in relation to the Sign of the Four, implying his involvement in the overarching mystery</data>
+    </edge>
+    <edge source="OLD FORT" target="RIVER">
+      <data key="d5">7.0</data>
+      <data key="d6">The river acts as a protective barrier for the Old Fort, preventing unauthorized access and guarding against attacks</data>
+    </edge>
+    <edge source="RIVER" target="CITIZENS">
+      <data key="d5">1.0</data>
+      <data key="d6">The citizens are affected by the proximity to the river and its protective role for the fort which shelters them from potential attacks</data>
+    </edge>
+  </graph>
+</graphml>

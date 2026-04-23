@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. TURNER">
+      <data key="d0">MR. TURNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Turner is a prominent figure characterized as a wealthy landowner, possessing property adjacent to Boscombe Pool. His status and resources make him a significant player in the local community. In addition to his wealth, Mr. Turner has a vested interest in managing the land, as he employs a game-keeper named William Crowder, who likely plays a crucial role in overseeing the maintenance of the estate and its natural resources.
+
+Furthermore, Mr. Turner is also identified as the lodge-keeper, a...</data>
+    </node>
+    <node id="YOUNG MCCARTHY">
+      <data key="d0">YOUNG MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Young McCarthy is the son who witnessed his father being fatally injured and gave testimony about the event.</data>
+    </node>
+    <node id="CORONER">
+      <data key="d0">CORONER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Coroner plays a critical role in investigating and examining the circumstances surrounding various deaths. In one particular case, the Coroner conducted an examination of Young McCarthy to ascertain the details surrounding his father's death. This investigation highlights the Coroner's responsibilities in understanding the causes and context of fatalities, ensuring that any relevant information is carefully examined.
+
+Additionally, the Coroner is also involved in probing the mysterious circ...</data>
+    </node>
+    <node id="FAITHFUL DOG">
+      <data key="d0">FAITHFUL DOG</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Refers to a potential signal or gesture that could have been involved in the events leading to the father's death, though details were vague.</data>
+    </node>
+    <node id="DIE">
+      <data key="d0">DIE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The act of Young McCarthy's father expiring shortly after being injured.</data>
+    </node>
+    <edge source="MR. TURNER" target="YOUNG MCCARTHY">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Turner was contacted by Young McCarthy for help after finding his father injured</data>
+    </edge>
+    <edge source="YOUNG MCCARTHY" target="CORONER">
+      <data key="d5">8.0</data>
+      <data key="d6">The Coroner examined Young McCarthy's testimony in relation to the cause of his father's death</data>
+    </edge>
+    <edge source="YOUNG MCCARTHY" target="DIE">
+      <data key="d5">8.0</data>
+      <data key="d6">Young McCarthy's father died shortly after the confrontation</data>
+    </edge>
+    <edge source="YOUNG MCCARTHY" target="FAITHFUL DOG">
+      <data key="d5">1.0</data>
+      <data key="d6">The relationship between the signal and the events leading to the father's injury may imply a connection</data>
+    </edge>
+  </graph>
+</graphml>

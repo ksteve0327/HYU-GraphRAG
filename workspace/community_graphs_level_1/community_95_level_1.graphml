@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. HILTON CUBITT">
+      <data key="d0">MRS. HILTON CUBITT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Hilton Cubitt is a woman who has experienced significant turmoil in her life. She is married to an Englishman, but her past is marked by a serious incident involving Abe Slaney. This past connection has contributed to the complexities of her current situation. 
+
+In a tragic turn of events, Mrs. Hilton Cubitt was involved in a distressing incident where she shot her husband. Following this act, she also shot herself, resulting in severe injuries to herself. This series of events highlights ...</data>
+    </node>
+    <node id="RIDLING THORPE MANOR">
+      <data key="d0">RIDLING THORPE MANOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Ridling Thorpe Manor is a significant location in Norfolk, recognized primarily as the residence of Hilton Cubitt and his wife. The manor has garnered notoriety due to a tragic incident involving the couple, specifically concerning Mr. Hilton Cubitt and his wife. This event has marked the estate with an enduring sense of tragedy and intrigue, capturing the interest of those who learn about its history. The combination of its picturesque setting in Norfolk and the dark narrative associated with ...</data>
+    </node>
+    <node id="MRS. CUBITT">
+      <data key="d0">MRS. CUBITT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Cubitt is the wife of Hilton Cubitt, who played a central role in the distressing events at Ridling Thorpe Manor.</data>
+    </node>
+    <node id="ELLSIE">
+      <data key="d0">ELLSIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Elsie was Mrs. Hilton Cubitt's daughter, found injured by her dead husband.</data>
+    </node>
+    <node id="LOCAL SURGEON">
+      <data key="d0">LOCAL SURGEON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The local surgeon is responsible for examining Mrs. Hilton Cubitt's injuries after the shooting incident.</data>
+    </node>
+    <edge source="MRS. HILTON CUBITT" target="ELLSIE">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. Hilton Cubitt is the mother of Elsie, who is found injured next to her deceased husband</data>
+    </edge>
+    <edge source="MRS. HILTON CUBITT" target="RIDLING THORPE MANOR">
+      <data key="d5">8.0</data>
+      <data key="d6">Mrs. Hilton Cubitt's actions occurred at Ridling Thorpe Manor</data>
+    </edge>
+    <edge source="MRS. HILTON CUBITT" target="LOCAL SURGEON">
+      <data key="d5">6.0</data>
+      <data key="d6">The local surgeon examined Mrs. Hilton Cubitt's injuries following the shooting</data>
+    </edge>
+    <edge source="RIDLING THORPE MANOR" target="MRS. CUBITT">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. Cubitt's actions at Ridling Thorpe Manor are crucial to understanding the events that unfolded there.</data>
+    </edge>
+  </graph>
+</graphml>

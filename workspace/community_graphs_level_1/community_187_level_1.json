@@ -1,0 +1,173 @@
+{
+  "community": 187,
+  "level": 1,
+  "parent": 18,
+  "size": 11,
+  "title": "Arthur Conan Doyle and Sherlock Holmes Legacy",
+  "summary": "This community centers around Arthur Conan Doyle, the renowned author of Sherlock Holmes, and his notable literary works. The entities involved, including notable characters like Victor Hatherley and John Garrideb, present a complex web of narratives and relationships that underscore the influence of Doyle's detective fiction on literature and culture.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ARTHUR CONAN DOYLE",
+      "label": "ARTHUR CONAN DOYLE",
+      "type": "PERSON",
+      "degree": 24,
+      "frequency": 39,
+      "description": "Arthur Conan Doyle was a British author and physician renowned for his pivotal role in the development of detective fiction. He is best known for creating the iconic detective character Sherlock Holmes, whose adventures captivated readers and set a standard in the genre. Doyle's contributions include a multitude of stories, novels, and cases that showcase the investigative prowess of Holmes alongside his loyal companion, Dr. John Watson.\n\nDoyle initially introduced Sherlock Holmes in his novel ..."
+    },
+    {
+      "id": "JOHN GARRIDEB",
+      "label": "JOHN GARRIDEB",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "John Garrideb is a character depicted in a mystery narrative, recognizable as a Counsellor at Law hailing from Moorville, Kansas. He plays a crucial role in unraveling the enigmatic elements intertwined with the name \"Garrideb.\" The character is not merely a legal professional; he is also implicated in a storyline involving a criminal background, suggesting layers of complexity in his persona. This duality adds depth to the character, as his legal expertise is juxtaposed with potential nefariou..."
+    },
+    {
+      "id": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "label": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "A story written by Arthur Conan Doyle featuring the characters Sherlock Holmes and Dr. Watson, centered around the mysterious name of Garrideb and the implications surrounding it"
+    },
+    {
+      "id": "VICTOR HATHERLEY",
+      "label": "VICTOR HATHERLEY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Victor Hatherley is a hydraulic engineer and the central character who seeks help after a serious accident."
+    },
+    {
+      "id": "NEW FOREST",
+      "label": "NEW FOREST",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The New Forest is a national park located in southern England, distinguished by its stunning landscapes and diverse wildlife. It serves as a cherished destination for those seeking natural beauty and outdoor experiences. Its unique ecosystems include ancient woodlands, heathlands, and grasslands, which are home to various species of flora and fauna, attracting visitors year-round. The New Forest holds personal significance for many, including individuals like the narrator, who express a longing..."
+    },
+    {
+      "id": "SOUTHSEA",
+      "label": "SOUTHSEA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Southsea is a charming seaside resort located in England, well-regarded for its beautiful coastal scenery. It has been highlighted as a desired destination by a narrator, indicating its appeal as a vacation spot. Additionally, Southsea has been referenced by Doyle, suggesting that it holds significance in literary contexts as well. This combination of natural beauty and cultural references contributes to Southsea's reputation as a notable location, making it an attractive choice for visitors se..."
+    },
+    {
+      "id": "CADOGEN WEST",
+      "label": "CADOGEN WEST",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Cadogen West is a location mentioned in a telegram from Mycroft indicating a meeting about an urgent matter."
+    },
+    {
+      "id": "PADDDINGTON STATION",
+      "label": "PADDDINGTON STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Paddington Station is the railway station where Victor Hatherley arrives and seeks assistance to find a doctor."
+    },
+    {
+      "id": "WOODHOUSE",
+      "label": "WOODHOUSE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Woodhouse is another individual mentioned that might have a motive against Sherlock Holmes, reinforcing the theme of danger and criminal interest in his life."
+    },
+    {
+      "id": "MOORVILLE",
+      "label": "MOORVILLE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moorville is the town in Kansas, USA, where John Garrideb is associated"
+    },
+    {
+      "id": "THE ADVENTURE OF THE LION'S MANE",
+      "label": "THE ADVENTURE OF THE LION'S MANE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Adventure of the Lion's Mane is the title of the story around which this narrative revolves."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ARTHUR CONAN DOYLE",
+      "target": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "weight": 9.0,
+      "description": "Arthur Conan Doyle is the author of the story \"The Adventure of the Three Garridebs\""
+    },
+    {
+      "source": "ARTHUR CONAN DOYLE",
+      "target": "THE ADVENTURE OF THE LION'S MANE",
+      "weight": 9.0,
+      "description": "Arthur Conan Doyle is the author of \"The Adventure of the Lion's Mane,\" hence directly related."
+    },
+    {
+      "source": "VICTOR HATHERLEY",
+      "target": "ARTHUR CONAN DOYLE",
+      "weight": 7.0,
+      "description": "Victor Hatherley is the protagonist of 'The Adventure of the Engineer's Thumb' written by Arthur Conan Doyle."
+    },
+    {
+      "source": "JOHN GARRIDEB",
+      "target": "THE ADVENTURE OF THE THREE GARRIDEBS",
+      "weight": 7.0,
+      "description": "John Garrideb is a character involved in the events of \"The Adventure of the Three Garridebs\""
+    },
+    {
+      "source": "VICTOR HATHERLEY",
+      "target": "PADDDINGTON STATION",
+      "weight": 6.0,
+      "description": "Victor Hatherley arrives at Paddington Station where he encounters the situation leading to his injury."
+    },
+    {
+      "source": "JOHN GARRIDEB",
+      "target": "ARTHUR CONAN DOYLE",
+      "weight": 5.0,
+      "description": "John Garrideb is a fictional character created by Arthur Conan Doyle as part of \"The Adventure of the Three Garridebs\""
+    },
+    {
+      "source": "NEW FOREST",
+      "target": "ARTHUR CONAN DOYLE",
+      "weight": 4.0,
+      "description": "Arthur Conan Doyle expresses a desire to visit the New Forest, indicating a personal connection to this location."
+    },
+    {
+      "source": "ARTHUR CONAN DOYLE",
+      "target": "CADOGEN WEST",
+      "weight": 4.0,
+      "description": "Cadogen West is a significant location related to the events in the story written by Arthur Conan Doyle."
+    },
+    {
+      "source": "WOODHOUSE",
+      "target": "ARTHUR CONAN DOYLE",
+      "weight": 4.0,
+      "description": "Woodhouse is another character included in Arthur Conan Doyle's narrative related to potential malevolent intentions towards Holmes."
+    },
+    {
+      "source": "NEW FOREST",
+      "target": "SOUTHSEA",
+      "weight": 4.0,
+      "description": "Both the New Forest and Southsea are places that Watson yearns to visit, indicating a desire for nature and relaxation"
+    },
+    {
+      "source": "SOUTHSEA",
+      "target": "ARTHUR CONAN DOYLE",
+      "weight": 1.0,
+      "description": "Arthur Conan Doyle mentions Southsea as a place he yearns to visit, demonstrating his connection to the area."
+    },
+    {
+      "source": "MOORVILLE",
+      "target": "JOHN GARRIDEB",
+      "weight": 1.0,
+      "description": "Moorville is the hometown of John Garrideb, indicating his origin"
+    }
+  ]
+}

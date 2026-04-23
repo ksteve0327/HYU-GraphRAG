@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BOSCOMBE POOL">
+      <data key="d0">BOSCOMBE POOL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">8</data>
+      <data key="d3">5</data>
+      <data key="d4">Boscombe Pool is a significant location associated with a murder investigation involving the McCarthy family. It is described as a small body of water located at the boundary between Hatherley Farm and Mr. Turner's private park. The area surrounding Boscombe Pool is wooded, providing a secluded setting where crucial events transpired.
+
+Notably, Boscombe Pool is the last place where Charles McCarthy was seen alive before his alleged murder. The location is marked by tragedy, as it is also where ...</data>
+    </node>
+    <node id="CHARLES MCCARTHY">
+      <data key="d0">CHARLES MCCARTHY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Charles McCarthy was a tenant of John Turner, an ex-Australian, and had a son of eighteen.</data>
+    </node>
+    <node id="HESTHER FARM">
+      <data key="d0">HESTHER FARM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Hatherley Farm is a comfortable-looking building associated with a mysterious death case</data>
+    </node>
+    <edge source="BOSCOMBE POOL" target="CHARLES MCCARTHY">
+      <data key="d5">8.0</data>
+      <data key="d6">Charles McCarthy was last seen walking to Boscombe Pool before his disappearance</data>
+    </edge>
+    <edge source="BOSCOMBE POOL" target="HESTHER FARM">
+      <data key="d5">7.0</data>
+      <data key="d6">Boscombe Pool is located at the boundary of Hatherley Farm and Mr. Turner's property</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,167 @@
+{
+  "community": 108,
+  "level": 1,
+  "parent": 5,
+  "size": 11,
+  "title": "The Tragic Voyage of the Gloria Scott",
+  "summary": "The community centers around the infamous bark Gloria Scott, notorious for its tragic maritime history associated with the Crimean War and the criminal activities of its convicts, particularly Jack Prendergast. The interrelations of key figures and events surrounding the Gloria Scott reveal a narrative filled with crime, chaos, and historical significance.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "GLORIA SCOTT",
+      "label": "GLORIA SCOTT",
+      "type": "EVENT",
+      "degree": 12,
+      "frequency": 3,
+      "description": "The Gloria Scott was a transport ship notable for its tragic history and significant representation in literature. This bark is best known for its fatal explosion while under the command of convicts, which marked a catastrophic end to its voyage. The details of this unfortunate event have been captured in writings from the time, including a letter that chronicles the journey of the Gloria Scott and its eventual destruction in 1855.\n\nThe story of the Gloria Scott is also entwined with the litera..."
+    },
+    {
+      "id": "JACK PRENDERGAST",
+      "label": "JACK PRENDERGAST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Jack Prendergast is a notorious criminal with a history of fraud, known for his charming demeanor and extraordinary height."
+    },
+    {
+      "id": "CREW",
+      "label": "CREW",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The crew of the Gloria Scott consists of twenty-six members, including the captain, mates, doctor, chaplain, and warders who are responsible for managing the ship and its prisoners."
+    },
+    {
+      "id": "PRENDERGAST",
+      "label": "PRENDERGAST",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Prendergast is a notable character depicted as a ruthless leader among convicts, prominently featured in the narrative surrounding the ship Gloria Scott. He is characterized by his violent nature, having orchestrated a brutal mutiny that resulted in the killings of both soldiers and prisoners on board. This violent uprising highlights Prendergast's dominance and influence within the group of convicts, as he effectively leads them in executing their fellow prisoners. His actions not only demonst..."
+    },
+    {
+      "id": "JUSTICE OF THE PEACE TREVOR",
+      "label": "JUSTICE OF THE PEACE TREVOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Justice of the Peace Trevor is the reader of the message that struck him with horror, highlighting his role in the case."
+    },
+    {
+      "id": "FALMOUTH",
+      "label": "FALMOUTH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Falmouth is a notable port located in the United Kingdom, recognized for its historical maritime significance. It is particularly remembered as the departure point for the bark Gloria Scott, which set sail on October 8, 1855. This event marks an important moment in Falmouth's maritime history, as the Gloria Scott's journey is often cited in various historical accounts related to the sea. Falmouth's strategic position as a port has historically facilitated numerous voyages, making it an essentia..."
+    },
+    {
+      "id": "N. LAT. 15° 20', W. LONG. 25° 14'",
+      "label": "N. LAT. 15° 20', W. LONG. 25° 14'",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Coordinates indicating the location of the destruction of the bark Gloria Scott on November 6, 1855."
+    },
+    {
+      "id": "CRIMEAN WAR",
+      "label": "CRIMEAN WAR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Crimean War was an international conflict that took place from 1853 to 1856, during which time convict ships like the Gloria Scott were utilized to transport prisoners."
+    },
+    {
+      "id": "BLACK SEA",
+      "label": "BLACK SEA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Black Sea, located between Europe and Asia, was the theater of many military operations during the Crimean War, leading to increased use of convict ships."
+    },
+    {
+      "id": "THIRD MATE",
+      "label": "THIRD MATE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The third mate was a victim of the convicts' actions, being shot and thrown overboard"
+    },
+    {
+      "id": "FIRST MATE",
+      "label": "FIRST MATE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The first mate was a bold and active man who attempted to defend himself against the convicts"
+    }
+  ],
+  "edges": [
+    {
+      "source": "PRENDERGAST",
+      "target": "GLORIA SCOTT",
+      "weight": 16.0,
+      "description": "Prendergast played a pivotal role in the violent events that unfolded aboard the Gloria Scott, a ship that ultimately met a tragic fate due to his actions. He executed prisoners on board, which not only incited chaos but also contributed significantly to the destruction of the vessel. The violence instig"
+    },
+    {
+      "source": "GLORIA SCOTT",
+      "target": "FALMOUTH",
+      "weight": 14.0,
+      "description": "The Gloria Scott, a bark, set sail from Falmouth on October 8, 1855, marking its departure point for a significant voyage in the transportation of convicts. This journey from Falmouth highlighted the role of the Gloria Scott in the historical context of convict transportation during that era. The vessel's departure was a pivotal moment, commencing a journey that would contribute to the broader narrative of maritime penal transportation."
+    },
+    {
+      "source": "JUSTICE OF THE PEACE TREVOR",
+      "target": "GLORIA SCOTT",
+      "weight": 8.0,
+      "description": "Justice of the Peace Trevor was affected by the message related to the Gloria Scott case, indicating a direct impact on him"
+    },
+    {
+      "source": "JACK PRENDERGAST",
+      "target": "GLORIA SCOTT",
+      "weight": 8.0,
+      "description": "Jack Prendergast is a notable prisoner aboard the Gloria Scott who had a significant influence on events during the journey."
+    },
+    {
+      "source": "THIRD MATE",
+      "target": "GLORIA SCOTT",
+      "weight": 8.0,
+      "description": "The third mate was executed during the mutiny aboard the Gloria Scott"
+    },
+    {
+      "source": "CREW",
+      "target": "GLORIA SCOTT",
+      "weight": 7.0,
+      "description": "The crew is essential to the operation of the Gloria Scott as they manage the ship and oversee the convicts during the journey."
+    },
+    {
+      "source": "FIRST MATE",
+      "target": "GLORIA SCOTT",
+      "weight": 7.0,
+      "description": "The first mate attempted to escape and defend himself during the mutiny on the Gloria Scott"
+    },
+    {
+      "source": "JACK PRENDERGAST",
+      "target": "CREW",
+      "weight": 5.0,
+      "description": "Jack Prendergast's plot to gain command of the Gloria Scott involves the crew and the chaplain, indicating his influence over them."
+    },
+    {
+      "source": "GLORIA SCOTT",
+      "target": "N. LAT. 15° 20', W. LONG. 25° 14'",
+      "weight": 1.0,
+      "description": "The bark Gloria Scott was destroyed at the given coordinates on November 6, 1855."
+    },
+    {
+      "source": "JACK PRENDERGAST",
+      "target": "CRIMEAN WAR",
+      "weight": 1.0,
+      "description": "Jack Prendergast's imprisonment occurs during the time of the Crimean War, which affects the conditions and operations of convict transport."
+    },
+    {
+      "source": "BLACK SEA",
+      "target": "GLORIA SCOTT",
+      "weight": 1.0,
+      "description": "The Gloria Scott was one of the convict ships utilized due to the military demands during the Crimean War, which affected the transport operations in the Black Sea."
+    }
+  ]
+}

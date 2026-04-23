@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 131 - The Copper Beeches Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 131 - The Copper Beeches Community</h1>
+    <div class="meta">Level 1 · Community 131 · Original size 19 · Rendered nodes 19 · Rendered edges 30 · Rank 7.50</div>
+    <p class="summary">The Copper Beeches community centers around the enigmatic household of Mr. Rucastle, intertwined with characters such as the young lady seeking help from Sherlock Holmes, the distressed Miss Hunter, and the mysterious happenings surrounding the Copper Beeches. Their relationships and associated claims reveal a complex narrative of fear, authority, and potential danger.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 131, "level": 1, "parent": 9, "size": 19, "title": "The Copper Beeches Community", "summary": "The Copper Beeches community centers around the enigmatic household of Mr. Rucastle, intertwined with characters such as the young lady seeking help from Sherlock Holmes, the distressed Miss Hunter, and the mysterious happenings surrounding the Copper Beeches. Their relationships and associated claims reveal a complex narrative of fear, authority, and potential danger.", "rank": 7.5, "nodes": [{"id": "MR. RUCASTLE", "label": "MR. RUCASTLE", "type": "PERSON", "degree": 17, "frequency": 6, "description": "Mr. Rucastle is portrayed as a wealthy individual who holds a position of authority in his household at the Copper Beeches, where he is the master and employer of Miss Hunter. He is married to Mrs. Rucastle, who is described as devoted to him, suggesting a complex dynamic within their relationship. Mr. Rucastle has a daughter, Miss Alice, whom he has mistreated, contributing to her troubling situation. \n\nDespite his wealth and status, Mr. Rucastle is depicted as a broken man, having survived a ..."}, {"id": "COPPER BEECHES", "label": "COPPER BEECHES", "type": "GEO", "degree": 13, "frequency": 7, "description": "The Copper Beeches is a significant location central to a mysterious narrative involving a potential kidnapping, encapsulating a rich backdrop for the unfolding events. This large square house, although set in a beautifully situated locale, is noted for its lack of aesthetic appeal. The residence is associated with Mr. Rucastle and serves as the workplace for Miss Hunter, who experiences fear while living and working there.\n\nSpecifically, the Copper Beeches features a spacious drawing-room and ..."}, {"id": "MRS. RUCASTLE", "label": "MRS. RUCASTLE", "type": "PERSON", "degree": 5, "frequency": 2, "description": "Mrs. Rucastle is depicted as a tall, strong woman whose demeanor is characterized by a sour face and a notable lack of amiability. Despite her formidable presence, there exists a more nuanced portrayal of her character; she is the young wife of Mr. Rucastle, and although she seems devoted to her family, she harbors a secret sorrow that adds depth to her personality. This duality in Mrs. Rucastle—being both robust and seemingly unapproachable, yet also dutiful and emotionally burdened—paints a c..."}, {"id": "MRS. TOLLER", "label": "MRS. TOLLER", "type": "PERSON", "degree": 5, "frequency": 3, "description": "Mrs. Toller is a character associated with the Copper Beeches, a location that may be linked to a kidnapping incident. She claims to possess important information concerning Miss Alice and her circumstances, suggesting that she plays a crucial role in unraveling the mystery surrounding this situation. Furthermore, Mrs. Toller offers insights about Mr. Rucastle, characterizing him as a kind-spoken gentleman, which adds complexity to her involvement and perspective on the individuals tied to the ..."}, {"id": "TOLLER", "label": "TOLLER", "type": "PERSON", "degree": 5, "frequency": 2, "description": "Toller is a rough man characterized by his grizzled hair and whiskers, working as a servant in the household of Mr. Rucastle. His demeanor suggests a ruggedness that aligns with his role as a servant. In addition to his physical appearance, Toller displays a level of concern regarding the situation involving Mr. Rucastle and a dog, indicating that he is not only attentive to the household's dynamics but also aware of potential issues that may arise within it. His dual attributes of being a roug..."}, {"id": "CARLO", "label": "CARLO", "type": "PERSON", "degree": 4, "frequency": 1, "description": "Carlo is a spaniel belonging to Mr. Ferguson, who is suffering from a sort of paralysis."}, {"id": "YOUNG LADY", "label": "YOUNG LADY", "type": "PERSON", "degree": 4, "frequency": 4, "description": "The young lady is portrayed as an observant individual with a keen interest in her surroundings, particularly regarding Mr. Rucastle and the mysterious happenings in his household. Her curiosity drives her to engage with the enigmatic events that unfold around her, showcasing her inquisitive nature. Furthermore, she is mentioned in connection with a langur monkey, suggesting her involvement in an incident that may have implications for unfolding events and illustrating her active participation ..."}, {"id": "PHILADELPHIA", "label": "PHILADELPHIA", "type": "GEO", "degree": 3, "frequency": 3, "description": "Philadelphia is a significant city in various contexts, characterized by its historical and social relevance. It is noted for being the city where Morris became a member of the Freeman's society. This society was originally intended as a benefit group, dedicated to providing support and camaraderie among its members, rather than functioning as a criminal organization. This context highlights the city's role in fostering communal ties and support networks during challenging times.\n\nAdditionally,..."}, {"id": "JEPHRO RUCASTLE", "label": "JEPHRO RUCASTLE", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Jephro Rucastle is the gentleman writing to Miss Hunter, who is offering her a position at his home."}, {"id": "MYSTERY ROOM", "label": "MYSTERY ROOM", "type": "EVENT", "degree": 3, "frequency": 1, "description": "The mystery room is a locked and barricaded room in Mr. Rucastle's house that the narrator is curious about, suggesting suspicious activities."}, {"id": "HIGH STREET", "label": "HIGH STREET", "type": "GEO", "degree": 2, "frequency": 1, "description": "High Street is a location mentioned where Holmes and Watson visit the shop of Harding Brothers during their investigation."}, {"id": "TOLLERS", "label": "TOLLERS", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "Tollers refers to the staff or family members that assist Mr. Rucastle in the household chores and duties."}, {"id": "MR. RUCASTLE'S CHILD", "label": "MR. RUCASTLE'S CHILD", "type": "PERSON", "degree": 2, "frequency": 1, "description": "The child of Mr. Rucastle and Mrs. Rucastle, who is described as spoiled and ill-natured."}, {"id": "DOG", "label": "DOG", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The dog plays a significant role in the climax, as it attacks Mr. Rucastle."}, {"id": "LORD SOUTHERTON", "label": "LORD SOUTHERTON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Lord Southerton owns the woods surrounding the Copper Beeches, which are part of his preserves."}, {"id": "SOUTHAMPTON ROAD", "label": "SOUTHAMPTON ROAD", "type": "GEO", "degree": 1, "frequency": 2, "description": "Southampton Road is a notable highway situated near the Copper Beeches. It has garnered attention due to various observations of individuals along its stretch. Specifically, a small bearded man was seen looking in the direction of Miss Hunter, indicating that this road might serve as a pathway for various passersby. Additionally, another observation along Southampton Road details a man in a grey suit who was also noted, reflecting the road's role as a significant route where different character..."}, {"id": "SOUTHAMPTON HIGHROAD", "label": "SOUTHAMPTON HIGHROAD", "type": "GEO", "degree": 1, "frequency": 1, "description": "The Southampton highroad curves past the Copper Beeches, located a hundred yards from the front door of the house."}, {"id": "MONKEY", "label": "MONKEY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The monkey refers to the langur that is involved in the discussion about its behavior and its interactions with the young lady."}, {"id": "MAURITIUS", "label": "MAURITIUS", "type": "GEO", "degree": 1, "frequency": 1, "description": "Mauritius is the island where Mr. Fowler holds a government appointment, indicating his new life after marriage."}], "edges": [{"source": "MR. RUCASTLE", "target": "MRS. RUCASTLE", "weight": 14.0, "description": "Mr. Rucastle and Mrs. Rucastle are a married couple who jointly manage the Copper Beeches household. While they present themselves as a happy couple, there lies an undercurrent of complexity in their relationship. Mr. Rucastle, as the husband, supports the domestic operations alongside his wife, Mrs. Rucastle. However, it is noted that Mrs. Rucastle harbors a secret sorrow that suggests not everything is as idyllic as it may seem on the surface. This combination of partnership and underlying em..."}, {"source": "MR. RUCASTLE", "target": "COPPER BEECHES", "weight": 13.0, "description": "Mr. Rucastle is a significant figure associated with the household at Copper Beeches, a location that plays an integral role in the unfolding of a mystery. He is noted for driving a young lady to this residence, indicating his connection to the household and possibly suggesting his importance in the domestic dynamics at play. His involvement is not merely supportive; Mr. Rucastle's actions at the Copper Beeches are crucial to the development of the story's central mystery, hinting at deeper com..."}, {"source": "MRS. TOLLER", "target": "TOLLER", "weight": 11.0, "description": "Mrs. Toller and Toller are a married couple, both deeply involved in the events concerning Mr. Rucastle and a dog at the Copper Beeches. Their familial bond underscores their shared concerns and stakes in the situation, highlighting the dynamics and challenges they face as they navigate this troubling matter together. Mrs. Toller plays a significant role alongside her husband, Toller, as they address the complexities that arise from the scenario involving Mr. Rucastle. Together, they reflect a ..."}, {"source": "MR. RUCASTLE", "target": "CARLO", "weight": 8.0, "description": "Mr. Rucastle owns Carlo, the mastiff, and individuals are warned about its ferocity"}, {"source": "MR. RUCASTLE", "target": "MYSTERY ROOM", "weight": 8.0, "description": "Mr. Rucastle exhibits suspicious behavior regarding the locked mystery room, which he tries to keep hidden from the young lady"}, {"source": "YOUNG LADY", "target": "MR. RUCASTLE", "weight": 7.0, "description": "The young lady is inquiring about the strange events in Mr. Rucastle's house, indicating a relationship of curiosity and mystery"}, {"source": "TOLLERS", "target": "MYSTERY ROOM", "weight": 7.0, "description": "The Tollers' activities around the mystery room imply their involvement in whatever is occurring inside it, suggesting secrecy and possible wrongdoing"}, {"source": "JEPHRO RUCASTLE", "target": "COPPER BEECHES", "weight": 7.0, "description": "Jephro Rucastle is associated with the Copper Beeches, where he offers employment to Miss Hunter."}, {"source": "CARLO", "target": "COPPER BEECHES", "weight": 7.0, "description": "Carlo is located at the Copper Beeches, serving as a protector of the property"}, {"source": "MR. RUCASTLE", "target": "MRS. TOLLER", "weight": 7.0, "description": "Mrs. Toller cares for Mr. Rucastle, who is described as a broken man dependent on her care."}, {"source": "COPPER BEECHES", "target": "HIGH STREET", "weight": 6.0, "description": "The Black Swan inn is located on High Street, which is in close proximity to the Copper Beeches."}, {"source": "TOLLER", "target": "MRS. RUCASTLE", "weight": 6.0, "description": "Toller and Mrs. Rucastle are both employed as servants in the Copper Beeches household."}, {"source": "TOLLER", "target": "CARLO", "weight": 6.0, "description": "Toller is the only person who can control Carlo, highlighting the unique relationship between a person and the dog"}, {"source": "MRS. RUCASTLE", "target": "COPPER BEECHES", "weight": 5.0, "description": "Mrs. Rucastle is living in the Copper Beeches with Mr. Rucastle and their child."}, {"source": "LORD SOUTHERTON", "target": "COPPER BEECHES", "weight": 5.0, "description": "The woods around the Copper Beeches belong to Lord Southerton, indicating his ownership of the land."}, {"source": "MR. RUCASTLE", "target": "MR. RUCASTLE'S CHILD", "weight": 5.0, "description": "Mr. Rucastle is the father of his ill-natured child, fostering a complicated parent-child dynamic."}, {"source": "TOLLER", "target": "MR. RUCASTLE", "weight": 5.0, "description": "Toller serves Mr. Rucastle and is concerned about his well-being, indicating a relationship of servitude."}, {"source": "MR. RUCASTLE", "target": "PHILADELPHIA", "weight": 4.0, "description": "Mr. Rucastle's daughter has left for Philadelphia, indicating familial relationships and conflict."}, {"source": "MR. RUCASTLE", "target": "SOUTHAMPTON ROAD", "weight": 4.0, "description": "Mr. Rucastle is related to the location of Southampton Road due to his residence at the Copper Beeches nearby."}, {"source": "DOG", "target": "MR. RUCASTLE", "weight": 1.0, "description": "The dog attacks Mr. Rucastle in a critical moment, showcasing the violent consequences of his actions."}, {"source": "MR. RUCASTLE", "target": "MAURITIUS", "weight": 1.0, "description": "The life of Mr. Fowler in Mauritius contrasts with Mr. Rucastle's own troubled existence, emphasizing their differing fates post-events."}, {"source": "YOUNG LADY", "target": "MYSTERY ROOM", "weight": 1.0, "description": "The young lady's curiosity leads her to seek access to the mystery room, indicating a relationship based on intrigue and investigation"}, {"source": "MONKEY", "target": "YOUNG LADY", "weight": 1.0, "description": "The monkey's playful behavior brought it to the young lady's window, indicating a direct interaction"}, {"source": "TOLLERS", "target": "MR. RUCASTLE", "weight": 1.0, "description": "The Tollers assist Mr. Rucastle in the household and are implied to be involved in secretive activities related to the mystery room"}, {"source": "MR. RUCASTLE", "target": "TOLLER", "weight": 1.0, "description": "Mr. Rucastle relies on Toller to manage Carlo, showing a direct relationship between employer and employee"}, {"source": "TOLLER", "target": "COPPER BEECHES", "weight": 1.0, "description": "Toller works at the Copper Beeches as a servant, serving under Mr. Rucastle."}, {"source": "COPPER BEECHES", "target": "SOUTHAMPTON HIGHROAD", "weight": 1.0, "description": "The Southampton highroad runs near the Copper Beeches, providing access to its location."}, {"source": "MRS. RUCASTLE", "target": "MR. RUCASTLE'S CHILD", "weight": 1.0, "description": "Mrs. Rucastle is the mother of the child, who is described as being spoiled and difficult."}, {"source": "JEPHRO RUCASTLE", "target": "PHILADELPHIA", "weight": 1.0, "description": "Jephro Rucastle's daughter Alice is in Philadelphia, which is mentioned in the context of the job offer."}, {"source": "MRS. TOLLER", "target": "COPPER BEECHES", "weight": 1.0, "description": "Mrs. Toller is associated with the house known as the Copper Beeches, indicating her relevance to the events occurring there."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "community": 45,
+  "level": 1,
+  "parent": 0,
+  "size": 8,
+  "title": "The Sherlock Holmes Community: Watson, Stamford, and Their Connections",
+  "summary": "The community centers around key figures from the Sherlock Holmes stories, mainly John Watson and Stamford, who play pivotal roles in the formation of the iconic detective partnership. Their relationships with each other highlight key historical and narrative elements that contribute to the enduring legacy of Sherlock Holmes.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "JOHN WATSON",
+      "label": "JOHN WATSON",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "John H. Watson, M.D., is a pivotal character in Sir Arthur Conan Doyle's literary universe, specifically introduced in the novel \"A Study in Scarlet.\" As a war veteran and a physician, Watson serves as the story's narrator, showcasing his perspective on the thrilling mysteries and adventures he shares with his companion, Sherlock Holmes. \n\nWatson is characterized not only by his medical expertise but also by his deep camaraderie with Holmes. Recently married, he has resumed his civil practice i..."
+    },
+    {
+      "id": "MAIWAND",
+      "label": "MAIWAND",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Battle of Maiwand was a significant conflict during the Second Anglo-Afghan War in which John Watson participated."
+    },
+    {
+      "id": "STAMFORD",
+      "label": "STAMFORD",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Stamford is a significant character in the narrative surrounding Sherlock Holmes, primarily known for his role in introducing Dr. John Watson to Sherlock Holmes, thus facilitating their renowned partnership in crime-solving. Stamford serves as a crucial link between the two iconic characters, having previously been a dresser under Dr. Watson at Bart's Hospital. His friendship with Watson enables him to assist in rekindling the acquaintance between Watson and Holmes, which ultimately leads to th..."
+    },
+    {
+      "id": "FIFTH NORTHUMBERLAND FUSILIERS",
+      "label": "FIFTH NORTHUMBERLAND FUSILIERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Fifth Northumberland Fusiliers is a regiment of the British Army in which John Watson served as an Assistant Surgeon."
+    },
+    {
+      "id": "PESHAWAR",
+      "label": "PESHAWAR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Peshawar is the location of a base hospital where John Watson was sent after being wounded."
+    },
+    {
+      "id": "ORONTES",
+      "label": "ORONTES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "HMS Orontes is the troopship that transported John Watson back to England after his service in India."
+    },
+    {
+      "id": "MURRAY",
+      "label": "MURRAY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Murray is John Watson's orderly who saved him during the battle by carrying him to safety."
+    },
+    {
+      "id": "MARCH 20, 1888",
+      "label": "MARCH 20, 1888",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The date when John Watson was returning from a journey and felt a desire to see Holmes again after they had drifted apart due to Watson's marriage."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN WATSON",
+      "target": "FIFTH NORTHUMBERLAND FUSILIERS",
+      "weight": 8.0,
+      "description": "John Watson served as an Assistant Surgeon in the Fifth Northumberland Fusiliers during the Second Afghan War."
+    },
+    {
+      "source": "JOHN WATSON",
+      "target": "MURRAY",
+      "weight": 8.0,
+      "description": "Murray is John Watson's orderly who demonstrated courage by saving Watson during the Battle of Maiwand."
+    },
+    {
+      "source": "JOHN WATSON",
+      "target": "MAIWAND",
+      "weight": 7.0,
+      "description": "John Watson participated in the Battle of Maiwand where he was wounded."
+    },
+    {
+      "source": "PESHAWAR",
+      "target": "MAIWAND",
+      "weight": 6.0,
+      "description": "Watson was sent to the base hospital in Peshawar following the injuries he sustained at the Battle of Maiwand."
+    },
+    {
+      "source": "JOHN WATSON",
+      "target": "STAMFORD",
+      "weight": 6.0,
+      "description": "Stamford is an old acquaintance of John Watson who reconnects with him in London and influences his future relationship with Sherlock Holmes."
+    },
+    {
+      "source": "ORONTES",
+      "target": "JOHN WATSON",
+      "weight": 1.0,
+      "description": "The troopship Orontes was responsible for transporting John Watson from India back to England."
+    },
+    {
+      "source": "MARCH 20, 1888",
+      "target": "JOHN WATSON",
+      "weight": 1.0,
+      "description": "On March 20, 1888, John Watson returned from his journey and felt compelled to see Sherlock Holmes, signaling their renewed connection."
+    }
+  ]
+}

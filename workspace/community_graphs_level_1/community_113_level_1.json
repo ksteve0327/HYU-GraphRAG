@@ -1,0 +1,255 @@
+{
+  "community": 113,
+  "level": 1,
+  "parent": 7,
+  "size": 16,
+  "title": "Narrator's Complex Relationships and Conflicts",
+  "summary": "The community centers around the narrator, who is intricately involved with various key characters including Moriarty, Mary, and Alec Fairbairn. The relationships depict a narrative steeped in conflict, family dynamics, and emotional tension, largely revolving around the narrator's protective nature and social interactions that highlight personal and societal issues.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NARRATOR",
+      "label": "NARRATOR",
+      "type": "PERSON",
+      "degree": 39,
+      "frequency": 4,
+      "description": "The narrator is a multifaceted character who plays significant roles in various contexts. He is a widower and a father to his son, Arthur, as well as an uncle to Mary. His concern for his son's behavior and its consequences highlights his protective nature and the challenges he faces in his family life. Additionally, the narrator is portrayed as a young lady who is actively seeking employment, indicating a shift in perspective or possibly different characters bearing the same name or title.\n\nMo..."
+    },
+    {
+      "id": "MARY",
+      "label": "MARY",
+      "type": "PERSON",
+      "degree": 21,
+      "frequency": 12,
+      "description": "Mary is a complex character intertwined in various familial and romantic relationships, primarily depicted as the niece of Mr. Holder and the daughter of the narrator. After her father's death, she was adopted into the family, showcasing her as a loving, beautiful, and an excellent housekeeper, admired for her tender and gentle nature. \n\nMary has a significant connection with Sir George Burnwell, having had a relationship with him that complicates her position, especially as she finds herself p..."
+    },
+    {
+      "id": "LUCY PARR",
+      "label": "LUCY PARR",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Lucy Parr is a maid who works for the narrator and has been employed in this capacity for a few months. During her employment, she has garnered attention not only for her duties but also for her beauty and charm. Recently, there have been suspicions surrounding her, particularly regarding her behavior outside of work hours; she is suspected of leaving the house at night. Despite these concerns, her appeal and pleasant demeanor have made a notable impression on the narrator."
+    },
+    {
+      "id": "ALEC FAIRBAIRN",
+      "label": "ALEC FAIRBAIRN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Alec Fairbairn is depicted as a charismatic man whose presence significantly impacts the narrator's family dynamics. Initially drawn into their lives by his interest in Sarah, he evolves from a visitor to a noteworthy presence within the household. His engaging personality and charm make him a captivating figure, although his involvement is not without complications.\n\nAs a sailor, Alec brings a sense of adventure and intrigue to the narrator's life. However, his relationships, particularly with..."
+    },
+    {
+      "id": "CLIMB",
+      "label": "CLIMB",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The climb refers to the narrator's treacherous ascent up the cliffs after Moriarty's fall, highlighting a critical moment of tension and survival."
+    },
+    {
+      "id": "LEDGE",
+      "label": "LEDGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ledge is a pivotal location where the narrator hides after escaping the confrontation, providing a moment of safety."
+    },
+    {
+      "id": "MOSS",
+      "label": "MOSS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The moss-covered ledge where the narrator rests plays a crucial role in allowing him to remain unseen during his escape."
+    },
+    {
+      "id": "PRACTICAL APPLICATION",
+      "label": "PRACTICAL APPLICATION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Refers to the implementation of observation and deduction, as discussed between the characters."
+    },
+    {
+      "id": "CHURCH",
+      "label": "CHURCH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The church is referred to as a location of significance in the context of the story, where the narrator expresses her confusion about her connection to Hosmer Angel."
+    },
+    {
+      "id": "LYON PLACE",
+      "label": "LYON PLACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lyon Place is the address of the narrator, who mentioned it in her conversation with Sherlock Holmes."
+    },
+    {
+      "id": "CHRONICLE",
+      "label": "CHRONICLE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Chronicle refers to a publication in which the narrator advertised for Hosmer Angel, indicating its role in the search for him."
+    },
+    {
+      "id": "FENCHURCH STREET",
+      "label": "FENCHURCH STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Fenchurch Street is a significant location in London, notable for being the site of Westhouse & Marbank, a business that plays a key role in the local environment. This street is not only important for commercial activities but also for its connection to the narrator's family. The narrator's father works at a business located on Fenchurch Street, making it relevant for understanding the family's social connections and dynamics. The dual significance of Fenchurch Street—both as a commercial hub ..."
+    },
+    {
+      "id": "SISTER-IN-LAW",
+      "label": "SISTER-IN-LAW",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The narrator's sister-in-law is referred to as Sarah, who lives with Jim and Mary, leading to complex emotional dynamics."
+    },
+    {
+      "id": "NEW BRIGHTON",
+      "label": "NEW BRIGHTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "New Brighton is a notable location referenced in the narrative, serving as a significant point of travel for the characters. It is the destination where Mary and Alec Fairbairn journey together, highlighting a moment of tension and conflict for the narrator. The mention of New Brighton emphasizes its role not only as a geographical location but also as a symbol of the emotional and relational dynamics at play in the story. The act of taking tickets to travel to New Brighton illustrates the char..."
+    },
+    {
+      "id": "OAK STICK",
+      "label": "OAK STICK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The oak stick is a physical object used by the narrator in a moment of rage during the confrontation regarding Mary and Alec Fairbairn."
+    },
+    {
+      "id": "BILLS",
+      "label": "BILLS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bills present in the narrator's cupboard signify her financial struggles and considerations during her job search."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NARRATOR",
+      "target": "MARY",
+      "weight": 26.0,
+      "description": "Mary is the narrator's niece, whom he adopted following the death of her father. He holds a deep affection for her, viewing her not merely as a niece but as a daughter figure. This strong familial bond is characterized by mutual reliance, with the narrator depending on Mary for emotional and practical support within the household. Their relationship is rooted in care and connection, reflecting a close-knit family dynamic.\n\nHowever, the narrator's emotional turmoil arises from Mary's interaction..."
+    },
+    {
+      "source": "NARRATOR",
+      "target": "CLIMB",
+      "weight": 8.0,
+      "description": "The climb represents the narrator's physical struggle to escape Moriarty's attempt on his life and showcases his survival instincts."
+    },
+    {
+      "source": "NARRATOR",
+      "target": "ALEC FAIRBAIRN",
+      "weight": 8.0,
+      "description": "The narrator feels a strong animosity towards Alec Fairbairn, who he suspects is involved romantically with his wife"
+    },
+    {
+      "source": "MARY",
+      "target": "ALEC FAIRBAIRN",
+      "weight": 8.0,
+      "description": "Mary maintained a relationship with Alec Fairbairn resulting in jealousy and distrust from her husband"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "NEW BRIGHTON",
+      "weight": 7.0,
+      "description": "The narrator's pursuit of Mary and Alec Fairbairn leads him to New Brighton, where he confronts them"
+    },
+    {
+      "source": "SISTER-IN-LAW",
+      "target": "MARY",
+      "weight": 7.0,
+      "description": "Sarah, as Jim's sister-in-law, becomes increasingly close to Mary and plays a significant role in the dynamics of their relationship"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "CHRONICLE",
+      "weight": 6.0,
+      "description": "The narrator advertised for Hosmer Angel in the Chronicle, linking her search efforts to the publication"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "LEDGE",
+      "weight": 6.0,
+      "description": "The ledge serves as a hiding place for the narrator after the confrontation, indicating a crucial moment of respite and strategy in escaping danger."
+    },
+    {
+      "source": "ALEC FAIRBAIRN",
+      "target": "MARY",
+      "weight": 5.0,
+      "description": "Alec visits the narrator's home frequently and becomes a negative influence in Mary and the narrator's relationship"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "LUCY PARR",
+      "weight": 5.0,
+      "description": "The narrator has authority over Lucy Parr as her employer, indicating a professional relationship."
+    },
+    {
+      "source": "LUCY PARR",
+      "target": "NARRATOR",
+      "weight": 4.0,
+      "description": "Lucy's actions in the household are a concern for the narrator, connecting their roles in the domestic environment."
+    },
+    {
+      "source": "LUCY PARR",
+      "target": "MARY",
+      "weight": 4.0,
+      "description": "Mary is responsible for overseeing household matters, which includes the conduct of Lucy, the maid."
+    },
+    {
+      "source": "NARRATOR",
+      "target": "LYON PLACE",
+      "weight": 4.0,
+      "description": "Lyon Place is the home address of the narrator, linking their personal life to the case discussed"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "PRACTICAL APPLICATION",
+      "weight": 4.0,
+      "description": "The narrator refers to the practical application of observation and deduction as a matter of interest in the conversation."
+    },
+    {
+      "source": "NARRATOR",
+      "target": "FENCHURCH STREET",
+      "weight": 1.0,
+      "description": "The mention of Fenchurch Street is related to the narrator's father's occupation, connecting the narrator's socioeconomic background to the narrative"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "CHURCH",
+      "weight": 1.0,
+      "description": "The church is mentioned as a significant place concerning Hosmer Angel, indicating the emotional attachment the narrator has"
+    },
+    {
+      "source": "NARRATOR",
+      "target": "MOSS",
+      "weight": 1.0,
+      "description": "The moss on the ledge signifies the environment aiding in the narrator's concealment from further threats after the fall."
+    },
+    {
+      "source": "NARRATOR",
+      "target": "OAK STICK",
+      "weight": 1.0,
+      "description": "The narrator wielded an oak stick in a fit of rage stemming from his jealousy"
+    },
+    {
+      "source": "BILLS",
+      "target": "NARRATOR",
+      "weight": 1.0,
+      "description": "The bills indicate the narrator's financial issues, influencing her decisions about employment opportunities."
+    }
+  ]
+}

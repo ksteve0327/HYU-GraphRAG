@@ -1,0 +1,49 @@
+{
+  "community": 584,
+  "level": 2,
+  "parent": 227,
+  "size": 3,
+  "title": "Investigation into Miss Burnet's Circumstances",
+  "summary": "This community focuses on the case involving Miss Burnet, a key figure in the investigation led by Sherlock Holmes into the dynamics of the Henderson household. The relationships amongst the entities indicate a complex narrative involving family, authority, and personal dynamics that are essential for unraveling the situation surrounding Miss Burnet and her observations regarding Mr. Henderson and the children.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MISS BURNET",
+      "label": "MISS BURNET",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Miss Burnet is a pivotal figure in the investigation conducted by Sherlock Holmes and Dr. John Watson. She serves as the governess to the Henderson children, providing her with a unique insight into the household dynamics and the events that have unfolded within it. As an Englishwoman of approximately forty years of age, Miss Burnet’s role transcends that of a mere caretaker; she is central to understanding the mysterious circumstances surrounding the Henderson family. Her experience and perspe..."
+    },
+    {
+      "id": "CHILDREN",
+      "label": "CHILDREN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Children are an integral part of the caravan, symbolizing family units that are embarking on a journey toward a new life in the West. This indicates that families are seeking opportunities and safety in this new territory, highlighting the importance of children within these familial structures during times of transition and hardship. Additionally, the term \"children\" is specifically referenced in the context of a soldier, who is observed to have at least two offspring. This suggests a personal..."
+    },
+    {
+      "id": "THE GAPS",
+      "label": "THE GAPS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The phrase \"the gaps are closing\" indicates the progression of the investigation into Miss Burnet's situation and the actions being taken to apprehend Henderson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS BURNET",
+      "target": "CHILDREN",
+      "weight": 7.0,
+      "description": "Miss Burnet is the governess for Henderson's daughters, directly responsible for their care and education."
+    },
+    {
+      "source": "MISS BURNET",
+      "target": "THE GAPS",
+      "weight": 6.0,
+      "description": "The closing gaps in the investigation are directly related to Miss Burnet’s situation and the urgency to protect her"
+    }
+  ]
+}

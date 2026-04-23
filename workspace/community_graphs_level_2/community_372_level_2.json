@@ -1,0 +1,77 @@
+{
+  "community": 372,
+  "level": 2,
+  "parent": 106,
+  "size": 5,
+  "title": "The Red-Headed League Community",
+  "summary": "The Red-Headed League is a unique organization linked to an intriguing case investigated by Sherlock Holmes. It was established to provide job opportunities for men with red hair, but it faced a short-lived existence. Key entities include the Morning Chronicle, which advertised the League, and Jabez Wilson, whose experience spotlighted the League's peculiarities.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "RED-HEADED LEAGUE",
+      "label": "RED-HEADED LEAGUE",
+      "type": "ORGANIZATION",
+      "degree": 10,
+      "frequency": 4,
+      "description": "The Red-Headed League is a unique organization linked to a peculiar case being investigated by the famous detective Sherlock Holmes. It was established for the specific purpose of benefiting men with red hair, providing them with job opportunities that involved nominal services. The League was created following the bequest of Ezekiah Hopkins, who instituted it to offer salaries to individuals with this distinctive hair color.\n\nThe Red-Headed League became notably associated with a prank involvi..."
+    },
+    {
+      "id": "MORNING CHRONICLE",
+      "label": "MORNING CHRONICLE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Morning Chronicle is a newspaper where the advertisement for the Red-headed League was published."
+    },
+    {
+      "id": "OCTOBER 9, 1890",
+      "label": "OCTOBER 9, 1890",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The date when the Red-headed League was officially dissolved, as stated on the notice that Jabez Wilson found."
+    },
+    {
+      "id": "ENCYCLOPAEDIA BRITANNICA",
+      "label": "ENCYCLOPAEDIA BRITANNICA",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Encyclopaedia Britannica is the work that Jabez Wilson was hired to copy out while working for the Red-headed League."
+    },
+    {
+      "id": "WILLIAM MORRIS",
+      "label": "WILLIAM MORRIS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "William Morris was a solicitor who vacated a room formerly used by Jabez Wilson for his business"
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORNING CHRONICLE",
+      "target": "RED-HEADED LEAGUE",
+      "weight": 6.0,
+      "description": "The advertisement for the Red-headed League was published in The Morning Chronicle, making the paper integral to the League's operations."
+    },
+    {
+      "source": "RED-HEADED LEAGUE",
+      "target": "OCTOBER 9, 1890",
+      "weight": 5.0,
+      "description": "The Red-headed League was dissolved on October 9, 1890, making the date significant to its history"
+    },
+    {
+      "source": "WILLIAM MORRIS",
+      "target": "RED-HEADED LEAGUE",
+      "weight": 5.0,
+      "description": "William Morris's connection to the Red-headed League is through his use of the room previously occupied by Jabez Wilson"
+    },
+    {
+      "source": "RED-HEADED LEAGUE",
+      "target": "ENCYCLOPAEDIA BRITANNICA",
+      "weight": 1.0,
+      "description": "The Red-headed League engaged Jabez Wilson to copy out the Encyclopaedia Britannica"
+    }
+  ]
+}

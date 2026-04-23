@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MRS. STRAKER">
+      <data key="d0">MRS. STRAKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Straker is the wife of John Straker, who has recently been reported deceased. She has expressed significant concern for her husband's safety following his failure to return home. Her anxiety regarding his whereabouts has drawn attention in the ongoing investigation into his disappearance and subsequent death. As the investigation unfolds, Mrs. Straker is recognized as a key figure, providing insight into her husband's life and the events leading up to his demise, which may be critical in u...</data>
+    </node>
+    <node id="STRKER">
+      <data key="d0">STRKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Straker is a character associated with an inquest and has served Colonel Ross.</data>
+    </node>
+    <node id="TIN BOX">
+      <data key="d0">TIN BOX</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The tin box is a container used to store Straker's belongings that were examined during the investigation.</data>
+    </node>
+    <edge source="MRS. STRAKER" target="STRKER">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. Straker is the wife of Straker, indicating a personal relationship</data>
+    </edge>
+    <edge source="STRKER" target="TIN BOX">
+      <data key="d5">6.0</data>
+      <data key="d6">The tin box contains items belonging to Straker, central to the inquiry during the investigation</data>
+    </edge>
+  </graph>
+</graphml>

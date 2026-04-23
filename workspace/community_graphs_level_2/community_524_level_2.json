@@ -1,0 +1,35 @@
+{
+  "community": 524,
+  "level": 2,
+  "parent": 199,
+  "size": 2,
+  "title": "Ettie Shafter and Jacob Shafter Community Overview",
+  "summary": "This community centers around Ettie Shafter and her father Jacob Shafter, highlighting their relationships and interactions in the township of Vermissa. Ettie is notably known for her romantic involvement with Jack McMurdo, which creates dynamics affecting her reputation and social standing within the lodge community. Jacob, as a supportive father and a respected boarding house operator, plays a crucial role in shaping the local social fabric through his integrity and hospitality.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "ETTIE SHAFTER",
+      "label": "ETTIE SHAFTER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Ettie Shafter is a strikingly beautiful young woman, known for her deep affection for Jack McMurdo. She is the daughter of Jacob Shafter and manages the family boarding house, where she often interacts with various residents and guests. Despite her charm, Ettie faces significant pressure from her father regarding her romantic relationship with McMurdo, creating tension in her personal life.\n\nEttie's love for Jack is profound, as they navigate the challenges and dangers that arise within their l..."
+    },
+    {
+      "id": "JACOB SHAFTER",
+      "label": "JACOB SHAFTER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Jacob Shafter is a local resident of Vermissa who operates a boarding house in the township. He is widely regarded as an honest individual, earning a reputation for his integrity within the community. Jacob is also noted for his kindness and support, particularly towards old acquaintances; he has extended his hospitality to McMurdo, allowing him to share meals at his house. This gesture reflects a level of friendship and a willingness to help others in need. Overall, Jacob Shafter is characteri..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JACOB SHAFTER",
+      "target": "ETTIE SHAFTER",
+      "weight": 9.0,
+      "description": "Ettie Shafter is the daughter of Jacob Shafter who runs the boarding house together with him."
+    }
+  ]
+}

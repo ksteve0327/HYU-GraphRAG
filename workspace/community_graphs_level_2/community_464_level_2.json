@@ -1,0 +1,35 @@
+{
+  "community": 464,
+  "level": 2,
+  "parent": 168,
+  "size": 2,
+  "title": "Patrick Cairns and Young Neligan",
+  "summary": "This community is centered around Patrick Cairns, a seasoned harpooner noted for his maritime experience, and Young Neligan, whose release is sought in connection with ongoing events. The entities are intertwined through their relationships, particularly through jobs and personal circumstances, highlighting their significance in the maritime narrative of their era.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PATRICK CAIRNS",
+      "label": "PATRICK CAIRNS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Patrick Cairns is a seasoned harpooner known for his remarkable appearance and extensive maritime experience. He was part of the crew of the Sea Unicorn in 1883, a significant year in his career, contributing to the ship's whaling expeditions. Over the years, Cairns undertook a total of twenty-six voyages, showcasing not only his expertise in the field but also his dedication to the demanding lifestyle of a seaman. \n\nIn addition to his impressive experience, Cairns is linked to Peter Carey, sug..."
+    },
+    {
+      "id": "YOUNG NELIGAN",
+      "label": "YOUNG NELIGAN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Young Neligan is a character whose release is desired in the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "YOUNG NELIGAN",
+      "target": "PATRICK CAIRNS",
+      "weight": 4.0,
+      "description": "Young Neligan's release is urged by Holmes, indicating a connection to Patrick Cairns's circumstances"
+    }
+  ]
+}

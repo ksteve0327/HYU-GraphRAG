@@ -1,0 +1,35 @@
+{
+  "community": 725,
+  "level": 4,
+  "parent": 689,
+  "size": 2,
+  "title": "Reading and Criminal Gang Dynamics",
+  "summary": "The community is centered around the town of Reading, which serves as a significant location in the narrative involving a criminal gang and an investigation led by Holmes. Reading's role as a transit hub highlights its importance in the events surrounding the fugitives, with direct connections to Holmes and the criminal activities. The relationships among these entities illustrate the dynamics of the investigation and the geographical relevance of Reading.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "READING",
+      "label": "READING",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Reading is identified as a significant location within the context of the narrative involving fugitives. The town serves as a focal point toward which the characters are heading, making it crucial for the unfolding events surrounding their search. Additionally, Reading is identified as a town situated near Eyford, indicating its geographical relevance in relation to other locations mentioned in the storyline.\n\nThe town of Reading is further referenced as a destination for train journeys, highli..."
+    },
+    {
+      "id": "CRIMINAL GANG",
+      "label": "CRIMINAL GANG",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The criminal gang referred to in the text are identified as coiners, involved in a plot and central to the investigation undertaken by Holmes and the inspector."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CRIMINAL GANG",
+      "target": "READING",
+      "weight": 1.0,
+      "description": "The criminal gang was traced as far as Reading, indicating their movements and connection to that location"
+    }
+  ]
+}

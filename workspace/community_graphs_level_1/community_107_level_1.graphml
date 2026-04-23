@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE DOCTOR">
+      <data key="d0">THE DOCTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The doctor came to see a sick prisoner and inadvertently triggered the uprising by discovering hidden weapons.</data>
+    </node>
+    <node id="THE PATIENT">
+      <data key="d0">THE PATIENT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The patient is an older gentleman suffering from mysterious attacks, whose son is very concerned about his health.</data>
+    </node>
+    <node id="THE WAITING-ROOM">
+      <data key="d0">THE WAITING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The waiting-room is the location where patients are kept before their medical consultation and where the son originally waited.</data>
+    </node>
+    <node id="THE CONSULTING-ROOM">
+      <data key="d0">THE CONSULTING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The consulting-room is where the doctor conducts consultations with patients.</data>
+    </node>
+    <node id="THE SON">
+      <data key="d0">THE SON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The son is deeply anxious for his father's health and preferred to wait outside during the consultation.</data>
+    </node>
+    <node id="THE ATTACKS">
+      <data key="d0">THE ATTACKS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The attacks are the mysterious episodes experienced by the patient that cause him to lose consciousness and awareness temporarily.</data>
+    </node>
+    <node id="THE LABORATORY">
+      <data key="d0">THE LABORATORY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The laboratory is a facility where medical tools and substances, such as nitrite of amyl, are stored for use in treating patients.</data>
+    </node>
+    <edge source="THE DOCTOR" target="THE PATIENT">
+      <data key="d5">7.0</data>
+      <data key="d6">The patient consults with the doctor regarding his mysterious health issues, discussing symptoms and treatments during appointments.</data>
+    </edge>
+    <edge source="THE DOCTOR" target="THE CONSULTING-ROOM">
+      <data key="d5">6.0</data>
+      <data key="d6">The consulting-room is where the doctor sees and treats patients, including discussions about their health and symptoms.</data>
+    </edge>
+    <edge source="THE DOCTOR" target="THE LABORATORY">
+      <data key="d5">5.0</data>
+      <data key="d6">The doctor retrieves medical supplies from the laboratory to use for treating patients during consultations.</data>
+    </edge>
+    <edge source="THE PATIENT" target="THE SON">
+      <data key="d5">9.0</data>
+      <data key="d6">The son is the child of the patient and displays extreme concern regarding his father's health and well-being.</data>
+    </edge>
+    <edge source="THE PATIENT" target="THE ATTACKS">
+      <data key="d5">8.0</data>
+      <data key="d6">The attacks are symptoms experienced by the patient, leading to consultations for treatment.</data>
+    </edge>
+    <edge source="THE PATIENT" target="THE WAITING-ROOM">
+      <data key="d5">3.0</data>
+      <data key="d6">The patient originated from the waiting-room before entering the consulting-room.</data>
+    </edge>
+    <edge source="THE WAITING-ROOM" target="THE SON">
+      <data key="d5">5.0</data>
+      <data key="d6">The son waited in the waiting-room while his father was in consultation with the doctor.</data>
+    </edge>
+    <edge source="THE WAITING-ROOM" target="THE CONSULTING-ROOM">
+      <data key="d5">1.0</data>
+      <data key="d6">The waiting-room serves as the transitional space before patients are brought into the consulting-room for their appointments.</data>
+    </edge>
+  </graph>
+</graphml>

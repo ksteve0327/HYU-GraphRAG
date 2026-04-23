@@ -1,0 +1,161 @@
+{
+  "community": 296,
+  "level": 2,
+  "parent": 40,
+  "size": 11,
+  "title": "Sherlock Holmes and Associates",
+  "summary": "The community centers around Sir Arthur Conan Doyle's famous detective Sherlock Holmes, his close friend Dr. John Watson, the supportive landlady Mrs. Hudson, and other key figures such as Colonel Hayter and Young Stamford. These entities are interlinked through various relationships and collaborations related to investigative endeavors, revealing a network marked by loyalty and partnership in detective work.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DR. WATSON",
+      "label": "DR. WATSON",
+      "type": "PERSON",
+      "degree": 48,
+      "frequency": 44,
+      "description": "Dr. John Watson is a pivotal character associated with Sherlock Holmes, serving as his close friend, confidant, and biographer. Frequently accompanying Holmes in his investigative endeavors, Watson acts as the narrator of many of their adventures, chronicling the events and providing insights into the cases they tackle. His relationship with Holmes is marked by loyalty and camaraderie, as Watson not only assists in various investigations but also provides vital support in discussions surroundin..."
+    },
+    {
+      "id": "MRS. HUDSON",
+      "label": "MRS. HUDSON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 12,
+      "description": "Mrs. Hudson is a significant character in the Sherlock Holmes stories, primarily serving as the housekeeper and landlady for the famous detective Sherlock Holmes and his companion Dr. Watson at their residence on Baker Street. Her role extends beyond mere household duties; she acts as a servant, caretaker, and a source of support for both Holmes and Watson. \n\nThroughout various narratives, Mrs. Hudson is depicted as responsible for maintaining the day-to-day operations of Holmes and Watson's ho..."
+    },
+    {
+      "id": "AFGHANISTAN",
+      "label": "AFGHANISTAN",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Afghanistan is a significant backdrop in the context of Dr. Watson's character development and past experiences. The country is highlighted as a setting where Watson was involved in rough-and-tumble work, which reflects his military background and contributes to his character's depth. \n\nThroughout the narrative, Afghanistan serves as a point of conversation and connection, showcasing the origins of Dr. Watson prior to his arrival in London. The mention of Afghanistan indicates that Watson's pas..."
+    },
+    {
+      "id": "HOSPITAL",
+      "label": "HOSPITAL",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Charing Cross Hospital is a reputable medical institution located in London, known for its contributions to healthcare and medical training. It is notable for being the place where Dr. Mortimer, a character associated with the hospital, received his medical training. In addition to its educational roles, Charing Cross Hospital plays a significant part in the narrative context, serving as a setting within the storyline. The hospital is closely linked with the laboratory where Sherlock Holmes, th..."
+    },
+    {
+      "id": "YOUNG STAMFORD",
+      "label": "YOUNG STAMFORD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Young Stamford is a character who is familiar with Sherlock Holmes and discusses him with the narrator."
+    },
+    {
+      "id": "COLONEL HAYTER",
+      "label": "COLONEL HAYTER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Colonel Hayter is a former military officer and a friend of the narrator who offers hospitality to Sherlock Holmes and the narrator at his house in Reigate."
+    },
+    {
+      "id": "RECEPTION OF THE RING",
+      "label": "RECEPTION OF THE RING",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event involves the discovery and handling of a wedding ring found on Brixton Road, which is crucial to the investigation."
+    },
+    {
+      "id": "ENGLISH ARMY DOCTOR",
+      "label": "ENGLISH ARMY DOCTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An English army doctor is referenced in the text, characterized by having undergone hardship and sickness, presumably while serving in the tropics."
+    },
+    {
+      "id": "THE DEATH-CHAMBER",
+      "label": "THE DEATH-CHAMBER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The strong-room where a murder took place and was suspected to be the death-chamber of the victims."
+    },
+    {
+      "id": "REIGATE",
+      "label": "REIGATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Reigate is a town in Surrey, England where Colonel Hayter lives and where Holmes and the narrator visit."
+    },
+    {
+      "id": "THE CORRIDOR",
+      "label": "THE CORRIDOR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The corridor in Baskerville Hall is where Dr. Watson examines the room related to Barrymore's activities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. WATSON",
+      "target": "AFGHANISTAN",
+      "weight": 10.0,
+      "description": "Dr. Watson is an individual with significant connections to Afghanistan, as indicated by his references to the country during conversations. He has shared his background and experiences related to Afghanistan, highlighting his deep ties to the region. This background suggests that Dr. Watson may possess insights and knowledge shaped by his experiences there, which could inform his perspectives and discussions regarding Afghanistan. Overall, Dr. Watson’s relationship with Afghanistan is undersco..."
+    },
+    {
+      "source": "YOUNG STAMFORD",
+      "target": "HOSPITAL",
+      "weight": 6.0,
+      "description": "Young Stamford is acquainted with Holmes through their interactions at the hospital"
+    },
+    {
+      "source": "COLONEL HAYTER",
+      "target": "AFGHANISTAN",
+      "weight": 6.0,
+      "description": "Colonel Hayter served in Afghanistan, where he and the narrator developed their friendship"
+    },
+    {
+      "source": "YOUNG STAMFORD",
+      "target": "AFGHANISTAN",
+      "weight": 5.0,
+      "description": "Young Stamford listens to the narrator's past experiences in Afghanistan, establishing a connection between their conversations"
+    },
+    {
+      "source": "RECEPTION OF THE RING",
+      "target": "DR. WATSON",
+      "weight": 5.0,
+      "description": "Dr. Watson becomes involved with the reception of the ring as part of the investigative process initiated by Holmes"
+    },
+    {
+      "source": "MRS. HUDSON",
+      "target": "DR. WATSON",
+      "weight": 5.0,
+      "description": "Mrs. Hudson also interacts with Dr. Watson, serving as the caretaker for both men"
+    },
+    {
+      "source": "ENGLISH ARMY DOCTOR",
+      "target": "AFGHANISTAN",
+      "weight": 1.0,
+      "description": "The English army doctor is connected to Afghanistan as the place where he presumably faced hardships and received an injury"
+    },
+    {
+      "source": "DR. WATSON",
+      "target": "THE DEATH-CHAMBER",
+      "weight": 1.0,
+      "description": "Dr. Watson assisted Sherlock Holmes in investigating the strong-room, which was suspected to be the death-chamber"
+    },
+    {
+      "source": "COLONEL HAYTER",
+      "target": "REIGATE",
+      "weight": 1.0,
+      "description": "Colonel Hayter lives in Reigate and invites Holmes there"
+    },
+    {
+      "source": "DR. WATSON",
+      "target": "THE CORRIDOR",
+      "weight": 1.0,
+      "description": "Dr. Watson examines the corridor for clues related to Barrymore's suspicious movements"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Musgrave Mystery Community</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 601 · Original size 6 · Nodes 6 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community encapsulates a complex narrative focused on the unsolved mystery surrounding the Musgrave family, particularly involving significant individuals like Musgrave, Howells, and Brunton. These entities interrelate through a web of potential secrets, ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="913.60" y1="685.10" x2="811.05" y2="935.77" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1710.00" y1="1079.24" x2="811.05" y2="935.77" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="811.05" y1="935.77" x2="90.00" y2="772.19" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="913.60" y1="685.10" x2="90.00" y2="772.19" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="99.75" y1="1210.00" x2="811.05" y2="935.77" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="913.60" y1="685.10" x2="1482.39" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>MYSTERY | EVENT | degree 15 | The &quot;MYSTERY&quot; encompasses a complex narrative steeped in suspense and intrigue, primarily revolving around the suspicious death of Adair and the underlying circumstances that contribute to the investigation. The central theme of this mystery is intertwined with murder and the potential for theft, which Sherlock Holmes meticulously explores throughout the story. The plot thickens as details emerge surrounding the death of Sir James Walter, which serves as a pivotal point in understanding the ov....</title><circle cx="811.05" cy="935.77" r="18.84" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MUSGRAVE | PERSON | degree 8 | Musgrave is a character deeply entwined in a complex mystery that revolves around an old family custom and significant historical relics. Possessing specialized knowledge, Musgrave engages in discussions that illuminate the historical context and implications of the royal relics that are central to the unfolding events. This character&#x27;s insights are not only valuable in understanding the relics themselves but also shed light on the disappearances tied to these relics and the rituals linked to t...</title><circle cx="913.60" cy="685.10" r="16.62" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HOWELLS | PERSON | degree 4 | Howells is a young woman who played a significant role in the intricate mystery surrounding Brunton&#x27;s disappearance. Described as devoted to Brunton, her connection to him suggests that she may have been involved in his plans prior to his vanishing. Additionally, Howells is identified as a maid, indicating her lower social standing in comparison to those investigating the case. This maid&#x27;s involvement is crucial to the unfolding mystery that Musgrave and others are attempting to solve, hinting ...</title><circle cx="90.00" cy="772.19" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LIGHT | EVENT | degree 1 | The light of the lantern is used to illuminate the scene, aiding the investigation and revealing critical details surrounding the death.</title><circle cx="1482.39" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OAK | GEO | degree 1 | The oak is a significant tree mentioned in relation to the Musgrave Ritual, serving as one of the reference points for the mystery.</title><circle cx="1710.00" cy="1079.24" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ELM | GEO | degree 1 | The elm is another significant tree related to the Musgrave Ritual, although it was struck by lightning and cut down years prior to the events discussed.</title><circle cx="99.75" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="834.89" y="939.77" class="label">MYSTERY</text><text x="935.22" y="689.10" class="label">MUSGRAVE</text><text x="109.39" y="776.19" class="label">HOWELLS</text></g>
+</svg>

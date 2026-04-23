@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COPPER BEECHES">
+      <data key="d0">COPPER BEECHES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">13</data>
+      <data key="d3">7</data>
+      <data key="d4">The Copper Beeches is a significant location central to a mysterious narrative involving a potential kidnapping, encapsulating a rich backdrop for the unfolding events. This large square house, although set in a beautifully situated locale, is noted for its lack of aesthetic appeal. The residence is associated with Mr. Rucastle and serves as the workplace for Miss Hunter, who experiences fear while living and working there.
+
+Specifically, the Copper Beeches features a spacious drawing-room and ...</data>
+    </node>
+    <node id="JEPHRO RUCASTLE">
+      <data key="d0">JEPHRO RUCASTLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Jephro Rucastle is the gentleman writing to Miss Hunter, who is offering her a position at his home.</data>
+    </node>
+    <node id="HIGH STREET">
+      <data key="d0">HIGH STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">High Street is a location mentioned where Holmes and Watson visit the shop of Harding Brothers during their investigation.</data>
+    </node>
+    <node id="LORD SOUTHERTON">
+      <data key="d0">LORD SOUTHERTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Southerton owns the woods surrounding the Copper Beeches, which are part of his preserves.</data>
+    </node>
+    <node id="SOUTHAMPTON HIGHROAD">
+      <data key="d0">SOUTHAMPTON HIGHROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Southampton highroad curves past the Copper Beeches, located a hundred yards from the front door of the house.</data>
+    </node>
+    <edge source="COPPER BEECHES" target="JEPHRO RUCASTLE">
+      <data key="d5">7.0</data>
+      <data key="d6">Jephro Rucastle is associated with the Copper Beeches, where he offers employment to Miss Hunter.</data>
+    </edge>
+    <edge source="COPPER BEECHES" target="HIGH STREET">
+      <data key="d5">6.0</data>
+      <data key="d6">The Black Swan inn is located on High Street, which is in close proximity to the Copper Beeches.</data>
+    </edge>
+    <edge source="COPPER BEECHES" target="LORD SOUTHERTON">
+      <data key="d5">5.0</data>
+      <data key="d6">The woods around the Copper Beeches belong to Lord Southerton, indicating his ownership of the land.</data>
+    </edge>
+    <edge source="COPPER BEECHES" target="SOUTHAMPTON HIGHROAD">
+      <data key="d5">1.0</data>
+      <data key="d6">The Southampton highroad runs near the Copper Beeches, providing access to its location.</data>
+    </edge>
+  </graph>
+</graphml>

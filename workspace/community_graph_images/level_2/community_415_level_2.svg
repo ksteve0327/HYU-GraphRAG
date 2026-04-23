@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Lady St. Simon&#x27;s Disappearance Investigation</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 415 · Original size 8 · Nodes 8 · Edges 7</text>
+  <text x="82" y="160" class="summary">This report focuses on the intricate community surrounding the investigation into Lady St. Simon&#x27;s mysterious disappearance. Key entities include Lady St. Simon and various pieces of evidence linked to her case, such as the wedding dress and wedding ring. The...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="912.11" y1="965.19" x2="1076.35" y2="769.86" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1076.35" y1="769.86" x2="1622.69" y2="743.47" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1076.35" y1="769.86" x2="1287.29" y2="521.21" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1076.35" y1="769.86" x2="440.09" y2="683.06" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1710.00" y1="1053.88" x2="1076.35" y2="769.86" stroke="rgba(148,163,184,0.42)" stroke-width="1.73" /><line x1="90.00" y1="1210.00" x2="1076.35" y2="769.86" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1076.35" y1="769.86" x2="687.44" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>LADY ST. SIMON | PERSON | degree 12 | Lady St. Simon is a prominent figure who has garnered attention due to her recent disappearance. She is described as the bride who returned from her wedding, exhibiting agitation and a strong sense of independence in her actions. This behavior has raised concerns after her mysterious vanishing, leading to suspicions that she may have been lured away by Flora Millar, a person of interest in the case. As the wife of Lord St. Simon, her disappearance is particularly alarming, as it disrupts not o....</title><circle cx="1076.35" cy="769.86" r="17.52" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WEDDING-DRESS | EVENT | degree 2 | The wedding dress found by Lestrade relates to Lady St. Simon and serves as a crucial piece of evidence in the investigation.</title><circle cx="1622.69" cy="743.47" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LUNCH | EVENT | degree 1 | Lunch is a notable aspect within the context of Holmes and Rance&#x27;s narrative. It is specifically highlighted as a planned activity following their conversation and investigations, suggesting that it serves as a point of continuation in their pursuit of understanding the circumstances surrounding their case. The act of sharing lunch implies a moment of respite and collaboration, where ideas and observations can be exchanged in a more relaxed setting. Additionally, lunch is intertwined with the ....</title><circle cx="687.44" cy="180.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SERPENTINE | GEO | degree 1 | The Serpentine is a lake in Hyde Park, London, where Lestrade has been searching for evidence related to Lady St. Simon&#x27;s disappearance.</title><circle cx="912.11" cy="965.19" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TRAFAALGAR SQUARE | GEO | degree 1 | Trafalgar Square is a public square in London that Sherlock Holmes jokingly mentions as a location to search for Lady St. Simon&#x27;s body.</title><circle cx="1710.00" cy="1053.88" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WEDDING-RING | EVENT | degree 1 | The wedding ring found among Lady St. Simon&#x27;s belongings is a key piece of evidence connected to the mystery of her disappearance</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ROOM 8 | GEO | degree 1 | Room 8 is a location mentioned in the hotel bill that was found, which could provide context to Lady St. Simon&#x27;s disappearance.</title><circle cx="1287.29" cy="521.21" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>COCKTAIL | EVENT | degree 1 | Cocktail is listed in the itemized hotel bill that may link to events surrounding Lady St. Simon’s last known movements.</title><circle cx="440.09" cy="683.06" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1098.88" y="773.86" class="label">LADY ST. SIMON</text></g>
+</svg>

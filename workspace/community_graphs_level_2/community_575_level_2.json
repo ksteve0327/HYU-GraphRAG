@@ -1,0 +1,49 @@
+{
+  "community": 575,
+  "level": 2,
+  "parent": 224,
+  "size": 3,
+  "title": "The Maid and the Hound of Hell",
+  "summary": "This community centers around three key entities: The Maid, the Hound of Hell, and the Great Stones. These elements interweave through a narrative involving fear and tragedy as highlighted by the relationships connecting them, particularly the maid's fatal encounter with the supernatural dog and her discovery near the ancient stones.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "THE MAID",
+      "label": "THE MAID",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The Maid is a character who plays a significant yet brief role in the narrative. She is depicted as part of the household staff and is notably responsible for delivering a telegram, which suggests her position within the domestic environment of the story. However, her narrative arc takes a darker turn, as she becomes a victim of the ferocious rage of Hugo Baskerville. In a tense and harrowing sequence, she is pursued across the moors, underscoring the peril and terror she experiences. Ultimatel..."
+    },
+    {
+      "id": "HOUND OF HELL",
+      "label": "HOUND OF HELL",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Hound of Hell is a supernatural entity associated with Hugo Baskerville, which is said to pursue the maid and causes great fear among the revellers."
+    },
+    {
+      "id": "GREAT STONES",
+      "label": "GREAT STONES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The great stones are ancient markers located on the moor where the maid is found dead and are remnants of a forgotten civilization."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOUND OF HELL",
+      "target": "THE MAID",
+      "weight": 9.0,
+      "description": "The Hound of Hell is said to have pursued the maid, causing her fear and eventual demise."
+    },
+    {
+      "source": "THE MAID",
+      "target": "GREAT STONES",
+      "weight": 8.0,
+      "description": "The maid was found dead near the great stones after the chase and the supernatural confrontation."
+    }
+  ]
+}

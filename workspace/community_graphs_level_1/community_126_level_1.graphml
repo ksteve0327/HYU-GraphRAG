@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BIRLSTONE">
+      <data key="d0">BIRLSTONE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">12</data>
+      <data key="d3">7</data>
+      <data key="d4">Birlstone is a fictional village in England, specifically situated on the northern border of Sussex. It is characterized by its picturesque cottages and an increasing number of affluent residents, contributing to its charm and historical significance as a small, ancient village. The village serves as a critical setting for Arthur Conan Doyle's novel "The Valley of Fear," where it becomes the focal point of a mysterious crime involving the murder of Mr. John Douglas.
+
+In Birlstone, the Manor Hou...</data>
+    </node>
+    <node id="TUNBRIDGE WELLS">
+      <data key="d0">TUNBRIDGE WELLS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">5</data>
+      <data key="d4">Tunbridge Wells is a notable town that serves as a pivotal setting in the narrative surrounding John Douglas. It is marked by several significant events that are crucial to Douglas's case. Among these events, Tunbridge Wells is identified as the location where Douglas experienced a critical confrontation with an enemy, underscoring the town's importance in the unfolding of the plot.
+
+The town becomes particularly relevant not only as a site of personal encounter for Douglas but also as the back...</data>
+    </node>
+    <node id="MANOR HOUSE OF BIRLSTONE">
+      <data key="d0">MANOR HOUSE OF BIRLSTONE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Manor House of Birlstone is an ancient building dating back to the crusades, now a significant site in the murder investigation.</data>
+    </node>
+    <node id="WEALD FOREST">
+      <data key="d0">WEALD FOREST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Weald Forest is a historic forest region whose edge is believed to be near Birlstone, contributing to the picturesque landscape of the area.</data>
+    </node>
+    <node id="CRUSADES">
+      <data key="d0">CRUSADES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Crusades were a series of religious wars occurring in the Middle Ages, during which the original Manor House in Birlstone was built.</data>
+    </node>
+    <node id="JACOBEAN PERIOD">
+      <data key="d0">JACOBEAN PERIOD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Jacobean period refers to the era during the reign of King James I of England when the later brick house was constructed upon the ruins of the original Manor House.</data>
+    </node>
+    <node id="VILLAS">
+      <data key="d0">VILLAS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Villas are modern residential structures that have recently been constructed in Birlstone to accommodate the new affluent residents.</data>
+    </node>
+    <edge source="BIRLSTONE" target="TUNBRIDGE WELLS">
+      <data key="d5">11.0</data>
+      <data key="d6">Birlstone is a notable location situated to the west of Tunbridge Wells, providing context for its geographical orientation. This positioning is significant as it indicates that Birlstone serves as a point of reference in relation to Tunbridge Wells. Furthermore, Birlstone is highlighted for its relevance to a narrative involving Mr. Holmes, who was traveling from Tunbridge Wells to Birlstone. This detail emphasizes the proximity between the two locations, suggesting that Birlstone is not only ...</data>
+    </edge>
+    <edge source="BIRLSTONE" target="MANOR HOUSE OF BIRLSTONE">
+      <data key="d5">6.0</data>
+      <data key="d6">The Manor House is a significant site located in Birlstone, where part of the murder investigation occurs</data>
+    </edge>
+    <edge source="BIRLSTONE" target="VILLAS">
+      <data key="d5">6.0</data>
+      <data key="d6">Birlstone has seen the construction of new villas due to an increase in its affluent residents.</data>
+    </edge>
+    <edge source="BIRLSTONE" target="WEALD FOREST">
+      <data key="d5">5.0</data>
+      <data key="d6">The edge of Weald Forest is nearby Birlstone, adding to its scenic charm</data>
+    </edge>
+    <edge source="MANOR HOUSE OF BIRLSTONE" target="CRUSADES">
+      <data key="d5">8.0</data>
+      <data key="d6">The Manor House of Birlstone dates back to the time of the Crusades when it was originally built</data>
+    </edge>
+    <edge source="MANOR HOUSE OF BIRLSTONE" target="JACOBEAN PERIOD">
+      <data key="d5">7.0</data>
+      <data key="d6">The current form of the Manor House was built during the Jacobean period upon earlier ruins.</data>
+    </edge>
+  </graph>
+</graphml>

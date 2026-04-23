@@ -1,0 +1,35 @@
+{
+  "community": 634,
+  "level": 2,
+  "parent": 276,
+  "size": 2,
+  "title": "Percy and Annie Community Report",
+  "summary": "This community centers around Percy and his fiancée Annie, highlighting their significant emotional bond, especially during Percy's illness. Annie's role as a caregiver during this challenging period further cements the importance of their connection and provides insight into their intimate dynamics.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "PERCY",
+      "label": "PERCY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Percy is a young man engaged to marry Annie, who is currently recovering from an undisclosed misfortune.\""
+    },
+    {
+      "id": "ANNIE",
+      "label": "ANNIE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Annie is the sister of Joseph Harrison and is taking care of Percy during his illness, indicating her close relationship with him.\""
+    }
+  ],
+  "edges": [
+    {
+      "source": "PERCY",
+      "target": "ANNIE",
+      "weight": 9.0,
+      "description": "Annie is engaged to Percy and has been caring for him during his illness, indicating a strong emotional bond"
+    }
+  ]
+}

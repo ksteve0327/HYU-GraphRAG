@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VERMISSA">
+      <data key="d0">VERMISSA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">12</data>
+      <data key="d3">9</data>
+      <data key="d4">Vermissa is a complex and multifaceted district in the United States, characterized by its significant industrial presence, particularly in coal and iron mining within the nearby valleys. As the largest town along the mining line, it is populated primarily by miners, who often live in conditions described as mean and squalid, starkly contrasting with the town's industrial prosperity.
+
+Despite its economic base, Vermissa faces severe social challenges, primarily due to the activities of the Soci...</data>
+    </node>
+    <node id="SCOURERS">
+      <data key="d0">SCOURERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Scowrers are known as a gang of murderers and are feared in the region</data>
+    </node>
+    <node id="JACK MCGINTY">
+      <data key="d0">JACK MCGINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Jack McGinty is the boss of the Union House, a saloon in Vermissa, whose reputation is well-known across the country</data>
+    </node>
+    <node id="COAL DISTRICTS">
+      <data key="d0">COAL DISTRICTS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Coal districts refer to regions associated with coal production and mining, linked to Mr. Douglas's past.</data>
+    </node>
+    <edge source="VERMISSA" target="SCOURERS">
+      <data key="d5">8.0</data>
+      <data key="d6">The Scowrers, a notorious gang, are associated with criminal activities in Vermissa</data>
+    </edge>
+    <edge source="VERMISSA" target="JACK MCGINTY">
+      <data key="d5">6.0</data>
+      <data key="d6">Jack McGinty runs the Union House, a notable establishment in Vermissa</data>
+    </edge>
+    <edge source="VERMISSA" target="COAL DISTRICTS">
+      <data key="d5">5.0</data>
+      <data key="d6">Vermissa is known for its coal districts, which play a significant role in the socio-economic backdrop of the narrative</data>
+    </edge>
+    <edge source="SCOURERS" target="JACK MCGINTY">
+      <data key="d5">1.0</data>
+      <data key="d6">Jack McGinty is mentioned in connection with the Scowrers, which raises concerns among locals</data>
+    </edge>
+  </graph>
+</graphml>

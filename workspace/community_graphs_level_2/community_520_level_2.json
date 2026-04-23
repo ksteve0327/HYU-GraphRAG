@@ -1,0 +1,35 @@
+{
+  "community": 520,
+  "level": 2,
+  "parent": 197,
+  "size": 2,
+  "title": "The Bodymaster and the Assembly",
+  "summary": "This community centers around the Bodymaster, who exercises authority within the lodge's assembly meetings at the Union House. The Bodymaster's relationship with McMurdo and McGinty's leadership role at the assembly indicates a structured hierarchy that impacts the community dynamics.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "ASSEMBLY",
+      "label": "ASSEMBLY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The assembly refers to the meetings held by the lodge's members at the Union House"
+    },
+    {
+      "id": "THE BODYMASTER",
+      "label": "THE BODYMASTER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Bodymaster is the authority figure who dictates certain orders during the assembly"
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE BODYMASTER",
+      "target": "ASSEMBLY",
+      "weight": 9.0,
+      "description": "The Bodymaster is an important figure during the assembly, giving orders and overseeing proceedings"
+    }
+  ]
+}

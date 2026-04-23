@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ROBERT FERGUSON">
+      <data key="d0">ROBERT FERGUSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">Robert Ferguson is a character who reaches out to the famous detective Sherlock Holmes for assistance concerning a troubling situation that involves both his family and a friend. His primary concern centers around the safety of his children and wife, indicating the gravity of the matter at hand. The descriptions suggest that Ferguson is dealing with a sensitive issue, which includes a personal matter involving the potential threat of vampires, a unique aspect that heightens the urgency and deli...</data>
+    </node>
+    <node id="MORRISON, MORRISON, AND DODD">
+      <data key="d0">MORRISON, MORRISON, AND DODD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Morrison, Morrison, and Dodd is a firm that specializes in machine assessment and has advised Robert Ferguson.</data>
+    </node>
+    <node id="FERGUSON AND MUIRHEAD">
+      <data key="d0">FERGUSON AND MUIRHEAD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Ferguson and Muirhead is a tea brokerage company where Robert Ferguson is affiliated, indicating a business aspect to his character.</data>
+    </node>
+    <edge source="ROBERT FERGUSON" target="FERGUSON AND MUIRHEAD">
+      <data key="d5">5.0</data>
+      <data key="d6">Robert Ferguson is a client of the tea brokerage firm Ferguson and Muirhead</data>
+    </edge>
+    <edge source="ROBERT FERGUSON" target="MORRISON, MORRISON, AND DODD">
+      <data key="d5">5.0</data>
+      <data key="d6">Robert Ferguson sought advice from the organization Morrison, Morrison, and Dodd regarding his inquiry into vampires</data>
+    </edge>
+  </graph>
+</graphml>

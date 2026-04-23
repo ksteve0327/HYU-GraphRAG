@@ -1,0 +1,63 @@
+{
+  "community": 424,
+  "level": 2,
+  "parent": 134,
+  "size": 4,
+  "title": "McCarthy Narrative Community",
+  "summary": "The McCarthy Narrative Community centers on the intertwined lives of key characters, primarily McCarthy, and significant locations such as the Pool and Bristol, which are critical to understanding the murder investigation intertwined with familial relationships. The interactions occurring at these locations reveal the depths of personal connection and the overarching thematic exploration of innocence and justice within this narrative framework.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MCCARTHY",
+      "label": "MCCARTHY",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 2,
+      "description": "McCarthy is a central character within a narrative that unfolds around a complex father-son relationship and a mysterious murder case. The story involves Young McCarthy, who plays a significant role in the investigation surrounding the murder. While he is a suspect in the case, he is portrayed as innocent in the eyes of Holmes, a character who seems to take on the role of detective or investigator.\n\nHolmes's belief in Young McCarthy's innocence adds depth to the narrative, indicating that there..."
+    },
+    {
+      "id": "POOL",
+      "label": "POOL",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The \"POOL\" serves as a crucial meeting point within the narrative, specifically between the characters Old Turner and James McCarthy. This location is significant not only for their discussions regarding the unfolding situation involving Alice but also as the site of a pivotal interview. It is here that McCarthy's father engaged with the potential murderer, making the pool a central element in the exploration of the story's themes and conflicts. The interactions that occur at the pool highlight..."
+    },
+    {
+      "id": "BRISTOL",
+      "label": "BRISTOL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Bristol is a city that plays a significant role in the context of McCarthy's story. It is noted as the location where McCarthy's son was believed to be, indicating a personal connection to the city. Furthermore, Bristol serves as the home of McCarthy's barmaid wife, highlighting its importance in McCarthy's life. Notably, he spent the last three days there prior to the initiation of the investigation. This suggests that Bristol is not only a geographical setting but also a crucial backdrop for ..."
+    },
+    {
+      "id": "AUSTRALIA",
+      "label": "AUSTRALIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Australia is mentioned as the homeland associated with the cry 'Cooee!', indicating a cultural background."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MCCARTHY",
+      "target": "BRISTOL",
+      "weight": 8.0,
+      "description": "McCarthy recently spent three days in Bristol with his barmaid wife, an event that is considered significant to the ongoing investigation. Additionally, it is believed that McCarthy's son is also in Bristol, further connecting the family through both their familial ties and their shared location. This would suggest that the presence of McCarthy and his family in Bristol might be more than coincidental, potentially providing crucial context to the investigation being conducted."
+    },
+    {
+      "source": "POOL",
+      "target": "MCCARTHY",
+      "weight": 5.0,
+      "description": "The pool is a significant location relating to the narrative about McCarthy's father and the murder investigation"
+    },
+    {
+      "source": "MCCARTHY",
+      "target": "AUSTRALIA",
+      "weight": 4.0,
+      "description": "The cry 'Cooee!' from McCarthy's father connects him to Australian culture"
+    }
+  ]
+}

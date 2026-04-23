@@ -1,0 +1,49 @@
+{
+  "community": 595,
+  "level": 2,
+  "parent": 239,
+  "size": 3,
+  "title": "Village Community and Dr. Roylott's Influence",
+  "summary": "This community report centers around a village that is significantly influenced by Dr. Roylott and his activities. The notable entities include the village itself, the Manor House, and Dr. Roylott's collection of Indian animals, which contribute to a local atmosphere of fear and notoriety, particularly due to his involvement in brawls.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "VILLAGE",
+      "label": "VILLAGE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The village is the rural setting where the Manor House is located, characterized by winding streets and historical architecture."
+    },
+    {
+      "id": "INDIAN ANIMALS",
+      "label": "INDIAN ANIMALS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Roylott has a passion for Indian animals, which he receives from a correspondent and keeps on the family estate, causing fear among the villagers."
+    },
+    {
+      "id": "BRAWLS",
+      "label": "BRAWLS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The disgraceful brawls involving Dr. Roylott that resulted in police intervention and increased his notoriety in the village."
+    }
+  ],
+  "edges": [
+    {
+      "source": "INDIAN ANIMALS",
+      "target": "VILLAGE",
+      "weight": 5.0,
+      "description": "The presence of Dr. Roylott's Indian animals on his estate adds to the fear and superstition held by the villagers"
+    },
+    {
+      "source": "BRAWLS",
+      "target": "VILLAGE",
+      "weight": 1.0,
+      "description": "Dr. Roylott's involvement in brawls has made him notorious and feared in the local village"
+    }
+  ]
+}

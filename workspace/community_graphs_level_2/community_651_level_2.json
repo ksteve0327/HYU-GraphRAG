@@ -1,0 +1,35 @@
+{
+  "community": 651,
+  "level": 2,
+  "parent": 290,
+  "size": 2,
+  "title": "Madame Henri Fournaye and Charing Cross Station",
+  "summary": "This community centers around Madame Henri Fournaye, who is implicated in a crime linked to her husband Eduardo Lucas's death, and Charing Cross Station, a notable site related to this incident and its surrounding narratives. The complex interrelations reveal potential legal and societal impacts stemming from Madame Fournaye's precarious situation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MADAME HENRI FOURNAYE",
+      "label": "MADAME HENRI FOURNAYE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Madame Henri Fournaye is known for her excitable nature and has been reported as being insane after the death of her husband, Eduardo Lucas."
+    },
+    {
+      "id": "CHARING CROSS STATION",
+      "label": "CHARING CROSS STATION",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Charing Cross Station is a prominent train station located in London, notable for its historical and cultural significance. This station serves as a key transportation hub and is recognized for various events and references in literature and popular culture, including its association with Arthur Conan Doyle's detective stories. \n\nIn particular, Charing Cross Station is mentioned in relation to a placard that details an attack on the famous fictional detective Sherlock Holmes. This connection hi..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHARING CROSS STATION",
+      "target": "MADAME HENRI FOURNAYE",
+      "weight": 6.0,
+      "description": "A woman resembling Madame Henri Fournaye drew attention at Charing Cross Station around the time following the crime, indicating her possible involvement or mental state."
+    }
+  ]
+}

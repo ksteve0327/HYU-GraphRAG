@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NEIL GIBSON">
+      <data key="d0">NEIL GIBSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Neil Gibson is a multifaceted character embroiled in a complex narrative marked by allegations and public perception. Accused of a crime, he is suspected of harboring harmful intentions towards his wife, prompting scrutiny regarding his possible involvement in nefarious activities. This serious accusation paints Gibson in a dubious light, raising questions about his moral character and intentions.
+
+Beyond the personal turmoil, Neil Gibson is portrayed as a millionaire with substantial success i...</data>
+    </node>
+    <node id="THE PROBLEM OF THOR BRIDGE">
+      <data key="d0">THE PROBLEM OF THOR BRIDGE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Problem of Thor Bridge is a narrative in which Sherlock Holmes investigates the tragic end of Neil Gibson's wife.</data>
+    </node>
+    <node id="ALICIA">
+      <data key="d0">ALICIA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cutter Alicia is a ship that mysteriously sailed into a patch of mist and was never heard from again.</data>
+    </node>
+    <node id="ISADORA PERSANO">
+      <data key="d0">ISADORA PERSANO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Isadora Persano is a well-known journalist and duelist featured in the unfinished cases recounted by John H. Watson.</data>
+    </node>
+    <edge source="NEIL GIBSON" target="THE PROBLEM OF THOR BRIDGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Neil Gibson is central to the events described in 'The Problem of Thor Bridge', particularly regarding the tragic end of his wife.</data>
+    </edge>
+    <edge source="THE PROBLEM OF THOR BRIDGE" target="ISADORA PERSANO">
+      <data key="d5">5.0</data>
+      <data key="d6">Isadora Persano is one of the cases referenced in the context of mysterious problems outlined in 'The Problem of Thor Bridge'.</data>
+    </edge>
+    <edge source="THE PROBLEM OF THOR BRIDGE" target="ALICIA">
+      <data key="d5">1.0</data>
+      <data key="d6">The mystery surrounding the cutter Alicia is one of the unresolved cases included in 'The Problem of Thor Bridge'.</data>
+    </edge>
+  </graph>
+</graphml>

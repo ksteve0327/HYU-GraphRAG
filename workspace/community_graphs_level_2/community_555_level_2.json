@@ -1,0 +1,63 @@
+{
+  "community": 555,
+  "level": 2,
+  "parent": 216,
+  "size": 4,
+  "title": "Sherlock Holmes and the Baker Street Irregulars",
+  "summary": "This community centers around the interactions between Sherlock Holmes, the renowned detective, and his dedicated aides, the Baker Street Irregulars, particularly Wiggins. Their relationships explore themes of loyalty, resourcefulness, and the complexity of investigation dynamics in a Victorian London setting, culminating in the notable Upper Norwood tragedy involving key individuals like Thaddeus Sholto and Mrs. Bernstone.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "WIGGINS",
+      "label": "WIGGINS",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Wiggins is a notable character within the narratives involving Sherlock Holmes, serving multiple roles that highlight his prominence in the realm of investigation. He is closely associated with the Baker Street Irregulars, a group of street children who aid Holmes in his detective work by gathering intelligence and information from the underbelly of London. As a representative of this group, Wiggins is specifically tasked with tracking significant events, such as the search for the Aurora and u..."
+    },
+    {
+      "id": "MRS. BERNSTONE",
+      "label": "MRS. BERNSTONE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 4,
+      "description": "Mrs. Bernstone is a pivotal figure associated with the Sholto family, particularly in relation to Bartholomew Sholto, who has been arrested in connection with his death. As the housekeeper in the Sholto residence, she plays a vital role in the household and exhibits a sense of joy at seeing Thaddeus Sholto, which indicates a familiarity and potentially a supportive relationship with him. \n\nHowever, Mrs. Bernstone’s character reference for Lal Rao raises concerns as she expresses a poor opinion ..."
+    },
+    {
+      "id": "UPPER NORWOOD TRAGEDY",
+      "label": "UPPER NORWOOD TRAGEDY",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The Upper Norwood tragedy refers to an incident that is complex and mysterious, involving various suspects and ongoing police investigations."
+    },
+    {
+      "id": "BAKER STREET IRREGULARS",
+      "label": "BAKER STREET IRREGULARS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Baker Street Irregulars are a fictional group of street children who play a significant role in assisting the renowned detective Sherlock Holmes in his various investigations. This group is depicted as a resourceful band of young individuals who navigate the streets of Victorian London. They are employed by Holmes to gather crucial information, which often proves valuable in solving complex cases.\n\nThrough their unique positions on the streets, the Irregulars have access to places and peopl..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WIGGINS",
+      "target": "BAKER STREET IRREGULARS",
+      "weight": 7.0,
+      "description": "Wiggins leads the Baker Street Irregulars and is responsible for organizing their efforts to find the Aurora"
+    },
+    {
+      "source": "MRS. BERNSTONE",
+      "target": "UPPER NORWOOD TRAGEDY",
+      "weight": 6.0,
+      "description": "Mrs. Bernstone is associated with Thaddeus Sholto and was also released during the investigation of the Upper Norwood tragedy"
+    },
+    {
+      "source": "WIGGINS",
+      "target": "UPPER NORWOOD TRAGEDY",
+      "weight": 5.0,
+      "description": "Wiggins expressed concern over the Upper Norwood tragedy, indicating his connection to the ongoing investigation"
+    }
+  ]
+}

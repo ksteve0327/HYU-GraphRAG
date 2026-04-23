@@ -1,0 +1,77 @@
+{
+  "community": 631,
+  "level": 2,
+  "parent": 273,
+  "size": 5,
+  "title": "Elias Openshaw and the Crossroads of Florida and Horsham",
+  "summary": "The community reflects a rich tapestry of historical narratives connecting Elias Openshaw, Florida, and Horsham, England. These entities are intertwined through personal and military histories, highlighting their significance across geographical and temporal contexts.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HORSHAM",
+      "label": "HORSHAM",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 7,
+      "description": "Horsham is a significant location in England, particularly noted in the context of a narrative surrounding various characters and events. It is a town situated near Lamberley in Sussex, which provides geographical context relevant to the developments in the story. Among the important figures associated with Horsham is John Openshaw, who resides there and was described as having lived happily until recent troubling events disrupted his peace. \n\nHorsham is also linked to Elias Openshaw, who took ..."
+    },
+    {
+      "id": "ELIAS OPENSHAW",
+      "label": "ELIAS OPENSHAW",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Elias Openshaw is John's uncle who emigrated to America and became a planter in Florida before returning to England."
+    },
+    {
+      "id": "FLORIDA",
+      "label": "FLORIDA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Florida is a U.S. state where Elias Openshaw became a planter."
+    },
+    {
+      "id": "JACKSON'S ARMY",
+      "label": "JACKSON'S ARMY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jackson's army was a military force during the American Civil War where Elias Openshaw served."
+    },
+    {
+      "id": "HOOD",
+      "label": "HOOD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hood was a Confederate general during the American Civil War who commanded Elias Openshaw in battle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ELIAS OPENSHAW",
+      "target": "JACKSON'S ARMY",
+      "weight": 7.0,
+      "description": "Elias Openshaw served in Jackson's army, showcasing his involvement in the American Civil War"
+    },
+    {
+      "source": "ELIAS OPENSHAW",
+      "target": "HORSHAM",
+      "weight": 6.0,
+      "description": "Elias Openshaw returned to England and purchased an estate in Horsham"
+    },
+    {
+      "source": "ELIAS OPENSHAW",
+      "target": "FLORIDA",
+      "weight": 5.0,
+      "description": "Elias Openshaw emigrated to Florida and became a planter"
+    },
+    {
+      "source": "ELIAS OPENSHAW",
+      "target": "HOOD",
+      "weight": 1.0,
+      "description": "Elias Openshaw served under General Hood during the American Civil War"
+    }
+  ]
+}

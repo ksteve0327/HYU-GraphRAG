@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JONAS OLDACRE">
+      <data key="d0">JONAS OLDACRE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">6</data>
+      <data key="d4">Jonas Oldacre is a significant figure entangled in a complex narrative surrounding his murder in Lower Norwood. At fifty-two years old, he is portrayed as a well-known builder who has accumulated considerable wealth throughout his life. Known for his eccentric and secretive nature, Oldacre was also involved in a suspicious fire incident, adding layers to his character and circumstances.
+
+As a bachelor, Jonas Oldacre had recently visited John Hector McFarlane to discuss the important matter of h...</data>
+    </node>
+    <node id="MCFARLANE">
+      <data key="d0">MCFARLANE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">John Hector McFarlane is a central figure embroiled in a complex narrative surrounding his involvement in the murder of Jonas Oldacre. Previously, McFarlane had a business relationship with Oldacre, which adds layers of intrigue and personal stakes to the case against him. His arrest has not only cast a shadow over his life but has also established him as a suspected perpetrator whose fate appears intricately linked to the manipulations and schemes of an antagonist within the storyline.
+
+The ch...</data>
+    </node>
+    <node id="DAILY TELEGRAPH">
+      <data key="d0">DAILY TELEGRAPH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">5</data>
+      <data key="d4">The Daily Telegraph is a prominent British newspaper known for its multifaceted role in various narrative developments and historical reporting. It is particularly noted for its involvement in publishing personal advertisements, which are integral to plot advancements in certain contexts. This role as a platform for personal communication is exemplified by its use in the storyline featuring Pierrot, who utilized the newspaper to communicate vital messages.
+
+In addition to its function as a comm...</data>
+    </node>
+    <node id="JOHN HECTOR MCFARLANE">
+      <data key="d0">JOHN HECTOR MCFARLANE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">John Hector McFarlane is depicted as a frantic young man who is navigating a precarious situation involving a potential murder charge. He is a young solicitor based in London, serving as a junior partner at the law firm Graham and McFarlane. McFarlane finds himself implicated in the murder of Jonas Oldacre, which drives him to seek the assistance of the renowned detective Sherlock Holmes. His desperation underscores the gravity of his predicament, as he endeavors to prove his innocence in a mur...</data>
+    </node>
+    <node id="PIERROT">
+      <data key="d0">PIERROT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Pierrot is a character involved in covert communication, indicating important rendezvous through coded messages and advertisements.</data>
+    </node>
+    <node id="LOWER NORWOOD">
+      <data key="d0">LOWER NORWOOD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Lower Norwood is a suburb notable for being the residence of Jonas Oldacre and the site of the unsettling events surrounding his disappearance. This locality is intricately linked to the murder of Jonas Oldacre, which has drawn significant attention due to the mysterious circumstances surrounding the case. The incident of his murder specifically took place in Lower Norwood, marking the area as a focal point in the investigation into his disappearance and the subsequent events that unfolded. As ...</data>
+    </node>
+    <node id="THE ADVENTURE OF THE NORWOOD BUILDER">
+      <data key="d0">THE ADVENTURE OF THE NORWOOD BUILDER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Adventure of the Norwood Builder is a short story featuring Sherlock Holmes, centered around an alleged murder case.</data>
+    </node>
+    <node id="GRAHAM AND MCFARLANE">
+      <data key="d0">GRAHAM AND MCFARLANE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Graham and McFarlane is a law firm based in London where John Hector McFarlane works.</data>
+    </node>
+    <node id="SOLICITOR">
+      <data key="d0">SOLICITOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A solicitor is a legal professional mentioned in the narrative who was likely involved in the processes surrounding the will and legal documents.</data>
+    </node>
+    <edge source="JONAS OLDACRE" target="LOWER NORWOOD">
+      <data key="d5">7.0</data>
+      <data key="d6">Jonas Oldacre is a prominent resident of Lower Norwood, where significant events in his life are taking place.</data>
+    </edge>
+    <edge source="JONAS OLDACRE" target="JOHN HECTOR MCFARLANE">
+      <data key="d5">8.0</data>
+      <data key="d6">John Hector McFarlane is implicated in the murder of Jonas Oldacre, as evidenced by the discovery of the walking-stick at the crime scene.</data>
+    </edge>
+    <edge source="JONAS OLDACRE" target="MCFARLANE">
+      <data key="d5">8.0</data>
+      <data key="d6">Jonas Oldacre visited McFarlane to discuss his will, which tied their fates together before his murder</data>
+    </edge>
+    <edge source="JONAS OLDACRE" target="DAILY TELEGRAPH">
+      <data key="d5">8.0</data>
+      <data key="d6">The Daily Telegraph published an article detailing the events and allegations surrounding Jonas Oldacre's disappearance and murder.</data>
+    </edge>
+    <edge source="JONAS OLDACRE" target="THE ADVENTURE OF THE NORWOOD BUILDER">
+      <data key="d5">6.0</data>
+      <data key="d6">The Adventure of the Norwood Builder revolves around the murder case of Jonas Oldacre</data>
+    </edge>
+    <edge source="JONAS OLDACRE" target="SOLICITOR">
+      <data key="d5">4.0</data>
+      <data key="d6">The solicitor is involved in legal matters concerning Jonas Oldacre, including the drafting of his will and potential implications after his death.</data>
+    </edge>
+    <edge source="MCFARLANE" target="LOWER NORWOOD">
+      <data key="d5">6.0</data>
+      <data key="d6">McFarlane is connected to the case as he is accused of the murder that took place in Lower Norwood</data>
+    </edge>
+    <edge source="DAILY TELEGRAPH" target="PIERROT">
+      <data key="d5">6.0</data>
+      <data key="d6">Pierrot uses the Daily Telegraph to place advertisements that are crucial for the operations and communications in the story</data>
+    </edge>
+    <edge source="JOHN HECTOR MCFARLANE" target="GRAHAM AND MCFARLANE">
+      <data key="d5">5.0</data>
+      <data key="d6">John Hector McFarlane works at Graham and McFarlane, which associates him with the legal implications of the murder case.</data>
+    </edge>
+  </graph>
+</graphml>

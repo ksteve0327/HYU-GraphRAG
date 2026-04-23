@@ -1,0 +1,49 @@
+{
+  "community": 263,
+  "level": 1,
+  "parent": 30,
+  "size": 3,
+  "title": "Investigation into Kent and Charing Cross Station",
+  "summary": "This community report focuses on the interactions between key entities such as Mr. Kent, Mr. Dodd, and Charing Cross Station in the context of a mysterious case involving a young man. The relationships illustrate the concern and investigative efforts directed towards understanding the young man's condition, with significant connections to Kent's location.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "KENT",
+      "label": "KENT",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 1,
+      "description": "Mr. Kent is a character mentioned as reading a paper; he is a friend of the young man at the center of the case."
+    },
+    {
+      "id": "DODD",
+      "label": "DODD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Dodd is a character referenced in the analysis of the case, involved in the discussion regarding a young man with a mysterious condition."
+    },
+    {
+      "id": "CHASING CROSS STATION",
+      "label": "CHASING CROSS STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Charing Cross Station is a major railway station in London where Holmes and Watson catch a train to Kent."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DODD",
+      "target": "KENT",
+      "weight": 7.0,
+      "description": "Mr. Dodd is discussing the case with Mr. Kent, indicating a relationship stemming from mutual concern about the young man's health"
+    },
+    {
+      "source": "CHASING CROSS STATION",
+      "target": "KENT",
+      "weight": 7.0,
+      "description": "Holmes and Watson travel from Charing Cross Station to Kent to investigate the case"
+    }
+  ]
+}

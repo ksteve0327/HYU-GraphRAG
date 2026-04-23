@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. WINDIBANK">
+      <data key="d0">MR. WINDIBANK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">Mr. Windibank is a significant character in the narrative concerning Mary Sutherland, as he is her stepfather. He appears to be dismissive of Mary's concerns regarding the mysterious disappearance of Mr. Hosmer Angel, the man who had proposed marriage to her. This attitude reflects his broader character traits, particularly his anxiety about being deceived. In a conversation with the famed detective Sherlock Holmes, Mr. Windibank articulates how a deceitful act can have a significant emotional ...</data>
+    </node>
+    <node id="MARY SUTHERLAND">
+      <data key="d0">MARY SUTHERLAND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">Mary Sutherland is a young woman who seeks the assistance of the renowned detective Sherlock Holmes regarding the mysterious disappearance of her fiancé, Mr. Hosmer Angel. Despite her limited means, she is determined to find him and is willing to consult Holmes for his expertise. Mary is deeply concerned about the situation, as she is on the verge of marriage and her fiancé has gone missing under perplexing circumstances. 
+
+Adding to her predicament, Mary has a stepfather named Mr. Windibank, w...</data>
+    </node>
+    <node id="UNCLE NED">
+      <data key="d0">UNCLE NED</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Uncle Ned is Mary Sutherland's relative who left her a financial inheritance, which she receives as an income.</data>
+    </node>
+    <node id="MR. HARDY">
+      <data key="d0">MR. HARDY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Hardy is the foreman who carried on Mary Sutherland's father's plumbing business after his death.</data>
+    </node>
+    <node id="VIOLET INK">
+      <data key="d0">VIOLET INK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The violet ink refers to the ink that stained Mary Sutherland's glove, indicating she had written in a hurry.</data>
+    </node>
+    <edge source="MR. WINDIBANK" target="MARY SUTHERLAND">
+      <data key="d5">5.0</data>
+      <data key="d6">Mary Sutherland's stepfather, Mr. Windibank, was dismissive of her concerns regarding Hosmer Angel</data>
+    </edge>
+    <edge source="MR. WINDIBANK" target="MR. HARDY">
+      <data key="d5">3.0</data>
+      <data key="d6">Mr. Windibank's arrival in Mary Sutherland's family led to Mr. Hardy's involvement in managing the plumbing business</data>
+    </edge>
+    <edge source="MARY SUTHERLAND" target="UNCLE NED">
+      <data key="d5">6.0</data>
+      <data key="d6">Mary Sutherland received an inheritance from her Uncle Ned, which provides her with a source of income</data>
+    </edge>
+    <edge source="MARY SUTHERLAND" target="MR. HARDY">
+      <data key="d5">3.0</data>
+      <data key="d6">Mary Sutherland speaks about Mr. Hardy as part of her family's business history</data>
+    </edge>
+    <edge source="MARY SUTHERLAND" target="VIOLET INK">
+      <data key="d5">1.0</data>
+      <data key="d6">Mary Sutherland's glove was stained with violet ink from her hurried writing of a note</data>
+    </edge>
+  </graph>
+</graphml>

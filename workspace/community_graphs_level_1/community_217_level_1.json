@@ -1,0 +1,87 @@
+{
+  "community": 217,
+  "level": 1,
+  "parent": 21,
+  "size": 4,
+  "title": "Community Dynamics of Mr. Soames and Sir Jabez Gilchrist",
+  "summary": "The community revolves around key figures, Mr. Soames and Sir Jabez Gilchrist, interconnected through familial ties and mentorship. Their relationship and associated events, particularly the Breakfast, signify critical turning points in addressing ongoing challenges and shaping future expectations, notably regarding Rhodesia.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MR. SOAMES",
+      "label": "MR. SOAMES",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 1,
+      "description": "Mr. Soames is involved in a situation regarding Mr. Gilchrist's son and is key to resolving the issue at hand."
+    },
+    {
+      "id": "SIR JABEZ GILCHRIST",
+      "label": "SIR JABEZ GILCHRIST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Sir Jabez Gilchrist is an individual referenced in the context of a past relationship and has had a significant influence on the life of the speaker."
+    },
+    {
+      "id": "BREAKFAST",
+      "label": "BREAKFAST",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The breakfast is an event that signifies the conclusion of the problem at hand and a return to normalcy for Holmes and Watson."
+    },
+    {
+      "id": "RHODESIA",
+      "label": "RHODESIA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Rhodesia is referenced as a place where the future of the young protagonist is envisioned to be bright after overcoming challenges."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SIR JABEZ GILCHRIST",
+      "target": "MR. SOAMES",
+      "weight": 7.0,
+      "description": "Sir Jabez Gilchrist's circumstances and his son have implications for Mr. Soames' situation, indicating familial ties and mentor-like influence"
+    },
+    {
+      "source": "MR. SOAMES",
+      "target": "SIR JABEZ GILCHRIST",
+      "weight": 7.0,
+      "description": "Mr. Soames was involved in a situation concerning the legacy of Sir Jabez Gilchrist and his son"
+    },
+    {
+      "source": "MR. SOAMES",
+      "target": "MR. SOAMES",
+      "weight": 6.0,
+      "description": "Mr. Soames expresses frustration and urgency in ensuring the examination goes ahead smoothly despite security concerns"
+    },
+    {
+      "source": "MR. SOAMES",
+      "target": "RHODESIA",
+      "weight": 5.0,
+      "description": "Mr. Soames is linked to the speaker’s hopes for a positive future, which is anticipated in Rhodesia"
+    },
+    {
+      "source": "SIR JABEZ GILCHRIST",
+      "target": "RHODESIA",
+      "weight": 5.0,
+      "description": "The legacy of Sir Jabez Gilchrist influences the prospects for the speaker’s companion in Rhodesia"
+    },
+    {
+      "source": "BREAKFAST",
+      "target": "MR. SOAMES",
+      "weight": 4.0,
+      "description": "The breakfast marks a pivotal moment after solving the problem involving Mr. Soames"
+    },
+    {
+      "source": "BREAKFAST",
+      "target": "SIR JABEZ GILCHRIST",
+      "weight": 1.0,
+      "description": "Breakfast signifies a return to normalcy after discussing the legacy of Sir Jabez Gilchrist"
+    }
+  ]
+}

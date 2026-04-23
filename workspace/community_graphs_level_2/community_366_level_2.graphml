@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BIRLSTONE MYSTERY">
+      <data key="d0">BIRLSTONE MYSTERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Birlstone Mystery refers to an investigation involving a murder or crime that is being explored in the narrative, with clues supposedly connected to the painting by Greuze.</data>
+    </node>
+    <node id="JEAN BAPTISTE GREUZE">
+      <data key="d0">JEAN BAPTISTE GREUZE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Jean Baptiste Greuze was a prominent French artist who thrived between 1750 and 1800, earning considerable acclaim for his contributions to the art world. He is recognized for his ability to capture emotion and character in his works, which garnered high regard from his contemporaries. Greuze's paintings often featured themes of domesticity and moral virtue, which resonated deeply with the sentiments of his time. His artistry was discussed by notable figures, including Holmes, who analyzed his ...</data>
+    </node>
+    <edge source="BIRLSTONE MYSTERY" target="JEAN BAPTISTE GREUZE">
+      <data key="d5">8.0</data>
+      <data key="d6">The painting by Jean Baptiste Greuze is indicated to be central to the investigation of the Birlstone Mystery, suggesting a direct connection to the crime being explored</data>
+    </edge>
+  </graph>
+</graphml>

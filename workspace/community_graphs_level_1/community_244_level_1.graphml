@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="OXFORD">
+      <data key="d0">OXFORD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Oxford is a historic city in England, renowned primarily for its prestigious university, which has played a significant role in shaping academic excellence and fostering notable figures throughout history. Among those educated in this esteemed institution is Sebastian Moran, who has gained recognition in his field.
+
+In addition to its academic legacy, Oxford is also known for its vibrant sporting culture, particularly in rugby. The city has produced celebrated teams and athletes, including flie...</data>
+    </node>
+    <node id="FOOTBALL MATCH">
+      <data key="d0">FOOTBALL MATCH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The football match referenced involves Oxford and the Light Blues, where Godfrey Staunton's absence was notably detrimental.</data>
+    </node>
+    <edge source="OXFORD" target="FOOTBALL MATCH">
+      <data key="d5">8.0</data>
+      <data key="d6">Oxford played against the Light Blues in the significant football match impacted by Godfrey Staunton's absence.</data>
+    </edge>
+  </graph>
+</graphml>

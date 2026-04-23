@@ -1,0 +1,35 @@
+{
+  "community": 488,
+  "level": 2,
+  "parent": 182,
+  "size": 2,
+  "title": "Holy Four and the Mormon Community",
+  "summary": "The community is centered around the Holy Four, the governing body within the Mormon faith, which exerts control over its members and issues warrants as seen in the case involving Jefferson Hope. Cowper, a concerned Mormon, connects to this narrative through his knowledge of the situation surrounding Lucy Ferrier, illustrating the interconnected dynamics of authority and concern within the community.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COWPER",
+      "label": "COWPER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Cowper is a Mormon who recognizes Jefferson Hope and expresses concern for his safety due to a warrant against him from the Holy Four."
+    },
+    {
+      "id": "HOLY FOUR",
+      "label": "HOLY FOUR",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Holy Four is a significant governing body within the Mormon community, tasked with issuing warrants and exerting considerable influence over the actions of its members. This authority is regarded as the highest within the community, as noted by Ferrier, who highlights its pivotal role in ensuring the protection and passage of its followers. The Holy Four's decisions and directives are seen as integral to maintaining order and guiding the moral and ethical conduct of the community, reinforci..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COWPER",
+      "target": "HOLY FOUR",
+      "weight": 4.0,
+      "description": "Cowper acknowledges the authority of the Holy Four, indicating their power within the Mormon community"
+    }
+  ]
+}

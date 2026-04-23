@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THADDEUS SHOLTO">
+      <data key="d0">THADDEUS SHOLTO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">29</data>
+      <data key="d3">12</data>
+      <data key="d4">Thaddeus Sholto is a multifaceted character who plays a significant role in a complex narrative filled with mystery and familial tension. He is depicted as a man with a kind and honorable demeanor, yet he finds himself ensnared in a troubling situation concerning his brother, Bartholomew Sholto, who has recently died under suspicious circumstances. The plot centers around missing jewels, a treasure of sorts, adding to the tension and intrigue surrounding Thaddeus.
+
+Throughout the story, Thaddeu...</data>
+    </node>
+    <node id="TREASURE">
+      <data key="d0">TREASURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">7</data>
+      <data key="d3">5</data>
+      <data key="d4">TREASURE refers to a collection of valuable items that become a central element in a narrative filled with mystery and adventure. This treasure is particularly associated with the story of Miss Morstan and Mr. Sholto, as it entails a significant sum of half a million, underlining its importance to the plot. The treasure is linked to Bartholomew Sholto, who discovered a chest filled with jewels in his father's home, which is key to unraveling the connections among the characters involved.
+
+The n...</data>
+    </node>
+    <node id="BARTHOLOMEW">
+      <data key="d0">BARTHOLOMEW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Bartholomew is identified as the brother of Thaddeus Sholto, who is significantly worried about his brother's situation. Despite the concerns surrounding him, Bartholomew is recognized for his cleverness and resourcefulness, qualities that have made him an active participant in the quest to uncover their father's treasure. This duality of being a source of concern for Thaddeus while simultaneously demonstrating intelligence and initiative in the treasure search underscores the complexities of B...</data>
+    </node>
+    <node id="HOUSEKEEPER">
+      <data key="d0">HOUSEKEEPER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Mrs. Porter is the housekeeper who plays a significant role in the unfolding events related to the Sholto brothers and a murder investigation. Upon entering a room, she experienced fainting, which suggests the presence of toxins, raising concerns about her health and safety. Her reaction highlights the possibility of dangerous circumstances surrounding the events she is involved in.
+
+Furthermore, Mrs. Porter exhibits traits of anxiety and deep concern, particularly regarding the well-being of h...</data>
+    </node>
+    <node id="TRAP-DOOR">
+      <data key="d0">TRAP-DOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The trap-door provides access from the secret room to the roof, indicating how characters could enter or exit unnoticed.</data>
+    </node>
+    <node id="UNKNOWN HOUSE">
+      <data key="d0">UNKNOWN HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The house where the events unfold, described as dark and shadowy, with a gravel path winding through desolate grounds.</data>
+    </node>
+    <node id="KHITMUTGAR">
+      <data key="d0">KHITMUTGAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The khitmutgar is a servant who accompanied Thaddeus Sholto when he left Pondicherry Lodge to manage his own affairs.</data>
+    </node>
+    <node id="WILLIAMS">
+      <data key="d0">WILLIAMS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Williams is another individual who worked with Thaddeus Sholto, presumably as part of his domestic staff.</data>
+    </node>
+    <node id="QUEEN">
+      <data key="d0">QUEEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Queen represents the authority under which Athelney Jones arrests Thaddeus Sholto.</data>
+    </node>
+    <edge source="THADDEUS SHOLTO" target="BARTHOLOMEW">
+      <data key="d5">14.0</data>
+      <data key="d6">Thaddeus Sholto has a complex and emotionally charged relationship with his brother Bartholomew. This relationship is marked by significant disagreements, particularly concerning a treasure that has been a source of contention between them. Despite their conflicts, Thaddeus demonstrates a deep concern for Bartholomew's well-being, indicating that their bond is underlined by familial ties and emotional distress. The interplay of their conflicting interests regarding the treasure and Thaddeus’s w...</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="TREASURE">
+      <data key="d5">6.0</data>
+      <data key="d6">Thaddeus Sholto is involved in the decision-making regarding the treasure discovered by his brother</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="HOUSEKEEPER">
+      <data key="d5">6.0</data>
+      <data key="d6">The housekeeper shows concern for Thaddeus Sholto's emotional state, suggesting a caring servant-employee dynamic.</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="QUEEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Thaddeus Sholto is arrested in the Queen's name signaling the seriousness of the charges against him</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="TRAP-DOOR">
+      <data key="d5">6.0</data>
+      <data key="d6">Thaddeus's connection to the trap-door furthers the investigation, as it provides a potential escape route in the case</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="UNKNOWN HOUSE">
+      <data key="d5">5.0</data>
+      <data key="d6">Thaddeus Sholto's strong emotions and fears are tied to the confines of the house, indicating a connection between his state of mind and the location</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="KHITMUTGAR">
+      <data key="d5">4.0</data>
+      <data key="d6">The khitmutgar was a servant employed by Thaddeus Sholto during his time at Pondicherry Lodge</data>
+    </edge>
+    <edge source="THADDEUS SHOLTO" target="WILLIAMS">
+      <data key="d5">1.0</data>
+      <data key="d6">Williams is associated with Thaddeus Sholto as part of his staff</data>
+    </edge>
+    <edge source="TREASURE" target="BARTHOLOMEW">
+      <data key="d5">8.0</data>
+      <data key="d6">Bartholomew discovered the treasure in the garret of their father's house</data>
+    </edge>
+    <edge source="BARTHOLOMEW" target="UNKNOWN HOUSE">
+      <data key="d5">1.0</data>
+      <data key="d6">Bartholomew's state inside the house is causing worry for Thaddeus Sholto, linking the character's well-being to the house</data>
+    </edge>
+  </graph>
+</graphml>

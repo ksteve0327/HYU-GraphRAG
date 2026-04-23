@@ -1,0 +1,35 @@
+{
+  "community": 300,
+  "level": 2,
+  "parent": 40,
+  "size": 2,
+  "title": "Ripley and Surrey Community Insights",
+  "summary": "The community comprises Ripley, a picturesque village in Surrey, known for its historical and literary significance. The relationship between Ripley and Surrey emphasizes their intertwined identities, which contribute to the rich cultural tapestry and scenic beauty of the region.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "SURREY",
+      "label": "SURREY",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 6,
+      "description": "Surrey is a picturesque county located in England, renowned for its scenic views and charming villages, including Ripley. The region is characterized by its beautiful neighborhoods and tranquil countryside, which contribute to its serene atmosphere, particularly evident during the early morning hours when it is described as quiet and lifeless. \n\nSurrey is also a significant location in the context of literature, especially in the adventures of Sherlock Holmes and Dr. Watson, who traverse the ar..."
+    },
+    {
+      "id": "RIPLEY",
+      "label": "RIPLEY",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Ripley is a village in Surrey, England, where Sherlock Holmes visits for tea."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RIPLEY",
+      "target": "SURREY",
+      "weight": 4.0,
+      "description": "Ripley is a village located within Surrey, illustrating geographical relation"
+    }
+  ]
+}

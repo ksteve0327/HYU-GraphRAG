@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOSEPH STANGERSON">
+      <data key="d0">JOSEPH STANGERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">21</data>
+      <data key="d3">9</data>
+      <data key="d4">Joseph Stangerson is a pivotal figure in a murder investigation that Sherlock Holmes is working on. His death marks him as a victim of a series of events related to notable figures in the case, specifically connected to the notorious murderer Jefferson Hope. Stangerson, in addition to Enoch Drebber, is implicated as a victim of Hope's murderous spree. His involvement extends beyond being merely a victim; he is also noted as a young Mormon who was competing for the affection of Lucy.
+
+Profession...</data>
+    </node>
+    <node id="LADDER">
+      <data key="d0">LADDER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The ladder was positioned against the hotel window and is associated with the suspect's escape after the murder of Joseph Stangerson.</data>
+    </node>
+    <node id="BLOOD-STAINED WATER">
+      <data key="d0">BLOOD-STAINED WATER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The blood-stained water is evidence found at the crime scene that indicates the presence of the murderer.&lt;/entity_description&gt;</data>
+    </node>
+    <node id="MORMONISM">
+      <data key="d0">MORMONISM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mormonism plays a role in the romantic feud that led to the murders of Drebber and Stangerson.</data>
+    </node>
+    <edge source="JOSEPH STANGERSON" target="BLOOD-STAINED WATER">
+      <data key="d5">8.0</data>
+      <data key="d6">The blood-stained water found indicates that the murderer was present at the scene after the murder of Joseph Stangerson.</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="LADDER">
+      <data key="d5">1.0</data>
+      <data key="d6">The ladder was used by the suspect to escape after murdering Joseph Stangerson.</data>
+    </edge>
+    <edge source="JOSEPH STANGERSON" target="MORMONISM">
+      <data key="d5">1.0</data>
+      <data key="d6">The feud involving Mormonism is linked to the motivations behind the murders of Drebber and Stangerson</data>
+    </edge>
+  </graph>
+</graphml>

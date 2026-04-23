@@ -1,0 +1,35 @@
+{
+  "community": 504,
+  "level": 2,
+  "parent": 191,
+  "size": 2,
+  "title": "Crow Hill Mine and Gilmerton Conflict",
+  "summary": "The community under review is centered on Crow Hill Mine and the surrounding district of Gilmerton, where tensions among miners and mine owners have escalated into violence, further exacerbated by a recent brutal murder at the mine. The Union House also plays a significant role by celebrating violent actions, all of which contribute to growing conflicts in the region.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "CROW HILL MINE",
+      "label": "CROW HILL MINE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Crow Hill mine is the site of a recent brutal murder which has intensified conflict in the region."
+    },
+    {
+      "id": "GILMERTON",
+      "label": "GILMERTON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Gilmerton is a district where the tensions among miners and mine owners have escalated to violence."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GILMERTON",
+      "target": "CROW HILL MINE",
+      "weight": 6.0,
+      "description": "The Crow Hill mine is located in Gilmerton, where tensions and actions against mine workers are taking place."
+    }
+  ]
+}

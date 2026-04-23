@@ -1,0 +1,63 @@
+{
+  "community": 353,
+  "level": 2,
+  "parent": 88,
+  "size": 4,
+  "title": "London Bank Security and Potential Theft",
+  "summary": "The community centers around the London Bank, which is currently at risk of gold theft. This involves key entities including the Bank of France, law enforcement officers, and the golden Napoleons. The relationships indicate a significant risk tied to the bank's operations and security measures.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "LONDON BANK",
+      "label": "LONDON BANK",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 1,
+      "description": "The London bank is where the events are taking place, and it currently holds a significant amount of gold that is at risk of theft."
+    },
+    {
+      "id": "BANK OF FRANCE",
+      "label": "BANK OF FRANCE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Bank of France is the financial institution from which Mr. Merryweather's bank borrowed funds, specifically gold, indicating a historical financial relationship."
+    },
+    {
+      "id": "OFFICERS",
+      "label": "OFFICERS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The officers are law enforcement personnel who are assisting the Inspector in securing the area around the London bank."
+    },
+    {
+      "id": "NAPOLEONS",
+      "label": "NAPOLEONS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Napoleons are gold coins that were borrowed by the London bank from the Bank of France, significant in the current investigation, as the quantity and value are a concern for potential theft."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NAPOLEONS",
+      "target": "LONDON BANK",
+      "weight": 8.0,
+      "description": "The napoleons are the valuable gold stored in the cellar of the London bank that is at risk of being stolen"
+    },
+    {
+      "source": "OFFICERS",
+      "target": "LONDON BANK",
+      "weight": 7.0,
+      "description": "The officers are assisting the Inspector in securing the area around the London bank"
+    },
+    {
+      "source": "BANK OF FRANCE",
+      "target": "LONDON BANK",
+      "weight": 5.0,
+      "description": "The London bank borrowed money from the Bank of France, establishing a financial connection between the two organizations"
+    }
+  ]
+}

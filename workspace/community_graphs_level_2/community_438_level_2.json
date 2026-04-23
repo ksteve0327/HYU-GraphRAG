@@ -1,0 +1,49 @@
+{
+  "community": 438,
+  "level": 2,
+  "parent": 140,
+  "size": 3,
+  "title": "Dr. Sterndale and the Tregennis Incident",
+  "summary": "This community revolves around Dr. Sterndale, a key figure marked by his moral conviction and ties to significant characters and locations, primarily linked to the Tregennis family incident. The interplay between Dr. Sterndale, Plymouth, and the devil's-foot root forms a narrative rife with themes of justice, vengeance, and personal motivation.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "DR. STERNDALE",
+      "label": "DR. STERNDALE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Dr. Sterndale is a complex character known for both his physical prowess and deep moral convictions. He is depicted as a giant figure, embodying traits associated with a \"lawless lion-hunter,\" suggesting a wild and untamed nature. His actions are driven by a fervent sense of justice, particularly concerning a grievous incident involving the Tregennis family, which has seemingly sparked his pursuit of retribution.\n\nAdding to his intriguing persona, Dr. Sterndale possesses the devil's-foot root, ..."
+    },
+    {
+      "id": "PLYMOUTH",
+      "label": "PLYMOUTH",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Plymouth is a significant location mentioned in various contexts, primarily related to interactions and events involving prominent characters. It is noted that Mrs. Straker might have previously met Sherlock Holmes in Plymouth, indicating its relevance in the narrative as a place of past connections. Additionally, Dr. Sterndale references Plymouth as an intermediary stop on his journey before heading to Africa, which highlights its importance in the timeline of his travels and his return to the..."
+    },
+    {
+      "id": "DEVIL'S-FOOT ROOT",
+      "label": "DEVIL'S-FOOT ROOT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Devil's-foot root is a toxic preparation used as an ordeal poison by medicine-men in West Africa, causing madness or death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. STERNDALE",
+      "target": "PLYMOUTH",
+      "weight": 5.0,
+      "description": "Dr. Sterndale received the pertinent telegram in Plymouth about the Tregennis family's situation."
+    },
+    {
+      "source": "DR. STERNDALE",
+      "target": "DEVIL'S-FOOT ROOT",
+      "weight": 1.0,
+      "description": "Dr. Sterndale possesses the devil's-foot root, which is central to the investigation surrounding the Tregennis family incident."
+    }
+  ]
+}

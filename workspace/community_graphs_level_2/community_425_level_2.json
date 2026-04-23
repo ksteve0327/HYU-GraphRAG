@@ -1,0 +1,49 @@
+{
+  "community": 425,
+  "level": 2,
+  "parent": 134,
+  "size": 3,
+  "title": "Boscombe Pool and McCarthy Case",
+  "summary": "This report outlines the relationships among key entities involved in the tragic events surrounding Boscombe Pool, notably focusing on Charles McCarthy and his mysterious death linked to family conflict. The entities collectively highlight the significance of the location and the implications of the ongoing investigation.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "BOSCOMBE POOL",
+      "label": "BOSCOMBE POOL",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 5,
+      "description": "Boscombe Pool is a significant location associated with a murder investigation involving the McCarthy family. It is described as a small body of water located at the boundary between Hatherley Farm and Mr. Turner's private park. The area surrounding Boscombe Pool is wooded, providing a secluded setting where crucial events transpired.\n\nNotably, Boscombe Pool is the last place where Charles McCarthy was seen alive before his alleged murder. The location is marked by tragedy, as it is also where ..."
+    },
+    {
+      "id": "CHARLES MCCARTHY",
+      "label": "CHARLES MCCARTHY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Charles McCarthy was a tenant of John Turner, an ex-Australian, and had a son of eighteen."
+    },
+    {
+      "id": "HESTHER FARM",
+      "label": "HESTHER FARM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Hatherley Farm is a comfortable-looking building associated with a mysterious death case"
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHARLES MCCARTHY",
+      "target": "BOSCOMBE POOL",
+      "weight": 8.0,
+      "description": "Charles McCarthy was last seen walking to Boscombe Pool before his disappearance"
+    },
+    {
+      "source": "BOSCOMBE POOL",
+      "target": "HESTHER FARM",
+      "weight": 7.0,
+      "description": "Boscombe Pool is located at the boundary of Hatherley Farm and Mr. Turner's property"
+    }
+  ]
+}

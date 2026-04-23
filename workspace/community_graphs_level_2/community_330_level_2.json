@@ -1,0 +1,55 @@
+{
+  "community": 330,
+  "level": 2,
+  "parent": 68,
+  "size": 3,
+  "title": "Robert Ferguson and the Supernatural Inquiry",
+  "summary": "The community revolves around Robert Ferguson, who seeks the assistance of detective Sherlock Holmes regarding a troubling situation tied to supernatural elements, specifically involving vampires. Ferguson is connected to Morrison, Morrison, and Dodd for advice, and he has a professional affiliation with Ferguson and Muirhead, creating a complex web of personal and professional relationships focused on addressing supernatural threats.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ROBERT FERGUSON",
+      "label": "ROBERT FERGUSON",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Robert Ferguson is a character who reaches out to the famous detective Sherlock Holmes for assistance concerning a troubling situation that involves both his family and a friend. His primary concern centers around the safety of his children and wife, indicating the gravity of the matter at hand. The descriptions suggest that Ferguson is dealing with a sensitive issue, which includes a personal matter involving the potential threat of vampires, a unique aspect that heightens the urgency and deli..."
+    },
+    {
+      "id": "MORRISON, MORRISON, AND DODD",
+      "label": "MORRISON, MORRISON, AND DODD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Morrison, Morrison, and Dodd is a firm that specializes in machine assessment and has advised Robert Ferguson."
+    },
+    {
+      "id": "FERGUSON AND MUIRHEAD",
+      "label": "FERGUSON AND MUIRHEAD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Ferguson and Muirhead is a tea brokerage company where Robert Ferguson is affiliated, indicating a business aspect to his character."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FERGUSON AND MUIRHEAD",
+      "target": "ROBERT FERGUSON",
+      "weight": 7.0,
+      "description": "Robert Ferguson is associated with Ferguson and Muirhead as an employee or partner, indicating a professional relationship"
+    },
+    {
+      "source": "ROBERT FERGUSON",
+      "target": "FERGUSON AND MUIRHEAD",
+      "weight": 5.0,
+      "description": "Robert Ferguson is a client of the tea brokerage firm Ferguson and Muirhead"
+    },
+    {
+      "source": "ROBERT FERGUSON",
+      "target": "MORRISON, MORRISON, AND DODD",
+      "weight": 5.0,
+      "description": "Robert Ferguson sought advice from the organization Morrison, Morrison, and Dodd regarding his inquiry into vampires"
+    }
+  ]
+}

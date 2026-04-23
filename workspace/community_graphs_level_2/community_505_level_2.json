@@ -1,0 +1,83 @@
+{
+  "community": 505,
+  "level": 2,
+  "parent": 192,
+  "size": 5,
+  "title": "Vermissa Valley and the Ancient Order of Freemen",
+  "summary": "The community centers around Vermissa Valley, a critical township characterized by its scenic location and the presence of Lodge 341, while key individuals such as John McMurdo and Brother Scanlan play essential roles in the narrative dynamics involving labor relations and social organization in this fictional setting.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "VERMISSA VALLEY",
+      "label": "VERMISSA VALLEY",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Vermissa Valley is a fictional geographical location that plays a crucial role as a central township within its narrative framework. This valley is not only connected by a coal-mining railroad, highlighting its industrial significance, but it also serves as a vibrant community where order and organization among its inhabitants thrive. The presence of lodges indicates a structured community, particularly with respect to union activities, emphasizing the area’s importance to labor relations and s..."
+    },
+    {
+      "id": "JOHN MCMURDO",
+      "label": "JOHN MCMURDO",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "John McMurdo is a notable figure associated with the Ancient Order of Freemen, where he actively participates in the initiation ceremonies held within the lodge. His involvement in these rituals highlights his commitment to the organization's principles and traditions. In addition to his role within the lodge, John McMurdo has a background as a traveler from Chicago and is specifically identified as a member of Lodge 29. Within this context, he is recognized by the title of Bodymaster, which ti..."
+    },
+    {
+      "id": "BROTHER SCANLAN",
+      "label": "BROTHER SCANLAN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Brother Scanlan is a member of Lodge 341 in Vermissa Valley who meets McMurdo during his travels."
+    },
+    {
+      "id": "GILMERTON MOUNTAINS",
+      "label": "GILMERTON MOUNTAINS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Gilmerton Mountains are depicted as a remote and snowy region in the narrative, contributing to the story's setting."
+    },
+    {
+      "id": "J. H. SCOTT",
+      "label": "J. H. SCOTT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "J. H. Scott is the Bodymaster associated with John McMurdo's lodge in Chicago."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BROTHER SCANLAN",
+      "target": "JOHN MCMURDO",
+      "weight": 7.0,
+      "description": "Brother Scanlan welcomes John McMurdo, indicating a connection through their brotherhood in respective lodges."
+    },
+    {
+      "source": "BROTHER SCANLAN",
+      "target": "VERMISSA VALLEY",
+      "weight": 6.0,
+      "description": "Brother Scanlan operates within Vermissa Valley, emphasizing the region's significance for the brotherhood."
+    },
+    {
+      "source": "JOHN MCMURDO",
+      "target": "J. H. SCOTT",
+      "weight": 6.0,
+      "description": "John McMurdo identifies himself as a member of Lodge 29 under Bodymaster J. H. Scott, linking them through membership."
+    },
+    {
+      "source": "GILMERTON MOUNTAINS",
+      "target": "VERMISSA VALLEY",
+      "weight": 5.0,
+      "description": "The Gilmerton Mountains are geographically located nearby and are essential in creating the landscape of Vermissa Valley, which is being traversed by the characters."
+    },
+    {
+      "source": "JOHN MCMURDO",
+      "target": "VERMISSA VALLEY",
+      "weight": 5.0,
+      "description": "John McMurdo travels to Vermissa Valley, indicating his direct connection to the location."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WINCHESTER">
+      <data key="d0">WINCHESTER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">9</data>
+      <data key="d3">12</data>
+      <data key="d4">Winchester is a historic city situated in Hampshire, England. It serves as a notable location for several significant events and narratives, particularly those involving the famed detective Sherlock Holmes. The city is where the Assizes for the case involving Neil Gibson are held, underscoring its judicial importance. Additionally, Miss Hunter is asked to travel to Winchester for a job, indicating its relevance as a center for employment and assistance.
+
+Geographically, Winchester is located ap...</data>
+    </node>
+    <node id="SERGEANT COVENTRY">
+      <data key="d0">SERGEANT COVENTRY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Sergeant Coventry is a local police officer based in Winchester, recognized for his role in investigating an ongoing affair. He is characterized as knowledgeable, which contributes to his reputation within the community. However, his approach is also seen as secretive, suggesting that he may withhold information or insights regarding the investigation. In addition to conducting inquiries, Sergeant Coventry serves as a guide in the case, helping to navigate the complexities of the investigation ...</data>
+    </node>
+    <node id="THOR PLACE">
+      <data key="d0">THOR PLACE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Thor Place is the Hampshire estate owned by Mr. Neil Gibson, which has become a focal point in an ongoing investigation. This grand estate is characterized by its distinct architectural styles and notable grounds, both of which hold relevance to the case being explored. As the investigation progresses, important developments are anticipated to unfold at this location.
+
+The narrative surrounding Thor Place deepens as it serves as the destination for renowned detective Sherlock Holmes and his com...</data>
+    </node>
+    <node id="BLACK SWAN HOTEL">
+      <data key="d0">BLACK SWAN HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Black Swan Hotel is an establishment in Winchester that is the location for a meeting mentioned in the telegram sent to Holmes.</data>
+    </node>
+    <node id="BLACK SWAN">
+      <data key="d0">BLACK SWAN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Black Swan is a reputed inn located in the High Street of Winchester, providing accommodations and meals.</data>
+    </node>
+    <edge source="WINCHESTER" target="BLACK SWAN HOTEL">
+      <data key="d5">8.0</data>
+      <data key="d6">The Black Swan Hotel is located in Winchester, where the crucial meeting is set to take place</data>
+    </edge>
+    <edge source="WINCHESTER" target="BLACK SWAN">
+      <data key="d5">7.0</data>
+      <data key="d6">The Black Swan is an inn located in Winchester where the young lady seeks help.</data>
+    </edge>
+    <edge source="WINCHESTER" target="SERGEANT COVENTRY">
+      <data key="d5">6.0</data>
+      <data key="d6">Sergeant Coventry is a police authority in Winchester investigating a case</data>
+    </edge>
+    <edge source="WINCHESTER" target="THOR PLACE">
+      <data key="d5">5.0</data>
+      <data key="d6">The journey from Winchester to Thor Place signifies a progression in the investigation led by Holmes</data>
+    </edge>
+    <edge source="SERGEANT COVENTRY" target="THOR PLACE">
+      <data key="d5">5.0</data>
+      <data key="d6">Sergeant Coventry provides insights regarding the case that occurred at Thor Place</data>
+    </edge>
+  </graph>
+</graphml>

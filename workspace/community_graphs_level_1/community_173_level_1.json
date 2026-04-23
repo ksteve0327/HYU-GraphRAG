@@ -1,0 +1,131 @@
+{
+  "community": 173,
+  "level": 1,
+  "parent": 16,
+  "size": 8,
+  "title": "Fulworth Community and the Bellamy Family",
+  "summary": "The Fulworth community is centered around the Bellamy family, particularly Maud Bellamy, and significant events involving her relationships which have catalyzed a criminal investigation. The community includes key figures such as her father, Tom Bellamy, and her deceased fiancé, Fitzroy, along with the village of Fulworth, which serves as the backdrop for these unfolding events.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MAUD BELLAMY",
+      "label": "MAUD BELLAMY",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 3,
+      "description": "Maud Bellamy is a strikingly beautiful young woman renowned for her determination and strong character. She is the daughter of Tom Bellamy and has drawn attention not only for her physical allure but also for her tenacity in facing personal challenges. Engagement to Mr. McPherson has placed her at the center of a tumultuous period in her life, especially following his untimely death, which has sparked a criminal investigation.\n\nIn light of the tragedy, Maud is portrayed as actively seeking deta..."
+    },
+    {
+      "id": "MR. MCPHERSON",
+      "label": "MR. MCPHERSON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mr. McPherson was a brave and strong man who was engaged to Maud Bellamy and is deceased, the subject of a criminal investigation."
+    },
+    {
+      "id": "WILLIAM",
+      "label": "WILLIAM",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "William is depicted as a powerful young man characterized by a heavy, sullen face. He is notably Maud's brother, indicating a familial bond that suggests he shares concerns regarding her relationships. Additionally, William was present during a burglary attempt, although the details of his involvement in this incident are not clearly defined. This summary highlights both his physical presence and his emotional connection to Maud, defining him as a protective figure amidst the challenges they fa..."
+    },
+    {
+      "id": "FULWORTH",
+      "label": "FULWORTH",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Fulworth is a small village that plays a significant role in the narrative, particularly in its connection to various activities and incidents involving the main character. Notably, it is described as being situated in a hollow that curves around a bay, providing a picturesque setting that juxtaposes old-fashioned hamlets with modern houses. This geographic feature contributes to the village's charm and appeal.\n\nThe village is also notable for its proximity to the main character's villa, sugges..."
+    },
+    {
+      "id": "TOM BELLAMY",
+      "label": "TOM BELLAMY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tom Bellamy is the owner of all the boats and bathing-cots at Fulworth and the father of Maud Bellamy."
+    },
+    {
+      "id": "FITZROY",
+      "label": "FITZROY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Fitzroy is depicted as the fiancé of Maud Bellamy, and their engagement was notably kept a secret due to the influence of Fitzroy's uncle's dying wish. This background suggests a complex dynamic surrounding their relationship, underscored by familial expectations and the weight of legacy. Recently, however, Fitzroy's life came to an end, leading to concern and discussion among the other characters. His death leaves a significant impact on the narrative, as it not only alters the course of Maud ..."
+    },
+    {
+      "id": "MR. BELLAMY",
+      "label": "MR. BELLAMY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Bellamy is Maud Bellamy's father, who disapproves of her engagement to Mr. McPherson."
+    },
+    {
+      "id": "MCPHERSON'S DOG",
+      "label": "MCPHERSON'S DOG",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An incident involving Mr. McPherson's dog that died of grief, which attracted attention and is linked to the investigation surrounding Mr. McPherson's death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FITZROY",
+      "target": "MAUD BELLAMY",
+      "weight": 11.0,
+      "description": "Fitzroy is the fiancé of Maud Bellamy, playing a crucial role in her narrative and the ongoing investigation involving Mr. McPherson. Maud's connection to Fitzroy runs deeper than mere acquaintance, as she demonstrates a personal investment in his fate. This profound relationship highlights the significance of their bond within the context of the storyline, suggesting that Fitzroy's circumstances are pivotal not only to Maud's emotional state but also to the broader implications of the investig..."
+    },
+    {
+      "source": "TOM BELLAMY",
+      "target": "MAUD BELLAMY",
+      "weight": 10.0,
+      "description": "Tom Bellamy is the father of Maud Bellamy"
+    },
+    {
+      "source": "MAUD BELLAMY",
+      "target": "TOM BELLAMY",
+      "weight": 10.0,
+      "description": "Maud Bellamy is the daughter of Tom Bellamy"
+    },
+    {
+      "source": "MAUD BELLAMY",
+      "target": "MR. MCPHERSON",
+      "weight": 10.0,
+      "description": "Maud Bellamy was engaged to Mr. McPherson, indicating a romantic relationship cut short by his death."
+    },
+    {
+      "source": "MR. BELLAMY",
+      "target": "MAUD BELLAMY",
+      "weight": 8.0,
+      "description": "Mr. Bellamy is Maud Bellamy's father, showing a relationship of familial concern and disapproval."
+    },
+    {
+      "source": "TOM BELLAMY",
+      "target": "FULWORTH",
+      "weight": 7.0,
+      "description": "Tom Bellamy runs a business in Fulworth, connected to his daughter's activities and McPherson's interests"
+    },
+    {
+      "source": "WILLIAM",
+      "target": "MAUD BELLAMY",
+      "weight": 7.0,
+      "description": "William is Maud Bellamy's brother, and they share a protective sibling relationship concerning their family's reputation and her interactions with Mr. McPherson"
+    },
+    {
+      "source": "MAUD BELLAMY",
+      "target": "FITZROY",
+      "weight": 1.0,
+      "description": "Maud Bellamy expresses a keen interest in learning more about Fitzroy's death, indicating a connection to him"
+    },
+    {
+      "source": "MR. MCPHERSON",
+      "target": "MCPHERSON'S DOG",
+      "weight": 1.0,
+      "description": "The dog died of grief after the death of Mr. McPherson, indicating a deep emotional bond and the impact of his death."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ARTHUR">
+      <data key="d0">ARTHUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">25</data>
+      <data key="d3">12</data>
+      <data key="d4">Arthur is a multifaceted character prominently linked to the Holder and Pycroft families, currently entangled in various troubling situations. He is identified as Mary Holder's cousin, and she firmly believes in his innocence amidst allegations of a crime leading to his imprisonment. Concurrently, Arthur is also recognized as Mr. Holder's son, who has observed suspicious behavior related to a missing coronet, thus becoming a key figure in the ongoing investigation.
+
+In addition to his familial ...</data>
+    </node>
+    <node id="MR. HOLDER">
+      <data key="d0">MR. HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">5</data>
+      <data key="d4">Mr. Holder is a prominent banker who becomes embroiled in a mysterious case involving the theft of a coronet, prompting him to seek the expertise of the renowned detective Sherlock Holmes. He is characterized by a deep concern for his family and the safety of his son, whom he suspects may be implicated in the crime. As a father figure, Mr. Holder is also the father of Mary Holder, a character whose recent departure adds to his distress and highlights the troubling times the family is facing.
+
+T...</data>
+    </node>
+    <node id="CORONET">
+      <data key="d0">CORONET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">8</data>
+      <data key="d3">6</data>
+      <data key="d4">The "CORONET" is a significant national treasure that plays a crucial role in a narrative filled with intrigue and conflict. This valuable item has been damaged, and notably, three gems are missing from it, leading to a central conflict in the storyline. The coronet serves as the focus of a struggle between two characters, Arthur and Sir George, around whom the story revolves.
+
+As a precious piece of jewelry, the coronet is not just a symbol of wealth, but also an item that incites suspicion, p...</data>
+    </node>
+    <node id="BANKER">
+      <data key="d0">BANKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">The banker is a pivotal character who plays a significant role in a narrative centered around the theft of a coronet. He is depicted as a concerned individual, worried about the implications of the situation involving the stolen coronet. His anxiety is compounded by his familial connection, as he is the father of Arthur, a key figure in the investigation into the theft. This relationship adds a layer of complexity to the banker’s character, as he grapples with feelings of guilt regarding his so...</data>
+    </node>
+    <node id="SIR GEORGE BURNWELL">
+      <data key="d0">SIR GEORGE BURNWELL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">6</data>
+      <data key="d4">Sir George Burnwell is a complex and unsavory character entwined in a narrative marked by ambition, intrigue, and moral ambiguity. He is embroiled in a struggle over a significant coronet, suggesting a desire for status or wealth, and has attempted to escape the repercussions of his actions. Burnwell has been a frequent visitor to Arthur, indicating a close relationship that may influence Arthur's circumstances. This connection points to Burnwell's active role within the social circle that enco...</data>
+    </node>
+    <node id="MARY HOLDER">
+      <data key="d0">MARY HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Mary Holder is the niece of Mr. Holder, who is concerned about the situation surrounding her cousin Arthur and believes in his innocence.</data>
+    </node>
+    <node id="FIGHTING COCK">
+      <data key="d0">FIGHTING COCK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The Fighting Cock is a public house and inn of notable importance within its narrative context. It serves as a location where various key events occur and multiple characters intersect. Arthur, a character associated with the inn, was taken there and placed under the care of Mrs. Hayes, suggesting that the establishment is not only a place for social gatherings but also a setting for personal interactions and care.
+
+In addition to Arthur's confinement, The Fighting Cock is also a venue for sign...</data>
+    </node>
+    <node id="HAYES">
+      <data key="d0">HAYES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Hayes is a notable character associated with the kidnapping of Lord Saltire. In this context, he plays a pivotal role as he is involved in a plot aimed at securing a ransom. Specifically, Hayes employs a pony in a deceptive scheme against Arthur, which indicates a level of cunning and manipulation in his actions. This tactic of deception ultimately leads to a deadly encounter during the escape, underscoring the perilous nature of the situation involving Lord Saltire's abduction. Overall, Hayes ...</data>
+    </node>
+    <node id="DRESSING-ROOM">
+      <data key="d0">DRESSING-ROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The dressing-room serves as a pivotal location in the narrative surrounding the theft, marked by significant interactions involving key characters, notably Mary and Arthur. This space is not just a physical area; it becomes a backdrop for the unfolding drama related to the theft incident. Additionally, the dressing-room is highlighted as a site of disturbance experienced by Sherlock Holmes, suggesting that it plays a crucial role in the investigation or events leading to the theft. Overall, the...</data>
+    </node>
+    <node id="VIOLET WESTBURY">
+      <data key="d0">VIOLET WESTBURY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Violet Westbury is a significant figure in the events surrounding the mysterious disappearance and subsequent death of Arthur Cadogan West. She was his fiancée and was the last person to see him alive, creating a profound connection to the tragedy that unfolded. Deeply distraught by the circumstances of Arthur's death, Violet finds herself perpetually consumed by thoughts of that fateful night and the events leading up to his disappearance. Her emotional turmoil highlights her intimate involvem...</data>
+    </node>
+    <node id="FAIRBANK">
+      <data key="d0">FAIRBANK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Fairbank is the modest residence of the great financier, Mr. Holder, located a little back from the road.</data>
+    </node>
+    <node id="GEMS">
+      <data key="d0">GEMS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">GEMS refers to the valuable stones that were stolen from a coronet, which are at the center of an ongoing investigation. These gems are not only significant due to their monetary worth but also play a crucial role in the various financial transactions related to the theft. The focus of the inquiry revolves around these precious stones, as they are integral to understanding both the criminal act of theft and the broader implications of the financial dealings associated with the incident. The inv...</data>
+    </node>
+    <node id="FRANCIS PROSPER">
+      <data key="d0">FRANCIS PROSPER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Francis Prosper is the green-grocer who delivers vegetables and is mentioned as being present during the events leading to the accusation against Arthur.</data>
+    </node>
+    <node id="THE CORONET">
+      <data key="d0">THE CORONET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Coronet is a stolen piece of jewelry that plays a pivotal role in the narrative, serving as the focal point of a central conflict. Specifically, it is identified as a diadem, which adds to its significance both as an object of value and as a symbol within the story. The theft of The Coronet leads to serious implications, particularly as Arthur, a character in the narrative, finds himself accused of committing this crime. This accusation not only propels the plot forward but also invites an ...</data>
+    </node>
+    <node id="MISS HOLDER">
+      <data key="d0">MISS HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Holder is Mr. Holder's relative who shares his concerns regarding the dark business that occurred in their house.</data>
+    </node>
+    <node id="MRS. HAYES">
+      <data key="d0">MRS. HAYES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Hayes is a kind woman who takes care of Arthur while he is confined at the Fighting Cock.</data>
+    </node>
+    <node id="THE THEATRE">
+      <data key="d0">THE THEATRE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The theatre is where Violet and Arthur were supposed to go on the night of his disappearance.</data>
+    </node>
+    <node id="LIFE-PRESERVER">
+      <data key="d0">LIFE-PRESERVER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The life-preserver is a weapon mentioned in the narrative used by Sir George Burnwell during a confrontation.</data>
+    </node>
+    <node id="RECEIVER">
+      <data key="d0">RECEIVER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The receiver is a person mentioned regarding the location of the stolen gems that Sir George Burnwell had sold.</data>
+    </node>
+    <edge source="ARTHUR" target="SIR GEORGE BURNWELL">
+      <data key="d5">8.0</data>
+      <data key="d6">Sir George Burnwell is highlighted as a significant figure in relation to Arthur, as he is described as a friend of Arthur, indicating a social connection that may have implications for the ongoing investigation. This relationship is further emphasized by the fact that Sir George is mentioned to have visited Arthur frequently. The frequency of these visits suggests a level of familiarity and possibly an influence that Sir George may have had on Arthur, which could be pertinent to the circumstan...</data>
+    </edge>
+    <edge source="ARTHUR" target="CORONET">
+      <data key="d5">15.0</data>
+      <data key="d6">Arthur is entangled in a significant controversy concerning the coronet and the disappearance of its associated jewels. He is directly implicated in the events related to the theft of the coronet, suggesting a deep involvement in the situation that has raised suspicions and questions regarding the circumstances of the heist. This involvement highlights Arthur's connection to the coronet, which has become a focal point in the ongoing inquiry, amplifying the intrigue surrounding the case of the m...</data>
+    </edge>
+    <edge source="ARTHUR" target="BANKER">
+      <data key="d5">15.0</data>
+      <data key="d6">The banker experiences a deep sense of guilt over having accused his son, Arthur, highlighting the complex and emotional nature of their familial relationship. This tension suggests that the banker is invested in Arthur's well-being and is troubled by his son's actions and circumstances surrounding a valuable coronet. The banker’s concern for Arthur indicates a protective instinct, as he grapples with his accusations and the implications they may have on their relationship. This emotional turmo...</data>
+    </edge>
+    <edge source="ARTHUR" target="VIOLET WESTBURY">
+      <data key="d5">9.0</data>
+      <data key="d6">Violet Westbury is engaged to Arthur, and she was the last person to see him alive</data>
+    </edge>
+    <edge source="ARTHUR" target="HAYES">
+      <data key="d5">8.0</data>
+      <data key="d6">Hayes deceives Arthur into coming with him under the pretense of taking him to his mother</data>
+    </edge>
+    <edge source="ARTHUR" target="MARY HOLDER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mary Holder believes her cousin Arthur is innocent of the crime he is accused of, indicating a strong relationship of familial support</data>
+    </edge>
+    <edge source="ARTHUR" target="DRESSING-ROOM">
+      <data key="d5">7.0</data>
+      <data key="d6">Arthur discovers Mary's secretive behavior in the dressing-room which leads to his investigation</data>
+    </edge>
+    <edge source="ARTHUR" target="MR. HOLDER">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Holder suspects Arthur of stealing the coronet, showing a strained relationship between father and son</data>
+    </edge>
+    <edge source="ARTHUR" target="MRS. HAYES">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. Hayes cares for Arthur while he is held in the Fighting Cock</data>
+    </edge>
+    <edge source="ARTHUR" target="LIFE-PRESERVER">
+      <data key="d5">6.0</data>
+      <data key="d6">Arthur is involved in a confrontation with Sir George Burnwell during which the life-preserver was drawn, showing a direct connection to the event.</data>
+    </edge>
+    <edge source="MR. HOLDER" target="CORONET">
+      <data key="d5">9.0</data>
+      <data key="d6">The coronet is the key element in the case involving Mr. Holder's accusations against his son</data>
+    </edge>
+    <edge source="MR. HOLDER" target="BANKER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Holder is identified as a banker who is distressed about the theft of the coronet</data>
+    </edge>
+    <edge source="MR. HOLDER" target="SIR GEORGE BURNWELL">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Holder is concerned about Sir George Burnwell's influence on his family</data>
+    </edge>
+    <edge source="MR. HOLDER" target="MISS HOLDER">
+      <data key="d5">5.0</data>
+      <data key="d6">Miss Holder is related to Mr. Holder and shares his concerns about the events that transpired in their home.</data>
+    </edge>
+    <edge source="MR. HOLDER" target="FAIRBANK">
+      <data key="d5">5.0</data>
+      <data key="d6">Fairbank is Mr. Holder's residence, where significant discussions regarding the case take place</data>
+    </edge>
+    <edge source="MR. HOLDER" target="THE CORONET">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Holder is the owner of the coronet that was stolen, which is the central focus of the investigation.</data>
+    </edge>
+    <edge source="CORONET" target="GEMS">
+      <data key="d5">9.0</data>
+      <data key="d6">The gems are part of the coronet that was stolen, central to the accusations against Arthur</data>
+    </edge>
+    <edge source="CORONET" target="BANKER">
+      <data key="d5">6.0</data>
+      <data key="d6">The banker is directly involved in the situation surrounding the stolen coronet.</data>
+    </edge>
+    <edge source="CORONET" target="SIR GEORGE BURNWELL">
+      <data key="d5">1.0</data>
+      <data key="d6">Sir George Burnwell is suspected of being involved in the theft of the coronet.</data>
+    </edge>
+    <edge source="SIR GEORGE BURNWELL" target="RECEIVER">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir George Burnwell negotiated with the receiver of the stolen gems to sell them, indicating a financial relationship.</data>
+    </edge>
+    <edge source="MARY HOLDER" target="FRANCIS PROSPER">
+      <data key="d5">5.0</data>
+      <data key="d6">Mary Holder is aware of Francis Prosper, who may have witnessed crucial events related to the theft</data>
+    </edge>
+    <edge source="FIGHTING COCK" target="HAYES">
+      <data key="d5">7.0</data>
+      <data key="d6">Hayes brings Arthur to the Fighting Cock after deceiving him, locking him away</data>
+    </edge>
+    <edge source="VIOLET WESTBURY" target="THE THEATRE">
+      <data key="d5">8.0</data>
+      <data key="d6">Violet intended to go to the theatre with Arthur, giving her a personal connection to the events of that night</data>
+    </edge>
+  </graph>
+</graphml>

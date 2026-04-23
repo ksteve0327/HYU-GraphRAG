@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WORTHINGDON BANK">
+      <data key="d0">WORTHINGDON BANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The Worthingdon Bank is linked with a historical crime involving Blessington and the gang of robbers.</data>
+    </node>
+    <node id="BIDDLE">
+      <data key="d0">BIDDLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Biddle is identified as one of the assailants involved in the case against Blessington.</data>
+    </node>
+    <node id="HAYWARD">
+      <data key="d0">HAYWARD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hayward is another assailant associated with the case against Blessington.</data>
+    </node>
+    <node id="MOFFAT">
+      <data key="d0">MOFFAT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Moffat is also one of the individuals mentioned as an assailant in the case against Blessington.</data>
+    </node>
+    <node id="TOBIN">
+      <data key="d0">TOBIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Tobin is the caretaker who was murdered during the Worthingdon Bank heist.</data>
+    </node>
+    <edge source="WORTHINGDON BANK" target="BIDDLE">
+      <data key="d5">5.0</data>
+      <data key="d6">Biddle is connected to the Worthingdon Bank heist, as he is one of the assailants</data>
+    </edge>
+    <edge source="WORTHINGDON BANK" target="HAYWARD">
+      <data key="d5">5.0</data>
+      <data key="d6">Hayward is associated with the Worthingdon Bank heist, being one of the criminals involved</data>
+    </edge>
+    <edge source="WORTHINGDON BANK" target="MOFFAT">
+      <data key="d5">5.0</data>
+      <data key="d6">Moffat is implicated in the Worthingdon Bank crime being one of its notorious assailants</data>
+    </edge>
+    <edge source="WORTHINGDON BANK" target="TOBIN">
+      <data key="d5">1.0</data>
+      <data key="d6">Tobin was murdered during the event of the Worthingdon Bank heist</data>
+    </edge>
+  </graph>
+</graphml>

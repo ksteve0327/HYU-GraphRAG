@@ -1,0 +1,63 @@
+{
+  "community": 694,
+  "level": 3,
+  "parent": 337,
+  "size": 4,
+  "title": "Bennett and the Unfolding Mystery",
+  "summary": "The community centers around Mr. Bennett, his fiancée Edith Presbury, and their relationship with a professor involved in a mysterious situation linked to a langur monkey. Bennett's dual role as a medical assistant and researcher places him at the heart of the narrative, revealing intricate relationships and significant events that raise concerns about the professor’s well-being.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BENNETT",
+      "label": "BENNETT",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 8,
+      "description": "Bennett is a multifaceted character deeply intertwined in a narrative involving a professor, Sherlock Holmes, and various events of intrigue and concern. He holds a medical degree, which enables him to assist in treating the professor's injuries and raises his alarm about the secrecy surrounding the incident that has afflicted the professor. This concern reflects his medical background and commitment to ensuring the professor's well-being amidst troubling circumstances.\n\nIn addition to his medi..."
+    },
+    {
+      "id": "EDITH PRESBURY",
+      "label": "EDITH PRESBURY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Edith Presbury is Mr. Bennett's fiancée, deeply worried about her father's wellbeing and seeking help from Holmes."
+    },
+    {
+      "id": "LANGUR",
+      "label": "LANGUR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Langur is referred to as a great black-faced monkey of the Himalayan slopes, mentioned by Bennett as an important specimen in their conversation about rejuvenation."
+    },
+    {
+      "id": "SEPTEMBER 4TH",
+      "label": "SEPTEMBER 4TH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The date when Mr. Bennett observed the professor crawling down the passage in a terrifying manner."
+    }
+  ],
+  "edges": [
+    {
+      "source": "EDITH PRESBURY",
+      "target": "BENNETT",
+      "weight": 8.0,
+      "description": "Edith Presbury is engaged to Mr. Bennett and shows concern for his father's situation, indicating a close personal relationship."
+    },
+    {
+      "source": "BENNETT",
+      "target": "LANGUR",
+      "weight": 6.0,
+      "description": "Bennett referenced langur in his readings regarding zoology, indicating its significance in their investigation"
+    },
+    {
+      "source": "BENNETT",
+      "target": "SEPTEMBER 4TH",
+      "weight": 1.0,
+      "description": "Mr. Bennett witnessed a significant event on September 4th that involved the professor’s strange behavior."
+    }
+  ]
+}

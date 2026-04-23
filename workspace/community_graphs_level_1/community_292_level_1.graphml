@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="POLICE">
+      <data key="d0">POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">15</data>
+      <data key="d3">13</data>
+      <data key="d4">The police are the official law enforcement authorities tasked with investigating crimes and enforcing the law. They are described as an organization actively involved in various criminal investigations, including significant cases such as the theft of a coronet and the abduction of Mr. Warren. Their role extends to apprehending suspects, as evidenced in the operation at Jacobson's Yard, where they were working to capture individuals connected to ongoing investigations. 
+
+The police were also r...</data>
+    </node>
+    <node id="GIPSIES">
+      <data key="d0">GIPSIES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The Gipsies, also known as gypsies, are a group mentioned within the context of a narrative involving intrigue and mystery. They camped on the moor, where their caravan was notably searched by the police. This search revealed a cricket cap, which served as a clue in an unfolding investigation related to the story. This implies that the gipsies may have some connection to the larger mysteries surrounding a character named Miss Stoner, suggesting that their presence is not merely incidental but p...</data>
+    </node>
+    <node id="MR. STANGER">
+      <data key="d0">MR. STANGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Stanger is a victim who was brutally beaten but is not in immediate danger.</data>
+    </node>
+    <edge source="POLICE" target="GIPSIES">
+      <data key="d5">8.0</data>
+      <data key="d6">The police traced and examined the gipsies who camped on the moor, suggesting their role in the ongoing investigation</data>
+    </edge>
+    <edge source="POLICE" target="MR. STANGER">
+      <data key="d5">7.0</data>
+      <data key="d6">The situation involving Mr. Stanger has been referred to the police for investigation and potential action.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE MAN">
+      <data key="d0">THE MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">The Man is depicted as a central figure in two distinct yet interconnected narratives. In one scenario, he navigates a desolate landscape while caring for a little girl, highlighting his role as a guardian amidst adversity. This portrayal emphasizes their challenging journey, suggesting themes of survival, protection, and the emotional bond between them as they face the hardships of their barren environment.
+
+In another context, The Man engages with Hall Pycroft in the course of an investigatio...</data>
+    </node>
+    <node id="NED">
+      <data key="d0">NED</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Ned is the uncle of the speaker and the person who left the inheritance.</data>
+    </node>
+    <node id="MOTHER">
+      <data key="d0">MOTHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The speaker's mother is referenced as someone who benefits from the financial arrangements made by Mr. Windibank.</data>
+    </node>
+    <node id="THE LITTLE GIRL">
+      <data key="d0">THE LITTLE GIRL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A five-year-old girl who is traveling with the man and is worried about her mother and their lack of water and food.</data>
+    </node>
+    <node id="AUCKLAND">
+      <data key="d0">AUCKLAND</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Auckland is a city located in New Zealand, notable for its geographical significance and association with personal narratives. It is mentioned as a location related to the inheritance of the speaker, indicating its importance in familial connections and heritage. Additionally, Auckland is highlighted as the residence of Mary Sutherland's uncle, further establishing its relevance in personal histories. Through these descriptions, Auckland emerges not only as a vibrant urban center but also as a ...</data>
+    </node>
+    <node id="MR. BENDER">
+      <data key="d0">MR. BENDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">One of the individuals who succumbed during the harsh conditions of the journey.</data>
+    </node>
+    <node id="INDIAN PETE">
+      <data key="d0">INDIAN PETE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Another person who did not survive during the journey with the man and the little girl.</data>
+    </node>
+    <node id="MRS. MCGREGOR">
+      <data key="d0">MRS. MCGREGOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">One of the companions of the man and little girl who passed away during their travels.</data>
+    </node>
+    <node id="JOHNNY HONES">
+      <data key="d0">JOHNNY HONES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Another individual who died during the difficult trek alongside the man and the little girl.</data>
+    </node>
+    <edge source="THE MAN" target="MOTHER">
+      <data key="d5">7.0</data>
+      <data key="d6">The man informs the little girl that her mother has passed away during their journey.</data>
+    </edge>
+    <edge source="THE MAN" target="MR. BENDER">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Bender was a fellow traveler who died in the same difficult conditions as the man and little girl.</data>
+    </edge>
+    <edge source="THE MAN" target="INDIAN PETE">
+      <data key="d5">5.0</data>
+      <data key="d6">Indian Pete was another companion who died on the journey.</data>
+    </edge>
+    <edge source="THE MAN" target="MRS. MCGREGOR">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. McGregor, another travel companion, also passed away during their travels.</data>
+    </edge>
+    <edge source="THE MAN" target="THE LITTLE GIRL">
+      <data key="d5">1.0</data>
+      <data key="d6">The man is taking care of the little girl while they are in a desperate situation on their journey.</data>
+    </edge>
+    <edge source="THE MAN" target="JOHNNY HONES">
+      <data key="d5">1.0</data>
+      <data key="d6">Johnny Hones was a traveler who succumbed to the harsh conditions along with the others.</data>
+    </edge>
+    <edge source="NED" target="AUCKLAND">
+      <data key="d5">7.0</data>
+      <data key="d6">Ned left an inheritance to the speaker in Auckland, New Zealand</data>
+    </edge>
+    <edge source="NED" target="MOTHER">
+      <data key="d5">4.0</data>
+      <data key="d6">The speaker's mother has a connection to Ned through the inheritance left to the speaker</data>
+    </edge>
+    <edge source="MOTHER" target="THE LITTLE GIRL">
+      <data key="d5">6.0</data>
+      <data key="d6">The little girl is worried about her mother, who is missing and feared dead.</data>
+    </edge>
+  </graph>
+</graphml>

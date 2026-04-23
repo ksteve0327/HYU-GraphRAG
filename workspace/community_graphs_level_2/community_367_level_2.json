@@ -1,0 +1,119 @@
+{
+  "community": 367,
+  "level": 2,
+  "parent": 102,
+  "size": 8,
+  "title": "Professor Moriarty and the Criminal Web",
+  "summary": "The community centers on Professor Moriarty, a notorious mastermind criminal in London, with connections to various significant entities such as the Scandinavia Royal Family and the French Republic. The relationships and surrounding claims indicate a profound impact on law enforcement and societal order due to Moriarty's intricate criminal activities.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "PROFESSOR MORIARTY",
+      "label": "PROFESSOR MORIARTY",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 9,
+      "description": "Professor Moriarty is a prominent antagonist in the Sherlock Holmes series, characterized as a clever and formidable criminal mastermind based in London. He is known for his exceptional intelligence and the ability to orchestrate intricate criminal activities without detection, making him a significant threat to Sherlock Holmes. As a powerful figure associated with a criminal organization, Moriarty represents a substantial danger, not only to Holmes but also to society at large.\n\nMoriarty's rep..."
+    },
+    {
+      "id": "SCANDINAVIA ROYAL FAMILY",
+      "label": "SCANDINAVIA ROYAL FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The royal family of Scandinavia is an institution that Sherlock Holmes has assisted in criminal matters."
+    },
+    {
+      "id": "FRENCH REPUBLIC",
+      "label": "FRENCH REPUBLIC",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The French Republic is a government that Sherlock Holmes has helped in solving criminal cases."
+    },
+    {
+      "id": "MONDAY",
+      "label": "MONDAY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An upcoming date when Holmes plans to capture Professor Moriarty and his criminal gang."
+    },
+    {
+      "id": "MATHEMATICS",
+      "label": "MATHEMATICS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mathematics refers to the academic field in which Professor Moriarty excelled, particularly noted for writing a treatise on the Binomial Theorem."
+    },
+    {
+      "id": "CRIMINAL TRIAL",
+      "label": "CRIMINAL TRIAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The greatest criminal trial of the century is scheduled to occur, focusing on the crimes committed by Professor Moriarty and his gang."
+    },
+    {
+      "id": "GANG",
+      "label": "GANG",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moriarty's gang consists of principal members involved in various criminal activities and implicated in over forty mysteries."
+    },
+    {
+      "id": "JONATHAN WILD",
+      "label": "JONATHAN WILD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jonathan Wild was a historical figure and master criminal in the 18th century, known for orchestrating criminal activities in London."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CRIMINAL TRIAL",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 9.0,
+      "description": "Moriarty will be the central figure in the greatest criminal trial of the century, held due to his illegal activities."
+    },
+    {
+      "source": "JONATHAN WILD",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 5.0,
+      "description": "Jonathan Wild is referenced as a historical figure whose criminal organization might have inspired or foreshadowed the methods used by Professor Moriarty"
+    },
+    {
+      "source": "SCANDINAVIA ROYAL FAMILY",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 3.0,
+      "description": "Sherlock Holmes has been involved in cases related to the royal family of Scandinavia, which may have been affected by Moriarty's criminal activities."
+    },
+    {
+      "source": "FRENCH REPUBLIC",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 3.0,
+      "description": "Moriarty's criminal activities may have implications for cases that Sherlock Holmes has solved for the French Republic, linking him to international crime."
+    },
+    {
+      "source": "PROFESSOR MORIARTY",
+      "target": "MONDAY",
+      "weight": 1.0,
+      "description": "It is on Monday that Holmes plans to apprehend Moriarty, making it a significant date related to his criminal activities."
+    },
+    {
+      "source": "PROFESSOR MORIARTY",
+      "target": "MATHEMATICS",
+      "weight": 1.0,
+      "description": "Moriarty's background in mathematics is crucial to his strategic planning and organization of crimes, demonstrating the overlap between his intellectual talents and criminal pursuits."
+    },
+    {
+      "source": "GANG",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 1.0,
+      "description": "Professor Moriarty leads his gang, which is implicated in serious crimes and is central to the upcoming legal proceedings."
+    }
+  ]
+}

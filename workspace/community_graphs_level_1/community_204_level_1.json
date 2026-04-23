@@ -1,0 +1,105 @@
+{
+  "community": 204,
+  "level": 1,
+  "parent": 20,
+  "size": 7,
+  "title": "Bass Rock and Maritime Operations",
+  "summary": "The community centers around the Bass Rock, a new ship from the Adelaide-Southampton line, with key entities including Jack Croker, the ship's captain, and Southampton, the port of departure. The community is also intertwined with ongoing investigations related to sightings of an elusive bicyclist reported in locations including East Ham and Leicester.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "BICYCLE CASE",
+      "label": "BICYCLE CASE",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The ongoing investigation into the sightings and activities of an elusive bicyclist, which has generated various reports across multiple locations."
+    },
+    {
+      "id": "SOUTHAMPTON",
+      "label": "SOUTHAMPTON",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Southampton is a notable location that is connected to various significant events and sightings. It has been mentioned in the context of the ongoing mystery surrounding the elusive bicyclist, indicating that it is one of the places where sightings have been reported. Furthermore, Southampton served as the origin for one of the letters related to Godfrey's hospital stay following his injury, highlighting its relevance in his personal narrative.\n\nAdditionally, Southampton is recognized as a key p..."
+    },
+    {
+      "id": "BASS ROCK",
+      "label": "BASS ROCK",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Bass Rock is a new ship from the Adelaide-Southampton line which was set to sail from Southampton."
+    },
+    {
+      "id": "JACK CROKER",
+      "label": "JACK CROKER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Jack Croker is the first officer who was promoted to captain and is in charge of the new ship, the Bass Rock."
+    },
+    {
+      "id": "ADLAIDE-SOUTHAMPTON",
+      "label": "ADLAIDE-SOUTHAMPTON",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Adelaide-Southampton company is connected to the maritime operations involving the ship and Jack Croker."
+    },
+    {
+      "id": "EAST HAM",
+      "label": "EAST HAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "East Ham is one of the locations where the elusive bicyclist has been reported."
+    },
+    {
+      "id": "LEICESTER",
+      "label": "LEICESTER",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Leicester is also associated with sightings and reports regarding the elusive bicyclist."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SOUTHAMPTON",
+      "target": "BASS ROCK",
+      "weight": 8.0,
+      "description": "The Bass Rock is scheduled to set sail from Southampton."
+    },
+    {
+      "source": "JACK CROKER",
+      "target": "BASS ROCK",
+      "weight": 7.0,
+      "description": "Jack Croker is the captain who will command the Bass Rock after its launch."
+    },
+    {
+      "source": "ADLAIDE-SOUTHAMPTON",
+      "target": "JACK CROKER",
+      "weight": 5.0,
+      "description": "Jack Croker was associated with the Adelaide-Southampton company and his record was inquired about there."
+    },
+    {
+      "source": "EAST HAM",
+      "target": "BICYCLE CASE",
+      "weight": 4.0,
+      "description": "East Ham is one of the locations where the elusive bicyclist has been reported, making it relevant to the ongoing investigation."
+    },
+    {
+      "source": "LEICESTER",
+      "target": "BICYCLE CASE",
+      "weight": 4.0,
+      "description": "Leicester is associated with sightings relevant to the elusive bicyclist, which is part of the ongoing investigation."
+    },
+    {
+      "source": "SOUTHAMPTON",
+      "target": "BICYCLE CASE",
+      "weight": 4.0,
+      "description": "Southampton is mentioned among the areas where the elusive bicyclist has been sighted, thus linking it to the investigation efforts."
+    }
+  ]
+}

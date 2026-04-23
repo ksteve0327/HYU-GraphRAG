@@ -1,0 +1,49 @@
+{
+  "community": 644,
+  "level": 2,
+  "parent": 283,
+  "size": 3,
+  "title": "Gravesend and the Case of Neville",
+  "summary": "The community focuses on Gravesend as a significant location intertwined with the mysterious disappearance of Neville, who may have important ties to Mr. Smith. The dynamics within this community are defined by these relationships and the implications of Neville's situation, including concerns surrounding his well-being.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "NEVILLE",
+      "label": "NEVILLE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Neville is a missing person whose case has become a focal point in the investigation conducted by the renowned detective Sherlock Holmes. His disappearance has raised significant concerns, primarily due to the circumstances that suggest he may be in danger. In particular, Neville is identified as the husband of Mrs. St. Clair, who has taken the initiative to communicate her distress through a letter. This correspondence indicates her fear for Neville's safety, further amplifying the urgency of ..."
+    },
+    {
+      "id": "GRAVESEND",
+      "label": "GRAVESEND",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Gravesend is a significant town in England, recognized for its historical context and relevance in postal services, particularly noted for its postmarks. The town serves as a potential location of interest in various narratives connected to individuals such as Mr. Smith, who is contemplating using a steam launch to travel there for work. Additionally, Gravesend is identified as a possible escape route for Small, who may wish to flee to America or the Colonies, highlighting its strategic positio..."
+    },
+    {
+      "id": "OPIUM",
+      "label": "OPIUM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Opium is a substance mentioned in the context of possible influence on Neville's state during his encounter in Swandam Lane."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NEVILLE",
+      "target": "GRAVESEND",
+      "weight": 13.0,
+      "description": "Neville has recently communicated through a letter that he posted from Gravesend. The postmark on the letter confirms the location of Gravesend as the source of this correspondence, suggesting a recent activity in the area. The contents of the letter are noted to provide significant information regarding Neville's whereabouts, indicating that he is currently in Gravesend. This communication could imply his plans, intentions, or any developments in his life that he wishes to share or signify thr..."
+    },
+    {
+      "source": "NEVILLE",
+      "target": "OPIUM",
+      "weight": 4.0,
+      "description": "Neville's character is questioned regarding possible use of opium, affecting perceptions of his disappearance"
+    }
+  ]
+}

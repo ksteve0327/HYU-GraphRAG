@@ -1,0 +1,139 @@
+{
+  "community": 167,
+  "level": 1,
+  "parent": 15,
+  "size": 9,
+  "title": "The Ralph Smith Community",
+  "summary": "The community centers around Ralph Smith, whose mysterious absence and subsequent death have left significant implications for his family, particularly his niece Violet Smith. The intricate relationships within this community include themes of inheritance, historical ties to Africa, and the complexities surrounding familial obligations and social dynamics.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "RALPH",
+      "label": "RALPH",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 6,
+      "description": "Ralph is an elderly butler who has served at Tuxbury Old Hall for a considerable time, essentially paralleling the age of the house itself. As a long-standing member of the household, Ralph has become an integral part of the life of Godfrey Emsworth, whom he claims to have fostered and has expressed ongoing concern for his well-being. He plays a significant role in welcoming visitors by opening the door and engaging in the interactions that take place within the home.\n\nIn addition to his duties..."
+    },
+    {
+      "id": "RALPH SMITH",
+      "label": "RALPH SMITH",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Ralph Smith is a notable figure in his family's history, primarily recognized as the uncle of Violet. Twenty-five years ago, Ralph embarked on a journey to Africa, during which he severed all communication with his family, leaving them in uncertainty regarding his well-being and whereabouts. His enigmatic absence has been a topic of concern and speculation among his relatives.\n\nIn addition to his mysterious departure, Ralph Smith is also known as the deceased man whose fortune has become a sign..."
+    },
+    {
+      "id": "AFRICA",
+      "label": "AFRICA",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 5,
+      "description": "Africa is a continent rich in diversity and history, referenced by various individuals in different contexts. Notably, it serves as a backdrop for personal and professional experiences. Sterndale, for instance, mentioned Africa in relation to both his property plans and his emotional connection to Brenda Tregennis. This highlights the complexity of his ties to the land, intertwining both practical and personal elements.\n\nRalph Smith spent an extensive period of twenty-five years in Africa, whic..."
+    },
+    {
+      "id": "JAMES M. DODD",
+      "label": "JAMES M. DODD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "James M. Dodd is an associate accompanying the narrator on the mission to Bedfordshire."
+    },
+    {
+      "id": "SULTAN OF TURKEY",
+      "label": "SULTAN OF TURKEY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Sultan of Turkey is mentioned as a figure requiring immediate action, hinting at political significance in the narrative."
+    },
+    {
+      "id": "MARRIAGE",
+      "label": "MARRIAGE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 3,
+      "description": "The marriages described are key elements in the narrative, particularly the union between the Baron and Kitty Winter. This marriage serves as a focal point, with its outcome deeply influencing the surrounding circumstances and character dynamics within the story. Additionally, this union is not merely a romantic entanglement but also a strategic arrangement; it is portrayed as a forced union, designed to secure an inheritance from Ralph Smith. This aspect underlines the themes of obligation and..."
+    },
+    {
+      "id": "JOHANNESBURG",
+      "label": "JOHANNESBURG",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Johannesburg is a prominent city located in South Africa, known for its significant role in the country's history and economy. It was the residence of Ralph Smith, who spent his final days there. His life ended in poverty, highlighting the socio-economic challenges that can afflict individuals despite residing in such an influential urban center. The city serves as a backdrop to Ralph's story, emphasizing its dual nature as a place of both opportunity and hardship. Ultimately, Johannesburg is r..."
+    },
+    {
+      "id": "ABBEY SCHOOL",
+      "label": "ABBEY SCHOOL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An event described where the Duke of Greyminster was involved, adding complexity to the ongoing narrative around the characters."
+    },
+    {
+      "id": "DETAINED HOUSE",
+      "label": "DETAINED HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The house mentioned as having served as the location of interest for the case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RALPH SMITH",
+      "target": "MARRIAGE",
+      "weight": 9.0,
+      "description": "Ralph Smith's death initiates the marriage plot as his niece is targeted for her inheritance."
+    },
+    {
+      "source": "RALPH SMITH",
+      "target": "JOHANNESBURG",
+      "weight": 7.0,
+      "description": "Ralph Smith died in Johannesburg, leaving Violet Smith and her mother without familial support."
+    },
+    {
+      "source": "RALPH SMITH",
+      "target": "AFRICA",
+      "weight": 6.0,
+      "description": "Ralph Smith moved to Africa twenty-five years ago and has not communicated with his family since."
+    },
+    {
+      "source": "RALPH",
+      "target": "JOHANNESBURG",
+      "weight": 6.0,
+      "description": "Ralph lived in Johannesburg before his death"
+    },
+    {
+      "source": "RALPH",
+      "target": "AFRICA",
+      "weight": 5.0,
+      "description": "Ralph discusses Godfrey's past experiences in Africa, linking Godfrey's history with the continent"
+    },
+    {
+      "source": "SULTAN OF TURKEY",
+      "target": "JAMES M. DODD",
+      "weight": 5.0,
+      "description": "The Sultan's commission adds urgency to James M. Dodd's mission alongside Godfrey Emsworth's case"
+    },
+    {
+      "source": "JAMES M. DODD",
+      "target": "RALPH",
+      "weight": 3.0,
+      "description": "James M. Dodd and Ralph interact in the course of conducting inquiries related to Godfrey Emsworth"
+    },
+    {
+      "source": "ABBEY SCHOOL",
+      "target": "SULTAN OF TURKEY",
+      "weight": 1.0,
+      "description": "The investigation related to the Abbey School may have political implications relevant to the Sultan"
+    },
+    {
+      "source": "RALPH",
+      "target": "DETAINED HOUSE",
+      "weight": 1.0,
+      "description": "Ralph serves in the house where significant events related to the investigation occur"
+    }
+  ]
+}

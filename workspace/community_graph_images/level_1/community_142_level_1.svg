@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Dartmoor and the Wessex Cup Community</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 142 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community centers around Dartmoor, a picturesque moorland, and the Wessex Cup, a pivotal horse racing event featuring notable horses like Silver Blaze. The interconnectedness of these entities highlights their significance within the narrative of mystery...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="624.33" y1="565.89" x2="90.00" y2="466.79" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="508.69" y1="967.60" x2="1001.41" y2="830.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1710.00" y1="843.92" x2="1001.41" y2="830.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="624.33" y1="565.89" x2="1001.41" y2="830.83" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="1528.70" y1="1210.00" x2="1001.41" y2="830.83" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="819.73" y1="180.00" x2="624.33" y2="565.89" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>DARTMOOR | GEO | degree 13 | Dartmoor is a vast expanse of open moorland situated in southern Devon, England, characterized by its rugged terrain and stunning natural beauty. This sparsely populated region is well-known for its wild ponies, which roam freely across its diverse landscape. Dartmoor serves as an important backdrop in various narratives, particularly in the context of mystery and investigation. In literary works, Dartmoor is notably mentioned in relation to the fate of Mr. Sholto, adding a layer of intrigue ...</title><circle cx="624.33" cy="565.89" r="19.78" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WESSEX CUP | EVENT | degree 8 | The Wessex Cup is a notable horse racing event that showcases a variety of competitors in the equestrian sports scene. Among the horses featured in this competition are prominent contenders like Silver Blaze and Bayard. Silver Blaze, in particular, was regarded as the favorite prior to a significant catastrophe that impacted the event. This highlights both the competitive nature of the Wessex Cup and the prominence of Silver Blaze within this race. The event serves as a platform for various hor...</title><circle cx="1001.41" cy="830.83" r="16.30" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TAVISTOCK | GEO | degree 4 | Tavistock is a town situated in Devon, England, characterized by its distinct steeples and close proximity to Dartmoor. It is noted for its relevance to an ongoing investigation, serving as a central hub for the operations conducted by authorities involved in the case. The Colonel and the Inspector have plans to travel to Tavistock together upon completing their work at the scene of the investigation, indicating its significance in their collaborative efforts. Geographically, Tavistock lies ap....</title><circle cx="90.00" cy="466.79" r="15.60" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HEATH NEWTON | PERSON | degree 1 | Heath Newton is the owner of one of the competing horses, The Negro, in the Wessex Cup.</title><circle cx="508.69" cy="967.60" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>COLONEL WARDLAW | PERSON | degree 1 | Colonel Wardlaw is the owner of the horse Pugilist, which is competing in the Wessex Cup.</title><circle cx="1710.00" cy="843.92" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>LORD SINGLEFORD | PERSON | degree 1 | Lord Singleford is the owner of the horse Rasper, which is competing in the Wessex Cup.</title><circle cx="1528.70" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PULLMAN CAR | GEO | degree 1 | The Pullman car is the location where Colonel Ross and Holmes traveled back to London after resolving the mystery.</title><circle cx="819.73" cy="180.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="649.10" y="569.89" class="label">DARTMOOR</text><text x="1022.70" y="834.83" class="label">WESSEX CUP</text><text x="110.60" y="470.79" class="label">TAVISTOCK</text></g>
+</svg>

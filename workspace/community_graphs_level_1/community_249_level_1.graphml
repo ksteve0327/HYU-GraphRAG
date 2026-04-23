@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RACHEL HOWELLS">
+      <data key="d0">RACHEL HOWELLS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Rachel Howells is a second house-maid at Hurlstone, who has recently been through a challenging period. She notably recovered from an illness, which had caused her considerable distress, especially in light of the mysterious disappearance of the butler, Brunton, with whom she is believed to have had a romantic past. This connection adds a layer of complexity to Rachel’s current emotional state, as her concerns about Brunton's fate are intertwined with her own health issues and the atmosphere of...</data>
+    </node>
+    <node id="THE MERE">
+      <data key="d0">THE MERE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The mere is the lake near the house where Rachel Howells' footprints lead, and is central to the investigation of her disappearance.</data>
+    </node>
+    <node id="OLD RUSTED METAL">
+      <data key="d0">OLD RUSTED METAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An unexpected find during the search for Rachel Howells' body in the mere, indicating potential clues to the mystery.</data>
+    </node>
+    <node id="THE LAWN">
+      <data key="d0">THE LAWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The lawn outside the house is where the footmarks of Rachel Howells were found, leading to the mere.</data>
+    </node>
+    <node id="THE ARMCHAIR">
+      <data key="d0">THE ARMCHAIR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The armchair is where the nurse fell asleep while keeping watch over Rachel Howells before her disappearance.</data>
+    </node>
+    <edge source="RACHEL HOWELLS" target="THE MERE">
+      <data key="d5">8.0</data>
+      <data key="d6">Rachel Howells' footprints were found leading to the mere, suggesting its significance in her disappearance.</data>
+    </edge>
+    <edge source="RACHEL HOWELLS" target="THE LAWN">
+      <data key="d5">8.0</data>
+      <data key="d6">Rachel Howells' footprints were traced across the lawn, leading to the mere and indicating her direction after her disappearance.</data>
+    </edge>
+    <edge source="RACHEL HOWELLS" target="THE ARMCHAIR">
+      <data key="d5">1.0</data>
+      <data key="d6">The armchair is significant as it was where the nurse fell asleep while caring for Rachel, indicating a dramatic change when Rachel subsequently vanished.</data>
+    </edge>
+    <edge source="THE MERE" target="OLD RUSTED METAL">
+      <data key="d5">1.0</data>
+      <data key="d6">The findings at the mere during the search for Rachel were unexpected and suggest a potential lead in the investigation.</data>
+    </edge>
+  </graph>
+</graphml>

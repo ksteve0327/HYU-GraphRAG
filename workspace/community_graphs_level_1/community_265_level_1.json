@@ -1,0 +1,69 @@
+{
+  "community": 265,
+  "level": 1,
+  "parent": 30,
+  "size": 4,
+  "title": "Mrs. Maberley and the Burglary Mystery",
+  "summary": "The community centers around Mrs. Maberley, who is entangled in a troubling narrative involving a burglary, her lawyer Mr. Sutro, and the maid Susan, amidst a backdrop of mystery involving the chloroform rag used in the incident. Their relationships and the events unfolding around them highlight the personal stakes and complexities involved.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MRS. MABERLEY",
+      "label": "MRS. MABERLEY",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 5,
+      "description": "Mrs. Maberley is a pivotal character engaged in a narrative where she seeks assistance from the renowned detective Sherlock Holmes concerning a series of mysterious incidents that are affecting her life. She is portrayed as a distressed client, grappling with unsettling events primarily connected to her residence. The situation escalates when it is revealed that Mrs. Maberley is a victim of a burglary in which she was chloroformed, underscoring the severity of her predicament.\n\nCompounding her ..."
+    },
+    {
+      "id": "SUSAN",
+      "label": "SUSAN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Susan is a maid characterized as gaunt and awkward, fulfilling her role as a servant in a setting filled with tension and mystery. She expresses her concern about the impossibility of anyone escaping through the door without being seen, particularly after the unsettling event of hearing a cry. This comment signifies her awareness of the surrounding circumstances and highlights the heightened sense of vigilance and suspicion within the narrative. Susan's involvement in the unfolding mystery sugg..."
+    },
+    {
+      "id": "MR. SUTRO",
+      "label": "MR. SUTRO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Sutro is the lawyer of Mrs. Maberley, described as capable."
+    },
+    {
+      "id": "CHLOROFORM RAG",
+      "label": "CHLOROFORM RAG",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The chloroform rag was used in the burglary to incapacitate Mrs. Maberley."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. MABERLEY",
+      "target": "CHLOROFORM RAG",
+      "weight": 8.0,
+      "description": "The chloroform rag was used against Mrs. Maberley during the burglary"
+    },
+    {
+      "source": "SUSAN",
+      "target": "MRS. MABERLEY",
+      "weight": 7.0,
+      "description": "Susan is a critical figure in the household of Mrs. Maberley, serving her with an unwavering commitment that has far-reaching implications for her mistress's well-being. The dynamics of their relationship are complex, as Susan's actions significantly affect Mrs. Maberley's circumstances, introducing elements of tension and potential betrayal within their domestic environment. This relationship unfolds amidst an ongoing mystery that adds layers of conflict and intrigue to the interactions betwee..."
+    },
+    {
+      "source": "MR. SUTRO",
+      "target": "MRS. MABERLEY",
+      "weight": 6.0,
+      "description": "Mr. Sutro is the capable lawyer assisting Mrs. Maberley in her case."
+    },
+    {
+      "source": "MRS. MABERLEY",
+      "target": "MR. SUTRO",
+      "weight": 5.0,
+      "description": "Mrs. Maberley enlists Mr. Sutro as her lawyer, indicating a relationship of legal support."
+    }
+  ]
+}

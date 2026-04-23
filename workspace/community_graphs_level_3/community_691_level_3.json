@@ -1,0 +1,49 @@
+{
+  "community": 691,
+  "level": 3,
+  "parent": 336,
+  "size": 3,
+  "title": "Bennett and Morphy Family Connections",
+  "summary": "The community centers around the relationships between Trevor Bennett, his fiancée Alice Morphy, and their connection to Professor Presbury and his daughter Edith. The interconnections indicate family ties and professional relationships that could influence their reputations and interactions within their social circles.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "TREVOR BENNET",
+      "label": "TREVOR BENNET",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Trevor Bennett is the professional assistant to Professor Presbury and is engaged to Presbury's daughter, Edith"
+    },
+    {
+      "id": "ALICE MORPHY",
+      "label": "ALICE MORPHY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alice Morphy is the daughter of Professor Morphy and is engaged to Professor Presbury"
+    },
+    {
+      "id": "EDITH",
+      "label": "EDITH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Edith is the daughter of Professor Presbury"
+    }
+  ],
+  "edges": [
+    {
+      "source": "TREVOR BENNET",
+      "target": "ALICE MORPHY",
+      "weight": 7.0,
+      "description": "Trevor Bennett is engaged to Alice Morphy, the daughter of Professor Morphy"
+    },
+    {
+      "source": "EDITH",
+      "target": "ALICE MORPHY",
+      "weight": 5.0,
+      "description": "Edith is the daughter of Professor Presbury and is indirectly affected by the engagement of her father to Alice Morphy"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 466,
+  "level": 2,
+  "parent": 168,
+  "size": 2,
+  "title": "Brambletye Hotel and Neligan",
+  "summary": "This report examines the connection between Neligan and the Brambletye Hotel, where he stayed during the crime. The relationship dynamics between Neligan and Peter Carey highlight the personal confrontation that led to Carey's death, making the hotel a significant location in this incident.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BRAMBLETYE HOTEL",
+      "label": "BRAMBLETYE HOTEL",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Brambletye Hotel is where rooms have been reserved for Holmes and Watson during their case."
+    },
+    {
+      "id": "NELIGAN",
+      "label": "NELIGAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Young Neligan arrived at the Brambletye Hotel on the day of the crime under the pretense of playing golf."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRAMBLETYE HOTEL",
+      "target": "NELIGAN",
+      "weight": 7.0,
+      "description": "Brambletye Hotel is the lodging where Neligan stayed on the day of the crime"
+    }
+  ]
+}

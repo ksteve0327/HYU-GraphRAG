@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LONE STAR">
+      <data key="d0">LONE STAR</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The Lone Star is a barque, a type of sailing ship, with American origins, involved in a mystery connected to criminal activities.</data>
+    </node>
+    <node id="JAMES CALHOUN">
+      <data key="d0">JAMES CALHOUN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Captain James Calhoun is the leader of a gang involved in criminal activities, specifically connected to the case of young Openshaw.</data>
+    </node>
+    <node id="SAVANNAH">
+      <data key="d0">SAVANNAH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Savannah is a city located in Georgia, USA, known for its rich historical heritage, which includes a variety of well-preserved buildings and picturesque coastal landscapes. This charming city holds the distinction of being the birthplace of the barque Lone Star, a notable vessel in maritime history. In addition to its cultural and historical significance, Savannah is currently in the spotlight due to a murder charge that is under investigation, reflecting ongoing developments in the local legal...</data>
+    </node>
+    <node id="FINS">
+      <data key="d0">FINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fins refers to individuals from Finland, mentioned as part of the crew on the ship alongside the native-born Americans.</data>
+    </node>
+    <node id="GERMANS">
+      <data key="d0">GERMANS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Germans refers to individuals from Germany, noted as members of the ship's crew with the Americans.</data>
+    </node>
+    <edge source="LONE STAR" target="SAVANNAH">
+      <data key="d5">11.0</data>
+      <data key="d6">The Lone Star and Savannah are linked through a significant ongoing murder investigation that is capturing attention in the region. The barque Lone Star, which is currently en route to Savannah, Georgia, serves as a crucial point of connection between the entity and the city. As a vessel operating in these waters, the Lone Star's activities are inherently tied to the events unfolding in Savannah, suggesting that the outcomes of the investigation may have implications for its operational base. T...</data>
+    </edge>
+    <edge source="LONE STAR" target="JAMES CALHOUN">
+      <data key="d5">6.0</data>
+      <data key="d6">James Calhoun is associated with the barque Lone Star, as the captain navigating the ship, linking him to the maritime activities described in the investigation.</data>
+    </edge>
+    <edge source="LONE STAR" target="FINS">
+      <data key="d5">3.0</data>
+      <data key="d6">The Fins are part of the ship's crew, which relates them to the events unfolding aboard the Lone Star</data>
+    </edge>
+    <edge source="LONE STAR" target="GERMANS">
+      <data key="d5">1.0</data>
+      <data key="d6">The Germans are also part of the ship's crew on the Lone Star, tying them to the events discussed</data>
+    </edge>
+  </graph>
+</graphml>

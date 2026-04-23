@@ -1,0 +1,35 @@
+{
+  "community": 90,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Emilia and Gennaro Lucca: A Community in Distress",
+  "summary": "The community centers around Emilia Lucca and her husband Gennaro Lucca, both entangled in a narrative of personal tragedy and alleged criminal activity. Their relationship is highlighted by Emilia's distress over her husband's involvement in a murder case, which may relate to broader implications involving another individual, Black Gorgiano.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "EMILIA LUCCA",
+      "label": "EMILIA LUCCA",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Emilia Lucca is a woman from New York, connected to the murder and distressed over the fate of her husband, Gennaro Lucca"
+    },
+    {
+      "id": "GENNARO LUCCA",
+      "label": "GENNARO LUCCA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Gennaro Lucca is Emilia's husband, mentioned in context with the murder, believed to have protected her from harm"
+    }
+  ],
+  "edges": [
+    {
+      "source": "EMILIA LUCCA",
+      "target": "GENNARO LUCCA",
+      "weight": 9.0,
+      "description": "Emilia Lucca is the wife of Gennaro Lucca, showing a direct personal connection"
+    }
+  ]
+}

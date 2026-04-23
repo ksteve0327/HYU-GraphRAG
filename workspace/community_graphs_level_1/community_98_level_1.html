@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 98 - Cadogan West and the Bruce-Partington Submarine Mystery</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 98 - Cadogan West and the Bruce-Partington Submarine Mystery</h1>
+    <div class="meta">Level 1 · Community 98 · Original size 21 · Rendered nodes 21 · Rendered edges 25 · Rank 8.50</div>
+    <p class="summary">The community centers around Cadogan West, whose mysterious disappearance is linked to the Bruce-Partington submarine project and several significant characters and events in London. The interconnectedness of these entities highlights both the intrigue of West&#x27;s case and its implications for national security and the associated espionage activities.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 98, "level": 1, "parent": 4, "size": 21, "title": "Cadogan West and the Bruce-Partington Submarine Mystery", "summary": "The community centers around Cadogan West, whose mysterious disappearance is linked to the Bruce-Partington submarine project and several significant characters and events in London. The interconnectedness of these entities highlights both the intrigue of West's case and its implications for national security and the associated espionage activities.", "rank": 8.5, "nodes": [{"id": "LONDON", "label": "LONDON", "type": "GEO", "degree": 81, "frequency": 107, "description": "**London: A Comprehensive Overview**\n\nLondon, the capital city of England and the United Kingdom, serves as a dynamic and multifaceted setting for numerous narratives. It is characterized by its historical significance, vibrant culture, and the intricate complexities of urban life. Throughout various stories, London is depicted as a bustling metropolis with crowded streets and a diverse populace, making it the backdrop for a variety of events, from criminal investigations to social encounters.\n..."}, {"id": "CADOGAN WEST", "label": "CADOGAN WEST", "type": "PERSON", "degree": 15, "frequency": 6, "description": "Cadogan West is a character embroiled in a convoluted mystery that has piqued the interest of notable detectives Sherlock Holmes and Dr. Watson. He is identified as a junior clerk who took critical plans, which has led to suspicions regarding his involvement in several incidents of intrigue and potential espionage. On a Monday night, he was reportedly seen at Woolwich Station, raising further questions about his activities and intentions.\n\nCircumstances surrounding Cadogan West suggest that he ..."}, {"id": "SIR JAMES WALTER", "label": "SIR JAMES WALTER", "type": "PERSON", "degree": 10, "frequency": 4, "description": "Sir James Walter is a prominent official whose contributions are crucial to a significant investigation involving stolen plans. He is best known as the head of the Submarine Department, where his expertise in government matters has earned him respect and recognition. As an individual with authority, he possessed keys to both the office and safe located in Woolwich, which holds critical importance in the case under scrutiny.\n\nTragically, Sir James Walter's death serves as a pivotal element in th..."}, {"id": "FLEET STREET", "label": "FLEET STREET", "type": "GEO", "degree": 4, "frequency": 4, "description": "Fleet Street is a renowned street in London, distinguished for its rich historical connections to the newspaper industry, which has played a significant role in shaping the city's journalistic landscape. The street is emblematic of London's literary and media heritage, often celebrated in literature, including its depiction in Sir Arthur Conan Doyle's Sherlock Holmes stories, where it serves as part of Holmes's stroll through the city.\n\nIn addition to its historical significance, Fleet Street a..."}, {"id": "WOOLWICH STATION", "label": "WOOLWICH STATION", "type": "GEO", "degree": 4, "frequency": 2, "description": "Woolwich Station serves as a significant setting in the investigative narrative involving Holmes and Watson. It is the site where the famous duo arrives by train to pursue their inquiries related to a particular case. This location not only facilitates their journey but also plays a crucial role in the unfolding mystery. \n\nAdditionally, Woolwich Station holds importance due to an event that occurred there: the ticket clerk reported seeing Cadogan West on Monday night. This sighting is pertinent..."}, {"id": "BRUCE-PARTINGTON SUBMARINE", "label": "BRUCE-PARTINGTON SUBMARINE", "type": "EVENT", "degree": 4, "frequency": 2, "description": "The Bruce-Partington submarine is a significant military engineering project developed by the government, recognized for its advanced technology and sophisticated design. This submarine has garnered attention due to the highly classified nature of its schematics, which are safeguarded to prevent unauthorized access. However, recent events have raised concerns, as plans for the Bruce-Partington submarine have reportedly gone missing. The disappearance of these plans poses a potential risk, as th..."}, {"id": "ADMIRALTY", "label": "ADMIRALTY", "type": "ORGANIZATION", "degree": 3, "frequency": 2, "description": "The Admiralty serves as a pivotal authority in maritime matters and is referenced in connection with significant historical naval events. It is notably mentioned in relation to the Bruce-Partington submarine, where important drawings associated with the submarine are crucial to an ongoing investigation. This implies the Admiralty's role in not only military and naval operations but also in the preservation and analysis of related artifacts and information.\n\nAdditionally, the Admiralty is linked..."}, {"id": "THE OFFICE", "label": "THE OFFICE", "type": "ORGANIZATION", "degree": 3, "frequency": 1, "description": "The office is the government office from which important papers were stolen, and it was efficient before the incidents occurred."}, {"id": "THEATRE", "label": "THEATRE", "type": "EVENT", "degree": 2, "frequency": 4, "description": "The theatre serves as a significant event location within the narrative, primarily associated with the character Cadogan West. It is noted that Cadogan West had taken tickets for an evening at the theatre with his fiancée prior to his mysterious disappearance. This setting is not only a physical place but also represents a social event in the story, highlighting the planned outing that ultimately became intertwined with Cadogan West's unexpected involvement in the unfolding case.\n\nIn addition t..."}, {"id": "LONG VACATION", "label": "LONG VACATION", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The long vacation is the period during which the narrator works on experiments in organic chemistry."}, {"id": "HAMSTEAD", "label": "HAMSTEAD", "type": "GEO", "degree": 1, "frequency": 1, "description": "Hamstead is a location in London where Charles Augustus Milverton has his residence, Appledore Towers."}, {"id": "PARLIAMENT", "label": "PARLIAMENT", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Parliament is a legislative body that had recently concluded its session, impacting various activities in London."}, {"id": "HEAD-KEEPER HUDSON", "label": "HEAD-KEEPER HUDSON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Head-keeper Hudson is mentioned in the message related to the supply of game for London, indicating an occupation connected to preservation efforts."}, {"id": "MR. SIDNEY JOHNSON", "label": "MR. SIDNEY JOHNSON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mr. Sidney Johnson is the senior clerk and draughtsman and a key figure involved in the handling of the plans."}, {"id": "ALDGATE", "label": "ALDGATE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Aldgate is where the body of Cadogan West was found after it had been thrown out of the compartment."}, {"id": "CHESTERFIELD", "label": "CHESTERFIELD", "type": "GEO", "degree": 1, "frequency": 1, "description": "Chesterfield is a town where the prisoner's father worked as a schoolmaster, providing education to many."}, {"id": "COLONEL VALENTINE", "label": "COLONEL VALENTINE", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Colonel Valentine is the brother of Sir James Walter, characterized by his distress over his brother's death."}, {"id": "SCANDAL", "label": "SCANDAL", "type": "EVENT", "degree": 1, "frequency": 1, "description": "A scandal related to Sir James Walter is mentioned, which impacted his reputation and well-being."}, {"id": "SYDNEY JOHNSON", "label": "SYDNEY JOHNSON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Sidney Johnson is the senior clerk who expresses distress over the disorder at the office following the chief's death and the theft of papers."}, {"id": "OCTOBER", "label": "OCTOBER", "type": "EVENT", "degree": 1, "frequency": 1, "description": "October is the month described in the text as having close, rainy weather during which the events of the story unfold."}, {"id": "VICTORIAN EPOCH", "label": "VICTORIAN EPOCH", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The Victorian epoch refers to the period of Queen Victoria's reign from 1837 to 1901, characterized by notable developments in arts, culture, and industry within the West End of London."}], "edges": [{"source": "CADOGAN WEST", "target": "LONDON", "weight": 17.0, "description": "Cadogan West is a central figure in a mysterious case that unfolded in London. His actions, which reportedly involved an attempt to sell stolen plans, were the catalyst that brought him to the city. This endeavor is significant as it led to suspicions surrounding his tragic demise. Cadogan West is suspected to have been murdered following his efforts to negotiate the sale of these plans, intensifying the intrigue surrounding his activities in London.\n\nThe circumstances surrounding Cadogan West'..."}, {"source": "SIR JAMES WALTER", "target": "CADOGAN WEST", "weight": 12.0, "description": "Sir James Walter is a significant figure in the investigation surrounding Cadogan West, who is suspected of involvement in murder. Walter possesses keys that grant access to important documents pertinent to the case, establishing a consequential link between him and the allegations facing West. The connection between Sir James Walter and Cadogan West underscores the complexities of the investigation, as both individuals are intertwined in the narrative of the case. Walter's access to crucial ev..."}, {"source": "CADOGAN WEST", "target": "ALDGATE", "weight": 9.0, "description": "Cadogan West's body was found in Aldgate, connecting him to the events surrounding the theft"}, {"source": "BRUCE-PARTINGTON SUBMARINE", "target": "ADMIRALTY", "weight": 9.0, "description": "The Bruce-Partington submarine project is directly overseen by the Admiralty, indicating a significant relationship with ongoing investigations."}, {"source": "CADOGAN WEST", "target": "BRUCE-PARTINGTON SUBMARINE", "weight": 9.0, "description": "Cadogan West's involvement with the plans of the Bruce-Partington submarine is central to the case"}, {"source": "LONDON", "target": "FLEET STREET", "weight": 8.0, "description": "Fleet Street is a significant area within London that is part of the bustling life observed by Holmes and Watson."}, {"source": "CADOGAN WEST", "target": "WOOLWICH STATION", "weight": 8.0, "description": "Cadogan West was seen at Woolwich Station on the night in question, indicating he was present at the scene relevant to the investigation."}, {"source": "SIR JAMES WALTER", "target": "COLONEL VALENTINE", "weight": 8.0, "description": "Colonel Valentine is the brother of the deceased Sir James Walter, mourning his loss."}, {"source": "CADOGAN WEST", "target": "THEATRE", "weight": 7.0, "description": "Cadogan West was a notable individual who attended the theatre shortly before he went missing. He had purchased tickets for the theatre, indicating that he was looking forward to the event. Eyewitnesses reported seeing Cadogan West accompanied by his fiancée as they made their way to the theatre. This appearance marked the last confirmed sighting of him, suggesting that the theatre outing played a significant role in the timeline surrounding his disappearance. The circumstances of his vanishing..."}, {"source": "CADOGAN WEST", "target": "ADMIRALTY", "weight": 7.0, "description": "Cadogan West is suspected of having stolen papers related to the Bruce-Partington submarine project, which involves the Admiralty."}, {"source": "CADOGAN WEST", "target": "THE OFFICE", "weight": 7.0, "description": "The situation regarding Cadogan West relates to the conditions at the office following the theft, indicating possible involvement in corruption or wrongdoing"}, {"source": "SYDNEY JOHNSON", "target": "THE OFFICE", "weight": 7.0, "description": "Sidney Johnson is the senior clerk at the office, which has been thrown into disarray due to the events surrounding the chief's death and paper theft"}, {"source": "SIR JAMES WALTER", "target": "SCANDAL", "weight": 6.0, "description": "The scandal related to Sir James Walter is suggested to have contributed to his death."}, {"source": "HAMSTEAD", "target": "LONDON", "weight": 6.0, "description": "Hamstead is a location within London, specifically the area where Appledore Towers is located"}, {"source": "PARLIAMENT", "target": "LONDON", "weight": 6.0, "description": "The functioning of Parliament directly influences the activities and people in London."}, {"source": "MR. SIDNEY JOHNSON", "target": "CADOGAN WEST", "weight": 6.0, "description": "Mr. Sidney Johnson was responsible for locking up the plans that Cadogan West later took"}, {"source": "SIR JAMES WALTER", "target": "BRUCE-PARTINGTON SUBMARINE", "weight": 6.0, "description": "Sir James Walter is the guardian of the plans for the Bruce-Partington submarine"}, {"source": "WOOLWICH STATION", "target": "LONDON", "weight": 5.0, "description": "Woolwich Station is the departure point for West's journey to London, relevant in the timeline of the investigation."}, {"source": "OCTOBER", "target": "LONDON", "weight": 5.0, "description": "The events described in October are specifically set in London, linking the time to the geographic location."}, {"source": "LONDON", "target": "VICTORIAN EPOCH", "weight": 5.0, "description": "London was a prominent city during the Victorian epoch, significantly influencing its culture and architecture."}, {"source": "CHESTERFIELD", "target": "LONDON", "weight": 4.0, "description": "The prisoner transitioned from education in Chesterfield to a life of reporting and begging in London"}, {"source": "SIR JAMES WALTER", "target": "LONDON", "weight": 1.0, "description": "Sir James Walter traveled from Woolwich to London, influencing the timeline related to the missing submarine plans"}, {"source": "LONG VACATION", "target": "LONDON", "weight": 1.0, "description": "The long vacation is when the narrator is in London, reflecting his absence from Donnithorpe"}, {"source": "HEAD-KEEPER HUDSON", "target": "LONDON", "weight": 1.0, "description": "Head-keeper Hudson is involved with the game supply that affects London, linking his role to the capital city"}, {"source": "BRUCE-PARTINGTON SUBMARINE", "target": "CADOGAN WEST", "weight": 1.0, "description": "The importance of stolen drawings related to the Bruce-Partington submarine ties Cadogan West to the project and its potential implications."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

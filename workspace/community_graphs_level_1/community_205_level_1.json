@@ -1,0 +1,119 @@
+{
+  "community": 205,
+  "level": 1,
+  "parent": 20,
+  "size": 8,
+  "title": "Liverpool and Key Characters in Contemporary Investigations",
+  "summary": "The community surrounding Liverpool comprises significant entities intertwined with personal relationships, criminal investigations, and cultural connections evidenced through various events and narratives. Central figures, such as Jim Browner and Baron Adelbert Gruner, illustrate the complexity of relationships affected by personal struggles and broader implications of their actions and associations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LIVERPOOL",
+      "label": "LIVERPOOL",
+      "type": "GEO",
+      "degree": 9,
+      "frequency": 11,
+      "description": "Liverpool is a city in England noted for its significant associations with Miss Cushing's family, particularly her sister Sarah's relations, highlighting important familial connections. The city serves as a backdrop for various events and investigations, notably featuring in the narrative surrounding Jim Browner, a steward suspected of criminal involvement. Browner's ties to Liverpool are further emphasized as it is a place where he was once close to Sarah Cushing and potentially sent a packet ..."
+    },
+    {
+      "id": "JIM BROWNER",
+      "label": "JIM BROWNER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Jim Browner is a complex individual notable for his connections and struggles. He is the brother-in-law of Miss Cushing, indicating a familial relationship that may influence personal dynamics, particularly considering his ongoing battle with alcohol issues. These struggles have reportedly affected his family relations, suggesting a strained environment as a result of his dependency.\n\nProfessionally, Jim Browner serves as the steward of a boat in Liverpool, a role that places him in a maritime ..."
+    },
+    {
+      "id": "BARON ADELERT GRUNER",
+      "label": "BARON ADELERT GRUNER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Baron Adelbert Gruner is an individual with important financial business in the States and is engaged to Miss Violet de Merville."
+    },
+    {
+      "id": "CUNARD BOAT RURITANIA",
+      "label": "CUNARD BOAT RURITANIA",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Cunard boat Ruritania is a passenger ship that started from Liverpool carrying Baron Adelbert Gruner."
+    },
+    {
+      "id": "LONDON LIBRARY",
+      "label": "LONDON LIBRARY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The London Library is a resource center where the narrator consulted a sublibrarian for studies on Chinese pottery."
+    },
+    {
+      "id": "MISS VIOLET DE MERVILLE",
+      "label": "MISS VIOLET DE MERVILLE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Miss Violet de Merville is the only daughter of a prominent family and is engaged to Baron Adelbert Gruner."
+    },
+    {
+      "id": "MING DYNASTY",
+      "label": "MING DYNASTY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Ming dynasty refers to the historical period noted for its exquisite pottery, including the delicate egg-shell pottery mentioned."
+    },
+    {
+      "id": "YELLOW BOX",
+      "label": "YELLOW BOX",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The yellow box is a significant item discovered during the investigation that contains peculiar contents, which are pertinent to the case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BARON ADELERT GRUNER",
+      "target": "MISS VIOLET DE MERVILLE",
+      "weight": 8.0,
+      "description": "Baron Adelbert Gruner is engaged to Miss Violet de Merville"
+    },
+    {
+      "source": "CUNARD BOAT RURITANIA",
+      "target": "BARON ADELERT GRUNER",
+      "weight": 7.0,
+      "description": "Baron Adelbert Gruner is a passenger on the Cunard boat Ruritania"
+    },
+    {
+      "source": "LIVERPOOL",
+      "target": "CUNARD BOAT RURITANIA",
+      "weight": 6.0,
+      "description": "The Cunard boat Ruritania departs from Liverpool"
+    },
+    {
+      "source": "LONDON LIBRARY",
+      "target": "BARON ADELERT GRUNER",
+      "weight": 4.0,
+      "description": "Holmes arranges for Watson to interact with Baron Gruner, indicating the library's role in the narrative"
+    },
+    {
+      "source": "JIM BROWNER",
+      "target": "LIVERPOOL",
+      "weight": 4.0,
+      "description": "Jim Browner is associated with a boat from Liverpool, indicating a connection to the location"
+    },
+    {
+      "source": "MING DYNASTY",
+      "target": "LONDON LIBRARY",
+      "weight": 1.0,
+      "description": "The London Library is where Watson learns about Ming dynasty pottery, linking it to the historical context"
+    },
+    {
+      "source": "JIM BROWNER",
+      "target": "YELLOW BOX",
+      "weight": 1.0,
+      "description": "Holmes suspects the contents of the yellow box could be related to Jim Browner's actions"
+    }
+  ]
+}

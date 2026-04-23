@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BURGLARY">
+      <data key="d0">BURGLARY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">18</data>
+      <data key="d3">7</data>
+      <data key="d4">The entity "BURGLARY" encompasses various incidents and themes related to theft, deceit, and the ensuing investigations. One notable occurrence involved a burglary at a diplomat's residence, characterized by a possible nocturnal break-in through a window. This event highlights the clandestine nature of such crimes, setting a tone of intrigue and tension.
+
+Additionally, another significant burglary incident transpired at Mr. Acton's home, where an attempted theft not only involved plans to steal...</data>
+    </node>
+    <node id="CUNNINGHAM FAMILY">
+      <data key="d0">CUNNINGHAM FAMILY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cunningham family consists of the father and son who were involved in the attempted murder and the subsequent events regarding the burglary case.</data>
+    </node>
+    <node id="KITCHEN DOOR">
+      <data key="d0">KITCHEN DOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The kitchen door is a point of entry in the house that may have been used by Arthur or the maid during the events leading to the accusation.</data>
+    </node>
+    <node id="ACTON">
+      <data key="d0">ACTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Acton is described as one of the county magnates whose house was broken into, leading to discussions about a local crime.</data>
+    </node>
+    <node id="INSPECTOR FORRESTER">
+      <data key="d0">INSPECTOR FORRESTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Forrester is the official investigating the murder of William Kirwan.</data>
+    </node>
+    <node id="TRADES-PEOPLE DOOR">
+      <data key="d0">TRADES-PEOPLE DOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The side entrance for trades-people was locked at night, presenting another potential entry point for the burglar.</data>
+    </node>
+    <node id="REWARD">
+      <data key="d0">REWARD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A reward is offered for information about the burglar, playing a significant role in the investigation process.</data>
+    </node>
+    <node id="ACTON'S">
+      <data key="d0">ACTON'S</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Acton's residence is the location targeted during the burglary, which plays a significant role in the overall investigation.</data>
+    </node>
+    <edge source="BURGLARY" target="CUNNINGHAM FAMILY">
+      <data key="d5">9.0</data>
+      <data key="d6">The Cunningham family was directly linked to the burglary incident; their involvement in criminal activity was central to the case</data>
+    </edge>
+    <edge source="BURGLARY" target="ACTON'S">
+      <data key="d5">9.0</data>
+      <data key="d6">The burglary aimed to access Mr. Acton's property, thus linking the event directly to the targeted location</data>
+    </edge>
+    <edge source="BURGLARY" target="INSPECTOR FORRESTER">
+      <data key="d5">7.0</data>
+      <data key="d6">Inspector Forrester is investigating the burglary incident which resulted in the murder</data>
+    </edge>
+    <edge source="BURGLARY" target="TRADES-PEOPLE DOOR">
+      <data key="d5">1.0</data>
+      <data key="d6">The trades-people door is relevant as a potential access point for the burglary, indicating a detail in the investigation.</data>
+    </edge>
+    <edge source="BURGLARY" target="ACTON">
+      <data key="d5">1.0</data>
+      <data key="d6">The burglary at Cunningham's estate resembles the recent burglary that occurred at Acton's estate</data>
+    </edge>
+    <edge source="BURGLARY" target="REWARD">
+      <data key="d5">1.0</data>
+      <data key="d6">The reward is linked to the burglary, representing a direct incentive for information regarding the crime</data>
+    </edge>
+    <edge source="CUNNINGHAM FAMILY" target="KITCHEN DOOR">
+      <data key="d5">5.0</data>
+      <data key="d6">The kitchen door marks the entry point related to the Cunningham family joining the investigation and the crucial events unfolding</data>
+    </edge>
+  </graph>
+</graphml>

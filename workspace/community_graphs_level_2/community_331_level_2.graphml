@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LEONARDO">
+      <data key="d0">LEONARDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Leonardo is a complex individual characterized by his multifaceted life and relationships. He is primarily known for his passionate love affair with Eugenia Ronder, which led to significant emotional turmoil for her, ultimately prompting discussions about his fate. This involvement in her life is marked not only by romance but also by darker undertones, as he is entangled in plans regarding the death of Eugenia's husband.
+
+In addition to his tumultuous personal life, Leonardo is also portrayed ...</data>
+    </node>
+    <node id="CAMP">
+      <data key="d0">CAMP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The camp is the location where the tragic incident involving Ronder and Mrs. Ronder took place.</data>
+    </node>
+    <node id="EUGENIA RONDER">
+      <data key="d0">EUGENIA RONDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Eugenia Ronder is a woman who suffered from the abusive relationship with her husband and is involved in a tragic love story with Leonardo.</data>
+    </node>
+    <node id="CIRCUS">
+      <data key="d0">CIRCUS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A circus event that Sally attended the night before losing her wedding ring.</data>
+    </node>
+    <node id="CAGE">
+      <data key="d0">CAGE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The cage was where the lion was contained before it escaped and attacked Ronder and Mrs. Ronder.</data>
+    </node>
+    <node id="EDMUNDS">
+      <data key="d0">EDMUNDS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Edmunds is a young constable from Berkshire who was involved in the investigation of the incident.</data>
+    </node>
+    <node id="JIMMY GRIGGS">
+      <data key="d0">JIMMY GRIGGS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jimmy Griggs is the clown in Eugenia's show who tries to hold things together during difficult times.</data>
+    </node>
+    <node id="MARGATE">
+      <data key="d0">MARGATE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Margate is the location where Leonardo was drowned while bathing.</data>
+    </node>
+    <edge source="LEONARDO" target="EUGENIA RONDER">
+      <data key="d5">8.0</data>
+      <data key="d6">Eugenia Ronder and Leonardo share a deep, passionate love that leads them to plan the death of her abusive husband.</data>
+    </edge>
+    <edge source="LEONARDO" target="MARGATE">
+      <data key="d5">7.0</data>
+      <data key="d6">Leonardo's fate was tragically sealed when he drowned in Margate</data>
+    </edge>
+    <edge source="LEONARDO" target="CIRCUS">
+      <data key="d5">6.0</data>
+      <data key="d6">Leonardo is part of the circus, which is an organization where performances and acts take place, including his acrobatics</data>
+    </edge>
+    <edge source="LEONARDO" target="CAMP">
+      <data key="d5">5.0</data>
+      <data key="d6">Leonardo is present in the camp during the events leading up to the attack by the lion.</data>
+    </edge>
+    <edge source="CAMP" target="EUGENIA RONDER">
+      <data key="d5">7.0</data>
+      <data key="d6">Eugenia Ronder is involved in the tragic events at the camp, including the death of her husband and the lion attack.</data>
+    </edge>
+    <edge source="CAMP" target="EDMUNDS">
+      <data key="d5">5.0</data>
+      <data key="d6">Edmunds investigated the incident at the camp where Ronder and Mrs. Ronder were attacked</data>
+    </edge>
+    <edge source="EUGENIA RONDER" target="JIMMY GRIGGS">
+      <data key="d5">1.0</data>
+      <data key="d6">Eugenia Ronder and Jimmy Griggs are part of the same show, and Jimmy tries to support her in difficult times.</data>
+    </edge>
+    <edge source="CAGE" target="EDMUNDS">
+      <data key="d5">1.0</data>
+      <data key="d6">Edmunds looked into how the lion got loose from the cage, which led to the attack</data>
+    </edge>
+  </graph>
+</graphml>

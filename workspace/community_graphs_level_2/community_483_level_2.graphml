@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MORMONS">
+      <data key="d0">MORMONS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">The Mormons, officially known as the Church of Jesus Christ of Latter-day Saints, are a religious group founded by Joseph Smith in the early 19th century. This community is recognized for its distinctive beliefs and practices, which include a strong emphasis on family, community living, and adherence to their customs, particularly regarding marriage. 
+
+One notable figure associated with the Mormons is John Ferrier, who, along with his companions, is part of this religious group. The Mormons pla...</data>
+    </node>
+    <node id="SALT LAKE CITY">
+      <data key="d0">SALT LAKE CITY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">7</data>
+      <data key="d4">Salt Lake City is a significant location in the narrative connected to key figures such as John Ferrier and Jefferson Hope. Situated in Utah, it is recognized as a major city from which various pursuits and events unfold.
+
+Historically, Salt Lake City serves as the backdrop for John Ferrier, who rose to prominence as the richest farmer in the area, contributing to the city’s settlement and development. It is here that his wealth and influence were established, marking Salt Lake City as a pivota...</data>
+    </node>
+    <node id="BRIGHAM YOUNG">
+      <data key="d0">BRIGHAM YOUNG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Brigham Young was a prominent leader of the Mormon Church, often referred to as the chief of the Mormons. He succeeded Joseph Smith, the founder of the church, following Smith's assassination in 1844. Young is best known for his significant role in the migration of the Mormon community to Utah, where he played a crucial part in establishing Salt Lake City and promoting settlement in the region. His leadership not only provided a sense of direction for the nascent church after a tumultuous perio...</data>
+    </node>
+    <node id="JOSEPH SMITH">
+      <data key="d0">JOSEPH SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Joseph Smith is the founder of the Mormon religion, known for receiving revelations and establishing the church.</data>
+    </node>
+    <node id="ZION">
+      <data key="d0">ZION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Zion is a term used by Mormons to refer to the ideal, promised land where they planned to settle.</data>
+    </node>
+    <node id="WILDERNESS">
+      <data key="d0">WILDERNESS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The wilderness signifies the challenging environment the Mormons had to traverse during their journey to Zion.</data>
+    </node>
+    <edge source="MORMONS" target="JOSEPH SMITH">
+      <data key="d5">9.0</data>
+      <data key="d6">Joseph Smith is the founder and prophet of the Mormon Church, leading its formation</data>
+    </edge>
+    <edge source="MORMONS" target="BRIGHAM YOUNG">
+      <data key="d5">8.0</data>
+      <data key="d6">Brigham Young is a leader of the Mormons who led them to the settlement in Utah</data>
+    </edge>
+    <edge source="MORMONS" target="WILDERNESS">
+      <data key="d5">8.0</data>
+      <data key="d6">The Mormons traversed the wilderness as part of their difficult journey to reach Zion</data>
+    </edge>
+    <edge source="MORMONS" target="SALT LAKE CITY">
+      <data key="d5">7.0</data>
+      <data key="d6">The Mormons established the settlement in and around Salt Lake City, contributing to its development</data>
+    </edge>
+    <edge source="MORMONS" target="ZION">
+      <data key="d5">1.0</data>
+      <data key="d6">Zion represents the ultimate goal for Mormons, where they envisioned their community flourishing</data>
+    </edge>
+    <edge source="BRIGHAM YOUNG" target="JOSEPH SMITH">
+      <data key="d5">8.0</data>
+      <data key="d6">Brigham Young succeeded Joseph Smith as the leader of the Mormons after Smith's death</data>
+    </edge>
+  </graph>
+</graphml>

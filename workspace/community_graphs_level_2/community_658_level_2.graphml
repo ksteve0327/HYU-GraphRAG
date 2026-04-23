@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. NEIL GIBSON">
+      <data key="d0">MR. NEIL GIBSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Neil Gibson is a significant figure deeply intertwined with the ongoing narrative surrounding the case and Miss Dunbar. He is a millionaire who is notably recognized for his violent tendencies, which raises concerns about his character and intentions. Furthermore, he possesses an extensive collection of firearms, underscoring a potentially menacing aspect to his persona.
+
+In addition to his financial status and controversial disposition, Mr. Neil Gibson</data>
+    </node>
+    <node id="ALARM">
+      <data key="d0">ALARM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">The term "ALARM" encompasses multiple significant events relating to various tragic occurrences and critical discoveries. First and foremost, it references the immediate reaction following the discovery of Mrs. Gibson's death, which incited a swift rush to the scene to ascertain the circumstances surrounding her demise. This alarming discovery not only marked a pivotal moment of tragedy but also set the stage for a subsequent investigation into the factors leading to her death.
+
+Additionally, t...</data>
+    </node>
+    <node id="STONE LEDGE">
+      <data key="d0">STONE LEDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The stone ledge of the bridge is a significant location where observations related to the case are made.</data>
+    </node>
+    <node id="MR. BATES">
+      <data key="d0">MR. BATES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Bates is an employee of Mr. Neil Gibson who expresses dislike for his employer's violent nature.</data>
+    </node>
+    <node id="FIREARMS COLLECTION">
+      <data key="d0">FIREARMS COLLECTION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Neil Gibson has accumulated a formidable collection of firearms reflecting his adventurous and violent lifestyle.</data>
+    </node>
+    <edge source="MR. NEIL GIBSON" target="MR. BATES">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Bates works for Mr. Neil Gibson and has a strong dislike for him due to Gibson's violent nature</data>
+    </edge>
+    <edge source="MR. NEIL GIBSON" target="ALARM">
+      <data key="d5">7.0</data>
+      <data key="d6">The alarm relates to a tragic event involving Mr. Gibson, initiating the investigation</data>
+    </edge>
+    <edge source="MR. NEIL GIBSON" target="STONE LEDGE">
+      <data key="d5">5.0</data>
+      <data key="d6">The stone ledge of the bridge is critically examined for evidence related to Mr. Gibson's case</data>
+    </edge>
+    <edge source="MR. NEIL GIBSON" target="FIREARMS COLLECTION">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Gibson possesses a large collection of firearms, indicating his violent nature</data>
+    </edge>
+  </graph>
+</graphml>

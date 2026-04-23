@@ -1,0 +1,253 @@
+{
+  "community": 226,
+  "level": 1,
+  "parent": 24,
+  "size": 15,
+  "title": "Investigation of Mr. Garcia's Murder Community",
+  "summary": "This community centers around the investigation of Mr. Garcia's murder, involving key figures like Inspector Gregson and Sherlock Holmes, alongside several individuals linked to the case such as Mr. Scott Eccles and the cook. The relationships among these entities are critical for understanding the dynamics of the investigation and the various impacts on the surrounding community.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "INSPECTOR GREGSON",
+      "label": "INSPECTOR GREGSON",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 4,
+      "description": "Inspector Gregson is a capable and energetic officer from Scotland Yard, known for his gallant approach to investigations. As a police inspector, he plays a crucial role in law enforcement, particularly in the ongoing investigation into the circumstances surrounding Mr. Garcia's death. Inspector Gregson's investigative skills have gained him recognition, making him a valuable collaborator with renowned detective Sherlock Holmes. In this specific case, Mycroft Holmes intends to reach out to Insp..."
+    },
+    {
+      "id": "INSPECTOR BAYNES",
+      "label": "INSPECTOR BAYNES",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Inspector Baynes is a pivotal character who serves as a colleague to Inspector Gregson within the investigative team. He is a dedicated detective who actively collaborates with Sherlock Holmes and Dr. John Watson during their inquiries, particularly involved in a significant case that revolves around the murder of Mr. Garcia. Baynes is not only a law enforcement officer but also a nuanced investigator marked by his own distinctive investigative techniques.\n\nCharacterized by his astuteness, Insp..."
+    },
+    {
+      "id": "MR. GARCIA",
+      "label": "MR. GARCIA",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Mr. Garcia is the deceased individual whose murder is currently under investigation. He was found dead on Oxshott Common, a discovery that has prompted a thorough police inquiry into the circumstances surrounding his death. The investigation seeks to uncover details about the events leading to Mr. Garcia's demise and any potential suspects involved in the case. His death has raised significant concerns within the community, as authorities work diligently to bring clarity to this tragic incident."
+    },
+    {
+      "id": "JOHN SCOTT ECCLES",
+      "label": "JOHN SCOTT ECCLES",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "John Scott Eccles is a client seeking advice from Sherlock Holmes regarding his involvement in a potential murder investigation."
+    },
+    {
+      "id": "THE COOK",
+      "label": "THE COOK",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The cook associated with Mr. Garcia's household is characterized by a notable and remarkable appearance. This individual was present in the house during a critical incident involving a commotion between Colonel and Mrs. Barclay. Following the altercation, the cook is suspected of fleeing the scene, raising questions about their potential involvement in the events that transpired. This combination of traits and actions positions the cook as a significant figure within the context of the incident..."
+    },
+    {
+      "id": "MELAS",
+      "label": "MELAS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Melas is a character mentioned in relation to being terrorized and possibly in need of rescue in the story."
+    },
+    {
+      "id": "CARBON MONOXIDE POISONING",
+      "label": "CARBON MONOXIDE POISONING",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Carbon monoxide poisoning occurs when Holmes and the others encounter a dangerous atmosphere in the apartment."
+    },
+    {
+      "id": "POISONOUS EXHALATION",
+      "label": "POISONOUS EXHALATION",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Poisonous exhalation is an incident in the narrative that poses a danger to Holmes and the inspector when they investigate the apartment."
+    },
+    {
+      "id": "MR. SCOTT ECCLES",
+      "label": "MR. SCOTT ECCLES",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Scott Eccles is a character involved in the investigation of Mr. Garcia's death, who was expected to meet him on the night of the incident."
+    },
+    {
+      "id": "THE MYRTLES",
+      "label": "THE MYRTLES",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Myrtles is described as a large, dark house where important events in the narrative take place."
+    },
+    {
+      "id": "MELVILLE",
+      "label": "MELVILLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Melville is a retired brewer and a friend of John Scott Eccles, who hosted him at his house in Kensington."
+    },
+    {
+      "id": "CONSTABLE WALTERS",
+      "label": "CONSTABLE WALTERS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Constable Walters is a police officer who pursued the fugitive connected to the Oxshott Mystery, highlighting his involvement in the case."
+    },
+    {
+      "id": "CONSTABLE DOWNING",
+      "label": "CONSTABLE DOWNING",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Constable Downing is a police officer who was involved in the capture of the suspect in the Oxshott Mystery."
+    },
+    {
+      "id": "THE SERVANT",
+      "label": "THE SERVANT",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The servant associated with Mr. Garcia is suspected of involvement in the murder as he fled on the same night Mr. Garcia was killed."
+    },
+    {
+      "id": "OXSHOTT COMMON",
+      "label": "OXSHOTT COMMON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oxshott Common is a location where Mr. Garcia was found dead, described as a lonely area nearly a mile from his home."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. GARCIA",
+      "target": "OXSHOTT COMMON",
+      "weight": 17.0,
+      "description": "Mr. Garcia was discovered deceased on Oxshott Common, creating a prominent geographical connection to the ongoing murder investigation. The circumstances surrounding his death have drawn immediate attention to the location, as it serves as a pivotal site in understanding the events leading up to and including the tragic incident. The confirmation of Mr. Garcia’s body being found at Oxshott Common firmly establishes the area as a critical component of the murder case, underscoring its relevance ..."
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "MR. GARCIA",
+      "weight": 9.0,
+      "description": "Inspector Gregson is investigating the death of Mr. Garcia, who was found dead under suspicious circumstances."
+    },
+    {
+      "source": "JOHN SCOTT ECCLES",
+      "target": "INSPECTOR GREGSON",
+      "weight": 9.0,
+      "description": "John Scott Eccles is questioned by Inspector Gregson as part of the investigation into Aloysius Garcia's death"
+    },
+    {
+      "source": "JOHN SCOTT ECCLES",
+      "target": "INSPECTOR BAYNES",
+      "weight": 9.0,
+      "description": "John Scott Eccles is questioned by Inspector Baynes alongside Inspector Gregson regarding the events leading to Garcia's death"
+    },
+    {
+      "source": "MR. SCOTT ECCLES",
+      "target": "MR. GARCIA",
+      "weight": 8.0,
+      "description": "Mr. Scott Eccles had an appointment with Mr. Garcia on the night of his death, indicated by the letter found in Garcia's pocket."
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "CARBON MONOXIDE POISONING",
+      "weight": 8.0,
+      "description": "Gregson also faces the threat of carbon monoxide poisoning in the apartment"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "POISONOUS EXHALATION",
+      "weight": 8.0,
+      "description": "Inspector Gregson is present and affected by the poisonous exhalation during the investigation"
+    },
+    {
+      "source": "INSPECTOR BAYNES",
+      "target": "MR. GARCIA",
+      "weight": 8.0,
+      "description": "Inspector Baynes is investigating the murder of Mr. Garcia, making a direct connection between the two"
+    },
+    {
+      "source": "THE COOK",
+      "target": "MR. GARCIA",
+      "weight": 7.0,
+      "description": "The cook fled after Mr. Garcia's murder, suggesting his potential involvement in the crime"
+    },
+    {
+      "source": "THE SERVANT",
+      "target": "MR. GARCIA",
+      "weight": 7.0,
+      "description": "The servant's fleeing on the night of Mr. Garcia's murder suggests potential participation in the crime"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "MELAS",
+      "weight": 6.0,
+      "description": "Gregson is part of the investigation involving Melas"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "MR. SCOTT ECCLES",
+      "weight": 6.0,
+      "description": "Inspector Gregson and Mr. Scott Eccles are connected through the investigation concerning Mr. Garcia's death."
+    },
+    {
+      "source": "MELVILLE",
+      "target": "JOHN SCOTT ECCLES",
+      "weight": 6.0,
+      "description": "Melville is a friend of John Scott Eccles, having hosted him and introduced him to Aloysius Garcia"
+    },
+    {
+      "source": "INSPECTOR BAYNES",
+      "target": "CONSTABLE WALTERS",
+      "weight": 6.0,
+      "description": "Inspector Baynes directed the investigation which involved Constable Walters pursuing the suspect related to the Oxshott Mystery"
+    },
+    {
+      "source": "INSPECTOR BAYNES",
+      "target": "CONSTABLE DOWNING",
+      "weight": 6.0,
+      "description": "Inspector Baynes oversaw the investigation efforts that led to Constable Downing capturing the suspect"
+    },
+    {
+      "source": "INSPECTOR GREGSON",
+      "target": "THE MYRTLES",
+      "weight": 6.0,
+      "description": "Gregson is investigating events happening at The Myrtles"
+    },
+    {
+      "source": "CONSTABLE WALTERS",
+      "target": "THE COOK",
+      "weight": 5.0,
+      "description": "Constable Walters pursued the cook after the murder of Mr. Garcia as part of the police investigation"
+    },
+    {
+      "source": "CONSTABLE DOWNING",
+      "target": "THE COOK",
+      "weight": 5.0,
+      "description": "Constable Downing was involved in capturing the cook, who is connected to the murder case"
+    },
+    {
+      "source": "MELAS",
+      "target": "POISONOUS EXHALATION",
+      "weight": 1.0,
+      "description": "Melas is potentially in danger because of the poisonous exhalation in the apartment"
+    },
+    {
+      "source": "MELAS",
+      "target": "CARBON MONOXIDE POISONING",
+      "weight": 1.0,
+      "description": "Melas is indirectly involved as the incident poses a threat to him, prompting Holmes to act"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "community": 297,
+  "level": 2,
+  "parent": 40,
+  "size": 11,
+  "title": "The Sherlock Holmes Community: Key Locations and Contributors",
+  "summary": "The community revolves around notable figures and locations integral to the Sherlock Holmes narratives, primarily centered on Baker Street and significant characters like John Clayton and Alexander Holder. Relationships among these entities illustrate a dynamic interplay of detective work, local engagement, and the maintenance of Victorian society's intrigue with crime and mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BAKER STREET",
+      "label": "BAKER STREET",
+      "type": "GEO",
+      "degree": 31,
+      "frequency": 63,
+      "description": "Baker Street is a renowned street in London, most famously known as the fictional residence of the legendary detective Sherlock Holmes. At 221b Baker Street, Holmes is depicted as conducting numerous investigations, making it a significant location in both detective fiction and the broader literary landscape. This iconic address serves not only as Holmes’s home but also as the operational base from which he and his companion, Dr. John Watson, embark on various cases.\n\nThe significance of Baker ..."
+    },
+    {
+      "id": "COOMBE TRACEY",
+      "label": "COOMBE TRACEY",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 9,
+      "description": "Coombe Tracey is a significant location in Devonshire that plays a pivotal role in the unfolding narrative involving a series of investigations. It serves as a central hub where various characters interact and devise plans related to the ongoing inquiry. Notably, Coombe Tracey is where the wagonette was instructed to return after dropping off Sherlock Holmes and his companions, underlining its importance as a point of arrival and departure for the characters involved.\n\nFurthermore, it is at Coo..."
+    },
+    {
+      "id": "OXFORD STREET",
+      "label": "OXFORD STREET",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Oxford Street is a prominent and renowned thoroughfare in London, celebrated primarily for its vibrant shopping scene. This iconic street serves as a vital location for various characters, including Sherlock Holmes, Dr. Watson, and Dr. Trevelyan, who traverse its length during their respective journeys. \n\nIn the narratives involving these characters, Oxford Street is not just a backdrop but an integral part of the storyline. It is depicted as a bustling area where onlookers frequently gather, s..."
+    },
+    {
+      "id": "REGENT STREET",
+      "label": "REGENT STREET",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Regent Street is a well-known and prominent shopping street in London, renowned for its cultural significance and vibrant atmosphere. It plays a vital role in various narratives, particularly in the context of an investigation involving the famous detective, Mr. Sherlock Holmes. \n\nIn the story, Regent Street serves as a key location where significant events unfold. Notably, it is where Mr. Sherlock Holmes, accompanied by a cabman, pursued two gentlemen, hinting at its centrality to the unfoldin..."
+    },
+    {
+      "id": "ALEXANDER HOLDER",
+      "label": "ALEXANDER HOLDER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Alexander Holder is the senior partner of Holder & Stevenson, a prominent banking firm in London, who is in a state of distress seeking help from Sherlock Holmes."
+    },
+    {
+      "id": "JOHN CLAYTON",
+      "label": "JOHN CLAYTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "John Clayton is a cabman who plays a significant role in assisting the famed detective Sherlock Holmes in his investigations. He provides valuable information regarding his cab and its operational use, which can be crucial in unraveling the details of a case. Specifically, John Clayton serves as a source of insight into Mr. Sherlock Holmes's activities during a particular investigation, offering details that can help piece together the narrative of the events. His contributions may not only she..."
+    },
+    {
+      "id": "CAMDEN HOUSE",
+      "label": "CAMDEN HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Camden House is a location in London that provides a view of Baker Street, where Holmes and Watson have their adventures."
+    },
+    {
+      "id": "CAFE ROYAL",
+      "label": "CAFE ROYAL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Cafe Royal is the establishment near Regent Street where the attackers escaped after assaulting Holmes."
+    },
+    {
+      "id": "FEBRUARY MORNING",
+      "label": "FEBRUARY MORNING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "This February morning sets the backdrop of the story as Alexander Holder arrives in a state of urgency to consult Holmes."
+    },
+    {
+      "id": "METROPOLITAN STATION",
+      "label": "METROPOLITAN STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Metropolitan Station is nearby Baker Street, used by Alexander Holder as a point of arrival before he walks to Baker Street to consult Sherlock Holmes."
+    },
+    {
+      "id": "TRAFALGAR SQUARE",
+      "label": "TRAFALGAR SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trafalgar Square is a public space in London where John Clayton picked up Mr. Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CAMDEN HOUSE",
+      "target": "BAKER STREET",
+      "weight": 7.0,
+      "description": "Camden House stands opposite Baker Street, allowing Holmes to observe their old quarters"
+    },
+    {
+      "source": "ALEXANDER HOLDER",
+      "target": "BAKER STREET",
+      "weight": 7.0,
+      "description": "Alexander Holder came to Baker Street to consult Sherlock Holmes about his troubles, establishing a direct relationship due to his visit"
+    },
+    {
+      "source": "JOHN CLAYTON",
+      "target": "REGENT STREET",
+      "weight": 6.0,
+      "description": "John Clayton followed two gentlemen down Regent Street under the instructions of Sherlock Holmes"
+    },
+    {
+      "source": "JOHN CLAYTON",
+      "target": "TRAFALGAR SQUARE",
+      "weight": 6.0,
+      "description": "John Clayton picked up Sherlock Holmes at Trafalgar Square for the cab ride"
+    },
+    {
+      "source": "JOHN CLAYTON",
+      "target": "BAKER STREET",
+      "weight": 6.0,
+      "description": "John Clayton and Sherlock Holmes followed the two gentlemen down Baker Street"
+    },
+    {
+      "source": "OXFORD STREET",
+      "target": "BAKER STREET",
+      "weight": 5.0,
+      "description": "Watson travels from Oxford Street to Baker Street, indicating a specific route in London"
+    },
+    {
+      "source": "BAKER STREET",
+      "target": "COOMBE TRACEY",
+      "weight": 5.0,
+      "description": "Reports from Baker Street provide crucial information to the narrator while they operate from Coombe Tracey."
+    },
+    {
+      "source": "ALEXANDER HOLDER",
+      "target": "METROPOLITAN STATION",
+      "weight": 4.0,
+      "description": "Alexander Holder arrived at Baker Street via the Metropolitan Station, indicating his journey to consult Holmes"
+    },
+    {
+      "source": "CAFE ROYAL",
+      "target": "REGENT STREET",
+      "weight": 1.0,
+      "description": "Cafe Royal is located near Regent Street, where the assailants escaped after attacking Sherlock Holmes"
+    },
+    {
+      "source": "FEBRUARY MORNING",
+      "target": "BAKER STREET",
+      "weight": 1.0,
+      "description": "The events occurring on that February morning lead to Alexander Holder’s visit to Baker Street, linking the setting to the action"
+    }
+  ]
+}

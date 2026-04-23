@@ -1,0 +1,161 @@
+{
+  "community": 165,
+  "level": 1,
+  "parent": 14,
+  "size": 11,
+  "title": "Holmesian Community of Investigation",
+  "summary": "The community revolves around key entities involved in various investigative narratives, primarily focusing on the Doctor, Hatherley, and Sherlock Holmes. The interconnected relationships among these entities highlight themes of medical ethics, personal conflict, and investigative collaboration, reflecting the complexities of crime-solving in a historical context.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "DOCTOR",
+      "label": "DOCTOR",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 9,
+      "description": "The Doctor is a multifaceted character who plays various roles within the context of the narrative. Primarily, he is depicted as a medical professional and a companion to the protagonist, often contributing to discussions that revolve around morality, redemption, and the urgency of certain situations, such as the health of a girl. His involvement in the story demonstrates not only his keen interest in the ongoing investigations but also his commitment to patient care, as he is noted to have dep..."
+    },
+    {
+      "id": "HATHERLEY",
+      "label": "HATHERLEY",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Hatherley is a significant character in the narrative, deeply intertwined with the unfolding events due to his personal stake in the situation. He possesses a history that allows him to recognize various locations based on his past experiences, particularly those related to criminal activities. This background adds depth to his character and informs his perspectives on the cases at hand.\n\nIn addition to his keen observational skills, Mr. Hatherley carries the burden of a severe injury, which di..."
+    },
+    {
+      "id": "RANCE",
+      "label": "RANCE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Rance is a character who plays a pivotal role in the examination of the forces and mysteries surrounding a criminal case. As a constable, he is entrusted with duties that require vigilance and attention to detail. His responsibilities often draw him away from rest, as evidenced by a recent incident where he was disturbed to provide a report on local events. This reflects his commitment to his role and the demands placed on him in the context of law enforcement. Rance's involvement underscores t..."
+    },
+    {
+      "id": "MATCH",
+      "label": "MATCH",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 4,
+      "description": "MATCH refers to several key elements in the narrative, each illustrating its significance through different characters and contexts. \n\nFirstly, a match serves as a tool for Sherlock Holmes in his methodical investigation, particularly highlighting his attention to detail as he examines a scratch. This illustrates Holmes' meticulous nature and his dedication to uncovering every possible clue related to the case at hand.\n\nIn another context, the match takes on a more practical role when used by M..."
+    },
+    {
+      "id": "AUDLEY COURT",
+      "label": "AUDLEY COURT",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Audley Court is a location recognized for its negative reputation, described as an unattractive locality marked by sordid dwellings. This description suggests that it is characterized by poor living conditions and a lack of appeal. Additionally, Audley Court serves as a point of interest for Constable John Rance, indicating that it may be a place of police activity or concern. While the area is largely seen in a negative light, the presence of a constable suggests that it is a site of law enfor..."
+    },
+    {
+      "id": "CABBIE",
+      "label": "CABBIE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The cabbie serves as the driver responsible for transporting Hatherley and the doctor to Baker Street for an important meeting with the renowned detective Sherlock Holmes. As the designated cabman, he plays a crucial role in the movement of key characters within the narrative. His presence is noted as he facilitates the journey, ensuring that Hatherley and the doctor reach their destination. This highlights the cabbie's position not just as a simple driver but as an integral part of the storyli..."
+    },
+    {
+      "id": "WHITE HART",
+      "label": "WHITE HART",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The White Hart is a location where a fight occurred around eleven o'clock at night."
+    },
+    {
+      "id": "WOUND",
+      "label": "WOUND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wound is a severe injury Hatherley sustained, described as being where his thumb used to be, requiring medical attention."
+    },
+    {
+      "id": "NORTHERN WEI DYNASTY",
+      "label": "NORTHERN WEI DYNASTY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Northern Wei dynasty is referenced as a historical period associated with ceramics, mentioned in the context of a questioning session between the Doctor and another character.</entity_description>"
+    },
+    {
+      "id": "SHOSO-IN",
+      "label": "SHOSO-IN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Shoso-in is mentioned as a location linked to the Emperor Shomu, it is relevant in the context of cultural and historical discussions about ceramics.</entity_description>"
+    },
+    {
+      "id": "MRS. TURNER",
+      "label": "MRS. TURNER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Turner is the landlady who provides food for the Doctor and the narrator."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HATHERLEY",
+      "target": "WOUND",
+      "weight": 8.0,
+      "description": "Hatherley’s wound is the central aspect of his distress and the reason for seeking help from Sherlock Holmes."
+    },
+    {
+      "source": "HATHERLEY",
+      "target": "DOCTOR",
+      "weight": 7.0,
+      "description": "The doctor treated Hatherley’s injuries after he sustained a serious wound."
+    },
+    {
+      "source": "RANCE",
+      "target": "DOCTOR",
+      "weight": 6.0,
+      "description": "Rance shares his observations and experiences with the Doctor during the investigation"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "MATCH",
+      "weight": 6.0,
+      "description": "The doctor’s concerns and urgency are connected to the upcoming match that the boy must play, which affects his ability to support the girl"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "MRS. TURNER",
+      "weight": 4.0,
+      "description": "The Doctor relies on Mrs. Turner for food service, indicating a relationship of dependency"
+    },
+    {
+      "source": "DOCTOR",
+      "target": "NORTHERN WEI DYNASTY",
+      "weight": 3.0,
+      "description": "The Doctor's knowledge of the Northern Wei dynasty is challenged by the Baron, indicating a connection based on expertise and historical inquiry."
+    },
+    {
+      "source": "RANCE",
+      "target": "WHITE HART",
+      "weight": 1.0,
+      "description": "Rance reported a fight that occurred at the White Hart"
+    },
+    {
+      "source": "CABBIE",
+      "target": "AUDLEY COURT",
+      "weight": 1.0,
+      "description": "The cabman brought the characters to Audley Court"
+    },
+    {
+      "source": "CABBIE",
+      "target": "HATHERLEY",
+      "weight": 1.0,
+      "description": "The cabbie transports Hatherley to Baker Street for his meeting with Sherlock Holmes."
+    },
+    {
+      "source": "DOCTOR",
+      "target": "SHOSO-IN",
+      "weight": 1.0,
+      "description": "The inquiry about Shoso-in by the Baron suggests a connection related to the Doctor's alleged expertise, highlighting the theme of connoisseurship."
+    }
+  ]
+}

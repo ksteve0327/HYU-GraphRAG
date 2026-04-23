@@ -1,0 +1,91 @@
+{
+  "community": 448,
+  "level": 2,
+  "parent": 151,
+  "size": 6,
+  "title": "Colonel Lysander Stark and Mr. Hatherley Intrigue",
+  "summary": "The community revolves around Colonel Lysander Stark, Mr. Hatherley, and their interactions involving a mix of mystery and danger. Key entities are connected through tense relationships tied to a missing person case and the potential for violence, showcasing a network of intrigue influenced by conflict and secrecy.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COLONEL LYSANDER STARK",
+      "label": "COLONEL LYSANDER STARK",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 4,
+      "description": "Colonel Lysander Stark is a complex character featured prominently in a narrative that revolves around a myriad of tense situations and intrigue. He is depicted as a thin man who approaches Mr. Hatherley, seeking his professional services for an undisclosed matter that necessitates a high degree of secrecy. This sets the stage for Stark's involvement in various mysterious events.\n\nIn the narrative, Colonel Stark is portrayed as actively pursuing another character with a weapon, indicating a hos..."
+    },
+    {
+      "id": "MR. HATHERLEY",
+      "label": "MR. HATHERLEY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Mr. Hatherley is a young bachelor and hydraulic engineer residing in London. Currently facing challenges in finding employment, he becomes the subject of interest for Colonel Stark, who approaches him for his expertise on a hydraulic press. Although Mr. Hatherley is somewhat unknown in his field, this opportunity could potentially elevate his career and bring him recognition in the engineering sector."
+    },
+    {
+      "id": "ELISE",
+      "label": "ELISE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Elise is a woman helping the protagonist escape from Colonel Stark's pursuit, pleading with Stark and displaying concern for the protagonist."
+    },
+    {
+      "id": "VENNER & MATHESON",
+      "label": "VENNER & MATHESON",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Venner & Matheson is a well-known firm located in Greenwich where Mr. Hatherley apprenticed for seven years."
+    },
+    {
+      "id": "FRIENDS",
+      "label": "FRIENDS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The friends are individuals who provided financial support to the main characters and are involved in the secret operation"
+    },
+    {
+      "id": "WEAPON",
+      "label": "WEAPON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The heavy weapon used by Colonel Stark to attack the protagonist during the escape represents physical danger."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. HATHERLEY",
+      "target": "COLONEL LYSANDER STARK",
+      "weight": 8.0,
+      "description": "Colonel Stark comes to Mr. Hatherley seeking professional assistance on a hydraulic machine while emphasizing the need for secrecy"
+    },
+    {
+      "source": "ELISE",
+      "target": "COLONEL LYSANDER STARK",
+      "weight": 8.0,
+      "description": "Elise is trying to prevent Colonel Stark from reaching the protagonist, indicating a protective relationship toward the protagonist"
+    },
+    {
+      "source": "MR. HATHERLEY",
+      "target": "FRIENDS",
+      "weight": 5.0,
+      "description": "The friends provided Mr. Hatherley with the opportunity to engage in the excavation of fuller's-earth"
+    },
+    {
+      "source": "MR. HATHERLEY",
+      "target": "VENNER & MATHESON",
+      "weight": 1.0,
+      "description": "Mr. Hatherley trained as an engineer at Venner & Matheson before starting his own practice"
+    },
+    {
+      "source": "COLONEL LYSANDER STARK",
+      "target": "WEAPON",
+      "weight": 1.0,
+      "description": "Colonel Stark uses the weapon in his pursuit of the protagonist, indicating a direct relationship of threat"
+    }
+  ]
+}

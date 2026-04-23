@@ -1,0 +1,49 @@
+{
+  "community": 545,
+  "level": 2,
+  "parent": 211,
+  "size": 3,
+  "title": "Blair Island and Its Inhabitants",
+  "summary": "The community comprises Blair Island, a penal settlement in the Andaman Islands, and its surrounding entities, including a prison and cannibal natives who pose a danger to the convicts. The relationships between these entities highlight the isolation and risks associated with this settlement.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BLAIR ISLAND",
+      "label": "BLAIR ISLAND",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Blair Island is a settlement in the Andamans where the narrator was sent."
+    },
+    {
+      "id": "PRISON",
+      "label": "PRISON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The prison is referenced as a consequence for those involved in the criminal activities discussed by McMurdo and McGinty."
+    },
+    {
+      "id": "CANNIBAL NATIVES",
+      "label": "CANNIBAL NATIVES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wild cannibal natives are local inhabitants surrounding the Andaman settlement who pose a danger to the convicts."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BLAIR ISLAND",
+      "target": "PRISON",
+      "weight": 5.0,
+      "description": "Blair Island serves as a penal settlement where the narrator is confined"
+    },
+    {
+      "source": "BLAIR ISLAND",
+      "target": "CANNIBAL NATIVES",
+      "weight": 1.0,
+      "description": "The cannibal natives are a threat to those living in Blair Island"
+    }
+  ]
+}

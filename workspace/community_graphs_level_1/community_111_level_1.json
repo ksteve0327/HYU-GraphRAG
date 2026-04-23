@@ -1,0 +1,49 @@
+{
+  "community": 111,
+  "level": 1,
+  "parent": 5,
+  "size": 3,
+  "title": "Victor Trevor and Donnithorpe Community",
+  "summary": "The community centers around Victor Trevor, his familial connections, and Donnithorpe, the hamlet associated with his background and interactions with Sherlock Holmes. This community facilitates exploration of their relationships, particularly focusing on the narrative significance of Donnithorpe as a setting in the story.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "VICTOR TREVOR",
+      "label": "VICTOR TREVOR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Victor Trevor was Sherlock Holmes's only friend at college and the son of Trevor senior, involved in the circumstances of the Gloria Scott case."
+    },
+    {
+      "id": "DONNITHORPE",
+      "label": "DONNITHORPE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Donnithorpe is a small hamlet situated in Norfolk, England, notable for its connection to the character Victor Trevor. This quaint locale serves as the residence of Victor Trevor's father and is highlighted as a significant place in the narrative. It is here that the protagonist, referred to as Holmes, paid a visit during his vacation, indicating its role as a backdrop for their interactions.\n\nFurthermore, Donnithorpe is essential for the unfolding of events involving Mr. Trevor and the narrato..."
+    },
+    {
+      "id": "TREVOR SENIOR",
+      "label": "TREVOR SENIOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trevor senior is Victor Trevor's father, a wealthy landowner with a reputation for kindness, who plays a role in the background of the Gloria Scott case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TREVOR SENIOR",
+      "target": "VICTOR TREVOR",
+      "weight": 8.0,
+      "description": "Trevor senior is the father of Victor Trevor, tying the two together in a familial relationship"
+    },
+    {
+      "source": "DONNITHORPE",
+      "target": "VICTOR TREVOR",
+      "weight": 5.0,
+      "description": "Donnithorpe is the residence of Victor Trevor, linking the location to the person"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "community": 87,
+  "level": 1,
+  "parent": 2,
+  "size": 16,
+  "title": "Mrs. Warren's Mystery and the Investigative Community",
+  "summary": "This community centers around Mrs. Warren, a landlady whose lodger's suspicious behavior draws the attention of detective Sherlock Holmes and Inspector Baynes. Their interactions reveal a web of relationships involving key evidentiary elements, locations, and agents involved in the investigation, highlighting the intricate dynamics of crime-solving in a community pervaded by mystery.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BAYNES",
+      "label": "BAYNES",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "Baynes is a character who plays a significant role alongside the detective during a visit to Wisteria Lodge. He is portrayed as an inspector who closely collaborates with Holmes, showcasing notable skill and intuition in his profession. As a local inspector, Baynes is dedicated to solving criminal cases, and he is eager to establish his reputation within the investigative community. His desire to make a name for himself drives him to engage actively in the pursuit of justice, indicating a blend..."
+    },
+    {
+      "id": "MRS. WARREN",
+      "label": "MRS. WARREN",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Mrs. Warren is a landlady who plays a key role in a mystery involving one of her lodgers. She initially seeks assistance from the famous detective Sherlock Holmes concerning her lodger's suspicious behavior. Despite her role as a landlady who provides food, Mrs. Warren is largely unaware of the full extent of her lodger's situation and activities. \n\nThroughout her interactions, she supplies valuable information to Holmes and his companion, Dr. Watson, regarding her lodger's unusual habits. Her ..."
+    },
+    {
+      "id": "BRITISH MUSEUM",
+      "label": "BRITISH MUSEUM",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The British Museum is a renowned historical and cultural institution located in London. Positioned near Montague Street, a notable reference point in literature where Sherlock Holmes had his fictional rooms, the museum is also in close proximity to Mrs. Warren's house, another significant location in cultural narratives. As one of the world's oldest and most comprehensive museums, the British Museum houses a vast collection of art and antiquities, reflecting the rich history of civilizations ac..."
+    },
+    {
+      "id": "UNKNOWN LODGER",
+      "label": "UNKNOWN LODGER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "The lodger is an unidentified man living in Mrs. Warren's rooms, who communicates via notes and is described as dark, bearded, and smartly dressed."
+    },
+    {
+      "id": "A HOUSE",
+      "label": "A HOUSE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The house described is suspected to have been a scene of a crime, featuring unusual remnants like charred bones and a sink with blood."
+    },
+    {
+      "id": "DAILY GAZETTE",
+      "label": "DAILY GAZETTE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Daily Gazette is a significant newspaper featured in the narrative, particularly requested by a new lodger who wishes to receive it every morning. This detail underscores its relevance within the story, suggesting that the Daily Gazette plays a role in the daily routine or activities of the lodger. \n\nFurthermore, the Daily Gazette serves as the source from which agony columns are extracted, indicating its function as a communication channel for a character known as G. This connection to the..."
+    },
+    {
+      "id": "CIGARETTE STUB",
+      "label": "CIGARETTE STUB",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cigarette stub is a key piece of evidence that suggests the lodger may not be who he claims, as it contrasts with the description provided by Mrs. Warren."
+    },
+    {
+      "id": "BROWN BAG",
+      "label": "BROWN BAG",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The brown bag is the only luggage associated with the unknown lodger, indicating he may be transient or hiding his true identity."
+    },
+    {
+      "id": "PRINTED MESSAGES",
+      "label": "PRINTED MESSAGES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The printed messages are slips of paper used by the unknown lodger to communicate his needs, suggesting an effort to conceal his identity."
+    },
+    {
+      "id": "DARK CLOTHES",
+      "label": "DARK CLOTHES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dark clothes indicate the lodger's fashion style, presenting him as a potentially wealthy or well-dressed individual."
+    },
+    {
+      "id": "FOREIGN ACCENT",
+      "label": "FOREIGN ACCENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The foreign accent suggests that the unknown lodger may not be a native English speaker, hinting at his background or origin."
+    },
+    {
+      "id": "AGONY COLUMNS",
+      "label": "AGONY COLUMNS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Agony columns are the sections in newspapers where individuals seek help or express personal situations, relevant to the mysterious communication tied to Mr. Warren's case."
+    },
+    {
+      "id": "GREAT ORME STREET",
+      "label": "GREAT ORME STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Great Orme Street is the location of Mrs. Warren's house, described as a high, thin, yellow-brick edifice."
+    },
+    {
+      "id": "LAMB",
+      "label": "LAMB",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lamb, or kid, is identified as an animal that was killed, playing a critical role in the investigations led by Holmes and Baynes."
+    },
+    {
+      "id": "WHITE COCK",
+      "label": "WHITE COCK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The white cock is another animal involved in the peculiar activities observed in the house, noted for its severed head."
+    },
+    {
+      "id": "THE NOTE",
+      "label": "THE NOTE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The note referenced in the story is linked to the colors of San Pedro and is a clue in the investigation involving Henderson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. WARREN",
+      "target": "UNKNOWN LODGER",
+      "weight": 9.0,
+      "description": "Mrs. Warren is the landlady of an unnamed lodger, referred to as the \"unknown lodger.\" While she provides care and services to him, their interactions are notably limited. Mrs. Warren has observed some peculiar behaviors exhibited by the lodger but does not engage with him regularly. Her role primarily revolves around managing the lodging arrangement and ensuring his basic needs are met, rather than forming a close relationship or having extensive communication. The dynamic between Mrs. Warren ..."
+    },
+    {
+      "source": "LAMB",
+      "target": "A HOUSE",
+      "weight": 8.0,
+      "description": "The remains of the lamb are found in the house as a central piece of evidence in the investigation"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "CIGARETTE STUB",
+      "weight": 7.0,
+      "description": "The cigarette stub serves as a clue against the lodger's claimed identity as it contradicts his description as bearded and moustached"
+    },
+    {
+      "source": "BAYNES",
+      "target": "A HOUSE",
+      "weight": 7.0,
+      "description": "Inspector Baynes investigates the house which is central to the case, highlighting the presence of unusual evidence"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "DARK CLOTHES",
+      "weight": 6.0,
+      "description": "The dark clothes worn by the unknown lodger contribute to his mysterious and perhaps deceptive appearance"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "FOREIGN ACCENT",
+      "weight": 5.0,
+      "description": "The unknown lodger speaks with a foreign accent, highlighting the possible incongruence between his appearance and manner of speaking"
+    },
+    {
+      "source": "MRS. WARREN",
+      "target": "DAILY GAZETTE",
+      "weight": 5.0,
+      "description": "Mrs. Warren is concerned with the contents of the Daily Gazette for information regarding her lodger, making the newspaper significant to her situation"
+    },
+    {
+      "source": "GREAT ORME STREET",
+      "target": "BRITISH MUSEUM",
+      "weight": 5.0,
+      "description": "Great Orme Street is described as being in proximity to the British Museum"
+    },
+    {
+      "source": "MRS. WARREN",
+      "target": "BRITISH MUSEUM",
+      "weight": 4.0,
+      "description": "Mrs. Warren's house is located near the British Museum, which is relevant to the investigation"
+    },
+    {
+      "source": "BAYNES",
+      "target": "BRITISH MUSEUM",
+      "weight": 4.0,
+      "description": "Inspector Baynes seeks knowledge and evidence related to the ongoing case, visiting the British Museum for research"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "BROWN BAG",
+      "weight": 1.0,
+      "description": "The brown bag is the only piece of luggage that the unknown lodger possesses, indicating his transient nature or potential secrets"
+    },
+    {
+      "source": "PRINTED MESSAGES",
+      "target": "UNKNOWN LODGER",
+      "weight": 1.0,
+      "description": "The printed messages are the means by which the unknown lodger communicates his daily needs to Mrs. Warren"
+    },
+    {
+      "source": "AGONY COLUMNS",
+      "target": "MRS. WARREN",
+      "weight": 1.0,
+      "description": "Mrs. Warren's investigation into her lodger may involve referencing the agony columns for clues"
+    },
+    {
+      "source": "WHITE COCK",
+      "target": "A HOUSE",
+      "weight": 1.0,
+      "description": "The severed head of the white cock is discovered in the house, contributing to the unraveling mystery"
+    },
+    {
+      "source": "BAYNES",
+      "target": "THE NOTE",
+      "weight": 1.0,
+      "description": "Baynes refers to the note in connection with the colors of San Pedro, which is part of the evidence needed to solve the case"
+    }
+  ]
+}

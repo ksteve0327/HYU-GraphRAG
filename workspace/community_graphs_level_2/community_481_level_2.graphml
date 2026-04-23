@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="UTAH">
+      <data key="d0">UTAH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">5</data>
+      <data key="d4">Utah is a state located in the western United States, recognized for its significant historical and cultural connections to the Mormon Church, also known as the LDS Church. The state is often referred to as the "Land of the Saints," highlighting its role as a promised land for Mormons who migrated there in search of religious freedom. This migration reflects the broader narrative of the church’s history, including its establishment in the region following strife and societal pressures experienc...</data>
+    </node>
+    <node id="DANITE BAND">
+      <data key="d0">DANITE BAND</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Danite Band, also known as the Avenging Angels, is a secretive and feared organization within Utah associated with violence and retribution under the guise of religion.</data>
+    </node>
+    <edge source="UTAH" target="DANITE BAND">
+      <data key="d5">8.0</data>
+      <data key="d6">The Danite Band operates within Utah, striking fear into its residents through violent acts performed in the name of religion</data>
+    </edge>
+  </graph>
+</graphml>

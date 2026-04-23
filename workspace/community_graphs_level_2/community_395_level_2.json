@@ -1,0 +1,111 @@
+{
+  "community": 395,
+  "level": 2,
+  "parent": 123,
+  "size": 7,
+  "title": "Investigation Community of Douglas's Murder",
+  "summary": "The community centers around the intricate investigation into the murder of Douglas, involving key entities such as Barker, the Sergeant, Ames, and Sherlock Holmes. These individuals are intertwined through complex relationships characterized by collaboration and rivalry, each contributing unique insights and elements to the ongoing inquiry. Their interactions and the evidence they provide paint a vivid picture of the case dynamics and the emotional complexities surrounding it.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "BARKER",
+      "label": "BARKER",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Barker is a multifaceted character deeply entwined in the investigation surrounding the murder of Douglas. He plays a critical role by actively providing observations and theories about the circumstances of the crime, showcasing his engagement and investment in seeking the truth. As a close friend of Douglas, who honored Barker by choosing him as the best man at his wedding, Barker's personal connection to the victim adds a layer of emotional complexity to his involvement in the case.\n\nIn addit..."
+    },
+    {
+      "id": "AMES",
+      "label": "AMES",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 5,
+      "description": "Ames is a prominent servant in the household, fulfilling the role of butler at the Manor House. During a critical murder investigation, he becomes a key figure as he is present to witness and gather information about the unfolding events. Ames plays a vital role in the household's operations, including the critical task of lowering the drawbridge, which is significant to the narrative of the investigation.\n\nHis responsibilities extend beyond mere duties; he actively participates in the inquiry ..."
+    },
+    {
+      "id": "SERGEANT",
+      "label": "SERGEANT",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 5,
+      "description": "The Sergeant is a multifaceted character who embodies a blend of military and law enforcement backgrounds. He is recognized as a retired soldier from the Royal Marine Light Infantry, showcasing a distinct military demeanor and often found in uniform, which adds a layer of authority to his presence. Throughout his career, the Sergeant has been marked by his involvement in various significant events, including a harrowing experience during a conflict aboard the ship Gloria Scott, where he sustain..."
+    },
+    {
+      "id": "BLOODSTAINED SLIPPER",
+      "label": "BLOODSTAINED SLIPPER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bloodstained slipper is evidence placed by Barker to support their version of events."
+    },
+    {
+      "id": "BARKER'S ANGER",
+      "label": "BARKER'S ANGER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Barker's impotent anger reflects his emotional response to the ongoing situation involving the king-devil, showcasing his desperation."
+    },
+    {
+      "id": "THE SCENE OF THE CRIME",
+      "label": "THE SCENE OF THE CRIME",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The scene of the crime is a crucial location within the investigation that Holmes and Watson are approaching to gather evidence."
+    },
+    {
+      "id": "LIGHTS",
+      "label": "LIGHTS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The flickering lights observed by the sergeant indicate possible activity in the house connected to the missing lady's case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SERGEANT",
+      "target": "BARKER",
+      "weight": 8.0,
+      "description": "The sergeant works alongside Barker to solve the murder case, indicating a partnership in the investigation"
+    },
+    {
+      "source": "BARKER",
+      "target": "AMES",
+      "weight": 6.0,
+      "description": "Barker is shown to rely on Ames for details of the events surrounding Mr. Douglas's murder, establishing a knowledge relationship"
+    },
+    {
+      "source": "BLOODSTAINED SLIPPER",
+      "target": "BARKER",
+      "weight": 6.0,
+      "description": "Barker placed the bloodstained slipper as part of a cover-up for the escape of the murderer"
+    },
+    {
+      "source": "BARKER",
+      "target": "BARKER'S ANGER",
+      "weight": 5.0,
+      "description": "Barker's anger is a reaction to the overwhelming situation he faces, reflecting a relationship between his emotions and the pressing crisis"
+    },
+    {
+      "source": "SERGEANT",
+      "target": "THE SCENE OF THE CRIME",
+      "weight": 5.0,
+      "description": "The sergeant guides Holmes and Watson to the scene of the crime, showing an operational connection"
+    },
+    {
+      "source": "SERGEANT",
+      "target": "AMES",
+      "weight": 1.0,
+      "description": "The sergeant questions Ames for information, creating a direct link in the investigation"
+    },
+    {
+      "source": "SERGEANT",
+      "target": "LIGHTS",
+      "weight": 1.0,
+      "description": "The Sergeant reports seeing flickering lights where the activity is possibly related to the case of the missing lady"
+    }
+  ]
+}

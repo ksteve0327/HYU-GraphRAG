@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BARNEY STOCKDALE">
+      <data key="d0">BARNEY STOCKDALE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">Barney Stockdale is a key figure in a narrative involving criminal activities, particularly those related to burglary. He is identified as the immediate principal of Steve Dixie, suggesting a significant role within a broader scheme. Stockdale's cleverness is noted, highlighting his intelligence and potential resourcefulness in navigating criminal undertakings.
+
+His involvement in these illicit activities is further underscored by indications that he is not just a participant but is also suspec...</data>
+    </node>
+    <node id="SPENCER JOHN GANG">
+      <data key="d0">SPENCER JOHN GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Spencer John gang is a criminal organization linked to Steve Dixie, known for its involvement in various illicit activities. This gang is particularly notorious for engaging in assaults and employing intimidation tactics to exert control and influence. Their reputation within the criminal underworld is marked by a pattern of violent behavior, which has contributed to their infamy in the local community. Through their actions, the Spencer John gang has established itself as a significant pla...</data>
+    </node>
+    <node id="BARNEY">
+      <data key="d0">BARNEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Barney is the immediate principal of the Spencer John gang and is described as more astute than others in the gang.</data>
+    </node>
+    <node id="SUSAN STOCKDALE">
+      <data key="d0">SUSAN STOCKDALE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Susan Stockdale is the wife of Barney Stockdale, who is also aware of the criminal activities connected to their employer.</data>
+    </node>
+    <edge source="BARNEY STOCKDALE" target="SUSAN STOCKDALE">
+      <data key="d5">7.0</data>
+      <data key="d6">Barney and Susan Stockdale are partners in crime, with Susan being aware of his criminal endeavors</data>
+    </edge>
+    <edge source="BARNEY STOCKDALE" target="SPENCER JOHN GANG">
+      <data key="d5">5.0</data>
+      <data key="d6">Barney Stockdale is associated with the Spencer John gang, indicating his involvement in their criminal exploits</data>
+    </edge>
+    <edge source="SPENCER JOHN GANG" target="BARNEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Barney is the principal figure behind the Spencer John gang's activities</data>
+    </edge>
+  </graph>
+</graphml>

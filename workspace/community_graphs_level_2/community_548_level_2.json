@@ -1,0 +1,169 @@
+{
+  "community": 548,
+  "level": 2,
+  "parent": 212,
+  "size": 9,
+  "title": "Mystery of the Sign of the Four",
+  "summary": "The community is centered around the narrative of 'The Sign of the Four,' which involves key characters such as Abdullah Khan, Mahomet Singh, and Dost Akbar. These characters are interconnected through their roles in a treasure hunt, conflicts with the Company, and their relationships with each other, all within the backdrop of the Old Fort.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "ABDULLAH KHAN",
+      "label": "ABDULLAH KHAN",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Abdullah Khan is a significant character known for his multifaceted role in a narrative involving themes of loyalty and treasure. He is depicted as a Sikh trooper whose commanding officer is a raw recruit. This background sets a tone of fierce loyalty and determination, as Abdullah Khan is responsible for guarding the Old Fort. His fierce demeanor marks him as a character who is not easily intimidated, suggesting a strong personality capable of facing challenges head-on.\n\nIn addition to his rol..."
+    },
+    {
+      "id": "MAHOMET SINGH",
+      "label": "MAHOMET SINGH",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 7,
+      "description": "Mahomet Singh is a notable character in the narrative, primarily defined by his role as a Sikh trooper assigned to guard an isolated door at the Old Fort. He is intricately involved in the plot surrounding a hidden treasure, participating in discussions about its sharing and playing a pivotal role during a key incident involving a merchant. \n\nThroughout the story, Mahomet Singh is depicted as vigilant and duty-oriented, particularly in his task of watching for the arrival of a merchant alongsid..."
+    },
+    {
+      "id": "DOST AKBAR",
+      "label": "DOST AKBAR",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Dost Akbar is a significant figure in the context of a treasure hunt involving a conspiracy alongside Abdullah Khan. He is identified as a foster-brother of Abdullah Khan and plays a crucial role in the plot to obtain the treasure. His association with other key characters, including Jonathan Small and Mahomet Singh, highlights his relevance to the unfolding mystery.\n\nAs the third companion of Jonathan Small, Dost Akbar participates actively in discussions regarding their escape plan and the st..."
+    },
+    {
+      "id": "SIGN OF THE FOUR",
+      "label": "SIGN OF THE FOUR",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Sign of the Four is a key concept and title related to a significant mystery in the narrative, involving various characters and a plot."
+    },
+    {
+      "id": "OLD FORT",
+      "label": "OLD FORT",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Old Fort is described as an enormous, mysterious place with a modern and a deserted quarter, full of winding passages and great halls, where soldiers were stationed to guard against attacks."
+    },
+    {
+      "id": "RIVER",
+      "label": "RIVER",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The river washes along the front of the Old Fort, providing natural protection against enemies."
+    },
+    {
+      "id": "COMPANY",
+      "label": "COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Company is referred to as a controlling authority in the region, against which the rajah and the sepoys are in conflict."
+    },
+    {
+      "id": "CITIZENS",
+      "label": "CITIZENS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The citizens of the great city are described as having a tumultuous background, with sounds of rebels and drums reminding troops of their dangers."
+    },
+    {
+      "id": "SAAHIB",
+      "label": "SAAHIB",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sahib is the title used by the narrator, indicating his role in the plan with Abdullah Khan and the Punjaubees."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ABDULLAH KHAN",
+      "target": "MAHOMET SINGH",
+      "weight": 13.0,
+      "description": "Abdullah Khan and Mahomet Singh are two individuals collaborating on various tasks related to their responsibilities near the fort. They are currently engaged in efforts to facilitate the entry of a merchant into the fort, indicating their roles in managing access and ensuring the smooth operation of the location. Previously, both Abdullah Khan and Mahomet Singh served as troopers tasked with guarding the Old Fort, showcasing their commitment to security and the protection of the premises. Thei..."
+    },
+    {
+      "source": "MAHOMET SINGH",
+      "target": "OLD FORT",
+      "weight": 8.0,
+      "description": "Mahamet Singh was assigned to guard the Old Fort, indicating a direct relationship between the two"
+    },
+    {
+      "source": "ABDULLAH KHAN",
+      "target": "OLD FORT",
+      "weight": 8.0,
+      "description": "Abdullah Khan was a guard stationed at the Old Fort, tasked with protecting it from potential threats"
+    },
+    {
+      "source": "ABDULLAH KHAN",
+      "target": "DOST AKBAR",
+      "weight": 8.0,
+      "description": "Abdullah Khan trusts Dost Akbar to accompany Achmet and knows his secret"
+    },
+    {
+      "source": "ABDULLAH KHAN",
+      "target": "COMPANY",
+      "weight": 8.0,
+      "description": "Abdullah Khan's plans directly oppose the interests of the Company"
+    },
+    {
+      "source": "OLD FORT",
+      "target": "RIVER",
+      "weight": 7.0,
+      "description": "The river acts as a protective barrier for the Old Fort, preventing unauthorized access and guarding against attacks"
+    },
+    {
+      "source": "MAHOMET SINGH",
+      "target": "SIGN OF THE FOUR",
+      "weight": 5.0,
+      "description": "Mahomet Singh is associated with the Sign of the Four, suggesting his involvement in the narrative's plot"
+    },
+    {
+      "source": "ABDULLAH KHAN",
+      "target": "SIGN OF THE FOUR",
+      "weight": 5.0,
+      "description": "Abdullah Khan is linked to the Sign of the Four, indicating his participation in the associated events"
+    },
+    {
+      "source": "MAHOMET SINGH",
+      "target": "ABDULLAH KHAN",
+      "weight": 5.0,
+      "description": "Mahomet Singh is involved in the plan devised by Abdullah Khan, linking their roles in the narrative."
+    },
+    {
+      "source": "SAAHIB",
+      "target": "ABDULLAH KHAN",
+      "weight": 5.0,
+      "description": "Sahib, as the narrator, confers with Abdullah Khan about the scheme involving Achmet and the treasure."
+    },
+    {
+      "source": "DOST AKBAR",
+      "target": "SIGN OF THE FOUR",
+      "weight": 1.0,
+      "description": "Dost Akbar is named in relation to the Sign of the Four, implying his involvement in the overarching mystery"
+    },
+    {
+      "source": "CITIZENS",
+      "target": "RIVER",
+      "weight": 1.0,
+      "description": "The citizens are affected by the proximity to the river and its protective role for the fort which shelters them from potential attacks"
+    },
+    {
+      "source": "MAHOMET SINGH",
+      "target": "COMPANY",
+      "weight": 1.0,
+      "description": "Mahomet Singh's actions are also in opposition to the Company due to the planned treachery"
+    },
+    {
+      "source": "ABDULLAH KHAN",
+      "target": "SAAHIB",
+      "weight": 1.0,
+      "description": "Abdullah Khan seeks to gain the support of Sahib for the plot against Achmet, showing their interconnected roles."
+    }
+  ]
+}

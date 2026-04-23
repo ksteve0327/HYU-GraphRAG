@@ -1,0 +1,49 @@
+{
+  "community": 682,
+  "level": 3,
+  "parent": 334,
+  "size": 3,
+  "title": "Mycroft and Sherlock Holmes Community",
+  "summary": "The community centers around Mycroft and Sherlock Holmes, two pivotal figures in detective fiction, showcasing their intricate relationships with Dr. Watson and objects significant to their lives, such as the tortoise-shell box. Mycroft, known for his intelligence and government connections, aids Sherlock, who is renowned for his deductive reasoning, in their criminal investigations.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MYCROFT",
+      "label": "MYCROFT",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 8,
+      "description": "Mycroft Holmes is the elder brother of the renowned detective Sherlock Holmes, playing a significant role in supporting his sibling's investigative pursuits. He is depicted as a highly intelligent individual, deeply involved in the workings of the British government, where he holds a position of considerable influence and responsibility. Known for his exceptional intellect and extraordinary memory, Mycroft assists Sherlock not only by providing valuable information but also by handling various ..."
+    },
+    {
+      "id": "SHERLOCK",
+      "label": "SHERLOCK",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Sherlock Holmes is a private detective known for his keen observation and logical reasoning."
+    },
+    {
+      "id": "TORTOISE-SHELL BOX",
+      "label": "TORTOISE-SHELL BOX",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The tortoise-shell box is an item from which Mycroft took snuff, providing a glimpse into his character and lifestyle."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MYCROFT",
+      "target": "SHERLOCK",
+      "weight": 6.0,
+      "description": "Mycroft is Sherlock Holmes's brother and is referenced in connection with the ongoing investigation and support provided to Sherlock."
+    },
+    {
+      "source": "MYCROFT",
+      "target": "TORTOISE-SHELL BOX",
+      "weight": 1.0,
+      "description": "Mycroft's use of the tortoise-shell box reflects his personal attributes and habits, suggesting a relationship between his character and the box."
+    }
+  ]
+}

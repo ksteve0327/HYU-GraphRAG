@@ -1,0 +1,89 @@
+{
+  "community": 242,
+  "level": 1,
+  "parent": 27,
+  "size": 5,
+  "title": "Dr. Leslie Armstrong and the Investigative Community",
+  "summary": "This report explores the intricate relationships surrounding Dr. Leslie Armstrong amidst a narrative involving mysterious occurrences, telegrams, and an inhospitable town. The key entities, including Dr. Armstrong, telegrams, and the linked locations, signify a community steeped in intrigue and potential ethical dilemmas, particularly tied to disappearances and investigation.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "TELEGRAM",
+      "label": "TELEGRAM",
+      "type": "EVENT",
+      "degree": 11,
+      "frequency": 15,
+      "description": "Telegram is a form of communication that plays a vital role in the unfolding narrative, serving various characters and plotlines in significant ways. One notable instance is a telegram sent by Godfrey Staunton before his mysterious disappearance, indicating that he was in a precarious situation, hinting at danger. This specific telegram becomes a crucial clue in Sherlock Holmes's investigation regarding Godfrey's whereabouts, further entwining the telegrams with the overarching mystery.\n\nHolmes..."
+    },
+    {
+      "id": "DR. LESLIE ARMSTRONG",
+      "label": "DR. LESLIE ARMSTRONG",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Dr. Leslie Armstrong is a multifaceted individual serving as a lecturer and consultant within the medical school at a university. He is renowned for his vibrant energy and distinctive character, which makes him a notable presence in academic circles. Dr. Armstrong is recognized for his innovative thinking across various branches of science, positioning him as a prominent figure in the medical community.\n\nIn addition to his academic pursuits, Dr. Armstrong is embroiled in enigmatic activities th..."
+    },
+    {
+      "id": "THE INN",
+      "label": "THE INN",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The inn opposite Dr. Armstrong's house serves as the accommodation for Watson and Holmes during their investigation."
+    },
+    {
+      "id": "THE TOWN",
+      "label": "THE TOWN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The town is described as inhospitable, where the events surrounding Dr. Armstrong's actions are taking place."
+    },
+    {
+      "id": "THE DOCTOR'S HOUSE",
+      "label": "THE DOCTOR'S HOUSE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The doctor's house is where Holmes and Watson confront Dr. Armstrong and is significant in their investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. LESLIE ARMSTRONG",
+      "target": "TELEGRAM",
+      "weight": 8.0,
+      "description": "Holmes travels to Dr. Leslie Armstrong's house in order to gain insights about the telegram related to Godfrey's case."
+    },
+    {
+      "source": "DR. LESLIE ARMSTRONG",
+      "target": "THE TOWN",
+      "weight": 5.0,
+      "description": "Dr. Armstrong is based in the town, where his suspicious activities regarding disappearances occur"
+    },
+    {
+      "source": "THE INN",
+      "target": "THE TOWN",
+      "weight": 5.0,
+      "description": "The inn is located in the inhospitable town where Watson and Holmes are staying during their investigation"
+    },
+    {
+      "source": "DR. LESLIE ARMSTRONG",
+      "target": "THE DOCTOR'S HOUSE",
+      "weight": 5.0,
+      "description": "Dr. Armstrong resides in the house where the events unfold regarding the investigation"
+    },
+    {
+      "source": "DR. LESLIE ARMSTRONG",
+      "target": "THE INN",
+      "weight": 1.0,
+      "description": "Dr. Armstrong's activities lead Holmes and Watson to stay at the inn while investigating him"
+    },
+    {
+      "source": "THE DOCTOR'S HOUSE",
+      "target": "THE INN",
+      "weight": 1.0,
+      "description": "The doctor's house and the inn are in proximity, highlighting the setting for the investigation in the town"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "community": 507,
+  "level": 2,
+  "parent": 192,
+  "size": 4,
+  "title": "Merton County Lodge Community",
+  "summary": "The Merton County Lodge community consists of interconnected entities, primarily Merton County Lodge 249 and Lodge 341, which collaborate on job assignments and tasks. Key individuals such as Andrew Rae, Treasurer Higgins, and Division Master Windle play significant roles in facilitating communication and operational logistics between these lodges.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MERTON COUNTY LODGE 249",
+      "label": "MERTON COUNTY LODGE 249",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Merton County Lodge 249 is another chapter of the Ancient Order of Freemen that communicates and collaborates with Lodge 341."
+    },
+    {
+      "id": "ANDREW RAE",
+      "label": "ANDREW RAE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Andrew Rae is a coal owner associated with a job assignment mentioned in a letter to Lodge 341 from Merton County Lodge 249."
+    },
+    {
+      "id": "HIGGINS",
+      "label": "HIGGINS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Treasurer Higgins is a member of Lodge 341 who oversees the action of sending members for assigned tasks."
+    },
+    {
+      "id": "WINDLE",
+      "label": "WINDLE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Division Master Windle is a figure referenced in a letter from Merton County Lodge 249 who coordinates tasks between lodges."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANDREW RAE",
+      "target": "MERTON COUNTY LODGE 249",
+      "weight": 4.0,
+      "description": "Andrew Rae is the subject of a job assignment discussed by the members of Merton County Lodge 249"
+    },
+    {
+      "source": "HIGGINS",
+      "target": "MERTON COUNTY LODGE 249",
+      "weight": 1.0,
+      "description": "Treasurer Higgins is responsible for coordinating logistics with Merton County Lodge 249 concerning job assignments"
+    },
+    {
+      "source": "WINDLE",
+      "target": "MERTON COUNTY LODGE 249",
+      "weight": 1.0,
+      "description": "Division Master Windle communicates with Lodge 341 regarding tasks for their members"
+    }
+  ]
+}

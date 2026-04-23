@@ -1,0 +1,69 @@
+{
+  "community": 251,
+  "level": 1,
+  "parent": 28,
+  "size": 4,
+  "title": "Musgrave Family Ritual and the Crown of England",
+  "summary": "The Musgrave community comprises the Musgrave Ritual, an important family tradition, intertwined with the historical significance of the Crown of the Kings of England. This relationship highlights the Musgrave family's connection to royal legacy and the enduring legacy of the Stuart dynasty, encapsulating themes of heritage, mystery, and the quest for historical understanding.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MUSGRAVE RITUAL",
+      "label": "MUSGRAVE RITUAL",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 4,
+      "description": "The Musgrave Ritual is an intricate family ceremony practiced by the Musgrave family, marking the transition to adulthood for each member. This ritual is distinctive for its series of questions and answers that the young Musgraves must navigate, emphasizing the importance of heritage and the passage of knowledge through generations.\n\nIn addition to its familial significance, the Musgrave Ritual is also linked to a series of mysterious events that transpire at Hurlstone, the family estate. Speci..."
+    },
+    {
+      "id": "CROWN OF THE KINGS OF ENGLAND",
+      "label": "CROWN OF THE KINGS OF ENGLAND",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The ancient crown is a historical artifact that symbolizes the monarchy of England, specifically associated with the royal Stuarts. It was once worn by the kings and is tied to the event of Charles II's eventual restoration."
+    },
+    {
+      "id": "CHARLES II",
+      "label": "CHARLES II",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Charles II was the king of England who was restored to the throne, associated with the historical significance of the crown and its connection to royal authority."
+    },
+    {
+      "id": "STUARTS",
+      "label": "STUARTS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Stuarts were a royal family dynasty that ruled England, directly connected to the monarchy and the crown's history."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHARLES II",
+      "target": "STUARTS",
+      "weight": 9.0,
+      "description": "Charles II was a member of the royal Stuart family and represented the restoration of the Stuart monarchy"
+    },
+    {
+      "source": "CHARLES II",
+      "target": "CROWN OF THE KINGS OF ENGLAND",
+      "weight": 8.0,
+      "description": "Charles II is directly related to the primary historical artifact, the crown, representing his monarchy and legitimacy"
+    },
+    {
+      "source": "MUSGRAVE RITUAL",
+      "target": "CROWN OF THE KINGS OF ENGLAND",
+      "weight": 8.0,
+      "description": "The Musgrave Ritual narratively connects to the crown as it outlines the history and significance of reclaiming the crown"
+    },
+    {
+      "source": "STUARTS",
+      "target": "CROWN OF THE KINGS OF ENGLAND",
+      "weight": 1.0,
+      "description": "The Stuart dynasty is historically linked to the crown, with several Stuart kings having worn the crown"
+    }
+  ]
+}

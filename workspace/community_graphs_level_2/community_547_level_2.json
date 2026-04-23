@@ -1,0 +1,117 @@
+{
+  "community": 547,
+  "level": 2,
+  "parent": 212,
+  "size": 7,
+  "title": "Achmet and the Sikhs: Intrigue and Tragedy",
+  "summary": "The community centers around Achmet, a merchant whose journey ends tragically due to violence perpetrated by the Sikhs, including key figures like Akbar and Abdellah. The narrative intertwines themes of betrayal, loyalty, and the harsh realities faced by merchants, showcasing the dark consequences of power struggles.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "ACHMET",
+      "label": "ACHMET",
+      "type": "PERSON",
+      "degree": 13,
+      "frequency": 4,
+      "description": "Achmet is a merchant who plays a pivotal role in a narrative centered around intrigue and tragedy. Entrusted by a rajah, he is given a valuable package containing jewels, emphasizing his significance within the royal sphere and the weight of responsibility placed upon him. Unfortunately, this trust leads to his downfall, as he becomes a victim of murder, an event that catalyzes a trial investigating the circumstances surrounding his death.\n\nDuring his travels, Achmet faces adversity, having bee..."
+    },
+    {
+      "id": "THE SIKHS",
+      "label": "THE SIKHS",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Sikhs are the group involved in the capture and execution of Achmet, showcasing violence and loyalty to their cause."
+    },
+    {
+      "id": "AKBAR",
+      "label": "AKBAR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Akbar is a significant figure involved in two distinct activities related to a violent incident and a subsequent agreement concerning treasure. In one context, Akbar is identified as a Sikh who participated in a violent act against a merchant. His role in this incident involved assisting in the capture of the merchant and the disposal of his body, highlighting Akbar's involvement in a serious criminal act.\n\nIn another context, Akbar is listed as one"
+    },
+    {
+      "id": "SIKHS",
+      "label": "SIKHS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A group of individuals involved in the trial of the narrator and accused of murder, receiving penal servitude for life."
+    },
+    {
+      "id": "ABDELLAH",
+      "label": "ABDELLAH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Abdellah is one of the Sikhs involved in the violent act against the merchant, who assists in carrying him away."
+    },
+    {
+      "id": "THE BRICK WALLS",
+      "label": "THE BRICK WALLS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The brick walls are described as crumbling in the great empty hall where Achmet was left, adding to the atmosphere of decay and violence."
+    },
+    {
+      "id": "THE BOX",
+      "label": "THE BOX",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The iron box is the item Achmet carries, containing family matters and treasures, becoming a focal point during his fate."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE SIKHS",
+      "target": "ACHMET",
+      "weight": 9.0,
+      "description": "The Sikhs were involved in the violent act of capturing and killing Achmet, indicating a clear relationship of executioner to victim"
+    },
+    {
+      "source": "THE BRICK WALLS",
+      "target": "ACHMET",
+      "weight": 9.0,
+      "description": "Achmet was left buried under the loose bricks within the crumbling walls of the hall, creating a direct link to his fate"
+    },
+    {
+      "source": "ABDELLAH",
+      "target": "ACHMET",
+      "weight": 8.0,
+      "description": "Abdellah participated in the capture and execution of Achmet, demonstrating direct involvement"
+    },
+    {
+      "source": "AKBAR",
+      "target": "ACHMET",
+      "weight": 8.0,
+      "description": "Akbar was involved alongside Abdellah in capturing and executing Achmet"
+    },
+    {
+      "source": "ABDELLAH",
+      "target": "THE SIKHS",
+      "weight": 7.0,
+      "description": "Abdellah is part of the Sikh group that executed Achmet"
+    },
+    {
+      "source": "AKBAR",
+      "target": "THE SIKHS",
+      "weight": 7.0,
+      "description": "Akbar is also a member of the Sikh group that captured and executed Achmet"
+    },
+    {
+      "source": "SIKHS",
+      "target": "ACHMET",
+      "weight": 6.0,
+      "description": "The Sikhs were involved in the situation surrounding Achmet's murder leading to their sentencing."
+    },
+    {
+      "source": "THE BOX",
+      "target": "ACHMET",
+      "weight": 1.0,
+      "description": "Achmet's desire to protect the contents of the iron box contributes to his actions and decisions in the narrative, showing its importance to his character"
+    }
+  ]
+}

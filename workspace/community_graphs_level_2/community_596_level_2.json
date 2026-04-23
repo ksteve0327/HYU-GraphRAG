@@ -1,0 +1,63 @@
+{
+  "community": 596,
+  "level": 2,
+  "parent": 239,
+  "size": 4,
+  "title": "Investigation of Helen's Mysterious Death",
+  "summary": "The community revolves around the investigation into the mysterious circumstances surrounding Helen's death. Key entities include Helen herself, the Speckled Band which alludes to her last words, the county coroner responsible for investigating her death, and the night-dress worn by Helen at the time of her passing. These entities are interconnected, revealing layers of clues that suggest foul play and familial connection.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "HELEN",
+      "label": "HELEN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Helen is the sister of the narrator, who dies under mysterious circumstances, expressing terror before her death."
+    },
+    {
+      "id": "SPECKLED BAND",
+      "label": "SPECKLED BAND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Speckled Band is a reference to the mysterious event surrounding Helen's death, indicated by her final words."
+    },
+    {
+      "id": "COUNTY CORONER",
+      "label": "COUNTY CORONER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The county coroner is responsible for investigating Helen's death, attempting to determine its cause."
+    },
+    {
+      "id": "NIGHT-DRESS",
+      "label": "NIGHT-DRESS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The night-dress worn by Helen when she was found, indicating she was unprepared for any danger."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COUNTY CORONER",
+      "target": "HELEN",
+      "weight": 7.0,
+      "description": "The county coroner examined Helen's death to determine if any foul play was involved"
+    },
+    {
+      "source": "HELEN",
+      "target": "SPECKLED BAND",
+      "weight": 1.0,
+      "description": "Helen's last words were about the \"speckled band,\" suggesting a direct connection between her death and this event"
+    },
+    {
+      "source": "HELEN",
+      "target": "NIGHT-DRESS",
+      "weight": 1.0,
+      "description": "Helen was found in her night-dress when she died, symbolizing her vulnerability"
+    }
+  ]
+}

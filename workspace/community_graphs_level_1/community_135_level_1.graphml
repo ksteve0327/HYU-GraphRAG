@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TRELWANEY HOPE">
+      <data key="d0">TRELWANEY HOPE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Trelawney Hope is a notable figure characterized by his dual roles in both personal and professional spheres. He is the husband of Lady Hilda, and his response to a particular letter holds significant implications for their relationship, suggesting that their personal dynamic is fraught with potential conflict or tension. 
+
+In addition to his personal life, Mr. Trelawney Hope serves as the Right Honourable Secretary for European Affairs. In this capacity, he plays a critical role in "The Advent...</data>
+    </node>
+    <node id="EUROPEAN SECRETARY">
+      <data key="d0">EUROPEAN SECRETARY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">The European Secretary is a prominent political figure with significant responsibilities pertaining to national security. Recently, the Secretary has expressed serious concerns over the loss of a crucial state document, highlighting the potential implications for national security and the need for immediate investigation. Despite this alarming situation, the European Secretary has also shown excitement regarding developments related to the ongoing incident, suggesting that there may be promisin...</data>
+    </node>
+    <node id="PRIME MINISTER">
+      <data key="d0">PRIME MINISTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">4</data>
+      <data key="d4">The Prime Minister is a pivotal character in the narrative, acting as a political leader deeply involved in a pressing situation. He is portrayed as a figure of authority who provides counsel to other key characters, specifically advising Lord Bellinger and Trelawney Hope against informing the police about a missing document, suggesting a strategic approach to potentially sensitive matters. This underscores his awareness of the political implications of such revelations.
+
+Additionally, the Prim...</data>
+    </node>
+    <node id="PREMIER">
+      <data key="d0">PREMIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">The Premier is a high-ranking official who plays a crucial role in leading government discussions, particularly in relation to pressing issues such as the missing document and the potential for war. This position holds significant authority and responsibility, especially as the Premier oversees various government operations. Recently, the Premier has expressed distress over the loss of a confidential letter, indicating that the situation is causing concern at the highest levels of government. F...</data>
+    </node>
+    <node id="LADY HILDA TRELAWNEY HOPE">
+      <data key="d0">LADY HILDA TRELAWNEY HOPE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Lady Hilda Trelawney Hope is a prominent figure linked to a scandal involving a significant letter. She is deeply concerned about the implications of this event for her life and her husband’s political career. As the lovely youngest daughter of the Duke of Belminster, her status adds weight to the circumstances surrounding the unfolding drama. The mysterious disappearance of a crucial paper has become a source of anxiety for Lady Hilda, further complicating her situation as she navigates the ch...</data>
+    </node>
+    <node id="LADY HILDA">
+      <data key="d0">LADY HILDA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Lady Hilda is a woman in distress, concerned about a letter that could jeopardize her marriage to her husband.</data>
+    </node>
+    <node id="LUCAS">
+      <data key="d0">LUCAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Lucas is a pivotal character involved in the exchange of a significant document, which plays a crucial role in the unfolding narrative. He is directly associated with a struggle that emerges from this exchange, indicating his importance to the central conflict. Additionally, Lucas holds a letter penned by Lady Hilda, which he strategically uses as leverage against her. This key possession not only underscores his influence in the situation but also highlights the tension in their relationship. ...</data>
+    </node>
+    <node id="LORD BELLINGER">
+      <data key="d0">LORD BELLINGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Lord Bellinger is a significant character in the narrative, recognized for his roles in both diplomatic matters and political leadership. He has served as the Premier of Britain twice, underscoring his prominence in the government and his involvement in critical decision-making processes. This stature positions him as a figure of considerable influence.
+
+In the story, Lord Bellinger finds himself in a predicament that compels him to seek the assistance of the renowned detective Sherlock Holmes....</data>
+    </node>
+    <node id="DESPATCH-BOX">
+      <data key="d0">DESPATCH-BOX</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The despatch-box is a location where important documents are stored, which Lady Hilda accessed under duress.</data>
+    </node>
+    <node id="CABINET">
+      <data key="d0">CABINET</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Cabinet consists of senior officials who advise the Premier and are privy to state secrets, including the existence of a crucial letter.</data>
+    </node>
+    <node id="STATE SECRET">
+      <data key="d0">STATE SECRET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The event pertains to the loss of a state secret that could have significant political ramifications and could provoke international tension.</data>
+    </node>
+    <node id="FOREIGN POTENTATE">
+      <data key="d0">FOREIGN POTENTATE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The foreign potentate is a political leader who has expressed concerns regarding colonial developments in England and authored the urgent letter that has gone missing.</data>
+    </node>
+    <node id="TRELAWNEY HOPE">
+      <data key="d0">TRELAWNEY HOPE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Trelawney Hope is an individual involved in the case who is distressed about the loss of a critical document.</data>
+    </node>
+    <node id="EUROPEAN AFFAIRS">
+      <data key="d0">EUROPEAN AFFAIRS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Secretary for European Affairs refers to a governmental department responsible for relations with other European nations, represented by Trelawney Hope in the story.</data>
+    </node>
+    <node id="DUKE OF BELMINSTER">
+      <data key="d0">DUKE OF BELMINSTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Duke of Belminster is the father of Lady Hilda Trelawney Hope, holding an influential position.</data>
+    </node>
+    <node id="IMPULSIVE, LOVING GIRL">
+      <data key="d0">IMPULSIVE, LOVING GIRL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lady Hilda reflects on her past self, describing herself as an impulsive, loving girl who wrote the letter before her marriage.</data>
+    </node>
+    <edge source="TRELWANEY HOPE" target="LADY HILDA TRELAWNEY HOPE">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Hilda is the wife of Trelwaney Hope, and their relationship is complicated by the events surrounding the letter.</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="LORD BELLINGER">
+      <data key="d5">7.0</data>
+      <data key="d6">Lord Bellinger and Trelawney Hope consulted Sherlock Holmes for assistance regarding the disappearance of an important document</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="LADY HILDA">
+      <data key="d5">7.0</data>
+      <data key="d6">Trelawney Hope is Lady Hilda's husband, whose happiness is at stake due to the letter</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="EUROPEAN AFFAIRS">
+      <data key="d5">6.0</data>
+      <data key="d6">Trelawney Hope, as Secretary for European Affairs, brings urgency to the document's recovery due to its international significance</data>
+    </edge>
+    <edge source="TRELWANEY HOPE" target="PRIME MINISTER">
+      <data key="d5">5.0</data>
+      <data key="d6">Trelawney Hope was acting on the advice of the Prime Minister concerning the missing document</data>
+    </edge>
+    <edge source="EUROPEAN SECRETARY" target="CABINET">
+      <data key="d5">8.0</data>
+      <data key="d6">The European Secretary is a member of the Cabinet, responsible for matters related to state secrets and public duty</data>
+    </edge>
+    <edge source="EUROPEAN SECRETARY" target="LUCAS">
+      <data key="d5">6.0</data>
+      <data key="d6">Lucas may have established communications with the European Secretary’s household, which relates to the investigation</data>
+    </edge>
+    <edge source="EUROPEAN SECRETARY" target="STATE SECRET">
+      <data key="d5">6.0</data>
+      <data key="d6">The European Secretary is involved in the matter of the lost state secret and the potential fallout from its publication</data>
+    </edge>
+    <edge source="EUROPEAN SECRETARY" target="PRIME MINISTER">
+      <data key="d5">6.0</data>
+      <data key="d6">The European Secretary and the Prime Minister collaborate on matters of politics and the investigation regarding the letter</data>
+    </edge>
+    <edge source="EUROPEAN SECRETARY" target="FOREIGN POTENTATE">
+      <data key="d5">1.0</data>
+      <data key="d6">The European Secretary is working to understand the ramifications of the foreign potentate's letter, which could affect international relations</data>
+    </edge>
+    <edge source="EUROPEAN SECRETARY" target="DESPATCH-BOX">
+      <data key="d5">1.0</data>
+      <data key="d6">The European Secretary is involved in the discussion regarding the contents and the importance of the despatch-box</data>
+    </edge>
+    <edge source="PRIME MINISTER" target="LORD BELLINGER">
+      <data key="d5">6.0</data>
+      <data key="d6">Lord Bellinger consulted the Prime Minister before turning to Sherlock Holmes for help</data>
+    </edge>
+    <edge source="PRIME MINISTER" target="DESPATCH-BOX">
+      <data key="d5">5.0</data>
+      <data key="d6">The Prime Minister is involved in the inquiry about the despatch-box and what it contains</data>
+    </edge>
+    <edge source="PREMIER" target="CABINET">
+      <data key="d5">9.0</data>
+      <data key="d6">The Premier oversees the Cabinet, comprising members responsible for important state issues, including the management of confidential matters</data>
+    </edge>
+    <edge source="PREMIER" target="TRELAWNEY HOPE">
+      <data key="d5">7.0</data>
+      <data key="d6">The Premier is involved in the discussion regarding the consequences of the missing document, affecting Trelawney Hope</data>
+    </edge>
+    <edge source="PREMIER" target="STATE SECRET">
+      <data key="d5">7.0</data>
+      <data key="d6">The Premier expresses concern over the potential consequences of the state secret's loss</data>
+    </edge>
+    <edge source="PREMIER" target="FOREIGN POTENTATE">
+      <data key="d5">6.0</data>
+      <data key="d6">The Premier is concerned about the implications of the letter written by the foreign potentate, highlighting the tension between countries</data>
+    </edge>
+    <edge source="LADY HILDA TRELAWNEY HOPE" target="DUKE OF BELMINSTER">
+      <data key="d5">6.0</data>
+      <data key="d6">Lady Hilda is the daughter of the Duke of Belminster, indicating familial ties and potential influence</data>
+    </edge>
+    <edge source="LADY HILDA" target="LUCAS">
+      <data key="d5">9.0</data>
+      <data key="d6">Lucas has leverage over Lady Hilda because he possesses an indiscreet letter that could harm her marriage</data>
+    </edge>
+    <edge source="LADY HILDA" target="IMPULSIVE, LOVING GIRL">
+      <data key="d5">7.0</data>
+      <data key="d6">Lady Hilda reflects on her previous self and the letter she wrote that threatens her marriage</data>
+    </edge>
+    <edge source="LADY HILDA" target="DESPATCH-BOX">
+      <data key="d5">6.0</data>
+      <data key="d6">Lady Hilda opened the despatch-box to steal a document that Lucas requested in exchange for her letter</data>
+    </edge>
+    <edge source="LUCAS" target="DESPATCH-BOX">
+      <data key="d5">5.0</data>
+      <data key="d6">Lucas is a central figure in a situation that involves the despatch-box, which is significant in their exchange of a letter. He specifically requested a document from the despatch-box, indicating that this item is crucial for the completion of their transaction. Additionally, it has been noted that the despatch-box contains a document that Lucas had been concealing. This reveals a deeper connection between Lucas and the despatch-box, highlighting his indirect involvement with it, as it serves a...</data>
+    </edge>
+    <edge source="CABINET" target="STATE SECRET">
+      <data key="d5">1.0</data>
+      <data key="d6">The Cabinet members were informed about the state secret and are responsible for maintaining its confidentiality</data>
+    </edge>
+  </graph>
+</graphml>

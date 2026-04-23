@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. MELAS">
+      <data key="d0">MR. MELAS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">5</data>
+      <data key="d4">Mr. Melas is a Greek interpreter residing in London, renowned for his linguistic skills and frequently sought after for his translation services. His expertise becomes crucial in various situations, including his involvement with the famed detective Sherlock Holmes, who considers Mr. Melas indispensable for facilitating communication related to an ongoing case.
+
+However, Mr. Melas finds himself in a precarious situation when he is kidnapped by an individual named Mr. Latimer. Throughout his cap...</data>
+    </node>
+    <node id="LATIMER">
+      <data key="d0">LATIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Latimer is a fashionably dressed young man who sought the services of Mr. Melas for interpreting but displays suspicious behavior.</data>
+    </node>
+    <node id="PAUL KRATIDES">
+      <data key="d0">PAUL KRATIDES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Paul Kratides is a Greek gentleman from Athens who is missing and the subject of investigation.</data>
+    </node>
+    <node id="MR. LATIMER">
+      <data key="d0">MR. LATIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Latimer is a powerful, broad-shouldered young fellow who appears to have kidnapped Mr. Melas for unknown reasons.</data>
+    </node>
+    <node id="UNCERTAIN ENCOUNTER">
+      <data key="d0">UNCERTAIN ENCOUNTER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The encounter involving Mr. Melas being kidnapped and brought to an unknown location for questioning.</data>
+    </node>
+    <node id="GREEK GENTLEMAN">
+      <data key="d0">GREEK GENTLEMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Greek gentleman is referenced as a visitor whom Mr. Melas is being asked to provide information about.</data>
+    </node>
+    <edge source="MR. MELAS" target="MR. LATIMER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Latimer has kidnapped Mr. Melas and is threatening him for unknown reasons</data>
+    </edge>
+    <edge source="MR. MELAS" target="UNCERTAIN ENCOUNTER">
+      <data key="d5">7.0</data>
+      <data key="d6">The uncertain encounter is centered around Mr. Melas being abducted by Mr. Latimer</data>
+    </edge>
+    <edge source="MR. MELAS" target="LATIMER">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Melas was approached by Mr. Latimer for interpretation services, indicating a direct professional relationship based on language translation.</data>
+    </edge>
+    <edge source="MR. MELAS" target="PAUL KRATIDES">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Melas connects Paul Kratides to the case of kidnapping he describes</data>
+    </edge>
+    <edge source="MR. MELAS" target="GREEK GENTLEMAN">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Melas is being pressured to provide answers about the Greek gentleman during the interrogation</data>
+    </edge>
+    <edge source="MR. LATIMER" target="UNCERTAIN ENCOUNTER">
+      <data key="d5">1.0</data>
+      <data key="d6">The uncertain encounter involves Mr. Latimer who is the abductor in question</data>
+    </edge>
+  </graph>
+</graphml>

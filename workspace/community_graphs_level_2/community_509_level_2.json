@@ -1,0 +1,49 @@
+{
+  "community": 509,
+  "level": 2,
+  "parent": 194,
+  "size": 3,
+  "title": "West Section Coaling Company and Local Dynamics",
+  "summary": "The community is centered around the West Section Coaling Company, a key player in the coal supply industry, and its relationship with local entities such as Merton Lodge and the State & Merton County Railroad Company. The dynamics include financial contributions to local institutions and significant property transactions involving former local mine owner Archie Swindon.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "STATE & MERTON COUNTY RAILROAD COMPANY",
+      "label": "STATE & MERTON COUNTY RAILROAD COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The State & Merton County Railroad Company is involved in purchasing property vacated by local individuals, including Archie Swindon."
+    },
+    {
+      "id": "WEST SECTION COALING COMPANY",
+      "label": "WEST SECTION COALING COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The West Section Coaling Company is a firm that operates in the coal supply industry. As part of its corporate responsibilities, the company has made its annual financial contribution to the lodge. This contribution is a testament to the company's commitment to fulfilling its obligations and supporting community initiatives. Through its operations in coal supply, the West Section Coaling Company plays a role in the energy sector, while also engaging in financial participation that benefits loca..."
+    },
+    {
+      "id": "ARCHIE SWINDON",
+      "label": "ARCHIE SWINDON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Archie Swindon is a former local mine owner who sold his property and left the district due to pressure from a ring of blackmailers."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ARCHIE SWINDON",
+      "target": "STATE & MERTON COUNTY RAILROAD COMPANY",
+      "weight": 5.0,
+      "description": "Archie Swindon sold his property which was then bought by the State & Merton County Railroad Company."
+    },
+    {
+      "source": "WEST SECTION COALING COMPANY",
+      "target": "STATE & MERTON COUNTY RAILROAD COMPANY",
+      "weight": 4.0,
+      "description": "Both companies are involved in local coal and railroad operations, indicating a possible market interaction."
+    }
+  ]
+}

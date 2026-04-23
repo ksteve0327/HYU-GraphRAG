@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRECKINRIDGE">
+      <data key="d0">BRECKINRIDGE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">Breckinridge is a notable dealer and salesman operating in Covent Garden, primarily recognized for his involvement in the geese trade. He is depicted as having acquired geese from Mrs. Oakshott, which he subsequently sold to various buyers, indicating his role as an intermediary in this agricultural market. Beyond this transaction, Breckinridge is also noted for supplying geese to the Alpha Inn and other vendors, highlighting his significance not only as a dealer but also as a supplier within t...</data>
+    </node>
+    <node id="MRS. OAKSHOTT">
+      <data key="d0">MRS. OAKSHOTT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Oakshott is an egg and poultry supplier based at 117 Brixton Road. She is notably involved in the local poultry trade, having sold geese to a salesman, which sparked a sequence of events in her business dealings. One specific transaction involved her selling geese to a customer identified as Alpha. This transaction highlights her role as a key supplier within the community, particularly in the domain of poultry sales, emphasizing her influence and connections in the industry.</data>
+    </node>
+    <node id="MR. WINDIGATE">
+      <data key="d0">MR. WINDIGATE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Windigate is a notable member of a club that received geese from Breckinridge. Additionally, he is identified as a person who purchased geese from Mrs. Oakshott for an organization referred to as the Alpha. This indicates that Mr. Windigate is actively involved in the acquisition and distribution of geese, contributing to the activities of both the club he belongs to and the Alpha. His role underscores a connection to local avian-related endeavors, reflecting an interest in nature and commu...</data>
+    </node>
+    <node id="ALPHA">
+      <data key="d0">ALPHA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "ALPHA" refers to both a location or organization involved in the buying and selling of geese, as well as the name of a club that Mr. Windigate belongs to. In the context of its operations, ALPHA is recognized for its engagement in the trade of geese, indicating a focus on avian commerce, potentially encompassing aspects such as livestock management, breeding, and market sales. This aspect of ALPHA implies an established role within a niche market, likely serving consumers and suppli...</data>
+    </node>
+    <node id="BRIKSTON ROAD">
+      <data key="d0">BRIKSTON ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Brixton Road is a location referred to where Mrs. Oakshott is associated.</data>
+    </node>
+    <edge source="BRECKINRIDGE" target="ALPHA">
+      <data key="d5">6.0</data>
+      <data key="d6">Breckinridge is associated with the geese sold to the Alpha</data>
+    </edge>
+    <edge source="BRECKINRIDGE" target="MRS. OAKSHOTT">
+      <data key="d5">5.0</data>
+      <data key="d6">Breckinridge refers to Mrs. Oakshott when discussing her in the context of geese sales</data>
+    </edge>
+    <edge source="BRECKINRIDGE" target="MR. WINDIGATE">
+      <data key="d5">5.0</data>
+      <data key="d6">Breckinridge sold the geese to Mr. Windigate</data>
+    </edge>
+    <edge source="MRS. OAKSHOTT" target="ALPHA">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Oakshott sold geese to Mr. Windigate for the Alpha</data>
+    </edge>
+    <edge source="MRS. OAKSHOTT" target="MR. WINDIGATE">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Windigate purchased geese from Mrs. Oakshott</data>
+    </edge>
+    <edge source="MRS. OAKSHOTT" target="BRIKSTON ROAD">
+      <data key="d5">1.0</data>
+      <data key="d6">Mrs. Oakshott is associated with Brixton Road as the location connected to the sale of the geese</data>
+    </edge>
+    <edge source="MR. WINDIGATE" target="ALPHA">
+      <data key="d5">11.0</data>
+      <data key="d6">Mr. Windigate is a member of the Alpha club, an organization that plays a role in the acquisition and management of geese. He took action by purchasing geese from Mrs. Oakshott specifically for the Alpha. These geese were subsequently taken to the Alpha club, indicating that Mr. Windigate is actively involved in the club's operations surrounding these animals. His participation highlights a connection between individual members and the resources managed by the club, particularly relating to the...</data>
+    </edge>
+  </graph>
+</graphml>

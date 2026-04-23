@@ -1,0 +1,77 @@
+{
+  "community": 348,
+  "level": 2,
+  "parent": 87,
+  "size": 5,
+  "title": "Wisteria Lodge Investigation",
+  "summary": "The community centers around the investigation of Wisteria Lodge, particularly through the involvement of Inspector Baynes. Key elements include a suspicious house, unusual evidence found within, and a series of clues that guide the investigative process. The roles of various entities such as animals involved in the case further intertwine the community's narrative.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "BAYNES",
+      "label": "BAYNES",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 3,
+      "description": "Baynes is a character who plays a significant role alongside the detective during a visit to Wisteria Lodge. He is portrayed as an inspector who closely collaborates with Holmes, showcasing notable skill and intuition in his profession. As a local inspector, Baynes is dedicated to solving criminal cases, and he is eager to establish his reputation within the investigative community. His desire to make a name for himself drives him to engage actively in the pursuit of justice, indicating a blend..."
+    },
+    {
+      "id": "A HOUSE",
+      "label": "A HOUSE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The house described is suspected to have been a scene of a crime, featuring unusual remnants like charred bones and a sink with blood."
+    },
+    {
+      "id": "LAMB",
+      "label": "LAMB",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lamb, or kid, is identified as an animal that was killed, playing a critical role in the investigations led by Holmes and Baynes."
+    },
+    {
+      "id": "WHITE COCK",
+      "label": "WHITE COCK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The white cock is another animal involved in the peculiar activities observed in the house, noted for its severed head."
+    },
+    {
+      "id": "THE NOTE",
+      "label": "THE NOTE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The note referenced in the story is linked to the colors of San Pedro and is a clue in the investigation involving Henderson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LAMB",
+      "target": "A HOUSE",
+      "weight": 8.0,
+      "description": "The remains of the lamb are found in the house as a central piece of evidence in the investigation"
+    },
+    {
+      "source": "BAYNES",
+      "target": "A HOUSE",
+      "weight": 7.0,
+      "description": "Inspector Baynes investigates the house which is central to the case, highlighting the presence of unusual evidence"
+    },
+    {
+      "source": "WHITE COCK",
+      "target": "A HOUSE",
+      "weight": 1.0,
+      "description": "The severed head of the white cock is discovered in the house, contributing to the unraveling mystery"
+    },
+    {
+      "source": "BAYNES",
+      "target": "THE NOTE",
+      "weight": 1.0,
+      "description": "Baynes refers to the note in connection with the colors of San Pedro, which is part of the evidence needed to solve the case"
+    }
+  ]
+}

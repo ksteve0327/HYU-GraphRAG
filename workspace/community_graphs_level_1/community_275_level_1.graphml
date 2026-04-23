@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WILLIAM KIRWAN">
+      <data key="d0">WILLIAM KIRWAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">6</data>
+      <data key="d4">William Kirwan was a middle-sized man known primarily as a coachman who tragically became the victim of a violent crime. He was found deceased with a revolver wound, marking him as a significant figure in an investigating murder case led by the famous detective, Sherlock Holmes. Alongside his lifeless body was a note that may contain vital information pertinent to the ongoing investigation.
+
+Kirwan's fate intertwined with the Cunningham family, to whom he was notably loyal. His connection to Al...</data>
+    </node>
+    <node id="CUNNINGHAM">
+      <data key="d0">CUNNINGHAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Cunningham is an old gentleman who plays a significant role in the discussion surrounding a burglary case, particularly concerning the reward offered for information leading to the apprehension of the burglar. He is noted for his decency, which reflects positively on his character. Additionally, Cunningham is the owner of the estate where a murder took place, further highlighting his involvement in local affairs. His connection to both the burglary and the murder underscores his prominence with...</data>
+    </node>
+    <node id="THE ROBBERY">
+      <data key="d0">THE ROBBERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The robbery involved the forced entry into the lodge where William Kirwan was murdered.</data>
+    </node>
+    <node id="MOTHER OF WILLIAM KIRWAN">
+      <data key="d0">MOTHER OF WILLIAM KIRWAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The mother of William Kirwan, who is old, deaf, and affected by the shock of her son's death.</data>
+    </node>
+    <node id="REVOLVER WOUND">
+      <data key="d0">REVOLVER WOUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cause of death for William Kirwan, which is a significant detail in the murder investigation as it indicates a violent crime.</data>
+    </node>
+    <node id="SCRAP OF PAPER">
+      <data key="d0">SCRAP OF PAPER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The scrap of paper is a key piece of evidence in the investigation, which Holmes believes holds vital clues to the crime.</data>
+    </node>
+    <node id="NIGHT RAID">
+      <data key="d0">NIGHT RAID</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The night raid refers to the event where Alec Cunningham and others attempted to steal from Mr. Acton, setting off the sequence of related criminal activities.</data>
+    </node>
+    <edge source="WILLIAM KIRWAN" target="REVOLVER WOUND">
+      <data key="d5">10.0</data>
+      <data key="d6">William Kirwan died as a result of a revolver wound, making this an essential detail in the investigation of his murder</data>
+    </edge>
+    <edge source="WILLIAM KIRWAN" target="THE ROBBERY">
+      <data key="d5">9.0</data>
+      <data key="d6">William Kirwan was a victim of the robbery that led to his death</data>
+    </edge>
+    <edge source="WILLIAM KIRWAN" target="SCRAP OF PAPER">
+      <data key="d5">9.0</data>
+      <data key="d6">The scrap of paper is directly related to the investigation surrounding William Kirwan's death as it may provide key evidence</data>
+    </edge>
+    <edge source="WILLIAM KIRWAN" target="CUNNINGHAM">
+      <data key="d5">8.0</data>
+      <data key="d6">William Kirwan was a devoted coachman in service to the Cunningham family, making his death a personal loss for Cunningham</data>
+    </edge>
+    <edge source="WILLIAM KIRWAN" target="MOTHER OF WILLIAM KIRWAN">
+      <data key="d5">7.0</data>
+      <data key="d6">William Kirwan lived with his mother at the lodge, implying a familial relationship</data>
+    </edge>
+    <edge source="WILLIAM KIRWAN" target="NIGHT RAID">
+      <data key="d5">1.0</data>
+      <data key="d6">William Kirwan was closely connected to the night raid by following his masters, which was integral to the event</data>
+    </edge>
+  </graph>
+</graphml>

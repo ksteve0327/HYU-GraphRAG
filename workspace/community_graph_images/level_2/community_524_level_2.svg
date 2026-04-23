@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Ettie Shafter and Jacob Shafter Community Overview</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 524 · Original size 2 · Nodes 2 · Edges 1</text>
+  <text x="82" y="160" class="summary">This community centers around Ettie Shafter and her father Jacob Shafter, highlighting their relationships and interactions in the township of Vermissa. Ettie is notably known for her romantic involvement with Jack McMurdo, which creates dynamics affecting he...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="180.00" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /></g>
+  <g><g><title>ETTIE SHAFTER | PERSON | degree 5 | Ettie Shafter is a strikingly beautiful young woman, known for her deep affection for Jack McMurdo. She is the daughter of Jacob Shafter and manages the family boarding house, where she often interacts with various residents and guests. Despite her charm, Ettie faces significant pressure from her father regarding her romantic relationship with McMurdo, creating tension in her personal life. Ettie&#x27;s love for Jack is profound, as they navigate the challenges and dangers that arise within their l....</title><circle cx="90.00" cy="1210.00" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>JACOB SHAFTER | PERSON | degree 3 | Jacob Shafter is a local resident of Vermissa who operates a boarding house in the township. He is widely regarded as an honest individual, earning a reputation for his integrity within the community. Jacob is also noted for his kindness and support, particularly towards old acquaintances; he has extended his hospitality to McMurdo, allowing him to share meals at his house. This gesture reflects a level of friendship and a willingness to help others in need. Overall, Jacob Shafter is characteri...</title><circle cx="1710.00" cy="180.00" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="110.22" y="1214.00" class="label">ETTIE SHAFTER</text><text x="1729.39" y="184.00" class="label">JACOB SHAFTER</text></g>
+</svg>

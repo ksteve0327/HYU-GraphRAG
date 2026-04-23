@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PRAGUE">
+      <data key="d0">PRAGUE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">7</data>
+      <data key="d4">Prague is a significant city located in the Czech Republic, known for its rich history and cultural heritage. It serves as a pivotal setting in conjunction with the case concerning Professor Presbury. The city is notably connected to multiple elements surrounding the professor's mysterious activities. A crucial piece of evidence, a letter postmarked from Prague, has been linked to the professor's case, highlighting the city’s relevance to the ongoing investigation. 
+
+During a recent enigmatic t...</data>
+    </node>
+    <node id="WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN">
+      <data key="d0">WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Wilhelm Gottsreich Sigismond von Ormstein is the Grand Duke of Cassel-Felstein and the hereditary King of Bohemia, who is seeking help from Sherlock Holmes to recover compromising letters from Irene Adler.</data>
+    </node>
+    <node id="H. LOWENSTEIN">
+      <data key="d0">H. LOWENSTEIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">H. Lowenstein is an obscure scientist based in Prague known for his strength-giving serum and striving for the secret of rejuvenescence and the elixir of life.</data>
+    </node>
+    <node id="UNKNOWN SECRET PROCESS">
+      <data key="d0">UNKNOWN SECRET PROCESS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The event involves a secret process related to rejuvenescence using a serum.</data>
+    </node>
+    <node id="CLOTTILDE LOTHEMAN VON SAXE-MENINGEN">
+      <data key="d0">CLOTTILDE LOTHEMAN VON SAXE-MENINGEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Clotilde Lotheman von Saxe-Meningen is the second daughter of the King of Scandinavia and the King's intended bride, known for her strict family principles and delicacy.</data>
+    </node>
+    <node id="HOUSE OF ORMSTEIN">
+      <data key="d0">HOUSE OF ORMSTEIN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The House of Ormstein is a royal family in Europe, specifically the hereditary kings of Bohemia, linked to royal matters and scandals.</data>
+    </node>
+    <node id="WARSAW">
+      <data key="d0">WARSAW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Warsaw is a city where the King made the acquaintance of Irene Adler during a lengthy visit.</data>
+    </node>
+    <edge source="PRAGUE" target="H. LOWENSTEIN">
+      <data key="d5">8.0</data>
+      <data key="d6">H. Lowenstein resides and works in Prague as an obscure scientist</data>
+    </edge>
+    <edge source="PRAGUE" target="WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN">
+      <data key="d5">5.0</data>
+      <data key="d6">Wilhelm travelled from Prague to seek assistance from Holmes in resolving his predicament.</data>
+    </edge>
+    <edge source="WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN" target="HOUSE OF ORMSTEIN">
+      <data key="d5">8.0</data>
+      <data key="d6">Wilhelm is the representative of the House of Ormstein, acting in his capacity as King to resolve delicate issues related to his royal status.</data>
+    </edge>
+    <edge source="WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN" target="CLOTTILDE LOTHEMAN VON SAXE-MENINGEN">
+      <data key="d5">7.0</data>
+      <data key="d6">Clotilde is set to marry Wilhelm, which complicates his situation involving Irene Adler.</data>
+    </edge>
+    <edge source="WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN" target="WARSAW">
+      <data key="d5">1.0</data>
+      <data key="d6">The King first met Irene Adler in Warsaw, where their relationship began.</data>
+    </edge>
+    <edge source="H. LOWENSTEIN" target="UNKNOWN SECRET PROCESS">
+      <data key="d5">9.0</data>
+      <data key="d6">Lowenstein is responsible for the secret process involving the serum related to rejuvenescence</data>
+    </edge>
+  </graph>
+</graphml>

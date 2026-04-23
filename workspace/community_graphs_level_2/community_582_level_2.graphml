@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. GARCIA">
+      <data key="d0">MR. GARCIA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Garcia is the deceased individual whose murder is currently under investigation. He was found dead on Oxshott Common, a discovery that has prompted a thorough police inquiry into the circumstances surrounding his death. The investigation seeks to uncover details about the events leading to Mr. Garcia's demise and any potential suspects involved in the case. His death has raised significant concerns within the community, as authorities work diligently to bring clarity to this tragic incident.</data>
+    </node>
+    <node id="MR. SCOTT ECCLES">
+      <data key="d0">MR. SCOTT ECCLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Scott Eccles is a character involved in the investigation of Mr. Garcia's death, who was expected to meet him on the night of the incident.</data>
+    </node>
+    <node id="THE SERVANT">
+      <data key="d0">THE SERVANT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The servant associated with Mr. Garcia is suspected of involvement in the murder as he fled on the same night Mr. Garcia was killed.</data>
+    </node>
+    <node id="OXSHOTT COMMON">
+      <data key="d0">OXSHOTT COMMON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Oxshott Common is a location where Mr. Garcia was found dead, described as a lonely area nearly a mile from his home.</data>
+    </node>
+    <edge source="MR. GARCIA" target="OXSHOTT COMMON">
+      <data key="d5">17.0</data>
+      <data key="d6">Mr. Garcia was discovered deceased on Oxshott Common, creating a prominent geographical connection to the ongoing murder investigation. The circumstances surrounding his death have drawn immediate attention to the location, as it serves as a pivotal site in understanding the events leading up to and including the tragic incident. The confirmation of Mr. Garcia’s body being found at Oxshott Common firmly establishes the area as a critical component of the murder case, underscoring its relevance ...</data>
+    </edge>
+    <edge source="MR. GARCIA" target="MR. SCOTT ECCLES">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Scott Eccles had an appointment with Mr. Garcia on the night of his death, indicated by the letter found in Garcia's pocket.</data>
+    </edge>
+    <edge source="MR. GARCIA" target="THE SERVANT">
+      <data key="d5">7.0</data>
+      <data key="d6">The servant's fleeing on the night of Mr. Garcia's murder suggests potential participation in the crime</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,49 @@
+{
+  "community": 407,
+  "level": 2,
+  "parent": 130,
+  "size": 3,
+  "title": "Alice Rucastle Kidnapping Case",
+  "summary": "The community centers around the case of Alice Rucastle, presumed kidnapped and likely held captive by her father, Mr. Rucastle. The primary entities, Alice Rucastle, Mr. Rucastle, and the skylight from which Alice escaped, are interconnected through relationships that reveal critical aspects of her disappearance and the potential inactions of her captor.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "ALICE RUCASTLE",
+      "label": "ALICE RUCASTLE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Alice Rucastle is the presumed kidnapped daughter who was mentioned to have gone missing and is potentially held captive."
+    },
+    {
+      "id": "RUCASTLE",
+      "label": "RUCASTLE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mr. Rucastle is connected with the Copper Beeches, likely the mastermind behind the situation involving Alice Rucastle."
+    },
+    {
+      "id": "SKYLIGHT",
+      "label": "SKYLIGHT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The skylight is a physical feature in the room from which the kidnapped victim, Alice Rucastle, was believed to have escaped."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ALICE RUCASTLE",
+      "target": "RUCASTLE",
+      "weight": 7.0,
+      "description": "Alice Rucastle is the daughter of Mr. Rucastle, who is suspected to be imprisoned"
+    },
+    {
+      "source": "ALICE RUCASTLE",
+      "target": "SKYLIGHT",
+      "weight": 7.0,
+      "description": "Alice Rucastle escaped through the skylight, which was integral to her disappearance"
+    }
+  ]
+}

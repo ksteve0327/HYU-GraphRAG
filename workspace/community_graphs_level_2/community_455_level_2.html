@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 455 - Von Bork Espionage Network</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 455 - Von Bork Espionage Network</h1>
+    <div class="meta">Level 2 · Community 455 · Original size 13 · Rendered nodes 13 · Rendered edges 12 · Rank 8.50</div>
+    <p class="summary">The Von Bork espionage network comprises key entities, including espionage operative Von Bork, his superior Baron Von Herling, and various communication methods significant for their intelligence operations. This network highlights the intricate connections between personal stakes and espionage efforts during a time of national security interest.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 455, "level": 2, "parent": 164, "size": 13, "title": "Von Bork Espionage Network", "summary": "The Von Bork espionage network comprises key entities, including espionage operative Von Bork, his superior Baron Von Herling, and various communication methods significant for their intelligence operations. This network highlights the intricate connections between personal stakes and espionage efforts during a time of national security interest.", "rank": 8.5, "nodes": [{"id": "VON BORK", "label": "VON BORK", "type": "PERSON", "degree": 25, "frequency": 6, "description": "Von Bork is a prominent German secret-service agent known for his exceptional skills in espionage, operating on behalf of the Kaiser. He has been stationed in a foreign country for four years, during which he has successfully engaged in various intelligence activities related to national security. His involvement in espionage and handling of sensitive information underlines the importance of his role in the ongoing conflict.\n\nDespite his talents and productive efforts in the field, Von Bork fin..."}, {"id": "BARON VON HERLING", "label": "BARON VON HERLING", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Baron Von Herling is the chief secretary of the legation accompanying Von Bork, noted for his political career and strong stature."}, {"id": "GERMANY", "label": "GERMANY", "type": "GEO", "degree": 2, "frequency": 2, "description": "Germany is a country that has played a significant role in the speaker's past dealings and investigations. It is not only seen as a pivotal location in the context of these dealings but also stands out as a potential place of origin for the speaker's father. Furthermore, Germany is viewed as a possible refuge, suggesting its importance as a safe haven or a point of connection to familial roots. Overall, Germany encompasses both a historical significance in the speaker's experiences and a person..."}, {"id": "JACK JAMES", "label": "JACK JAMES", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Jack James is an American citizen currently imprisoned in Portland due to legal issues in Britain."}, {"id": "BERLIN", "label": "BERLIN", "type": "GEO", "degree": 1, "frequency": 1, "description": "Berlin is the capital of Germany and where Von Bork is likely to return within the week."}, {"id": "AUGUST", "label": "AUGUST", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The second of August refers to a significant date mentioned in the epilogue, marking a time of turmoil."}, {"id": "NAVAL SIGNALS", "label": "NAVAL SIGNALS", "type": "EVENT", "degree": 1, "frequency": 1, "description": "An important category regarding naval communication codes that Von Bork is interested in collecting."}, {"id": "AMERICAN CITIZEN", "label": "AMERICAN CITIZEN", "type": "PERSON", "degree": 1, "frequency": 1, "description": "A generic reference to individuals who have citizenship in the United States, including Jack James."}, {"id": "MARCONI", "label": "MARCONI", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Marconi refers to the method of communication mentioned in the context of espionage and signals, developed by Guglielmo Marconi."}, {"id": "SEMAPHORE", "label": "SEMAPHORE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Semaphore is a visual signaling system referred to in the conversation about communication methods for espionage."}, {"id": "LAMP CODE", "label": "LAMP CODE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "Lamp code is another method of sending signals referenced in the context of espionage communications."}, {"id": "COPS", "label": "COPS", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The term 'coppers' in the dialogue refers to police officers, indicating law enforcement involved in capturing Steiner."}, {"id": "COUNT VON UND ZU GRAFENSTEIN", "label": "COUNT VON UND ZU GRAFENSTEIN", "type": "PERSON", "degree": 1, "frequency": 1, "description": "A relative of Von Bork's family whom the speaker saved from murder, linking historical connections among characters."}], "edges": [{"source": "VON BORK", "target": "BERLIN", "weight": 8.0, "description": "Von Bork is expected to return to Berlin after his mission, linking his journey back home to his activities in England."}, {"source": "VON BORK", "target": "NAVAL SIGNALS", "weight": 8.0, "description": "Von Bork wants to collect updated information on naval signals as part of his intelligence efforts."}, {"source": "VON BORK", "target": "BARON VON HERLING", "weight": 7.0, "description": "Baron Von Herling is in conversation with Von Bork, who is his colleague on a mission related to espionage."}, {"source": "VON BORK", "target": "COPS", "weight": 6.0, "description": "Von Bork expresses concern about the law enforcement's knowledge and tracking of his operations, connecting him to the police's involvement."}, {"source": "VON BORK", "target": "GERMANY", "weight": 6.0, "description": "Von Bork's identity and actions are tied to Germany, emphasizing his national allegiance during the confrontation."}, {"source": "VON BORK", "target": "JACK JAMES", "weight": 5.0, "description": "Von Bork is involved in espionage operations, employing Jack James who is currently imprisoned"}, {"source": "VON BORK", "target": "COUNT VON UND ZU GRAFENSTEIN", "weight": 5.0, "description": "Von Bork's family connections link him to the Count, indicating a personal stake in the revelations made."}, {"source": "VON BORK", "target": "MARCONI", "weight": 4.0, "description": "Von Bork discusses methods of communication used in espionage, including Marconi's inventions"}, {"source": "VON BORK", "target": "SEMAPHORE", "weight": 4.0, "description": "Von Bork references semaphore as a method used for signaling in espionage"}, {"source": "AUGUST", "target": "VON BORK", "weight": 1.0, "description": "The events surrounding Von Bork occur during the significant and tumultuous August, suggesting a thematic connection."}, {"source": "JACK JAMES", "target": "AMERICAN CITIZEN", "weight": 1.0, "description": "Jack James is classified as an American citizen, tying him to the general description of American citizens"}, {"source": "VON BORK", "target": "LAMP CODE", "weight": 1.0, "description": "Von Bork mentions lamp code as part of the communication methods for espionage"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

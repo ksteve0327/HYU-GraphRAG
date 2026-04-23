@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CAMBRIDGE">
+      <data key="d0">CAMBRIDGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">Cambridge is an ancient university city, notable not only for its prestigious educational institutions but also for its involvement in various narratives, including an ongoing investigation. This city is specifically significant in the context of a case involving individuals such as Godfrey Staunton and Cyril Overton. Holmes, the detective at the center of this investigation, intends to pursue leads within Cambridge, particularly related to a telegram that is pivotal to understanding Godfrey's ...</data>
+    </node>
+    <node id="RUGGER TEAM">
+      <data key="d0">RUGGER TEAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Rugger team is a sports team at Cambridge University, which includes players like Godfrey Staunton and is led by skipper Cyril Overton.</data>
+    </node>
+    <node id="CHESTERTON">
+      <data key="d0">CHESTERTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Chesterton is one of the villages visited by Dr. Armstrong while searching for clues about Godfrey Staunton's movements.</data>
+    </node>
+    <node id="HISTON">
+      <data key="d0">HISTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Histon is another village that Dr. Armstrong explored in the course of his investigation.</data>
+    </node>
+    <node id="WATERBEACH">
+      <data key="d0">WATERBEACH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Waterbeach is a village that was checked by Dr. Armstrong during his inquiries about Godfrey Staunton.</data>
+    </node>
+    <node id="OAKINGTON">
+      <data key="d0">OAKINGTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Oakington is a village investigated by Dr. Armstrong, adding to his efforts to trace Godfrey Staunton.</data>
+    </node>
+    <edge source="CAMBRIDGE" target="CHESTERTON">
+      <data key="d5">3.0</data>
+      <data key="d6">Chesterton is a village within the vicinity of Cambridge that was explored in the investigation.</data>
+    </edge>
+    <edge source="CAMBRIDGE" target="HISTON">
+      <data key="d5">3.0</data>
+      <data key="d6">Histon is one of the nearby villages explored during the investigation occurring around Cambridge.</data>
+    </edge>
+    <edge source="CAMBRIDGE" target="WATERBEACH">
+      <data key="d5">3.0</data>
+      <data key="d6">Waterbeach is another village located near Cambridge that is linked to the investigative efforts.</data>
+    </edge>
+    <edge source="CAMBRIDGE" target="RUGGER TEAM">
+      <data key="d5">1.0</data>
+      <data key="d6">The Rugger team is based at Cambridge University and represents it in competitions.</data>
+    </edge>
+    <edge source="CAMBRIDGE" target="OAKINGTON">
+      <data key="d5">1.0</data>
+      <data key="d6">Oakington is a nearby village related to the investigation taking place in Cambridge.</data>
+    </edge>
+  </graph>
+</graphml>

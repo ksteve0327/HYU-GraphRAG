@@ -1,0 +1,251 @@
+{
+  "community": 140,
+  "level": 1,
+  "parent": 10,
+  "size": 17,
+  "title": "Tregennis Community and the Cornish Horror",
+  "summary": "The Tregennis Community is marked by the tragic entanglements of the Tregennis family, centered around the mysterious death of Brenda Tregennis and the subsequent investigation led by Sherlock Holmes. This community involves key entities such as the Vicar, Dr. Leon Sterndale, and Mortimer Tregennis, all of whom are connected through a web of relationships that illustrate underlying tensions, moral dilemmas, and complex interpersonal dynamics.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MORTIMER TREGENNIS",
+      "label": "MORTIMER TREGENNIS",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 9,
+      "description": "Mortimer Tregennis is a complex character involved in a multifaceted tragedy that intertwines criminal aspects and personal victimhood. He is portrayed as Brenda's brother, deeply horrified by the circumstances surrounding his siblings. Throughout the narrative, Tregennis is depicted as both a potential perpetrator and a victim, suggesting a duality in his character that complicates the investigation into the tragic events affecting his family.\n\nAs a lodger, Mortimer's presence plays a crucial ..."
+    },
+    {
+      "id": "DR. LEON STERNDALE",
+      "label": "DR. LEON STERNDALE",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Dr. Leon Sterndale is a prominent African explorer and a notable doctor, renowned for his expertise in exploration and lion-hunting. He has gained significant recognition, characterized by his tall stature and distinctive appearance. In the context of a tragic event concerning the Tregennis family, Dr. Sterndale has become a central figure in an ongoing investigation associated with the killing of Mortimer Tregennis.\n\nSterndale's involvement in this case is multi-faceted; not only is he implica..."
+    },
+    {
+      "id": "DR. STERNDALE",
+      "label": "DR. STERNDALE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Dr. Sterndale is a complex character known for both his physical prowess and deep moral convictions. He is depicted as a giant figure, embodying traits associated with a \"lawless lion-hunter,\" suggesting a wild and untamed nature. His actions are driven by a fervent sense of justice, particularly concerning a grievous incident involving the Tregennis family, which has seemingly sparked his pursuit of retribution.\n\nAdding to his intriguing persona, Dr. Sterndale possesses the devil's-foot root, ..."
+    },
+    {
+      "id": "PLYMOUTH",
+      "label": "PLYMOUTH",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Plymouth is a significant location mentioned in various contexts, primarily related to interactions and events involving prominent characters. It is noted that Mrs. Straker might have previously met Sherlock Holmes in Plymouth, indicating its relevance in the narrative as a place of past connections. Additionally, Dr. Sterndale references Plymouth as an intermediary stop on his journey before heading to Africa, which highlights its importance in the timeline of his travels and his return to the..."
+    },
+    {
+      "id": "VICAR",
+      "label": "VICAR",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 4,
+      "description": "The Vicar serves as a significant character in the narrative, embodying the concerns and distress of his parish. He visits Sherlock Holmes to convey alarming news, indicating a malevolent presence that threatens the well-being of the community he oversees. This visit highlights the Vicar's role as a source of vital information, seeking Holmes' expertise to address the ominous situation.\n\nFurthermore, the Vicar has established a confidential relationship with Dr. Sterndale and Brenda, which sugg..."
+    },
+    {
+      "id": "BRENDA",
+      "label": "BRENDA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Brenda is a family member of Mortimer who was found dead of fright during the tragic incident."
+    },
+    {
+      "id": "TREGENNIS FAMILY",
+      "label": "TREGENNIS FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Tregennis family is embroiled in a family quarrel over money which leads to suspicion and murder."
+    },
+    {
+      "id": "POLDHU COTTAGE",
+      "label": "POLDHU COTTAGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Poldhu Cottage is the location where Holmes and Watson return after examining the scene of the tragedy."
+    },
+    {
+      "id": "CORNISH HORROR",
+      "label": "CORNISH HORROR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Cornish Horror refers to the notorious incidents surrounding the tragedies linked to Mortimer Tregennis in Cornwall."
+    },
+    {
+      "id": "DEVIL'S-FOOT ROOT",
+      "label": "DEVIL'S-FOOT ROOT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Devil's-foot root is a toxic preparation used as an ordeal poison by medicine-men in West Africa, causing madness or death."
+    },
+    {
+      "id": "RADIX PEDIS DIABOLI",
+      "label": "RADIX PEDIS DIABOLI",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A preparation that Dr. Sterndale mentions, which is directly related to the act of killing. It signifies the tension and the stakes of the conversation."
+    },
+    {
+      "id": "BEAUCHAMP ARRIANCE",
+      "label": "BEAUCHAMP ARRIANCE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Beauchamp Arriance is the remote location where Dr. Sterndale resides during his breaks from travel, highlighting his lifestyle choices."
+    },
+    {
+      "id": "PARISH",
+      "label": "PARISH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Parish is the local community that is experiencing disturbances attributed to sinister occurrences."
+    },
+    {
+      "id": "ASYLUM CARRIAGE",
+      "label": "ASYLUM CARRIAGE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The asylum carriage was used to transport Mortimer Tregennis's brothers after the incident."
+    },
+    {
+      "id": "HELSTON",
+      "label": "HELSTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Helston is a location where Mortimer Tregennis believed his brothers were taken."
+    },
+    {
+      "id": "TIN-MINERS",
+      "label": "TIN-MINERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Tregennis family were tin-miners by profession before retiring, significantly affecting their familial relationship."
+    },
+    {
+      "id": "ALLEGED MURDER",
+      "label": "ALLEGED MURDER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The alleged murder pertains to the crime committed by Mortimer Tregennis against his sister Brenda Tregennis using the devil's-foot root."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "DR. LEON STERNDALE",
+      "weight": 15.0,
+      "description": "Mortimer Tregennis and Dr. Leon Sterndale are entangled in a tragic narrative that culminates in Tregennis's death, raising serious suspicions regarding Sterndale's involvement. Tregennis's demise is believed to be directly linked to Sterndale, suggesting that the doctor may possess critical information related to the circumstances surrounding this tragedy. Furthermore, the situation is escalated by accusations against Sterndale, implicating him in the murder of Tregennis. This accusation estab..."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "ALLEGED MURDER",
+      "weight": 9.0,
+      "description": "Mortimer Tregennis is the accused party in the alleged murder of his sister Brenda Tregennis."
+    },
+    {
+      "source": "PARISH",
+      "target": "VICAR",
+      "weight": 8.0,
+      "description": "The Vicar represents the concerns of the Parish, claiming it is under threat by malevolent forces."
+    },
+    {
+      "source": "DR. STERNDALE",
+      "target": "MORTIMER TREGENNIS",
+      "weight": 8.0,
+      "description": "Dr. Sterndale believes Mortimer Tregennis is the murderer responsible for the incident involving Brenda Tregennis."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "TREGENNIS FAMILY",
+      "weight": 7.0,
+      "description": "Mortimer Tregennis is part of the Tregennis family and is involved in the internal conflict leading to his sister's death."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "BRENDA",
+      "weight": 7.0,
+      "description": "Brenda is a family member of Mortimer Tregennis who was affected by the incident leading to her death"
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "HELSTON",
+      "weight": 6.0,
+      "description": "Mortimer suspected his brothers were taken to Helston after the incident."
+    },
+    {
+      "source": "VICAR",
+      "target": "DR. LEON STERNDALE",
+      "weight": 6.0,
+      "description": "The vicar was aware of the relationship between Sterndale and Brenda Tregennis, giving him insight into the emotional stakes involved."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "POLDHU COTTAGE",
+      "weight": 5.0,
+      "description": "Mortimer Tregennis is related to the scene at Poldhu Cottage, as he was present during the tragedy that occurred in that location."
+    },
+    {
+      "source": "PLYMOUTH",
+      "target": "DR. LEON STERNDALE",
+      "weight": 5.0,
+      "description": "Dr. Sterndale mentions Plymouth as a location significant to his travel plans and the timing of his return related to the investigation."
+    },
+    {
+      "source": "DR. STERNDALE",
+      "target": "PLYMOUTH",
+      "weight": 5.0,
+      "description": "Dr. Sterndale received the pertinent telegram in Plymouth about the Tregennis family's situation."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "TIN-MINERS",
+      "weight": 4.0,
+      "description": "The Tregennis family were previously tin-miners, affecting their family dynamics and the current tragedy"
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "ASYLUM CARRIAGE",
+      "weight": 1.0,
+      "description": "Mortimer’s brothers were transported in the asylum carriage after the incident."
+    },
+    {
+      "source": "BEAUCHAMP ARRIANCE",
+      "target": "DR. LEON STERNDALE",
+      "weight": 1.0,
+      "description": "Dr. Sterndale lives in Beauchamp Arriance, where he spends time away from his travels, indicating his seclusion and lifestyle."
+    },
+    {
+      "source": "CORNISH HORROR",
+      "target": "MORTIMER TREGENNIS",
+      "weight": 1.0,
+      "description": "The Cornish Horror refers to the tragic events surrounding the life and death of Mortimer Tregennis."
+    },
+    {
+      "source": "DR. LEON STERNDALE",
+      "target": "RADIX PEDIS DIABOLI",
+      "weight": 1.0,
+      "description": "Sterndale presents the packet labeled \"Radix pedis diaboli\" as part of the evidence leading to the accusation of murder against him."
+    },
+    {
+      "source": "DR. STERNDALE",
+      "target": "DEVIL'S-FOOT ROOT",
+      "weight": 1.0,
+      "description": "Dr. Sterndale possesses the devil's-foot root, which is central to the investigation surrounding the Tregennis family incident."
+    }
+  ]
+}

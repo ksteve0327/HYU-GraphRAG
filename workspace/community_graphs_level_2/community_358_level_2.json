@@ -1,0 +1,77 @@
+{
+  "community": 358,
+  "level": 2,
+  "parent": 98,
+  "size": 5,
+  "title": "Admiralty and the Bruce-Partington Incident",
+  "summary": "The community centers on the Admiralty, its involvement in naval affairs, and the implications of the Bruce-Partington submarine plans' theft, which is intricately linked to the tragic death of Sir James Walter, a key official in this matter. The relationships between these entities highlight ongoing investigations and the complications of maritime authority and reputation.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SIR JAMES WALTER",
+      "label": "SIR JAMES WALTER",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 4,
+      "description": "Sir James Walter is a prominent official whose contributions are crucial to a significant investigation involving stolen plans. He is best known as the head of the Submarine Department, where his expertise in government matters has earned him respect and recognition. As an individual with authority, he possessed keys to both the office and safe located in Woolwich, which holds critical importance in the case under scrutiny.\n\nTragically, Sir James Walter's death serves as a pivotal element in th..."
+    },
+    {
+      "id": "BRUCE-PARTINGTON SUBMARINE",
+      "label": "BRUCE-PARTINGTON SUBMARINE",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The Bruce-Partington submarine is a significant military engineering project developed by the government, recognized for its advanced technology and sophisticated design. This submarine has garnered attention due to the highly classified nature of its schematics, which are safeguarded to prevent unauthorized access. However, recent events have raised concerns, as plans for the Bruce-Partington submarine have reportedly gone missing. The disappearance of these plans poses a potential risk, as th..."
+    },
+    {
+      "id": "ADMIRALTY",
+      "label": "ADMIRALTY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The Admiralty serves as a pivotal authority in maritime matters and is referenced in connection with significant historical naval events. It is notably mentioned in relation to the Bruce-Partington submarine, where important drawings associated with the submarine are crucial to an ongoing investigation. This implies the Admiralty's role in not only military and naval operations but also in the preservation and analysis of related artifacts and information.\n\nAdditionally, the Admiralty is linked..."
+    },
+    {
+      "id": "COLONEL VALENTINE",
+      "label": "COLONEL VALENTINE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Colonel Valentine is the brother of Sir James Walter, characterized by his distress over his brother's death."
+    },
+    {
+      "id": "SCANDAL",
+      "label": "SCANDAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A scandal related to Sir James Walter is mentioned, which impacted his reputation and well-being."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRUCE-PARTINGTON SUBMARINE",
+      "target": "ADMIRALTY",
+      "weight": 9.0,
+      "description": "The Bruce-Partington submarine project is directly overseen by the Admiralty, indicating a significant relationship with ongoing investigations."
+    },
+    {
+      "source": "SIR JAMES WALTER",
+      "target": "COLONEL VALENTINE",
+      "weight": 8.0,
+      "description": "Colonel Valentine is the brother of the deceased Sir James Walter, mourning his loss."
+    },
+    {
+      "source": "SIR JAMES WALTER",
+      "target": "BRUCE-PARTINGTON SUBMARINE",
+      "weight": 6.0,
+      "description": "Sir James Walter is the guardian of the plans for the Bruce-Partington submarine"
+    },
+    {
+      "source": "SIR JAMES WALTER",
+      "target": "SCANDAL",
+      "weight": 6.0,
+      "description": "The scandal related to Sir James Walter is suggested to have contributed to his death."
+    }
+  ]
+}

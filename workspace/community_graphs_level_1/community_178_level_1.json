@@ -1,0 +1,151 @@
+{
+  "community": 178,
+  "level": 1,
+  "parent": 17,
+  "size": 9,
+  "title": "Drebber and Stangerson Case Community",
+  "summary": "The community revolves around key entities involved in the murder of Joseph Stangerson and the intricate web of relationships surrounding Enoch Drebber. Drebber, a prominent figure in the Mormon settlement, is implicated in the murder case investigated by Sherlock Holmes and Dr. Watson, while various locations such as Halliday's Private Hotel and Euston Station serve as critical points in this narrative.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "DREBBER",
+      "label": "DREBBER",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 6,
+      "description": "Drebber is a complex character entwined in a web of intrigue and conflict. Initially, he is depicted as a prominent figure who has left Utah amidst a schism within the Church, having converted property into wealth before his departure. This suggests Drebber's keen business acumen and possibly a willingness to exploit situations for personal gain.\n\nHis personal endeavors are marred by a conflict that hints at deeper issues within his character and relationships. Specifically, Drebber is linked t..."
+    },
+    {
+      "id": "STANGERSON",
+      "label": "STANGERSON",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 5,
+      "description": "Stangerson is a complex character with significant involvement in a web of plots and tragic outcomes. Initially introduced as a secretary, Stangerson’s role is to maintain focus on the plans devised by his companion, Drebber. Their collaboration reflects a deeper connection, but it is complicated by their shared past, particularly during a schism that led Stangerson to leave Utah and face a decline in fortunes, becoming comparatively poor.\n\nIn the unfolding narrative, Stangerson is not only an ..."
+    },
+    {
+      "id": "HALLIDAY'S PRIVATE HOTEL",
+      "label": "HALLIDAY'S PRIVATE HOTEL",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Halliday's Private Hotel is the location where Joseph Stangerson was murdered."
+    },
+    {
+      "id": "ENOC DREBBER",
+      "label": "ENOC DREBBER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Enoch Drebber is a pivotal character in the narrative, known for his troubled existence and complex relationships. He is depicted primarily as a target of vengeance due to his contentious past, which is compounded by a problematic relationship with alcohol. This struggle with alcoholism likely contributes to his vulnerabilities and moral failings, which make him a focal point for the story's themes of retribution and justice.\n\nDrebber's life comes to a tragic end as he becomes one of the victim..."
+    },
+    {
+      "id": "EUSTON STATION",
+      "label": "EUSTON STATION",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Euston Station is a prominent train station associated with several notable events involving individuals Mr. Drebber and Mr. Stangerson. It served as the departure point for both men as they waited for the Liverpool express train. This station is significant in the context of these individuals, as it is also noted as the last location where Joseph Stangerson was seen with the suspect prior to his death. Euston Station, therefore, plays a critical role in the narrative surrounding the departures..."
+    },
+    {
+      "id": "ELDERS",
+      "label": "ELDERS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Elders are leaders within the Mormon community who provide guidance and support to the members of the faith."
+    },
+    {
+      "id": "TORQUAY TERRACE",
+      "label": "TORQUAY TERRACE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Torquay Terrace is a notable location known for Charpentier's Boarding Establishment, which is situated on this street. This establishment serves as a boarding house, catering to travelers and residents alike. Additionally, Torquay Terrace is recognized as the street where two notable figures, Drebber and Stangerson, established their accommodations, suggesting that it is a preferred area for lodging. Overall, Torquay Terrace plays a significant role in the boarding history of the region, provi..."
+    },
+    {
+      "id": "YOUNG CHAP",
+      "label": "YOUNG CHAP",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The young chap is an unnamed character who confronts Drebber and shows aggression towards him."
+    },
+    {
+      "id": "ST. PETERSBURG",
+      "label": "ST. PETERSBURG",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "St. Petersburg is a significant city in Russia, recognized for its historical and cultural importance. In the context of a narrative, it serves as a critical location illustrating the extensive pursuit of the character Enoch Drebber. The city's mention highlights its relevance not only as a major urban center but also as a site linked to Drebber's past escapes, indicating the character's complicated history and the relentless pursuit surrounding him. This connection between St. Petersburg and D..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DREBBER",
+      "target": "STANGERSON",
+      "weight": 22.0,
+      "description": "Drebber and Stangerson are two interconnected figures involved in a significant crime that resulted in the tragic deaths of a father and daughter. Their relationship goes beyond mere accomplices in this heinous act; they are also described as companions who fled from Utah together following a schism within the church. This shared background suggests that both individuals possessed a deep bond, likely formed due to their shared experiences and circumstances surrounding their flight.\n\nIn addition..."
+    },
+    {
+      "source": "DREBBER",
+      "target": "YOUNG CHAP",
+      "weight": 8.0,
+      "description": "The young chap confronts Drebber angrily, right after they leave the house in Torquay Terrace"
+    },
+    {
+      "source": "DREBBER",
+      "target": "ELDERS",
+      "weight": 6.0,
+      "description": "Drebber was part of a faction of the Chosen People that rebelled against the authority of the Elders"
+    },
+    {
+      "source": "DREBBER",
+      "target": "EUSTON STATION",
+      "weight": 6.0,
+      "description": "Drebber was waiting at Euston Station to catch a train"
+    },
+    {
+      "source": "ENOC DREBBER",
+      "target": "HALLIDAY'S PRIVATE HOTEL",
+      "weight": 6.0,
+      "description": "Enoch Drebber's actions lead him to Halliday's Private Hotel, suggesting that it is a significant location for him"
+    },
+    {
+      "source": "STANGERSON",
+      "target": "ELDERS",
+      "weight": 5.0,
+      "description": "Stangerson left Utah with Drebber, rebelling against the Elders' authority"
+    },
+    {
+      "source": "DREBBER",
+      "target": "HALLIDAY'S PRIVATE HOTEL",
+      "weight": 5.0,
+      "description": "Drebber is planning to go to Halliday's Private Hotel after his meeting with the young man"
+    },
+    {
+      "source": "STANGERSON",
+      "target": "HALLIDAY'S PRIVATE HOTEL",
+      "weight": 5.0,
+      "description": "Stangerson is hiding at Halliday's Private Hotel, a location crucial to the unfolding of the plot."
+    },
+    {
+      "source": "EUSTON STATION",
+      "target": "HALLIDAY'S PRIVATE HOTEL",
+      "weight": 4.0,
+      "description": "Euston Station is the location where Drebber is planning to leave from to go to Halliday's Private Hotel"
+    },
+    {
+      "source": "ST. PETERSBURG",
+      "target": "ENOC DREBBER",
+      "weight": 4.0,
+      "description": "St. Petersburg is noted as a location in Drebber's previous escapes, indicating his evasive nature"
+    },
+    {
+      "source": "TORQUAY TERRACE",
+      "target": "DREBBER",
+      "weight": 1.0,
+      "description": "Drebber and Stangerson boarded a cab at Torquay Terrace"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "community": 677,
+  "level": 3,
+  "parent": 301,
+  "size": 3,
+  "title": "MacPherson and the Young Woman Incident",
+  "summary": "This community report focuses on the incident involving Constable MacPherson and a young woman who fainted at a crime scene. The key entities are interconnected through their roles during the incident, with MacPherson providing assistance after the young woman fainted, and the Ivy Plant serving as a location for MacPherson's acquisition of brandy for her.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MACPHERSON",
+      "label": "MACPHERSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "MacPherson is a constable who was on duty at the crime scene and involved in the investigation."
+    },
+    {
+      "id": "YOUNG WOMAN",
+      "label": "YOUNG WOMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The young woman is an unidentified character who mistakenly visited the crime scene and fainted upon seeing it."
+    },
+    {
+      "id": "IVY PLANT",
+      "label": "IVY PLANT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Ivy Plant is likely a local establishment where MacPherson went to get brandy."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MACPHERSON",
+      "target": "YOUNG WOMAN",
+      "weight": 5.0,
+      "description": "MacPherson encountered the young woman at the house when she fainted after seeing the crime scene"
+    },
+    {
+      "source": "IVY PLANT",
+      "target": "MACPHERSON",
+      "weight": 4.0,
+      "description": "MacPherson went to the Ivy Plant to fetch brandy for the young woman after she fainted"
+    }
+  ]
+}

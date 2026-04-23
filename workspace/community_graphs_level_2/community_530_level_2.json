@@ -1,0 +1,77 @@
+{
+  "community": 530,
+  "level": 2,
+  "parent": 203,
+  "size": 5,
+  "title": "Duke's Household Investigation Community",
+  "summary": "The community centers around the Duke's affairs, significantly involving James Wilder, the Duke's private secretary, who is implicated in a conspiracy against the Duke's family. This complex web includes Holdernesse Hall as the primary setting for key events, while relationships among the involved characters reveal tensions and potential threats to the Duke's legacy.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "JAMES WILDER",
+      "label": "JAMES WILDER",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 6,
+      "description": "James Wilder serves as the private secretary to the Duke, playing a pivotal role within the Duke's household. His demeanor is notably agitated, which attracts the attention of detectives Holmes and Watson during their investigation into various mysterious activities surrounding the Duke's affairs. Wilder is involved in confidential matters and possesses knowledge of significant conversations related to the case at hand.\n\nThroughout the unfolding situation, James Wilder reveals valuable informat..."
+    },
+    {
+      "id": "HOLDERNESE HALL",
+      "label": "HOLDERNESE HALL",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Holdernesse Hall is an Elizabethan estate located approximately ten miles by road from the central area, near Lower Gill Moor. The property is set against a backdrop of a desolate plain, with some small holdings owned by moor farmers in its vicinity. This historic location plays a pivotal role in the investigation led by renowned detectives Sherlock Holmes and Dr. John Watson, serving as the residence of the Duke. Within its confines, significant developments in the case unfold, making Holderne..."
+    },
+    {
+      "id": "MORASS",
+      "label": "MORASS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The morass is described as a watercourse across the moor where the search for tracks may yield results."
+    },
+    {
+      "id": "ANOTHER CYCLIST",
+      "label": "ANOTHER CYCLIST",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unspecified cyclist mentioned in relation to the murder investigation, suggesting an alternative narrative."
+    },
+    {
+      "id": "MACKLETON STATION",
+      "label": "MACKLETON STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mackleton Station is a location where Holmes plans to send telegrams during his investigation"
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOLDERNESE HALL",
+      "target": "JAMES WILDER",
+      "weight": 5.0,
+      "description": "James Wilder works at Holdernesse Hall as the Duke's secretary"
+    },
+    {
+      "source": "MORASS",
+      "target": "HOLDERNESE HALL",
+      "weight": 1.0,
+      "description": "The morass is positioned between the searchers at Holdernesse Hall, marking an important area for the investigation"
+    },
+    {
+      "source": "MORASS",
+      "target": "ANOTHER CYCLIST",
+      "weight": 1.0,
+      "description": "The mention of a cyclist in relation to a potential fall implies a significant inquiry into the murder"
+    },
+    {
+      "source": "MACKLETON STATION",
+      "target": "HOLDERNESE HALL",
+      "weight": 1.0,
+      "description": "Holmes travels from Mackleton Station to Holdernesse Hall to conduct his investigation"
+    }
+  ]
+}

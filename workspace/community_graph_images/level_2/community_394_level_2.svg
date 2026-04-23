@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Murder Investigation Community: Douglas Conspiracy</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 394 · Original size 6 · Nodes 6 · Edges 6</text>
+  <text x="82" y="160" class="summary">This community centers around the murder investigation of John Douglas, with key entities including Mrs. Douglas, Baker, Alen, and Mrs. Allen. Each character plays a crucial role in the narrative, interlinked by their testimonies and emotional states surround...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="620.86" y1="681.90" x2="819.67" y2="473.63" stroke="rgba(148,163,184,0.42)" stroke-width="3.87" /><line x1="819.67" y1="473.63" x2="90.00" y2="339.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="90.00" y1="339.00" x2="819.67" y2="473.63" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1710.00" y1="513.01" x2="819.67" y2="473.63" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="819.67" y1="473.63" x2="1100.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="620.86" y1="681.90" x2="99.83" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>MRS. DOUGLAS | PERSON | degree 21 | Mrs. Douglas is a central character in the narrative surrounding the murder investigation of her husband, Mr. Douglas. As his wife, she is depicted as a tall, beautiful, and composed English lady who deeply cares for her husband, demonstrating concern for his safety and the secrets of his life. Despite the tragic circumstances of his death, she navigates a complicated emotional landscape, at times expressing grief and distress, particularly upon hearing the news of her husband&#x27;s demise, and at ...</title><circle cx="819.67" cy="473.63" r="21.83" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BAKER | PERSON | degree 4 | Baker is a significant character entwined in a complex conspiracy surrounding a murder. Initially portrayed as a suspect in the ongoing investigation, Baker&#x27;s involvement raises questions about his true role in the events leading up to the crime. Following the murder, Baker arrives at the scene where the conflict has unfolded. His swift assessment of the situation suggests that he possesses critical information and insight into the circumstances surrounding the incident. Despite being implica...</title><circle cx="620.86" cy="681.90" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ALEN | PERSON | degree 3 | Alen is mentioned as the housekeeper giving evidence regarding the timeline of events related to the murder.</title><circle cx="1100.00" cy="180.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. ALLEN | PERSON | degree 2 | Mrs. Allen is the housekeeper at the Manor House, known for her dedicated and supportive nature in times of crisis. Following the shocking discovery of a murder, she played a crucial role in providing assistance to Mrs. Douglas, who was in a state of distress. Mrs. Allen attended to Mrs. Douglas personally, offering comfort and companionship during a challenging moment. Furthermore, she took proactive measures by removing Mrs. Douglas from the immediate vicinity of the crime scene, ensuring her...</title><circle cx="90.00" cy="339.00" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DINNER ROOM | GEO | degree 1 | The dining room is where Mrs. Douglas initially appears to be discreet and grieving before her encounter with Barker in the garden.</title><circle cx="1710.00" cy="513.01" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. BAKER | PERSON | degree 1 | Mrs. Baker is mentioned as the wife of Baker, who was advised not to see the scene of the conflict.</title><circle cx="99.83" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="846.50" y="477.63" class="label">MRS. DOUGLAS</text><text x="640.69" y="685.90" class="label">BAKER</text><text x="1118.40" y="184.00" class="label">ALEN</text><text x="108.92" y="343.00" class="label">MRS. ALLEN</text></g>
+</svg>

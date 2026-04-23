@@ -1,0 +1,35 @@
+{
+  "community": 503,
+  "level": 2,
+  "parent": 191,
+  "size": 2,
+  "title": "Andrews and the Murder Job in Vermissa",
+  "summary": "The report centers on the violent incident known as the Murder Job, which involved a premeditated attack on the mine manager and engineer at Crow Hill, significantly impacting the local miners in Vermissa. Key entities include Andrews, who played a notable role in the attack, and the surrounding community dynamics that hint at underlying tensions.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MURDER JOB",
+      "label": "MURDER JOB",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The murder job refers to the premeditated attack on the mine manager and the engineer at Crow Hill, marked by violence and chaos."
+    },
+    {
+      "id": "ANDREWS",
+      "label": "ANDREWS",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Andrews is a young man characterized by his involvement in a murder job, where he exhibits aggressive behavior, particularly against the mine manager during"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANDREWS",
+      "target": "MURDER JOB",
+      "weight": 9.0,
+      "description": "Andrews played a key role in the murder job by actively participating in the shooting of the mine manager"
+    }
+  ]
+}

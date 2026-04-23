@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MERTON LODGE">
+      <data key="d0">MERTON LODGE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">11</data>
+      <data key="d3">1</data>
+      <data key="d4">The Merton Lodge is a secretive group or organization engaged in dubious activities and maintaining a code among its members.</data>
+    </node>
+    <node id="TIGER CORMAC">
+      <data key="d0">TIGER CORMAC</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Tiger Cormac is a prominent member of Lodge 341, recognized for his imposing physical presence and his reputation among his peers. Described as a heavy youth, he instills a sense of fear in his comrades due to his ferocity and readiness to engage in violence. Known informally as "Tiger," Cormac's nickname reflects his brutish demeanor, suggesting an aggressive and intimidating personality that distinguishes him within the group.
+
+In addition to his formidable reputation, Tiger Cormac actively p...</data>
+    </node>
+    <node id="JIM CARNAWAY">
+      <data key="d0">JIM CARNAWAY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Jim Carnaway is a deceased member of the lodge who died while performing duties for the group, leaving behind a widow whom they pledge to support.</data>
+    </node>
+    <node id="MCBURDO">
+      <data key="d0">MCBURDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">McMurdo is a newcomer to the lodge who embraces its criminal ethos and is eager to prove himself.</data>
+    </node>
+    <node id="MAX LINDER &amp; CO.">
+      <data key="d0">MAX LINDER &amp; CO.</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A business that has made a financial contribution to the lodge, paying for the privilege of being left alone.</data>
+    </node>
+    <node id="WALKER BROTHERS">
+      <data key="d0">WALKER BROTHERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Another company that has paid to be left undisturbed, though their initial contribution was returned for a smaller amount.</data>
+    </node>
+    <edge source="MERTON LODGE" target="MCBURDO">
+      <data key="d5">8.0</data>
+      <data key="d6">McMurdo is a member of the Merton Lodge who fits into the culture and is ready to engage in its activities.</data>
+    </edge>
+    <edge source="MERTON LODGE" target="TIGER CORMAC">
+      <data key="d5">7.0</data>
+      <data key="d6">Tiger Cormac is a new volunteer within the Merton Lodge, eager to partake in its covert operations.</data>
+    </edge>
+    <edge source="MERTON LODGE" target="JIM CARNAWAY">
+      <data key="d5">7.0</data>
+      <data key="d6">Jim Carnaway’s death while serving the lodge reinforces the commitment of the lodge members to support his widow and maintain loyalty among them.</data>
+    </edge>
+    <edge source="MERTON LODGE" target="MAX LINDER &amp; CO.">
+      <data key="d5">6.0</data>
+      <data key="d6">Max Linder &amp; Co. engages in a financial relationship with the Merton Lodge to avoid trouble, indicating the lodge's influence.</data>
+    </edge>
+    <edge source="MERTON LODGE" target="WALKER BROTHERS">
+      <data key="d5">5.0</data>
+      <data key="d6">Walker Brothers have interacted with the Merton Lodge financially, illustrating the lodge's ability to impose pressure for contributions.</data>
+    </edge>
+  </graph>
+</graphml>

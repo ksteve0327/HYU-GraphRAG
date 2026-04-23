@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="RED-HEADED LEAGUE">
+      <data key="d0">RED-HEADED LEAGUE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">10</data>
+      <data key="d3">4</data>
+      <data key="d4">The Red-Headed League is a unique organization linked to a peculiar case being investigated by the famous detective Sherlock Holmes. It was established for the specific purpose of benefiting men with red hair, providing them with job opportunities that involved nominal services. The League was created following the bequest of Ezekiah Hopkins, who instituted it to offer salaries to individuals with this distinctive hair color.
+
+The Red-Headed League became notably associated with a prank involvi...</data>
+    </node>
+    <node id="MORNING CHRONICLE">
+      <data key="d0">MORNING CHRONICLE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Morning Chronicle is a newspaper where the advertisement for the Red-headed League was published.</data>
+    </node>
+    <node id="OCTOBER 9, 1890">
+      <data key="d0">OCTOBER 9, 1890</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The date when the Red-headed League was officially dissolved, as stated on the notice that Jabez Wilson found.</data>
+    </node>
+    <node id="ENCYCLOPAEDIA BRITANNICA">
+      <data key="d0">ENCYCLOPAEDIA BRITANNICA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Encyclopaedia Britannica is the work that Jabez Wilson was hired to copy out while working for the Red-headed League.</data>
+    </node>
+    <node id="WILLIAM MORRIS">
+      <data key="d0">WILLIAM MORRIS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">William Morris was a solicitor who vacated a room formerly used by Jabez Wilson for his business</data>
+    </node>
+    <edge source="RED-HEADED LEAGUE" target="MORNING CHRONICLE">
+      <data key="d5">6.0</data>
+      <data key="d6">The advertisement for the Red-headed League was published in The Morning Chronicle, making the paper integral to the League's operations.</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="OCTOBER 9, 1890">
+      <data key="d5">5.0</data>
+      <data key="d6">The Red-headed League was dissolved on October 9, 1890, making the date significant to its history</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="WILLIAM MORRIS">
+      <data key="d5">5.0</data>
+      <data key="d6">William Morris's connection to the Red-headed League is through his use of the room previously occupied by Jabez Wilson</data>
+    </edge>
+    <edge source="RED-HEADED LEAGUE" target="ENCYCLOPAEDIA BRITANNICA">
+      <data key="d5">1.0</data>
+      <data key="d6">The Red-headed League engaged Jabez Wilson to copy out the Encyclopaedia Britannica</data>
+    </edge>
+  </graph>
+</graphml>

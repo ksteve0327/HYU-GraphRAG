@@ -1,0 +1,63 @@
+{
+  "community": 600,
+  "level": 2,
+  "parent": 246,
+  "size": 4,
+  "title": "Park Lane and the Adair Murder Mystery",
+  "summary": "This community is centered around Park Lane, a historically significant location in London, particularly known for the murder of Ronald Adair. The relationship between Adair, the servant, and the club contributes to the complex narrative of the mysterious events surrounding his death. These entities are interconnected, forming a narrative that draws significant public interest due to its historical implications.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "ADAIR",
+      "label": "ADAIR",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Adair was a young man found dead in his room with no apparent motive for murder and significant amounts of cash present."
+    },
+    {
+      "id": "PARK LANE",
+      "label": "PARK LANE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Park Lane is a notable street located in London, primarily known for its historical significance due to the murder of the Honourable Ronald Adair. This tragic event, which took place on the thoroughfare, generated considerable public attention and speculation, reflecting the high-profile nature of the case.\n\nAt the time of his death, Ronald Adair resided at the address 427 Park Lane, where he lived with his mother and sister. The murder itself took place within this context, adding a layer of i..."
+    },
+    {
+      "id": "SERVANT",
+      "label": "SERVANT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The servant heard Adair return home and later was involved in the discovery of his body when the door was found locked."
+    },
+    {
+      "id": "CLUB",
+      "label": "CLUB",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The club is where Adair spent the evening before his death, leading to speculation about his activities such as gambling."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ADAIR",
+      "target": "PARK LANE",
+      "weight": 9.0,
+      "description": "Adair was murdered at his residence located on Park Lane, where his body was discovered"
+    },
+    {
+      "source": "SERVANT",
+      "target": "ADAIR",
+      "weight": 6.0,
+      "description": "The servant's actions led to the discovery of Adair's body, indicating her connection to the event"
+    },
+    {
+      "source": "CLUB",
+      "target": "ADAIR",
+      "weight": 5.0,
+      "description": "Adair's activities at the club are relevant as they set the context for his behavior and possible motivations before his death"
+    }
+  ]
+}

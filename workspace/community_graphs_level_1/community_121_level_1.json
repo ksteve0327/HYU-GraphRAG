@@ -1,0 +1,63 @@
+{
+  "community": 121,
+  "level": 1,
+  "parent": 7,
+  "size": 4,
+  "title": "Tottenham Court Road Community and Mr. Warren's Incident",
+  "summary": "This report focuses on the Tottenham Court Road community, highlighting key entities such as Mr. Warren, the timekeeper at Morton and Waylight's, and the significant events surrounding his abduction. The relationships between these entities reveal the implications tied to local commerce and safety.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "MR. WARREN",
+      "label": "MR. WARREN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mr. Warren is a timekeeper at Morton and Waylight's, who was abducted but later released unharmed."
+    },
+    {
+      "id": "TOTTENHAM COURT ROAD",
+      "label": "TOTTENHAM COURT ROAD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Tottenham Court Road is a prominent street in London known for its significance in various contexts. It is notably recognized as the location where Mary Sutherland's father operated his plumbing business, highlighting its historical connection to local commerce and trades. Additionally, Tottenham Court Road serves as the site for Morton and Waylight's, indicating its role as a hub for businesses in the area. Furthermore, it marks the starting point of Mr. Warren's route, suggesting its importan..."
+    },
+    {
+      "id": "MORTON AND WAYLIGHT'S",
+      "label": "MORTON AND WAYLIGHT'S",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Morton and Waylight's is the company where Mr. Warren works as a timekeeper, located in Tottenham Court Road."
+    },
+    {
+      "id": "HAMPSTEAD HEATH",
+      "label": "HAMPSTEAD HEATH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hampstead Heath is the location where Mr. Warren was released after being abducted."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. WARREN",
+      "target": "MORTON AND WAYLIGHT'S",
+      "weight": 7.0,
+      "description": "Mr. Warren is an employee of Morton and Waylight's, linking his job to the event of his abduction"
+    },
+    {
+      "source": "MR. WARREN",
+      "target": "HAMPSTEAD HEATH",
+      "weight": 6.0,
+      "description": "Mr. Warren was released on Hampstead Heath after his abduction"
+    },
+    {
+      "source": "TOTTENHAM COURT ROAD",
+      "target": "MR. WARREN",
+      "weight": 1.0,
+      "description": "Tottenham Court Road is where Mr. Warren works and was abducted, making it a significant location in the incident"
+    }
+  ]
+}

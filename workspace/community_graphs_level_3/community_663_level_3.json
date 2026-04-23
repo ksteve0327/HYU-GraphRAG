@@ -1,0 +1,63 @@
+{
+  "community": 663,
+  "level": 3,
+  "parent": 296,
+  "size": 4,
+  "title": "Colonel Hayter, Afghanistan, and Reigate Community",
+  "summary": "This report outlines the relationships among Colonel Hayter, Dr. Watson, Afghanistan, and Reigate, providing insight into how their personal histories and connected narratives shape their interactions. The community showcases pivotal experiences in Afghanistan, the hospitality of Colonel Hayter in Reigate, and the backdrop for character development, particularly for Dr. Watson.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "AFGHANISTAN",
+      "label": "AFGHANISTAN",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Afghanistan is a significant backdrop in the context of Dr. Watson's character development and past experiences. The country is highlighted as a setting where Watson was involved in rough-and-tumble work, which reflects his military background and contributes to his character's depth. \n\nThroughout the narrative, Afghanistan serves as a point of conversation and connection, showcasing the origins of Dr. Watson prior to his arrival in London. The mention of Afghanistan indicates that Watson's pas..."
+    },
+    {
+      "id": "COLONEL HAYTER",
+      "label": "COLONEL HAYTER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Colonel Hayter is a former military officer and a friend of the narrator who offers hospitality to Sherlock Holmes and the narrator at his house in Reigate."
+    },
+    {
+      "id": "ENGLISH ARMY DOCTOR",
+      "label": "ENGLISH ARMY DOCTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An English army doctor is referenced in the text, characterized by having undergone hardship and sickness, presumably while serving in the tropics."
+    },
+    {
+      "id": "REIGATE",
+      "label": "REIGATE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Reigate is a town in Surrey, England where Colonel Hayter lives and where Holmes and the narrator visit."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COLONEL HAYTER",
+      "target": "AFGHANISTAN",
+      "weight": 6.0,
+      "description": "Colonel Hayter served in Afghanistan, where he and the narrator developed their friendship"
+    },
+    {
+      "source": "ENGLISH ARMY DOCTOR",
+      "target": "AFGHANISTAN",
+      "weight": 1.0,
+      "description": "The English army doctor is connected to Afghanistan as the place where he presumably faced hardships and received an injury"
+    },
+    {
+      "source": "COLONEL HAYTER",
+      "target": "REIGATE",
+      "weight": 1.0,
+      "description": "Colonel Hayter lives in Reigate and invites Holmes there"
+    }
+  ]
+}

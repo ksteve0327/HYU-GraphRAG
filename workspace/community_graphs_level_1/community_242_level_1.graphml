@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TELEGRAM">
+      <data key="d0">TELEGRAM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">11</data>
+      <data key="d3">15</data>
+      <data key="d4">Telegram is a form of communication that plays a vital role in the unfolding narrative, serving various characters and plotlines in significant ways. One notable instance is a telegram sent by Godfrey Staunton before his mysterious disappearance, indicating that he was in a precarious situation, hinting at danger. This specific telegram becomes a crucial clue in Sherlock Holmes's investigation regarding Godfrey's whereabouts, further entwining the telegrams with the overarching mystery.
+
+Holmes...</data>
+    </node>
+    <node id="DR. LESLIE ARMSTRONG">
+      <data key="d0">DR. LESLIE ARMSTRONG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">3</data>
+      <data key="d4">Dr. Leslie Armstrong is a multifaceted individual serving as a lecturer and consultant within the medical school at a university. He is renowned for his vibrant energy and distinctive character, which makes him a notable presence in academic circles. Dr. Armstrong is recognized for his innovative thinking across various branches of science, positioning him as a prominent figure in the medical community.
+
+In addition to his academic pursuits, Dr. Armstrong is embroiled in enigmatic activities th...</data>
+    </node>
+    <node id="THE INN">
+      <data key="d0">THE INN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The inn opposite Dr. Armstrong's house serves as the accommodation for Watson and Holmes during their investigation.</data>
+    </node>
+    <node id="THE TOWN">
+      <data key="d0">THE TOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The town is described as inhospitable, where the events surrounding Dr. Armstrong's actions are taking place.</data>
+    </node>
+    <node id="THE DOCTOR'S HOUSE">
+      <data key="d0">THE DOCTOR'S HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The doctor's house is where Holmes and Watson confront Dr. Armstrong and is significant in their investigation.</data>
+    </node>
+    <edge source="TELEGRAM" target="DR. LESLIE ARMSTRONG">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes travels to Dr. Leslie Armstrong's house in order to gain insights about the telegram related to Godfrey's case.</data>
+    </edge>
+    <edge source="DR. LESLIE ARMSTRONG" target="THE TOWN">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Armstrong is based in the town, where his suspicious activities regarding disappearances occur</data>
+    </edge>
+    <edge source="DR. LESLIE ARMSTRONG" target="THE DOCTOR'S HOUSE">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Armstrong resides in the house where the events unfold regarding the investigation</data>
+    </edge>
+    <edge source="DR. LESLIE ARMSTRONG" target="THE INN">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Armstrong's activities lead Holmes and Watson to stay at the inn while investigating him</data>
+    </edge>
+    <edge source="THE INN" target="THE TOWN">
+      <data key="d5">5.0</data>
+      <data key="d6">The inn is located in the inhospitable town where Watson and Holmes are staying during their investigation</data>
+    </edge>
+    <edge source="THE INN" target="THE DOCTOR'S HOUSE">
+      <data key="d5">1.0</data>
+      <data key="d6">The doctor's house and the inn are in proximity, highlighting the setting for the investigation in the town</data>
+    </edge>
+  </graph>
+</graphml>

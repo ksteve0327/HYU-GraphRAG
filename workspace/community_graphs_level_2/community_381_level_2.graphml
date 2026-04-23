@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MR. HOLDER">
+      <data key="d0">MR. HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">12</data>
+      <data key="d3">5</data>
+      <data key="d4">Mr. Holder is a prominent banker who becomes embroiled in a mysterious case involving the theft of a coronet, prompting him to seek the expertise of the renowned detective Sherlock Holmes. He is characterized by a deep concern for his family and the safety of his son, whom he suspects may be implicated in the crime. As a father figure, Mr. Holder is also the father of Mary Holder, a character whose recent departure adds to his distress and highlights the troubling times the family is facing.
+
+T...</data>
+    </node>
+    <node id="CORONET">
+      <data key="d0">CORONET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">8</data>
+      <data key="d3">6</data>
+      <data key="d4">The "CORONET" is a significant national treasure that plays a crucial role in a narrative filled with intrigue and conflict. This valuable item has been damaged, and notably, three gems are missing from it, leading to a central conflict in the storyline. The coronet serves as the focus of a struggle between two characters, Arthur and Sir George, around whom the story revolves.
+
+As a precious piece of jewelry, the coronet is not just a symbol of wealth, but also an item that incites suspicion, p...</data>
+    </node>
+    <node id="FAIRBANK">
+      <data key="d0">FAIRBANK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Fairbank is the modest residence of the great financier, Mr. Holder, located a little back from the road.</data>
+    </node>
+    <node id="GEMS">
+      <data key="d0">GEMS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">GEMS refers to the valuable stones that were stolen from a coronet, which are at the center of an ongoing investigation. These gems are not only significant due to their monetary worth but also play a crucial role in the various financial transactions related to the theft. The focus of the inquiry revolves around these precious stones, as they are integral to understanding both the criminal act of theft and the broader implications of the financial dealings associated with the incident. The inv...</data>
+    </node>
+    <node id="THE CORONET">
+      <data key="d0">THE CORONET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Coronet is a stolen piece of jewelry that plays a pivotal role in the narrative, serving as the focal point of a central conflict. Specifically, it is identified as a diadem, which adds to its significance both as an object of value and as a symbol within the story. The theft of The Coronet leads to serious implications, particularly as Arthur, a character in the narrative, finds himself accused of committing this crime. This accusation not only propels the plot forward but also invites an ...</data>
+    </node>
+    <node id="MISS HOLDER">
+      <data key="d0">MISS HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Holder is Mr. Holder's relative who shares his concerns regarding the dark business that occurred in their house.</data>
+    </node>
+    <edge source="MR. HOLDER" target="CORONET">
+      <data key="d5">9.0</data>
+      <data key="d6">The coronet is the key element in the case involving Mr. Holder's accusations against his son</data>
+    </edge>
+    <edge source="MR. HOLDER" target="FAIRBANK">
+      <data key="d5">5.0</data>
+      <data key="d6">Fairbank is Mr. Holder's residence, where significant discussions regarding the case take place</data>
+    </edge>
+    <edge source="MR. HOLDER" target="MISS HOLDER">
+      <data key="d5">5.0</data>
+      <data key="d6">Miss Holder is related to Mr. Holder and shares his concerns about the events that transpired in their home.</data>
+    </edge>
+    <edge source="MR. HOLDER" target="THE CORONET">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Holder is the owner of the coronet that was stolen, which is the central focus of the investigation.</data>
+    </edge>
+    <edge source="CORONET" target="GEMS">
+      <data key="d5">9.0</data>
+      <data key="d6">The gems are part of the coronet that was stolen, central to the accusations against Arthur</data>
+    </edge>
+  </graph>
+</graphml>

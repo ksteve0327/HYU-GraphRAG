@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE LODGE">
+      <data key="d0">THE LODGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The lodge is where William Kirwan lived with his mother and where he was suspected to have gone before meeting his fate.</data>
+    </node>
+    <node id="JOHN MCGURTY">
+      <data key="d0">JOHN MCGURTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Jack McMurdo is a man who gained popularity among his peers after being arrested and acquitted, known for his cheerful demeanor and readiness to engage in schemes.</data>
+    </node>
+    <node id="THE MAGISTRATE">
+      <data key="d0">THE MAGISTRATE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The magistrate is the official who presided over the trial and ultimately acquitted McMurdo and his companions.</data>
+    </node>
+    <node id="COUNCILLOR MCGINTY">
+      <data key="d0">COUNCILLOR MCGINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Councillor McGinty is a high municipal official who provided evidence that supported McMurdo and his companions during their trial.</data>
+    </node>
+    <node id="THE INJURED MAN">
+      <data key="d0">THE INJURED MAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The injured man is a victim of an attack who provided initial evidence against Jack McMurdo and his companions during their trial.</data>
+    </node>
+    <edge source="THE LODGE" target="JOHN MCGURTY">
+      <data key="d5">7.0</data>
+      <data key="d6">Jack McMurdo earned respect and popularity among the members of the lodge after his trial</data>
+    </edge>
+    <edge source="JOHN MCGURTY" target="THE INJURED MAN">
+      <data key="d5">7.0</data>
+      <data key="d6">The injured man accused Jack McMurdo and his companions of participating in the attack on him</data>
+    </edge>
+    <edge source="JOHN MCGURTY" target="COUNCILLOR MCGINTY">
+      <data key="d5">6.0</data>
+      <data key="d6">Councillor McGinty supported Jack McMurdo in court, helping to establish his alibi during the trial</data>
+    </edge>
+    <edge source="THE MAGISTRATE" target="THE INJURED MAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The injured man's testimony was presented to the magistrate during Jack McMurdo's trial</data>
+    </edge>
+    <edge source="THE MAGISTRATE" target="COUNCILLOR MCGINTY">
+      <data key="d5">5.0</data>
+      <data key="d6">Councillor McGinty provided evidence that influenced the magistrate's decision to acquit McMurdo and his companions</data>
+    </edge>
+  </graph>
+</graphml>

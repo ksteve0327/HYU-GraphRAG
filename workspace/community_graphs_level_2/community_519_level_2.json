@@ -1,0 +1,49 @@
+{
+  "community": 519,
+  "level": 2,
+  "parent": 197,
+  "size": 3,
+  "title": "Vermissa Community: Conflict and Power Dynamics",
+  "summary": "The Vermissa community is marked by its key entities: Ted Baldwin, the Union House, and the Scourers gang. The relationships among these entities highlight tension, organized social structures, and underlying violent confrontations that characterize the region. Ted Baldwin stands as a prominent but controversial figure whose actions and conflicts shape the community's dynamics.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "TED BALDWIN",
+      "label": "TED BALDWIN",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Ted Baldwin is a complex character who plays a significant role in a narrative centered around conflict and power dynamics. He is noted for his involvement in a violent confrontation at the Vermissa Herald, which ultimately leads to his death, marking him as a pivotal figure within this intense setting. \n\nBaldwin is described as a higher lodge official, recognized for his cruel and handsome appearance. This duality in his character adds depth, as he is not only a figure of authority but also em..."
+    },
+    {
+      "id": "UNION HOUSE",
+      "label": "UNION HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 7,
+      "description": "The Union House serves as a significant location within the community of Vermissa, known for its role as a social and organizational hub for miners and members of various groups. It is described as a saloon managed by Jack McGinty, where miners gather to socialize, attend events, and discuss matters of shared interest. The establishment is highlighted for hosting a card party attended by McMurdo and his companions around the time of an alleged assault, underscoring its role as a venue for socia..."
+    },
+    {
+      "id": "THE SCOURERS",
+      "label": "THE SCOURERS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Scowers are a dangerous gang involved in criminal activities in the coal district"
+    }
+  ],
+  "edges": [
+    {
+      "source": "TED BALDWIN",
+      "target": "UNION HOUSE",
+      "weight": 10.0,
+      "description": "Ted Baldwin is a notable member of the lodge and is recognized for his outspoken support regarding the violence against mine owners, a stance that connects him closely to the Union House. He is not only a participant but also holds a position of higher authority within the Union House, especially during lodge assemblies. Baldwin's activities and influence within the Union House highlight his commitment to the interests of the lodge's members and align with the broader dynamics of labor and mana..."
+    },
+    {
+      "source": "THE SCOURERS",
+      "target": "UNION HOUSE",
+      "weight": 6.0,
+      "description": "The Scourers conduct their meetings at the Union House"
+    }
+  ]
+}

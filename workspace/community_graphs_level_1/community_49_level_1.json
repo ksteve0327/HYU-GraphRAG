@@ -1,0 +1,181 @@
+{
+  "community": 49,
+  "level": 1,
+  "parent": 0,
+  "size": 12,
+  "title": "Copenhagen Mystery Community",
+  "summary": "The Copenhagen Mystery Community centers around a series of interconnected events primarily involving the mysterious death of Mr. Enoch J. Drebber. Key entities include significant locations like Brixton Road and Lauriston Gardens, as well as individuals such as Mr. Drebber, police constables, and others involved in the investigation. The complex relationships between these entities highlight the ongoing mystery and the societal implications therein.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "MR. DREBBER",
+      "label": "MR. DREBBER",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 3,
+      "description": "Mr. Drebber, also known as Enoch J. Drebber, is a significant figure whose life and untimely death are shrouded in mystery. Described as a coarse and brutish man, he caused considerable distress to Mrs. Charpentier and her family during his time as a boarder at Charpentier's Boarding Establishment. His behavior likely contributed to an oppressive atmosphere for those around him.\n\nFollowing his departure from the boarding house, Mr. Drebber's body was discovered, prompting an investigation into ..."
+    },
+    {
+      "id": "BRIXTON ROAD",
+      "label": "BRIXTON ROAD",
+      "type": "GEO",
+      "degree": 10,
+      "frequency": 9,
+      "description": "Brixton Road is a notable location in London, intricately connected to various events and investigations, particularly relating to criminal activity. It is the street where significant moments in a mysterious case unfolded, including the death of Mr. Drebber, whose body was discovered there, many miles away from Euston Station. Furthermore, Brixton Road is associated with another tragic event, as it is where the body of Joseph Stangerson was also found.\n\nThe setting is portrayed as somewhat ble..."
+    },
+    {
+      "id": "JOHN RANCE",
+      "label": "JOHN RANCE",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "John Rance is a constable actively involved in a murder investigation. His role became prominent when he discovered a body linked to this case. Throughout the investigation, Rance has exhibited a mix of emotions, showing signs of astonishment and irritation, particularly during his interactions with Sherlock Holmes. His responses reflect the intensity of the situation and the complexities surrounding the investigation he is part of."
+    },
+    {
+      "id": "LAURISTON GARDENS",
+      "label": "LAURISTON GARDENS",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Lauriston Gardens is a notable location associated with a series of events that revolve around mystery and investigation. It is characterized by a collection of houses that became vacant following the death of a previous tenant. This aspect suggests that Lauriston Gardens may be steeped in intrigue and offers a potential focal point for storytelling elements, particularly within the realm of crime and investigation. \n\nIn particular, Lauriston Gardens serves as a backdrop for the investigation c..."
+    },
+    {
+      "id": "POLICE CONSTABLE",
+      "label": "POLICE CONSTABLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A police constable is a member of the police force observing the scene and managing the inquiries related to the case in progress."
+    },
+    {
+      "id": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "label": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Charpentier's Boarding Establishment is where Mr. Drebber stayed prior to his death"
+    },
+    {
+      "id": "CONTINENT",
+      "label": "CONTINENT",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The term \"Continent\" primarily refers to mainland Europe, a region that has been suggested by Holmes as a location for temporary safety. This designation implies a sense of refuge or shelter in times of distress. Additionally, the Continent is noted for its connection to specific characters in a narrative, such as Mr. Drebber and his secretary, who were traveling in this region before they arrived at a boarding house. Thus, the Continent serves not only as a geographical reference but also as a..."
+    },
+    {
+      "id": "COPENHAGEN",
+      "label": "COPENHAGEN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Copenhagen is the capital of Denmark where the events in the narrative unfold."
+    },
+    {
+      "id": "ENOCH J. DREBBER",
+      "label": "ENOCH J. DREBBER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Enoch J. Drebber is a gentleman found dead at Lauriston Gardens, originally from Cleveland, Ohio, USA."
+    },
+    {
+      "id": "MURCHER",
+      "label": "MURCHER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Murcher is a character referenced by John Rance as someone who is called to the scene after Rance blows his whistle."
+    },
+    {
+      "id": "WHITE HART TAVERN",
+      "label": "WHITE HART TAVERN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The White Hart Tavern is a landmark mentioned in relation to the location of the found wedding ring on Brixton Road."
+    },
+    {
+      "id": "CHARPENTIER",
+      "label": "CHARPENTIER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Charpentier is a sub-lieutenant in Her Majesty's navy involved in the investigation"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ENOCH J. DREBBER",
+      "target": "LAURISTON GARDENS",
+      "weight": 10.0,
+      "description": "Enoch J. Drebber was found dead at Lauriston Gardens, making the location significant in his investigation."
+    },
+    {
+      "source": "MR. DREBBER",
+      "target": "BRIXTON ROAD",
+      "weight": 8.0,
+      "description": "Mr. Drebber's body was discovered on Brixton Road, indicating a critical location in the investigation"
+    },
+    {
+      "source": "BRIXTON ROAD",
+      "target": "WHITE HART TAVERN",
+      "weight": 7.0,
+      "description": "The White Hart Tavern is located on Brixton Road, which is relevant to the case involving the found wedding ring"
+    },
+    {
+      "source": "MR. DREBBER",
+      "target": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "weight": 7.0,
+      "description": "Mr. Drebber was a boarder at Charpentier's Boarding Establishment prior to his mysterious death"
+    },
+    {
+      "source": "POLICE CONSTABLE",
+      "target": "BRIXTON ROAD",
+      "weight": 6.0,
+      "description": "The police constable is present on Brixton Road, overseeing the events of the investigation"
+    },
+    {
+      "source": "CHARPENTIER",
+      "target": "CHARPENTIER'S BOARDING ESTABLISHMENT",
+      "weight": 6.0,
+      "description": "Charpentier is associated with the boarding establishment where Mr. Drebber stayed"
+    },
+    {
+      "source": "MR. DREBBER",
+      "target": "COPENHAGEN",
+      "weight": 6.0,
+      "description": "Mr. Drebber and his secretary traveled from Copenhagen, which is indicated as their last location"
+    },
+    {
+      "source": "JOHN RANCE",
+      "target": "MURCHER",
+      "weight": 5.0,
+      "description": "John Rance calls Murcher to assist him, indicating a working relationship as part of the police investigation"
+    },
+    {
+      "source": "JOHN RANCE",
+      "target": "BRIXTON ROAD",
+      "weight": 4.0,
+      "description": "John Rance is connected to Brixton Road as he patrols and investigates the area"
+    },
+    {
+      "source": "LAURISTON GARDENS",
+      "target": "BRIXTON ROAD",
+      "weight": 3.0,
+      "description": "Lauriston Gardens is mentioned in connection to Brixton Road, implying its geographical and contextual relevance"
+    },
+    {
+      "source": "BRIXTON ROAD",
+      "target": "LAURISTON GARDENS",
+      "weight": 1.0,
+      "description": "Brixton Road is the roadway adjacent to Lauriston Gardens, indicating spatial relevance to the investigation where the body was found."
+    },
+    {
+      "source": "MR. DREBBER",
+      "target": "CONTINENT",
+      "weight": 1.0,
+      "description": "Mr. Drebber was traveling on the continent prior to arriving at the boarding house"
+    }
+  ]
+}

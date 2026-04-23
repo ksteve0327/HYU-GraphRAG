@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MC PHERSON">
+      <data key="d0">MC PHERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">McPherson is a pivotal character whose enigmatic death serves as the focal point of an investigation led by Inspector Bardle. As the victim, McPherson was discovered deceased, sparking inquiries into the circumstances surrounding his demise. Notably, he had engaged in correspondence with Miss Maud Bellamy shortly before his death, indicating a relationship that was likely significant to understanding the events leading up to the tragedy. Furthermore, it is revealed that Mr. McPherson had exhibi...</data>
+    </node>
+    <node id="IAN MURDOCH">
+      <data key="d0">IAN MURDOCH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">6</data>
+      <data key="d4">Ian Murdoch is a complex character with multifaceted traits and roles in relation to others, particularly Maud Bellamy and the McPherson case. Initially perceived as an admirer of Maud Bellamy, his admiration turned into distance upon learning about her relationship with Fitzroy. This emotional detachment hints at his capacity for feeling but is also indicative of his troubling interpersonal dynamics.
+
+Professionally, Ian serves as a mathematical coach, a role that showcases his expertise in ma...</data>
+    </node>
+    <node id="SUSSEX CONSTABULARY">
+      <data key="d0">SUSSEX CONSTABULARY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The Sussex Constabulary is a law enforcement agency that serves as the local police for Sussex. This organization is notably involved in significant criminal investigations and responses to local incidents. One of the key cases it has been associated with is the investigation into the McPherson case, which underscores its role in addressing high-profile and sensitive matters.
+
+In addition to its investigative responsibilities, the Sussex Constabulary is also tasked with responding to emergency ...</data>
+    </node>
+    <node id="BEACH">
+      <data key="d0">BEACH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The beach serves as a pivotal location in the narrative surrounding the dog that was found dead and the significant events that unfold there. It is not only the site of tragic discovery but also a place of contemplation and investigation, where reflections on the circumstances surrounding the incident take place. Furthermore, the beach is the specific setting for McPherson's incident, marking it as a crucial area in the story where key moments transpire. Thus, the beach embodies both a scene of...</data>
+    </node>
+    <node id="BELLAMY">
+      <data key="d0">BELLAMY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Bellamy is a middle-aged man with a flaming red beard and plays a protective role over his daughter Maud.</data>
+    </node>
+    <node id="LAGOON">
+      <data key="d0">LAGOON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The lagoon is a body of water notable for its geographical significance and recreational potential. Specifically, it is where McPherson intended to bathe, indicating that the lagoon serves as a destination for leisure and possibly relaxation amid natural surroundings. This particular lagoon is situated strategically between McPherson and distant figures on the beach, suggesting that it is a visible landmark that contributes to the scenic coastal landscape.
+
+Additionally, the lagoon exists as a ...</data>
+    </node>
+    <node id="BARDLE">
+      <data key="d0">BARDLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Bardle is a character from the Sussex Constabulary, troubled by the investigation of the McPherson case.</data>
+    </node>
+    <node id="BATHING-POOL">
+      <data key="d0">BATHING-POOL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bathing-pool is a location used by students and associated with McPherson's death.</data>
+    </node>
+    <node id="MISS BELLAMY">
+      <data key="d0">MISS BELLAMY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Bellamy is mentioned as someone who might have had attention from McPherson, which could have led to tension between Murdoch and McPherson.</data>
+    </node>
+    <node id="AGONY">
+      <data key="d0">AGONY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The intense suffering experienced by Ian Murdoch is a critical event in the narrative, highlighting the physical consequences of the crime.</data>
+    </node>
+    <edge source="MC PHERSON" target="IAN MURDOCH">
+      <data key="d5">11.0</data>
+      <data key="d6">Ian Murdoch is a central figure in the investigation surrounding the murder of McPherson. He has been identified as a suspect due to his history of conflicts with McPherson and behavior that authorities find questionable. The nature of their relationship indicates that there were past quarrels between them, suggesting a motive that may have contributed to the circumstances of McPherson's death. Furthermore, it has been noted that Ian was a student connected to McPherson, which implies that they...</data>
+    </edge>
+    <edge source="MC PHERSON" target="SUSSEX CONSTABULARY">
+      <data key="d5">9.0</data>
+      <data key="d6">The Sussex Constabulary is investigating the murder case related to McPherson</data>
+    </edge>
+    <edge source="MC PHERSON" target="BARDLE">
+      <data key="d5">9.0</data>
+      <data key="d6">Inspector Bardle is involved in investigating the murder case of McPherson</data>
+    </edge>
+    <edge source="MC PHERSON" target="BELLAMY">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Bellamy expresses strong feelings against Mr. McPherson regarding the latter's attentions to Maud, showing a protective relationship</data>
+    </edge>
+    <edge source="MC PHERSON" target="LAGOON">
+      <data key="d5">7.0</data>
+      <data key="d6">McPherson intended to bathe in the lagoon, which is significant to the events leading to his death</data>
+    </edge>
+    <edge source="MC PHERSON" target="MISS BELLAMY">
+      <data key="d5">5.0</data>
+      <data key="d6">Miss Bellamy's interactions with McPherson may have contributed to the tensions between him and Ian Murdoch</data>
+    </edge>
+    <edge source="MC PHERSON" target="BATHING-POOL">
+      <data key="d5">1.0</data>
+      <data key="d6">The bathing-pool is relevant to McPherson's death as it was the intended site for his bathing</data>
+    </edge>
+    <edge source="IAN MURDOCH" target="BARDLE">
+      <data key="d5">8.0</data>
+      <data key="d6">Inspector Bardle is considering arresting Ian Murdoch in connection with the McPherson case</data>
+    </edge>
+    <edge source="IAN MURDOCH" target="AGONY">
+      <data key="d5">1.0</data>
+      <data key="d6">Ian Murdoch experiences agony, indicating a direct result of the events leading to this moment</data>
+    </edge>
+    <edge source="BEACH" target="LAGOON">
+      <data key="d5">5.0</data>
+      <data key="d6">The lagoon is part of the beach's geographical features, closely related to McPherson's location</data>
+    </edge>
+  </graph>
+</graphml>

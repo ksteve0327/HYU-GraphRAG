@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SMALL">
+      <data key="d0">SMALL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">1</data>
+      <data key="d4">Small is a key character who possesses crucial information regarding a hidden treasure and is negotiating for his freedom and that of his companions.</data>
+    </node>
+    <node id="GOVERNOR-GENERAL">
+      <data key="d0">GOVERNOR-GENERAL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Governor-General is an official who holds the highest authority in the administration and is involved in matters of governance and law enforcement.</data>
+    </node>
+    <node id="CALCUTTA">
+      <data key="d0">CALCUTTA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Calcutta is a city in India where Small suggests they can find yachts and provisions for their escape.</data>
+    </node>
+    <edge source="SMALL" target="GOVERNOR-GENERAL">
+      <data key="d5">7.0</data>
+      <data key="d6">Small is discussing the potential involvement of the Governor-General in the matter of the hidden treasure and his freedom</data>
+    </edge>
+    <edge source="SMALL" target="CALCUTTA">
+      <data key="d5">6.0</data>
+      <data key="d6">Small mentions Calcutta as a location where they can obtain a yacht for their escape</data>
+    </edge>
+  </graph>
+</graphml>

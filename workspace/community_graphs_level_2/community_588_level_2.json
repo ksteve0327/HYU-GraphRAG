@@ -1,0 +1,63 @@
+{
+  "community": 588,
+  "level": 2,
+  "parent": 228,
+  "size": 4,
+  "title": "Murillo Conspiracy and Violence in Madrid",
+  "summary": "The community centers around Murillo, an individual linked to a conspiracy involving the murder of Garcia, with philosophical motivations related to nihilism. The community is interconnected with various locations, namely Edmonton Street and Curzon Square, as crucial points in the conspiracy's narrative.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MURILLO",
+      "label": "MURILLO",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Murillo is involved in the murder of Garcia and is part of the conspiracy against him."
+    },
+    {
+      "id": "NIHILISM",
+      "label": "NIHILISM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Nihilism is referenced in relation to the motive behind the murders in Madrid, suggesting a philosophical underpinning to the violence."
+    },
+    {
+      "id": "EDMONTON STREET",
+      "label": "EDMONTON STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Edmonton Street is mentioned as a location that the conspirators used to throw off their pursuer during their escape."
+    },
+    {
+      "id": "CURZON SQUARE",
+      "label": "CURZON SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Curzon Square is the location the conspirators escaped to after throwing off their pursuer."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MURILLO",
+      "target": "NIHILISM",
+      "weight": 6.0,
+      "description": "Murillo’s actions can be ascribed to nihilistic motives, as suggested by the association of nihilism with the murders in Madrid."
+    },
+    {
+      "source": "MURILLO",
+      "target": "EDMONTON STREET",
+      "weight": 3.0,
+      "description": "Murillo, as part of the conspiracy, used Edmonton Street as a means of escape."
+    },
+    {
+      "source": "MURILLO",
+      "target": "CURZON SQUARE",
+      "weight": 1.0,
+      "description": "Murillo escaped to Curzon Square after eluding capture, highlighting a significant point in the conspirators’ flight."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "community": 549,
+  "level": 2,
+  "parent": 212,
+  "size": 3,
+  "title": "Small and the Governor-General: The Hidden Treasure Negotiation",
+  "summary": "This report details the interconnected community of Small, the Governor-General, and Calcutta, showcasing their roles in a high-stakes negotiation regarding a hidden treasure and the implications of their relationships. The community dynamics highlight the potential for conflict and the urgency of their situation as they navigate the complexities of escape and governance.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SMALL",
+      "label": "SMALL",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 1,
+      "description": "Small is a key character who possesses crucial information regarding a hidden treasure and is negotiating for his freedom and that of his companions."
+    },
+    {
+      "id": "GOVERNOR-GENERAL",
+      "label": "GOVERNOR-GENERAL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Governor-General is an official who holds the highest authority in the administration and is involved in matters of governance and law enforcement."
+    },
+    {
+      "id": "CALCUTTA",
+      "label": "CALCUTTA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Calcutta is a city in India where Small suggests they can find yachts and provisions for their escape."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SMALL",
+      "target": "GOVERNOR-GENERAL",
+      "weight": 7.0,
+      "description": "Small is discussing the potential involvement of the Governor-General in the matter of the hidden treasure and his freedom"
+    },
+    {
+      "source": "SMALL",
+      "target": "CALCUTTA",
+      "weight": 6.0,
+      "description": "Small mentions Calcutta as a location where they can obtain a yacht for their escape"
+    }
+  ]
+}

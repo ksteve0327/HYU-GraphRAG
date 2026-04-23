@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="STAPLETON">
+      <data key="d0">STAPLETON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">39</data>
+      <data key="d3">24</data>
+      <data key="d4">Mr. Stapleton is a pivotal character deeply entwined in the intrigue surrounding the deaths of Sir Charles Baskerville and the mysterious occurrences on the moors. His cautious demeanor and manipulative tendencies raise suspicion throughout the investigation led by Sherlock Holmes, who questions Stapleton's true motives and connection to the deceased.
+
+As a naturalist residing at Merripit House, Stapleton is portrayed as a knowledgeable individual with interests in botany and zoology, which he ...</data>
+    </node>
+    <node id="MERRIPIT HOUSE">
+      <data key="d0">MERRIPIT HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">11</data>
+      <data key="d3">9</data>
+      <data key="d4">Merripit House is a prominent location in Arthur Conan Doyle's "The Hound of the Baskervilles," closely associated with the Stapleton family. It serves as a critical site within the narrative, marked by its connection to various significant events, particularly those surrounding the character Sir Henry. The house is situated on the moor, identifiable by a distinctive plume of smoke, which leads to its mention as a key landmark for safe passage across the treacherous landscape.
+
+Within the story...</data>
+    </node>
+    <node id="MISS STAPLETON">
+      <data key="d0">MISS STAPLETON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">6</data>
+      <data key="d4">Miss Stapleton is a significant character in relation to Sir Henry Baskerville, displaying mutual feelings towards him. As the sister of Stapleton, she shares a strong familial bond with her brother, which plays a crucial role in the narrative. Miss Stapleton engages in intimate conversations with Sir Henry on the moor, indicating a close and burgeoning relationship between the two. 
+
+Described as an attractive and fascinating woman, she possesses a beauty marked by a proud, finely cut face and...</data>
+    </node>
+    <node id="LEPIDOPTERA">
+      <data key="d0">LEPIDOPTERA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lepidoptera refers to the study and collection of butterflies and moths, an activity that Stapleton is proud of and wishes to share with Dr. Watson.</data>
+    </node>
+    <node id="BERYL">
+      <data key="d0">BERYL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Another gemstone referenced in the text highlighting the treasure's variety.</data>
+    </node>
+    <node id="BITTERN">
+      <data key="d0">BITTERN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bittern is a very rare bird, now practically extinct in England, and its call might be mistaken for an unsettling sound coming from the moor.</data>
+    </node>
+    <node id="BUTTERFLY-NET">
+      <data key="d0">BUTTERFLY-NET</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The butterfly-net being carried by Stapleton, which signifies his character and the setting of the moor where the scene takes place.</data>
+    </node>
+    <node id="UNKNOWN GALLERY">
+      <data key="d0">UNKNOWN GALLERY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gallery is part of the setting where Stapleton and Sir Henry pursue the mysterious figure.</data>
+    </node>
+    <node id="GRIMPEN ROAD">
+      <data key="d0">GRIMPEN ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Grimpen Road is the straight path leading from Merripit House, indicated as the natural way home.</data>
+    </node>
+    <node id="MR. STAPLETON'S WIFE">
+      <data key="d0">MR. STAPLETON'S WIFE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Stapleton's wife is implicated in the investigation as Sherlock Holmes suggests that she is not actually his sister, as previously claimed.</data>
+    </node>
+    <node id="MEXBOROUGH PRIVATE HOTEL">
+      <data key="d0">MEXBOROUGH PRIVATE HOTEL</data>
+      <data key="d1">ORG</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Mexborough Private Hotel in Craven Street is where Stapleton and his wife lodged during their time in London.</data>
+    </node>
+    <node id="FOUR CONSIDERABLE BURGLARIES">
+      <data key="d0">FOUR CONSIDERABLE BURGLARIES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Four significant burglaries in the West Country are mentioned, suggesting Stapleton's criminal history and forming a backdrop to the ongoing investigation.</data>
+    </node>
+    <node id="FURIOUS SCENE">
+      <data key="d0">FURIOUS SCENE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The furious scene between Stapleton and Mrs. Stapleton reveals deep emotional conflicts and pivotal moments that shift the narrative's direction.</data>
+    </node>
+    <edge source="STAPLETON" target="MISS STAPLETON">
+      <data key="d5">27.0</data>
+      <data key="d6">Stapleton and Miss Stapleton share a close sibling relationship marked by mutual influence and concern for one another's well-being. Stapleton is depicted as protective of his sister, showing a strong familial bond characterized by his vigilance over her safety and emotional state. This protectiveness becomes particularly evident in situations involving Miss Stapleton's interactions with others, especially with Sir Henry. 
+
+On one occasion, Stapleton interrupts a conversation between his sister...</data>
+    </edge>
+    <edge source="STAPLETON" target="MERRIPIT HOUSE">
+      <data key="d5">1.0</data>
+      <data key="d6">Merripit House is associated with Stapleton, who is a significant player in the investigation</data>
+    </edge>
+    <edge source="STAPLETON" target="BERYL">
+      <data key="d5">8.0</data>
+      <data key="d6">Beryl is the sister of Stapleton, supporting each other in their shared life on the moor and their pursuits of nature</data>
+    </edge>
+    <edge source="STAPLETON" target="LEPIDOPTERA">
+      <data key="d5">6.0</data>
+      <data key="d6">Stapleton's interest in Lepidoptera indicates his passion for studying and collecting, which he wishes to share with Dr. Watson</data>
+    </edge>
+    <edge source="STAPLETON" target="UNKNOWN GALLERY">
+      <data key="d5">5.0</data>
+      <data key="d6">Stapleton's actions and the mystery are linked to the unknown gallery where the pursuit occurs</data>
+    </edge>
+    <edge source="STAPLETON" target="MEXBOROUGH PRIVATE HOTEL">
+      <data key="d5">5.0</data>
+      <data key="d6">Stapleton stayed at the Mexborough Private Hotel with his wife, highlighting a direct link to the unfolding events in London.</data>
+    </edge>
+    <edge source="STAPLETON" target="FURIOUS SCENE">
+      <data key="d5">5.0</data>
+      <data key="d6">The furious scene depicts the breakdown in Stapleton's control over his wife, revealing his volatile character and the consequences of his actions.</data>
+    </edge>
+    <edge source="STAPLETON" target="MR. STAPLETON'S WIFE">
+      <data key="d5">4.0</data>
+      <data key="d6">Mr. Stapleton's wife is connected to him in a personal relationship, suggesting implications in the investigation regarding Sir Charles Baskerville.</data>
+    </edge>
+    <edge source="STAPLETON" target="BITTERN">
+      <data key="d5">1.0</data>
+      <data key="d6">Stapleton references the bittern in relation to the odd sounds coming from the moor, indicating his knowledge about the local fauna</data>
+    </edge>
+    <edge source="STAPLETON" target="BUTTERFLY-NET">
+      <data key="d5">1.0</data>
+      <data key="d6">Stapleton carries a butterfly-net while interacting with Sir Henry and Miss Stapleton, showcasing his role in the scene</data>
+    </edge>
+    <edge source="STAPLETON" target="FOUR CONSIDERABLE BURGLARIES">
+      <data key="d5">1.0</data>
+      <data key="d6">Stapleton is suggested to have committed previous burglaries, linking his criminal past to the events of the Baskerville case.</data>
+    </edge>
+    <edge source="MERRIPIT HOUSE" target="GRIMPEN ROAD">
+      <data key="d5">1.0</data>
+      <data key="d6">Grimpen Road is the designated safe path leading from Merripit House.</data>
+    </edge>
+  </graph>
+</graphml>

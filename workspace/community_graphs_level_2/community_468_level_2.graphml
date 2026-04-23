@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CARRUTHERS">
+      <data key="d0">CARRUTHERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">3</data>
+      <data key="d4">CARRUTHERS is a notable character who plays a significant role in a narrative involving themes of love and societal expectations. He is depicted as being deeply invested in a plot concerning a forced marriage, where he expresses genuine affection for a girl he has been protecting. This involvement indicates a degree of complexity in his character, showcasing both his protective instincts and emotional depth.
+
+In addition to his romantic inclinations, Mr. Carruthers is characterized as an older ...</data>
+    </node>
+    <node id="GIRL">
+      <data key="d0">GIRL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">The girl is a central character who is suffering and who has passed away by the end of the text.</data>
+    </node>
+    <node id="DEATH">
+      <data key="d0">DEATH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">The concept of "Death" serves as a critical theme within the narratives surrounding various entities, each illustrating the profound impact and significance of the end of life. In the first instance, death is portrayed as a release from suffering for a young girl within the story, marking a transformative moment that reveals the depth of her struggles and the emotional landscape of her journey. This particular event underscores how death can act as a form of relief, bringing closure to prolonge...</data>
+    </node>
+    <node id="CHILTERN GRANGE">
+      <data key="d0">CHILTERN GRANGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Chiltern Grange is the location where Mr. Carruthers lives and where the narrator accepted the teaching position.</data>
+    </node>
+    <node id="FARENHAM">
+      <data key="d0">FARENHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Farnham is a nearby town where the narrator travels to catch a train back to the city.</data>
+    </node>
+    <node id="MRS. DIXON">
+      <data key="d0">MRS. DIXON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Dixon is the lady-housekeeper engaged by Mr. Carruthers to manage his home while he cares for his daughter.</data>
+    </node>
+    <node id="CHARLINGTON HEATH">
+      <data key="d0">CHARLINGTON HEATH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Charlington Heath is a location along the lonely road the narrator travels from Chiltern Grange to Farnham Station.</data>
+    </node>
+    <node id="CROOKSBURY HILL">
+      <data key="d0">CROOKSBURY HILL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Crooksbury Hill is a high road near the narrator's journey towards Farnham Station.</data>
+    </node>
+    <edge source="CARRUTHERS" target="CHILTERN GRANGE">
+      <data key="d5">9.0</data>
+      <data key="d6">Mr. Carruthers offered a position to the narrator in his home at Chiltern Grange</data>
+    </edge>
+    <edge source="CARRUTHERS" target="GIRL">
+      <data key="d5">8.0</data>
+      <data key="d6">Carruthers has feelings for the girl and is motivated to protect her from Woodley.</data>
+    </edge>
+    <edge source="CARRUTHERS" target="MRS. DIXON">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Dixon is employed by Mr. Carruthers to manage his household in Chiltern Grange</data>
+    </edge>
+    <edge source="CARRUTHERS" target="CHARLINGTON HEATH">
+      <data key="d5">3.0</data>
+      <data key="d6">Mr. Carruthers' residence is near Charlington Heath, along the road the narrator travels</data>
+    </edge>
+    <edge source="CARRUTHERS" target="FARENHAM">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Carruthers is associated with the narrator's commute to Farnham Station for travel</data>
+    </edge>
+    <edge source="CARRUTHERS" target="CROOKSBURY HILL">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Carruthers is connected to the narrator's journey towards Crooksbury Hill as part of her commute to Farnham</data>
+    </edge>
+    <edge source="GIRL" target="DEATH">
+      <data key="d5">10.0</data>
+      <data key="d6">The event of death marks the end of the girl's suffering</data>
+    </edge>
+  </graph>
+</graphml>

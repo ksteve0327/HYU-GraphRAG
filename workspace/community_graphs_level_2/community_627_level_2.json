@@ -1,0 +1,77 @@
+{
+  "community": 627,
+  "level": 2,
+  "parent": 272,
+  "size": 5,
+  "title": "Savannah Community and the Lone Star Investigation",
+  "summary": "The community comprises key entities including Captain James Calhoun, the barque Lone Star, and the city of Savannah, Georgia. These entities are interconnected through a significant murder investigation that highlights the complexities of maritime operations and local legal developments.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LONE STAR",
+      "label": "LONE STAR",
+      "type": "ORGANIZATION",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The Lone Star is a barque, a type of sailing ship, with American origins, involved in a mystery connected to criminal activities."
+    },
+    {
+      "id": "JAMES CALHOUN",
+      "label": "JAMES CALHOUN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Captain James Calhoun is the leader of a gang involved in criminal activities, specifically connected to the case of young Openshaw."
+    },
+    {
+      "id": "SAVANNAH",
+      "label": "SAVANNAH",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Savannah is a city located in Georgia, USA, known for its rich historical heritage, which includes a variety of well-preserved buildings and picturesque coastal landscapes. This charming city holds the distinction of being the birthplace of the barque Lone Star, a notable vessel in maritime history. In addition to its cultural and historical significance, Savannah is currently in the spotlight due to a murder charge that is under investigation, reflecting ongoing developments in the local legal..."
+    },
+    {
+      "id": "FINS",
+      "label": "FINS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Fins refers to individuals from Finland, mentioned as part of the crew on the ship alongside the native-born Americans."
+    },
+    {
+      "id": "GERMANS",
+      "label": "GERMANS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Germans refers to individuals from Germany, noted as members of the ship's crew with the Americans."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LONE STAR",
+      "target": "SAVANNAH",
+      "weight": 11.0,
+      "description": "The Lone Star and Savannah are linked through a significant ongoing murder investigation that is capturing attention in the region. The barque Lone Star, which is currently en route to Savannah, Georgia, serves as a crucial point of connection between the entity and the city. As a vessel operating in these waters, the Lone Star's activities are inherently tied to the events unfolding in Savannah, suggesting that the outcomes of the investigation may have implications for its operational base. T..."
+    },
+    {
+      "source": "JAMES CALHOUN",
+      "target": "LONE STAR",
+      "weight": 6.0,
+      "description": "James Calhoun is associated with the barque Lone Star, as the captain navigating the ship, linking him to the maritime activities described in the investigation."
+    },
+    {
+      "source": "FINS",
+      "target": "LONE STAR",
+      "weight": 3.0,
+      "description": "The Fins are part of the ship's crew, which relates them to the events unfolding aboard the Lone Star"
+    },
+    {
+      "source": "GERMANS",
+      "target": "LONE STAR",
+      "weight": 1.0,
+      "description": "The Germans are also part of the ship's crew on the Lone Star, tying them to the events discussed"
+    }
+  ]
+}

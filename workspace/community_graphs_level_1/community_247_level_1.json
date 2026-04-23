@@ -1,0 +1,63 @@
+{
+  "community": 247,
+  "level": 1,
+  "parent": 28,
+  "size": 4,
+  "title": "The CELLAR Investigation Community",
+  "summary": "This community is centered around the CELLAR, a pivotal location involving a significant investigation into the disappearances associated with Brunton and Rachel Howells. The relationship between the CELLAR and the entities involved, such as the County Police and notable items like the Brass-Bound Wooden Box, highlights the complexities and critical developments in the narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "CELLAR",
+      "label": "CELLAR",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "The CELLAR serves as a pivotal location within the narrative, intertwining various crucial events and themes. It is depicted as an underground space that plays multiple roles, predominantly as a site of intrigue and investigation.\n\nIn one aspect, the CELLAR becomes a focal point for the unfolding drama, notably involving the capture of John Clay and significant discussions between Holmes and the detectives. This highlights its importance in the development of the plot and characterization, as i..."
+    },
+    {
+      "id": "COUNTY POLICE",
+      "label": "COUNTY POLICE",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The county police are involved in the investigation of the disappearances of Brunton and Rachel Howells."
+    },
+    {
+      "id": "LANTERN",
+      "label": "LANTERN",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lantern was used to illuminate the dark cellar during the investigation, highlighting the area where Brunton was found."
+    },
+    {
+      "id": "BRASS-BOUND WOODEN BOX",
+      "label": "BRASS-BOUND WOODEN BOX",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A significant item found in the cellar, containing old coins and linking to the mystery surrounding Brunton's death."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRASS-BOUND WOODEN BOX",
+      "target": "CELLAR",
+      "weight": 8.0,
+      "description": "The brass-bound wooden box was discovered in the cellar alongside Brunton's remains, contributing to the investigation"
+    },
+    {
+      "source": "LANTERN",
+      "target": "CELLAR",
+      "weight": 7.0,
+      "description": "The lantern was essential for illuminating the cellar during the investigation of Brunton's body"
+    },
+    {
+      "source": "COUNTY POLICE",
+      "target": "CELLAR",
+      "weight": 6.0,
+      "description": "The county police were present in the cellar to document the scene where Brunton's body was found"
+    }
+  ]
+}

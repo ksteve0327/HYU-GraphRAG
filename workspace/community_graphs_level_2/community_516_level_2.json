@@ -1,0 +1,63 @@
+{
+  "community": 516,
+  "level": 2,
+  "parent": 196,
+  "size": 4,
+  "title": "Pinkerton's Agency and Birdy Edwards",
+  "summary": "The community is centered around Pinkerton's, a significant private detective agency, and its operative Birdy Edwards, who is engaged in infiltrating a criminal organization known as the Scowrers. The interrelationships among the key entities reveal a network focused on law enforcement, investigative actions, and the challenges posed by criminal elements.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "BIRDY EDWARDS",
+      "label": "BIRDY EDWARDS",
+      "type": "PERSON",
+      "degree": 14,
+      "frequency": 7,
+      "description": "Birdy Edwards is a prominent detective affiliated with the Pinkerton agency, widely recognized for gathering incriminating evidence in a particular valley. As an esteemed operative within the agency, he has a reputation for handling serious cases with skill and determination. Edwards holds a critical role in investigations concerning the Scowrers, a criminal organization deeply woven into the fabric of the region's illicit activities. His pursuit of justice has positioned him as a key figure in..."
+    },
+    {
+      "id": "PINKERTON",
+      "label": "PINKERTON",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Pinkerton is a prominent private detective agency and security company renowned for its extensive range of investigative and security services. Established with a deep-rooted focus on law enforcement and criminal investigation, Pinkerton has played a vital role in tracking down criminals and safeguarding businesses from various threats. The organization has built a reputation over the years as a trusted provider of security solutions, adept at addressing complex security challenges and ensuring..."
+    },
+    {
+      "id": "PINKERTON'S",
+      "label": "PINKERTON'S",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Pinkerton's is a renowned private detective agency recognized for its effective investigations and formidable presence in various legal matters. Established as a prominent investigative force, the agency has garnered respect and fear alike, especially from groups like the Society of Freemen, who are wary of Pinkerton's relentless pursuit of justice and their capacity to uncover wrongdoing. \n\nIn this context, Birdy Edwards serves as an operative for Pinkerton's, engaged in the critical task of i..."
+    },
+    {
+      "id": "STEVE WILSON",
+      "label": "STEVE WILSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Steve Wilson is the alias used by Birdy Edwards while he is secretly conducting his investigations."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BIRDY EDWARDS",
+      "target": "PINKERTON'S",
+      "weight": 10.0,
+      "description": "Birdy Edwards is an undercover operative working for Pinkerton's to dismantle the gang"
+    },
+    {
+      "source": "BIRDY EDWARDS",
+      "target": "STEVE WILSON",
+      "weight": 9.0,
+      "description": "Birdy Edwards is using the alias Steve Wilson while lodging at Hobson's Patch"
+    },
+    {
+      "source": "BIRDY EDWARDS",
+      "target": "PINKERTON",
+      "weight": 7.0,
+      "description": "Birdy Edwards operates under the orders of the Pinkerton organization, effectively linking his actions to the agency."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ROBBERY AT MAWSON &amp; WILLIAMS">
+      <data key="d0">ROBBERY AT MAWSON &amp; WILLIAMS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">This event refers to a desperate robbery attempt at Mawson &amp; Williams which led to a murder and the arrest of a criminal.</data>
+    </node>
+    <node id="EVENING STANDARD">
+      <data key="d0">EVENING STANDARD</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Evening Standard is a London newspaper that reported on the crime and robbery attempt at Mawson &amp; Williams.</data>
+    </node>
+    <edge source="ROBBERY AT MAWSON &amp; WILLIAMS" target="EVENING STANDARD">
+      <data key="d5">9.0</data>
+      <data key="d6">The Evening Standard reported on the robbery event at Mawson &amp; Williams, covering the incident and its aftermath.</data>
+    </edge>
+  </graph>
+</graphml>

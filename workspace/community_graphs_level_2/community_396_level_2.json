@@ -1,0 +1,63 @@
+{
+  "community": 396,
+  "level": 2,
+  "parent": 124,
+  "size": 4,
+  "title": "Hargrave and the Murder of Mr. Douglas",
+  "summary": "This community report focuses on the entities involved in the murder case of Mr. Douglas, particularly highlighting Hargrave, the shotgun involved, and significant connections to the crime scene. The intricate relationships between the entities reveal the critical elements surrounding the case, as well as the implications of their interactions in the investigation.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "HARGRAVE",
+      "label": "HARGRAVE",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 2,
+      "description": "Hargrave is an American man implicated in a criminal incident in Tunbridge Wells. He is notably associated with a bicycle, which plays a significant role in the investigation surrounding his activities. In addition to the bicycle, Hargrave arrived at the scene carrying a valise that contained a shotgun, suggesting a serious nature to his involvement in the crime. As the details unfold, Hargrave's connection to these items raises questions about his intentions and the specifics of the investigat..."
+    },
+    {
+      "id": "SHOTGUN",
+      "label": "SHOTGUN",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The shotgun is a critical element in the case involving the murder of Mr. Douglas. It was the weapon used by Hargrave during the act of shooting. This particular shotgun played a significant role in the crime, and details about it contribute to the overall understanding of the circumstances surrounding Douglas's death. The weapon's presence at the crime scene provides key insights into the nature of the incident, highlighting its importance in the investigation into the murder."
+    },
+    {
+      "id": "VALISE",
+      "label": "VALISE",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The valise is the bag carried by Hargrave which contained the shotgun used in the crime."
+    },
+    {
+      "id": "EAGLE COMMERCIAL",
+      "label": "EAGLE COMMERCIAL",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Eagle Commercial is the hotel where Hargrave registered."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HARGRAVE",
+      "target": "SHOTGUN",
+      "weight": 9.0,
+      "description": "Hargrave used the shotgun as the weapon in the murder of Mr. Douglas"
+    },
+    {
+      "source": "HARGRAVE",
+      "target": "VALISE",
+      "weight": 8.0,
+      "description": "Hargrave carried the valise containing the shotgun to the crime scene"
+    },
+    {
+      "source": "HARGRAVE",
+      "target": "EAGLE COMMERCIAL",
+      "weight": 5.0,
+      "description": "Hargrave registered at the Eagle Commercial Hotel before the investigation unfolded"
+    }
+  ]
+}

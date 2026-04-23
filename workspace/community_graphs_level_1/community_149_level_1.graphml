@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COUNT SYLVIUS">
+      <data key="d0">COUNT SYLVIUS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">4</data>
+      <data key="d4">Count Sylvius is a complex character characterized by cunning and calculation, prominently involved in schemes centered around a valuable diamond. He is depicted as a master criminal entangled in the nefarious case of the Crown diamond, showcasing not only his manipulative intelligence but also his history of questionable actions, suggesting a dark past filled with deceit. 
+
+Throughout his interactions, Count Sylvius reveals a menacing and violent demeanor, particularly during confrontations wi...</data>
+    </node>
+    <node id="SAM MERTON">
+      <data key="d0">SAM MERTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">4</data>
+      <data key="d4">Sam Merton is a multifaceted character typically associated with the underworld, prominently linked to criminal activities alongside Count Sylvius. He is portrayed as a prize-fighter, a heavily built young man described as having a stubborn demeanor, indicating a rugged and tough exterior. Merton's involvement with the criminal elements is underscored by his role as a loyal but not particularly clever accomplice to Sylvius, with Watson expressing concern regarding Merton's intentions towards Ho...</data>
+    </node>
+    <node id="CROWN DIAMOND">
+      <data key="d0">CROWN DIAMOND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">The Crown diamond is a pivotal object within the narrative, deeply intertwined with the events surrounding Count Sylvius, Sherlock Holmes, and the character Sam Merton. Count Sylvius is notably involved with the Crown diamond, which Holmes is actively seeking information about, indicating its significance in the investigation. This diamond serves as the focal point for a confrontation involving these key characters, symbolizing a criminal negotiation that underlines the tension in the plot. 
+
+F...</data>
+    </node>
+    <node id="MERTON">
+      <data key="d0">MERTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Merton is a companion of Holmes and seems anxious about the consequences of their situation regarding a valuable stone.</data>
+    </node>
+    <node id="WHITEHALL">
+      <data key="d0">WHITEHALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Whitehall is a prominent street located in London, well-known for its close association with various government offices and its historical significance. It is situated near Charles Street, an area recognized for its heavy traffic, making access to Whitehall particularly busy and often congested. The street plays a crucial role in the administration of the United Kingdom, housing significant governmental establishments, including those relevant to the fictional character Mycroft Holmes, who is k...</data>
+    </node>
+    <node id="BLYMER ESTATE">
+      <data key="d0">BLYMER ESTATE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Blymer estate was left to Count Sylvius by Mrs. Harold and is described as having been gambled away.</data>
+    </node>
+    <node id="AMSTERDAM">
+      <data key="d0">AMSTERDAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Amsterdam is mentioned as a potential destination for the stone after it is moved out of England.</data>
+    </node>
+    <edge source="COUNT SYLVIUS" target="CROWN DIAMOND">
+      <data key="d5">17.0</data>
+      <data key="d6">Count Sylvius plays a pivotal role in the history and current situation surrounding the Crown diamond. His involvement is twofold: he is both a key figure in the diamond's present location and significance, and he is also implicated in the theft or possession of the diamond. This duality places Count Sylvius at the center of a complex narrative concerning the Crown diamond, suggesting his actions and motivations are critical to understanding the ongoing conflict associated with this valuable ge...</data>
+    </edge>
+    <edge source="COUNT SYLVIUS" target="SAM MERTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Count Sylvius involves Sam Merton in the criminal activities surrounding the Crown diamond, indicating their partnership</data>
+    </edge>
+    <edge source="COUNT SYLVIUS" target="MERTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Count Sylvius and Merton are partners in planning deception regarding the stone to mislead Holmes.</data>
+    </edge>
+    <edge source="COUNT SYLVIUS" target="AMSTERDAM">
+      <data key="d5">7.0</data>
+      <data key="d6">Count Sylvius plans to move the stone to Amsterdam, indicating its importance in his plans.</data>
+    </edge>
+    <edge source="COUNT SYLVIUS" target="BLYMER ESTATE">
+      <data key="d5">5.0</data>
+      <data key="d6">Count Sylvius formerly owned the Blymer estate, which he gambled away</data>
+    </edge>
+    <edge source="COUNT SYLVIUS" target="WHITEHALL">
+      <data key="d5">5.0</data>
+      <data key="d6">Count Sylvius refers to the stone being concealed within his lodgings in Whitehall.</data>
+    </edge>
+    <edge source="SAM MERTON" target="CROWN DIAMOND">
+      <data key="d5">4.0</data>
+      <data key="d6">Sam Merton is indirectly involved with the Crown diamond through his association with Count Sylvius</data>
+    </edge>
+  </graph>
+</graphml>

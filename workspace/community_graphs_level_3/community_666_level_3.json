@@ -1,0 +1,35 @@
+{
+  "community": 666,
+  "level": 3,
+  "parent": 297,
+  "size": 2,
+  "title": "Alexander Holder and Baker Street",
+  "summary": "This community revolves around Alexander Holder, a senior partner at Holder & Stevenson, and his significant visit to Baker Street to consult with the renowned detective Sherlock Holmes, after arriving via the Metropolitan Station. The interactions indicate a critical situation for Holder and establish a relationship that may lead to important investigative developments.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "ALEXANDER HOLDER",
+      "label": "ALEXANDER HOLDER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Alexander Holder is the senior partner of Holder & Stevenson, a prominent banking firm in London, who is in a state of distress seeking help from Sherlock Holmes."
+    },
+    {
+      "id": "METROPOLITAN STATION",
+      "label": "METROPOLITAN STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Metropolitan Station is nearby Baker Street, used by Alexander Holder as a point of arrival before he walks to Baker Street to consult Sherlock Holmes."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ALEXANDER HOLDER",
+      "target": "METROPOLITAN STATION",
+      "weight": 4.0,
+      "description": "Alexander Holder arrived at Baker Street via the Metropolitan Station, indicating his journey to consult Holmes"
+    }
+  ]
+}

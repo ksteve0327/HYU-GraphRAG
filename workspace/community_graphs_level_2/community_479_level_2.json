@@ -1,0 +1,49 @@
+{
+  "community": 479,
+  "level": 2,
+  "parent": 176,
+  "size": 3,
+  "title": "Young Drebber and His Connections",
+  "summary": "The community centers on Young Drebber, focusing on his relationship with Lucy Ferrier and the role of the Endowment House, which served as the site of their marriage. The interactions between these entities reveal insights into personal motivations and the significance of social rituals within their context.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "YOUNG DREBBER",
+      "label": "YOUNG DREBBER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Young Drebber is the man who marries Lucy Ferrier, primarily for her father's property."
+    },
+    {
+      "id": "BIER",
+      "label": "BIER",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The bier refers to the platform or coffin on which Lucy Ferrier's body was placed for viewing before burial."
+    },
+    {
+      "id": "ENDOWMENT HOUSE",
+      "label": "ENDOWMENT HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Endowment House is a place associated with the Mormon community where Lucy Ferrier's marriage took place."
+    }
+  ],
+  "edges": [
+    {
+      "source": "YOUNG DREBBER",
+      "target": "ENDOWMENT HOUSE",
+      "weight": 6.0,
+      "description": "The Endowment House is where young Drebber's marriage to Lucy Ferrier took place"
+    },
+    {
+      "source": "YOUNG DREBBER",
+      "target": "BIER",
+      "weight": 5.0,
+      "description": "Young Drebber’s actions surrounding the burial of Lucy Ferrier are influenced by his previous claim and relationship to her"
+    }
+  ]
+}

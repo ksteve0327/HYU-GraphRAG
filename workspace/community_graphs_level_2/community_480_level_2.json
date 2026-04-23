@@ -1,0 +1,63 @@
+{
+  "community": 480,
+  "level": 2,
+  "parent": 176,
+  "size": 4,
+  "title": "Lucy Ferrier and Jefferson Hopes Community",
+  "summary": "The community is centered around Lucy Ferrier, a pivotal character whose relationships with John Ferrier, Jefferson Hopes, and Young Stangerson yield themes of love, loss, and societal struggles. Lucy's tragic experiences shape the narrative, underscoring her significance to the community and its dynamics.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LUCY FERRIER",
+      "label": "LUCY FERRIER",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 7,
+      "description": "Lucy Ferrier is a pivotal character in the narrative, recognized primarily as the adopted daughter of John Ferrier. Initially, she is introduced as a little girl who, along with John, is rescued by a group known as the killing team of travelers. Following this rescue, John Ferrier adopts her, leading to a close and significant bond between them.\n\nAs she grows, Lucy Ferrier is depicted as a frank and wholesome individual who captures the affections of Jefferson Hope, another key figure in the st..."
+    },
+    {
+      "id": "JEFFERSON HOPES",
+      "label": "JEFFERSON HOPES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jefferson Hopes is a young man who is familiar with John Ferrier and expresses concern for Lucy Ferrier’s safety during a cattle incident."
+    },
+    {
+      "id": "LOOKING FOR A RING",
+      "label": "LOOKING FOR A RING",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event of searching for Lucy's ring is a significant plot point that represents memory and loss."
+    },
+    {
+      "id": "YOUNG STANGERSON",
+      "label": "YOUNG STANGERSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Young Stangerson is a rival suitor of Lucy Ferrier who shot her father, indicating a claim to her."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JEFFERSON HOPES",
+      "target": "LUCY FERRIER",
+      "weight": 7.0,
+      "description": "Jefferson Hopes expresses concern for Lucy Ferrier's safety and knows her father, John Ferrier"
+    },
+    {
+      "source": "LUCY FERRIER",
+      "target": "LOOKING FOR A RING",
+      "weight": 7.0,
+      "description": "The search for Lucy's ring represents the speaker's desperation and connection to Lucy's memory."
+    },
+    {
+      "source": "LUCY FERRIER",
+      "target": "YOUNG STANGERSON",
+      "weight": 5.0,
+      "description": "Young Stangerson attempted to claim Lucy Ferrier due to his involvement in her father's death"
+    }
+  ]
+}

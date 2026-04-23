@@ -1,0 +1,35 @@
+{
+  "community": 317,
+  "level": 2,
+  "parent": 48,
+  "size": 2,
+  "title": "Royal Connections of the King of Scandinavia",
+  "summary": "The community is centered around the King of Scandinavia, a notable royal figure with significant ties to detective Sherlock Holmes, and his daughter Clotilde Lothman von Saxe-Meningen. Their relationships highlight the dual nature of royal duties encompassing both personal matters and high-profile cases involving complex criminal investigations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "KING OF SCANDINAVIA",
+      "label": "KING OF SCANDINAVIA",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The King of Scandinavia is a prominent royal figure known for his past interactions with the detective Sherlock Holmes. He has sought Holmes's expertise for delicate cases, indicating the stature and complexity of the matters he has encountered. In addition to his investigative associations, the King is also the father of Clotilde Lothman von Saxe-Meningen. His paternal role extends to actively participating in the arrangements for Clotilde's marriage, showcasing his involvement in royal family..."
+    },
+    {
+      "id": "CLOTILDE LOTHMAN VON SAXE-MENINGEN",
+      "label": "CLOTILDE LOTHMAN VON SAXE-MENINGEN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Clotilde Lothman von Saxe-Meningen is the second daughter of the King of Scandinavia and is known for her strict family principles and delicacy."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CLOTILDE LOTHMAN VON SAXE-MENINGEN",
+      "target": "KING OF SCANDINAVIA",
+      "weight": 8.0,
+      "description": "Clotilde is the daughter of the King of Scandinavia who is arranging her marriage."
+    }
+  ]
+}

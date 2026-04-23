@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BARON GRUNER">
+      <data key="d0">BARON GRUNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">17</data>
+      <data key="d3">5</data>
+      <data key="d4">Baron Gruner is a wealthy and strikingly handsome Austrian man known for his charm and sophisticated demeanor. He possesses a significant collection of Chinese artifacts, showcasing a cultured side to his character. However, underneath this polished exterior lies a far more sinister persona. Gruner is depicted as a dangerous antagonist, heavily involved in shady speculations and criminal activities, marking him as a figure of dubious morality.
+
+His connections extend into personal relationships...</data>
+    </node>
+    <node id="EVENT">
+      <data key="d0">EVENT</data>
+      <data key="d1">THE MEDERRANEAN YACHTING VOYAGE</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Mediterranean yachting voyage is an event where Baron Gruner and Violet de Merville met, leading to their romantic relationship.</data>
+    </node>
+    <node id="ADELERT GRUNER">
+      <data key="d0">ADELERT GRUNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Adelbert Gruner is a man whose book titled 'Souls I have ruined' is mentioned in the text. He is characterized as precise and tidy in his ways.</data>
+    </node>
+    <node id="SPLUGEN PASS">
+      <data key="d0">SPLUGEN PASS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Splugen Pass is referenced as the location associated with a tragic incident involving Baron Gruner's wife.</data>
+    </node>
+    <node id="KINGSTON">
+      <data key="d0">KINGSTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Kingston is a location near London, identified as the residence of Baron Gruner.</data>
+    </node>
+    <node id="HURLINGHAM">
+      <data key="d0">HURLINGHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hurlingham is a location in London where Baron Gruner played polo.</data>
+    </node>
+    <node id="SOUTH AFRICAN GOLD KING">
+      <data key="d0">SOUTH AFRICAN GOLD KING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The South African gold king is referred to as the builder of the Baron Gruner's estate, indicative of wealth during the boom.</data>
+    </node>
+    <node id="CHINESE COLLECTION">
+      <data key="d0">CHINESE COLLECTION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The collection of Chinese artifacts owned by Baron Gruner, including significant items like a Tang specimen.</data>
+    </node>
+    <edge source="BARON GRUNER" target="EVENT">
+      <data key="d5">8.0</data>
+      <data key="d6">Baron Gruner met Violet de Merville during the Mediterranean yachting voyage, which led to their subsequent relationship</data>
+    </edge>
+    <edge source="BARON GRUNER" target="SPLUGEN PASS">
+      <data key="d5">7.0</data>
+      <data key="d6">The incident involving Baron Gruner's wife occurred at the Splugen Pass, tying him to a criminal past</data>
+    </edge>
+    <edge source="BARON GRUNER" target="CHINESE COLLECTION">
+      <data key="d5">6.0</data>
+      <data key="d6">Baron Gruner is known for owning a significant Chinese collection which includes the Tang specimen.</data>
+    </edge>
+    <edge source="BARON GRUNER" target="SOUTH AFRICAN GOLD KING">
+      <data key="d5">5.0</data>
+      <data key="d6">The estate built by the South African gold king belongs to Baron Gruner, linking wealth to his status.</data>
+    </edge>
+    <edge source="BARON GRUNER" target="KINGSTON">
+      <data key="d5">4.0</data>
+      <data key="d6">Baron Gruner resides in Kingston, which is relevant for Holmes's investigation</data>
+    </edge>
+    <edge source="BARON GRUNER" target="HURLINGHAM">
+      <data key="d5">3.0</data>
+      <data key="d6">Baron Gruner played polo at Hurlingham, indicating his affluent lifestyle</data>
+    </edge>
+    <edge source="BARON GRUNER" target="ADELERT GRUNER">
+      <data key="d5">1.0</data>
+      <data key="d6">A connection exists as both names reference the same individual, highlighting their role in different contexts within the text</data>
+    </edge>
+  </graph>
+</graphml>

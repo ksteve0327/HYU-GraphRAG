@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Godfrey Norton and the Church of St. Monica</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 316 · Original size 6 · Nodes 6 · Edges 5</text>
+  <text x="82" y="160" class="summary">The community involves Godfrey Norton, who is engaged to Irene Adler, and the Church of St. Monica, where their urgent marriage ceremony takes place. The relationships among these entities highlight key personal and narrative elements that underscore the sign...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1184.30" y1="624.50" x2="1426.99" y2="352.73" stroke="rgba(148,163,184,0.42)" stroke-width="3.87" /><line x1="921.00" y1="180.00" x2="1184.30" y2="624.50" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1184.30" y1="624.50" x2="1710.00" y2="899.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1046.95" y1="1210.00" x2="1184.30" y2="624.50" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1184.30" y1="624.50" x2="90.00" y2="722.32" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>GODFREY NORTON | PERSON | degree 8 | Godfrey Norton is a bachelor set to marry Irene Adler at the Church of St. Monica. He is characterized as a dark, handsome, and dashing lawyer who frequently visits Irene, indicating a close and personal relationship between the two. His connection to Irene Adler is significant, particularly as he is mentioned in relation to a photograph that is sought by a client, underscoring his importance in the context of the ongoing investigation that revolves around Irene and the photograph in question. ...</title><circle cx="1184.30" cy="624.50" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CHURCH OF ST. MONICA | GEO | degree 2 | The Church of St. Monica, located on Edgeware Road, holds notable significance in the context of Irene Adler&#x27;s narrative. This church is not only a physical location but also a pivotal site for a critical event involving Adler. It is here that an urgent marriage ceremony took place, specifically between Irene Adler and Godfrey Norton. The urgency of the ceremony underscores the importance of their union, marking a noteworthy moment in their relationship and highlighting the church&#x27;s role in thi...</title><circle cx="1426.99" cy="352.73" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CLERGYMAN | PERSON | degree 2 | The clergyman is the officiant at the marriage ceremony for Godfrey Norton and Irene Adler at the Church of St. Monica.</title><circle cx="921.00" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>INNER TEMPLE | GEO | degree 1 | The Inner Temple is an association of barristers in England where Godfrey Norton is likely to work as a lawyer.</title><circle cx="90.00" cy="722.32" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TEMPLE | GEO | degree 1 | The Temple is the location where Godfrey Norton drives back after leaving the Church of St. Monica.</title><circle cx="1710.00" cy="899.42" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE KING | PERSON | degree 1 | The King is a character referred to in context to the photograph, indicating a royal connection to the case Holmes is working on.</title><circle cx="1046.95" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1205.60" y="628.50" class="label">GODFREY NORTON</text><text x="1445.39" y="356.73" class="label">CHURCH OF ST. MONICA</text></g>
+</svg>

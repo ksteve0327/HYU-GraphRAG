@@ -1,0 +1,35 @@
+{
+  "community": 523,
+  "level": 2,
+  "parent": 197,
+  "size": 2,
+  "title": "Assault on Local Journalist and Herald Office Implications",
+  "summary": "The community centers around the violent incident involving Editor Stanger, associated with the Herald office. The relationship between Editor Stanger and the Herald office, along with the accusations against McMurdo, highlights pressing concerns regarding press safety and local journalism integrity.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "EDITOR STANGER",
+      "label": "EDITOR STANGER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Editor Stanger is mentioned as a victim of a beating, implying he is associated with local journalism and the Herald office."
+    },
+    {
+      "id": "HERALD OFFICE",
+      "label": "HERALD OFFICE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Herald office is a local news outlet where Editor Stanger works, allegedly linked to the violence against him."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HERALD OFFICE",
+      "target": "EDITOR STANGER",
+      "weight": 6.0,
+      "description": "The Herald office is where Editor Stanger works and where the beating incident took place"
+    }
+  ]
+}

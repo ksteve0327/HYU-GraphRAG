@@ -1,0 +1,175 @@
+{
+  "community": 125,
+  "level": 1,
+  "parent": 8,
+  "size": 12,
+  "title": "Birlstone Manor and the Tragedy of John Douglas",
+  "summary": "This community report delves into the interconnected events following the tragic murder of John Douglas, focusing on the roles of significant entities including Birlstone Manor, Ivy Douglas, and Cecil James Barker. The report highlights the depth of grief, investigation complexities, and socio-historical ties surrounding these entities.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "JOHN DOUGLAS",
+      "label": "JOHN DOUGLAS",
+      "type": "PERSON",
+      "degree": 23,
+      "frequency": 6,
+      "description": "John Douglas is a complex character central to a mysterious narrative set primarily around Birlstone Manor. He emerges as both a prominent figure in the local community and a tragic victim in a murder investigation. Initially described as a man of strong character and social generosity, John Douglas has a background that includes significant experiences in America, particularly in the California gold fields. This past shapes his persona, highlighting resilience and depth.\n\nHowever, beneath this..."
+    },
+    {
+      "id": "MANOR HOUSE",
+      "label": "MANOR HOUSE",
+      "type": "ORGANIZATION",
+      "degree": 16,
+      "frequency": 2,
+      "description": "The Manor House is a historically significant residence located in the village of Birlstone. Recently, it was occupied by John Douglas and his wife, marking a new chapter in its long-standing history. The Manor House is not just noteworthy for its architectural charm and regional significance; it also serves as the central location for an ongoing investigation. This investigation is tied to a troubling business that has emerged within its confines, adding a layer of intrigue to the property's n..."
+    },
+    {
+      "id": "TRAGEDY",
+      "label": "TRAGEDY",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 5,
+      "description": "The term \"TRAGEDY\" encompasses a series of interconnected events that have caused significant distress and turmoil among the characters involved. At the heart of this tragedy lies the murder of an individual named Douglas, which is described as a terrible incident that has deeply affected those in the vicinity. This tragic event has contributed to a broader atmosphere of grief, influencing the interactions and relationships among the characters as they navigate their new reality.\n\nAdditionally,..."
+    },
+    {
+      "id": "CIVIL WAR",
+      "label": "CIVIL WAR",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 4,
+      "description": "The Civil War is a pivotal historical event in U.S. history that had profound implications for the nation, particularly following its conclusion in 1865. This conflict, which was fought primarily over the issues of slavery and states' rights, led to significant social and political changes in the United States. Among its consequences was the formation of the Ku Klux Klan by some ex-Confederate soldiers, an organization that emerged as a response to the Reconstruction efforts and aimed to mainta..."
+    },
+    {
+      "id": "CECIL JAMES BARKER",
+      "label": "CECIL JAMES BARKER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Cecil James Barker is a frequent visitor at the Manor House and an acquaintance from John Douglas's past, known to be wealthy and a bachelor."
+    },
+    {
+      "id": "BIRLSTONE MANOR",
+      "label": "BIRLSTONE MANOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Birlstone Manor is the location where John Douglas is hiding, providing a setting for the investigation."
+    },
+    {
+      "id": "IVY DOUGLAS",
+      "label": "IVY DOUGLAS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Ivy Douglas is the wife of John Douglas who communicated important news about his fate."
+    },
+    {
+      "id": "DOUGLAS' MURDER",
+      "label": "DOUGLAS' MURDER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The murder of John Douglas is a key event concerning the investigation which presents perplexing features."
+    },
+    {
+      "id": "DOUGLAS'S PAST",
+      "label": "DOUGLAS'S PAST",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "John Douglas's past includes living in America and gaining wealth in the California gold fields, which influences his current reputation."
+    },
+    {
+      "id": "NARROW WINDOW",
+      "label": "NARROW WINDOW",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The narrow window of the Manor House is crucial in the investigation as it was speculated as a potential escape route for the murderer."
+    },
+    {
+      "id": "KING CHARLES",
+      "label": "KING CHARLES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "King Charles is referenced as part of the historical context of hiding places, implying the need for clever concealment during dangerous times."
+    },
+    {
+      "id": "DEVILS",
+      "label": "DEVILS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The term \"devils\" is used figuratively by John Douglas to describe his enemies, indicating a metaphor for the dangers he faces."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN DOUGLAS",
+      "target": "MANOR HOUSE",
+      "weight": 17.0,
+      "description": "John Douglas is a resident of the Manor House, a notable structure within the community that has witnessed significant events in recent history. His involvement with the Manor House has been characterized by active participation in community interactions, helping to foster connections among residents and contributing to various activities that reflect the spirit of the manor's heritage.\n\nTragically, John Douglas was murdered near the Manor House, an incident that has drawn substantial attention..."
+    },
+    {
+      "source": "MANOR HOUSE",
+      "target": "TRAGEDY",
+      "weight": 9.0,
+      "description": "The tragedy occurred within the Manor House, making it a central location to understand the events"
+    },
+    {
+      "source": "JOHN DOUGLAS",
+      "target": "BIRLSTONE MANOR",
+      "weight": 8.0,
+      "description": "John Douglas is concealing himself at Birlstone Manor to avoid his enemies."
+    },
+    {
+      "source": "IVY DOUGLAS",
+      "target": "JOHN DOUGLAS",
+      "weight": 8.0,
+      "description": "Ivy Douglas is the wife of John Douglas and communicates crucial information about him."
+    },
+    {
+      "source": "JOHN DOUGLAS",
+      "target": "DOUGLAS'S PAST",
+      "weight": 7.0,
+      "description": "John Douglas's past experiences in America have significantly shaped his identity and social standing in Birlstone"
+    },
+    {
+      "source": "JOHN DOUGLAS",
+      "target": "DEVILS",
+      "weight": 7.0,
+      "description": "John Douglas refers to his enemies as \"devils,\" illustrating the depth of his fear and the dangers he perceives in his circumstances."
+    },
+    {
+      "source": "MANOR HOUSE",
+      "target": "CIVIL WAR",
+      "weight": 4.0,
+      "description": "The Manor House is connected to the Civil War through historical events related to the concealment of Charles, linking it to significant past occurrences."
+    },
+    {
+      "source": "JOHN DOUGLAS",
+      "target": "DOUGLAS' MURDER",
+      "weight": 1.0,
+      "description": "John Douglas is the victim of the murder that is being investigated"
+    },
+    {
+      "source": "CECIL JAMES BARKER",
+      "target": "JOHN DOUGLAS",
+      "weight": 1.0,
+      "description": "Cecil Barker is a friend from John Douglas's past, frequently visiting and connected to his life prior to settling in Birlstone"
+    },
+    {
+      "source": "NARROW WINDOW",
+      "target": "MANOR HOUSE",
+      "weight": 1.0,
+      "description": "The narrow window is part of the Manor House's structure and is significant for understanding the circumstances of the murder"
+    },
+    {
+      "source": "KING CHARLES",
+      "target": "BIRLSTONE MANOR",
+      "weight": 1.0,
+      "description": "The hiding of King Charles is an analogy made by Sherlock Holmes regarding the concealment of Mr. John Douglas in Birlstone Manor."
+    }
+  ]
+}

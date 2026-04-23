@@ -1,0 +1,63 @@
+{
+  "community": 345,
+  "level": 2,
+  "parent": 80,
+  "size": 4,
+  "title": "Gilchrist Family and the Critical Papers",
+  "summary": "The community centers around the dynamics between Bannister, Old Sir Jabez Gilchrist, and the critical papers linked to Mr. Oldacre's disappearance. This network outlines the emotional struggles of Bannister as he navigates significant pressures connected to Gilchrist and the mystery underlying the papers affecting them all.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BANISTER",
+      "label": "BANISTER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Bannister is a significant character portrayed as a butler with deep ties to the family of Gilchrist. He becomes notably distressed due to the tampering of important papers, which contributes to a situation of turmoil around him. As a result of the stress and the unfolding events, he is described as having collapsed in a chair, a moment that highlights his emotional state during this critical time. Bannister's prior connections to the Gilchrist family position him as an integral figure who inte..."
+    },
+    {
+      "id": "PAPERS",
+      "label": "PAPERS",
+      "type": "EVENT",
+      "degree": 6,
+      "frequency": 5,
+      "description": "The \"PAPERS\" serve as crucial evidence in an ongoing investigation concerning the circumstances surrounding Mr. Oldacre's disappearance. These documents are central to the inquiry being conducted by Holmes, as they may contain vital information that could shed light on Mr. Oldacre's affairs and the events leading to his mysterious vanishing.\n\nDuring the investigation, significant scrutiny has been focused on the papers found in Mr. Soames's room, which are believed to be essential in uncovering..."
+    },
+    {
+      "id": "OLD SIR JABEZ GILCHRIST",
+      "label": "OLD SIR JABEZ GILCHRIST",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Old Sir Jabez Gilchrist is the father of the student Gilchrist, who was once wealthy but ended up ruined, influencing Bannister's actions."
+    },
+    {
+      "id": "CLASSROOM",
+      "label": "CLASSROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The classroom is where the incident of cheating occurred and where Bannister was responsible for the students."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BANISTER",
+      "target": "PAPERS",
+      "weight": 6.0,
+      "description": "Bannister was deeply affected by the tampering of the papers, leading to his significant distress."
+    },
+    {
+      "source": "BANISTER",
+      "target": "CLASSROOM",
+      "weight": 6.0,
+      "description": "Bannister serves in the classroom where he is responsible for managing students, including Gilchrist"
+    },
+    {
+      "source": "BANISTER",
+      "target": "OLD SIR JABEZ GILCHRIST",
+      "weight": 5.0,
+      "description": "Bannister had once served Old Sir Jabez Gilchrist as a butler, creating a personal connection"
+    }
+  ]
+}

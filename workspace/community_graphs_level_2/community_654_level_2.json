@@ -1,0 +1,63 @@
+{
+  "community": 654,
+  "level": 2,
+  "parent": 291,
+  "size": 4,
+  "title": "Neil Gibson and The Problem of Thor Bridge",
+  "summary": "This community is centered around the figure of Neil Gibson, embroiled in serious personal and legal controversies, and the tragic narrative established in 'The Problem of Thor Bridge', which connects several key entities including Gibson, Isadora Persano, and the mysterious cutter Alicia. Their relationships outline a web of intrigue involving personal allegations, journalistic investigations, and unresolved mysteries.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "NEIL GIBSON",
+      "label": "NEIL GIBSON",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Neil Gibson is a multifaceted character embroiled in a complex narrative marked by allegations and public perception. Accused of a crime, he is suspected of harboring harmful intentions towards his wife, prompting scrutiny regarding his possible involvement in nefarious activities. This serious accusation paints Gibson in a dubious light, raising questions about his moral character and intentions.\n\nBeyond the personal turmoil, Neil Gibson is portrayed as a millionaire with substantial success i..."
+    },
+    {
+      "id": "THE PROBLEM OF THOR BRIDGE",
+      "label": "THE PROBLEM OF THOR BRIDGE",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Problem of Thor Bridge is a narrative in which Sherlock Holmes investigates the tragic end of Neil Gibson's wife."
+    },
+    {
+      "id": "ALICIA",
+      "label": "ALICIA",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cutter Alicia is a ship that mysteriously sailed into a patch of mist and was never heard from again."
+    },
+    {
+      "id": "ISADORA PERSANO",
+      "label": "ISADORA PERSANO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Isadora Persano is a well-known journalist and duelist featured in the unfinished cases recounted by John H. Watson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "NEIL GIBSON",
+      "target": "THE PROBLEM OF THOR BRIDGE",
+      "weight": 7.0,
+      "description": "Neil Gibson is central to the events described in 'The Problem of Thor Bridge', particularly regarding the tragic end of his wife."
+    },
+    {
+      "source": "ISADORA PERSANO",
+      "target": "THE PROBLEM OF THOR BRIDGE",
+      "weight": 5.0,
+      "description": "Isadora Persano is one of the cases referenced in the context of mysterious problems outlined in 'The Problem of Thor Bridge'."
+    },
+    {
+      "source": "ALICIA",
+      "target": "THE PROBLEM OF THOR BRIDGE",
+      "weight": 1.0,
+      "description": "The mystery surrounding the cutter Alicia is one of the unresolved cases included in 'The Problem of Thor Bridge'."
+    }
+  ]
+}

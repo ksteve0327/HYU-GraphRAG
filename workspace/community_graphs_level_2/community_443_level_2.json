@@ -1,0 +1,77 @@
+{
+  "community": 443,
+  "level": 2,
+  "parent": 148,
+  "size": 5,
+  "title": "Holborn Community and Notable Establishments",
+  "summary": "The Holborn community comprises several key entities including the Alpha Inn, known for its social gatherings, and Harley Street, famous for its medical practitioners. These establishments are interconnected through geographic proximity and merchant relationships which influence the local culture and economy.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HOLBORN",
+      "label": "HOLBORN",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Holborn is a district located in the City of London, known for its blend of historical significance and modern urban life. This area serves as the site of the Alpha Inn, a notable establishment within Holborn. The district is characterized by its vibrant atmosphere and diverse range of amenities, making it a popular destination for both locals and visitors.\n\nAdditionally, Holborn is a key setting in literary contexts, as it is where the character John Watson invites Stamford to lunch. This inte..."
+    },
+    {
+      "id": "HARLEY STREET",
+      "label": "HARLEY STREET",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Harley Street is a prestigious and well-known area in London, particularly recognized for its concentration of medical specialists. This location has gained a reputation for housing a variety of healthcare professionals, including distinguished doctors and specialists across multiple disciplines. Among the notable figures associated with Harley Street is Dr. Moore Agar, who conducted an examination of Sherlock Holmes, further solidifying the street's connection to famous literary characters and..."
+    },
+    {
+      "id": "ALPHA INN",
+      "label": "ALPHA INN",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Alpha Inn is a small public-house at the corner of a street that runs down into Holborn, where patrons gather for socializing and activities like a goose club."
+    },
+    {
+      "id": "WIMPLOLE STREET",
+      "label": "WIMPLOLE STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Wimpole Street is a street in London's doctors' quarter that Holmes and Watson pass through."
+    },
+    {
+      "id": "WIGMORE STREET",
+      "label": "WIGMORE STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Wigmore Street is a street in the City of Westminster that Holmes and Watson walk through."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HOLBORN",
+      "target": "ALPHA INN",
+      "weight": 7.0,
+      "description": "The Alpha Inn is located in the Holborn district of London, making them geographically related"
+    },
+    {
+      "source": "WIMPLOLE STREET",
+      "target": "HOLBORN",
+      "weight": 6.0,
+      "description": "Wimpole Street is located in Holborn, establishing a relationship based on their geographic proximity"
+    },
+    {
+      "source": "HARLEY STREET",
+      "target": "HOLBORN",
+      "weight": 6.0,
+      "description": "Harley Street is also situated in Holborn, linking it geographically as part of the same area"
+    },
+    {
+      "source": "WIGMORE STREET",
+      "target": "HOLBORN",
+      "weight": 1.0,
+      "description": "Wigmore Street runs into Holborn, showing their proximity in the City of Westminster"
+    }
+  ]
+}

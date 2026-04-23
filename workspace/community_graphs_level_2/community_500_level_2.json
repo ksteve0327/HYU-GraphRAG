@@ -1,0 +1,63 @@
+{
+  "community": 500,
+  "level": 2,
+  "parent": 189,
+  "size": 4,
+  "title": "The Perilous Mystery of Lady Frances",
+  "summary": "The community centers around Lady Frances, who is embroiled in a critical investigation involving her suspected burial after being incapacitated by chloroform. Key entities include the Rev. Dr. Shlessinger, whose possible criminal association heightens the urgency of her situation, and the scheduled funeral, which could be premature if she is indeed alive. The undertaker's wife also plays a crucial role by providing a critical clue, directly linking to Lady Frances's fate.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "LADY FRANCES",
+      "label": "LADY FRANCES",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 2,
+      "description": "Lady Frances is a central character embroiled in a critical and alarming mystery investigated by Sherlock Holmes and Dr. Watson. She finds herself in a perilous situation, suspected of being buried alive after having been incapacitated by chloroform. This dangerous predicament raises significant concerns about her well-being and highlights the urgency of the investigation. The involvement of Holmes and Watson underscores her importance in the narrative, as they work to unravel the circumstances..."
+    },
+    {
+      "id": "THE FUNERAL",
+      "label": "THE FUNERAL",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The funeral of Lady Frances is scheduled to take place, which creates urgency to uncover the truth about her situation."
+    },
+    {
+      "id": "THE UNDERTAKER'S WIFE",
+      "label": "THE UNDERTAKER'S WIFE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The undertaker's wife provides a critical remark that becomes a clue in the case about the coffin and the burial of Lady Frances."
+    },
+    {
+      "id": "CHLOROFORM",
+      "label": "CHLOROFORM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Chloroform is the substance used to incapacitate Lady Frances, complicating the situation surrounding her potential burial."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LADY FRANCES",
+      "target": "THE FUNERAL",
+      "weight": 8.0,
+      "description": "Lady Frances's scheduled funeral emphasizes the dire situation she is in, as it may be premature if she is still alive"
+    },
+    {
+      "source": "THE UNDERTAKER'S WIFE",
+      "target": "LADY FRANCES",
+      "weight": 7.0,
+      "description": "The remark made by the undertaker's wife about the coffin pertains directly to the situation of Lady Frances, linking her to the investigation"
+    },
+    {
+      "source": "CHLOROFORM",
+      "target": "LADY FRANCES",
+      "weight": 1.0,
+      "description": "The use of chloroform is directly related to the circumstances that put Lady Frances's life in jeopardy, making it critical in her case"
+    }
+  ]
+}

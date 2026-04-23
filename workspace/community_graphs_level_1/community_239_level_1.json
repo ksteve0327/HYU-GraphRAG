@@ -1,0 +1,223 @@
+{
+  "community": 239,
+  "level": 1,
+  "parent": 26,
+  "size": 15,
+  "title": "Stoke Moran Manor Investigation Community",
+  "summary": "The community centers around the investigation of Helen Stoner's mysterious death, involving significant characters such as Dr. Grimesby Roylott, Helen's stepfather, and the deceased Major-General Stoner. The relationships between Helen, Dr. Roylott, and the various locations and events indicate a web of intrigue that highlights the darker aspects of familial ties and local perceptions.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DR. ROYLOTT",
+      "label": "DR. ROYLOTT",
+      "type": "PERSON",
+      "degree": 16,
+      "frequency": 6,
+      "description": "Dr. Grimesby Roylott is a central character in a mystery surrounding the tragic death of a woman at Stoke Moran Manor House. He is the stepfather of Helen Stoner and is depicted as a medical doctor with a troubled past and a reputation for violence. Known for his sinister nature, Dr. Roylott plays a pivotal role in the investigation led by Sherlock Holmes and Dr. Watson.\n\nAs the owner of one of the chambers where Miss Stoner once resided, Dr. Roylott's connection to the case is significant. His..."
+    },
+    {
+      "id": "HELEN",
+      "label": "HELEN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Helen is the sister of the narrator, who dies under mysterious circumstances, expressing terror before her death."
+    },
+    {
+      "id": "HAMPSHIRE",
+      "label": "HAMPSHIRE",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 6,
+      "description": "Hampshire is a picturesque county in England, renowned for its charming rural landscapes and lovely countryside. It serves as a significant location in various narratives, often highlighted for its idyllic nature and aristocratic associations. This county is particularly noted for being the setting through which trains travel on routes to Winchester, showcasing its accessibility and connection to other regions.\n\nWithin Hampshire, notable landmarks like the city of Winchester and the fictional r..."
+    },
+    {
+      "id": "VILLAGE",
+      "label": "VILLAGE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The village is the rural setting where the Manor House is located, characterized by winding streets and historical architecture."
+    },
+    {
+      "id": "HELEN STONER",
+      "label": "HELEN STONER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Helen Stoner is the visitor who seeks help from Holmes, living with her stepfather, Dr. Roylott."
+    },
+    {
+      "id": "SURRY",
+      "label": "SURRY",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Surrey is the county in England where the events of the investigation take place, particularly noted for its picturesque lanes."
+    },
+    {
+      "id": "MAJOR-GENERAL STONER",
+      "label": "MAJOR-GENERAL STONER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Major-General Stoner is Helen Stoner's deceased biological father, previously serving in the Bengal Artillery."
+    },
+    {
+      "id": "BERKSHIRE",
+      "label": "BERKSHIRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 3,
+      "description": "Berkshire is a significant county located in England, recognized for its picturesque landscapes and notable features. The area is known for its recreational activities, particularly fishing, which suggests a rich natural environment that attracts both locals and visitors. In addition to its natural beauty, Berkshire is also associated with equestrian activities, as Sir Robert, a notable figure in the region, is involved with horses, highlighting the county's connection to equine pursuits.\n\nGeog..."
+    },
+    {
+      "id": "EIGHT YEARS",
+      "label": "EIGHT YEARS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The time elapsed since Helen's mother was killed in a railway accident, marking a significant point in their family history."
+    },
+    {
+      "id": "INDIAN ANIMALS",
+      "label": "INDIAN ANIMALS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Roylott has a passion for Indian animals, which he receives from a correspondent and keeps on the family estate, causing fear among the villagers."
+    },
+    {
+      "id": "BRAWLS",
+      "label": "BRAWLS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The disgraceful brawls involving Dr. Roylott that resulted in police intervention and increased his notoriety in the village."
+    },
+    {
+      "id": "SPECKLED BAND",
+      "label": "SPECKLED BAND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Speckled Band is a reference to the mysterious event surrounding Helen's death, indicated by her final words."
+    },
+    {
+      "id": "COUNTY CORONER",
+      "label": "COUNTY CORONER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The county coroner is responsible for investigating Helen's death, attempting to determine its cause."
+    },
+    {
+      "id": "NIGHT-DRESS",
+      "label": "NIGHT-DRESS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The night-dress worn by Helen when she was found, indicating she was unprepared for any danger."
+    },
+    {
+      "id": "SISTER OF MISS STONER",
+      "label": "SISTER OF MISS STONER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The sister of Miss Stoner is the deceased whose mysterious death is under investigation by Holmes and Watson."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HELEN STONER",
+      "target": "DR. ROYLOTT",
+      "weight": 8.0,
+      "description": "Helen Stoner is the stepdaughter of Dr. Roylott, residing with him in Stoke Moran"
+    },
+    {
+      "source": "HELEN",
+      "target": "DR. ROYLOTT",
+      "weight": 8.0,
+      "description": "Helen is the daughter of Dr. Roylott, who is implicated in her mysterious death"
+    },
+    {
+      "source": "DR. ROYLOTT",
+      "target": "SISTER OF MISS STONER",
+      "weight": 8.0,
+      "description": "Dr. Roylott is implicated in the mysterious circumstances surrounding the death of Miss Stoner's sister."
+    },
+    {
+      "source": "DR. ROYLOTT",
+      "target": "SURRY",
+      "weight": 7.0,
+      "description": "Dr. Roylott resides in Surrey, specifically in Stoke Moran, which is his ancestral home"
+    },
+    {
+      "source": "DR. ROYLOTT",
+      "target": "VILLAGE",
+      "weight": 7.0,
+      "description": "Dr. Roylott's violent temperament has made him a terror to the villagers near Stoke Moran"
+    },
+    {
+      "source": "COUNTY CORONER",
+      "target": "HELEN",
+      "weight": 7.0,
+      "description": "The county coroner examined Helen's death to determine if any foul play was involved"
+    },
+    {
+      "source": "BERKSHIRE",
+      "target": "DR. ROYLOTT",
+      "weight": 6.0,
+      "description": "The Roylott family's estates extended into Berkshire, connecting the geography to the family's history"
+    },
+    {
+      "source": "HAMPSHIRE",
+      "target": "DR. ROYLOTT",
+      "weight": 6.0,
+      "description": "The Roylott family's estates extended into Hampshire, connecting the geography to the family's history"
+    },
+    {
+      "source": "DR. ROYLOTT",
+      "target": "MAJOR-GENERAL STONER",
+      "weight": 5.0,
+      "description": "Dr. Roylott is married to the late wife of Major-General Stoner, making him the stepfather of Helen Stoner"
+    },
+    {
+      "source": "INDIAN ANIMALS",
+      "target": "VILLAGE",
+      "weight": 5.0,
+      "description": "The presence of Dr. Roylott's Indian animals on his estate adds to the fear and superstition held by the villagers"
+    },
+    {
+      "source": "MAJOR-GENERAL STONER",
+      "target": "HELEN STONER",
+      "weight": 1.0,
+      "description": "Major-General Stoner is the biological father of Helen Stoner"
+    },
+    {
+      "source": "HELEN STONER",
+      "target": "EIGHT YEARS",
+      "weight": 1.0,
+      "description": "Eight years have passed since the tragic event of Helen's mother's death, impacting Helen's life deeply"
+    },
+    {
+      "source": "BRAWLS",
+      "target": "VILLAGE",
+      "weight": 1.0,
+      "description": "Dr. Roylott's involvement in brawls has made him notorious and feared in the local village"
+    },
+    {
+      "source": "HELEN",
+      "target": "SPECKLED BAND",
+      "weight": 1.0,
+      "description": "Helen's last words were about the \"speckled band,\" suggesting a direct connection between her death and this event"
+    },
+    {
+      "source": "HELEN",
+      "target": "NIGHT-DRESS",
+      "weight": 1.0,
+      "description": "Helen was found in her night-dress when she died, symbolizing her vulnerability"
+    }
+  ]
+}

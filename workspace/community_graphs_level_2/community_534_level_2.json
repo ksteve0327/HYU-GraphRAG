@@ -1,0 +1,147 @@
+{
+  "community": 534,
+  "level": 2,
+  "parent": 208,
+  "size": 10,
+  "title": "Major Sholto and the 34th Bombay Infantry",
+  "summary": "The community centers around Major Sholto, a pivotal character connected deeply to Captain Morstan and the 34th Bombay Infantry. Their intertwined histories and the narrative surrounding a hidden treasure create a complex web of relationships and significant events, including Sholto's mysterious death which complicates the ongoing treasure hunt.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MAJOR SHOLTO",
+      "label": "MAJOR SHOLTO",
+      "type": "PERSON",
+      "degree": 21,
+      "frequency": 6,
+      "description": "Major Sholto is a significant character intertwined with the plot surrounding the treasure associated with Captain Morstan's demise. He holds a crucial role in the story, as his actions and past experiences are deeply linked to the central themes of treasure and tragedy. Sholto, a military officer, is depicted as having a troubled history, particularly involving Jonathan Small, who emerges as a key player in the narrative surrounding the hidden treasure.\n\nHaving traveled to India with the inten..."
+    },
+    {
+      "id": "34TH BOMBAY INFANTRY",
+      "label": "34TH BOMBAY INFANTRY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The 34th Bombay Infantry is a historical military unit associated with key figures such as Major Sholto and Captain Morstan. Major Sholto, a significant leader within the regiment, has a notable connection to the unit's history. The regiment is also linked to Captain Morstan, suggesting a shared service background between the two men. This connection implies that the 34th Bombay Infantry may play a critical role in the context of Morstan's mysterious disappearance. Both Major Sholto and Captain..."
+    },
+    {
+      "id": "LA RAO",
+      "label": "LA RAO",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lal Rao is a butler associated with Major Sholto's household and has a questionable character according to Mrs. Bernstone."
+    },
+    {
+      "id": "DR. SOMERTON",
+      "label": "DR. SOMERTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Dr. Somerton is a notable character, primarily recognized as the surgeon in the Andaman settlement. He is distinguished for his medical expertise and his role within the community. Recently, Dr. Somerton encountered a significant health concern, as he fell ill with a fever, which prompted an important interaction with the narrator of the story. This episode highlights not only his vulnerabilities but also the depth of his character. Additionally, he is known for engaging in card games, suggesti..."
+    },
+    {
+      "id": "UPPER NORWORD",
+      "label": "UPPER NORWORD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Upper Norword is a location mentioned in relation to Major Sholto."
+    },
+    {
+      "id": "APRIL 28, 1882",
+      "label": "APRIL 28, 1882",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The date Major Sholto died, which is significant in the investigation of Captain Morstan's disappearance."
+    },
+    {
+      "id": "FOUR ASSOCIATES",
+      "label": "FOUR ASSOCIATES",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The four associates refer to Jonathan Small's accomplices in the treasure plot, whose identities are not detailed but are integral to the story."
+    },
+    {
+      "id": "DEATH-BED",
+      "label": "DEATH-BED",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The death-bed refers to the critical moment when Major Sholto is nearing death, creating urgency for Jonathan Small regarding the treasure."
+    },
+    {
+      "id": "PRISON-OFFICIALS",
+      "label": "PRISON-OFFICIALS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Prison-officials are responsible for overseeing the operations and management of the penal settlement."
+    },
+    {
+      "id": "HIDDEN TREASURE",
+      "label": "HIDDEN TREASURE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Hidden treasure refers to a significant amount of wealth in jewels and pearls that is mentioned by the narrator."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MAJOR SHOLTO",
+      "target": "34TH BOMBAY INFANTRY",
+      "weight": 7.0,
+      "description": "Major Sholto served in the 34th Bombay Infantry, indicating his military background"
+    },
+    {
+      "source": "MAJOR SHOLTO",
+      "target": "FOUR ASSOCIATES",
+      "weight": 7.0,
+      "description": "Major Sholto's actions and decisions are influenced by the threat posed by Jonathan Small and his four associates, reflecting the tension between them."
+    },
+    {
+      "source": "DR. SOMERTON",
+      "target": "MAJOR SHOLTO",
+      "weight": 7.0,
+      "description": "Dr. Somerton and Major Sholto are both involved in social activities such as card games in the Andamans"
+    },
+    {
+      "source": "MAJOR SHOLTO",
+      "target": "UPPER NORWORD",
+      "weight": 5.0,
+      "description": "Major Sholto is linked to Upper Norword as a resident and was a notable figure there"
+    },
+    {
+      "source": "LA RAO",
+      "target": "MAJOR SHOLTO",
+      "weight": 5.0,
+      "description": "Lal Rao serves as the butler in Major Sholto’s household, indicating a relationship of employment and service."
+    },
+    {
+      "source": "MAJOR SHOLTO",
+      "target": "PRISON-OFFICIALS",
+      "weight": 4.0,
+      "description": "Major Sholto interacts with prison officials, discussing matters related to the life in the settlement"
+    },
+    {
+      "source": "MAJOR SHOLTO",
+      "target": "APRIL 28, 1882",
+      "weight": 1.0,
+      "description": "Major Sholto died on this date, a key event in the mystery"
+    },
+    {
+      "source": "DEATH-BED",
+      "target": "MAJOR SHOLTO",
+      "weight": 1.0,
+      "description": "The concept of the death-bed is significant as it represents a turning point for Major Sholto in his dealings with Jonathan Small."
+    },
+    {
+      "source": "HIDDEN TREASURE",
+      "target": "MAJOR SHOLTO",
+      "weight": 1.0,
+      "description": "The narrator discusses the hidden treasure with Major Sholto, seeking advice on its rightful ownership"
+    }
+  ]
+}

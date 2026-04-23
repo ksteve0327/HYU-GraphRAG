@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JABEZ WILSON">
+      <data key="d0">JABEZ WILSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">6</data>
+      <data key="d4">Jabez Wilson is a notable character who plays a central role in the narrative surrounding the enigmatic Red-Headed League. He is depicted as a stout, florid-faced individual with distinctive red hair, which adds to his unique character profile. Wilson operates a small pawnbroking business in Coburg Square, where he finds himself drawn into an unusual predicament after responding to an advertisement for a vacancy with the Red-Headed League.
+
+Seeking assistance from the renowned detective Sherloc...</data>
+    </node>
+    <node id="DUNCAN ROSS">
+      <data key="d0">DUNCAN ROSS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">Duncan Ross is a central figure associated with the enigmatic Red-headed League, an organization featured in Sir Arthur Conan Doyle's Sherlock Holmes stories. Within this context, Duncan Ross serves multiple roles. He is mentioned as a name that is unfamiliar to Mr. Wilson when he consults others about the League, suggesting that his identity and the organization itself evoke curiosity and intrigue among those not well-acquainted with their operations.
+
+Additionally, Duncan Ross is identified a...</data>
+    </node>
+    <node id="VINCENT SPAULDING">
+      <data key="d0">VINCENT SPAULDING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">Vincent Spaulding serves as the assistant to Jabez Wilson, a key character who supports Wilson's endeavors, particularly in relation to a job vacancy. He actively aids in the application process for a position with the League of the Red-headed Men. Demonstrating both initiative and ambition, Spaulding expresses his willingness to work for half wages, driven by a desire to learn the business and gain valuable experience. 
+
+In addition, Spaulding shows interest in the unique opportunity presented...</data>
+    </node>
+    <node id="THE LEAGUE">
+      <data key="d0">THE LEAGUE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The League is the organization for which Jabez Wilson is applying for a vacancy, involved in the propagation and spread of red-haired individuals.</data>
+    </node>
+    <edge source="JABEZ WILSON" target="VINCENT SPAULDING">
+      <data key="d5">26.0</data>
+      <data key="d6">Vincent Spaulding serves as the assistant to Jabez Wilson, playing a significant role in his professional endeavors. He highlighted an advertisement related to the Red-headed League to Jabez, which ultimately led to Wilson securing a position there. Throughout Wilson's involvement with the Red-headed League, Spaulding provided encouragement and support, fostering Wilson's confidence during this period.
+
+Despite the inherent challenges that accompany their working relationship, Jabez Wilson hold...</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="DUNCAN ROSS">
+      <data key="d5">21.0</data>
+      <data key="d6">Jabez Wilson, a man known for his distinctive red hair, was evaluated by Duncan Ross for a job vacancy. This opportunity arose from an advertisement concerning the establishment known as the Red-headed League. The League, seemingly a peculiar organization, had posted an offer that attracted Jabez's attention due to its association with his unique hair color. Following his evaluation, Duncan Ross ultimately hired Jabez Wilson to work at the Red-headed League. The selection process highlighted Wi...</data>
+    </edge>
+    <edge source="JABEZ WILSON" target="THE LEAGUE">
+      <data key="d5">8.0</data>
+      <data key="d6">Jabez Wilson is applying for a vacancy in The League and is considered a suitable candidate due to his red hair.</data>
+    </edge>
+    <edge source="DUNCAN ROSS" target="VINCENT SPAULDING">
+      <data key="d5">5.0</data>
+      <data key="d6">Duncan Ross interacts with Vincent Spaulding while filling the vacancy and seeking applicants.</data>
+    </edge>
+    <edge source="DUNCAN ROSS" target="THE LEAGUE">
+      <data key="d5">1.0</data>
+      <data key="d6">Duncan Ross is associated with The League, managing the hiring process to fill the vacancy.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,189 @@
+{
+  "community": 147,
+  "level": 1,
+  "parent": 12,
+  "size": 10,
+  "title": "Covent Garden Poultry Trade Community",
+  "summary": "The Covent Garden community is centered around significant entities involving the poultry trade, particularly geese. Key relationships exist between local suppliers, traders, and a club, showing a robust network that impacts the local economy and agricultural practices.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "BRECKINRIDGE",
+      "label": "BRECKINRIDGE",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 4,
+      "description": "Breckinridge is a notable dealer and salesman operating in Covent Garden, primarily recognized for his involvement in the geese trade. He is depicted as having acquired geese from Mrs. Oakshott, which he subsequently sold to various buyers, indicating his role as an intermediary in this agricultural market. Beyond this transaction, Breckinridge is also noted for supplying geese to the Alpha Inn and other vendors, highlighting his significance not only as a dealer but also as a supplier within t..."
+    },
+    {
+      "id": "MRS. OAKSHOTT",
+      "label": "MRS. OAKSHOTT",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Mrs. Oakshott is an egg and poultry supplier based at 117 Brixton Road. She is notably involved in the local poultry trade, having sold geese to a salesman, which sparked a sequence of events in her business dealings. One specific transaction involved her selling geese to a customer identified as Alpha. This transaction highlights her role as a key supplier within the community, particularly in the domain of poultry sales, emphasizing her influence and connections in the industry."
+    },
+    {
+      "id": "COVENT GARDEN",
+      "label": "COVENT GARDEN",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Covent Garden is a location known for its events, including performances and shows, mentioned here in relation to a Wagner night."
+    },
+    {
+      "id": "MR. WINDIGATE",
+      "label": "MR. WINDIGATE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Mr. Windigate is a notable member of a club that received geese from Breckinridge. Additionally, he is identified as a person who purchased geese from Mrs. Oakshott for an organization referred to as the Alpha. This indicates that Mr. Windigate is actively involved in the acquisition and distribution of geese, contributing to the activities of both the club he belongs to and the Alpha. His role underscores a connection to local avian-related endeavors, reflecting an interest in nature and commu..."
+    },
+    {
+      "id": "JEM",
+      "label": "JEM",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Jem is the main character who is in distress over a misunderstanding involving a goose and a stone he tried to hide within it."
+    },
+    {
+      "id": "ALPHA",
+      "label": "ALPHA",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The entity \"ALPHA\" refers to both a location or organization involved in the buying and selling of geese, as well as the name of a club that Mr. Windigate belongs to. In the context of its operations, ALPHA is recognized for its engagement in the trade of geese, indicating a focus on avian commerce, potentially encompassing aspects such as livestock management, breeding, and market sales. This aspect of ALPHA implies an established role within a niche market, likely serving consumers and suppli..."
+    },
+    {
+      "id": "KILBURN",
+      "label": "KILBURN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Kilburn is a significant location in the narrative, serving as a backdrop for key events involving the characters Jem and Ryder. In the story, Jem travels to Kilburn with the intention of carrying a stone concealed within a goose, indicating that this locale is pivotal to his plans and possibly linked to secretive or illicit activities. Additionally, Kilburn is the residence of Maudsley, another character who plays a role in the unfolding events. Ryder contemplates visiting Kilburn to seek Maud..."
+    },
+    {
+      "id": "MAGGIE",
+      "label": "MAGGIE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Maggie is Jem's sister who promises to give him a goose for Christmas and helps him during the events of the story."
+    },
+    {
+      "id": "WAGNER NIGHT",
+      "label": "WAGNER NIGHT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Wagner night is an event occurring at Covent Garden, indicating a specific performance of Wagner's works."
+    },
+    {
+      "id": "BRIKSTON ROAD",
+      "label": "BRIKSTON ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Brixton Road is a location referred to where Mrs. Oakshott is associated."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. WINDIGATE",
+      "target": "ALPHA",
+      "weight": 11.0,
+      "description": "Mr. Windigate is a member of the Alpha club, an organization that plays a role in the acquisition and management of geese. He took action by purchasing geese from Mrs. Oakshott specifically for the Alpha. These geese were subsequently taken to the Alpha club, indicating that Mr. Windigate is actively involved in the club's operations surrounding these animals. His participation highlights a connection between individual members and the resources managed by the club, particularly relating to the..."
+    },
+    {
+      "source": "COVENT GARDEN",
+      "target": "BRECKINRIDGE",
+      "weight": 8.0,
+      "description": "Breckinridge has a stall in Covent Garden Market, establishing a direct connection"
+    },
+    {
+      "source": "MRS. OAKSHOTT",
+      "target": "ALPHA",
+      "weight": 7.0,
+      "description": "Mrs. Oakshott sold geese to Mr. Windigate for the Alpha"
+    },
+    {
+      "source": "MR. WINDIGATE",
+      "target": "MRS. OAKSHOTT",
+      "weight": 7.0,
+      "description": "Mr. Windigate purchased geese from Mrs. Oakshott"
+    },
+    {
+      "source": "MAGGIE",
+      "target": "JEM",
+      "weight": 7.0,
+      "description": "Maggie is Jem's sister who offers him a goose for Christmas, showing a familial relationship"
+    },
+    {
+      "source": "BRECKINRIDGE",
+      "target": "ALPHA",
+      "weight": 6.0,
+      "description": "Breckinridge is associated with the geese sold to the Alpha"
+    },
+    {
+      "source": "MRS. OAKSHOTT",
+      "target": "BRECKINRIDGE",
+      "weight": 6.0,
+      "description": "Mrs. Oakshott sold geese to Breckinridge, which started the inquiry"
+    },
+    {
+      "source": "JEM",
+      "target": "BRECKINRIDGE",
+      "weight": 6.0,
+      "description": "Jem seeks out Breckinridge at Covent Garden to inquire about the goose he purchased after discovering the stone wasn't there"
+    },
+    {
+      "source": "BRECKINRIDGE",
+      "target": "MRS. OAKSHOTT",
+      "weight": 5.0,
+      "description": "Breckinridge refers to Mrs. Oakshott when discussing her in the context of geese sales"
+    },
+    {
+      "source": "BRECKINRIDGE",
+      "target": "MR. WINDIGATE",
+      "weight": 5.0,
+      "description": "Breckinridge sold the geese to Mr. Windigate"
+    },
+    {
+      "source": "JEM",
+      "target": "KILBURN",
+      "weight": 5.0,
+      "description": "Jem travels to Kilburn with the intent of carrying the goose which he selected for a Christmas gift"
+    },
+    {
+      "source": "JEM",
+      "target": "COVENT GARDEN",
+      "weight": 5.0,
+      "description": "Jem goes to Covent Garden to find Breckinridge after realizing his mistake with the goose"
+    },
+    {
+      "source": "MAGGIE",
+      "target": "BRECKINRIDGE",
+      "weight": 4.0,
+      "description": "Maggie, as Jem's sister, is connected to Breckinridge through the geese that she has sold to him"
+    },
+    {
+      "source": "WAGNER NIGHT",
+      "target": "COVENT GARDEN",
+      "weight": 1.0,
+      "description": "The Wagner night is a specific event happening at the location of Covent Garden, linking the event to the venue"
+    },
+    {
+      "source": "BRIKSTON ROAD",
+      "target": "MRS. OAKSHOTT",
+      "weight": 1.0,
+      "description": "Mrs. Oakshott is associated with Brixton Road as the location connected to the sale of the geese"
+    },
+    {
+      "source": "BRECKINRIDGE",
+      "target": "COVENT GARDEN",
+      "weight": 1.0,
+      "description": "Breckinridge operates in Covent Garden where he sells geese"
+    }
+  ]
+}

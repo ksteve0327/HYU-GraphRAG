@@ -1,0 +1,35 @@
+{
+  "community": 617,
+  "level": 2,
+  "parent": 267,
+  "size": 2,
+  "title": "Hill Barton and the Ming Saucer Transaction",
+  "summary": "The community is centered around Dr. Hill Barton, an expert in antiques, who is attempting to sell a Ming saucer to Baron Gruner, a prominent collector of Chinese artifacts. The relationship between these two key entities indicates a potential for significant transactions in historical artifacts, with implications for both valuation and market integrity.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "HILL BARTON",
+      "label": "HILL BARTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dr. Hill Barton is a character involved in the transaction of a Chinese saucer and has expertise in antiques."
+    },
+    {
+      "id": "MING SAUCER",
+      "label": "MING SAUCER",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Ming saucer is an important artifact being considered for a potential sale by Dr. Hill Barton to Baron Gruner."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HILL BARTON",
+      "target": "MING SAUCER",
+      "weight": 8.0,
+      "description": "Dr. Hill Barton holds a Ming saucer that he plans to discuss with Baron Gruner for potential sale."
+    }
+  ]
+}

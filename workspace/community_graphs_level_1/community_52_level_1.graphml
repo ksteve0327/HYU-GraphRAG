@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SILAS BROWN">
+      <data key="d0">SILAS BROWN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Silas Brown is a horse trainer prominently involved in the horse racing scene, known for placing substantial bets on the outcomes of races. Recently, he has come under scrutiny due to his large wagers on a particular race featuring the favorite horse, which has raised suspicions regarding his potential involvement in any irregularities or wrongdoing connected to that race. As a result, he has become a significant subject of investigation.
+
+In the context of this inquiry, Silas Brown was introdu...</data>
+    </node>
+    <node id="DESBOROUGH">
+      <data key="d0">DESBOROUGH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Desborough is a competing horse owned by Lord Backwater, notable for its participation in the Wessex Cup event. In this context, Desborough has emerged as the second favorite horse, which heightens its significance in the ongoing inquiries led by Fitzroy Simpson. The horse’s status within the racing scene is an important factor for the investigation, suggesting that its performance and reputation may hold key insights into the dynamics of the event and any potential irregularities being scrutin...</data>
+    </node>
+    <edge source="SILAS BROWN" target="DESBOROUGH">
+      <data key="d5">6.0</data>
+      <data key="d6">Silas Brown is a key figure associated with the horse Desborough, establishing a significant connection between them. He manages Desborough, which highlights his direct involvement in the care and oversight of the horse. This relationship is particularly relevant within the context of betting, suggesting that Silas Brown’s management of Desborough plays a crucial role in the betting landscape surrounding the horse. Overall, Silas Brown's responsibilities and his association with Desborough indi...</data>
+    </edge>
+  </graph>
+</graphml>

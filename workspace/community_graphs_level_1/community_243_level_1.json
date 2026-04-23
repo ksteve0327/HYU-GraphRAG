@@ -1,0 +1,91 @@
+{
+  "community": 243,
+  "level": 1,
+  "parent": 27,
+  "size": 6,
+  "title": "Cambridge Community: Investigation and Rugby Dynamics",
+  "summary": "The community centered around Cambridge encapsulates a rich tapestry of academic reputation, sport, and an ongoing investigation involving key individuals like Godfrey Staunton and Cyril Overton. The interactions among the university, its rugby team, and surrounding villages establish a complex web of influences pertinent to both cultural engagement and criminal inquiry.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "CAMBRIDGE",
+      "label": "CAMBRIDGE",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Cambridge is an ancient university city, notable not only for its prestigious educational institutions but also for its involvement in various narratives, including an ongoing investigation. This city is specifically significant in the context of a case involving individuals such as Godfrey Staunton and Cyril Overton. Holmes, the detective at the center of this investigation, intends to pursue leads within Cambridge, particularly related to a telegram that is pivotal to understanding Godfrey's ..."
+    },
+    {
+      "id": "RUGGER TEAM",
+      "label": "RUGGER TEAM",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Rugger team is a sports team at Cambridge University, which includes players like Godfrey Staunton and is led by skipper Cyril Overton."
+    },
+    {
+      "id": "CHESTERTON",
+      "label": "CHESTERTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Chesterton is one of the villages visited by Dr. Armstrong while searching for clues about Godfrey Staunton's movements."
+    },
+    {
+      "id": "HISTON",
+      "label": "HISTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Histon is another village that Dr. Armstrong explored in the course of his investigation."
+    },
+    {
+      "id": "WATERBEACH",
+      "label": "WATERBEACH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Waterbeach is a village that was checked by Dr. Armstrong during his inquiries about Godfrey Staunton."
+    },
+    {
+      "id": "OAKINGTON",
+      "label": "OAKINGTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oakington is a village investigated by Dr. Armstrong, adding to his efforts to trace Godfrey Staunton."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CAMBRIDGE",
+      "target": "CHESTERTON",
+      "weight": 3.0,
+      "description": "Chesterton is a village within the vicinity of Cambridge that was explored in the investigation."
+    },
+    {
+      "source": "CAMBRIDGE",
+      "target": "HISTON",
+      "weight": 3.0,
+      "description": "Histon is one of the nearby villages explored during the investigation occurring around Cambridge."
+    },
+    {
+      "source": "CAMBRIDGE",
+      "target": "WATERBEACH",
+      "weight": 3.0,
+      "description": "Waterbeach is another village located near Cambridge that is linked to the investigative efforts."
+    },
+    {
+      "source": "RUGGER TEAM",
+      "target": "CAMBRIDGE",
+      "weight": 1.0,
+      "description": "The Rugger team is based at Cambridge University and represents it in competitions."
+    },
+    {
+      "source": "CAMBRIDGE",
+      "target": "OAKINGTON",
+      "weight": 1.0,
+      "description": "Oakington is a nearby village related to the investigation taking place in Cambridge."
+    }
+  ]
+}

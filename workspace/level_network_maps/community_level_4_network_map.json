@@ -1,0 +1,97 @@
+{
+  "level": 4,
+  "nodes": [
+    {
+      "id": 721,
+      "label": "C721",
+      "title": "Sherlock Holmes Investigative Community",
+      "summary": "The community comprises notable individuals, places, and substances central to the narratives surrounding Sherlock Holmes and his investigations. Key entities include Sherlock Holmes, Mr. Smith, and the enigmatic Number One, each contributing to the complex web of relationships that inform the ongoing mysteries. Their interactions highlight the interplay of crime, deduction, and the scientific approaches that characterize Holmes's detective work.",
+      "size": 141,
+      "rank": 7.5,
+      "parent": 669,
+      "internal_weight": 670.0,
+      "internal_edges": 141
+    },
+    {
+      "id": 722,
+      "label": "C722",
+      "title": "The Roylotts of Stoke Moran and Sherlock Holmes Investigation",
+      "summary": "This community revolves around the Roylotts of Stoke Moran, infamous for their association with unusual events investigated by Sherlock Holmes in April 1883. The interplay between these entities reveals a significant narrative within the context of Victorian detective literature.",
+      "size": 2,
+      "rank": 7.5,
+      "parent": 669,
+      "internal_weight": 1.0,
+      "internal_edges": 1
+    },
+    {
+      "id": 723,
+      "label": "C723",
+      "title": "Sherlock Holmes Investigative Community",
+      "summary": "The community features Sherlock Holmes, a celebrated detective known for solving complex criminal investigations, alongside notable characters and locations integral to his stories. These include individuals like Josiah Brown and locales like Grimpen, forming a network linked through various investigations that encompass themes of crime, morality, and human behavior.",
+      "size": 161,
+      "rank": 7.5,
+      "parent": 689,
+      "internal_weight": 797.0,
+      "internal_edges": 163
+    },
+    {
+      "id": 724,
+      "label": "C724",
+      "title": "Dancing Men and the Tool-House Mystery",
+      "summary": "The community centers around the enigmatic 'Dancing Men' drawings, which are pivotal to the investigation involving Elsie. Sherlock Holmes is actively engaged in deciphering these drawings, which were discovered at the Tool-House, a vital location linked to the case.",
+      "size": 2,
+      "rank": 7.5,
+      "parent": 689,
+      "internal_weight": 1.0,
+      "internal_edges": 1
+    },
+    {
+      "id": 725,
+      "label": "C725",
+      "title": "Reading and Criminal Gang Dynamics",
+      "summary": "The community is centered around the town of Reading, which serves as a significant location in the narrative involving a criminal gang and an investigation led by Holmes. Reading's role as a transit hub highlights its importance in the events surrounding the fugitives, with direct connections to Holmes and the criminal activities. The relationships among these entities illustrate the dynamics of the investigation and the geographical relevance of Reading.",
+      "size": 2,
+      "rank": 6.5,
+      "parent": 689,
+      "internal_weight": 1.0,
+      "internal_edges": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": 721,
+      "target": 723,
+      "weight": 53.0,
+      "count": 10
+    },
+    {
+      "source": 723,
+      "target": 725,
+      "weight": 13.0,
+      "count": 2
+    },
+    {
+      "source": 721,
+      "target": 722,
+      "weight": 13.0,
+      "count": 2
+    },
+    {
+      "source": 723,
+      "target": 724,
+      "weight": 10.0,
+      "count": 1
+    },
+    {
+      "source": 721,
+      "target": 724,
+      "weight": 1.0,
+      "count": 1
+    }
+  ],
+  "node_count": 5,
+  "edge_count": 5,
+  "total_communities": 5,
+  "max_size": 161,
+  "median_size": 2.0
+}

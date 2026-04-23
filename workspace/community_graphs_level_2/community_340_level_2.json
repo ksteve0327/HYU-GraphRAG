@@ -1,0 +1,117 @@
+{
+  "community": 340,
+  "level": 2,
+  "parent": 78,
+  "size": 7,
+  "title": "Charles Augustus Milverton and the Blackmail Conspiracy",
+  "summary": "This community revolves around key figures in a narrative of extortion and moral conflict, primarily involving Charles Augustus Milverton, a notorious blackmailer, and his victims, Lady Eva Brackwell and the Earl of Dovercourt. The network depicts a complex interplay of personal relationships, societal pressures, and criminal undertakings highlighted through their interconnections.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "CHARLES AUGUSTUS MILVERTON",
+      "label": "CHARLES AUGUSTUS MILVERTON",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Charles Augustus Milverton is a notorious character from the literary works of Sir Arthur Conan Doyle, known primarily as an antagonist to the famous detective Sherlock Holmes. He is depicted as a man of fifty years, characterized by his large intellectual head, round plump face, and penetrating grey eyes. Milverton is primarily involved in the dark world of extortion and blackmail in London, employing cunning methods to extract money from wealthy individuals.\n\nHis criminal activities center ar..."
+    },
+    {
+      "id": "LADY EVA",
+      "label": "LADY EVA",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Lady Eva is a prominent client for whom detectives Holmes and Watson are engaged in negotiations. She finds herself in a precarious situation concerning a number of letters that are critical to her. These letters, which are currently in the possession of the unscrupulous Milverton, pose a significant threat to her reputation and personal affairs. \n\nLady Eva's predicament is not merely about the letters; it is also intertwined with her prospects for marriage. The contents of the letters could je..."
+    },
+    {
+      "id": "EARL OF DOVERCOURT",
+      "label": "EARL OF DOVERCOURT",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The Earl of Dovercourt is prominently known as the fiancé of Lady Eva Brackwell. He is characterized as a potential victim of blackmail orchestrated by Charles Augustus Milverton. This precarious situation arises due to ongoing negotiations concerning certain sensitive letters, which the Earl hopes to keep from Lady Eva, as their content could potentially jeopardize their engagement. The letters are pivotal in the dealings between Milverton and Sherlock Holmes, suggesting that they hold signifi..."
+    },
+    {
+      "id": "LADY EVA BRACKWELL",
+      "label": "LADY EVA BRACKWELL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lady Eva Brackwell is described as the most beautiful debutante of the last season and is engaged to the Earl of Dovercourt."
+    },
+    {
+      "id": "NOTE-BOOK",
+      "label": "NOTE-BOOK",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The note-book mentioned contains sensitive information that Milverton possesses and is central to the conflict involving Holmes and Milverton."
+    },
+    {
+      "id": "WINTER",
+      "label": "WINTER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The events take place during a cold, frosty winter's evening, setting a gloomy atmosphere for the story."
+    },
+    {
+      "id": "ELECTION",
+      "label": "ELECTION",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Although not explicitly detailed, the context hints that there may be a sense of timing related to Lady Eva's marriage and Milverton's demands, potentially tying to broader societal events."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CHARLES AUGUSTUS MILVERTON",
+      "target": "LADY EVA",
+      "weight": 16.0,
+      "description": "Charles Augustus Milverton and Lady Eva are entwined in a tense conflict fueled by Milverton's unscrupulous business practices. Milverton, a notorious blackmailer, threatens Lady Eva by stating that he possesses damaging letters that, if exposed, could jeopardize her reputation and future prospects, particularly concerning her relationship with the Earl. The stakes are high for Lady Eva, as the letters contain sensitive information that could severely impact her social standing and personal lif..."
+    },
+    {
+      "source": "LADY EVA BRACKWELL",
+      "target": "CHARLES AUGUSTUS MILVERTON",
+      "weight": 9.0,
+      "description": "Lady Eva Brackwell is the key victim of Charles Augustus Milverton's blackmail scheme"
+    },
+    {
+      "source": "EARL OF DOVERCOURT",
+      "target": "CHARLES AUGUSTUS MILVERTON",
+      "weight": 9.0,
+      "description": "Charles Augustus Milverton holds compromising letters that could break the engagement of the Earl of Dovercourt to Lady Eva"
+    },
+    {
+      "source": "LADY EVA BRACKWELL",
+      "target": "EARL OF DOVERCOURT",
+      "weight": 8.0,
+      "description": "Lady Eva Brackwell is engaged to the Earl of Dovercourt, and her relationship is threatened by Milverton's blackmail"
+    },
+    {
+      "source": "LADY EVA",
+      "target": "EARL OF DOVERCOURT",
+      "weight": 7.0,
+      "description": "Lady Eva is set to marry the Earl of Dovercourt, making the letters psychologically important to her and impacting their relationship"
+    },
+    {
+      "source": "LADY EVA",
+      "target": "NOTE-BOOK",
+      "weight": 7.0,
+      "description": "Lady Eva's situation is directly related to the contents of the note-book held by Milverton, as it contains information that could ruin her"
+    },
+    {
+      "source": "LADY EVA",
+      "target": "ELECTION",
+      "weight": 4.0,
+      "description": "The significance of Lady Eva's letters ties her personal event (marriage) with larger societal events like an election or public sentiment"
+    },
+    {
+      "source": "CHARLES AUGUSTUS MILVERTON",
+      "target": "WINTER",
+      "weight": 1.0,
+      "description": "The events of the story with Charles Augustus Milverton occur during winter, influencing the atmosphere and circumstances"
+    }
+  ]
+}

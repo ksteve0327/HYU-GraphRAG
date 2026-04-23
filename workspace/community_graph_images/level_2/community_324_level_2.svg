@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Mycroft Holmes and the Diogenes Club Community</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 324 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">The community revolves around Mycroft Holmes, his connections within high society, and the Diogenes Club. This unique group of entities showcases the interplay between familial ties, intelligence work, and social dynamics in Sherlock Holmes&#x27;s universe.</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1006.33" y1="564.03" x2="1284.58" y2="519.08" stroke="rgba(148,163,184,0.42)" stroke-width="4.58" /><line x1="1006.33" y1="564.03" x2="788.45" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="90.00" y1="927.90" x2="1006.33" y2="564.03" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="1006.33" y1="564.03" x2="1710.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>MYCROFT HOLMES | PERSON | degree 18 | Mycroft Holmes is the elder brother of the renowned detective Sherlock Holmes, recognized for his extraordinary intellect and keen deductive abilities that are often said to surpass even those of Sherlock. He plays a significant role in various investigations, including notable cases such as that of Sophy Kratides. Mycroft&#x27;s physical presence is described as larger and stouter, which complements his stature as a high-ranking official within the British government. Mycroft Holmes is not just a ....</title><circle cx="1006.33" cy="564.03" r="20.64" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DIOGENES CLUB | ORGANIZATION | degree 3 | The Diogenes Club is a fictional gentlemen&#x27;s club created by Arthur Conan Doyle, prominently featured in the Sherlock Holmes stories. Located in London, it serves as a favored retreat for Mycroft Holmes, Sherlock&#x27;s older brother, and is known for attracting a clientele of high society and intellectuals. The club is characterized by its unusual membership, comprising predominantly unsociable men who value solitude and tranquility. One of the defining features of the Diogenes Club is its strict...</title><circle cx="1284.58" cy="519.08" r="14.82" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PALL MALL | GEO | degree 3 | Pall Mall is a significant street in London that serves as a backdrop for various events involving notable characters such as Sherlock Holmes, Mycroft Holmes, and others. It is where Mr. Latimer and Mr. Melas commenced their journey toward an undisclosed location, indicating its role as a starting point for critical narratives. Furthermore, Pall Mall is recognized as the residence of Mycroft Holmes, Sherlock&#x27;s brother, making it a central location in their daily lives and interactions. Followin...</title><circle cx="788.45" cy="180.00" r="14.82" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GREEK LEGATION | ORGANIZATION | degree 1 | The Greek Legation is a diplomatic entity inquiring about the missing Paul Kratides and Sophy.</title><circle cx="90.00" cy="927.90" r="12.11" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HANSOM | EVENT | degree 1 | HANSOM refers to a type of carriage that was commonly used for transportation during the period in which the Sherlock Holmes stories are set. Specifically, a hansom cab, which is a lightweight, two-wheeled vehicle drawn by a horse, is depicted as a mode of transport utilized by characters such as Dr. John Watson on busy days. The carriage is also noted in the context of Mycroft Holmes, who is mentioned passing Sherlock Holmes in one of these cabs. The hansom serves as a representation of the tr...</title><circle cx="1710.00" cy="1210.00" r="12.81" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1031.97" y="568.03" class="label">MYCROFT HOLMES</text><text x="1304.40" y="523.08" class="label">DIOGENES CLUB</text><text x="808.27" y="184.00" class="label">PALL MALL</text></g>
+</svg>

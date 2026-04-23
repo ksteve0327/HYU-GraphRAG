@@ -1,0 +1,63 @@
+{
+  "community": 209,
+  "level": 1,
+  "parent": 21,
+  "size": 4,
+  "title": "Andaman Islands and their Cultural Practices",
+  "summary": "The Andaman Islands community is deeply rooted in its unique geographical features and indigenous practices. Central to this community is the historical context involving notable figures like Captain Morstan and Major Sholto, along with cultural artifacts such as the blow-pipe and cannibal feasts. Relationships within the community highlight the geographical significance of Port Blair and the traditional hunting methods of the indigenous people.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "ANDAMAN ISLANDS",
+      "label": "ANDAMAN ISLANDS",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 3,
+      "description": "The Andaman Islands are situated in the Bay of Bengal and are recognized for their unique indigenous aboriginal communities and a notably harsh climate. This archipelago holds historical significance as the location where Captain Morstan and Major Sholto were stationed together. Furthermore, it is pertinent to note that Captain Morstan had previously served as the officer in charge of the convict-guard, which provides deeper insight into his background and experiences. The distinctive environme..."
+    },
+    {
+      "id": "BLOW-PIPE",
+      "label": "BLOW-PIPE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The blow-pipe is a tool associated with the indigenous practices of the Andaman Islanders for hunting or defense mechanisms."
+    },
+    {
+      "id": "CANNIBAL FEAST",
+      "label": "CANNIBAL FEAST",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cannibal feast refers to a cultural practice by the Andaman Islanders after a massacre."
+    },
+    {
+      "id": "PORT BLAIR",
+      "label": "PORT BLAIR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Port Blair is mentioned as a significant location in the Andaman Islands."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PORT BLAIR",
+      "target": "ANDAMAN ISLANDS",
+      "weight": 7.0,
+      "description": "Port Blair is a significant location within the Andaman Islands"
+    },
+    {
+      "source": "ANDAMAN ISLANDS",
+      "target": "BLOW-PIPE",
+      "weight": 6.0,
+      "description": "The blow-pipe is associated with the practices of the indigenous people living in the Andaman Islands"
+    },
+    {
+      "source": "ANDAMAN ISLANDS",
+      "target": "CANNIBAL FEAST",
+      "weight": 6.0,
+      "description": "Cannibal feasts are part of the cultural practices of the Andaman Islanders"
+    }
+  ]
+}

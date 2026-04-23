@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="STEVE DIXIE">
+      <data key="d0">STEVE DIXIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Steve Dixie is a character described as a bruiser who confronts Sherlock Holmes, displaying intimidation and aggression.</data>
+    </node>
+    <node id="PERKINS">
+      <data key="d0">PERKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Perkins is a multifaceted character who plays several roles in relation to notable figures and events. He is primarily recognized as a groom sent by Barrymore to inform Dr. Mortimer about the death of Sir Charles. This task underscores Perkins's involvement in significant developments surrounding the death, connecting him to both Barrymore and Dr. Mortimer in a context of urgency and concern.
+
+In addition to his role as a groom, Perkins also serves as a driver. In this capacity, he provides Dr....</data>
+    </node>
+    <node id="BULL RING">
+      <data key="d0">BULL RING</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Bull Ring is referenced as a location in Birmingham where Steve Dixie was training.</data>
+    </node>
+    <node id="HOLBORN BAR">
+      <data key="d0">HOLBORN BAR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Holborn Bar is a location mentioned where the killing of young Perkins occurred.</data>
+    </node>
+    <edge source="STEVE DIXIE" target="PERKINS">
+      <data key="d5">7.0</data>
+      <data key="d6">The discussion around Perkins' death implies a potential involvement of Steve Dixie in criminal activities affecting Perkins</data>
+    </edge>
+    <edge source="STEVE DIXIE" target="BULL RING">
+      <data key="d5">1.0</data>
+      <data key="d6">The Bull Ring is where Steve Dixie was training, indicating it as part of his background</data>
+    </edge>
+    <edge source="PERKINS" target="HOLBORN BAR">
+      <data key="d5">6.0</data>
+      <data key="d6">The Holborn Bar is the location associated with the killing of young Perkins, linking them together</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CHESTER WILCOX">
+      <data key="d0">CHESTER WILCOX</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Chester Wilcox is a prominent mine owner and the chief foreman of the Iron Dike Company. He has a significant history as a former colour sergeant in the war, which has shaped his hardened demeanor. His involvement in various violent incidents has drawn attention to his character and the complexities of his life within the mining industry. 
+
+Recently, Wilcox has attracted notoriety, as he is marked for assassination by McGinty’s lodge, highlighting his contentious relationships with certain fact...</data>
+    </node>
+    <node id="LONE HOUSE">
+      <data key="d0">LONE HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The lonely house is the residence of Chester Wilcox, described as isolated and a key location for the events surrounding the planned attack.</data>
+    </node>
+    <node id="IRON DIKE COMPANY">
+      <data key="d0">IRON DIKE COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Iron Dike Company is an organization where Chester Wilcox serves as the chief foreman and is involved in the coal industry.</data>
+    </node>
+    <node id="EXPLOSION">
+      <data key="d0">EXPLOSION</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The explosion refers to the violent act performed by McMurdo and his companions to destroy Chester Wilcox's house, which they executed using blasting powder.</data>
+    </node>
+    <edge source="CHESTER WILCOX" target="EXPLOSION">
+      <data key="d5">9.0</data>
+      <data key="d6">The explosion was intended to target Chester Wilcox's residence as an act of aggression</data>
+    </edge>
+    <edge source="CHESTER WILCOX" target="LONE HOUSE">
+      <data key="d5">9.0</data>
+      <data key="d6">The lone house serves as the residence of Chester Wilcox, where the conflict centers and the planned attack occurs</data>
+    </edge>
+    <edge source="LONE HOUSE" target="IRON DIKE COMPANY">
+      <data key="d5">5.0</data>
+      <data key="d6">The lone house belongs to Chester Wilcox, associated with the Iron Dike Company located in the coal fields</data>
+    </edge>
+    <edge source="IRON DIKE COMPANY" target="EXPLOSION">
+      <data key="d5">5.0</data>
+      <data key="d6">The explosion destroyed a building associated with the Iron Dike Company where Chester Wilcox resided</data>
+    </edge>
+  </graph>
+</graphml>

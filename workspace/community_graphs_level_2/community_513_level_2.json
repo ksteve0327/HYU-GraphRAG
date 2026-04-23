@@ -1,0 +1,83 @@
+{
+  "community": 513,
+  "level": 2,
+  "parent": 194,
+  "size": 5,
+  "title": "Brother Morris and the Freeman's Society",
+  "summary": "The community centers around Brother Morris and his entangled relationships with the Freeman's Society, the Catholic Church, and Market Square. Morris's struggles highlight a complex web of moral dilemmas, societal pressures, and criminal undertones within the society he is part of. Furthermore, Market Square serves as a critical hub in this narrative, connecting various elements of economic and social relevance.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MORRIS",
+      "label": "MORRIS",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 6,
+      "description": "Brother Morris is a notable figure within the narrative of \"The Valley of Fear,\" frequently pondered by Jack McMurdo during critical conversations. He is depicted as a character engulfed in fear regarding the criminal activities that pervade the Society of Freemen, leading him to express deep concern for his safety. Morris seeks McMurdo's counsel on a menacing situation tied to the involvement of Pinkerton agents, indicating the high stakes and tension surrounding their activities.\n\nMorris is c..."
+    },
+    {
+      "id": "MARKET SQUARE",
+      "label": "MARKET SQUARE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Market Square is a significant location in the town, serving as a central hub for various activities. It is notable for being the site where Morris began his venture into the dry goods business, symbolizing his aspirations to improve his circumstances prior to facing challenges with crime. This effort highlights Morris's determination for a better life and his initial steps towards entrepreneurial endeavors.\n\nIn addition to Morris's store, Market Square is home to Boss McGinty's saloon, adding ..."
+    },
+    {
+      "id": "FREEMAN'S SOCIETY",
+      "label": "FREEMAN'S SOCIETY",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "A society in Chicago in which members swore vows of charity and fidelity, but which has been associated with criminal activities and violence."
+    },
+    {
+      "id": "CATHOLIC",
+      "label": "CATHOLIC",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Referring to the Catholic Church, which Morris indicates would not offer him spiritual guidance due to his association with crime as a Scowrer."
+    },
+    {
+      "id": "EAST",
+      "label": "EAST",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The East is referenced as a region where Morris had a store and good friends, implying it has some economic significance or connection to the characters."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORRIS",
+      "target": "FREEMAN'S SOCIETY",
+      "weight": 7.0,
+      "description": "Morris describes his involvement in the Freeman's Society and the moral decay it has caused in his life"
+    },
+    {
+      "source": "MORRIS",
+      "target": "CATHOLIC",
+      "weight": 6.0,
+      "description": "Morris describes his excommunication from the Catholic Church due to his involvement with the Scowrers"
+    },
+    {
+      "source": "MORRIS",
+      "target": "MARKET SQUARE",
+      "weight": 5.0,
+      "description": "Morris references his dry goods store on Market Square as part of his past before joining the Freeman's Society"
+    },
+    {
+      "source": "MARKET SQUARE",
+      "target": "FREEMAN'S SOCIETY",
+      "weight": 4.0,
+      "description": "Morris started his store in Market Square, which later became entangled in crime due to his association with the Freeman's Society"
+    },
+    {
+      "source": "MORRIS",
+      "target": "EAST",
+      "weight": 1.0,
+      "description": "Morris mentions his past in the East, suggesting a connection to his background and current concerns about safety in the locale."
+    }
+  ]
+}

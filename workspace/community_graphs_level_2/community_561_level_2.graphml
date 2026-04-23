@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR CHARLES BASKERVILLE">
+      <data key="d0">SIR CHARLES BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">22</data>
+      <data key="d3">8</data>
+      <data key="d4">Sir Charles Baskerville is a baronet and a pivotal character whose mysterious death becomes the catalyst for an investigation led by the renowned detective Sherlock Holmes. His demise is shrouded in sinister and supernatural elements, particularly associated with the legendary Baskerville curse and the eerie presence of a stranger on the moor. 
+
+As the owner of Baskerville Hall, Sir Charles was known to be wealthy, having made his fortune through speculation in South Africa. Despite his riches,...</data>
+    </node>
+    <node id="DR. JAMES MORTIMER">
+      <data key="d0">DR. JAMES MORTIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Dr. James Mortimer is a medical doctor and a close personal friend of Sir Charles Baskerville. He possesses a manuscript that pertains to the Baskerville family legend, which adds a layer of intrigue to his character and potential involvement in the supernatural elements surrounding Sir Charles's lineage. In addition to his connection to the Baskerville family, Dr. Mortimer is a practicing physician who recently left Charing Cross Hospital. He has approached the renowned detective Sherlock Holm...</data>
+    </node>
+    <node id="YEW ALLEY">
+      <data key="d0">YEW ALLEY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">6</data>
+      <data key="d4">Yew Alley is a significant location intricately tied to the mysterious events surrounding the death of Sir Charles Baskerville. Mentioned in the investigative narrative, Yew Alley serves as a crucial site that sheds light on the circumstances of his demise. On the fateful night of his death, Sir Charles is believed to have encountered something within Yew Alley, heightening its importance in the investigation. 
+
+The area is situated near Baskerville Hall, which is noted by Sherlock Holmes as pa...</data>
+    </node>
+    <node id="HENRY BASKERVILLE">
+      <data key="d0">HENRY BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Henry Baskerville is the heir to the Baskerville estate and son of Sir Charles Baskerville's younger brother, whose whereabouts were last known to be in America.</data>
+    </node>
+    <node id="MR. STAPLETON">
+      <data key="d0">MR. STAPLETON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Stapleton is a significant figure in the narrative surrounding Sir Charles Baskerville. He is characterized as a neighbor and intimate friend of Sir Charles, demonstrating a close relationship that allows him to be privy to the concerns of those around Sir Charles. Notably, he played a supportive role when he assisted Mrs. Lyons by informing Sir Charles of her situation, indicating his willingness to help others in the community.
+
+In addition to his interpersonal connections, Mr. Stapleton ...</data>
+    </node>
+    <node id="MRS. LAURA LYONS">
+      <data key="d0">MRS. LAURA LYONS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Laura Lyons is a significant character in the narrative surrounding Sir Charles Baskerville. She is notably tied to the plot through her important appointment with Sir Charles at the time of his death, which underscores her integral role in the unfolding events. As a woman connected to Sir Charles Baskerville, her involvement adds depth to the storyline, highlighting both personal and social dimensions in the context of the mystery. Mrs. Lyons’ character serves as a pivotal element in unde...</data>
+    </node>
+    <node id="THE HOUND">
+      <data key="d0">THE HOUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hound is an important event entity, representing the creature used in a plot to terrify and ultimately kill Sir Charles Baskerville.</data>
+    </node>
+    <node id="M. R. C. S.">
+      <data key="d0">M. R. C. S.</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">M.R.C.S. is a designation indicating Dr. Mortimer's qualification as a Member of the Royal College of Surgeons, which signifies his professional status in the medical field.</data>
+    </node>
+    <node id="DEVON COUNTY CHRONICLE">
+      <data key="d0">DEVON COUNTY CHRONICLE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Devon County Chronicle is a newspaper that reported on the circumstances surrounding Sir Charles Baskerville's death.</data>
+    </node>
+    <node id="THE FAMILY HOUND">
+      <data key="d0">THE FAMILY HOUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The family hound is a legendary creature discussed by Sir Charles and Stapleton, which plays a crucial role in the story's climax.</data>
+    </node>
+    <edge source="SIR CHARLES BASKERVILLE" target="MR. STAPLETON">
+      <data key="d5">14.0</data>
+      <data key="d6">Mr. Stapleton and Sir Charles Baskerville share a notable social connection within their local community. Mr. Stapleton, an educated man residing in the area, has had various interactions with Sir Charles, reflecting a degree of acquaintance or friendship between them. One significant instance of their relationship is when Mr. Stapleton informed Sir Charles about the situation involving Mrs. Lyons. This communication prompted Sir Charles to extend his assistance to her, indicating that he was w...</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="MRS. LAURA LYONS">
+      <data key="d5">13.0</data>
+      <data key="d6">Mrs. Laura Lyons played a crucial role in the events surrounding the mysterious death of Sir Charles Baskerville. She arranged a significant meeting with him, which is considered pivotal in the investigation of his demise. Their interactions and the nature of their relationship significantly influenced the circumstances that led to Sir Charles's untimely end. Through the events leading up to the meeting, Mrs. Lyons's actions and connections contributed to the overarching mystery, making her a k...</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="HENRY BASKERVILLE">
+      <data key="d5">9.0</data>
+      <data key="d6">Henry Baskerville is the heir to Sir Charles Baskerville, indicating a familial relationship.</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="THE HOUND">
+      <data key="d5">9.0</data>
+      <data key="d6">Sir Charles was hunted and ultimately killed by the hound as part of a scheme devised by other characters.</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="DR. JAMES MORTIMER">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. James Mortimer was a personal friend and medical attendant of Sir Charles Baskerville, involved in the investigation of his death.</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="DEVON COUNTY CHRONICLE">
+      <data key="d5">7.0</data>
+      <data key="d6">The Devon County Chronicle reported on the death of Sir Charles Baskerville, discussing his contributions to the county.</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="YEW ALLEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir Charles met his end in Yew Alley while being chased by the hound, marking a significant event in the plot.</data>
+    </edge>
+    <edge source="SIR CHARLES BASKERVILLE" target="THE FAMILY HOUND">
+      <data key="d5">1.0</data>
+      <data key="d6">The legendary family hound is relevant to Sir Charles's demise and his superstitions, connecting them in the narrative.</data>
+    </edge>
+    <edge source="DR. JAMES MORTIMER" target="M. R. C. S.">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Mortimer holds the title of Member of the Royal College of Surgeons, which establishes his credentials as a medical professional</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Merton Lodge Community Dynamics</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 514 · Original size 6 · Nodes 6 · Edges 7</text>
+  <text x="82" y="160" class="summary">The Merton Lodge community is structured around several key figures, including Harraway, Boss, the Willabys, and Carter, whose interrelated roles signify a complex mix of administrative oversight, criminal activities, and protective duties within the lodge. T...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="951.44" y1="527.71" x2="1306.18" y2="484.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="996.83" y1="834.85" x2="1136.91" y2="1157.73" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="996.83" y1="834.85" x2="1306.18" y2="484.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="996.83" y1="834.85" x2="951.44" y2="527.71" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1306.18" y1="484.67" x2="996.83" y2="834.85" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1306.18" y1="484.67" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /><line x1="90.00" y1="1210.00" x2="996.83" y2="834.85" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>HARRAWAY | PERSON | degree 7 | Harraway serves as the secretary of the lodge, where he is recognized for his cautious demeanor and his advisory role concerning new members. His willingness to advise restraint reflects his keen awareness of the dynamics within the lodge, especially regarding members who may be overly eager to take action without proper consideration. Physically, Harraway is noted for his vulture-like appearance, which may symbolize his sharp, observant nature. This characteristic is complemented by his invo...</title><circle cx="951.44" cy="527.71" r="16.30" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BOSS | PERSON | degree 7 | BOSS is a significant character in the narrative, recognized for his imposing presence and leadership qualities. He is central to the plot, particularly following an attack that thrusts his group into turmoil. The character gains notoriety for his ability to command respect and fear among his crew members, indicating a strong influence over them. Notably, some members of Baldwin&#x27;s group have been known to speak of BOSS in hushed tones while gathered at McGinty’s saloon, suggesting his reputatio...</title><circle cx="996.83" cy="834.85" r="15.60" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CARTER | PERSON | degree 4 | Carter is a key figure within the group, serving as both the treasurer and planner for their violent activities. His role involves meticulous management of the group&#x27;s finances while also overseeing the operational details of their undertakings. Carter is characterized by his impassive demeanor, which complements his reputation as a brutal young assassin. This dual responsibility highlights his importance within the group and underscores the coldness and efficiency with which he approaches his ...</title><circle cx="1306.18" cy="484.67" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WILLABYS | PERSON | degree 2 | The Willabys are two young men noted for their association with violent plans, characterized by their determined expressions and proactive nature. They are recognized as men of action, suggesting a readiness to engage in confrontational situations. Furthermore, the Willabys hold a significant role within their community, being identified as lodge members who have been specifically selected to undertake a protective assignment during a period of caution against an individual named James Stanger....</title><circle cx="90.00" cy="1210.00" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>WILLABY | PERSON | degree 2 | Willaby is identified as a fearless and desperate man, a brother of the lodge who would do anything to protect its interests.</title><circle cx="1710.00" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PATRICK REILLY | PERSON | degree 1 | Patrick Reilly is a lawyer mentioned by the Boss, indicating he will take on McMurdo&#x27;s defense.</title><circle cx="1136.91" cy="1157.73" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="972.74" y="531.71" class="label">HARRAWAY</text><text x="1017.43" y="838.85" class="label">BOSS</text><text x="1325.57" y="488.67" class="label">CARTER</text><text x="108.40" y="1214.00" class="label">WILLABYS</text></g>
+</svg>

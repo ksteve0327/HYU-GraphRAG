@@ -1,0 +1,35 @@
+{
+  "community": 722,
+  "level": 4,
+  "parent": 669,
+  "size": 2,
+  "title": "The Roylotts of Stoke Moran and Sherlock Holmes Investigation",
+  "summary": "This community revolves around the Roylotts of Stoke Moran, infamous for their association with unusual events investigated by Sherlock Holmes in April 1883. The interplay between these entities reveals a significant narrative within the context of Victorian detective literature.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "THE ROYLOTTS OF STOKE MORAN",
+      "label": "THE ROYLOTTS OF STOKE MORAN",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A family in Surrey associated with unusual events described in the case investigated by Sherlock Holmes."
+    },
+    {
+      "id": "APOLLO IN APRIL 1883",
+      "label": "APOLLO IN APRIL 1883",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Events taking place in April 1883, when the case involving the Roylotts began."
+    }
+  ],
+  "edges": [
+    {
+      "source": "APOLLO IN APRIL 1883",
+      "target": "THE ROYLOTTS OF STOKE MORAN",
+      "weight": 1.0,
+      "description": "The unusual events related to the Roylotts occurred during the specified event period in April 1883"
+    }
+  ]
+}

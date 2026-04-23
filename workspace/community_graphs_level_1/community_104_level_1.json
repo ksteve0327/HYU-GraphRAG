@@ -1,0 +1,63 @@
+{
+  "community": 104,
+  "level": 1,
+  "parent": 4,
+  "size": 4,
+  "title": "The Swamp Adder: A Deadly Catalyst",
+  "summary": "The community surrounding the swamp adder, particularly as it relates to Dr. Grimesby Roylott, encapsulates a narrative interwoven with themes of fear, vulnerability, and unexpected consequence. The relationships among key entities, including the snake, the safe, and the keys, illuminate the significant events that unfold due to their interconnectedness. Notably, the swamp adder transitions from a tool of intimidation to an agent of justice, ultimately causing Roylott's demise.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "SAFE",
+      "label": "SAFE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The safe is the storage location for the original plans in the office, crucial to the investigation about the theft."
+    },
+    {
+      "id": "SNAKE",
+      "label": "SNAKE",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The snake, specifically identified as a swamp adder, plays a crucial role in the narrative surrounding Dr. Grimesby Roylott. This creature is used as a tool by Dr. Roylott to intimidate his intended victim, which eventually contributes to his own demise. The trained snake is central to the plot, showcasing its significant impact not only as a weapon of fear but also as the catalyst for Dr. Roylott's fatal end. The events leading to these outcomes highlight the complexities of human actions inte..."
+    },
+    {
+      "id": "KEYS",
+      "label": "KEYS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The keys referred to are essential for access to the office and the safe, critical elements of the discussion surrounding security and potential theft."
+    },
+    {
+      "id": "THE SPECKLED BAND",
+      "label": "THE SPECKLED BAND",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The speckled band is a term used by Holmes and refers to the deadly snake, which plays a pivotal role in the story"
+    }
+  ],
+  "edges": [
+    {
+      "source": "KEYS",
+      "target": "SAFE",
+      "weight": 8.0,
+      "description": "The keys are necessary to open the safe, directly linking the access methods to the secured documents."
+    },
+    {
+      "source": "SAFE",
+      "target": "SNAKE",
+      "weight": 7.0,
+      "description": "The safe is where the snake was contained before it was unleashed"
+    },
+    {
+      "source": "THE SPECKLED BAND",
+      "target": "SNAKE",
+      "weight": 1.0,
+      "description": "The speckled band refers to the snake that led to Dr. Roylott's death, connecting the two directly"
+    }
+  ]
+}

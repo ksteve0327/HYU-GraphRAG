@@ -1,0 +1,91 @@
+{
+  "community": 137,
+  "level": 1,
+  "parent": 10,
+  "size": 6,
+  "title": "Community of Little Purlington",
+  "summary": "The community of Little Purlington is centered around the village itself and key entities within it, including the Vicarage, which holds religious significance, and the residents such as J. C. Elman and the Railway Arms inn. These relationships suggest a tight-knit community with local institutions that play significant roles in the social and cultural life of the area.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "LITTLE PURLINGTON",
+      "label": "LITTLE PURLINGTON",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Little Purlington is a village in Essex where the Vicarage is located."
+    },
+    {
+      "id": "VICARAGE",
+      "label": "VICARAGE",
+      "type": "ORGANIZATION",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The vicarage is a place associated with religious duties, mentioned in the context of Mortimer consulting Mr. Holmes."
+    },
+    {
+      "id": "ELMAN",
+      "label": "ELMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "J. C. Elman is the vicar who supposedly sent a telegram to Mr. Amberley."
+    },
+    {
+      "id": "RAILWAY ARMS",
+      "label": "RAILWAY ARMS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Railway Arms is a local inn near the railway station in Little Purlington, providing accommodation and a telephone service."
+    },
+    {
+      "id": "ESSEX",
+      "label": "ESSEX",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Essex is the county in England where Little Purlington is located."
+    },
+    {
+      "id": "MOOSMOOR CUM LITTLE PURLINGTON",
+      "label": "MOOSMOOR CUM LITTLE PURLINGTON",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moosmoor cum Little Purlington is the ecclesiastical designation for the area including the Vicarage."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ESSEX",
+      "target": "LITTLE PURLINGTON",
+      "weight": 8.0,
+      "description": "Little Purlington is a village located within the county of Essex."
+    },
+    {
+      "source": "VICARAGE",
+      "target": "ELMAN",
+      "weight": 7.0,
+      "description": "The Vicarage is where Elman resides and supposedly sent a telegram from"
+    },
+    {
+      "source": "LITTLE PURLINGTON",
+      "target": "VICARAGE",
+      "weight": 6.0,
+      "description": "The Vicarage is located in Little Purlington, a village in Essex"
+    },
+    {
+      "source": "RAILWAY ARMS",
+      "target": "LITTLE PURLINGTON",
+      "weight": 5.0,
+      "description": "The Railway Arms is a location within Little Purlington that offers services like lodging and communication"
+    },
+    {
+      "source": "MOOSMOOR CUM LITTLE PURLINGTON",
+      "target": "VICARAGE",
+      "weight": 1.0,
+      "description": "The Vicarage is part of the parish known as Moosmoor cum Little Purlington."
+    }
+  ]
+}

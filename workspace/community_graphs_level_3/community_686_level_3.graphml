@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="ROSS">
+      <data key="d0">ROSS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">Ross is a picturesque country town located in Herefordshire, England, notable for its charm and scenic surroundings. It serves as a significant location within a judicial context, where magistrates have referred a case to the next Assizes, indicating its role in legal proceedings. The town is situated not far from Boscombe Valley, adding to its geographic relevance within the region.
+
+In the narrative concerning Ross, the characters arrive in this quaint town after their travels, marking it as ...</data>
+    </node>
+    <node id="BOSCOMBE VALLEY">
+      <data key="d0">BOSCOMBE VALLEY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Boscombe Valley is a country district known for the Boscombe Pool where a mystery relating to a murder occurred.</data>
+    </node>
+    <edge source="ROSS" target="BOSCOMBE VALLEY">
+      <data key="d5">1.0</data>
+      <data key="d6">Ross is a nearby location that is referenced in the story related to the events in Boscombe Valley</data>
+    </edge>
+  </graph>
+</graphml>

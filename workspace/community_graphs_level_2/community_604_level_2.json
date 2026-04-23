@@ -1,0 +1,55 @@
+{
+  "community": 604,
+  "level": 2,
+  "parent": 254,
+  "size": 3,
+  "title": "Professor Coram and Mrs. Marker: A Community Investigation",
+  "summary": "This community centers around Professor Coram and Mrs. Marker, whose intertwined roles have significant implications in the investigation of Willoughby Smith's death. Mrs. Marker, as the housekeeper, holds valuable insights that stem from her longstanding relationship with the professor, further complicated by the historical and narrative connections to the geographical entity of Bohemia.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MRS. MARKER",
+      "label": "MRS. MARKER",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 5,
+      "description": "Mrs. Marker is an elderly housekeeper who has been employed at Yoxley Old Place since Professor Coram's arrival. Her long-standing relationship with the professor highlights her loyalty and commitment to her role. As the housekeeper, she plays a crucial part in maintaining the household, particularly the study, which is central to the investigation being conducted there.\n\nDuring a significant incident involving the death of Willoughby Smith, Mrs. Marker was one of the first individuals to arriv..."
+    },
+    {
+      "id": "THE PROFESSOR",
+      "label": "THE PROFESSOR",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "The Professor is a significant character associated with the investigation surrounding Willoughby Smith's death. He is the owner of a remarkable-looking house that contains crucial evidence pertaining to the case, specifically linked to the circumstances of Smith's demise. The Professor is depicted as having piercing dark eyes and white hair, coupled with a notable tobacco habit, which adds to his distinctive presence.\n\nIn addition to his striking appearance, The Professor has been exhibiting p..."
+    },
+    {
+      "id": "BOHEMIA",
+      "label": "BOHEMIA",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Bohemia is a historical and geographical entity with multiple noteworthy associations. Primarily, it is a kingdom referenced in literature, specifically in connection with a royal scandal involving a character named Irene Adler and the king. This fictional portrayal highlights Bohemia's significance in narrative contexts, particularly in tales of romance and intrigue.\n\nIn a broader geographical sense, Bohemia is a region located in the Czech Republic, renowned for its rich cultural history and ..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE PROFESSOR",
+      "target": "MRS. MARKER",
+      "weight": 6.0,
+      "description": "Mrs. Marker is prepared to testify concerning the Professor's actions at the time of the incident."
+    },
+    {
+      "source": "MRS. MARKER",
+      "target": "THE PROFESSOR",
+      "weight": 6.0,
+      "description": "Mrs. Marker works in the house of the Professor, and her role as a housekeeper connects her directly to the events surrounding the Professor"
+    },
+    {
+      "source": "THE PROFESSOR",
+      "target": "BOHEMIA",
+      "weight": 5.0,
+      "description": "The professor's drug habits and behavior have ties to his past in Bohemia."
+    }
+  ]
+}

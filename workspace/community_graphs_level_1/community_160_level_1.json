@@ -1,0 +1,77 @@
+{
+  "community": 160,
+  "level": 1,
+  "parent": 14,
+  "size": 5,
+  "title": "Sherlock Holmes Community: Sir James, Admiral Sinclair, and Colonel Walter",
+  "summary": "This community centers around key characters involved in a complex narrative concerning maritime affairs and a significant investigation, with strong ties between Sir James, Admiral Sinclair, and Colonel Walter. Their interrelationships highlight the intertwining of personal connections and governmental roles, reflecting a setting filled with intrigue and potential impact on national security.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SIR JAMES",
+      "label": "SIR JAMES",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 3,
+      "description": "Sir James is portrayed as a gentleman who plays a significant role in assisting Sherlock Holmes and Dr. John Watson. He arrives in their vicinity to contribute to the unfolding narrative, keen to learn about the events that have transpired. His involvement is marked by a critical situation surrounding stolen plans, which highlights his importance in the intricate web of relationships and events that comprise the story. He is noted to have left for London, armed with a key to a safe that may hol..."
+    },
+    {
+      "id": "COLONEL VALENTINE WALTER",
+      "label": "COLONEL VALENTINE WALTER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Colonel Valentine Walter is a character who plays a potentially significant role in the overarching plot, particularly highlighted during the climactic moments of an investigation. He is depicted as a figure entwined in the narrative's central conflict, adding depth to the unfolding story. Moreover, Colonel Walter is established as the brother of Sir James, which provides an important familial connection that may influence character dynamics and plot development. Sir James's acknowledgment of h..."
+    },
+    {
+      "id": "ADMIRAL SINCLAIR",
+      "label": "ADMIRAL SINCLAIR",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Admiral Sinclair is a respected and significant naval officer known for his associations with notable figures, particularly Mycroft Holmes. He has a distinguished reputation in maritime affairs and plays a crucial role in important government discussions. One of his notable actions includes receiving Sir James at his residence situated in Barclay Square, further illustrating his stature and influence within both naval and political circles. His position not only highlights his prominence in mil..."
+    },
+    {
+      "id": "BROUGHAM",
+      "label": "BROUGHAM",
+      "type": "ORG",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The brougham is a carriage that Sir James uses to leave quickly after receiving sensitive information"
+    },
+    {
+      "id": "SUBMARINE DEPARTMENT",
+      "label": "SUBMARINE DEPARTMENT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Submarine Department is a governmental body related to maritime activities, connected to Colonel Valentine Walter."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COLONEL VALENTINE WALTER",
+      "target": "SIR JAMES",
+      "weight": 8.0,
+      "description": "Colonel Walter testified to his brother Sir James's departure from Woolwich"
+    },
+    {
+      "source": "SIR JAMES",
+      "target": "ADMIRAL SINCLAIR",
+      "weight": 7.0,
+      "description": "Sir James was at Admiral Sinclair's house when the incident regarding the stolen plans occurred"
+    },
+    {
+      "source": "SIR JAMES",
+      "target": "BROUGHAM",
+      "weight": 1.0,
+      "description": "Sir James uses the brougham to depart swiftly after discussing the situation, indicating urgency"
+    },
+    {
+      "source": "COLONEL VALENTINE WALTER",
+      "target": "SUBMARINE DEPARTMENT",
+      "weight": 1.0,
+      "description": "Colonel Walter is associated with the Submarine Department, indicating his governmental position related to naval affairs"
+    }
+  ]
+}

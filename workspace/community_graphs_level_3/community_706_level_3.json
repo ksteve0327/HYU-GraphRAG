@@ -1,0 +1,35 @@
+{
+  "community": 706,
+  "level": 3,
+  "parent": 560,
+  "size": 2,
+  "title": "Baskerville Hall and Its Ancestors",
+  "summary": "The community centers around Baskerville Hall, a pivotal location characterized by its historical significance and the emotional landscape it creates in the narrative. The hall's atmosphere is further enriched by the portraits of ancestors, which enhance its ambiance and evoke themes of tradition and history. The relationships between the hall and its ancestors mark it as a site for both tension and introspection.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HALL",
+      "label": "HALL",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "HALL is referenced in multiple contexts, primarily as a significant location in various narratives. Firstly, it occasionally poses a risk in investigations carried out by Holmes, suggesting that it may be a focal point of mystery or danger. \n\nAdditionally, HALL serves as the residence where crucial discussions unfold regarding the disappearance of a boy, indicating that it is a central setting for developing the plot and exploring key character interactions. Within this narrative context, HALL ..."
+    },
+    {
+      "id": "ANCESTORS",
+      "label": "ANCESTORS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ancestors are historical figures represented in portraits on the walls of Baskerville Hall, evoking a sense of tradition and history."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANCESTORS",
+      "target": "HALL",
+      "weight": 7.0,
+      "description": "The portraits of ancestors are displayed in the hall, affecting the mood and ambiance of the space"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 707 - Baskerville Community: The Intrigue of Sir Charles Baskerville</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 707 - Baskerville Community: The Intrigue of Sir Charles Baskerville</h1>
+    <div class="meta">Level 3 · Community 707 · Original size 8 · Rendered nodes 8 · Rendered edges 7 · Rank 8.50</div>
+    <p class="summary">This community is centered around the mysterious events surrounding Sir Charles Baskerville&#x27;s life and death, particularly focusing on key figures such as his heir, Henry Baskerville, and close associates like Mr. Stapleton and Mrs. Laura Lyons. The relationships among these entities, along with the sinister legend of the Hound, create a complex narrative interwoven with themes of nobility, wealth, and supernatural threats, particularly in the context of Devonshire&#x27;s eerie landscape.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 707, "level": 3, "parent": 561, "size": 8, "title": "Baskerville Community: The Intrigue of Sir Charles Baskerville", "summary": "This community is centered around the mysterious events surrounding Sir Charles Baskerville's life and death, particularly focusing on key figures such as his heir, Henry Baskerville, and close associates like Mr. Stapleton and Mrs. Laura Lyons. The relationships among these entities, along with the sinister legend of the Hound, create a complex narrative interwoven with themes of nobility, wealth, and supernatural threats, particularly in the context of Devonshire's eerie landscape.", "rank": 8.5, "nodes": [{"id": "SIR CHARLES BASKERVILLE", "label": "SIR CHARLES BASKERVILLE", "type": "PERSON", "degree": 22, "frequency": 8, "description": "Sir Charles Baskerville is a baronet and a pivotal character whose mysterious death becomes the catalyst for an investigation led by the renowned detective Sherlock Holmes. His demise is shrouded in sinister and supernatural elements, particularly associated with the legendary Baskerville curse and the eerie presence of a stranger on the moor. \n\nAs the owner of Baskerville Hall, Sir Charles was known to be wealthy, having made his fortune through speculation in South Africa. Despite his riches,..."}, {"id": "YEW ALLEY", "label": "YEW ALLEY", "type": "GEO", "degree": 6, "frequency": 6, "description": "Yew Alley is a significant location intricately tied to the mysterious events surrounding the death of Sir Charles Baskerville. Mentioned in the investigative narrative, Yew Alley serves as a crucial site that sheds light on the circumstances of his demise. On the fateful night of his death, Sir Charles is believed to have encountered something within Yew Alley, heightening its importance in the investigation. \n\nThe area is situated near Baskerville Hall, which is noted by Sherlock Holmes as pa..."}, {"id": "HENRY BASKERVILLE", "label": "HENRY BASKERVILLE", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Henry Baskerville is the heir to the Baskerville estate and son of Sir Charles Baskerville's younger brother, whose whereabouts were last known to be in America."}, {"id": "MR. STAPLETON", "label": "MR. STAPLETON", "type": "PERSON", "degree": 2, "frequency": 2, "description": "Mr. Stapleton is a significant figure in the narrative surrounding Sir Charles Baskerville. He is characterized as a neighbor and intimate friend of Sir Charles, demonstrating a close relationship that allows him to be privy to the concerns of those around Sir Charles. Notably, he played a supportive role when he assisted Mrs. Lyons by informing Sir Charles of her situation, indicating his willingness to help others in the community.\n\nIn addition to his interpersonal connections, Mr. Stapleton ..."}, {"id": "MRS. LAURA LYONS", "label": "MRS. LAURA LYONS", "type": "PERSON", "degree": 2, "frequency": 2, "description": "Mrs. Laura Lyons is a significant character in the narrative surrounding Sir Charles Baskerville. She is notably tied to the plot through her important appointment with Sir Charles at the time of his death, which underscores her integral role in the unfolding events. As a woman connected to Sir Charles Baskerville, her involvement adds depth to the storyline, highlighting both personal and social dimensions in the context of the mystery. Mrs. Lyons’ character serves as a pivotal element in unde..."}, {"id": "THE HOUND", "label": "THE HOUND", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The Hound is an important event entity, representing the creature used in a plot to terrify and ultimately kill Sir Charles Baskerville."}, {"id": "DEVON COUNTY CHRONICLE", "label": "DEVON COUNTY CHRONICLE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Devon County Chronicle is a newspaper that reported on the circumstances surrounding Sir Charles Baskerville's death."}, {"id": "THE FAMILY HOUND", "label": "THE FAMILY HOUND", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The family hound is a legendary creature discussed by Sir Charles and Stapleton, which plays a crucial role in the story's climax."}], "edges": [{"source": "MR. STAPLETON", "target": "SIR CHARLES BASKERVILLE", "weight": 14.0, "description": "Mr. Stapleton and Sir Charles Baskerville share a notable social connection within their local community. Mr. Stapleton, an educated man residing in the area, has had various interactions with Sir Charles, reflecting a degree of acquaintance or friendship between them. One significant instance of their relationship is when Mr. Stapleton informed Sir Charles about the situation involving Mrs. Lyons. This communication prompted Sir Charles to extend his assistance to her, indicating that he was w..."}, {"source": "MRS. LAURA LYONS", "target": "SIR CHARLES BASKERVILLE", "weight": 13.0, "description": "Mrs. Laura Lyons played a crucial role in the events surrounding the mysterious death of Sir Charles Baskerville. She arranged a significant meeting with him, which is considered pivotal in the investigation of his demise. Their interactions and the nature of their relationship significantly influenced the circumstances that led to Sir Charles's untimely end. Through the events leading up to the meeting, Mrs. Lyons's actions and connections contributed to the overarching mystery, making her a k..."}, {"source": "HENRY BASKERVILLE", "target": "SIR CHARLES BASKERVILLE", "weight": 9.0, "description": "Henry Baskerville is the heir to Sir Charles Baskerville, indicating a familial relationship."}, {"source": "SIR CHARLES BASKERVILLE", "target": "THE HOUND", "weight": 9.0, "description": "Sir Charles was hunted and ultimately killed by the hound as part of a scheme devised by other characters."}, {"source": "SIR CHARLES BASKERVILLE", "target": "DEVON COUNTY CHRONICLE", "weight": 7.0, "description": "The Devon County Chronicle reported on the death of Sir Charles Baskerville, discussing his contributions to the county."}, {"source": "SIR CHARLES BASKERVILLE", "target": "YEW ALLEY", "weight": 7.0, "description": "Sir Charles met his end in Yew Alley while being chased by the hound, marking a significant event in the plot."}, {"source": "SIR CHARLES BASKERVILLE", "target": "THE FAMILY HOUND", "weight": 1.0, "description": "The legendary family hound is relevant to Sir Charles's demise and his superstitions, connecting them in the narrative."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

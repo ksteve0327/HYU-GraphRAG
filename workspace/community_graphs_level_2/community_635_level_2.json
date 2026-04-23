@@ -1,0 +1,49 @@
+{
+  "community": 635,
+  "level": 2,
+  "parent": 277,
+  "size": 3,
+  "title": "Gelder & Co. and Stepney Community",
+  "summary": "The community centers around Gelder & Co., a notable manufacturer of sculptures and busts, which operates from Stepney. Harker's retail establishment serves as a key outlet for Gelder & Co.'s products, linking the manufacturing and retail environments involved in the artistic market.",
+  "rank": 5.0,
+  "nodes": [
+    {
+      "id": "GELDER & CO.",
+      "label": "GELDER & CO.",
+      "type": "ORGANIZATION",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Gelder & Co. is a notable entity involved in the sculpture and bust manufacturing industry. Prior to his engagement in criminal activities, Beppo was involved in sculpting work at Gelder & Co., indicating the company’s role in the artistic community and its connection to individuals skilled in the craft of sculpture. \n\nThe company is recognized not only as a manufacturer but also as a reputable source for purchasing various statues, which highlights its prominence in the sculpture market. Speci..."
+    },
+    {
+      "id": "STEPNEY",
+      "label": "STEPNEY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Stepney is a notable location that serves as the operational base for Gelder & Co., a company engaged in the production and trade of statues and potentially other artifacts. The entity, Gelder & Co., plays a significant role in the industry, focusing on the creation of various artistic works that may include both decorative and functional pieces. This involvement in the production and trade highlights Stepney's relevance as a center for artistic craftsmanship and commerce, with Gelder & Co. con..."
+    },
+    {
+      "id": "HARKER'S",
+      "label": "HARKER'S",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Harker's refers to a retail establishment where one of the busts containing the pearl was purchased or sold."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GELDER & CO.",
+      "target": "STEPNEY",
+      "weight": 5.0,
+      "description": "Gelder & Co. is located in Stepney, indicating the geographic context for its operations."
+    },
+    {
+      "source": "HARKER'S",
+      "target": "GELDER & CO.",
+      "weight": 4.0,
+      "description": "Harker's purchased busts produced by Gelder & Co., linking them through the distribution of the product"
+    }
+  ]
+}

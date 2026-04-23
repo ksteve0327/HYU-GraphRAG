@@ -1,0 +1,133 @@
+{
+  "community": 437,
+  "level": 2,
+  "parent": 140,
+  "size": 9,
+  "title": "Tregennis Family Tragedy Community",
+  "summary": "The Tregennis Family tragedy encompasses a complex web of relationships marked by crime and familial discord. Key entities include Mortimer Tregennis, whose troubled dynamics with family members like Brenda and the overall Tregennis family, alongside locations like Poldhu Cottage, illustrate the tragic events surrounding their lives. The intertwining of personal victimhood with allegations of murderous intent highlights a community under stress influenced by both internal family conflicts and external investigations.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MORTIMER TREGENNIS",
+      "label": "MORTIMER TREGENNIS",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 9,
+      "description": "Mortimer Tregennis is a complex character involved in a multifaceted tragedy that intertwines criminal aspects and personal victimhood. He is portrayed as Brenda's brother, deeply horrified by the circumstances surrounding his siblings. Throughout the narrative, Tregennis is depicted as both a potential perpetrator and a victim, suggesting a duality in his character that complicates the investigation into the tragic events affecting his family.\n\nAs a lodger, Mortimer's presence plays a crucial ..."
+    },
+    {
+      "id": "BRENDA",
+      "label": "BRENDA",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Brenda is a family member of Mortimer who was found dead of fright during the tragic incident."
+    },
+    {
+      "id": "POLDHU COTTAGE",
+      "label": "POLDHU COTTAGE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Poldhu Cottage is the location where Holmes and Watson return after examining the scene of the tragedy."
+    },
+    {
+      "id": "TREGENNIS FAMILY",
+      "label": "TREGENNIS FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Tregennis family is embroiled in a family quarrel over money which leads to suspicion and murder."
+    },
+    {
+      "id": "TIN-MINERS",
+      "label": "TIN-MINERS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Tregennis family were tin-miners by profession before retiring, significantly affecting their familial relationship."
+    },
+    {
+      "id": "HELSTON",
+      "label": "HELSTON",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Helston is a location where Mortimer Tregennis believed his brothers were taken."
+    },
+    {
+      "id": "ASYLUM CARRIAGE",
+      "label": "ASYLUM CARRIAGE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The asylum carriage was used to transport Mortimer Tregennis's brothers after the incident."
+    },
+    {
+      "id": "CORNISH HORROR",
+      "label": "CORNISH HORROR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Cornish Horror refers to the notorious incidents surrounding the tragedies linked to Mortimer Tregennis in Cornwall."
+    },
+    {
+      "id": "ALLEGED MURDER",
+      "label": "ALLEGED MURDER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The alleged murder pertains to the crime committed by Mortimer Tregennis against his sister Brenda Tregennis using the devil's-foot root."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "ALLEGED MURDER",
+      "weight": 9.0,
+      "description": "Mortimer Tregennis is the accused party in the alleged murder of his sister Brenda Tregennis."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "BRENDA",
+      "weight": 7.0,
+      "description": "Brenda is a family member of Mortimer Tregennis who was affected by the incident leading to her death"
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "TREGENNIS FAMILY",
+      "weight": 7.0,
+      "description": "Mortimer Tregennis is part of the Tregennis family and is involved in the internal conflict leading to his sister's death."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "HELSTON",
+      "weight": 6.0,
+      "description": "Mortimer suspected his brothers were taken to Helston after the incident."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "POLDHU COTTAGE",
+      "weight": 5.0,
+      "description": "Mortimer Tregennis is related to the scene at Poldhu Cottage, as he was present during the tragedy that occurred in that location."
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "TIN-MINERS",
+      "weight": 4.0,
+      "description": "The Tregennis family were previously tin-miners, affecting their family dynamics and the current tragedy"
+    },
+    {
+      "source": "MORTIMER TREGENNIS",
+      "target": "ASYLUM CARRIAGE",
+      "weight": 1.0,
+      "description": "Mortimer’s brothers were transported in the asylum carriage after the incident."
+    },
+    {
+      "source": "CORNISH HORROR",
+      "target": "MORTIMER TREGENNIS",
+      "weight": 1.0,
+      "description": "The Cornish Horror refers to the tragic events surrounding the life and death of Mortimer Tregennis."
+    }
+  ]
+}

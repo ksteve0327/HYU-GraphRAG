@@ -1,0 +1,35 @@
+{
+  "community": 338,
+  "level": 2,
+  "parent": 74,
+  "size": 2,
+  "title": "Dorak's General Store and Professor Investigation",
+  "summary": "The community focuses on Dorak, a key figure in an ongoing investigation involving a professor. He owns a general store that serves as a local business hub. The relationship between Dorak and the professor indicates a professional connection critical to the ongoing narrative.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "DORAK",
+      "label": "DORAK",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Dorak is described as a suave, bohemian elderly man who owns a large general store and is connected to Holmes's investigation."
+    },
+    {
+      "id": "GENERAL STORE",
+      "label": "GENERAL STORE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The general store is owned by Dorak and is referenced as part of the background information regarding the situation surrounding the professor."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DORAK",
+      "target": "GENERAL STORE",
+      "weight": 5.0,
+      "description": "Dorak owns and manages the general store, which serves as a local business in the narrative."
+    }
+  ]
+}

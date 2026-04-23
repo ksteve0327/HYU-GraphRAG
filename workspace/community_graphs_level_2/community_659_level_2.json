@@ -1,0 +1,83 @@
+{
+  "community": 659,
+  "level": 2,
+  "parent": 293,
+  "size": 5,
+  "title": "Winchester Investigation Community",
+  "summary": "The Winchester Investigation Community centers around key entities including the Black Swan Hotel, Sergeant Coventry, and Thor Place, all interconnected through an ongoing investigation and significant events tied to their locations and activities. Notably, the community serves as a junction for detective activities, indicating a complex interrelationship that impacts its overall significance.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "WINCHESTER",
+      "label": "WINCHESTER",
+      "type": "GEO",
+      "degree": 9,
+      "frequency": 12,
+      "description": "Winchester is a historic city situated in Hampshire, England. It serves as a notable location for several significant events and narratives, particularly those involving the famed detective Sherlock Holmes. The city is where the Assizes for the case involving Neil Gibson are held, underscoring its judicial importance. Additionally, Miss Hunter is asked to travel to Winchester for a job, indicating its relevance as a center for employment and assistance.\n\nGeographically, Winchester is located ap..."
+    },
+    {
+      "id": "SERGEANT COVENTRY",
+      "label": "SERGEANT COVENTRY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Sergeant Coventry is a local police officer based in Winchester, recognized for his role in investigating an ongoing affair. He is characterized as knowledgeable, which contributes to his reputation within the community. However, his approach is also seen as secretive, suggesting that he may withhold information or insights regarding the investigation. In addition to conducting inquiries, Sergeant Coventry serves as a guide in the case, helping to navigate the complexities of the investigation ..."
+    },
+    {
+      "id": "THOR PLACE",
+      "label": "THOR PLACE",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Thor Place is the Hampshire estate owned by Mr. Neil Gibson, which has become a focal point in an ongoing investigation. This grand estate is characterized by its distinct architectural styles and notable grounds, both of which hold relevance to the case being explored. As the investigation progresses, important developments are anticipated to unfold at this location.\n\nThe narrative surrounding Thor Place deepens as it serves as the destination for renowned detective Sherlock Holmes and his com..."
+    },
+    {
+      "id": "BLACK SWAN HOTEL",
+      "label": "BLACK SWAN HOTEL",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Black Swan Hotel is an establishment in Winchester that is the location for a meeting mentioned in the telegram sent to Holmes."
+    },
+    {
+      "id": "BLACK SWAN",
+      "label": "BLACK SWAN",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Black Swan is a reputed inn located in the High Street of Winchester, providing accommodations and meals."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WINCHESTER",
+      "target": "BLACK SWAN HOTEL",
+      "weight": 8.0,
+      "description": "The Black Swan Hotel is located in Winchester, where the crucial meeting is set to take place"
+    },
+    {
+      "source": "WINCHESTER",
+      "target": "BLACK SWAN",
+      "weight": 7.0,
+      "description": "The Black Swan is an inn located in Winchester where the young lady seeks help."
+    },
+    {
+      "source": "SERGEANT COVENTRY",
+      "target": "WINCHESTER",
+      "weight": 6.0,
+      "description": "Sergeant Coventry is a police authority in Winchester investigating a case"
+    },
+    {
+      "source": "SERGEANT COVENTRY",
+      "target": "THOR PLACE",
+      "weight": 5.0,
+      "description": "Sergeant Coventry provides insights regarding the case that occurred at Thor Place"
+    },
+    {
+      "source": "WINCHESTER",
+      "target": "THOR PLACE",
+      "weight": 5.0,
+      "description": "The journey from Winchester to Thor Place signifies a progression in the investigation led by Holmes"
+    }
+  ]
+}

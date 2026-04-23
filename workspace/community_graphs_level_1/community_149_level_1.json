@@ -1,0 +1,111 @@
+{
+  "community": 149,
+  "level": 1,
+  "parent": 12,
+  "size": 7,
+  "title": "Count Sylvius and the Intrigue of the Crown Diamond",
+  "summary": "The community consists of notable characters embroiled in criminal activity surrounding the Crown diamond, with Count Sylvius as the central figure. Relationships between Count Sylvius, Sherlock Holmes, Merton, and the Crown diamond highlight the tension and complexity of their interactions as they navigate a web of deceit and danger. The unfolding narrative involves themes of loyalty, conflict, and the pursuit of justice amidst criminal undertones.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COUNT SYLVIUS",
+      "label": "COUNT SYLVIUS",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 4,
+      "description": "Count Sylvius is a complex character characterized by cunning and calculation, prominently involved in schemes centered around a valuable diamond. He is depicted as a master criminal entangled in the nefarious case of the Crown diamond, showcasing not only his manipulative intelligence but also his history of questionable actions, suggesting a dark past filled with deceit. \n\nThroughout his interactions, Count Sylvius reveals a menacing and violent demeanor, particularly during confrontations wi..."
+    },
+    {
+      "id": "SAM MERTON",
+      "label": "SAM MERTON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 4,
+      "description": "Sam Merton is a multifaceted character typically associated with the underworld, prominently linked to criminal activities alongside Count Sylvius. He is portrayed as a prize-fighter, a heavily built young man described as having a stubborn demeanor, indicating a rugged and tough exterior. Merton's involvement with the criminal elements is underscored by his role as a loyal but not particularly clever accomplice to Sylvius, with Watson expressing concern regarding Merton's intentions towards Ho..."
+    },
+    {
+      "id": "CROWN DIAMOND",
+      "label": "CROWN DIAMOND",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 3,
+      "description": "The Crown diamond is a pivotal object within the narrative, deeply intertwined with the events surrounding Count Sylvius, Sherlock Holmes, and the character Sam Merton. Count Sylvius is notably involved with the Crown diamond, which Holmes is actively seeking information about, indicating its significance in the investigation. This diamond serves as the focal point for a confrontation involving these key characters, symbolizing a criminal negotiation that underlines the tension in the plot. \n\nF..."
+    },
+    {
+      "id": "MERTON",
+      "label": "MERTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Merton is a companion of Holmes and seems anxious about the consequences of their situation regarding a valuable stone."
+    },
+    {
+      "id": "WHITEHALL",
+      "label": "WHITEHALL",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Whitehall is a prominent street located in London, well-known for its close association with various government offices and its historical significance. It is situated near Charles Street, an area recognized for its heavy traffic, making access to Whitehall particularly busy and often congested. The street plays a crucial role in the administration of the United Kingdom, housing significant governmental establishments, including those relevant to the fictional character Mycroft Holmes, who is k..."
+    },
+    {
+      "id": "BLYMER ESTATE",
+      "label": "BLYMER ESTATE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Blymer estate was left to Count Sylvius by Mrs. Harold and is described as having been gambled away."
+    },
+    {
+      "id": "AMSTERDAM",
+      "label": "AMSTERDAM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Amsterdam is mentioned as a potential destination for the stone after it is moved out of England."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COUNT SYLVIUS",
+      "target": "CROWN DIAMOND",
+      "weight": 17.0,
+      "description": "Count Sylvius plays a pivotal role in the history and current situation surrounding the Crown diamond. His involvement is twofold: he is both a key figure in the diamond's present location and significance, and he is also implicated in the theft or possession of the diamond. This duality places Count Sylvius at the center of a complex narrative concerning the Crown diamond, suggesting his actions and motivations are critical to understanding the ongoing conflict associated with this valuable ge..."
+    },
+    {
+      "source": "COUNT SYLVIUS",
+      "target": "SAM MERTON",
+      "weight": 7.0,
+      "description": "Count Sylvius involves Sam Merton in the criminal activities surrounding the Crown diamond, indicating their partnership"
+    },
+    {
+      "source": "COUNT SYLVIUS",
+      "target": "MERTON",
+      "weight": 7.0,
+      "description": "Count Sylvius and Merton are partners in planning deception regarding the stone to mislead Holmes."
+    },
+    {
+      "source": "COUNT SYLVIUS",
+      "target": "AMSTERDAM",
+      "weight": 7.0,
+      "description": "Count Sylvius plans to move the stone to Amsterdam, indicating its importance in his plans."
+    },
+    {
+      "source": "COUNT SYLVIUS",
+      "target": "BLYMER ESTATE",
+      "weight": 5.0,
+      "description": "Count Sylvius formerly owned the Blymer estate, which he gambled away"
+    },
+    {
+      "source": "COUNT SYLVIUS",
+      "target": "WHITEHALL",
+      "weight": 5.0,
+      "description": "Count Sylvius refers to the stone being concealed within his lodgings in Whitehall."
+    },
+    {
+      "source": "SAM MERTON",
+      "target": "CROWN DIAMOND",
+      "weight": 4.0,
+      "description": "Sam Merton is indirectly involved with the Crown diamond through his association with Count Sylvius"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 512,
+  "level": 2,
+  "parent": 194,
+  "size": 5,
+  "title": "Lodge and West Gilmerton Community Dynamics",
+  "summary": "This community report investigates the interconnected entities of the Lodge, Old Man Crabbe, Stylestown, Brother Morris, and West Gilmerton General Mining Company. The relationships among these entities reveal underlying tensions related to loyalty, local governance, and the adverse effects of corporate influence on smaller community members, particularly amid ongoing disputes.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LODGE",
+      "label": "LODGE",
+      "type": "ORG",
+      "degree": 12,
+      "frequency": 1,
+      "description": "The lodge is a detached building in the garden that contains two men; it is central to the mystery surrounding Godfrey."
+    },
+    {
+      "id": "BROTHER MORRIS",
+      "label": "BROTHER MORRIS",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Brother Morris is a member of a local lodge who voices significant concerns regarding the operations and influence of both the organization itself and larger entities within the community. He has noted the \"heavy hand\" of the lodge, highlighting the need for caution, particularly in actions associated with James Stanger, suggesting that he perceives potential risks or repercussions for the lodge members involved in such decisions.\n\nAdditionally, Brother Morris expresses worries about the impact..."
+    },
+    {
+      "id": "WEST GILMERTON GENERAL MINING COMPANY",
+      "label": "WEST GILMERTON GENERAL MINING COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The West Gilmerton General Mining Company has acquired several mines in the area that were previously owned by smaller operators."
+    },
+    {
+      "id": "STYLESTOWN",
+      "label": "STYLESTOWN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Stylestown is a location mentioned in connection with a shooting incident involving lodge members."
+    },
+    {
+      "id": "OLD MAN CRABBE",
+      "label": "OLD MAN CRABBE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Old man Crabbe is the person whose shooting is contested by members of the lodge, leading to a dispute over head money for the incident."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BROTHER MORRIS",
+      "target": "LODGE",
+      "weight": 8.0,
+      "description": "Brother Morris is a respected figure within the lodge, known for his active involvement and influence on its direction and decisions. He plays an essential role in voicing concerns and advocating for the community's interests, particularly regarding the impact of larger companies on the local economy. His insights reflect a deep commitment to balancing the lodge's goals with the well-being of the local community, highlighting the importance of maintaining economic stability and support for loca..."
+    },
+    {
+      "source": "BROTHER MORRIS",
+      "target": "WEST GILMERTON GENERAL MINING COMPANY",
+      "weight": 6.0,
+      "description": "Brother Morris critiques the effects of the West Gilmerton General Mining Company's acquisition of local mines on the community."
+    },
+    {
+      "source": "LODGE",
+      "target": "OLD MAN CRABBE",
+      "weight": 5.0,
+      "description": "The lodge is involved in a dispute regarding the head money for the shooting of old man Crabbe, indicating their interest in the incident"
+    },
+    {
+      "source": "LODGE",
+      "target": "STYLESTOWN",
+      "weight": 1.0,
+      "description": "Stylestown is the location associated with the lodge-related incident of the shooting of old man Crabbe"
+    }
+  ]
+}

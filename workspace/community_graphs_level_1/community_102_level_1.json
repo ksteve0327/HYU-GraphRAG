@@ -1,0 +1,153 @@
+{
+  "community": 102,
+  "level": 1,
+  "parent": 4,
+  "size": 10,
+  "title": "Professor Moriarty and the Criminal Underworld",
+  "summary": "This community centers around the notorious figure of Professor Moriarty, whose influence permeates the criminal network in London, as well as the historical implications of other entities such as the Scandinavia Royal Family and the French Republic that intersect with his criminal activities. The community encompasses various relationships with individuals and organizations that highlight the complexities of crime and art.",
+  "rank": 9.0,
+  "nodes": [
+    {
+      "id": "PROFESSOR MORIARTY",
+      "label": "PROFESSOR MORIARTY",
+      "type": "PERSON",
+      "degree": 15,
+      "frequency": 9,
+      "description": "Professor Moriarty is a prominent antagonist in the Sherlock Holmes series, characterized as a clever and formidable criminal mastermind based in London. He is known for his exceptional intelligence and the ability to orchestrate intricate criminal activities without detection, making him a significant threat to Sherlock Holmes. As a powerful figure associated with a criminal organization, Moriarty represents a substantial danger, not only to Holmes but also to society at large.\n\nMoriarty's rep..."
+    },
+    {
+      "id": "BIRLSTONE MYSTERY",
+      "label": "BIRLSTONE MYSTERY",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Birlstone Mystery refers to an investigation involving a murder or crime that is being explored in the narrative, with clues supposedly connected to the painting by Greuze."
+    },
+    {
+      "id": "JEAN BAPTISTE GREUZE",
+      "label": "JEAN BAPTISTE GREUZE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Jean Baptiste Greuze was a prominent French artist who thrived between 1750 and 1800, earning considerable acclaim for his contributions to the art world. He is recognized for his ability to capture emotion and character in his works, which garnered high regard from his contemporaries. Greuze's paintings often featured themes of domesticity and moral virtue, which resonated deeply with the sentiments of his time. His artistry was discussed by notable figures, including Holmes, who analyzed his ..."
+    },
+    {
+      "id": "SCANDINAVIA ROYAL FAMILY",
+      "label": "SCANDINAVIA ROYAL FAMILY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The royal family of Scandinavia is an institution that Sherlock Holmes has assisted in criminal matters."
+    },
+    {
+      "id": "FRENCH REPUBLIC",
+      "label": "FRENCH REPUBLIC",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The French Republic is a government that Sherlock Holmes has helped in solving criminal cases."
+    },
+    {
+      "id": "MONDAY",
+      "label": "MONDAY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An upcoming date when Holmes plans to capture Professor Moriarty and his criminal gang."
+    },
+    {
+      "id": "MATHEMATICS",
+      "label": "MATHEMATICS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mathematics refers to the academic field in which Professor Moriarty excelled, particularly noted for writing a treatise on the Binomial Theorem."
+    },
+    {
+      "id": "CRIMINAL TRIAL",
+      "label": "CRIMINAL TRIAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The greatest criminal trial of the century is scheduled to occur, focusing on the crimes committed by Professor Moriarty and his gang."
+    },
+    {
+      "id": "GANG",
+      "label": "GANG",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Moriarty's gang consists of principal members involved in various criminal activities and implicated in over forty mysteries."
+    },
+    {
+      "id": "JONATHAN WILD",
+      "label": "JONATHAN WILD",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Jonathan Wild was a historical figure and master criminal in the 18th century, known for orchestrating criminal activities in London."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CRIMINAL TRIAL",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 9.0,
+      "description": "Moriarty will be the central figure in the greatest criminal trial of the century, held due to his illegal activities."
+    },
+    {
+      "source": "JEAN BAPTISTE GREUZE",
+      "target": "BIRLSTONE MYSTERY",
+      "weight": 8.0,
+      "description": "The painting by Jean Baptiste Greuze is indicated to be central to the investigation of the Birlstone Mystery, suggesting a direct connection to the crime being explored"
+    },
+    {
+      "source": "PROFESSOR MORIARTY",
+      "target": "BIRLSTONE MYSTERY",
+      "weight": 7.0,
+      "description": "Professor Moriarty is implicated as part of the ongoing investigation surrounding the Birlstone Mystery due to his wealth and criminal associations"
+    },
+    {
+      "source": "PROFESSOR MORIARTY",
+      "target": "JEAN BAPTISTE GREUZE",
+      "weight": 6.0,
+      "description": "The connection between Professor Moriarty and the painting by Greuze suggests Moriarty's wealth may be linked to art-related activities or illegal earnings"
+    },
+    {
+      "source": "JONATHAN WILD",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 5.0,
+      "description": "Jonathan Wild is referenced as a historical figure whose criminal organization might have inspired or foreshadowed the methods used by Professor Moriarty"
+    },
+    {
+      "source": "SCANDINAVIA ROYAL FAMILY",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 3.0,
+      "description": "Sherlock Holmes has been involved in cases related to the royal family of Scandinavia, which may have been affected by Moriarty's criminal activities."
+    },
+    {
+      "source": "FRENCH REPUBLIC",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 3.0,
+      "description": "Moriarty's criminal activities may have implications for cases that Sherlock Holmes has solved for the French Republic, linking him to international crime."
+    },
+    {
+      "source": "PROFESSOR MORIARTY",
+      "target": "MONDAY",
+      "weight": 1.0,
+      "description": "It is on Monday that Holmes plans to apprehend Moriarty, making it a significant date related to his criminal activities."
+    },
+    {
+      "source": "PROFESSOR MORIARTY",
+      "target": "MATHEMATICS",
+      "weight": 1.0,
+      "description": "Moriarty's background in mathematics is crucial to his strategic planning and organization of crimes, demonstrating the overlap between his intellectual talents and criminal pursuits."
+    },
+    {
+      "source": "GANG",
+      "target": "PROFESSOR MORIARTY",
+      "weight": 1.0,
+      "description": "Professor Moriarty leads his gang, which is implicated in serious crimes and is central to the upcoming legal proceedings."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 248 - Musgrave Family and Hurlstone Estate</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 248 - Musgrave Family and Hurlstone Estate</h1>
+    <div class="meta">Level 1 · Community 248 · Original size 14 · Rendered nodes 14 · Rendered edges 18 · Rank 7.50</div>
+    <p class="summary">The community centers around the Musgrave family, particularly Reginald Musgrave and their ancestral estate, Hurlstone. Key relationships link characters like Brunton, the disgraced butler, and crucial locations such as the Unnamed House, all intertwined with mysteries and investigations led by Sherlock Holmes.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 248, "level": 1, "parent": 28, "size": 14, "title": "Musgrave Family and Hurlstone Estate", "summary": "The community centers around the Musgrave family, particularly Reginald Musgrave and their ancestral estate, Hurlstone. Key relationships link characters like Brunton, the disgraced butler, and crucial locations such as the Unnamed House, all intertwined with mysteries and investigations led by Sherlock Holmes.", "rank": 7.5, "nodes": [{"id": "BRUNTON", "label": "BRUNTON", "type": "PERSON", "degree": 20, "frequency": 7, "description": "Brunton is a key character in the narrative surrounding the Musgrave family and their enigmatic rituals. Serving as the family's butler, he is portrayed as intelligent and charming, with a reputation reminiscent of a Don Juan, which adds complexity to his personality. His connection to the Musgrave Ritual, a mysterious and historically significant event, raises suspicions about his involvement in the unfolding drama within the household.\n\nDespite his charm and competence, Brunton faced disgrace..."}, {"id": "REGINALD MUSGRAVE", "label": "REGINALD MUSGRAVE", "type": "PERSON", "degree": 11, "frequency": 3, "description": "Reginald Musgrave is a bachelor hailing from an aristocratic family, responsible for managing the Hurlstone estates. He employs a considerable staff of servants at his residence, Hurlstone, indicating the level of affluence and the significance of his family lineage. Recently, Musgrave has sought the assistance of the renowned detective Sherlock Holmes due to a series of peculiar occurrences at his estate, suggesting a sense of concern about these strange happenings. Furthermore, he is describe..."}, {"id": "HURLSTONE", "label": "HURLSTONE", "type": "GEO", "degree": 9, "frequency": 3, "description": "Hurlstone is a historic and renowned estate associated with the Musgrave family, serving as the setting for a significant investigation. This old building is characterized by its sprawling architecture and pastoral surroundings, reflecting the grandeur of its family legacy. Currently, it is managed by Reginald Musgrave, who resides there and oversees a dedicated staff, which includes a butler and several maids, contributing to the estate's maintenance and operation.\n\nThe significance of Hurlsto..."}, {"id": "SERVANTS", "label": "SERVANTS", "type": "PERSON", "degree": 7, "frequency": 2, "description": "The servants play an essential role in Holmes's residence, where they assist with matters related to visitors and household management. This group includes various staff members such as butlers, footmen, and maidservants, who are responsible for ensuring the smooth operation of the household. These servants are integral to maintaining daily tasks and accommodating the needs of both residents and guests.\n\nAt High Gable, the staff's responsibilities extend beyond routine duties; they are deeply e..."}, {"id": "BUREAU", "label": "BUREAU", "type": "GEO", "degree": 6, "frequency": 3, "description": "The bureau is a significant piece of furniture that appears in multiple contexts related to Mr. Musgrave's house and the narrator’s room. In the investigation of a murder, it plays a crucial role, serving as a location where key evidence may be found. Specifically, the bureau features both open drawers and a locked cupboard, suggesting that it holds important items that are relevant to the case.\n\nIn Mr. Musgrave's house, the bureau is particularly notable for containing family documents. The ch..."}, {"id": "JANET TREGELLIS", "label": "JANET TREGELLIS", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Janet Tregellis is the daughter of the head game-keeper and has recently taken the interest of Brunton."}, {"id": "LIBRARY", "label": "LIBRARY", "type": "GEO", "degree": 3, "frequency": 1, "description": "The library is part of Hurlstone where Brunton was found seated with a slip of paper resembling a map."}, {"id": "UNNAMED HOUSE", "label": "UNNAMED HOUSE", "type": "GEO", "degree": 2, "frequency": 2, "description": "The \"UNNAMED HOUSE\" serves as a critical setting marked by significant tension and negotiation, particularly highlighted during a pivotal confrontation. This house is not only a location for intense interactions but also possesses a darker history, as it contains the cellar where the body of Brunton was discovered. The dual role of the house as a site for both crucial exchanges and a burial ground contributes to its ominous atmosphere, underpinning the narrative with themes of conflict and myst..."}, {"id": "DISGRACE", "label": "DISGRACE", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The state of disrepute that Brunton finds himself in due to his actions concerning the family documents."}, {"id": "MUSGRAVE HOUSE", "label": "MUSGRAVE HOUSE", "type": "GEO", "degree": 1, "frequency": 1, "description": "Musgrave House is the residence connected to the Musgrave family and the location where the mysteries are investigated."}, {"id": "THE RITUAL", "label": "THE RITUAL", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The ritual refers to the context of the measurements which must fulfill certain conditions related to the old elm tree."}, {"id": "THE DOGCART", "label": "THE DOGCART", "type": "GEO", "degree": 1, "frequency": 1, "description": "The dogcart is the vehicle used by Reginald Musgrave and Watson to arrive at the location of the old elm."}, {"id": "TRIGONOMETRY", "label": "TRIGONOMETRY", "type": "EVENT", "degree": 1, "frequency": 1, "description": "The mention of trigonometry relates to the mathematical calculations performed by Reginald Musgrave to ascertain the height of the old elm tree."}, {"id": "MISSING BUTLER", "label": "MISSING BUTLER", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Brunton is referred to as the missing butler, representing the central mystery of the narrative regarding his fate."}], "edges": [{"source": "REGINALD MUSGRAVE", "target": "HURLSTONE", "weight": 13.0, "description": "Reginald Musgrave is the manager and resident of the Hurlstone estate, a property notable for its historical significance. Recently, Hurlstone has been the site of unusual occurrences, adding a layer of intrigue to its storied past. As the manager, Musgrave oversees the operations of the estate, ensuring its preservation and functionality. His role not only involves management duties but also places him at the center of the estate's recent strange events, which have garnered attention and inter..."}, {"source": "REGINALD MUSGRAVE", "target": "BRUNTON", "weight": 12.0, "description": "Reginald Musgrave is the employer of Brunton, who serves as a butler at Hurlstone. Their professional relationship is marked by effective communication, as evidenced by Brunton's inquiry to Reginald regarding the height of a tree. This interaction suggests that they collaborate or engage in discussions about matters pertinent to their responsibilities at Hurlstone, highlighting the dynamics of their working relationship."}, {"source": "BRUNTON", "target": "DISGRACE", "weight": 9.0, "description": "Brunton's actions related to family documents directly caused his disgrace in front of Mr. Musgrave"}, {"source": "REGINALD MUSGRAVE", "target": "LIBRARY", "weight": 8.0, "description": "Reginald Musgrave discovered Brunton in the library of Hurlstone while seeking his novel."}, {"source": "BRUNTON", "target": "UNNAMED HOUSE", "weight": 8.0, "description": "Brunton worked in the unnamed house as a butler and his death occurred within its premises"}, {"source": "BRUNTON", "target": "SERVANTS", "weight": 8.0, "description": "Brunton, the butler, plays a crucial role among the servants, being the longest-serving and a key figure in household management."}, {"source": "BRUNTON", "target": "HURLSTONE", "weight": 8.0, "description": "Brunton serves as the butler of Hurlstone, maintaining its household affairs."}, {"source": "BRUNTON", "target": "JANET TREGELLIS", "weight": 7.0, "description": "Brunton is romantically involved with Janet Tregellis after ending his engagement with Rachel Howells."}, {"source": "REGINALD MUSGRAVE", "target": "SERVANTS", "weight": 7.0, "description": "Reginald Musgrave oversees the employment and management of the servants at Hurlstone."}, {"source": "BRUNTON", "target": "BUREAU", "weight": 7.0, "description": "Brunton accessed the bureau to take out family documents, which led to his findings being scrutinized"}, {"source": "REGINALD MUSGRAVE", "target": "THE DOGCART", "weight": 4.0, "description": "Reginald Musgrave used the dogcart to travel to the location where the old elm's measurements were taken."}, {"source": "JANET TREGELLIS", "target": "HURLSTONE", "weight": 4.0, "description": "Janet Tregellis is connected to Hurlstone as the daughter of the head game-keeper, involved with Brunton."}, {"source": "TRIGONOMETRY", "target": "REGINALD MUSGRAVE", "weight": 1.0, "description": "Reginald Musgrave applied trigonometry to his measurements to determine the height of the old elm."}, {"source": "JANET TREGELLIS", "target": "SERVANTS", "weight": 1.0, "description": "Janet Tregellis is also part of the domestic staff at Hurlstone, positioned uniquely as the daughter of the head game-keeper."}, {"source": "REGINALD MUSGRAVE", "target": "THE RITUAL", "weight": 1.0, "description": "Reginald Musgrave's actions during the measurements are tied to fulfilling the conditions mentioned in the ritual."}, {"source": "HURLSTONE", "target": "MUSGRAVE HOUSE", "weight": 1.0, "description": "Hurlstone is the location of Musgrave House, which holds historical significance and is central to the unfolding mystery"}, {"source": "BRUNTON", "target": "LIBRARY", "weight": 1.0, "description": "Brunton was found by Reginald Musgrave in the library where he appeared to be studying a slip of paper."}, {"source": "MISSING BUTLER", "target": "BRUNTON", "weight": 1.0, "description": "Brunton, as the missing butler, is central to the mystery that unfolds throughout the narrative"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

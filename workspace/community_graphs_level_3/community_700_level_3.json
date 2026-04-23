@@ -1,0 +1,35 @@
+{
+  "community": 700,
+  "level": 3,
+  "parent": 478,
+  "size": 2,
+  "title": "Mormon Church and Polygamy Dynamics",
+  "summary": "The community centers around the Mormon Church, known for its controversial practice of polygamy. The relationship between the church and polygamy highlights social and personal tensions that affect members and the broader society. The church’s position on polygamy can influence perceptions and behaviors connected to marriage dynamics within this community.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MORMON",
+      "label": "MORMON",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Mormon Church is a religious group in Utah; John Ferrier opposes his daughter's potential marriage to a member."
+    },
+    {
+      "id": "POLYGAMY",
+      "label": "POLYGAMY",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Polygamy is a controversial practice concerning marriage dynamics referenced in the context of Mormon beliefs."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORMON",
+      "target": "POLYGAMY",
+      "weight": 1.0,
+      "description": "The Mormon Church practices polygamy, leading to social and personal tensions in the community"
+    }
+  ]
+}

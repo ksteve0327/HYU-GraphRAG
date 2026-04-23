@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MISS HATTY DORAN">
+      <data key="d0">MISS HATTY DORAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Hatty Doran is described as the bride of Lord St. Simon who disappeared, and whose character and background are being investigated by Holmes.</data>
+    </node>
+    <node id="SAN FRANCISCO">
+      <data key="d0">SAN FRANCISCO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">San Francisco is a vibrant city in California that serves as a significant backdrop for various personal relationships and events involving key characters. Notably, it is the location where Lord St. Simon and Miss Hatty Doran first met, marking the beginning of their relationship. Additionally, San Francisco is the residence of Aloysius Doran, further connecting the Doran family to the city's social fabric.
+
+The city also plays a pivotal role in the life of Mrs. Moulton. It is here that her fat...</data>
+    </node>
+    <node id="PACIFIC SLOPE">
+      <data key="d0">PACIFIC SLOPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Pacific Slope refers to a region associated with significant wealth and mining, where Miss Hatty Doran’s father made his fortune.</data>
+    </node>
+    <edge source="MISS HATTY DORAN" target="SAN FRANCISCO">
+      <data key="d5">5.0</data>
+      <data key="d6">Miss Hatty Doran met Lord St. Simon in San Francisco, which is pivotal to their romantic storyline</data>
+    </edge>
+    <edge source="MISS HATTY DORAN" target="PACIFIC SLOPE">
+      <data key="d5">4.0</data>
+      <data key="d6">Miss Hatty Doran's family wealth came from mining on the Pacific Slope, which shaped her background and her father's significance</data>
+    </edge>
+  </graph>
+</graphml>

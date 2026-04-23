@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Hampshire and the Roylott Family</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 597 · Original size 8 · Nodes 8 · Edges 8</text>
+  <text x="82" y="160" class="summary">The community revolves around Hampshire, notably connected to the Roylott family, which is central to a mystery surrounding Helen Stoner and her stepfather, Dr. Roylott. Key entities such as Berkshire and Surrey provide geographic context, with significant hi...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="879.02" y1="604.37" x2="1247.55" y2="836.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1247.55" y1="836.67" x2="1261.83" y2="534.79" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1247.55" y1="836.67" x2="891.96" y2="1051.36" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1320.62" y1="1210.00" x2="1247.55" y2="836.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1710.00" y1="988.70" x2="1247.55" y2="836.67" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="1247.55" y1="836.67" x2="1604.09" y2="588.57" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="1604.09" y1="588.57" x2="879.02" y2="604.37" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="879.02" y1="604.37" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>DR. ROYLOTT | PERSON | degree 16 | Dr. Grimesby Roylott is a central character in a mystery surrounding the tragic death of a woman at Stoke Moran Manor House. He is the stepfather of Helen Stoner and is depicted as a medical doctor with a troubled past and a reputation for violence. Known for his sinister nature, Dr. Roylott plays a pivotal role in the investigation led by Sherlock Holmes and Dr. Watson. As the owner of one of the chambers where Miss Stoner once resided, Dr. Roylott&#x27;s connection to the case is significant. His....</title><circle cx="1247.55" cy="836.67" r="19.32" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HAMPSHIRE | GEO | degree 5 | Hampshire is a picturesque county in England, renowned for its charming rural landscapes and lovely countryside. It serves as a significant location in various narratives, often highlighted for its idyllic nature and aristocratic associations. This county is particularly noted for being the setting through which trains travel on routes to Winchester, showcasing its accessibility and connection to other regions. Within Hampshire, notable landmarks like the city of Winchester and the fictional r....</title><circle cx="1710.00" cy="988.70" r="16.30" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HELEN STONER | PERSON | degree 3 | Helen Stoner is the visitor who seeks help from Holmes, living with her stepfather, Dr. Roylott.</title><circle cx="879.02" cy="604.37" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SURRY | GEO | degree 3 | Surrey is the county in England where the events of the investigation take place, particularly noted for its picturesque lanes.</title><circle cx="891.96" cy="1051.36" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MAJOR-GENERAL STONER | PERSON | degree 2 | Major-General Stoner is Helen Stoner&#x27;s deceased biological father, previously serving in the Bengal Artillery.</title><circle cx="1604.09" cy="588.57" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BERKSHIRE | GEO | degree 1 | Berkshire is a significant county located in England, recognized for its picturesque landscapes and notable features. The area is known for its recreational activities, particularly fishing, which suggests a rich natural environment that attracts both locals and visitors. In addition to its natural beauty, Berkshire is also associated with equestrian activities, as Sir Robert, a notable figure in the region, is involved with horses, highlighting the county&#x27;s connection to equine pursuits. Geog....</title><circle cx="1320.62" cy="1210.00" r="13.40" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>EIGHT YEARS | EVENT | degree 1 | The time elapsed since Helen&#x27;s mother was killed in a railway accident, marking a significant point in their family history.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SISTER OF MISS STONER | PERSON | degree 1 | The sister of Miss Stoner is the deceased whose mysterious death is under investigation by Holmes and Watson.</title><circle cx="1261.83" cy="534.79" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1271.87" y="840.67" class="label">DR. ROYLOTT</text><text x="1731.30" y="992.70" class="label">HAMPSHIRE</text><text x="897.42" y="608.37" class="label">HELEN STONER</text><text x="910.36" y="1055.36" class="label">SURRY</text><text x="1339.02" y="1214.00" class="label">BERKSHIRE</text></g>
+</svg>

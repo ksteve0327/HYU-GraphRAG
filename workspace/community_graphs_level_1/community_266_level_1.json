@@ -1,0 +1,181 @@
+{
+  "community": 266,
+  "level": 1,
+  "parent": 30,
+  "size": 12,
+  "title": "Maberley Family and Their Connections",
+  "summary": "The community focuses on the Maberley family, particularly the figures of Douglas Maberley, Mary Maberley, and Isadora Klein, intertwined within a dramatic narrative of love, loss, and mysteries revolving around their relationships and social status in London.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MARY MABERLEY",
+      "label": "MARY MABERLEY",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Mary Maberley is a character reaching out to Sherlock Holmes for advice regarding strange incidents at her house."
+    },
+    {
+      "id": "DOUGLAS MABERLEY",
+      "label": "DOUGLAS MABERLEY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Douglas Maberley is depicted as a notable figure in London, recognized not only for his striking appearance but also for his romantic connection with Isadora Klein, one of the main protagonists. He is characterized as one of her former lovers, indicating a relationship that transcended mere adventure, suggesting deeper emotional ties and a more serious commitment.\n\nMaberley's background includes being the son of Mary Maberley, adding a familial dimension to his character. His professional life ..."
+    },
+    {
+      "id": "THE THREE GABLES",
+      "label": "THE THREE GABLES",
+      "type": "GEO",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The Three Gables is a house located in Harrow Weald, owned by Mrs. Mary Maberley. This residence has become a focal point of an investigation, drawing the attention of Sherlock Holmes. Mrs. Maberley sought Holmes's assistance regarding concerns tied to her property, indicating that there may be significant issues or events stemming from her ownership of the house. The Three Gables, therefore, serves not only as her residence but also as a central element in the unfolding mystery that involves M..."
+    },
+    {
+      "id": "ISADORA KLEIN",
+      "label": "ISADORA KLEIN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Isadora Klein is a celebrated beauty and widow of a sugar king, known for her adventurous life and relationships."
+    },
+    {
+      "id": "GROSVENOR SQUARE",
+      "label": "GROSVENOR SQUARE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Grosvenor Square is a prominent location situated in central London. It serves as a significant site where Holmes intends to confront Isadora Klein, indicating its relevance in a narrative involving tension and strategic encounters. Additionally, Grosvenor Square is connected to an inquiry concerning a furniture van, which is intertwined with the unfolding events related to a wedding. This dual mention highlights the square's importance not only as a backdrop for key confrontations but also as ..."
+    },
+    {
+      "id": "HARROW WEALD",
+      "label": "HARROW WEALD",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Harrow Weald is a significant location involved in the discussions surrounding a particular case characterized by criminal activities and investigations. It serves as a focal point for the characters as they examine various aspects of the case. Additionally, the esteemed detective, Holmes, indicates that he must travel to Harrow Weald in connection with this case, underscoring its importance in his investigative efforts. The location stands out as a central element in the narrative, linking the..."
+    },
+    {
+      "id": "MORTIMER MABERLEY",
+      "label": "MORTIMER MABERLEY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mortimer Maberley is the late husband of Mary Maberley and was once a client of Sherlock Holmes."
+    },
+    {
+      "id": "SUTRO",
+      "label": "SUTRO",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 2,
+      "description": "SUTRO is a lawyer who has taken on significant roles in various legal matters. One of his clients is Mary Maberley, for whom he provides legal counsel regarding a peculiar real estate agreement she is contemplating. His expertise and advice are crucial as Mary navigates the complexities of this agreement, ensuring she makes informed decisions.\n\nIn addition to his work with Mary, SUTRO is also representing a client involved in a burglary case. This further showcases his versatility and proficien..."
+    },
+    {
+      "id": "PNEUMONIA",
+      "label": "PNEUMONIA",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Pneumonia is the illness that caused the death of Douglas Maberley."
+    },
+    {
+      "id": "HOUSE AGENT",
+      "label": "HOUSE AGENT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The house agent is a character that approached Mary Maberley proposing to buy her house and furniture."
+    },
+    {
+      "id": "PERNAMBUCO",
+      "label": "PERNAMBUCO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Pernambuco is a region in Brazil known for its historical significance and connection to Isadora Klein's ancestry."
+    },
+    {
+      "id": "YOUNG DUKE OF LOMOND",
+      "label": "YOUNG DUKE OF LOMOND",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The young Duke of Lomond is mentioned as the prospective husband of the protagonist, indicating a significant social presence despite the age difference."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MARY MABERLEY",
+      "target": "THE THREE GABLES",
+      "weight": 9.0,
+      "description": "Mary Maberley lives at The Three Gables, the site of strange incidents"
+    },
+    {
+      "source": "MARY MABERLEY",
+      "target": "MORTIMER MABERLEY",
+      "weight": 8.0,
+      "description": "Mary Maberley is the wife of Mortimer Maberley, who is now deceased and was a client of Holmes"
+    },
+    {
+      "source": "MARY MABERLEY",
+      "target": "SUTRO",
+      "weight": 8.0,
+      "description": "Mary Maberley seeks legal advice from Mr. Sutro regarding the document presented by the house agent"
+    },
+    {
+      "source": "DOUGLAS MABERLEY",
+      "target": "PNEUMONIA",
+      "weight": 8.0,
+      "description": "Douglas Maberley died due to pneumonia, which had a significant impact on his mother Mary"
+    },
+    {
+      "source": "DOUGLAS MABERLEY",
+      "target": "YOUNG DUKE OF LOMOND",
+      "weight": 8.0,
+      "description": "Douglas Maberley has a romantic relationship with the protagonist, contrasting the proposed marriage to the Duke"
+    },
+    {
+      "source": "DOUGLAS MABERLEY",
+      "target": "MARY MABERLEY",
+      "weight": 6.0,
+      "description": "Douglas Maberley is the son of Mary Maberley, who has passed away"
+    },
+    {
+      "source": "ISADORA KLEIN",
+      "target": "DOUGLAS MABERLEY",
+      "weight": 6.0,
+      "description": "Isadora Klein and Douglas Maberley had an affair, which was more than just a casual relationship, indicating deep emotional involvement."
+    },
+    {
+      "source": "DOUGLAS MABERLEY",
+      "target": "MORTIMER MABERLEY",
+      "weight": 5.0,
+      "description": "Douglas Maberley is the son of Mortimer Maberley, making him the deceased's son"
+    },
+    {
+      "source": "GROSVENOR SQUARE",
+      "target": "ISADORA KLEIN",
+      "weight": 5.0,
+      "description": "Grosvenor Square is the location where Holmes plans to confront Isadora, linking the place to her actions and reputation."
+    },
+    {
+      "source": "HARROW WEALD",
+      "target": "MARY MABERLEY",
+      "weight": 1.0,
+      "description": "Harrow Weald is the location related to Mary Maberley's request for Holmes's assistance"
+    },
+    {
+      "source": "HOUSE AGENT",
+      "target": "MARY MABERLEY",
+      "weight": 1.0,
+      "description": "The house agent approached Mary Maberley with an offer concerning the sale of her house"
+    },
+    {
+      "source": "ISADORA KLEIN",
+      "target": "PERNAMBUCO",
+      "weight": 1.0,
+      "description": "Isadora Klein's heritage from Pernambuco connects her cultural background to her character and actions, illustrating her historical ties."
+    }
+  ]
+}

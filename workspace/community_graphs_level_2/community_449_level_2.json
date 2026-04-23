@@ -1,0 +1,91 @@
+{
+  "community": 449,
+  "level": 2,
+  "parent": 151,
+  "size": 6,
+  "title": "Inspector Bradstreet and Eyford Investigation Network",
+  "summary": "The community involves key entities surrounding the investigation led by Inspector Bradstreet in Eyford, focusing on the disappearance case linked to various geographical locations and social interactions. Critical connections between places such as Paddington, Eyford, and Reading illustrate the logistical and narrative significance of this network.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "EYFORD",
+      "label": "EYFORD",
+      "type": "GEO",
+      "degree": 8,
+      "frequency": 4,
+      "description": "Eyford is a small village located in Berkshire, situated near the border with Oxfordshire. It plays a significant role as a setting within the narrative, where key events transpire, including a late-night meeting and an investigation into a case involving a hydraulic stamping machine. The village is described as being ten miles away from the primary location of the story, indicating its proximity while emphasizing its distinct identity as a separate entity within the Berkshire area. Overall, Ey..."
+    },
+    {
+      "id": "TRAIN",
+      "label": "TRAIN",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 8,
+      "description": "The entity \"TRAIN\" is intricately woven into the narrative surrounding a mysterious investigation led by Holmes. In this context, the train symbolizes both movement and connection, facilitating significant developments in the storyline. \n\nFirstly, the passage of a train is crucial to the investigation, impacting Holmes's deductive reasoning as he uncovers the mystery. The journey it represents is particularly notable as it transports characters from Reading to Eyford, marking a pivotal shift in..."
+    },
+    {
+      "id": "INSPECTOR BRADSTREET",
+      "label": "INSPECTOR BRADSTREET",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 3,
+      "description": "Inspector Bradstreet is a police inspector from B Division at Scotland Yard, known for his active involvement in high-profile investigations. He plays a significant role in the case concerning Neville St. Clair, a central figure in the narrative that involves various criminal elements. As a trusted officer, Inspector Bradstreet collaborates with the renowned detective Sherlock Holmes and the story's narrator to unravel the complexities surrounding St. Clair's situation. \n\nIn addition to his wor..."
+    },
+    {
+      "id": "PADDINGTON",
+      "label": "PADDINGTON",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 3,
+      "description": "Paddington is a notable district located in London, recognized for its various facilities and transport links. Within this district, the narrator notably acquired a medical practice, establishing a professional presence in the community.\n\nIn addition to its status as a district, Paddington encompasses a prominent train station that serves as a critical transport hub within the city. This train station is significant for its connections to various destinations, including Eyford, which is highlig..."
+    },
+    {
+      "id": "OXFORDSHIRE",
+      "label": "OXFORDSHIRE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Oxfordshire is the neighboring county to Berkshire, mentioned in relation to Eyford's location"
+    },
+    {
+      "id": "ORATORY MAP",
+      "label": "ORATORY MAP",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ordnance map is used by Inspector Bradstreet to determine the possible location of the missing person related to Eyford."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PADDINGTON",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "Paddington and Eyford are connected through a railway service that facilitates travel between these two locations. The narrator's journey begins at Paddington station, a major transportation hub in London, from which they take a train to Eyford for a scheduled meeting. This service is vital for individuals such as Mr. Hatherley, who utilizes trains from Paddington station to reach Eyford. The reliable train connections from Paddington provide essential accessibility for commuters traveling to E..."
+    },
+    {
+      "source": "INSPECTOR BRADSTREET",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "Inspector Bradstreet is involved in investigating events around Eyford related to the missing person case"
+    },
+    {
+      "source": "TRAIN",
+      "target": "EYFORD",
+      "weight": 7.0,
+      "description": "The train serves as the mode of transportation for the characters traveling to Eyford during the investigation"
+    },
+    {
+      "source": "EYFORD",
+      "target": "OXFORDSHIRE",
+      "weight": 5.0,
+      "description": "Eyford is located near the borders of Oxfordshire, linking the two counties"
+    },
+    {
+      "source": "ORATORY MAP",
+      "target": "EYFORD",
+      "weight": 1.0,
+      "description": "The oratory map is connected to the investigation of a potential location in Eyford related to the disappearance case"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NEVILLE ST. CLAIR">
+      <data key="d0">NEVILLE ST. CLAIR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">6</data>
+      <data key="d4">Neville St. Clair is a character intricately linked to a series of mysterious and criminal events, primarily revolving around his puzzling disappearance. He hails from Lee in Kent, where he is portrayed as a gentleman of considerable means who forged connections within the local community. Married to the daughter of a local brewer, Neville is described as a devoted husband and an affectionate father to his two children, known for his temperate habits.
+
+However, the façade of a respectable life ...</data>
+    </node>
+    <node id="BOONE">
+      <data key="d0">BOONE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Boone is a professional beggar who has been charged in connection with the disappearance of Neville St. Clair. His involvement in this case has led to inquiries suggesting potential criminal activity. The circumstances surrounding St. Clair's disappearance have brought Boone under scrutiny, as he has been linked to the incident through various investigative efforts. The nature of Boone's profession as a beggar adds complexity to the case, raising questions about his motives and actions. Overall...</data>
+    </node>
+    <node id="LEE">
+      <data key="d0">LEE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Lee is a geographical location situated in Kent, England. It is notably referenced in connection with Neville St. Clair, a key figure in a mystery investigation. This town is where Neville St. Clair lived and where the incidents surrounding his disappearance unfolded. In the context of this investigation, Sherlock Holmes conducts inquiries in Lee, highlighting its significance in the case.
+
+Moreover, Lee is home to The Cedars, a notable location within this town. The Cedars not only serves as a...</data>
+    </node>
+    <node id="INSPECTOR BARTON">
+      <data key="d0">INSPECTOR BARTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Barton is the police officer who led the investigation into the disappearance of Neville St. Clair</data>
+    </node>
+    <node id="CONSTABLES">
+      <data key="d0">CONSTABLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Constables are police officers who rush up the stairs during the investigation of Neville St. Clair's alleged murder.</data>
+    </node>
+    <node id="CAPITAL AND COUNTIES BANK">
+      <data key="d0">CAPITAL AND COUNTIES BANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Capital and Counties Bank is a financial institution recognized for its role as an agent for the Duke in matters pertaining to payment discussions. Additionally, this bank is associated with an individual named Neville St. Clair, who holds an account there with a credit balance of £220. This dual role as both an agent of the Duke and a banking institution for personal accounts highlights its significance in financial transactions and connections within the context it operates.</data>
+    </node>
+    <node id="CLOTHES">
+      <data key="d0">CLOTHES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Clothes are mentioned as a possible investigative detail, but they do not fit the specified entity types and thus are not included.</data>
+    </node>
+    <node id="BOW STREET CELLS">
+      <data key="d0">BOW STREET CELLS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Bow Street Cells is a detention center where prisoners are held, including Neville St. Clair and Boone.</data>
+    </node>
+    <edge source="NEVILLE ST. CLAIR" target="BOONE">
+      <data key="d5">7.0</data>
+      <data key="d6">Boone is involved in the investigation regarding Neville St. Clair's disappearance</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="INSPECTOR BARTON">
+      <data key="d5">8.0</data>
+      <data key="d6">Inspector Barton is investigating the case related to Neville St. Clair's disappearance</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="BOW STREET CELLS">
+      <data key="d5">8.0</data>
+      <data key="d6">Neville St. Clair was found detained in the Bow Street Cells</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="CONSTABLES">
+      <data key="d5">8.0</data>
+      <data key="d6">Constables rush to apprehend Neville St. Clair, mistaking him for a murderer</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="LEE">
+      <data key="d5">7.0</data>
+      <data key="d6">Neville St. Clair resides in Lee, where significant events related to his disappearance occurred</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="CAPITAL AND COUNTIES BANK">
+      <data key="d5">5.0</data>
+      <data key="d6">Neville St. Clair has a bank account at the Capital and Counties Bank with a significant balance.</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="CLOTHES">
+      <data key="d5">1.0</data>
+      <data key="d6">Neville St. Clair's clothing is relevant to the circumstances of his disappearance and disguise</data>
+    </edge>
+    <edge source="BOONE" target="INSPECTOR BARTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Inspector Barton had Boone arrested for questioning about Neville St. Clair</data>
+    </edge>
+  </graph>
+</graphml>

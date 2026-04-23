@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MANOR HOUSE">
+      <data key="d0">MANOR HOUSE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">16</data>
+      <data key="d3">2</data>
+      <data key="d4">The Manor House is a historically significant residence located in the village of Birlstone. Recently, it was occupied by John Douglas and his wife, marking a new chapter in its long-standing history. The Manor House is not just noteworthy for its architectural charm and regional significance; it also serves as the central location for an ongoing investigation. This investigation is tied to a troubling business that has emerged within its confines, adding a layer of intrigue to the property's n...</data>
+    </node>
+    <node id="TRAGEDY">
+      <data key="d0">TRAGEDY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">5</data>
+      <data key="d4">The term "TRAGEDY" encompasses a series of interconnected events that have caused significant distress and turmoil among the characters involved. At the heart of this tragedy lies the murder of an individual named Douglas, which is described as a terrible incident that has deeply affected those in the vicinity. This tragic event has contributed to a broader atmosphere of grief, influencing the interactions and relationships among the characters as they navigate their new reality.
+
+Additionally,...</data>
+    </node>
+    <node id="CIVIL WAR">
+      <data key="d0">CIVIL WAR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">The Civil War is a pivotal historical event in U.S. history that had profound implications for the nation, particularly following its conclusion in 1865. This conflict, which was fought primarily over the issues of slavery and states' rights, led to significant social and political changes in the United States. Among its consequences was the formation of the Ku Klux Klan by some ex-Confederate soldiers, an organization that emerged as a response to the Reconstruction efforts and aimed to mainta...</data>
+    </node>
+    <node id="NARROW WINDOW">
+      <data key="d0">NARROW WINDOW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The narrow window of the Manor House is crucial in the investigation as it was speculated as a potential escape route for the murderer.</data>
+    </node>
+    <edge source="MANOR HOUSE" target="TRAGEDY">
+      <data key="d5">9.0</data>
+      <data key="d6">The tragedy occurred within the Manor House, making it a central location to understand the events</data>
+    </edge>
+    <edge source="MANOR HOUSE" target="CIVIL WAR">
+      <data key="d5">4.0</data>
+      <data key="d6">The Manor House is connected to the Civil War through historical events related to the concealment of Charles, linking it to significant past occurrences.</data>
+    </edge>
+    <edge source="MANOR HOUSE" target="NARROW WINDOW">
+      <data key="d5">1.0</data>
+      <data key="d6">The narrow window is part of the Manor House's structure and is significant for understanding the circumstances of the murder</data>
+    </edge>
+  </graph>
+</graphml>

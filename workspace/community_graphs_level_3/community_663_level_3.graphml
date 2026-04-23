@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="AFGHANISTAN">
+      <data key="d0">AFGHANISTAN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">6</data>
+      <data key="d3">7</data>
+      <data key="d4">Afghanistan is a significant backdrop in the context of Dr. Watson's character development and past experiences. The country is highlighted as a setting where Watson was involved in rough-and-tumble work, which reflects his military background and contributes to his character's depth. 
+
+Throughout the narrative, Afghanistan serves as a point of conversation and connection, showcasing the origins of Dr. Watson prior to his arrival in London. The mention of Afghanistan indicates that Watson's pas...</data>
+    </node>
+    <node id="COLONEL HAYTER">
+      <data key="d0">COLONEL HAYTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Colonel Hayter is a former military officer and a friend of the narrator who offers hospitality to Sherlock Holmes and the narrator at his house in Reigate.</data>
+    </node>
+    <node id="ENGLISH ARMY DOCTOR">
+      <data key="d0">ENGLISH ARMY DOCTOR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An English army doctor is referenced in the text, characterized by having undergone hardship and sickness, presumably while serving in the tropics.</data>
+    </node>
+    <node id="REIGATE">
+      <data key="d0">REIGATE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Reigate is a town in Surrey, England where Colonel Hayter lives and where Holmes and the narrator visit.</data>
+    </node>
+    <edge source="AFGHANISTAN" target="COLONEL HAYTER">
+      <data key="d5">6.0</data>
+      <data key="d6">Colonel Hayter served in Afghanistan, where he and the narrator developed their friendship</data>
+    </edge>
+    <edge source="AFGHANISTAN" target="ENGLISH ARMY DOCTOR">
+      <data key="d5">1.0</data>
+      <data key="d6">The English army doctor is connected to Afghanistan as the place where he presumably faced hardships and received an injury</data>
+    </edge>
+    <edge source="COLONEL HAYTER" target="REIGATE">
+      <data key="d5">1.0</data>
+      <data key="d6">Colonel Hayter lives in Reigate and invites Holmes there</data>
+    </edge>
+  </graph>
+</graphml>

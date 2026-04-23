@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WINDOW">
+      <data key="d0">WINDOW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">19</data>
+      <data key="d3">11</data>
+      <data key="d4">The "WINDOW" serves as a pivotal element within various narratives, playing crucial roles in mystery, observation, and escape. This long, diamond-paned window is suspected to have been the escape route of a murderer after committing a crime, underscoring its significance in investigations. Additionally, it adds to the atmosphere of a cottage where a mysterious face was spotted, heightening the sense of intrigue and tension in the story.
+
+Within the context of a tutor’s room that Sherlock Holmes...</data>
+    </node>
+    <node id="GARDEN">
+      <data key="d0">GARDEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">10</data>
+      <data key="d3">10</data>
+      <data key="d4">The garden surrounding John Ferrier's house plays a crucial role in the narrative, serving as a multifaceted setting for various significant events. Described as a small front garden enclosed by a fence and gate, it is an outdoor area that not only enhances the aesthetic of Ferrier's home but also acts as a backdrop for key developments in the plot.
+
+Throughout the story, the garden is hinted at as a potential hiding place for Godfrey, suggesting that it may harbor secrets that are central to t...</data>
+    </node>
+    <node id="CANDLE">
+      <data key="d0">CANDLE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">7</data>
+      <data key="d3">9</data>
+      <data key="d4">The "CANDLE" plays a multifaceted role in the narrative surrounding Mr. Douglas's mysterious death, serving as both a practical source of illumination and a symbol of intrigue. During the unfolding events, several instances highlight the candle's importance in establishing the atmosphere and aiding the investigation.
+
+At the time of the murder, a candle is described as burning on the table, setting a poignant scene that reflects the tension and gravity of the moment. It indicates not only the t...</data>
+    </node>
+    <node id="FOOTPRINT">
+      <data key="d0">FOOTPRINT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The footprint left in the mud is a critical clue leading to the identification of the characters involved in the case.</data>
+    </node>
+    <node id="MUDDY DISC">
+      <data key="d0">MUDDY DISC</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The round muddy discs observed in the investigation are hints that suggest the presence of an ally in the room, pointing to recent activity.</data>
+    </node>
+    <node id="A CANARY">
+      <data key="d0">A CANARY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The canary is a bird that was kept in a cage in the window, which the unidentified creature aimed to reach.</data>
+    </node>
+    <node id="BULLET MARK">
+      <data key="d0">BULLET MARK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bullet mark is a piece of evidence discovered on the window, indicating a potential shot that played a role in the investigation.</data>
+    </node>
+    <node id="YEW TREES">
+      <data key="d0">YEW TREES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Ancient yew trees form decorations in the garden, contributing to the sinister atmosphere of the narrative.</data>
+    </node>
+    <edge source="WINDOW" target="CANDLE">
+      <data key="d5">9.0</data>
+      <data key="d6">The candle's light is used at the window as a signal, making the window and the candle interrelated in the context of the plot</data>
+    </edge>
+    <edge source="WINDOW" target="FOOTPRINT">
+      <data key="d5">7.0</data>
+      <data key="d6">The footprint near the window indicates that someone may have climbed through, establishing a relationship between the two.</data>
+    </edge>
+    <edge source="WINDOW" target="GARDEN">
+      <data key="d5">7.0</data>
+      <data key="d6">The window provides a direct escape route to the garden, linking both locations</data>
+    </edge>
+    <edge source="WINDOW" target="BULLET MARK">
+      <data key="d5">7.0</data>
+      <data key="d6">The bullet mark on the window indicates a shot fired during the event being investigated.</data>
+    </edge>
+    <edge source="GARDEN" target="YEW TREES">
+      <data key="d5">1.0</data>
+      <data key="d6">The yew trees encircle the garden, contributing to its overall atmosphere and aesthetics, as described in the text.</data>
+    </edge>
+    <edge source="FOOTPRINT" target="MUDDY DISC">
+      <data key="d5">6.0</data>
+      <data key="d6">The muddy disc suggests activity linked to the footprint, indicating the presence of someone involved in the investigation.</data>
+    </edge>
+    <edge source="FOOTPRINT" target="A CANARY">
+      <data key="d5">1.0</data>
+      <data key="d6">The footprints suggest the creature intended to access the canary, indicating a predatory relationship</data>
+    </edge>
+  </graph>
+</graphml>

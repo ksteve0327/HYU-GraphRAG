@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN RANCE">
+      <data key="d0">JOHN RANCE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">John Rance is a constable actively involved in a murder investigation. His role became prominent when he discovered a body linked to this case. Throughout the investigation, Rance has exhibited a mix of emotions, showing signs of astonishment and irritation, particularly during his interactions with Sherlock Holmes. His responses reflect the intensity of the situation and the complexities surrounding the investigation he is part of.</data>
+    </node>
+    <node id="MURCHER">
+      <data key="d0">MURCHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Murcher is a character referenced by John Rance as someone who is called to the scene after Rance blows his whistle.</data>
+    </node>
+    <edge source="JOHN RANCE" target="MURCHER">
+      <data key="d5">5.0</data>
+      <data key="d6">John Rance calls Murcher to assist him, indicating a working relationship as part of the police investigation</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,49 @@
+{
+  "community": 558,
+  "level": 2,
+  "parent": 219,
+  "size": 3,
+  "title": "Baskerville Lore: Mrs. Stapleton and Grimpen Mire",
+  "summary": "The community revolves around two primary entities, Mrs. Stapleton and Grimpen Mire, both of which play pivotal roles in the narrative of Arthur Conan Doyle's 'The Hound of the Baskervilles.' Their interconnections reveal a complex web of loyalty, danger, and moral conflict that shapes the unfolding events in the story.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "GRIMPEN MIRE",
+      "label": "GRIMPEN MIRE",
+      "type": "GEO",
+      "degree": 12,
+      "frequency": 11,
+      "description": "Grimpen Mire is a treacherous bog or marsh located on the moors, prominently featured in Arthur Conan Doyle's tale, \"The Hound of the Baskervilles.\" This perilous area greatly contributes to the story's atmosphere, serving as a significant backdrop against which critical events unfold, particularly those relating to the hound and the tragic fate of Sir Charles Baskerville.\n\nThe mire is notorious for its dangerous conditions, where both animals and unwary travelers can easily become trapped and ..."
+    },
+    {
+      "id": "MRS. STAPLETON",
+      "label": "MRS. STAPLETON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mrs. Stapleton is a pivotal character intricately linked to the unfolding events surrounding her husband. She displays a strong connection to the narrative, particularly in guiding the narrator and his associates to a path through the treacherous bog, an act that underscores her involvement in the events related to Sir Charles. This guidance suggests that she possesses a deep understanding of the dangers entwined with her husband’s actions.\n\nDespite her proactive role, Mrs. Stapleton is portray..."
+    },
+    {
+      "id": "SPANISH BLOOD",
+      "label": "SPANISH BLOOD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The notion of having Spanish blood is highlighted in the narrative, indicating a cultural and emotional complexity that ties to Mrs. Stapleton's actions and feelings towards Stapleton's betrayal."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GRIMPEN MIRE",
+      "target": "MRS. STAPLETON",
+      "weight": 7.0,
+      "description": "Mrs. Stapleton indicates that her husband may have fled to Grimpen Mire"
+    },
+    {
+      "source": "MRS. STAPLETON",
+      "target": "SPANISH BLOOD",
+      "weight": 1.0,
+      "description": "The notion of Spanish blood adds depth to Mrs. Stapleton's character, influencing her actions and relationships in the storyline."
+    }
+  ]
+}

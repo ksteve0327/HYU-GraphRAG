@@ -1,0 +1,119 @@
+{
+  "community": 122,
+  "level": 1,
+  "parent": 8,
+  "size": 8,
+  "title": "Mystery Surrounding Mr. Douglas's Death",
+  "summary": "This community encapsulates the central narrative elements involving Mr. Douglas's mysterious death, focusing on key entities like the candle, window, garden, and the surrounding clues that contribute to the unfolding investigation. Each entity plays a vital role in both the atmosphere and procedural unraveling of the mystery, intertwining their significances through direct relationships.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "WINDOW",
+      "label": "WINDOW",
+      "type": "GEO",
+      "degree": 19,
+      "frequency": 11,
+      "description": "The \"WINDOW\" serves as a pivotal element within various narratives, playing crucial roles in mystery, observation, and escape. This long, diamond-paned window is suspected to have been the escape route of a murderer after committing a crime, underscoring its significance in investigations. Additionally, it adds to the atmosphere of a cottage where a mysterious face was spotted, heightening the sense of intrigue and tension in the story.\n\nWithin the context of a tutor’s room that Sherlock Holmes..."
+    },
+    {
+      "id": "GARDEN",
+      "label": "GARDEN",
+      "type": "GEO",
+      "degree": 10,
+      "frequency": 10,
+      "description": "The garden surrounding John Ferrier's house plays a crucial role in the narrative, serving as a multifaceted setting for various significant events. Described as a small front garden enclosed by a fence and gate, it is an outdoor area that not only enhances the aesthetic of Ferrier's home but also acts as a backdrop for key developments in the plot.\n\nThroughout the story, the garden is hinted at as a potential hiding place for Godfrey, suggesting that it may harbor secrets that are central to t..."
+    },
+    {
+      "id": "CANDLE",
+      "label": "CANDLE",
+      "type": "EVENT",
+      "degree": 7,
+      "frequency": 9,
+      "description": "The \"CANDLE\" plays a multifaceted role in the narrative surrounding Mr. Douglas's mysterious death, serving as both a practical source of illumination and a symbol of intrigue. During the unfolding events, several instances highlight the candle's importance in establishing the atmosphere and aiding the investigation.\n\nAt the time of the murder, a candle is described as burning on the table, setting a poignant scene that reflects the tension and gravity of the moment. It indicates not only the t..."
+    },
+    {
+      "id": "FOOTPRINT",
+      "label": "FOOTPRINT",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The footprint left in the mud is a critical clue leading to the identification of the characters involved in the case."
+    },
+    {
+      "id": "MUDDY DISC",
+      "label": "MUDDY DISC",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The round muddy discs observed in the investigation are hints that suggest the presence of an ally in the room, pointing to recent activity."
+    },
+    {
+      "id": "A CANARY",
+      "label": "A CANARY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The canary is a bird that was kept in a cage in the window, which the unidentified creature aimed to reach."
+    },
+    {
+      "id": "BULLET MARK",
+      "label": "BULLET MARK",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The bullet mark is a piece of evidence discovered on the window, indicating a potential shot that played a role in the investigation."
+    },
+    {
+      "id": "YEW TREES",
+      "label": "YEW TREES",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Ancient yew trees form decorations in the garden, contributing to the sinister atmosphere of the narrative."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WINDOW",
+      "target": "CANDLE",
+      "weight": 9.0,
+      "description": "The candle's light is used at the window as a signal, making the window and the candle interrelated in the context of the plot"
+    },
+    {
+      "source": "WINDOW",
+      "target": "FOOTPRINT",
+      "weight": 7.0,
+      "description": "The footprint near the window indicates that someone may have climbed through, establishing a relationship between the two."
+    },
+    {
+      "source": "WINDOW",
+      "target": "GARDEN",
+      "weight": 7.0,
+      "description": "The window provides a direct escape route to the garden, linking both locations"
+    },
+    {
+      "source": "WINDOW",
+      "target": "BULLET MARK",
+      "weight": 7.0,
+      "description": "The bullet mark on the window indicates a shot fired during the event being investigated."
+    },
+    {
+      "source": "FOOTPRINT",
+      "target": "MUDDY DISC",
+      "weight": 6.0,
+      "description": "The muddy disc suggests activity linked to the footprint, indicating the presence of someone involved in the investigation."
+    },
+    {
+      "source": "FOOTPRINT",
+      "target": "A CANARY",
+      "weight": 1.0,
+      "description": "The footprints suggest the creature intended to access the canary, indicating a predatory relationship"
+    },
+    {
+      "source": "YEW TREES",
+      "target": "GARDEN",
+      "weight": 1.0,
+      "description": "The yew trees encircle the garden, contributing to its overall atmosphere and aesthetics, as described in the text."
+    }
+  ]
+}

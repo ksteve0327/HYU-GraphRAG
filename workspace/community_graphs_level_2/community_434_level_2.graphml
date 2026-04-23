@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CORNWALL">
+      <data key="d0">CORNWALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">Cornwall is a county located in the southwest of England, celebrated for its spectacular coastal scenery, picturesque villages, and distinctive moor landscapes. This region is not only known for its natural beauty but also for its rich historical significance, having been a notable location in various historical narratives, including those tied to significant events and figures.
+
+In recent history, Cornwall faced substantial economic challenges, particularly highlighted by the financial failure...</data>
+    </node>
+    <node id="JOHN HOPLEY NELIGAN">
+      <data key="d0">JOHN HOPLEY NELIGAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">John Hopley Neligan is a young man, the son of the absconding banker Neligan, who is currently facing accusations related to the death of Captain Peter Carey.</data>
+    </node>
+    <node id="DAWSON AND NELIGAN">
+      <data key="d0">DAWSON AND NELIGAN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Dawson and Neligan were West-country bankers whose failure led to a large financial scandal, resulting in Neligan's disappearance.</data>
+    </node>
+    <edge source="CORNWALL" target="DAWSON AND NELIGAN">
+      <data key="d5">6.0</data>
+      <data key="d6">The financial failure of Dawson and Neligan ruined half the families of Cornwall</data>
+    </edge>
+    <edge source="CORNWALL" target="JOHN HOPLEY NELIGAN">
+      <data key="d5">5.0</data>
+      <data key="d6">The scandal involving John Hopley Neligan's father significantly impacted families in Cornwall</data>
+    </edge>
+    <edge source="JOHN HOPLEY NELIGAN" target="DAWSON AND NELIGAN">
+      <data key="d5">8.0</data>
+      <data key="d6">John Hopley Neligan is the son of Neligan, who was part of the banking scandal involving Dawson and Neligan</data>
+    </edge>
+  </graph>
+</graphml>

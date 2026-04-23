@@ -1,0 +1,105 @@
+{
+  "community": 284,
+  "level": 1,
+  "parent": 37,
+  "size": 7,
+  "title": "The Prisoner's Struggle: Identity and Survival",
+  "summary": "This report explores a community centered around a prisoner confronted with the complexities of his hidden life and multiple identities, including his past as an actor and reporter, and his current experiences as a beggar. The connections between these roles reveal a narrative of desperation, moral dilemmas, and the consequences of societal pressures.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PRISONER",
+      "label": "PRISONER",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 1,
+      "description": "The prisoner refers to an unidentified individual whose actions are being investigated, crucial to the narrative surrounding Professor Coram."
+    },
+    {
+      "id": "ACTOR",
+      "label": "ACTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The prisoner mentions having taken to the stage in his youth, indicating he had a background in acting before becoming a reporter."
+    },
+    {
+      "id": "REPORTER",
+      "label": "REPORTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The prisoner worked as a reporter on an evening newspaper in London, which was his occupation before he began begging."
+    },
+    {
+      "id": "BEGGING AS AN AMATEUR",
+      "label": "BEGGING AS AN AMATEUR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Begging as an amateur was a pivotal moment for the prisoner as it allowed him to gather facts for his articles on the subject."
+    },
+    {
+      "id": "FAMILY SECRET",
+      "label": "FAMILY SECRET",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The family secret refers to the prisoner's hidden life and the shame he feels about it, impacting his interactions with his family."
+    },
+    {
+      "id": "MATCH-SELLER",
+      "label": "MATCH-SELLER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "During his disguise, the prisoner pretended to be a match-seller in the City, using this guise to beg."
+    },
+    {
+      "id": "DRESSING IN DISGUISE",
+      "label": "DRESSING IN DISGUISE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dressing in disguise refers to the prisoner's transformation process he undergoes to beg in the streets without revealing his identity."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PRISONER",
+      "target": "FAMILY SECRET",
+      "weight": 8.0,
+      "description": "The prisoner feels deeply concerned about the potential exposure of his dual life, which he considers a shameful secret from his family"
+    },
+    {
+      "source": "PRISONER",
+      "target": "REPORTER",
+      "weight": 7.0,
+      "description": "The prisoner was a reporter before turning to begging, showcasing a shift in his career due to financial pressures"
+    },
+    {
+      "source": "PRISONER",
+      "target": "BEGGING AS AN AMATEUR",
+      "weight": 6.0,
+      "description": "The prisoner's experience of begging as an amateur provided crucial insights that informed his writing"
+    },
+    {
+      "source": "PRISONER",
+      "target": "ACTOR",
+      "weight": 5.0,
+      "description": "The prisoner previously worked as an actor, which contributed to his ability to disguise himself effectively"
+    },
+    {
+      "source": "PRISONER",
+      "target": "MATCH-SELLER",
+      "weight": 4.0,
+      "description": "As a match-seller, the prisoner used this disguise to blend into the street life of begging"
+    },
+    {
+      "source": "PRISONER",
+      "target": "DRESSING IN DISGUISE",
+      "weight": 1.0,
+      "description": "Dressing in disguise was a routine for the prisoner, allowing him to navigate both identities he created"
+    }
+  ]
+}

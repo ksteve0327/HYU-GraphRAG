@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Alhamia Prison and Hostage Dynamics in Tiruzia</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 236 · Original size 8 · Nodes 8 · Edges 9</text>
+  <text x="82" y="160" class="summary">The community centers around Alhamia Prison, an influential facility in Tiruzia, which has significant connections to recent criminal activities and hostage situations involving various individuals, including prominent business and media figures. The interrel...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="933.21" x2="1364.00" y2="957.81" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="685.43" y1="557.32" x2="388.17" y2="368.69" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1364.00" y1="957.81" x2="1506.24" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1038.27" y1="751.17" x2="1364.00" y2="957.81" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1058.24" y1="926.17" x2="1364.00" y2="957.81" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1038.27" y1="751.17" x2="1058.24" y2="926.17" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="685.43" y1="557.32" x2="1038.27" y2="751.17" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="90.00" y1="180.00" x2="388.17" y2="368.69" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="685.43" y1="557.32" x2="1058.24" y2="926.17" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>ALHAMIA PRISON | GEO | degree 6 | Alhamia Prison is a fictional facility located in Tiruzia, notable for its connection to criminal activities and investigations, particularly surrounding the Mafia. Throughout various narratives, it serves as a significant backdrop for themes of captivity, justice, and the psychological effects of imprisonment on individuals. The prison has been mentioned in relation to various characters including Samuel Namara, who was held there, and Victor Hatherley, alongside James McCarthy, suggesting it ...</title><circle cx="388.17" cy="368.69" r="23.76" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>FIRUZABAD | GEO | degree 4 | Firuzabad is a geographical location known for the recent developments involving the hostage situation and negotiations concerning the Aurelians.</title><circle cx="1364.00" cy="957.81" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MEGGIE TAZBAH | PERSON | degree 3 | Meggie Tazbah is an environmentalist and a Bratinas national who was held as a hostage in Firuzabad.</title><circle cx="1038.27" cy="751.17" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DURKE BATAGLANI | PERSON | degree 3 | Durke Bataglani is a journalist from Aurelia who was also held hostage.</title><circle cx="1058.24" cy="926.17" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SAMUEL NAMARA | PERSON | degree 3 | Samuel Namara is a businessman from Aurelia who was taken hostage and later released as part of an exchange.</title><circle cx="685.43" cy="557.32" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>AURELIA | GEO | degree 1 | Aurelia is the home country of the hostages and is actively involved in negotiations for their release.</title><circle cx="1506.24" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>QUINTARA | GEO | degree 1 | Quintara is the country facilitating negotiations for the exchange of the hostages held in Firuzabad.</title><circle cx="1710.00" cy="933.21" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>TIRUZIA | GEO | degree 1 | Tiruzia serves as the capital of Firuzabad where critical events related to the hostage situation are taking place.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="416.92" y="372.69" class="label">ALHAMIA PRISON</text><text x="1382.92" y="961.81" class="label">FIRUZABAD</text><text x="1056.67" y="755.17" class="label">MEGGIE TAZBAH</text><text x="1076.64" y="930.17" class="label">DURKE BATAGLANI</text><text x="703.83" y="561.32" class="label">SAMUEL NAMARA</text></g>
+</svg>

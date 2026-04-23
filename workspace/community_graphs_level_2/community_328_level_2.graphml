@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COTTAGE">
+      <data key="d0">COTTAGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">18</data>
+      <data key="d3">9</data>
+      <data key="d4">The cottage is a significant and mysterious location intertwined with various events and characters, particularly relating to Jack, Effie, and Sherlock Holmes. Owned by Dr. Sterndale, the cottage is where pivotal occurrences surrounding a murder investigation unfold. It is characterized as a two-storied structure that features an old-fashioned porch adorned with honeysuckle, having been vacant for eight months before it was occupied.
+
+Jack harbors suspicions that Effie, his wife, frequently vis...</data>
+    </node>
+    <node id="NORBURY">
+      <data key="d0">NORBURY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">Norbury is a significant location referenced in a case discussed by Holmes. It is noted as the place where a message was anticipated from a friend concerning the situation at a nearby cottage. This connection to communication highlights Norbury's role in the unfolding events surrounding the case. Additionally, it is specified as the location where Mr. Grant Munro is advised to return to investigate a cottage that is pertinent to the ongoing investigation.
+
+Furthermore, Norbury serves as the res...</data>
+    </node>
+    <node id="FRONT DOOR">
+      <data key="d0">FRONT DOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The front door of the cottage is where the narrator interacts with the new occupants and where his wife later exits.</data>
+    </node>
+    <node id="VACANT PERIOD">
+      <data key="d0">VACANT PERIOD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cottage had been vacant for eight months before being occupied, marking a significant time frame for the events described.</data>
+    </node>
+    <node id="OLD WOMAN">
+      <data key="d0">OLD WOMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An unidentified old woman that tries to block Grant Munro’s entrance into the cottage.</data>
+    </node>
+    <node id="LIGHTED ROOM">
+      <data key="d0">LIGHTED ROOM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The lighted room is the interior of the cottage where significant action occurs as Grant Munro and his friends enter.</data>
+    </node>
+    <edge source="COTTAGE" target="LIGHTED ROOM">
+      <data key="d5">6.0</data>
+      <data key="d6">The lighted room is part of the cottage, indicating where the events inside are taking place.</data>
+    </edge>
+    <edge source="COTTAGE" target="FRONT DOOR">
+      <data key="d5">5.0</data>
+      <data key="d6">The front door is the main entrance to the cottage, where interactions occur</data>
+    </edge>
+    <edge source="COTTAGE" target="NORBURY">
+      <data key="d5">5.0</data>
+      <data key="d6">Norbury is where Mr. Grant Munro is advised to investigate the cottage related to his wife's past</data>
+    </edge>
+    <edge source="COTTAGE" target="OLD WOMAN">
+      <data key="d5">5.0</data>
+      <data key="d6">The old woman attempts to prevent Grant Munro from entering the cottage, indicating her role in protecting the space.</data>
+    </edge>
+    <edge source="COTTAGE" target="VACANT PERIOD">
+      <data key="d5">1.0</data>
+      <data key="d6">The cottage's vacancy period is significant in understanding the changes that have taken place since new occupants arrived</data>
+    </edge>
+  </graph>
+</graphml>

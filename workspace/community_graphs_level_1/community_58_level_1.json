@@ -1,0 +1,35 @@
+{
+  "community": 58,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Mr. Amberley and the Strong-Room Investigation",
+  "summary": "The community centers around Mr. Amberley, who has sought the assistance of Sherlock Holmes to address his grievances post-financial loss. His strong-room represents a significant aspect of his attempts to secure his valuables amidst growing concerns.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MR. AMBERLEY",
+      "label": "MR. AMBERLEY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Amberley is a character described as a tall, dark, military-looking man who appears troubled by his grievances and has experienced financial loss."
+    },
+    {
+      "id": "STRONG-ROOM",
+      "label": "STRONG-ROOM",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Amberley's strong-room is a secure area within his home that resembles a bank, designed to protect valuables, including cash and securities."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. AMBERLEY",
+      "target": "STRONG-ROOM",
+      "weight": 6.0,
+      "description": "Mr. Amberley took Dr. Watson into his strong-room, highlighting the security measures he has in place after his financial losses"
+    }
+  ]
+}

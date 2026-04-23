@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="READING">
+      <data key="d0">READING</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Reading is identified as a significant location within the context of the narrative involving fugitives. The town serves as a focal point toward which the characters are heading, making it crucial for the unfolding events surrounding their search. Additionally, Reading is identified as a town situated near Eyford, indicating its geographical relevance in relation to other locations mentioned in the storyline.
+
+The town of Reading is further referenced as a destination for train journeys, highli...</data>
+    </node>
+    <node id="CRIMINAL GANG">
+      <data key="d0">CRIMINAL GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The criminal gang referred to in the text are identified as coiners, involved in a plot and central to the investigation undertaken by Holmes and the inspector.</data>
+    </node>
+    <edge source="READING" target="CRIMINAL GANG">
+      <data key="d5">1.0</data>
+      <data key="d6">The criminal gang was traced as far as Reading, indicating their movements and connection to that location</data>
+    </edge>
+  </graph>
+</graphml>

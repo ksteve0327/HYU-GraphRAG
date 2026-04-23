@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LESRADE">
+      <data key="d0">LESRADE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">19</data>
+      <data key="d3">8</data>
+      <data key="d4">Lestrade is a prominent character in the Sherlock Holmes universe, serving as a detective at Scotland Yard. He is frequently depicted as working alongside Sherlock Holmes, leveraging Holmes' exceptional deductive skills to aid in solving various cases. Often characterized as a quintessential police inspector, Lestrade embodies both skepticism and curiosity, particularly in complex investigations where he seeks to uncover the truth.
+
+In several cases, including the notable Norwood Disappearance ...</data>
+    </node>
+    <node id="VAN JANSEN">
+      <data key="d0">VAN JANSEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">2</data>
+      <data key="d4">Van Jansen is a notable character referenced in the works of Sherlock Holmes, tied to a previous murder case that captured the attention of the famed detective. The association with Holmes indicates that Van Jansen was involved in a significant investigation, although the details of his involvement and the nature of the murder remain unspecified in the available descriptions. 
+
+Additionally, Van Jansen is identified as a deceased individual connected to a mysterious case that took place in 1934...</data>
+    </node>
+    <node id="HORACE HARKER">
+      <data key="d0">HORACE HARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Horace Harker is a character centrally involved in the investigation of a murder that took place on his property, specifically at his residence located at 131 Pitt Street. As the owner of the house, Harker emerged as a potentially key witness in the ongoing investigation surrounding this incident. His connection to the scene of the crime underscores the significant role he may play in unraveling the details and circumstances leading up to the murder.</data>
+    </node>
+    <node id="BUSTS">
+      <data key="d0">BUSTS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The busts refer to stolen items that are central to the investigation being conducted by Holmes and Lestrade.</data>
+    </node>
+    <node id="E. J. DREBBER">
+      <data key="d0">E. J. DREBBER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">E. J. Drebber is a person mentioned whose name appears on letters found in the pockets of the deceased Van Jansen.</data>
+    </node>
+    <node id="CENTRAL PRESS SYNDICATE">
+      <data key="d0">CENTRAL PRESS SYNDICATE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Central Press Syndicate is a fictional news organization that plays a notable role in the context of Horace Harker's article. This entity is linked directly to Harker, suggesting its involvement in media or press reporting, particularly concerning a series of incidents referred to as the bust incidents. The references underscore the Central Press Syndicate's fictional nature while highlighting its function within the narrative as a source of information or commentary related to the reportin...</data>
+    </node>
+    <node id="GUION STEAMSHIP COMPANY">
+      <data key="d0">GUION STEAMSHIP COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Guion Steamship Company is a business that sent letters to E. J. Drebber and Joseph Stangerson regarding the sailing of their boats from Liverpool.</data>
+    </node>
+    <node id="BLOOD-RED LETTERS">
+      <data key="d0">BLOOD-RED LETTERS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The discovery of the blood-red letters scrawled on the wall is a significant event in the investigation, indicating a potential clue related to the murder.</data>
+    </node>
+    <node id="ALBERT CHAIN">
+      <data key="d0">ALBERT CHAIN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gold Albert chain is an item found among Van Jansen's belongings that may relate to his identity or background.</data>
+    </node>
+    <node id="GOLD WATCH">
+      <data key="d0">GOLD WATCH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The gold watch discovered in Van Jansen's pockets is another item that could provide insights into his life or circumstances before death.</data>
+    </node>
+    <edge source="LESRADE" target="VAN JANSEN">
+      <data key="d5">7.0</data>
+      <data key="d6">Lestrade is also involved in the investigation of Van Jansen's death, indicating a professional relationship between the two</data>
+    </edge>
+    <edge source="LESRADE" target="HORACE HARKER">
+      <data key="d5">5.0</data>
+      <data key="d6">Lestrade is directly engaging with Horace Harker related to the investigation of the busts, indicating their collaboration in addressing the case.</data>
+    </edge>
+    <edge source="LESRADE" target="BUSTS">
+      <data key="d5">5.0</data>
+      <data key="d6">Lestrade is concerned with the theft of the busts and believes he has made significant progress in the investigation.</data>
+    </edge>
+    <edge source="VAN JANSEN" target="GUION STEAMSHIP COMPANY">
+      <data key="d5">7.0</data>
+      <data key="d6">Letters from the Guion Steamship Company were found in Van Jansen's pockets, indicating he was likely a customer or had some business with them</data>
+    </edge>
+    <edge source="VAN JANSEN" target="BLOOD-RED LETTERS">
+      <data key="d5">6.0</data>
+      <data key="d6">The blood-red letters may relate to the circumstances surrounding Van Jansen’s death, suggesting they are evidence in the investigation</data>
+    </edge>
+    <edge source="VAN JANSEN" target="E. J. DREBBER">
+      <data key="d5">5.0</data>
+      <data key="d6">Van Jansen had items belonging to E. J. Drebber, indicating a connection possibly through correspondence or business</data>
+    </edge>
+    <edge source="VAN JANSEN" target="ALBERT CHAIN">
+      <data key="d5">4.0</data>
+      <data key="d6">The Albert chain found with Van Jansen may belong to him, indicating aspects of his identity</data>
+    </edge>
+    <edge source="VAN JANSEN" target="GOLD WATCH">
+      <data key="d5">1.0</data>
+      <data key="d6">The gold watch found in the possession of Van Jansen is significant as it belonged to him, potentially hinting at his lifestyle</data>
+    </edge>
+    <edge source="HORACE HARKER" target="CENTRAL PRESS SYNDICATE">
+      <data key="d5">10.0</data>
+      <data key="d6">Horace Harker is a writer affiliated with the Central Press Syndicate, a media organization that appears to be investigating recent events. His work, particularly an article he has authored, has garnered attention from the Central Press Syndicate, indicating its relevance to ongoing inquiries. The nature of Harker's investigation or the specific events under scrutiny remains unspecified, but his connection with the Central Press Syndicate highlights his role in the dissemination of information ...</data>
+    </edge>
+  </graph>
+</graphml>

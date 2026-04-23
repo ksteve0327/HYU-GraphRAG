@@ -1,0 +1,187 @@
+{
+  "community": 308,
+  "level": 2,
+  "parent": 44,
+  "size": 12,
+  "title": "Scotland Yard Investigative Community",
+  "summary": "The community is centered around Scotland Yard, the pivotal law enforcement agency in London, and involves various detectives engaged in high-profile case investigations, including the mysterious death of Mr. Drebber and the disappearance of Jeremiah Hayling. The interconnected roles of detectives such as Mr. Gregson and Alec MacDonald illustrate the collaborative nature of crime investigations within this community.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "SCOTLAND YARD",
+      "label": "SCOTLAND YARD",
+      "type": "ORGANIZATION",
+      "degree": 51,
+      "frequency": 50,
+      "description": "Scotland Yard, the headquarters of the Metropolitan Police Service in London, serves as a pivotal law enforcement agency responsible for criminal investigations across Greater London. Recognized for its investigative authority, Scotland Yard plays a significant role in high-profile crime cases, illustrating its reputation as a critical organization in the realm of crime detection and prevention.\n\nEstablished as the national police service of England, Scotland Yard is not only involved in local ..."
+    },
+    {
+      "id": "MR. GREGSON",
+      "label": "MR. GREGSON",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Mr. Gregson is a detective from Scotland Yard who plays a pivotal role in the investigation concerning Mr. Drebber. Known for his keen sense of duty, Mr. Gregson is characterized by his impatience with Sherlock Holmes, often expressing frustration at Holmes' unconventional methods. This impatience stems from his desire to effectively capture a suspect linked to the case they are working on, reflecting his determination to uphold law and order.\n\nIn addition to his work on the Drebber case, Mr. G..."
+    },
+    {
+      "id": "MRS. TANGEY",
+      "label": "MRS. TANGEY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Mrs. Tangey is identified as the wife of Tangey, who has been characterized as a questionable individual, widely regarded as a \"bad lot.\" She is under suspicion for potentially possessing more information about an unspecified incident than is currently evident. Furthermore, Mrs. Tangey is linked to the investigation involving stolen papers, as her husband is the commissionaire implicated in this case. This connection raises the possibility that she may have insights or knowledge relevant to the..."
+    },
+    {
+      "id": "INSPECTOR LESTRADE",
+      "label": "INSPECTOR LESTRADE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Inspector Lestrade is a detective from Scotland Yard overseeing the murder investigation of Jonas Oldacre."
+    },
+    {
+      "id": "ALEC MACDONALD",
+      "label": "ALEC MACDONALD",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Alec MacDonald is a young detective with a notable reputation at Scotland Yard. He is recognized for his exceptional intelligence and physical strength, which make him a formidable investigator. MacDonald often finds himself relying on the guidance and assistance of the renowned detective Sherlock Holmes in his cases. Together, they tackle various investigations, with MacDonald bringing his own strengths to the partnership, while also benefiting from Holmes's extraordinary deductive skills. Thi..."
+    },
+    {
+      "id": "TOBIAS GREGSON",
+      "label": "TOBIAS GREGSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Tobias Gregson is a detective at Scotland Yard, recognized for his intelligence and effectiveness in solving crimes."
+    },
+    {
+      "id": "GREAGSON",
+      "label": "GREAGSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Gregson is also a notable detective with Scotland Yard, recognized for his contributions to solving various cases."
+    },
+    {
+      "id": "JEREMIAH HAYLING",
+      "label": "JEREMIAH HAYLING",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Jeremiah Hayling is a hydraulic engineer who went missing under mysterious circumstances, as detailed in an advertisement for his disappearance."
+    },
+    {
+      "id": "MR. PHELPS",
+      "label": "MR. PHELPS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Phelps is a character involved in the investigation, presumably a figure of authority or inquiry."
+    },
+    {
+      "id": "MR. FORBES",
+      "label": "MR. FORBES",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Forbes is a detective who is actively involved in handling the case."
+    },
+    {
+      "id": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "label": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "She is referenced as being at the Tangey residence and involved in the investigation."
+    },
+    {
+      "id": "CHARWOMEN",
+      "label": "CHARWOMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The charwomen are mentioned in context to the practice of taking off their muddy boots, indicating their role in the cleaning process in the environment."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TOBIAS GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 9.0,
+      "description": "Tobias Gregson works for Scotland Yard, which enables him to investigate the crime scene and manage cases effectively."
+    },
+    {
+      "source": "MR. GREGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Mr. Gregson is also part of Scotland Yard and involved in the investigation of Mr. Drebber"
+    },
+    {
+      "source": "GREAGSON",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Gregson is a detective affiliated with Scotland Yard, assisting in the investigation of criminal cases"
+    },
+    {
+      "source": "JEREMIAH HAYLING",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Scotland Yard is investigating the disappearance of Jeremiah Hayling after he went missing under mysterious circumstances"
+    },
+    {
+      "source": "MR. FORBES",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Mr. Forbes operates under the jurisdiction of Scotland Yard, taking charge of the investigation"
+    },
+    {
+      "source": "ALEC MACDONALD",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Alec MacDonald is an inspector working at Scotland Yard, highlighting his association with the organization investigating Douglas's murder."
+    },
+    {
+      "source": "INSPECTOR LESTRADE",
+      "target": "SCOTLAND YARD",
+      "weight": 8.0,
+      "description": "Inspector Lestrade works for Scotland Yard and is leading the investigation into Oldacre's murder"
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "SCOTLAND YARD",
+      "weight": 7.0,
+      "description": "Mrs. Tangey is suspected of having stolen important papers related to the investigation handled by Scotland Yard"
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "MR. FORBES",
+      "weight": 7.0,
+      "description": "Mrs. Tangey is directly involved in the case being investigated by Mr. Forbes and his team"
+    },
+    {
+      "source": "MR. PHELPS",
+      "target": "SCOTLAND YARD",
+      "weight": 6.0,
+      "description": "Mr. Phelps is associated with or collaborates with Scotland Yard in the investigation"
+    },
+    {
+      "source": "MR. PHELPS",
+      "target": "MRS. TANGEY",
+      "weight": 6.0,
+      "description": "Mr. Phelps encountered Mrs. Tangey during the investigation regarding stolen papers"
+    },
+    {
+      "source": "MRS. TANGEY",
+      "target": "MRS. TANGEY'S ELDEST DAUGHTER",
+      "weight": 5.0,
+      "description": "Mrs. Tangey has a familial relationship with her eldest daughter who was present during the investigation"
+    },
+    {
+      "source": "CHARWOMEN",
+      "target": "MRS. TANGEY",
+      "weight": 4.0,
+      "description": "The charwomen are implied to work with or be associated with Mrs. Tangey as part of their cleaning duties"
+    }
+  ]
+}

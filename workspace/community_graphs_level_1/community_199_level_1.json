@@ -1,0 +1,179 @@
+{
+  "community": 199,
+  "level": 1,
+  "parent": 19,
+  "size": 11,
+  "title": "Mystery of the Master and the Missing Treasure",
+  "summary": "This community encompasses the intricate relationships surrounding a mysterious death and the associated quest for a missing treasure. Central to this narrative are key entities including the victim of a murder, law enforcement, and various individuals tied to the unfolding drama, highlighting themes of romance, crime, and integrity within the local society.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "THE LODGE",
+      "label": "THE LODGE",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The lodge is where William Kirwan lived with his mother and where he was suspected to have gone before meeting his fate."
+    },
+    {
+      "id": "JOHN MCGURTY",
+      "label": "JOHN MCGURTY",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Jack McMurdo is a man who gained popularity among his peers after being arrested and acquitted, known for his cheerful demeanor and readiness to engage in schemes."
+    },
+    {
+      "id": "THE POLICE",
+      "label": "THE POLICE",
+      "type": "ORGANIZATION",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The police serve as the primary law enforcement agency responsible for maintaining public order and enforcing the law. In a recent case, they took on the significant role of arresting an individual named McMurdo and his companions, an action that later attracted scrutiny and criticism during their subsequent trial. This incident highlights the challenges faced by law enforcement, as the police often find themselves in the spotlight for their decisions and the handling of various situations. \n\nA..."
+    },
+    {
+      "id": "ETTIE SHAFTER",
+      "label": "ETTIE SHAFTER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Ettie Shafter is a strikingly beautiful young woman, known for her deep affection for Jack McMurdo. She is the daughter of Jacob Shafter and manages the family boarding house, where she often interacts with various residents and guests. Despite her charm, Ettie faces significant pressure from her father regarding her romantic relationship with McMurdo, creating tension in her personal life.\n\nEttie's love for Jack is profound, as they navigate the challenges and dangers that arise within their l..."
+    },
+    {
+      "id": "THE TREASURE",
+      "label": "THE TREASURE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 2,
+      "description": "\"The Treasure\" refers to a collection of gems and valuables that were discovered and taken by the Sikhs following their encounter with Achmet. This treasure is not only significant for its material value but also carries a narrative of intrigue, as it has been associated with a theft that has resulted in a murder mystery. The dual aspects of the treasure highlight its importance, with one facet focusing on its tangible riches and the other emphasizing the dark and suspenseful events that have u..."
+    },
+    {
+      "id": "THE MYSTERY",
+      "label": "THE MYSTERY",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The mystery involves the circumstances surrounding the master of the house's death and the disappearance of the treasure."
+    },
+    {
+      "id": "JACOB SHAFTER",
+      "label": "JACOB SHAFTER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 3,
+      "description": "Jacob Shafter is a local resident of Vermissa who operates a boarding house in the township. He is widely regarded as an honest individual, earning a reputation for his integrity within the community. Jacob is also noted for his kindness and support, particularly towards old acquaintances; he has extended his hospitality to McMurdo, allowing him to share meals at his house. This gesture reflects a level of friendship and a willingness to help others in need. Overall, Jacob Shafter is characteri..."
+    },
+    {
+      "id": "THE MAGISTRATE",
+      "label": "THE MAGISTRATE",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The magistrate is the official who presided over the trial and ultimately acquitted McMurdo and his companions."
+    },
+    {
+      "id": "THE MASTER OF THE HOUSE",
+      "label": "THE MASTER OF THE HOUSE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The master of the house is a deceased individual found by Holmes and Watson, who appears to have been murdered."
+    },
+    {
+      "id": "COUNCILLOR MCGINTY",
+      "label": "COUNCILLOR MCGINTY",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Councillor McGinty is a high municipal official who provided evidence that supported McMurdo and his companions during their trial."
+    },
+    {
+      "id": "THE INJURED MAN",
+      "label": "THE INJURED MAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The injured man is a victim of an attack who provided initial evidence against Jack McMurdo and his companions during their trial."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE TREASURE",
+      "target": "THE MYSTERY",
+      "weight": 9.0,
+      "description": "The treasure's disappearance is a central element of the mystery, as it is directly related to the death of the master of the house."
+    },
+    {
+      "source": "JACOB SHAFTER",
+      "target": "ETTIE SHAFTER",
+      "weight": 9.0,
+      "description": "Ettie Shafter is the daughter of Jacob Shafter who runs the boarding house together with him."
+    },
+    {
+      "source": "THE POLICE",
+      "target": "THE MYSTERY",
+      "weight": 8.0,
+      "description": "The police will be investigating the mystery of the master's death and the missing treasure."
+    },
+    {
+      "source": "JOHN MCGURTY",
+      "target": "ETTIE SHAFTER",
+      "weight": 8.0,
+      "description": "Jack McMurdo and Ettie Shafter are in a romantic relationship, which is complicated by Ettie's father's disapproval"
+    },
+    {
+      "source": "THE MASTER OF THE HOUSE",
+      "target": "THE TREASURE",
+      "weight": 7.0,
+      "description": "The master of the house is linked to the treasure as it was stolen around the same time of his death, indicating a motive for the murder."
+    },
+    {
+      "source": "JOHN MCGURTY",
+      "target": "THE LODGE",
+      "weight": 7.0,
+      "description": "Jack McMurdo earned respect and popularity among the members of the lodge after his trial"
+    },
+    {
+      "source": "THE INJURED MAN",
+      "target": "JOHN MCGURTY",
+      "weight": 7.0,
+      "description": "The injured man accused Jack McMurdo and his companions of participating in the attack on him"
+    },
+    {
+      "source": "JOHN MCGURTY",
+      "target": "COUNCILLOR MCGINTY",
+      "weight": 6.0,
+      "description": "Councillor McGinty supported Jack McMurdo in court, helping to establish his alibi during the trial"
+    },
+    {
+      "source": "THE INJURED MAN",
+      "target": "THE MAGISTRATE",
+      "weight": 6.0,
+      "description": "The injured man's testimony was presented to the magistrate during Jack McMurdo's trial"
+    },
+    {
+      "source": "COUNCILLOR MCGINTY",
+      "target": "THE MAGISTRATE",
+      "weight": 5.0,
+      "description": "Councillor McGinty provided evidence that influenced the magistrate's decision to acquit McMurdo and his companions"
+    },
+    {
+      "source": "THE POLICE",
+      "target": "THE MAGISTRATE",
+      "weight": 5.0,
+      "description": "The police were criticized by the magistrate for their actions during the arrest and investigation of McMurdo and his companions"
+    },
+    {
+      "source": "JOHN MCGURTY",
+      "target": "THE POLICE",
+      "weight": 4.0,
+      "description": "The police were responsible for the arrest of McMurdo, leading to his trial"
+    },
+    {
+      "source": "ETTIE SHAFTER",
+      "target": "THE LODGE",
+      "weight": 3.0,
+      "description": "Ettie Shafter's relationship with Jack McMurdo causes tension among lodge members, impacting her standing within the community"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "community": 337,
+  "level": 2,
+  "parent": 74,
+  "size": 13,
+  "title": "Professor and Associates",
+  "summary": "This community is formed around the character of the Professor, who is at the center of a narrative characterized by intrigue and threat, involving entities like Bennett, Miss Presbury, and Roy. The relationships among these entities indicate a web of concern, professional engagement, and personal ties that highlight the complexity and potential impact of their interconnected situations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PROFESSOR",
+      "label": "PROFESSOR",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 5,
+      "description": "The Professor, who refers to Moriarty, is a pivotal character in the narrative, recognized as the leader of a group intent on killing the narrator. He is depicted as a central figure engaged in various compelling and peculiar activities that include climbing and provoking a wolfhound, showcasing his adventurous yet confrontational nature. Within the academic community, the Professor holds a notable reputation, suggesting a background of intelligence and skill.\n\nHis character is further characte..."
+    },
+    {
+      "id": "BENNETT",
+      "label": "BENNETT",
+      "type": "PERSON",
+      "degree": 12,
+      "frequency": 8,
+      "description": "Bennett is a multifaceted character deeply intertwined in a narrative involving a professor, Sherlock Holmes, and various events of intrigue and concern. He holds a medical degree, which enables him to assist in treating the professor's injuries and raises his alarm about the secrecy surrounding the incident that has afflicted the professor. This concern reflects his medical background and commitment to ensuring the professor's well-being amidst troubling circumstances.\n\nIn addition to his medi..."
+    },
+    {
+      "id": "A. DORAK",
+      "label": "A. DORAK",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "A. Dorak is an individual associated with the professor, sending invoices and receipts related to his case, suggesting a professional relationship."
+    },
+    {
+      "id": "MISS PRESBURY",
+      "label": "MISS PRESBURY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Miss Presbury is a young woman whose life is currently overshadowed by the troubling circumstances surrounding her father, a professor who appears to be experiencing significant memory issues. These memory problems have raised concerns not only for her father’s wellbeing but also for Miss Presbury’s safety, as she is potentially in danger due to her father's erratic behavior. The precarious situation has attracted the attention of the renowned detectives, Holmes and Watson, who are actively inv..."
+    },
+    {
+      "id": "EDITH PRESBURY",
+      "label": "EDITH PRESBURY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Edith Presbury is Mr. Bennett's fiancée, deeply worried about her father's wellbeing and seeking help from Holmes."
+    },
+    {
+      "id": "LANGUR",
+      "label": "LANGUR",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Langur is referred to as a great black-faced monkey of the Himalayan slopes, mentioned by Bennett as an important specimen in their conversation about rejuvenation."
+    },
+    {
+      "id": "SEPTEMBER 4TH",
+      "label": "SEPTEMBER 4TH",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The date when Mr. Bennett observed the professor crawling down the passage in a terrifying manner."
+    },
+    {
+      "id": "JULY 2D",
+      "label": "JULY 2D",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An important date in the narrative when Roy attacked the professor as he came from his study."
+    },
+    {
+      "id": "JULY 11TH",
+      "label": "JULY 11TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A date noted by Mr. Bennett where there was another incident involving the professor and Roy's behavior."
+    },
+    {
+      "id": "JULY 20TH",
+      "label": "JULY 20TH",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Yet another date of significant incidents related to the professor's behavior and the actions involving Roy."
+    },
+    {
+      "id": "WOODEN BOX",
+      "label": "WOODEN BOX",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A little wooden box brought back by the professor from his travels, which is associated with secrecy and curiosity."
+    },
+    {
+      "id": "WOLFOUND",
+      "label": "WOLFOUND",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wolfhound is a dog that exhibited aggressive behavior towards the professor and was involved in a dangerous encounter with him."
+    },
+    {
+      "id": "COMMERCIAL ROAD",
+      "label": "COMMERCIAL ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Commercial Road is the location related to the invoices concerning Professor Presbury, signifying an aspect of his ongoing case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BENNETT",
+      "target": "PROFESSOR",
+      "weight": 15.0,
+      "description": "Mr. Bennett has a close professional relationship with the professor, serving as his secretary and assistant. In this role, Mr. Bennett is privy to many of the professor's secrets and correspondences, indicating a level of trust and responsibility placed upon him by the professor. This relationship highlights not only Mr. Bennett's position within the academic or professional setting but also the importance of his role in managing the professor's affairs. Their interaction suggests a dynamic in..."
+    },
+    {
+      "source": "MISS PRESBURY",
+      "target": "PROFESSOR",
+      "weight": 9.0,
+      "description": "Miss Presbury is the professor's daughter, indicating a familial relationship"
+    },
+    {
+      "source": "EDITH PRESBURY",
+      "target": "BENNETT",
+      "weight": 8.0,
+      "description": "Edith Presbury is engaged to Mr. Bennett and shows concern for his father's situation, indicating a close personal relationship."
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "BENNETT",
+      "weight": 8.0,
+      "description": "Bennett is assisting the professor with his injuries and the surrounding medical concerns, demonstrating a professional relationship"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "WOLFOUND",
+      "weight": 7.0,
+      "description": "The wolfhound attacked the professor, creating a dangerous situation that resulted in medical treatment being required"
+    },
+    {
+      "source": "BENNETT",
+      "target": "LANGUR",
+      "weight": 6.0,
+      "description": "Bennett referenced langur in his readings regarding zoology, indicating its significance in their investigation"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "LANGUR",
+      "weight": 6.0,
+      "description": "The professor's actions related to rejuvenation may have been influenced by the langur's qualities and behavior"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "WOODEN BOX",
+      "weight": 5.0,
+      "description": "The professor's wooden box is an object of curiosity that prompted a strong reaction from him when handled by Mr. Bennett."
+    },
+    {
+      "source": "BENNETT",
+      "target": "MISS PRESBURY",
+      "weight": 5.0,
+      "description": "Mr. Bennett trusts Miss Presbury's intuition about her father's memory issues which might be related to their investigation"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "A. DORAK",
+      "weight": 5.0,
+      "description": "A. Dorak sends invoices and receipts related to the professor's condition, indicating a professional transaction and relationship"
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "JULY 2D",
+      "weight": 4.0,
+      "description": "The event on July 2nd is significant as it marks an incident involving the professor and an attack by Roy."
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "JULY 11TH",
+      "weight": 4.0,
+      "description": "The incident on July 11th highlights further problems regarding the professor's relationship with Roy."
+    },
+    {
+      "source": "PROFESSOR",
+      "target": "JULY 20TH",
+      "weight": 4.0,
+      "description": "The events of July 20th illustrate the continuing troubling behavior of the professor, alongside tensions with Roy."
+    },
+    {
+      "source": "BENNETT",
+      "target": "A. DORAK",
+      "weight": 4.0,
+      "description": "Bennett is concerned about the professor's situation regarding the invoices from A. Dorak, suggesting their involvement in the professor's care"
+    },
+    {
+      "source": "COMMERCIAL ROAD",
+      "target": "A. DORAK",
+      "weight": 3.0,
+      "description": "Invoices from A. Dorak are dated from Commercial Road, indicating the location associated with his financial dealings with the professor"
+    },
+    {
+      "source": "BENNETT",
+      "target": "SEPTEMBER 4TH",
+      "weight": 1.0,
+      "description": "Mr. Bennett witnessed a significant event on September 4th that involved the professor’s strange behavior."
+    }
+  ]
+}

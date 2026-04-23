@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 194 - Freeman&#x27;s Society and Lodge Dynamics</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 194 - Freeman&#x27;s Society and Lodge Dynamics</h1>
+    <div class="meta">Level 1 · Community 194 · Original size 21 · Rendered nodes 21 · Rendered edges 25 · Rank 8.50</div>
+    <p class="summary">The community centers around the Freeman&#x27;s Society and the Lodge in Chicago, which are intricately connected through various members and their interactions. Key figures such as McMurdo, Baldwin, and Morris navigate a turbulent environment filled with moral dilemmas, violence, and communal tensions, reflecting both personal ambitions and broader societal issues.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 194, "level": 1, "parent": 19, "size": 21, "title": "Freeman's Society and Lodge Dynamics", "summary": "The community centers around the Freeman's Society and the Lodge in Chicago, which are intricately connected through various members and their interactions. Key figures such as McMurdo, Baldwin, and Morris navigate a turbulent environment filled with moral dilemmas, violence, and communal tensions, reflecting both personal ambitions and broader societal issues.", "rank": 8.5, "nodes": [{"id": "MC MURDO", "label": "MC MURDO", "type": "PERSON", "degree": 15, "frequency": 6, "description": "McMurdo is a central character who navigates a perilous environment characterized by danger and imminent threats. He exhibits a notable confidence that allows him to stand firm amidst the rough men around him, displaying a fearlessness that is both compelling and necessary for survival in his tumultuous surroundings. As a member of the Freeman's society, McMurdo engages in discussions concerning the moral dilemmas and criminal implications of their actions, reflecting a deep awareness of the le..."}, {"id": "LODGE", "label": "LODGE", "type": "ORG", "degree": 12, "frequency": 1, "description": "The lodge is a detached building in the garden that contains two men; it is central to the mystery surrounding Godfrey."}, {"id": "MORRIS", "label": "MORRIS", "type": "PERSON", "degree": 10, "frequency": 6, "description": "Brother Morris is a notable figure within the narrative of \"The Valley of Fear,\" frequently pondered by Jack McMurdo during critical conversations. He is depicted as a character engulfed in fear regarding the criminal activities that pervade the Society of Freemen, leading him to express deep concern for his safety. Morris seeks McMurdo's counsel on a menacing situation tied to the involvement of Pinkerton agents, indicating the high stakes and tension surrounding their activities.\n\nMorris is c..."}, {"id": "BALDWIN", "label": "BALDWIN", "type": "PERSON", "degree": 9, "frequency": 5, "description": "Baldwin is a prominent and intimidating figure within his community, characterized by his dominant and aggressive personality. He actively asserts his claim over Ettie, showcasing a possessive nature towards her. Furthermore, Baldwin is known for his confrontational behavior, notably clashing with McMurdo, which highlights his role as both an antagonist and a figure of authority among his peers. \n\nAs a member of the lodge, Baldwin is recognized for his cruel and unfriendly demeanor during meeti..."}, {"id": "BROTHER MORRIS", "label": "BROTHER MORRIS", "type": "PERSON", "degree": 6, "frequency": 3, "description": "Brother Morris is a member of a local lodge who voices significant concerns regarding the operations and influence of both the organization itself and larger entities within the community. He has noted the \"heavy hand\" of the lodge, highlighting the need for caution, particularly in actions associated with James Stanger, suggesting that he perceives potential risks or repercussions for the lodge members involved in such decisions.\n\nAdditionally, Brother Morris expresses worries about the impact..."}, {"id": "VERMISSA HERALD", "label": "VERMISSA HERALD", "type": "ORGANIZATION", "degree": 6, "frequency": 1, "description": "The Vermissa Herald is a newspaper office where an editor was attacked during the events described."}, {"id": "MC GINTY", "label": "MC GINTY", "type": "PERSON", "degree": 4, "frequency": 1, "description": "McGinty is the chairman of the lodge who facilitates the discussion regarding the claims made by McMurdo."}, {"id": "STATE & MERTON COUNTY RAILROAD COMPANY", "label": "STATE & MERTON COUNTY RAILROAD COMPANY", "type": "ORGANIZATION", "degree": 3, "frequency": 1, "description": "The State & Merton County Railroad Company is involved in purchasing property vacated by local individuals, including Archie Swindon."}, {"id": "FREEMAN'S SOCIETY", "label": "FREEMAN'S SOCIETY", "type": "ORGANIZATION", "degree": 3, "frequency": 1, "description": "A society in Chicago in which members swore vows of charity and fidelity, but which has been associated with criminal activities and violence."}, {"id": "MARKET SQUARE", "label": "MARKET SQUARE", "type": "GEO", "degree": 3, "frequency": 2, "description": "Market Square is a significant location in the town, serving as a central hub for various activities. It is notable for being the site where Morris began his venture into the dry goods business, symbolizing his aspirations to improve his circumstances prior to facing challenges with crime. This effort highlights Morris's determination for a better life and his initial steps towards entrepreneurial endeavors.\n\nIn addition to Morris's store, Market Square is home to Boss McGinty's saloon, adding ..."}, {"id": "WEST GILMERTON GENERAL MINING COMPANY", "label": "WEST GILMERTON GENERAL MINING COMPANY", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "The West Gilmerton General Mining Company has acquired several mines in the area that were previously owned by smaller operators."}, {"id": "WEST SECTION COALING COMPANY", "label": "WEST SECTION COALING COMPANY", "type": "ORGANIZATION", "degree": 2, "frequency": 2, "description": "The West Section Coaling Company is a firm that operates in the coal supply industry. As part of its corporate responsibilities, the company has made its annual financial contribution to the lodge. This contribution is a testament to the company's commitment to fulfilling its obligations and supporting community initiatives. Through its operations in coal supply, the West Section Coaling Company plays a role in the energy sector, while also engaging in financial participation that benefits loca..."}, {"id": "UNION BAR", "label": "UNION BAR", "type": "ORGANIZATION", "degree": 2, "frequency": 1, "description": "The Union Bar is a location where Baldwin and others gather before executing their plan."}, {"id": "ARCHIE SWINDON", "label": "ARCHIE SWINDON", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Archie Swindon is a former local mine owner who sold his property and left the district due to pressure from a ring of blackmailers."}, {"id": "DAILY HERALD", "label": "DAILY HERALD", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Daily Herald publishes news that includes the report of the attack on the editor of the Vermissa Herald."}, {"id": "COLD NIGHT", "label": "COLD NIGHT", "type": "EVENT", "degree": 1, "frequency": 1, "description": "A bitterly cold night when the events at the Vermissa Herald occurred, including the attack on the editor."}, {"id": "ARTHUR WILLABY", "label": "ARTHUR WILLABY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Arthur Willaby is a character who was present during the encounter at the Vermissa Herald office."}, {"id": "CATHOLIC", "label": "CATHOLIC", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Referring to the Catholic Church, which Morris indicates would not offer him spiritual guidance due to his association with crime as a Scowrer."}, {"id": "EAST", "label": "EAST", "type": "GEO", "degree": 1, "frequency": 1, "description": "The East is referenced as a region where Morris had a store and good friends, implying it has some economic significance or connection to the characters."}, {"id": "STYLESTOWN", "label": "STYLESTOWN", "type": "GEO", "degree": 1, "frequency": 1, "description": "Stylestown is a location mentioned in connection with a shooting incident involving lodge members."}, {"id": "OLD MAN CRABBE", "label": "OLD MAN CRABBE", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Old man Crabbe is the person whose shooting is contested by members of the lodge, leading to a dispute over head money for the incident."}], "edges": [{"source": "BALDWIN", "target": "MC MURDO", "weight": 9.0, "description": "Baldwin and McMurdo have a hostile relationship, with Baldwin openly confronting McMurdo over Ettie."}, {"source": "MC MURDO", "target": "BALDWIN", "weight": 9.0, "description": "McMurdo and Baldwin share a professional relationship, demonstrated through their interactions during lodge meetings. In these meetings, McMurdo acknowledges Baldwin's suggestions, particularly emphasizing the urgency of addressing certain threats. This collaborative dynamic highlights McMurdo's respect for Baldwin's perspective and their mutual commitment to addressing pressing issues within their organization."}, {"source": "BROTHER MORRIS", "target": "LODGE", "weight": 8.0, "description": "Brother Morris is a respected figure within the lodge, known for his active involvement and influence on its direction and decisions. He plays an essential role in voicing concerns and advocating for the community's interests, particularly regarding the impact of larger companies on the local economy. His insights reflect a deep commitment to balancing the lodge's goals with the well-being of the local community, highlighting the importance of maintaining economic stability and support for loca..."}, {"source": "MORRIS", "target": "MC MURDO", "weight": 8.0, "description": "Morris warns McMurdo about the dangers of the Freeman's Society, urging him to reconsider his choices"}, {"source": "MORRIS", "target": "FREEMAN'S SOCIETY", "weight": 7.0, "description": "Morris describes his involvement in the Freeman's Society and the moral decay it has caused in his life"}, {"source": "MC GINTY", "target": "MC MURDO", "weight": 7.0, "description": "McGinty is facilitating the discussion presented by McMurdo concerning Birdy Edwards"}, {"source": "MC MURDO", "target": "LODGE", "weight": 7.0, "description": "McMurdo is a member of the lodge and participates in their discussions and decisions"}, {"source": "MORRIS", "target": "CATHOLIC", "weight": 6.0, "description": "Morris describes his excommunication from the Catholic Church due to his involvement with the Scowrers"}, {"source": "MC MURDO", "target": "FREEMAN'S SOCIETY", "weight": 6.0, "description": "McMurdo acknowledges his membership in the Freeman's Society, discussing its impact on moral choices"}, {"source": "BROTHER MORRIS", "target": "WEST GILMERTON GENERAL MINING COMPANY", "weight": 6.0, "description": "Brother Morris critiques the effects of the West Gilmerton General Mining Company's acquisition of local mines on the community."}, {"source": "ARCHIE SWINDON", "target": "STATE & MERTON COUNTY RAILROAD COMPANY", "weight": 5.0, "description": "Archie Swindon sold his property which was then bought by the State & Merton County Railroad Company."}, {"source": "MORRIS", "target": "MARKET SQUARE", "weight": 5.0, "description": "Morris references his dry goods store on Market Square as part of his past before joining the Freeman's Society"}, {"source": "MC MURDO", "target": "VERMISSA HERALD", "weight": 5.0, "description": "McMurdo attempted to stop the attack on the editor at the Vermissa Herald."}, {"source": "LODGE", "target": "OLD MAN CRABBE", "weight": 5.0, "description": "The lodge is involved in a dispute regarding the head money for the shooting of old man Crabbe, indicating their interest in the incident"}, {"source": "BALDWIN", "target": "LODGE", "weight": 5.0, "description": "Baldwin is an active participant in the lodge's meetings and decision-making processes"}, {"source": "BALDWIN", "target": "MC GINTY", "weight": 5.0, "description": "Baldwin supports McGinty's leadership during the urgency surrounding McMurdo's claims"}, {"source": "UNION BAR", "target": "VERMISSA HERALD", "weight": 4.0, "description": "The Union Bar was where Ted Baldwin and others met before they attacked the Vermissa Herald."}, {"source": "MARKET SQUARE", "target": "FREEMAN'S SOCIETY", "weight": 4.0, "description": "Morris started his store in Market Square, which later became entangled in crime due to his association with the Freeman's Society"}, {"source": "WEST GILMERTON GENERAL MINING COMPANY", "target": "STATE & MERTON COUNTY RAILROAD COMPANY", "weight": 4.0, "description": "Both companies have acquired properties in the region, indicating they are part of the same economic landscape."}, {"source": "WEST SECTION COALING COMPANY", "target": "STATE & MERTON COUNTY RAILROAD COMPANY", "weight": 4.0, "description": "Both companies are involved in local coal and railroad operations, indicating a possible market interaction."}, {"source": "ARTHUR WILLABY", "target": "VERMISSA HERALD", "weight": 3.0, "description": "Arthur Willaby was present during the tumultuous events at the Vermissa Herald."}, {"source": "COLD NIGHT", "target": "VERMISSA HERALD", "weight": 1.0, "description": "The attack on the Vermissa Herald occurred on a cold night, influencing the atmosphere and urgency of the events."}, {"source": "DAILY HERALD", "target": "VERMISSA HERALD", "weight": 1.0, "description": "The Daily Herald reported the incident that took place at the Vermissa Herald."}, {"source": "MORRIS", "target": "EAST", "weight": 1.0, "description": "Morris mentions his past in the East, suggesting a connection to his background and current concerns about safety in the locale."}, {"source": "LODGE", "target": "STYLESTOWN", "weight": 1.0, "description": "Stylestown is the location associated with the lodge-related incident of the shooting of old man Crabbe"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

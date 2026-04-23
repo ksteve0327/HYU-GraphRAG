@@ -1,0 +1,35 @@
+{
+  "community": 56,
+  "level": 1,
+  "parent": 0,
+  "size": 2,
+  "title": "Detective Fiction Community: Lecoq and Gaboriau",
+  "summary": "This community centers around the influential figures Lecoq and Gaboriau in the detective fiction genre. Lecoq, a fictional detective, is critiqued by Sherlock Holmes, while Gaboriau is recognized as the creator of Lecoq, contributing significantly to the development of detective narratives.",
+  "rank": 4.5,
+  "nodes": [
+    {
+      "id": "LECOQ",
+      "label": "LECOQ",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Lecoq is a fictional detective created by Gaboriau, known for his methods of deduction and investigation, albeit considered by Sherlock Holmes as a bungler."
+    },
+    {
+      "id": "GABORIAU",
+      "label": "GABORIAU",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Gaboriau was a French writer known for his detective fiction and contributions to the detective genre, including creating the character Lecoq."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GABORIAU",
+      "target": "LECOQ",
+      "weight": 8.0,
+      "description": "Gaboriau created the character Lecoq, who is a known figure in detective fiction"
+    }
+  ]
+}

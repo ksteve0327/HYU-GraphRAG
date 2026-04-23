@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Complex Intertwining of Justice and Desperation</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 607 · Original size 6 · Nodes 6 · Edges 5</text>
+  <text x="82" y="160" class="summary">The community revolves around key characters involved in a dramatic narrative characterized by vengeance, personal vendettas, and intricate relationships. The unnamed woman is central to the unfolding events involving Professor Coram, Milverton, and the Count...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="638.75" y1="808.19" x2="90.00" y2="751.33" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="638.75" y1="808.19" x2="628.20" y2="421.76" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="638.75" y1="808.19" x2="425.93" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="638.75" y1="808.19" x2="1199.93" y2="1106.64" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="638.75" y1="808.19" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>WOMAN | PERSON | degree 24 | The unidentified woman serves as a pivotal figure in a series of intertwining narratives that showcase themes of vengeance, tragedy, love, and loss. This woman confronts Milverton, a character whose actions have instigated a confrontation, indicative of a personal vendetta against him. Her motivations appear to be deeply rooted in a desire for justice related to the repercussions of Milverton&#x27;s deeds. While the specific identity of the woman remains unnamed, she plays a crucial role in the eve....</title><circle cx="638.75" cy="808.19" r="21.25" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>COUNTESS D&#x27;ALBERT | PERSON | degree 2 | The Countess d&#x27;Albert is a character whose compromising letters are sought for sale to Milverton, indicating her involvement in a scandal.</title><circle cx="1710.00" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HIDING-PLACE | GEO | degree 2 | The hiding-place is a secret location known only to Professor Coram, utilized by the woman to escape detection.</title><circle cx="628.20" cy="421.76" r="12.81" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PRUSSIC ACID | EVENT | degree 1 | Prussic acid is a poison that the woman sent to Holmes as a temptation, symbolizing her desperation and emotional state.</title><circle cx="90.00" cy="751.33" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MAN WITH WOODEN LEG | PERSON | degree 1 | The man with a wooden leg is mentioned as having talked with the woman at the scene, impacting the investigation.</title><circle cx="1199.93" cy="1106.64" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CASE | EVENT | degree 1 | The case refers to the mysterious situation involving Mr. Bennett&#x27;s father, who exhibits unusual behavior and has troubling episodes at home.</title><circle cx="425.93" cy="1210.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="665.00" y="812.19" class="label">WOMAN</text></g>
+</svg>

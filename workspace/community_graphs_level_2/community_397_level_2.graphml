@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MACDONALD">
+      <data key="d0">MACDONALD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">9</data>
+      <data key="d3">5</data>
+      <data key="d4">Inspector MacDonald is a significant character involved in the investigation of the Birlstone Mystery, known for his firm opinions and insights regarding the evidence presented in the case. He plays an essential role in discussing the circumstances surrounding the death of Mr. Douglas, where he considers the possibilities of both suicide and murder. Throughout the investigation, MacDonald exhibits a level of frustration with the situation and with Sherlock Holmes’s methods, indicating a complex...</data>
+    </node>
+    <node id="SERGEANT WILSON">
+      <data key="d0">SERGEANT WILSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">Sergeant Wilson is a prominent figure in the ongoing murder case, identified as a tall, formal, and melancholic man. He serves a crucial role as the local police officer responsible for managing the murder investigation. In his capacity, he holds vigil in the room of Fate, where he is accessible for inquiries from White Mason, indicating his involvement in the broader context of the case.
+
+Wilson possesses all the relevant facts concerning the murder case prior to the arrival of the detectives,...</data>
+    </node>
+    <node id="CEIL BARKER">
+      <data key="d0">CEIL BARKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Cecil Barker is a visitor at the Manor House who discovered the murder and alerted the police.</data>
+    </node>
+    <node id="LONDON DETECTIVE">
+      <data key="d0">LONDON DETECTIVE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A representative of law enforcement from London who is involved in the investigation alongside Holmes.</data>
+    </node>
+    <edge source="MACDONALD" target="LONDON DETECTIVE">
+      <data key="d5">6.0</data>
+      <data key="d6">The London Detective and MacDonald are both participating in the investigation led by Holmes.</data>
+    </edge>
+    <edge source="MACDONALD" target="SERGEANT WILSON">
+      <data key="d5">5.0</data>
+      <data key="d6">Sergeant Wilson has provided relevant facts to Inspector MacDonald about the case</data>
+    </edge>
+    <edge source="SERGEANT WILSON" target="CEIL BARKER">
+      <data key="d5">8.0</data>
+      <data key="d6">Sergeant Wilson is responding to Cecil Barker's report of the murder</data>
+    </edge>
+  </graph>
+</graphml>

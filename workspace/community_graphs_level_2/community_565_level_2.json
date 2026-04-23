@@ -1,0 +1,35 @@
+{
+  "community": 565,
+  "level": 2,
+  "parent": 221,
+  "size": 2,
+  "title": "Selden and Notting Hill Community Impact Report",
+  "summary": "The community around Selden, the notorious escaped convict known as the Notting Hill murderer, is closely tied to the Notting Hill district, marked by his violent past and recent death. Selden's association with this vibrant yet complex area underscores issues of crime, community identity, and public safety.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "SELDEN",
+      "label": "SELDEN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "Selden is a man with a notorious reputation as an escaped convict, widely recognized as the Notting Hill murderer. His violent past has instilled fear among the local populace, marking him as a public danger. Following his escape from Princetown, he became a figure of significant concern, drawing attention from law enforcement and the community alike.\n\nRecent events have culminated in Selden being found dead on the moor, with reports suggesting that he may have broken his neck. The circumstance..."
+    },
+    {
+      "id": "NOTTING HILL",
+      "label": "NOTTING HILL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "Notting Hill is a vibrant district located in London, known for its colorful streets, cultural diversity, and rich history. Within this area, Lower Burke Street is situated, contributing to the neighborhood’s unique character and local flavor. Notting Hill has gained wider recognition through its association with various cultural touchpoints, including the renowned Notting Hill Carnival and the famous film set in the district. \n\nHowever, Notting Hill also carries a more somber narrative, notabl..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SELDEN",
+      "target": "NOTTING HILL",
+      "weight": 8.0,
+      "description": "Selden's identity as the Notting Hill murderer directly links his character to the place he committed his crimes."
+    }
+  ]
+}

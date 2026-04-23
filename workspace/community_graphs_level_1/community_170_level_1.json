@@ -1,0 +1,187 @@
+{
+  "community": 170,
+  "level": 1,
+  "parent": 15,
+  "size": 12,
+  "title": "Charlington Hall and Its Community",
+  "summary": "The community centers around Charlington Hall, a notable residence involved in a current investigation and linked to various significant entities such as Mr. Williamson, Mr. Woodley, and Mr. Carruthers. The relationships between these entities highlight a complex web surrounding the suspicious activities connected to the Hall and the locales of Farnham and its residents.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "CHARLINGTON HALL",
+      "label": "CHARLINGTON HALL",
+      "type": "GEO",
+      "degree": 10,
+      "frequency": 4,
+      "description": "Charlington Hall is a notable residence situated near Farnham, adjacent to Charlington Heath and alongside the road traveled by the narrator. This location serves as a focal point in a current investigation, as it is suspected that an individual involved in the mystery may have sought refuge at Charlington Hall. The hall was not available for summer rental, as it has been leased to a tenant identified as Mr. Williamson. \n\nGiven its strategic position and relevance to the investigation, Charling..."
+    },
+    {
+      "id": "MR. CARRUTHERS",
+      "label": "MR. CARRUTHERS",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 2,
+      "description": "Mr. Carruthers is a wealthy individual noted for his interest in the female protagonist of the narrative. He is affiliated with the Midland Electrical Company and plays a significant role in the story. In addition to his business pursuits, Mr. Carruthers is also the employer of the narrator, which situates him in a position of authority and influence. However, his professional life is marked by complications, as he is described as being involved in a strained situation with a client, suggesting..."
+    },
+    {
+      "id": "MR. WOODLEY",
+      "label": "MR. WOODLEY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Mr. Woodley is a gentleman known for his red moustache and presence at the Hall, often described as odious and hideous."
+    },
+    {
+      "id": "FARNHAM",
+      "label": "FARNHAM",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 4,
+      "description": "Farnham is a significant town in England that serves as a pivotal setting for various events within the narrative. It is notably where Charlington Hall is situated, marking it as a central point in the investigation being conducted by the characters involved. Additionally, Farnham is mentioned as the locality near Surrey where Violet Smith conducts her music lessons, further emphasizing its role in the storyline.\n\nThe town of Farnham also plays an important part in the unfolding of the plot, as..."
+    },
+    {
+      "id": "MR. WILLIAMSON",
+      "label": "MR. WILLIAMSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Mr. Williamson is the elderly gentleman who is currently renting and serves as the tenant of Charlington Hall."
+    },
+    {
+      "id": "GARRULOUS LANDLORD",
+      "label": "GARRULOUS LANDLORD",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The garrulous landlord is the character who provided information about Mr. Williamson and Charlington Hall to Sherlock Holmes."
+    },
+    {
+      "id": "MIDLAND ELECTRICAL COMPANY",
+      "label": "MIDLAND ELECTRICAL COMPANY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Midland Electrical Company is the employer of the female protagonist's fiancé, Cyril."
+    },
+    {
+      "id": "SOUTH AFRICAN GOLD SHARES",
+      "label": "SOUTH AFRICAN GOLD SHARES",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "South African gold shares are mentioned as an interest of Mr. Carruthers, indicating his investment activities."
+    },
+    {
+      "id": "CYCLES",
+      "label": "CYCLES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The act of cycling is portrayed in the text, with a cyclist following a young lady to Charlington Hall."
+    },
+    {
+      "id": "HEATH",
+      "label": "HEATH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The heath surrounding Charlington Hall is described as being open and picturesque, providing context to the setting of the investigation."
+    },
+    {
+      "id": "LONDON HOUSE-AGENT",
+      "label": "LONDON HOUSE-AGENT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The London house-agent is a representative dealing with rentals, including Charlington Hall."
+    },
+    {
+      "id": "CLERICAL AGENCY",
+      "label": "CLERICAL AGENCY",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The clerical agency is involved in inquiries about Mr. Williamson's past and his potential status as a clergyman."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MR. WILLIAMSON",
+      "target": "CHARLINGTON HALL",
+      "weight": 15.0,
+      "description": "Mr. Williamson is the tenant of Charlington Hall, where he is responsible for renting the property."
+    },
+    {
+      "source": "CHARLINGTON HALL",
+      "target": "FARNHAM",
+      "weight": 7.0,
+      "description": "Charlington Hall is located in Farnham, where the investigation into its tenants takes place."
+    },
+    {
+      "source": "MR. CARRUTHERS",
+      "target": "MIDLAND ELECTRICAL COMPANY",
+      "weight": 6.0,
+      "description": "Mr. Carruthers takes an interest in the female protagonist and is connected to her fiancé who works at the Midland Electrical Company"
+    },
+    {
+      "source": "CYCLES",
+      "target": "CHARLINGTON HALL",
+      "weight": 6.0,
+      "description": "The cycling event occurs as the young lady and the man interact on the way to Charlington Hall."
+    },
+    {
+      "source": "LONDON HOUSE-AGENT",
+      "target": "CHARLINGTON HALL",
+      "weight": 6.0,
+      "description": "The London house-agent represents the rental affairs of Charlington Hall."
+    },
+    {
+      "source": "GARRULOUS LANDLORD",
+      "target": "MR. WILLIAMSON",
+      "weight": 6.0,
+      "description": "The garrulous landlord provided information about Mr. Williamson during the conversation with Sherlock Holmes."
+    },
+    {
+      "source": "MR. WOODLEY",
+      "target": "CHARLINGTON HALL",
+      "weight": 5.0,
+      "description": "Mr. Woodley is known to be a regular visitor at Charlington Hall, indicating his relationship to the location."
+    },
+    {
+      "source": "GARRULOUS LANDLORD",
+      "target": "CHARLINGTON HALL",
+      "weight": 5.0,
+      "description": "The garrulous landlord is knowledgeable about Charlington Hall and its tenants, including Mr. Williamson."
+    },
+    {
+      "source": "FARNHAM",
+      "target": "CHARLINGTON HALL",
+      "weight": 4.0,
+      "description": "Farnham is mentioned as a point of reference and is near Charlington Hall, where suspicious activities might lead"
+    },
+    {
+      "source": "MR. WOODLEY",
+      "target": "MR. CARRUTHERS",
+      "weight": 3.0,
+      "description": "Mr. Woodley had a long talk with Mr. Carruthers, which seemed to have excited him afterwards"
+    },
+    {
+      "source": "MR. CARRUTHERS",
+      "target": "SOUTH AFRICAN GOLD SHARES",
+      "weight": 1.0,
+      "description": "Mr. Carruthers is deeply interested in South African gold shares, indicating his financial interests"
+    },
+    {
+      "source": "HEATH",
+      "target": "CHARLINGTON HALL",
+      "weight": 1.0,
+      "description": "The heath is a geographical feature surrounding Charlington Hall, relevant to the setting of the investigation."
+    },
+    {
+      "source": "MR. WILLIAMSON",
+      "target": "CLERICAL AGENCY",
+      "weight": 1.0,
+      "description": "Mr. Williamson has a history that involves a clerical agency, indicating his past may be related to clerical work."
+    }
+  ]
+}

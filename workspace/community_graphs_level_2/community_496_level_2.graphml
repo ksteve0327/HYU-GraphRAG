@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JOHN GARRIDEB">
+      <data key="d0">JOHN GARRIDEB</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">John Garrideb is a character depicted in a mystery narrative, recognizable as a Counsellor at Law hailing from Moorville, Kansas. He plays a crucial role in unraveling the enigmatic elements intertwined with the name "Garrideb." The character is not merely a legal professional; he is also implicated in a storyline involving a criminal background, suggesting layers of complexity in his persona. This duality adds depth to the character, as his legal expertise is juxtaposed with potential nefariou...</data>
+    </node>
+    <node id="THE ADVENTURE OF THE THREE GARRIDEBS">
+      <data key="d0">THE ADVENTURE OF THE THREE GARRIDEBS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">A story written by Arthur Conan Doyle featuring the characters Sherlock Holmes and Dr. Watson, centered around the mysterious name of Garrideb and the implications surrounding it</data>
+    </node>
+    <node id="MOORVILLE">
+      <data key="d0">MOORVILLE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Moorville is the town in Kansas, USA, where John Garrideb is associated</data>
+    </node>
+    <edge source="JOHN GARRIDEB" target="THE ADVENTURE OF THE THREE GARRIDEBS">
+      <data key="d5">7.0</data>
+      <data key="d6">John Garrideb is a character involved in the events of "The Adventure of the Three Garridebs"</data>
+    </edge>
+    <edge source="JOHN GARRIDEB" target="MOORVILLE">
+      <data key="d5">1.0</data>
+      <data key="d6">Moorville is the hometown of John Garrideb, indicating his origin</data>
+    </edge>
+  </graph>
+</graphml>

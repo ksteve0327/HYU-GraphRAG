@@ -1,0 +1,908 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOLMES">
+      <data key="d0">HOLMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">537</data>
+      <data key="d3">197</data>
+      <data key="d4">Sherlock Holmes is a renowned fictional detective created by Sir Arthur Conan Doyle, celebrated for his exceptional intellect, keen observational skills, and extraordinary deductive reasoning. Central to numerous narratives, Holmes showcases his prowess in solving complex criminal investigations, often alongside his loyal companion, Dr. John Watson. Together, they navigate a series of intricate cases that highlight both personal and societal dynamics.
+
+Holmes engages in a diverse range of inves...</data>
+    </node>
+    <node id="MR. MERRYWEATHER">
+      <data key="d0">MR. MERRYWEATHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">Mr. Merryweather is a prominent bank director in London, notably serving as the chairman of the directors of a bank. He plays a significant role in discussions regarding the security of valuable gold that is stored in the bank's cellar. His position highlights his responsibility for safeguarding the bank's assets and ensuring the trust of its clientele.
+
+Mr. Merryweather’s narrative unfolds in the backdrop of an intriguing adventure tied to a notorious criminal named John Clay, who is involved ...</data>
+    </node>
+    <node id="GRIMPEN">
+      <data key="d0">GRIMPEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">7</data>
+      <data key="d4">Grimpen is a hamlet located in Dartmoor, Devon, serving as a significant backdrop for various key events in the narrative surrounding the mysterious happenings at Baskerville Hall. This locality is primarily known for being the headquarters of Dr. Mortimer, who practices medicine in this area, highlighting its importance in the broader context of the story. 
+
+Not only is Grimpen notable for its connection to Dr. Mortimer, but it also plays a pivotal role in the investigation concerning Selden's...</data>
+    </node>
+    <node id="JOSIAH BROWN">
+      <data key="d0">JOSIAH BROWN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Josiah Brown is the owner of Laburnum Villa and is involved in the case that Sherlock Holmes is investigating.</data>
+    </node>
+    <node id="DANCING MEN">
+      <data key="d0">DANCING MEN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+      <data key="d4">The Dancing Men refers to a series of enigmatic pictures that play a crucial role in the investigation involving Elsie, serving as a key element in unraveling the mystery. These drawings are not merely artistic but are believed to contain coded messages, which become a focal point for analytical scrutiny. The drawings are described as mysterious, hinting at their significance and the importance of deciphering their meaning to advance the narrative of the investigation.
+
+Holmes, the renowned det...</data>
+    </node>
+    <node id="GUN">
+      <data key="d0">GUN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A shotgun is a significant piece of evidence in the murder case, examined by Holmes and MacDonald for clues related to the crime.</data>
+    </node>
+    <node id="BRANDY">
+      <data key="d0">BRANDY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Brandy is a distilled beverage notable for its comforting qualities, often utilized in stressful situations to provide relief or bolster recovery. It plays a significant role in several narratives, highlighting its importance as a substance for emotional and physical stabilization during times of distress.
+
+In one instance, brandy is identified as a crucial requirement for Ian Murdoch, who is in need of immediate relief, underscoring the urgency of his circumstances. This portrayal underlines b...</data>
+    </node>
+    <node id="READING">
+      <data key="d0">READING</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Reading is identified as a significant location within the context of the narrative involving fugitives. The town serves as a focal point toward which the characters are heading, making it crucial for the unfolding events surrounding their search. Additionally, Reading is identified as a town situated near Eyford, indicating its geographical relevance in relation to other locations mentioned in the storyline.
+
+The town of Reading is further referenced as a destination for train journeys, highli...</data>
+    </node>
+    <node id="MORLEYS MYSTERY">
+      <data key="d0">MORLEYS MYSTERY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Molesey Mystery refers to a case involving three undetected murders which Holmes and his friend investigate.</data>
+    </node>
+    <node id="MAPLETON STABLES">
+      <data key="d0">MAPLETON STABLES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Mapleton Stables is a location mentioned in the context of an investigation, associated with a man named Simpson.</data>
+    </node>
+    <node id="ASIATIC DISEASE">
+      <data key="d0">ASIATIC DISEASE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Asiatic disease is a mysterious illness contracted by Holmes in London that is referenced as having possibly affected Victor Savage as well.</data>
+    </node>
+    <node id="BURN">
+      <data key="d0">BURN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A unique mark identified on Mr. Douglas's forearm that appears to be a branded triangle inside a circle, suggesting potential connections to the circumstances around his death.</data>
+    </node>
+    <node id="KING-DEVIL">
+      <data key="d0">KING-DEVIL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Described as an adversary of great power in the narrative, the king-devil represents a formidable challenge that the characters feel is overwhelming.</data>
+    </node>
+    <node id="AGATHA">
+      <data key="d0">AGATHA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Agatha is portrayed as Holmes's fiancée, involved in the narrative as someone who aids in the plan to retrieve documents.</data>
+    </node>
+    <node id="CIGARETTE">
+      <data key="d0">CIGARETTE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">In the text, "CIGARETTE" serves as a significant symbol and activity among the characters, particularly highlighting the contemplative nature of their interactions. One notable moment occurs when Holmes lights a cigarette while engaging in a discussion about his deductive methods and observations with the narrator. This act is not merely a casual detail; it underscores Holmes's character as an intelligent and methodical thinker who finds solace and inspiration in such moments of relaxation. 
+
+A...</data>
+    </node>
+    <node id="GOROT">
+      <data key="d0">GOROT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Gorot is a young man who has recently come under police scrutiny in connection with an ongoing investigation. Over the course of nine weeks, he has been monitored as a clerk involved in the case; however, the investigation has yielded no significant evidence against him. Despite the suspicion surrounding him, the lack of notable results suggests that there may be insufficient grounds for any accusations at this time.</data>
+    </node>
+    <node id="HANSOM CAB">
+      <data key="d0">HANSOM CAB</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A hansom cab is a type of horse-drawn vehicle used for transport, which plays a role in the chase of a character in the story.</data>
+    </node>
+    <node id="CRIMINAL GANG">
+      <data key="d0">CRIMINAL GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The criminal gang referred to in the text are identified as coiners, involved in a plot and central to the investigation undertaken by Holmes and the inspector.</data>
+    </node>
+    <node id="FINANCIER">
+      <data key="d0">FINANCIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The financier is a client of Holmes and Watson whose recent distress is due to the disappearance of his niece and the loss of his previous prosperity.</data>
+    </node>
+    <node id="BRADSTREET">
+      <data key="d0">BRADSTREET</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Inspector Bradstreet is a police official involved in a significant criminal investigation, as detailed in the text. He plays a crucial role as an inspector who not only conducts inspections but also participates in discussions related to the search for criminals. During his interactions with Sherlock Holmes, Bradstreet seeks insights and opinions regarding the case they are examining together. Their collaborative effort exemplifies the partnership between the informed authority of the police a...</data>
+    </node>
+    <node id="SAVAGE DWARF">
+      <data key="d0">SAVAGE DWARF</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The savage dwarf is a character present in the narrative, depicted with a frightening appearance during the chase.</data>
+    </node>
+    <node id="SPECTATORS">
+      <data key="d0">SPECTATORS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Spectators are the crowd of well-dressed and ill-dressed people who gather to watch the altercation and later assist the injured man.</data>
+    </node>
+    <node id="CABMAN">
+      <data key="d0">CABMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">CABMAN is a character integral to the narrative that unfolds surrounding the capture of the criminal Jefferson Hope in the Sherlock Holmes stories. Acting as a driver, the cabman is called upon by Inspector Gregson during the investigation, demonstrating his role as an accessory to the main action. While providing support to the detective, the cabman contributes to the unfolding events, assisting Holmes in his pursuit of justice. His involvement underscores the collaborative nature of investiga...</data>
+    </node>
+    <node id="THE BELLS">
+      <data key="d0">THE BELLS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bell-rope in Miss Stoner's room is examined as a potential clue concerning the mystery of her sister's fate.</data>
+    </node>
+    <node id="LOUIS LA ROTHIERE">
+      <data key="d0">LOUIS LA ROTHIERE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Louis La Rothiere is another important figure in the case being investigated by Holmes, living at Campden Mansions, Notting Hill.</data>
+    </node>
+    <node id="THE PICTURE OF RUIN">
+      <data key="d0">THE PICTURE OF RUIN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The state of disrepair of the building and its features are assessed during the investigation to understand their potential clues.</data>
+    </node>
+    <node id="HONEYDEW TOBACCO BOX">
+      <data key="d0">HONEYDEW TOBACCO BOX</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The honeydew tobacco box is a parcel that contains evidence crucial to the ongoing investigation in Croydon.</data>
+    </node>
+    <node id="PEASANT">
+      <data key="d0">PEASANT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The peasant is a local man who was asked by Holmes to guide the police after the discovery of the body.</data>
+    </node>
+    <node id="PALMER">
+      <data key="d0">PALMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Palmer is another character referenced in relation to the type of tyre that was used in the investigation tracks.</data>
+    </node>
+    <node id="YELLOW CARDBOARD BOX">
+      <data key="d0">YELLOW CARDBOARD BOX</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The yellow cardboard box is an important piece of evidence examined by Holmes during the investigation.</data>
+    </node>
+    <node id="BARCLAYS">
+      <data key="d0">BARCLAYS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Barclays are a couple involved in a dispute that is central to the case being investigated by Holmes.</data>
+    </node>
+    <node id="CHEQUERS">
+      <data key="d0">CHEQUERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Chequers is an inn in Camford that Holmes mentions for accommodation during their investigation.</data>
+    </node>
+    <node id="MR. CUNNINGHAM'S SON">
+      <data key="d0">MR. CUNNINGHAM'S SON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The son of Mr. Cunningham who also provided information during the investigation of the robbery and murder.</data>
+    </node>
+    <node id="THE CRIME SCENE">
+      <data key="d0">THE CRIME SCENE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The scene of the crime where the unfortunate William Kirwan was found dead with a revolver wound.</data>
+    </node>
+    <node id="QUEEN ANNE HOUSE">
+      <data key="d0">QUEEN ANNE HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Queen Anne house is the scene of the crime where William Kirwan was found dead, suggesting a potential backdrop for the events leading to the murder.</data>
+    </node>
+    <node id="C. I. D.">
+      <data key="d0">C. I. D.</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">C. I. D. refers to the Criminal Investigation Department, part of Scotland Yard.</data>
+    </node>
+    <node id="INDIAN">
+      <data key="d0">INDIAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The Indian is a prominent figure residing in the college, characterized as a sensitive individual who becomes involved in the unfolding investigation. As one of the three men under suspicion, he is observed pacing in his room during critical moments of the inquiry. His interactions with Holmes, the investigator, add depth to his character, revealing a complex personality amidst the tension of the investigation. In this context, the Indian's demeanor and actions contribute to the overarching mys...</data>
+    </node>
+    <node id="HEREFORD">
+      <data key="d0">HEREFORD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hereford is a town which Holmes and Watson plan to travel to, likely to see James McCarthy.</data>
+    </node>
+    <node id="COUNTY PAPER">
+      <data key="d0">COUNTY PAPER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The weekly county paper contains important news, including a verbatim account of the inquest related to James McCarthy's case.</data>
+    </node>
+    <node id="LESADR">
+      <data key="d0">LESADR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lestrade is a detective at Scotland Yard who collaborates with Holmes on the case.</data>
+    </node>
+    <node id="LANGDALE PIKE">
+      <data key="d0">LANGDALE PIKE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Langdale Pike is a notable figure whom Holmes intends to consult for insights related to social scandals pertinent to his investigation. Recognized as a social commentator, Pike has garnered a reputation for his engaging gossip columns published in various newspapers. His expertise in societal affairs and scandals makes him a valuable resource for Holmes, who seeks clarity and information from those well-versed in the intricacies of social dynamics. Through his columns, Langdale Pike offers com...</data>
+    </node>
+    <node id="CUMMINGS">
+      <data key="d0">CUMMINGS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Cummings is a character who seemingly has a case that Holmes is going to help with.</data>
+    </node>
+    <node id="DUNBAR">
+      <data key="d0">DUNBAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Dunbar is a character involved in the conversation about the case that Holmes is working on.</data>
+    </node>
+    <node id="DEATH OF SELDEN">
+      <data key="d0">DEATH OF SELDEN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An event marking the death of Selden, which is significant in the context of the investigation.</data>
+    </node>
+    <node id="MERRIPIT">
+      <data key="d0">MERRIPIT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Merripit is the out-house where the hound is suggested to be kept, revealing a possible location linked to the events.</data>
+    </node>
+    <node id="GERMAN GOVERNMENT">
+      <data key="d0">GERMAN GOVERNMENT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The German Government refers to the political authority in Germany, which has interests in national security and intelligence matters.</data>
+    </node>
+    <node id="WARNER">
+      <data key="d0">WARNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Warner is an excited rustic who brings news to Holmes and Watson about a lady who broke away and managed to escape.</data>
+    </node>
+    <node id="CORK-SCREW">
+      <data key="d0">CORK-SCREW</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cork-screw was found near the bottle of wine, suggesting it was part of the scene of interest during the investigation.</data>
+    </node>
+    <node id="PENCIL">
+      <data key="d0">PENCIL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The pencil is an important item that Holmes identifies as being used by the intruder; it could provide clues about the suspect.</data>
+    </node>
+    <node id="HIND WHEEL">
+      <data key="d0">HIND WHEEL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hind wheel of Dr. Armstrong's carriage is a key detail that Holmes uses to apply the aniseed for tracking purposes.</data>
+    </node>
+    <node id="LONDON POLICE">
+      <data key="d0">LONDON POLICE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The London Police serve as a pivotal law enforcement agency in the city, responsible for a variety of criminal investigations and public safety initiatives. Notably, they are involved in high-profile cases, such as the investigation surrounding the mysterious black pearl, where their efforts included working to recover this valuable item. In addition to their investigative duties, the London Police play a crucial role in collaboration with renowned figures in crime-solving, such as Sherlock Hol...</data>
+    </node>
+    <node id="KHARTOUM">
+      <data key="d0">KHARTOUM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Khartoum is where Holmes met with the Khalifa and communicated results to the Foreign Office.</data>
+    </node>
+    <node id="OSCAR MEUNIER">
+      <data key="d0">OSCAR MEUNIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Monsieur Oscar Meunier is an artist from Grenoble, known for creating a wax bust to deceive onlookers regarding Holmes's whereabouts.</data>
+    </node>
+    <node id="VIOLIN">
+      <data key="d0">VIOLIN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The violin is a stringed musical instrument that Sherlock Holmes plays well, exhibiting remarkable but eccentric abilities.</data>
+    </node>
+    <node id="CREOSOTE">
+      <data key="d0">CREOSOTE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Creosote is a substance mentioned in the context of the investigation, indicating that it played a role in the evidence found.</data>
+    </node>
+    <node id="ATHLENEY JONES">
+      <data key="d0">ATHLENEY JONES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Athelney Jones is a detective who expresses skepticism towards Holmes's theories.</data>
+    </node>
+    <node id="WATER-BARREL">
+      <data key="d0">WATER-BARREL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The water-barrel serves as a significant location in the narrative where characters are observed and discussed.</data>
+    </node>
+    <node id="FURZE-BUSH">
+      <data key="d0">FURZE-BUSH</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The FURZE-BUSH is a significant location in the investigation surrounding the disappearance and subsequent death of John Straker. It is specifically noted as being situated near the stables, where Straker's overcoat was discovered. This finding has emerged as critical evidence in the case, directly linking the furze-bush to the circumstances of Straker's demise. The presence of the coat in this particular location suggests a possible connection to the events leading to his disappearance, making...</data>
+    </node>
+    <node id="TRAMPLED MUD">
+      <data key="d0">TRAMPLED MUD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The trampled mud is a physical evidence at the scene that Holmes examines to gather clues about the incident involving John Straker.</data>
+    </node>
+    <node id="HOLLOW">
+      <data key="d0">HOLLOW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hollow is the area where the body of John Straker was discovered, crucial to the investigation.</data>
+    </node>
+    <node id="INQUIRY">
+      <data key="d0">INQUIRY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The act of inquiry represents the investigative actions taken by Holmes and others to uncover details about the case.</data>
+    </node>
+    <node id="BRIARBRAE">
+      <data key="d0">BRIARBRAE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Briarbrae is a significant location mentioned in the context of an ongoing investigation that involves Phelps and Holmes. Phelps expresses a desire to return to Briarbrae, highlighting its importance in his personal connection to the case. While Briarbrae plays a role in the investigation, it is noted that it is not the primary focus of Holmes's efforts. This indicates that although Briarbrae is relevant, the investigation's direction may lie elsewhere, suggesting that other locations or aspect...</data>
+    </node>
+    <node id="EVENING">
+      <data key="d0">EVENING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The term "EVENING" refers to a significant time frame in the context of an investigation led by Sherlock Holmes. During this period, Holmes employs his remarkable talent for disguise as he seeks to uncover critical information about Milverton's dealings. This particular event not only showcases Holmes's investigative methods but also emphasizes the strategic aspects of his character, highlighting his ability to blend into different environments to gather necessary insights.
+
+Furthermore, the ev...</data>
+    </node>
+    <node id="WINDOW CURTAINS">
+      <data key="d0">WINDOW CURTAINS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The window curtains provide cover for Holmes and his companion as they hide during their covert operation.</data>
+    </node>
+    <node id="ELECTRIC LIGHT">
+      <data key="d0">ELECTRIC LIGHT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The electric light is mentioned as being a source they are avoiding to remain undetected during their operation.</data>
+    </node>
+    <node id="APLEDORE TOWERS">
+      <data key="d0">APLEDORE TOWERS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Appledore Towers is the location where a remarkable murder occurred, prompting Holmes's investigation.</data>
+    </node>
+    <node id="AGONY COLUMN">
+      <data key="d0">AGONY COLUMN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">An agony column is part of a newspaper traditionally used for personal advertisements and communications, utilized by the lodger to avoid detection.</data>
+    </node>
+    <node id="DOG-CART">
+      <data key="d0">DOG-CART</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">The dog-cart is a mode of transportation utilized by both Holmes and the Vicar to rapidly reach the investigation site in a murder case. Its lightweight design signifies an efficient and urgent means of travel, reflecting the necessity of quick action in response to the unfolding events. Specifically, the chief Sussex detective employs the dog-cart to facilitate swift movement, emphasizing its role as a pivotal tool in the investigative process. By serving as a practical and effective transport...</data>
+    </node>
+    <node id="P. T.">
+      <data key="d0">P. T.</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">P. T. is a mysterious individual whose note prompts Holmes and Watson to investigate further.</data>
+    </node>
+    <node id="DOCTOR WATSON">
+      <data key="d0">DOCTOR WATSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Doctor Watson is the friend and confidant of Sherlock Holmes, often accompanying him on his investigations.</data>
+    </node>
+    <node id="TAPANULI FEVER">
+      <data key="d0">TAPANULI FEVER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Tapanuli fever is a disease that has impacted Holmes and represents a significant health concern during the conversation.</data>
+    </node>
+    <node id="CROSBY">
+      <data key="d0">CROSBY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Crosby is referenced as a banker whose story is among the intriguing cases within the year 1894 for Holmes.</data>
+    </node>
+    <node id="ADDLETON TRAGEDY">
+      <data key="d0">ADDLETON TRAGEDY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Addleton tragedy is one of the cases from 1894 featured in the narrative, although specifics are not provided in the excerpt.</data>
+    </node>
+    <node id="SMITH-MORTIMER SUCCESSION CASE">
+      <data key="d0">SMITH-MORTIMER SUCCESSION CASE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">This case, also mentioned by Holmes, involves a noteworthy legal matter from 1894.</data>
+    </node>
+    <node id="MAC KINNON">
+      <data key="d0">MAC KINNON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector MacKinnon is a police inspector involved in the case and has reservations about Holmes's methods.</data>
+    </node>
+    <node id="DUES OF LAW">
+      <data key="d0">DUES OF LAW</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The due form of law refers to the structured legal process and proceedings that are followed in a courtroom setting.</data>
+    </node>
+    <node id="LOWTHER ARCADE">
+      <data key="d0">LOWTHER ARCADE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lowther Arcade is a location mentioned where a rendezvous takes place in the narrative.</data>
+    </node>
+    <node id="CANTERBURY">
+      <data key="d0">CANTERBURY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Canterbury is a station where Holmes and Watson alight to avoid capture by Moriarty.</data>
+    </node>
+    <node id="POMPEY">
+      <data key="d0">POMPEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Pompey is a dog owned by Holmes, trained to track scents, specifically in the context of the current chase.</data>
+    </node>
+    <node id="GERMAN CRUISER">
+      <data key="d0">GERMAN CRUISER</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A German cruiser is a naval ship referenced by Holmes in relation to plans for navigation in the Solent, highlighting military and strategic interests.</data>
+    </node>
+    <edge source="HOLMES" target="DOCTOR WATSON">
+      <data key="d5">18.0</data>
+      <data key="d6">Holmes and Doctor Watson are engaged in a collaborative investigation regarding a theft that occurred at a London bank. Their teamwork is characterized by a close partnership, which has been a hallmark of their relationship throughout their numerous adventures. Together, they employ their complementary skills; Holmes, known for his exceptional deductive reasoning and keen observational abilities, leads the inquiry, while Watson provides crucial support, often contributing his medical expertise ...</data>
+    </edge>
+    <edge source="HOLMES" target="GRIMPEN">
+      <data key="d5">18.0</data>
+      <data key="d6">Holmes is deeply involved in the investigation surrounding the enigmatic events occurring in the vicinity of Grimpen, a location that he identifies as significant to the case at hand. Grimpen is not just a mere backdrop; it is intrinsically linked to the unraveling mystery involving Dr. Mortimer and the unfortunate death of Selden. Holmes's communication about the happenings in Grimpen underscores its critical relevance to the overall investigation, as he meticulously pieces together the thread...</data>
+    </edge>
+    <edge source="HOLMES" target="GUN">
+      <data key="d5">15.0</data>
+      <data key="d6">Holmes is actively engaged in an investigation centered around a murder case, with a significant focus on a gun that was discovered at the crime scene. His examination of the gun serves as a critical component in his efforts to gather evidence and reconstruct the events surrounding the murder. By meticulously analyzing the weapon, Holmes aims to uncover pivotal information that can link the gun to the crime and aid in clarifying the circumstances under which the murder was committed. This proce...</data>
+    </edge>
+    <edge source="HOLMES" target="BRADSTREET">
+      <data key="d5">15.0</data>
+      <data key="d6">Holmes and Bradstreet are both engaged in investigating criminal activities, collaborating closely to enhance their search for criminals. This partnership showcases a professional relationship where Holmes actively seeks insights from Inspector Bradstreet regarding critical information relating to the case of Neville St. Clair. Their combined efforts reflect a strategic alliance in the pursuit of justice, allowing them to share valuable insights and formulate effective strategies during their i...</data>
+    </edge>
+    <edge source="HOLMES" target="MR. MERRYWEATHER">
+      <data key="d5">15.0</data>
+      <data key="d6">Holmes is currently engaged in a collaboration with Mr. Merryweather to prevent the theft of gold from a London bank. This partnership has led them to embark on a nocturnal expedition aimed at investigating the crime in question. Together, they are utilizing their combined skills and resources to thwart the criminal activities surrounding the bank, demonstrating their commitment to upholding justice and ensuring the safety of the bank's assets.</data>
+    </edge>
+    <edge source="HOLMES" target="LANGDALE PIKE">
+      <data key="d5">13.0</data>
+      <data key="d6">Holmes is actively seeking information from Langdale Pike related to social scandals that are pertinent to his current investigation. He relies on Langdale Pike as a key source for information concerning both social scandals and various criminal cases. This collaboration suggests that Langdale Pike plays a significant role in providing insights and leads that assist Holmes in unraveling complex social issues tied to his investigative pursuits. Through their interactions, Holmes aims to leverage...</data>
+    </edge>
+    <edge source="HOLMES" target="INDIAN">
+      <data key="d5">5.0</data>
+      <data key="d6">The Indian interacts with Holmes during his architectural studies, indicating a suspicious demeanor</data>
+    </edge>
+    <edge source="HOLMES" target="DANCING MEN">
+      <data key="d5">10.0</data>
+      <data key="d6">Holmes is engaged in solving a complex mystery that revolves around the phenomenon of the "dancing men." He meticulously analyzes the dancing men, connecting their significance to the broader enigma he is investigating. Through this analysis, Holmes demonstrates his keen observational skills and his ability to uncover hidden meanings within seemingly innocuous elements. The dancing men serve as a crucial clue in his investigation, suggesting a deeper narrative that is essential for unraveling t...</data>
+    </edge>
+    <edge source="HOLMES" target="YELLOW CARDBOARD BOX">
+      <data key="d5">9.0</data>
+      <data key="d6">Holmes examines the yellow cardboard box, which contains crucial evidence for the investigation.</data>
+    </edge>
+    <edge source="HOLMES" target="HONEYDEW TOBACCO BOX">
+      <data key="d5">9.0</data>
+      <data key="d6">Holmes examines the honeydew tobacco box as a critical piece of evidence in the investigation.</data>
+    </edge>
+    <edge source="HOLMES" target="FINANCIER">
+      <data key="d5">9.0</data>
+      <data key="d6">Holmes is investigating the financier's situation and is dedicated to uncovering the truth surrounding the distressing events affecting him.</data>
+    </edge>
+    <edge source="HOLMES" target="QUEEN ANNE HOUSE">
+      <data key="d5">9.0</data>
+      <data key="d6">Holmes investigates the Queen Anne house, the site of William Kirwan's murder, to gather evidence and clues</data>
+    </edge>
+    <edge source="HOLMES" target="WINDOW CURTAINS">
+      <data key="d5">9.0</data>
+      <data key="d6">Holmes uses the window curtains as a hiding place to avoid detection by Milverton</data>
+    </edge>
+    <edge source="HOLMES" target="TAPANULI FEVER">
+      <data key="d5">9.0</data>
+      <data key="d6">Holmes is suffering from Tapanuli fever, affecting his health and mental state</data>
+    </edge>
+    <edge source="HOLMES" target="ASIATIC DISEASE">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes is currently suffering from the Asiatic disease, which is a central concern of the dialogue</data>
+    </edge>
+    <edge source="HOLMES" target="P. T.">
+      <data key="d5">8.0</data>
+      <data key="d6">P. T.'s urgent note motivates Holmes to investigate Blessington's situation quickly</data>
+    </edge>
+    <edge source="HOLMES" target="PENCIL">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes identifies the pencil as a potential clue that can lead to identifying the intruder</data>
+    </edge>
+    <edge source="HOLMES" target="COUNTY PAPER">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes requests the county paper to gather details about the inquest, indicating it is crucial to his investigation</data>
+    </edge>
+    <edge source="HOLMES" target="KING-DEVIL">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes is positioned as a counter to the king-devil, indicating a conflict relationship where Holmes seeks to defeat this powerful adversary</data>
+    </edge>
+    <edge source="HOLMES" target="HIND WHEEL">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes applies the aniseed to the hind wheel of Dr. Armstrong's carriage to follow the scent in his investigation.</data>
+    </edge>
+    <edge source="HOLMES" target="THE BELLS">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes examines the bell-rope for clues, which leads to significant findings concerning the situation in Miss Stoner's room.</data>
+    </edge>
+    <edge source="HOLMES" target="ELECTRIC LIGHT">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes avoids turning on the electric light to maintain the element of surprise during their operation</data>
+    </edge>
+    <edge source="HOLMES" target="THE CRIME SCENE">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes is investigating the crime scene related to William's death</data>
+    </edge>
+    <edge source="HOLMES" target="AGATHA">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes and Agatha are engaged, with Agatha assisting Holmes in his investigative duties</data>
+    </edge>
+    <edge source="HOLMES" target="INQUIRY">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes's examination of the case involves various inquiries aimed at solving the mystery.</data>
+    </edge>
+    <edge source="HOLMES" target="LONDON POLICE">
+      <data key="d5">8.0</data>
+      <data key="d6">Sherlock Holmes is a renowned detective known for his exceptional analytical skills and his ability to communicate effectively with the London Police. His collaboration with the London Police is marked by several key interactions that showcase their partnership in criminal investigations. One notable instance is when Holmes reaches out to the London Police to inform them about the notorious criminal Moriarty, seeking their assistance in dealing with the threat he poses. This communication under...</data>
+    </edge>
+    <edge source="HOLMES" target="CRIMINAL GANG">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes is investigating the activities and whereabouts of the criminal gang, indicating a direct connection in the narrative</data>
+    </edge>
+    <edge source="HOLMES" target="TRAMPLED MUD">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes analyzes the trampled mud for evidence, which is significant for understanding the events leading up to John Straker's death</data>
+    </edge>
+    <edge source="HOLMES" target="HOLLOW">
+      <data key="d5">8.0</data>
+      <data key="d6">Holmes investigates the hollow where John Straker's body was found, which is central to uncovering details about the case</data>
+    </edge>
+    <edge source="HOLMES" target="C. I. D.">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes collaborates with the C. I. D. to bring criminals like Evans to justice</data>
+    </edge>
+    <edge source="HOLMES" target="BURN">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes observes the burn on Mr. Douglas's forearm as an important clue that may reveal insights into the victim's past or potential threats he faced.</data>
+    </edge>
+    <edge source="HOLMES" target="APLEDORE TOWERS">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes is called to Appledore Towers to provide advice on the murder case</data>
+    </edge>
+    <edge source="HOLMES" target="GERMAN GOVERNMENT">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes has been working on matters that involve the German government, indicating his involvement in intelligence and security issues</data>
+    </edge>
+    <edge source="HOLMES" target="THE PICTURE OF RUIN">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes notes the state of the building as part of his meticulous examination of the scene for clues related to the case.</data>
+    </edge>
+    <edge source="HOLMES" target="MORLEYS MYSTERY">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes is involved in solving the Molesey Mystery, making it a significant event in his career</data>
+    </edge>
+    <edge source="HOLMES" target="CREOSOTE">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes identifies creosote as significant evidence in the case, indicating its relevance to the investigation</data>
+    </edge>
+    <edge source="HOLMES" target="PALMER">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes distinguishes between the impressions left by Palmer's tyres, demonstrating the importance of tyre identification for the investigation</data>
+    </edge>
+    <edge source="HOLMES" target="BARCLAYS">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes is investigating the dispute between the Barclays to uncover the truth behind their relationship</data>
+    </edge>
+    <edge source="HOLMES" target="WARNER">
+      <data key="d5">7.0</data>
+      <data key="d6">Warner informs Holmes about the escape of Miss Burnet, which is crucial for the investigation</data>
+    </edge>
+    <edge source="HOLMES" target="SAVAGE DWARF">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes encounters the savage dwarf in the context of the pursuit, highlighting the danger present.</data>
+    </edge>
+    <edge source="HOLMES" target="CUMMINGS">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Cummings has a case that Holmes is going to assist with, establishing a professional relationship</data>
+    </edge>
+    <edge source="HOLMES" target="POMPEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes relies on Pompey to track scents and locate Dr. Armstrong, demonstrating a partnership in the investigation.</data>
+    </edge>
+    <edge source="HOLMES" target="HANSOM CAB">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes pursues a character using a hansom cab, tying his investigative methods to the event of cab transport.</data>
+    </edge>
+    <edge source="HOLMES" target="SMITH-MORTIMER SUCCESSION CASE">
+      <data key="d5">7.0</data>
+      <data key="d6">The Smith-Mortimer succession case is another notable case discussed in relation to Holmes's work</data>
+    </edge>
+    <edge source="HOLMES" target="ADDLETON TRAGEDY">
+      <data key="d5">7.0</data>
+      <data key="d6">The Addleton tragedy is one of the intriguing cases Holmes draws attention to from the year 1894</data>
+    </edge>
+    <edge source="HOLMES" target="DOG-CART">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes uses a dog-cart for urgent travel to conduct the investigation, indicating the importance of the event.</data>
+    </edge>
+    <edge source="HOLMES" target="MAPLETON STABLES">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes surveys the Mapleton Stables as part of his investigation into the horse's whereabouts</data>
+    </edge>
+    <edge source="HOLMES" target="FURZE-BUSH">
+      <data key="d5">7.0</data>
+      <data key="d6">Holmes examines the furze-bush where a coat was found, indicating a physical interaction in the case</data>
+    </edge>
+    <edge source="HOLMES" target="LESADR">
+      <data key="d5">7.0</data>
+      <data key="d6">Lestrade and Holmes work together on the case, sharing information and methods of investigation.</data>
+    </edge>
+    <edge source="HOLMES" target="CROSBY">
+      <data key="d5">7.0</data>
+      <data key="d6">Crosby's case is one of the significant incidents investigated by Holmes</data>
+    </edge>
+    <edge source="HOLMES" target="MERRIPIT">
+      <data key="d5">6.0</data>
+      <data key="d6">The out-house at Merripit is referenced by Holmes as a site for harboring the dangerous hound, tying it to the overall investigation.</data>
+    </edge>
+    <edge source="HOLMES" target="SPECTATORS">
+      <data key="d5">5.0</data>
+      <data key="d6">Spectators observed Holmes as he intervened in the scuffle and later helped the lady and the injured man.</data>
+    </edge>
+    <edge source="HOLMES" target="DUNBAR">
+      <data key="d5">6.0</data>
+      <data key="d6">Miss Dunbar is engaged in a discussion with Holmes about the mystery at hand, indicating a collaborative relationship</data>
+    </edge>
+    <edge source="HOLMES" target="BRANDY">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes used brandy to revive Sir Henry, showing concern for his health after the ordeal</data>
+    </edge>
+    <edge source="HOLMES" target="MR. CUNNINGHAM'S SON">
+      <data key="d5">6.0</data>
+      <data key="d6">Mr. Cunningham's son provided testimony to Holmes about the events surrounding the robbery and murder</data>
+    </edge>
+    <edge source="HOLMES" target="VIOLIN">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes plays the violin to create a calming effect during a tense confrontation</data>
+    </edge>
+    <edge source="HOLMES" target="DEATH OF SELDEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Selden's death is an event critical to Holmes's investigation</data>
+    </edge>
+    <edge source="HOLMES" target="HEREFORD">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes plans to travel to Hereford to see James McCarthy</data>
+    </edge>
+    <edge source="HOLMES" target="CHEQUERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes is preparing to visit Chequers for tea with Watson before they travel to town. This meeting suggests a casual yet purposeful affair, indicating that their time together may involve discussing important matters. Additionally, Holmes refers to Chequers as a place where he can stay while conducting an investigation in Camford. This highlights that Chequers serves not only as a social venue but also as a strategic location for their investigative work. Overall, Chequers plays a dual role in ...</data>
+    </edge>
+    <edge source="HOLMES" target="JOSIAH BROWN">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes is engaged in a case that involves Josiah Brown and his residence</data>
+    </edge>
+    <edge source="HOLMES" target="LOWTHER ARCADE">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes gives Watson specific instructions to meet him at Lowther Arcade, indicating the location is crucial for their plan.</data>
+    </edge>
+    <edge source="HOLMES" target="PEASANT">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes requested the peasant's help to guide the police after discovering the German master's body</data>
+    </edge>
+    <edge source="HOLMES" target="AGONY COLUMN">
+      <data key="d5">1.0</data>
+      <data key="d6">Holmes speculates that the mysterious lodger uses the agony column to communicate discreetly</data>
+    </edge>
+    <edge source="HOLMES" target="KHARTOUM">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes interacted with the Khalifa in Khartoum during his travels</data>
+    </edge>
+    <edge source="HOLMES" target="OSCAR MEUNIER">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes commissioned Oscar Meunier to create a wax bust to mislead his enemies</data>
+    </edge>
+    <edge source="HOLMES" target="ATHLENEY JONES">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes interacts with Athelney Jones, showcasing their professional rivalry and differing approaches to detective work</data>
+    </edge>
+    <edge source="HOLMES" target="WATER-BARREL">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes interacts with the water-barrel which is pivotal to the investigation, showcasing the physical setting</data>
+    </edge>
+    <edge source="HOLMES" target="GOROT">
+      <data key="d5">6.0</data>
+      <data key="d6">Gorot has been shadowed during the investigation which involved Mr. Holmes seeking information related to the case.</data>
+    </edge>
+    <edge source="HOLMES" target="BRIARBRAE">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes is engaged in an investigation that includes examining matters related to Briarbrae, indicating the significance of this location or entity in his detective work. In his discussions about future plans, Holmes specifically mentions Briarbrae, suggesting that it is not only pertinent to the ongoing investigation but may also involve an individual named Phelps. This connection highlights the relevance of Briarbrae within the broader context of Holmes's inquiries, thereby establishing it as ...</data>
+    </edge>
+    <edge source="HOLMES" target="LOUIS LA ROTHIERE">
+      <data key="d5">6.0</data>
+      <data key="d6">Sherlock Holmes includes Louis La Rothiere as a person worth investigating in relation to the current case</data>
+    </edge>
+    <edge source="HOLMES" target="EVENING">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes underscores the significance of the evening in relation to his planned investigation. This particular time frame is crucial, as it not only serves as the setting for an upcoming event but also embodies Holmes's strategic approach to his undercover operations. The evening event is poised to play a pivotal role in uncovering critical information against Milverton, the antagonist in his current case. Holmes's careful orchestration of this event suggests that he anticipates significant devel...</data>
+    </edge>
+    <edge source="HOLMES" target="CIGARETTE">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes is depicted smoking multiple cigarettes throughout the scene, indicating his contemplative state as he examines the mystery</data>
+    </edge>
+    <edge source="HOLMES" target="MAC KINNON">
+      <data key="d5">6.0</data>
+      <data key="d6">Inspector MacKinnon expresses concern about Holmes's methods that complicate the investigation</data>
+    </edge>
+    <edge source="HOLMES" target="CORK-SCREW">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes is investigating the cork-screw found during the inquiry, which could provide clues about the burglary.</data>
+    </edge>
+    <edge source="HOLMES" target="DUES OF LAW">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes references due process, demonstrating understanding of legal proceedings</data>
+    </edge>
+    <edge source="HOLMES" target="CABMAN">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes employs the cabman to take him and his companions to the site of the investigation</data>
+    </edge>
+    <edge source="HOLMES" target="CANTERBURY">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes chooses to get off at Canterbury to avoid detection by Moriarty</data>
+    </edge>
+    <edge source="HOLMES" target="GERMAN CRUISER">
+      <data key="d5">6.0</data>
+      <data key="d6">Holmes discusses the German cruiser in the context of plans he developed, indicating a strategic military concern linked to his investigations</data>
+    </edge>
+    <edge source="HOLMES" target="READING">
+      <data key="d5">5.0</data>
+      <data key="d6">Holmes investigated the mystery involving the fugitives that included the area around Reading</data>
+    </edge>
+    <edge source="READING" target="CRIMINAL GANG">
+      <data key="d5">1.0</data>
+      <data key="d6">The criminal gang was traced as far as Reading, indicating their movements and connection to that location</data>
+    </edge>
+  </graph>
+</graphml>

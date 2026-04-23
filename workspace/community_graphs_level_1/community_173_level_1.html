@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 173 - Fulworth Community and the Bellamy Family</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 173 - Fulworth Community and the Bellamy Family</h1>
+    <div class="meta">Level 1 · Community 173 · Original size 8 · Rendered nodes 8 · Rendered edges 9 · Rank 7.50</div>
+    <p class="summary">The Fulworth community is centered around the Bellamy family, particularly Maud Bellamy, and significant events involving her relationships which have catalyzed a criminal investigation. The community includes key figures such as her father, Tom Bellamy, and her deceased fiancé, Fitzroy, along with the village of Fulworth, which serves as the backdrop for these unfolding events.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 173, "level": 1, "parent": 16, "size": 8, "title": "Fulworth Community and the Bellamy Family", "summary": "The Fulworth community is centered around the Bellamy family, particularly Maud Bellamy, and significant events involving her relationships which have catalyzed a criminal investigation. The community includes key figures such as her father, Tom Bellamy, and her deceased fiancé, Fitzroy, along with the village of Fulworth, which serves as the backdrop for these unfolding events.", "rank": 7.5, "nodes": [{"id": "MAUD BELLAMY", "label": "MAUD BELLAMY", "type": "PERSON", "degree": 10, "frequency": 3, "description": "Maud Bellamy is a strikingly beautiful young woman renowned for her determination and strong character. She is the daughter of Tom Bellamy and has drawn attention not only for her physical allure but also for her tenacity in facing personal challenges. Engagement to Mr. McPherson has placed her at the center of a tumultuous period in her life, especially following his untimely death, which has sparked a criminal investigation.\n\nIn light of the tragedy, Maud is portrayed as actively seeking deta..."}, {"id": "MR. MCPHERSON", "label": "MR. MCPHERSON", "type": "PERSON", "degree": 4, "frequency": 1, "description": "Mr. McPherson was a brave and strong man who was engaged to Maud Bellamy and is deceased, the subject of a criminal investigation."}, {"id": "WILLIAM", "label": "WILLIAM", "type": "PERSON", "degree": 2, "frequency": 2, "description": "William is depicted as a powerful young man characterized by a heavy, sullen face. He is notably Maud's brother, indicating a familial bond that suggests he shares concerns regarding her relationships. Additionally, William was present during a burglary attempt, although the details of his involvement in this incident are not clearly defined. This summary highlights both his physical presence and his emotional connection to Maud, defining him as a protective figure amidst the challenges they fa..."}, {"id": "FULWORTH", "label": "FULWORTH", "type": "GEO", "degree": 2, "frequency": 4, "description": "Fulworth is a small village that plays a significant role in the narrative, particularly in its connection to various activities and incidents involving the main character. Notably, it is described as being situated in a hollow that curves around a bay, providing a picturesque setting that juxtaposes old-fashioned hamlets with modern houses. This geographic feature contributes to the village's charm and appeal.\n\nThe village is also notable for its proximity to the main character's villa, sugges..."}, {"id": "TOM BELLAMY", "label": "TOM BELLAMY", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Tom Bellamy is the owner of all the boats and bathing-cots at Fulworth and the father of Maud Bellamy."}, {"id": "FITZROY", "label": "FITZROY", "type": "PERSON", "degree": 1, "frequency": 2, "description": "Fitzroy is depicted as the fiancé of Maud Bellamy, and their engagement was notably kept a secret due to the influence of Fitzroy's uncle's dying wish. This background suggests a complex dynamic surrounding their relationship, underscored by familial expectations and the weight of legacy. Recently, however, Fitzroy's life came to an end, leading to concern and discussion among the other characters. His death leaves a significant impact on the narrative, as it not only alters the course of Maud ..."}, {"id": "MR. BELLAMY", "label": "MR. BELLAMY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "Mr. Bellamy is Maud Bellamy's father, who disapproves of her engagement to Mr. McPherson."}, {"id": "MCPHERSON'S DOG", "label": "MCPHERSON'S DOG", "type": "EVENT", "degree": 1, "frequency": 1, "description": "An incident involving Mr. McPherson's dog that died of grief, which attracted attention and is linked to the investigation surrounding Mr. McPherson's death."}], "edges": [{"source": "FITZROY", "target": "MAUD BELLAMY", "weight": 11.0, "description": "Fitzroy is the fiancé of Maud Bellamy, playing a crucial role in her narrative and the ongoing investigation involving Mr. McPherson. Maud's connection to Fitzroy runs deeper than mere acquaintance, as she demonstrates a personal investment in his fate. This profound relationship highlights the significance of their bond within the context of the storyline, suggesting that Fitzroy's circumstances are pivotal not only to Maud's emotional state but also to the broader implications of the investig..."}, {"source": "TOM BELLAMY", "target": "MAUD BELLAMY", "weight": 10.0, "description": "Tom Bellamy is the father of Maud Bellamy"}, {"source": "MAUD BELLAMY", "target": "TOM BELLAMY", "weight": 10.0, "description": "Maud Bellamy is the daughter of Tom Bellamy"}, {"source": "MAUD BELLAMY", "target": "MR. MCPHERSON", "weight": 10.0, "description": "Maud Bellamy was engaged to Mr. McPherson, indicating a romantic relationship cut short by his death."}, {"source": "MR. BELLAMY", "target": "MAUD BELLAMY", "weight": 8.0, "description": "Mr. Bellamy is Maud Bellamy's father, showing a relationship of familial concern and disapproval."}, {"source": "TOM BELLAMY", "target": "FULWORTH", "weight": 7.0, "description": "Tom Bellamy runs a business in Fulworth, connected to his daughter's activities and McPherson's interests"}, {"source": "WILLIAM", "target": "MAUD BELLAMY", "weight": 7.0, "description": "William is Maud Bellamy's brother, and they share a protective sibling relationship concerning their family's reputation and her interactions with Mr. McPherson"}, {"source": "MAUD BELLAMY", "target": "FITZROY", "weight": 1.0, "description": "Maud Bellamy expresses a keen interest in learning more about Fitzroy's death, indicating a connection to him"}, {"source": "MR. MCPHERSON", "target": "MCPHERSON'S DOG", "weight": 1.0, "description": "The dog died of grief after the death of Mr. McPherson, indicating a deep emotional bond and the impact of his death."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

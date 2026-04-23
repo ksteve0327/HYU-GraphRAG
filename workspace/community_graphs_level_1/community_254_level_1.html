@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 254 - Yoxley Old Place and Associated Investigations</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 254 - Yoxley Old Place and Associated Investigations</h1>
+    <div class="meta">Level 1 · Community 254 · Original size 13 · Rendered nodes 13 · Rendered edges 19 · Rank 8.50</div>
+    <p class="summary">The community centers on Yoxley Old Place, a significant location entwined with a murder investigation involving Willoughby Smith, Professor Coram, and other intricate characters and events. This estate serves as the backdrop for Sherlock Holmes and Dr. John Watson&#x27;s exploration into complex relationships and potential criminal activities.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 254, "level": 1, "parent": 29, "size": 13, "title": "Yoxley Old Place and Associated Investigations", "summary": "The community centers on Yoxley Old Place, a significant location entwined with a murder investigation involving Willoughby Smith, Professor Coram, and other intricate characters and events. This estate serves as the backdrop for Sherlock Holmes and Dr. John Watson's exploration into complex relationships and potential criminal activities.", "rank": 8.5, "nodes": [{"id": "PROFESSOR CORAM", "label": "PROFESSOR CORAM", "type": "PERSON", "degree": 17, "frequency": 6, "description": "Professor Coram is portrayed as an elderly and learned individual, residing in Yoxley Old Place, where he has become an invalid, often confined to bed. His character is depicted as a bookworm, deeply engaged in his scholarly pursuits. He is known for an unusual increase in food consumption, which suggests he may be caring for another person, reflecting a nurturing aspect of his personality.\n\nIn the context of the narrative, Professor Coram's involvement becomes more complex as he is linked to a..."}, {"id": "WILLOUGHBY SMITH", "label": "WILLOUGHBY SMITH", "type": "PERSON", "degree": 14, "frequency": 5, "description": "Willoughby Smith is portrayed as a young man who is central to a tragic narrative involving a confrontation in a study and a subsequent shocking death. Initially described as a secretary working for Professor Coram, Smith's circumstances take a darker turn as he is taken from the professor, suggesting a connection to a significant and possibly tragic event—hinting at implications of a suicide. \n\nThe grim fate of Willoughby Smith unfolds when he is discovered dead, with a wound inflicted on his ..."}, {"id": "MRS. MARKER", "label": "MRS. MARKER", "type": "PERSON", "degree": 8, "frequency": 5, "description": "Mrs. Marker is an elderly housekeeper who has been employed at Yoxley Old Place since Professor Coram's arrival. Her long-standing relationship with the professor highlights her loyalty and commitment to her role. As the housekeeper, she plays a crucial part in maintaining the household, particularly the study, which is central to the investigation being conducted there.\n\nDuring a significant incident involving the death of Willoughby Smith, Mrs. Marker was one of the first individuals to arriv..."}, {"id": "THE PROFESSOR", "label": "THE PROFESSOR", "type": "PERSON", "degree": 7, "frequency": 3, "description": "The Professor is a significant character associated with the investigation surrounding Willoughby Smith's death. He is the owner of a remarkable-looking house that contains crucial evidence pertaining to the case, specifically linked to the circumstances of Smith's demise. The Professor is depicted as having piercing dark eyes and white hair, coupled with a notable tobacco habit, which adds to his distinctive presence.\n\nIn addition to his striking appearance, The Professor has been exhibiting p..."}, {"id": "YOXLEY OLD PLACE", "label": "YOXLEY OLD PLACE", "type": "GEO", "degree": 4, "frequency": 3, "description": "Yoxley Old Place is a significant country house located in Kent, notable for its connection to several key events and investigations. It was the residence of Professor Coram and the site of the murder of Willoughby Smith, marking it as a pivotal location in a gripping criminal case. The estate serves as the central focus of the Yoxley case, which is being meticulously investigated by the renowned detectives Sherlock Holmes and Dr. John Watson. \n\nIn addition to the murder, Yoxley Old Place is al..."}, {"id": "THE WOMAN", "label": "THE WOMAN", "type": "PERSON", "degree": 4, "frequency": 1, "description": "A woman who enters Professor Coram's room intending to retrieve documents, becomes a pivotal figure in the unfolding mystery."}, {"id": "SUSAN TARLTON", "label": "SUSAN TARLTON", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Susan Tarlton is a maid at Yoxley Old Place who witnessed events leading up to the murder of Willoughby Smith."}, {"id": "CHATHAM", "label": "CHATHAM", "type": "GEO", "degree": 2, "frequency": 1, "description": "Chatham is a small station where Holmes and his companions travel to during their investigation."}, {"id": "BOHEMIA", "label": "BOHEMIA", "type": "GEO", "degree": 2, "frequency": 3, "description": "Bohemia is a historical and geographical entity with multiple noteworthy associations. Primarily, it is a kingdom referenced in literature, specifically in connection with a royal scandal involving a character named Irene Adler and the king. This fictional portrayal highlights Bohemia's significance in narrative contexts, particularly in tales of romance and intrigue.\n\nIn a broader geographical sense, Bohemia is a region located in the Czech Republic, renowned for its rich cultural history and ..."}, {"id": "GOLDEN PINCE-NEZ", "label": "GOLDEN PINCE-NEZ", "type": "EVENT", "degree": 1, "frequency": 1, "description": "A significant piece of evidence related to the murder of Willoughby Smith, found clasped in his dead hand, which helps deduce the characteristics of a potential suspect."}, {"id": "COPTIC MONASTERIES", "label": "COPTIC MONASTERIES", "type": "GEO", "degree": 1, "frequency": 1, "description": "Coptic monasteries in Syria and Egypt are significant locations where documents were found for Professor Coram's analysis."}, {"id": "HIGH BOOKCASE", "label": "HIGH BOOKCASE", "type": "GEO", "degree": 1, "frequency": 1, "description": "The high bookcase in Professor Coram's room served as the hiding place for the woman before she revealed herself."}, {"id": "SECOND SECRETARY", "label": "SECOND SECRETARY", "type": "PERSON", "degree": 1, "frequency": 1, "description": "The second secretary, Sergius, is an individual who worked for Professor Coram and reported to him about the woman he encountered."}], "edges": [{"source": "PROFESSOR CORAM", "target": "WILLOUGHBY SMITH", "weight": 16.0, "description": "Professor Coram is a notable figure who expresses deep concern for the wellbeing and future of Willoughby Smith, his former assistant. Willoughby Smith served as the secretary for Professor Coram, assisting him in various capacities during their professional relationship. However, it is noted that Willoughby is no longer with Professor Coram, which raises concerns about his current situation. The nature of their professional relationship and Professor Coram's ongoing concern suggests a bond tha..."}, {"source": "WILLOUGHBY SMITH", "target": "YOXLEY OLD PLACE", "weight": 9.0, "description": "The murder of Willoughby Smith took place in Yoxley Old Place"}, {"source": "THE WOMAN", "target": "HIGH BOOKCASE", "weight": 8.0, "description": "The woman was hiding behind the high bookcase in Professor Coram's room until she was discovered."}, {"source": "MRS. MARKER", "target": "PROFESSOR CORAM", "weight": 8.0, "description": "Mrs. Marker serves as the housekeeper for Professor Coram, taking care of his household needs and responsibilities. In her capacity, she has developed a relationship with the professor that extends beyond typical employer-employee interactions. This relationship is characterized by an exchange of information, as Mrs. Marker shares her observations about Professor Coram with Holmes. This communication suggests that she plays a role in providing insights into the professor's behavior and circumst..."}, {"source": "WILLOUGHBY SMITH", "target": "MRS. MARKER", "weight": 8.0, "description": "Willoughby Smith's encounter with the lady in the study is pivotal, making Mrs. Marker an important witness to the events that transpired shortly before the incident"}, {"source": "WILLOUGHBY SMITH", "target": "THE PROFESSOR", "weight": 7.0, "description": "Willoughby Smith's last words mentioned the Professor, indicating a potential connection to his death."}, {"source": "WILLOUGHBY SMITH", "target": "GOLDEN PINCE-NEZ", "weight": 7.0, "description": "The golden pince-nez found in Willoughby Smith's hand is a critical piece of evidence that may identify his assailant."}, {"source": "THE PROFESSOR", "target": "WILLOUGHBY SMITH", "weight": 7.0, "description": "The Professor’s possession of the key to the bureau and his presence in the house are crucial to understanding the circumstances of the incident involving Willoughby Smith"}, {"source": "PROFESSOR CORAM", "target": "COPTIC MONASTERIES", "weight": 7.0, "description": "Professor Coram is conducting research based on documents found in the Coptic monasteries of Syria and Egypt"}, {"source": "COPTIC MONASTERIES", "target": "PROFESSOR CORAM", "weight": 7.0, "description": "The documents found in the Coptic monasteries are critical to Professor Coram's scholarly work"}, {"source": "SUSAN TARLTON", "target": "WILLOUGHBY SMITH", "weight": 6.0, "description": "Susan Tarlton was present in the house at the time of Willoughby Smith's murder and could hear events occurring"}, {"source": "SECOND SECRETARY", "target": "PROFESSOR CORAM", "weight": 6.0, "description": "The second secretary worked under Professor Coram, indicating a direct professional relationship"}, {"source": "PROFESSOR CORAM", "target": "MRS. MARKER", "weight": 6.0, "description": "Mrs. Marker has been working for Professor Coram for an extended period, indicating a close working relationship"}, {"source": "THE PROFESSOR", "target": "MRS. MARKER", "weight": 6.0, "description": "Mrs. Marker is prepared to testify concerning the Professor's actions at the time of the incident."}, {"source": "MRS. MARKER", "target": "THE PROFESSOR", "weight": 6.0, "description": "Mrs. Marker works in the house of the Professor, and her role as a housekeeper connects her directly to the events surrounding the Professor"}, {"source": "THE WOMAN", "target": "PROFESSOR CORAM", "weight": 6.0, "description": "The woman accuses Professor Coram of being aware of her entering his room and suggests he played a role in her escape."}, {"source": "CHATHAM", "target": "YOXLEY OLD PLACE", "weight": 5.0, "description": "Chatham is the small station where Holmes arrives before proceeding to Yoxley Old Place in the investigation"}, {"source": "THE PROFESSOR", "target": "BOHEMIA", "weight": 5.0, "description": "The professor's drug habits and behavior have ties to his past in Bohemia."}, {"source": "SUSAN TARLTON", "target": "PROFESSOR CORAM", "weight": 1.0, "description": "Susan Tarlton works in the household of Professor Coram"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

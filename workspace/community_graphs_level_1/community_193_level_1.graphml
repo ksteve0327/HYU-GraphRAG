@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BOSS MCGINTY">
+      <data key="d0">BOSS MCGINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">8</data>
+      <data key="d4">Boss McGinty is a prominent and feared character in the narrative surrounding the Valley of Fear, operating as the Bodymaster of Vermissa Lodge. Known for his significant influence and power, he orchestrates violent retribution against mine owners, demonstrating his capacity for intimidation and control over the community. Boss McGinty is deeply involved with the local chapter of the Eminent Order of Freemen, a secretive organization, which highlights his importance and connections within the r...</data>
+    </node>
+    <node id="LODGES">
+      <data key="d0">LODGES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Lodges are organizational structures representing a brotherhood or union of members within a community. They serve as secret societies where individuals convene to address urgent matters and strategize against potential threats. The primary focus of these lodges is to foster loyalty among their members, emphasizing the importance of unity and cooperation within the group. Furthermore, they maintain vigilant oversight to monitor disloyalty or betrayal among their ranks, ensuring that the integri...</data>
+    </node>
+    <node id="MCMURDO'S SALOON">
+      <data key="d0">MCMURDO'S SALOON</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">McMurdo's saloon is a crowded establishment where rough elements of the town gather and is controlled by Boss McGinty.</data>
+    </node>
+    <node id="TOWN">
+      <data key="d0">TOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The town is a general reference to the location where the narrative unfolds, characterized by fear and corruption under Boss McGinty's control.</data>
+    </node>
+    <node id="RUGGED ELEMENTS">
+      <data key="d0">RUGGED ELEMENTS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Refers to the rougher elements of the town, indicating a category of people likely associated with crime or unrefined behavior who populate the saloon.</data>
+    </node>
+    <node id="EVANS POTT">
+      <data key="d0">EVANS POTT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Evans Pott is described as the County Delegate with authority over various lodges; he is also considered to have a malice-laden demeanor.</data>
+    </node>
+    <node id="WILLIAM HALES">
+      <data key="d0">WILLIAM HALES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">William Hales is a mine owner in the Gilmerton district who is targeted for assassination by the lodge members.</data>
+    </node>
+    <edge source="BOSS MCGINTY" target="MCMURDO'S SALOON">
+      <data key="d5">9.0</data>
+      <data key="d6">Boss McGinty controls the saloon, which is a hub of activity and influences the town</data>
+    </edge>
+    <edge source="BOSS MCGINTY" target="TOWN">
+      <data key="d5">9.0</data>
+      <data key="d6">Boss McGinty holds power over the town, instilling fear and exercising control over its citizens</data>
+    </edge>
+    <edge source="BOSS MCGINTY" target="LODGES">
+      <data key="d5">8.0</data>
+      <data key="d6">BOSS MCGINTY is the Bodymaster overseeing the activities in the lodges within Vermissa Valley.</data>
+    </edge>
+    <edge source="BOSS MCGINTY" target="WILLIAM HALES">
+      <data key="d5">8.0</data>
+      <data key="d6">Boss McGinty targets William Hales for assassination due to his status as a mine owner who antagonizes the lodge members.</data>
+    </edge>
+    <edge source="BOSS MCGINTY" target="EVANS POTT">
+      <data key="d5">6.0</data>
+      <data key="d6">Boss McGinty interacts with Evans Pott, who has authority over multiple lodges, signifying a hierarchical relationship</data>
+    </edge>
+    <edge source="MCMURDO'S SALOON" target="RUGGED ELEMENTS">
+      <data key="d5">6.0</data>
+      <data key="d6">The saloon serves as a gathering place for the town's rough elements, emphasizing its role in the social dynamics of the community</data>
+    </edge>
+  </graph>
+</graphml>

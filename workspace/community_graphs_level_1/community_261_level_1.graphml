@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HOPKINS">
+      <data key="d0">HOPKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Stanley Hopkins, commonly referred to as Hopkins, is depicted as a notable figure in the investigative realm, particularly in relation to various criminal cases. He is an associate of the renowned detective Sherlock Holmes, expressing great admiration for Holmes's exceptional deductive reasoning abilities. This respect underscores Hopkins's recognition of Holmes's prowess in solving complex cases.
+
+In his role as a character involved in law enforcement, Officer Hopkins plays a significant part ...</data>
+    </node>
+    <node id="ABBEY GRANGE">
+      <data key="d0">ABBEY GRANGE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">Abbey Grange is a significant location in the case investigated by Sherlock Holmes, particularly in relation to the events surrounding Lady Brackenstall. Situated in Kent, this estate is noted for its impressive architecture and spacious chambers. It is the scene of a tragic midnight incident that resulted in the death of Sir Eustace Brackenstall, as well as a burglary that took place during the same time. The crime and its implications are central to the narrative, with the discovery of Lord B...</data>
+    </node>
+    <node id="THERESA WRIGHT">
+      <data key="d0">THERESA WRIGHT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">4</data>
+      <data key="d4">Theresa Wright is depicted as a significant character in the narrative, serving as the old maid for Mary Fraser and closely connected to Lady Brackenstall. In her role, she provides valuable insights regarding Mary Fraser's relationships and circumstances, particularly highlighting the dynamics surrounding a villain that impacts Mary. Her connection to the family extends beyond mere employment; she has cared for Lady Brackenstall since her infancy, indicating a long-term and nurturing relations...</data>
+    </node>
+    <node id="THE GANG">
+      <data key="d0">THE GANG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">The Gang is a collective involved in a series of nefarious activities tied to specific incidents surrounding Douglas's situation and the murder of Lord Brackenstall. Initially, they were hired for their expertise in illicit undertakings to assist in removing certain items from Douglas's possession. However, their involvement is not limited to this task alone; they are also linked to the murder investigation of Lord Brackenstall, where they are actively pursued by detectives who are attempting t...</data>
+    </node>
+    <node id="LORD BRACKENSTALL">
+      <data key="d0">LORD BRACKENSTALL</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Lord Brackenstall is the deceased man found in Abbey Grange, known for his wealth and title, but also for his violent behavior when intoxicated.</data>
+    </node>
+    <node id="POLICE STATION">
+      <data key="d0">POLICE STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The place where Boone was taken after his arrest</data>
+    </node>
+    <node id="SEAMAN">
+      <data key="d0">SEAMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The seaman is a significant character involved in the investigation of Peter Carey's murder. He is characterized as an unidentified sailor who, after spending two years at sea, visits Mr. Trevor seeking assistance. His encounter with Mr. Trevor indicates a period of hardship or distress, likely related to his experiences at sea.
+
+In the context of the murder investigation, the seaman plays a crucial role as he confronts Sherlock Holmes, who is leading the inquiry into Carey’s death. This confro...</data>
+    </node>
+    <edge source="HOPKINS" target="THE GANG">
+      <data key="d5">7.0</data>
+      <data key="d6">Hopkins is actively seeking to apprehend the gang suspected of the murder</data>
+    </edge>
+    <edge source="HOPKINS" target="ABBEY GRANGE">
+      <data key="d5">7.0</data>
+      <data key="d6">Officer Hopkins is the investigating officer in the case concerning the death of Lord Brackenstall, which occurred at Abbey Grange. His role is central to the inquiry that seeks to unravel the circumstances surrounding this incident.</data>
+    </edge>
+    <edge source="HOPKINS" target="SEAMAN">
+      <data key="d5">7.0</data>
+      <data key="d6">Hopkins arrests the seaman who is involved in the murder of Peter Carey.</data>
+    </edge>
+    <edge source="HOPKINS" target="LORD BRACKENSTALL">
+      <data key="d5">6.0</data>
+      <data key="d6">Hopkins is investigating the murder of Lord Brackenstall as part of his duties as a detective</data>
+    </edge>
+    <edge source="HOPKINS" target="POLICE STATION">
+      <data key="d5">5.0</data>
+      <data key="d6">Stanley Hopkins plans to take the prisoner to the police station for further investigation</data>
+    </edge>
+    <edge source="ABBEY GRANGE" target="LORD BRACKENSTALL">
+      <data key="d5">1.0</data>
+      <data key="d6">Lord Brackenstall was found dead at Abbey Grange, indicating the location of the incident</data>
+    </edge>
+    <edge source="THERESA WRIGHT" target="LORD BRACKENSTALL">
+      <data key="d5">7.0</data>
+      <data key="d6">Theresa Wright had a troubled history with Lord Brackenstall, having been a victim of his violent behavior</data>
+    </edge>
+    <edge source="THE GANG" target="LORD BRACKENSTALL">
+      <data key="d5">7.0</data>
+      <data key="d6">The gang is suspected of being involved in the murder of Lord Brackenstall</data>
+    </edge>
+  </graph>
+</graphml>

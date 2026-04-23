@@ -1,0 +1,35 @@
+{
+  "community": 82,
+  "level": 1,
+  "parent": 2,
+  "size": 2,
+  "title": "Count Von Kramm and European History",
+  "summary": "This community centers on Count Von Kramm, a Bohemian nobleman, who is involved with a significant matter that may influence European history. The relationships between Count Von Kramm and Holmes suggest a quest for discretion regarding this important issue, indicating potential impacts on broader historical contexts.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "COUNT VON KRAMM",
+      "label": "COUNT VON KRAMM",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Count Von Kramm is a Bohemian nobleman who seeks to address a matter of great importance."
+    },
+    {
+      "id": "EUROPEAN HISTORY",
+      "label": "EUROPEAN HISTORY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "European history refers to significant historical events and influences occurring in Europe that shape its nations, cultures, and political landscape."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COUNT VON KRAMM",
+      "target": "EUROPEAN HISTORY",
+      "weight": 6.0,
+      "description": "The matter Count Von Kramm wishes to discuss may have an influence on European history."
+    }
+  ]
+}

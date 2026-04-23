@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR HENRY BASKERVILLE">
+      <data key="d0">SIR HENRY BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">33</data>
+      <data key="d3">18</data>
+      <data key="d4">Sir Henry Baskerville is a young baronet and the central character in the narrative who embodies the conundrums connected to his ancestral estate and its ominous legacy. He arrives in London from Canada to claim his inheritance, following the mysterious death of his uncle, Sir Charles Baskerville, which sets the stage for a series of unsettling events tied to the Baskerville family. Sir Henry is characterized as alert and dark-eyed, illustrating his engaged and determined personality as he navi...</data>
+    </node>
+    <node id="WATERLOO STATION">
+      <data key="d0">WATERLOO STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">3</data>
+      <data key="d4">Waterloo Station is a prominent railway and transport hub located in London, notable for its historical significance and high volume of commuter traffic. It serves as a key interchange for both railway and underground services, facilitating travel across the city and beyond. The station holds literary relevance as well, having been the last seen location of the iconic character Mr. Sherlock Holmes, as recounted by a cabman in Arthur Conan Doyle's stories. Furthermore, Waterloo Station acts as a...</data>
+    </node>
+    <node id="DAMP GROUND">
+      <data key="d0">DAMP GROUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The event involves the evening conditions described as damp, affecting the behavior and decisions of characters like Sir Henry Baskerville when outdoors.</data>
+    </node>
+    <node id="ANONYMOUS SOURCE">
+      <data key="d0">ANONYMOUS SOURCE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The anonymous source is referred to as the sender of the warning message to Sir Henry Baskerville, urging him to keep away from the moor.</data>
+    </node>
+    <node id="HOTEL">
+      <data key="d0">HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The HOTEL serves as a crucial setting in the narrative involving Sir Henry Baskerville, who is currently residing there while dealing with the troubling matter of his missing belongings. This establishment becomes pivotal not just for Sir Henry's personal challenges, but also in the broader context of an investigation led by Mr. Holmes. Holmes suspects that a significant message relevant to the case was composed at the hotel, suggesting it is a temporary but critical location for the writer. Th...</data>
+    </node>
+    <node id="BAKERVILLE HALL">
+      <data key="d0">BAKERVILLE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Baskerville Hall is the ancestral home of the Baskerville family, renowned for its significant historical and personal importance, particularly to Sir Henry Baskerville. This grand estate serves as both the residence of Sir Henry and a pivotal setting for crucial events in the ongoing investigation surrounding the mysterious circumstances tied to the family legacy. The hall embodies the rich heritage of the Baskerville lineage, while also acting as the backdrop against which critical developmen...</data>
+    </node>
+    <node id="DEVON">
+      <data key="d0">DEVON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Devon is a county in England, known for its countryside and significant to the Baskerville family's history.</data>
+    </node>
+    <node id="MERIPIT HOUSE">
+      <data key="d0">MERIPIT HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Merripit House is a bleak moorland house that serves as a residence in the story, reflecting a melancholy atmosphere.</data>
+    </node>
+    <node id="COBS">
+      <data key="d0">COBS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cobs refer to the horses that were pulling the wagonette used by Sir Henry Baskerville and his companions during their journey.</data>
+    </node>
+    <node id="DEVONSCAPE">
+      <data key="d0">DEVONSCAPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Devon landscape is characterized by lush vegetation and rural environment that forms an important backdrop for the story.</data>
+    </node>
+    <edge source="SIR HENRY BASKERVILLE" target="ANONYMOUS SOURCE">
+      <data key="d5">10.0</data>
+      <data key="d6">The anonymous source sent a warning message to Sir Henry Baskerville urging him to keep away from the moor</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="BAKERVILLE HALL">
+      <data key="d5">9.0</data>
+      <data key="d6">Baskerville Hall is the ancestral home of Sir Henry, which is central to the family's legacy and the investigation surrounding it</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="WATERLOO STATION">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir Henry is arriving at Waterloo Station, which is a significant location in the narrative.</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="HOTEL">
+      <data key="d5">7.0</data>
+      <data key="d6">Sir Henry is currently a guest at the hotel where he is experiencing issues with his missing boot</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="MERIPIT HOUSE">
+      <data key="d5">7.0</data>
+      <data key="d6">Merripit House serves as a residence for those involved in the storyline revolving around Sir Henry's mysteries</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="DEVON">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir Henry Baskerville has a strong connection to Devon as it is his home county</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="COBS">
+      <data key="d5">4.0</data>
+      <data key="d6">The cobs are the horses associated with Sir Henry's transportation during his return to Baskerville Hall</data>
+    </edge>
+    <edge source="SIR HENRY BASKERVILLE" target="DAMP GROUND">
+      <data key="d5">3.0</data>
+      <data key="d6">Sir Henry remarks upon the conditions of the ground during his experiences in London, which relate to the humorous incident he describes to Holmes.</data>
+    </edge>
+    <edge source="DEVON" target="DEVONSCAPE">
+      <data key="d5">1.0</data>
+      <data key="d6">The geographical area of Devon is characterized by its beautiful landscapes, which affect the events described in the narrative</data>
+    </edge>
+  </graph>
+</graphml>

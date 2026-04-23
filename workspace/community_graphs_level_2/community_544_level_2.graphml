@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="AGRA">
+      <data key="d0">AGRA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">11</data>
+      <data key="d3">5</data>
+      <data key="d4">AGRA is a city of significant historical and strategic importance, particularly noted during the period of the great mutiny. It served as a crucial destination for a flying column under Colonel Greathed, emphasizing its military relevance during times of conflict. The city is recognized for its grand historical fort, which not only provides impressive architecture but also serves as a sanctuary for individuals seeking safety, most notably English fugitives fleeing turmoil.
+
+The narrative surrou...</data>
+    </node>
+    <node id="DAWSON">
+      <data key="d0">DAWSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">Dawson is a significant character involved in a narrative that includes both a personal and tragic aspect. He is first introduced as the groom at the Mapleton stables, where he engages with Holmes, establishing an early connection in the storyline. This initial interaction suggests that Dawson plays a role in the unfolding events surrounding the setting of Mapleton.
+
+Moreover, Dawson's background reveals a darker twist to his character. He was a member of the plantation management, indicating h...</data>
+    </node>
+    <node id="MADRAS">
+      <data key="d0">MADRAS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Madras, a significant geographic location in India, is prominently featured in the context of the narrator's imprisonment. After being transferred from Agra, the narrator was relocated to Madras, marking a critical shift in his circumstances. This city not only served as a backdrop for his confinement but also emerged as a potential site for acquiring yachts, which represented a means for escape from his dire situation. Thus, Madras encompasses essential elements of the narrator's journey withi...</data>
+    </node>
+    <node id="MR. ABELWHITE">
+      <data key="d0">MR. ABELWHITE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Abelwhite was the employer on the plantation who initially underestimated the mutiny's seriousness.</data>
+    </node>
+    <node id="LUCKNOW">
+      <data key="d0">LUCKNOW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Lucknow is a city located about a hundred miles east of Agra and was a significant location during the great mutiny.</data>
+    </node>
+    <node id="CAWNPORE">
+      <data key="d0">CAWNPORE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Cawnpore is a city located about a hundred miles south of Agra, also involved in the events of the great mutiny.</data>
+    </node>
+    <node id="FORT">
+      <data key="d0">FORT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The fort in Agra is the location crucial to the plan of obtaining the rajah's treasure.</data>
+    </node>
+    <edge source="AGRA" target="MADRAS">
+      <data key="d5">13.0</data>
+      <data key="d6">Agra is the city from which the narrator was transferred to Madras. This transfer occurred as part of the narrator's imprisonment following a sentence that had been handed down. The move from Agra to Madras signifies a significant change for the narrator, marking a new phase in his confinement. The context of this transfer highlights the link between these two cities in relation to the narrator's experiences during his incarceration.</data>
+    </edge>
+    <edge source="AGRA" target="DAWSON">
+      <data key="d5">7.0</data>
+      <data key="d6">Dawson was killed in an event related to the mutiny which took place near Agra</data>
+    </edge>
+    <edge source="AGRA" target="LUCKNOW">
+      <data key="d5">6.0</data>
+      <data key="d6">Agra is in proximity to Lucknow, which was also affected by the events of the great mutiny</data>
+    </edge>
+    <edge source="AGRA" target="MR. ABELWHITE">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Abelwhite was based in the plantation, which is located in a region affected by events leading to Agra's siege during the mutiny</data>
+    </edge>
+    <edge source="AGRA" target="CAWNPORE">
+      <data key="d5">1.0</data>
+      <data key="d6">Agra and Cawnpore are both significant locations involved in the turmoil of the great mutiny</data>
+    </edge>
+    <edge source="AGRA" target="FORT">
+      <data key="d5">1.0</data>
+      <data key="d6">The fort is located in Agra, making it the site of significant actions regarding the treasure</data>
+    </edge>
+    <edge source="DAWSON" target="MR. ABELWHITE">
+      <data key="d5">3.0</data>
+      <data key="d6">Dawson worked under Mr. Abelwhite as part of the plantation management and faced tragic consequences during the mutiny</data>
+    </edge>
+  </graph>
+</graphml>

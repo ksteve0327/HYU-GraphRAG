@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NORAH CREINA">
+      <data key="d0">NORAH CREINA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Norah Creina was an ill-fated steamer lost along the Portuguese coast with all hands.</data>
+    </node>
+    <node id="OPORTO">
+      <data key="d0">OPORTO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Oporto is a coastal city in Portugal located to the north of where the steamer Norah Creina sank.</data>
+    </node>
+    <edge source="NORAH CREINA" target="OPORTO">
+      <data key="d5">7.0</data>
+      <data key="d6">The Norah Creina sank off the coast of Oporto.</data>
+    </edge>
+  </graph>
+</graphml>

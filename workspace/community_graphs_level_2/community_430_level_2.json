@@ -1,0 +1,69 @@
+{
+  "community": 430,
+  "level": 2,
+  "parent": 135,
+  "size": 4,
+  "title": "Lady Hilda and the Despatch-Box Narrative",
+  "summary": "The community centers on Lady Hilda, a distressed woman dealing with the threat posed by a letter she wrote, and Lucas, who holds leverage over her predicament. The interaction between these key entities and their relationships shapes the community's dynamics, highlighting issues of power and emotional turmoil.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "LADY HILDA",
+      "label": "LADY HILDA",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Lady Hilda is a woman in distress, concerned about a letter that could jeopardize her marriage to her husband."
+    },
+    {
+      "id": "LUCAS",
+      "label": "LUCAS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Lucas is a pivotal character involved in the exchange of a significant document, which plays a crucial role in the unfolding narrative. He is directly associated with a struggle that emerges from this exchange, indicating his importance to the central conflict. Additionally, Lucas holds a letter penned by Lady Hilda, which he strategically uses as leverage against her. This key possession not only underscores his influence in the situation but also highlights the tension in their relationship. ..."
+    },
+    {
+      "id": "DESPATCH-BOX",
+      "label": "DESPATCH-BOX",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The despatch-box is a location where important documents are stored, which Lady Hilda accessed under duress."
+    },
+    {
+      "id": "IMPULSIVE, LOVING GIRL",
+      "label": "IMPULSIVE, LOVING GIRL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lady Hilda reflects on her past self, describing herself as an impulsive, loving girl who wrote the letter before her marriage."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LUCAS",
+      "target": "LADY HILDA",
+      "weight": 9.0,
+      "description": "Lucas has leverage over Lady Hilda because he possesses an indiscreet letter that could harm her marriage"
+    },
+    {
+      "source": "LADY HILDA",
+      "target": "IMPULSIVE, LOVING GIRL",
+      "weight": 7.0,
+      "description": "Lady Hilda reflects on her previous self and the letter she wrote that threatens her marriage"
+    },
+    {
+      "source": "LADY HILDA",
+      "target": "DESPATCH-BOX",
+      "weight": 6.0,
+      "description": "Lady Hilda opened the despatch-box to steal a document that Lucas requested in exchange for her letter"
+    },
+    {
+      "source": "LUCAS",
+      "target": "DESPATCH-BOX",
+      "weight": 5.0,
+      "description": "Lucas is a central figure in a situation that involves the despatch-box, which is significant in their exchange of a letter. He specifically requested a document from the despatch-box, indicating that this item is crucial for the completion of their transaction. Additionally, it has been noted that the despatch-box contains a document that Lucas had been concealing. This reveals a deeper connection between Lucas and the despatch-box, highlighting his indirect involvement with it, as it serves a..."
+    }
+  ]
+}

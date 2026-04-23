@@ -1,0 +1,49 @@
+{
+  "community": 637,
+  "level": 2,
+  "parent": 277,
+  "size": 3,
+  "title": "The Black Pearl of the Borgias Community",
+  "summary": "This report examines the community surrounding the mysterious black pearl of the Borgias, detailing its significant entities, including the renowned jewel itself, its association with the Prince of Colonna, and the pivotal Dacre Hotel, where the pearl was originally lost. The investigation and recovery led by Holmes highlights the interconnectedness of these entities.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "BLACK PEARL OF THE BORGIAS",
+      "label": "BLACK PEARL OF THE BORGIAS",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The famous black pearl of the Borgias is a highly valuable jewel that was lost and later recovered through investigative efforts."
+    },
+    {
+      "id": "PRINCE OF COLONNA",
+      "label": "PRINCE OF COLONNA",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Prince of Colonna is an individual associated with the black pearl, from which it was reported lost at the Dacre Hotel."
+    },
+    {
+      "id": "DACRE HOTEL",
+      "label": "DACRE HOTEL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Dacre Hotel is the location where the black pearl of the Borgias was originally lost."
+    }
+  ],
+  "edges": [
+    {
+      "source": "PRINCE OF COLONNA",
+      "target": "BLACK PEARL OF THE BORGIAS",
+      "weight": 8.0,
+      "description": "The black pearl of the Borgias belonged to the Prince of Colonna, making him directly connected to the investigations surrounding its theft"
+    },
+    {
+      "source": "DACRE HOTEL",
+      "target": "BLACK PEARL OF THE BORGIAS",
+      "weight": 6.0,
+      "description": "The black pearl was lost at the Dacre Hotel, indicating a significant location in the pearl's history"
+    }
+  ]
+}

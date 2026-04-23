@@ -1,0 +1,91 @@
+{
+  "community": 328,
+  "level": 2,
+  "parent": 68,
+  "size": 6,
+  "title": "Norbury and the Cottage Investigation",
+  "summary": "This community revolves around the interactions between Norbury, a significant location tied to Mr. Grant Munro and the mystery surrounding a nearby cottage. The cottage is central to pivotal events in an investigation involving interpersonal drama and intrigue, highlighting the interconnectedness of these locations and characters.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "COTTAGE",
+      "label": "COTTAGE",
+      "type": "GEO",
+      "degree": 18,
+      "frequency": 9,
+      "description": "The cottage is a significant and mysterious location intertwined with various events and characters, particularly relating to Jack, Effie, and Sherlock Holmes. Owned by Dr. Sterndale, the cottage is where pivotal occurrences surrounding a murder investigation unfold. It is characterized as a two-storied structure that features an old-fashioned porch adorned with honeysuckle, having been vacant for eight months before it was occupied.\n\nJack harbors suspicions that Effie, his wife, frequently vis..."
+    },
+    {
+      "id": "NORBURY",
+      "label": "NORBURY",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Norbury is a significant location referenced in a case discussed by Holmes. It is noted as the place where a message was anticipated from a friend concerning the situation at a nearby cottage. This connection to communication highlights Norbury's role in the unfolding events surrounding the case. Additionally, it is specified as the location where Mr. Grant Munro is advised to return to investigate a cottage that is pertinent to the ongoing investigation.\n\nFurthermore, Norbury serves as the res..."
+    },
+    {
+      "id": "FRONT DOOR",
+      "label": "FRONT DOOR",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The front door of the cottage is where the narrator interacts with the new occupants and where his wife later exits."
+    },
+    {
+      "id": "VACANT PERIOD",
+      "label": "VACANT PERIOD",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cottage had been vacant for eight months before being occupied, marking a significant time frame for the events described."
+    },
+    {
+      "id": "OLD WOMAN",
+      "label": "OLD WOMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unidentified old woman that tries to block Grant Munro’s entrance into the cottage."
+    },
+    {
+      "id": "LIGHTED ROOM",
+      "label": "LIGHTED ROOM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lighted room is the interior of the cottage where significant action occurs as Grant Munro and his friends enter."
+    }
+  ],
+  "edges": [
+    {
+      "source": "COTTAGE",
+      "target": "LIGHTED ROOM",
+      "weight": 6.0,
+      "description": "The lighted room is part of the cottage, indicating where the events inside are taking place."
+    },
+    {
+      "source": "FRONT DOOR",
+      "target": "COTTAGE",
+      "weight": 5.0,
+      "description": "The front door is the main entrance to the cottage, where interactions occur"
+    },
+    {
+      "source": "NORBURY",
+      "target": "COTTAGE",
+      "weight": 5.0,
+      "description": "Norbury is where Mr. Grant Munro is advised to investigate the cottage related to his wife's past"
+    },
+    {
+      "source": "OLD WOMAN",
+      "target": "COTTAGE",
+      "weight": 5.0,
+      "description": "The old woman attempts to prevent Grant Munro from entering the cottage, indicating her role in protecting the space."
+    },
+    {
+      "source": "COTTAGE",
+      "target": "VACANT PERIOD",
+      "weight": 1.0,
+      "description": "The cottage's vacancy period is significant in understanding the changes that have taken place since new occupants arrived"
+    }
+  ]
+}

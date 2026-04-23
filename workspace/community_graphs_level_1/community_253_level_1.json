@@ -1,0 +1,35 @@
+{
+  "community": 253,
+  "level": 1,
+  "parent": 29,
+  "size": 2,
+  "title": "Ionides and Alexandria Tobacco Community",
+  "summary": "The community centers around Ionides, a supplier of specially prepared cigarettes, and its operations within Alexandria, a city known for its tobacco production. The relationship between Ionides and Alexandria signifies the importance of the city's infrastructure and markets in supporting the tobacco industry.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "IONIDES",
+      "label": "IONIDES",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Ionides is a supplier of specially prepared cigarettes based in Alexandria, providing a thousand cigarettes at a time to individuals, including the old man in the text."
+    },
+    {
+      "id": "ALEXANDRIA",
+      "label": "ALEXANDRIA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Alexandria is a city known for its tobacco production and where Ionides operates."
+    }
+  ],
+  "edges": [
+    {
+      "source": "IONIDES",
+      "target": "ALEXANDRIA",
+      "weight": 5.0,
+      "description": "Ionides operates as a cigarette supplier in the city of Alexandria"
+    }
+  ]
+}

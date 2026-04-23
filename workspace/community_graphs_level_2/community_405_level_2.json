@@ -1,0 +1,49 @@
+{
+  "community": 405,
+  "level": 2,
+  "parent": 129,
+  "size": 3,
+  "title": "House, Fog, and the Mystery of Mr. Douglas",
+  "summary": "This community centers around a murder investigation involving key entities such as the enigmatic House, the dense Fog, and the significant role of the Drawbridge. The intertwined relationships between these entities contribute to the dramatic tension and complexity of the narrative, highlighting their impact on the unfolding events.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "HOUSE",
+      "label": "HOUSE",
+      "type": "GEO",
+      "degree": 16,
+      "frequency": 10,
+      "description": "The \"HOUSE\" mentioned in the narrative is an old, large, and labyrinthine structure that plays a crucial role in various significant events. It is characterized by its unique architectural features, including a serrated roof and numerous bristling chimneys. This rambling residence contains multiple rooms and outbuildings, making it an ideal haven for those wishing to hide, particularly Godfrey Emsworth, who is believed to be concealed within its confines.\n\nThe house is central to a series of si..."
+    },
+    {
+      "id": "FOG",
+      "label": "FOG",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The fog is a dense and imminent presence that significantly impacts the surroundings, particularly affecting visibility and creating a sense of uncertainty. This geographical condition plays a crucial role in the narrative involving Holmes and Watson, as it threatens to obscure their path and complicate their situation. The thick fog not only adds an atmospheric element to the story but also serves as a critical factor in the events that unfold, particularly in relation to the theft and murder ..."
+    },
+    {
+      "id": "DRAWBRIDGE",
+      "label": "DRAWBRIDGE",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 3,
+      "description": "The DRAWBRIDGE serves as a significant geographic and architectural feature of the Manor House, playing a critical role in the unfolding narrative surrounding a murder investigation. This drawbridge acts as an access point for various characters who navigate through the setting while seeking clues regarding the crime. It is not only a physical structure that facilitates movement across a certain divide but also a pivotal element in the plot, as characters pass over it while conducting their inq..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DRAWBRIDGE",
+      "target": "HOUSE",
+      "weight": 8.0,
+      "description": "The drawbridge is a critical structural feature of the house, affecting access for the murder and integrating its significance into the narrative"
+    },
+    {
+      "source": "HOUSE",
+      "target": "FOG",
+      "weight": 7.0,
+      "description": "The fog is rolling towards the house, slowly obscuring it and influencing the tension in the atmosphere"
+    }
+  ]
+}

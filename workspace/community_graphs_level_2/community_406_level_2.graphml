@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MISS HUNTER">
+      <data key="d0">MISS HUNTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">17</data>
+      <data key="d3">6</data>
+      <data key="d4">Miss Hunter is a brave and sensible young woman who finds herself embroiled in a mysterious and dangerous situation involving a kidnapping. Characterized by her courage and inquisitiveness, she seeks to unravel the complexities surrounding Mr. Rucastle's actions, which are at the heart of the kidnapping incident. Despite being imprisoned by Mr. Rucastle, Miss Hunter plays a crucial role in the investigation and is ultimately escorted back to Winchester, where she hopes to gain clarity about her...</data>
+    </node>
+    <node id="MR. FOWLER">
+      <data key="d0">MR. FOWLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Fowler is a persevering man who blockaded the house and was instrumental in convincing others to assist him regarding Miss Hunter's situation.</data>
+    </node>
+    <node id="EDWARD">
+      <data key="d0">EDWARD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Edward is a child in the nursery under the care of the household staff, specifically Miss Hunter.</data>
+    </node>
+    <node id="ELECTRIC-BLUE DRESS">
+      <data key="d0">ELECTRIC-BLUE DRESS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The electric-blue dress is a peculiar item chosen by Mr. Rucastle for Miss Hunter to wear, highlighting his unusual whims regarding her appearance.</data>
+    </node>
+    <node id="HAIR">
+      <data key="d0">HAIR</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hair mentioned in the narrative is a personal belonging of Miss Hunter that plays a significant role in the plot.</data>
+    </node>
+    <node id="PRIVATE SCHOOL AT WALSALL">
+      <data key="d0">PRIVATE SCHOOL AT WALSALL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The private school at Walsall is where Miss Violet Hunter has become the head and has met with considerable success.</data>
+    </node>
+    <edge source="MISS HUNTER" target="EDWARD">
+      <data key="d5">9.0</data>
+      <data key="d6">Miss Hunter is responsible for taking care of Edward in the nursery.</data>
+    </edge>
+    <edge source="MISS HUNTER" target="HAIR">
+      <data key="d5">9.0</data>
+      <data key="d6">Miss Hunter found her own hair locked in a drawer, creating a mysterious connection between her and the circumstances at the Copper Beeches</data>
+    </edge>
+    <edge source="MISS HUNTER" target="MR. FOWLER">
+      <data key="d5">8.0</data>
+      <data key="d6">Mr. Fowler blocked the house regarding Miss Hunter's situation and played a central role in facilitating her return</data>
+    </edge>
+    <edge source="MISS HUNTER" target="ELECTRIC-BLUE DRESS">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Rucastle requests Miss Hunter to wear the electric-blue dress, showcasing his control over her attire and appearance.</data>
+    </edge>
+    <edge source="MISS HUNTER" target="PRIVATE SCHOOL AT WALSALL">
+      <data key="d5">5.0</data>
+      <data key="d6">Miss Hunter has become successful as the head of a private school at Walsall after the events of the story.</data>
+    </edge>
+  </graph>
+</graphml>

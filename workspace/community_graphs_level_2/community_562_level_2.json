@@ -1,0 +1,49 @@
+{
+  "community": 562,
+  "level": 2,
+  "parent": 220,
+  "size": 3,
+  "title": "Mrs. Lyons and Sir Charles Baskerville",
+  "summary": "The community centers around Mrs. Lyons, a complex character facing personal hardships and seeking assistance from Sir Charles Baskerville. Their relationship highlights themes of beauty, hardship, and social intrigue, while the presence of the Remington typewriter suggests the significance of communication in her struggles.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MRS. LYONS",
+      "label": "MRS. LYONS",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Mrs. Lyons is a complex character who embodies both beauty and hardship. She is described as a woman of extreme beauty, a quality that stands in contrast to her painful experiences in life. Married to a man with troubling behaviors or circumstances, Mrs. Lyons has found herself in a precarious situation that has compelled her to seek assistance from others, notably the wealthy Sir Charles Baskerville. \n\nHer background reveals that she is the daughter of a man from whom she claims to owe nothing..."
+    },
+    {
+      "id": "REMINGTON TYPEWRITER",
+      "label": "REMINGTON TYPEWRITER",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Remington typewriter is a tool that Mrs. Lyons used while she was sitting in her sitting room."
+    },
+    {
+      "id": "HUSBAND OF MRS. LYONS",
+      "label": "HUSBAND OF MRS. LYONS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The husband of Mrs. Lyons is an unnamed individual who is described as someone whom she abhors and from whom she seeks to gain freedom."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. LYONS",
+      "target": "HUSBAND OF MRS. LYONS",
+      "weight": 7.0,
+      "description": "Mrs. Lyons is in a troubled marriage with her husband, leading her to seek help from Sir Charles"
+    },
+    {
+      "source": "MRS. LYONS",
+      "target": "REMINGTON TYPEWRITER",
+      "weight": 1.0,
+      "description": "Mrs. Lyons was using the Remington typewriter during the visitor's visit, indicating her engagement in some form of work or correspondence"
+    }
+  ]
+}

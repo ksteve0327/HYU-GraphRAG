@@ -1,0 +1,77 @@
+{
+  "community": 446,
+  "level": 2,
+  "parent": 150,
+  "size": 5,
+  "title": "Countess of Morcar and the Blue Carbuncle Incident",
+  "summary": "This community revolves around the prominent figures involved in the theft of the blue carbuncle, a valuable gemstone belonging to the Countess of Morcar. The entities within this community are interconnected through allegations of theft, legal proceedings, and high-profile events that emphasize their societal status and impact on public interest.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "COUNTESS OF MORCAR",
+      "label": "COUNTESS OF MORCAR",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 3,
+      "description": "The Countess of Morcar is a prominent figure known for her ownership of the blue carbuncle, a valuable gemstone that has become central to a significant jewel robbery plot. This illustrious gem, referred to as a blue stone, is of considerable worth, prompting the Countess to offer a substantial reward for its recovery. The theft of the blue carbuncle has highlighted her status as not only a victim of crime but also a person of wealth and influence in society. The events surrounding the robbery ..."
+    },
+    {
+      "id": "JOHN HORNER",
+      "label": "JOHN HORNER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "John Horner is a 26-year-old plumber who has been accused of stealing a valuable gem known as the blue carbuncle from the jewel-case of the Countess of Morcar. The allegations against him center around this theft, which has drawn significant attention due to the prominence of the Countess and the value of the gem in question."
+    },
+    {
+      "id": "THE ASSIZES",
+      "label": "THE ASSIZES",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The Assizes refer to historical courts that were responsible for trying serious criminal cases, playing a significant role in the legal proceedings that follow investigations. These courts were instrumental in the judiciary system, serving as venues for the adjudication of significant offenses. In particular, The Assizes have been noted as the court proceedings to which the case of John Horner has been referred for further legal action. This indicates that John Horner's case will undergo seriou..."
+    },
+    {
+      "id": "HOTEL COSMOPOLITAN",
+      "label": "HOTEL COSMOPOLITAN",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Hotel Cosmopolitan is a notable hotel that gained attention due to the high-profile robbery involving the Countess of Morcar's jewel. Specifically, it was at this establishment where the Countess lost her valuable blue carbuncle. The incidents associated with the hotel highlight its association with significant criminal events, drawing interest from both the public and law enforcement. The Hotel Cosmopolitan serves as a backdrop for intriguing narratives surrounding loss and theft, cementin..."
+    },
+    {
+      "id": "BLUE CARBUNCLE",
+      "label": "BLUE CARBUNCLE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The blue carbuncle is the stolen gem that belonged to the Countess of Morcar, central to the robbery case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN HORNER",
+      "target": "COUNTESS OF MORCAR",
+      "weight": 16.0,
+      "description": "John Horner is a character embroiled in a controversy involving the theft of a valuable gemstone known as the blue carbuncle. He faces accusations of having stolen this particular jewel from the jewel-case of the Countess of Morcar. The incident reportedly took place at the Hotel Cosmopolitan, where the Countess had been staying. The case highlights the tension and intrigue surrounding the Countess as a prominent figure connected to the theft, and John Horner is at the center of the allegations..."
+    },
+    {
+      "source": "HOTEL COSMOPOLITAN",
+      "target": "COUNTESS OF MORCAR",
+      "weight": 6.0,
+      "description": "The Hotel Cosmopolitan is the location where the Countess lost her blue carbuncle."
+    },
+    {
+      "source": "THE ASSIZES",
+      "target": "JOHN HORNER",
+      "weight": 6.0,
+      "description": "The case against John Horner has been referred to the Assizes for further proceedings"
+    },
+    {
+      "source": "BLUE CARBUNCLE",
+      "target": "COUNTESS OF MORCAR",
+      "weight": 1.0,
+      "description": "The blue carbuncle is the gem that belonged to the Countess of Morcar and was stolen from her"
+    }
+  ]
+}

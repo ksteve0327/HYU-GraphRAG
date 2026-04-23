@@ -1,0 +1,35 @@
+{
+  "community": 359,
+  "level": 2,
+  "parent": 98,
+  "size": 2,
+  "title": "Disarray at The Office Following Chief's Death",
+  "summary": "The community revolves around The Office, a government establishment greatly affected by the recent theft of important papers and the death of its chief. The main entity, Sidney Johnson, serves as the senior clerk who articulates the disturbances and repercussions within the office due to these events.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "THE OFFICE",
+      "label": "THE OFFICE",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The office is the government office from which important papers were stolen, and it was efficient before the incidents occurred."
+    },
+    {
+      "id": "SYDNEY JOHNSON",
+      "label": "SYDNEY JOHNSON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Sidney Johnson is the senior clerk who expresses distress over the disorder at the office following the chief's death and the theft of papers."
+    }
+  ],
+  "edges": [
+    {
+      "source": "SYDNEY JOHNSON",
+      "target": "THE OFFICE",
+      "weight": 7.0,
+      "description": "Sidney Johnson is the senior clerk at the office, which has been thrown into disarray due to the events surrounding the chief's death and paper theft"
+    }
+  ]
+}

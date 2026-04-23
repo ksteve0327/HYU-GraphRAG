@@ -1,0 +1,35 @@
+{
+  "community": 552,
+  "level": 2,
+  "parent": 216,
+  "size": 2,
+  "title": "Investigation of Thaddeus Sholto's Death",
+  "summary": "This community centers around the investigation into the mysterious death of Thaddeus Sholto and the disappearance of jewels associated with it. The key entities involved are Thaddeus's brother and the locked door from which he was found, highlighting significant inquiries into the circumstances surrounding these events.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DOOR",
+      "label": "DOOR",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The door was locked from the inside, which raises questions in the investigation about the circumstances of the brother's death and the missing jewels."
+    },
+    {
+      "id": "BROTHER",
+      "label": "BROTHER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The brother of Thaddeus Sholto, who died in a fit, leading to the investigation regarding his death and the missing jewels."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BROTHER",
+      "target": "DOOR",
+      "weight": 7.0,
+      "description": "The locked door from which Thaddeus’s brother is found dead raises critical questions, linking the two in the investigation"
+    }
+  ]
+}

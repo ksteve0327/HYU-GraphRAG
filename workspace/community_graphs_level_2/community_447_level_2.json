@@ -1,0 +1,49 @@
+{
+  "community": 447,
+  "level": 2,
+  "parent": 150,
+  "size": 3,
+  "title": "Hotel Cosmopolitan Incident Community",
+  "summary": "This community centers around the Hotel Cosmopolitan, primarily focusing on the roles played by James Ryder and Catherine Cusack in relation to a significant robbery incident. The interactions between these key figures, along with the evidence presented regarding the crime, highlight their interconnectedness and importance in understanding the events that unfolded.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JAMES RYDER",
+      "label": "JAMES RYDER",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "James Ryder is the upper-attendant at the Hotel Cosmopolitan, where he plays a significant role in managing the operations and services of the establishment. In addition to his duties at the hotel, he has shown a keen interest in tracing some geese that were previously sold by Mrs. Oakshott. This personal pursuit indicates a curiosity and concern for the well-being of the animals, highlighting Ryder's multifaceted character beyond his professional responsibilities.\n\nFurthermore, Ryder's positio..."
+    },
+    {
+      "id": "CATHERINE CUSACK",
+      "label": "CATHERINE CUSACK",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Catherine Cusack serves as the waiting-maid for the Countess of Morcar. In this capacity, she plays a significant role in the unfolding events surrounding a robbery. Specifically, she is instrumental in informing Ryder about a blue stone that is linked to the crime. Additionally, Catherine was present to witness the aftermath of the robbery, indicating her proximity to the incident and her potential insights into the details surrounding the event. Her observations and knowledge make her a key f..."
+    },
+    {
+      "id": "GAS-LIGHT",
+      "label": "GAS-LIGHT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The gas-light is a source of illumination in the market-place where the initial inquiry took place."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CATHERINE CUSACK",
+      "target": "JAMES RYDER",
+      "weight": 5.0,
+      "description": "Catherine Cusack witnessed the aftermath of the robbery after James Ryder raised the alarm"
+    },
+    {
+      "source": "GAS-LIGHT",
+      "target": "JAMES RYDER",
+      "weight": 3.0,
+      "description": "James Ryder was initially questioned under the light of the gas-light in the market-place"
+    }
+  ]
+}

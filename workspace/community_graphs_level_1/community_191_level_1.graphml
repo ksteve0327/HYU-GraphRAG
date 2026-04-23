@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SOCIETY OF FREEMEN">
+      <data key="d0">SOCIETY OF FREEMEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">13</data>
+      <data key="d3">2</data>
+      <data key="d4">The Society of Freemen is a clandestine organization recognized for its involvement in violent actions directed towards individuals, driven by a strong sense of loyalty and a pursuit of revenge. This group exerts considerable influence in the district of Vermissa, where it is known for employing fear and intimidation as primary methods of control. The Society engages in various violent criminal activities, which serve to reinforce its governance and dominance within the region. Through these al...</data>
+    </node>
+    <node id="VERMISSA">
+      <data key="d0">VERMISSA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">12</data>
+      <data key="d3">9</data>
+      <data key="d4">Vermissa is a complex and multifaceted district in the United States, characterized by its significant industrial presence, particularly in coal and iron mining within the nearby valleys. As the largest town along the mining line, it is populated primarily by miners, who often live in conditions described as mean and squalid, starkly contrasting with the town's industrial prosperity.
+
+Despite its economic base, Vermissa faces severe social challenges, primarily due to the activities of the Soci...</data>
+    </node>
+    <node id="MURDER JOB">
+      <data key="d0">MURDER JOB</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The murder job refers to the premeditated attack on the mine manager and the engineer at Crow Hill, marked by violence and chaos.</data>
+    </node>
+    <node id="SCOURERS">
+      <data key="d0">SCOURERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Scowrers are known as a gang of murderers and are feared in the region</data>
+    </node>
+    <node id="ANDREWS">
+      <data key="d0">ANDREWS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Andrews is a young man characterized by his involvement in a murder job, where he exhibits aggressive behavior, particularly against the mine manager during</data>
+    </node>
+    <node id="JACK MCGINTY">
+      <data key="d0">JACK MCGINTY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Jack McGinty is the boss of the Union House, a saloon in Vermissa, whose reputation is well-known across the country</data>
+    </node>
+    <node id="CROW HILL MINE">
+      <data key="d0">CROW HILL MINE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Crow Hill mine is the site of a recent brutal murder which has intensified conflict in the region.</data>
+    </node>
+    <node id="GILMERTON">
+      <data key="d0">GILMERTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Gilmerton is a district where the tensions among miners and mine owners have escalated to violence.</data>
+    </node>
+    <node id="COAL DISTRICTS">
+      <data key="d0">COAL DISTRICTS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Coal districts refer to regions associated with coal production and mining, linked to Mr. Douglas's past.</data>
+    </node>
+    <node id="POLICEMAN HUNT">
+      <data key="d0">POLICEMAN HUNT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Policeman Hunt was a victim of violence perpetrated by the Society of Freemen while attempting to uphold the law.</data>
+    </node>
+    <node id="POLICEMAN EVANS">
+      <data key="d0">POLICEMAN EVANS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Policeman Evans was similarly a victim of the Society of Freemen's violent actions against law enforcement.</data>
+    </node>
+    <node id="MRS. LARBEY">
+      <data key="d0">MRS. LARBEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Larbey was shot by members of the Society of Freemen while caring for her injured husband.</data>
+    </node>
+    <node id="ELDER JENKINS">
+      <data key="d0">ELDER JENKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Elder Jenkins was murdered by the Society of Freemen as part of their campaign of terror.</data>
+    </node>
+    <node id="JAMES MURDOCH">
+      <data key="d0">JAMES MURDOCH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">James Murdoch was mutilated during the violent acts committed by the Society of Freemen.</data>
+    </node>
+    <node id="STAPHOUSE FAMILY">
+      <data key="d0">STAPHOUSE FAMILY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Staphouse family was targeted and blown up by the Society of Freemen in their terror campaign.</data>
+    </node>
+    <node id="STENDALS">
+      <data key="d0">STENDALS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Stendals were murdered as part of the violent actions associated with the Society of Freemen.</data>
+    </node>
+    <edge source="SOCIETY OF FREEMEN" target="VERMISSA">
+      <data key="d5">8.0</data>
+      <data key="d6">The Society of Freemen maintains a reign of terror over the district of Vermissa, impacting its citizens significantly.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="POLICEMAN HUNT">
+      <data key="d5">8.0</data>
+      <data key="d6">Policeman Hunt was shot due to his efforts to arrest members of the Society of Freemen, showing their violent response to law enforcement.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="POLICEMAN EVANS">
+      <data key="d5">8.0</data>
+      <data key="d6">Policeman Evans was also targeted and killed by the Society of Freemen while enforcing the law.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="ELDER JENKINS">
+      <data key="d5">8.0</data>
+      <data key="d6">Elder Jenkins was murdered by the Society of Freemen, highlighting their violent reign of terror.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="JAMES MURDOCH">
+      <data key="d5">8.0</data>
+      <data key="d6">James Murdoch was mutilated during violent acts by the Society of Freemen.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="STAPHOUSE FAMILY">
+      <data key="d5">8.0</data>
+      <data key="d6">The Staphouse family was blown up by members of the Society of Freemen, exemplifying their brutal methods.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="MRS. LARBEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Larbey was a victim of the Society of Freemen, showing the indiscriminate violence of the organization against community members.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="STENDALS">
+      <data key="d5">1.0</data>
+      <data key="d6">The Stendals were murdered in the campaign of violence perpetrated by the Society of Freemen.</data>
+    </edge>
+    <edge source="VERMISSA" target="SCOURERS">
+      <data key="d5">8.0</data>
+      <data key="d6">The Scowrers, a notorious gang, are associated with criminal activities in Vermissa</data>
+    </edge>
+    <edge source="VERMISSA" target="JACK MCGINTY">
+      <data key="d5">6.0</data>
+      <data key="d6">Jack McGinty runs the Union House, a notable establishment in Vermissa</data>
+    </edge>
+    <edge source="VERMISSA" target="MURDER JOB">
+      <data key="d5">6.0</data>
+      <data key="d6">The murder job took place near Vermissa, affecting the miners who lived in the town</data>
+    </edge>
+    <edge source="VERMISSA" target="COAL DISTRICTS">
+      <data key="d5">5.0</data>
+      <data key="d6">Vermissa is known for its coal districts, which play a significant role in the socio-economic backdrop of the narrative</data>
+    </edge>
+    <edge source="VERMISSA" target="GILMERTON">
+      <data key="d5">4.0</data>
+      <data key="d6">Vermissa is mentioned as a site of retaliation, emphasizing the location's involvement in the conflict of Gilmerton.</data>
+    </edge>
+    <edge source="MURDER JOB" target="ANDREWS">
+      <data key="d5">9.0</data>
+      <data key="d6">Andrews played a key role in the murder job by actively participating in the shooting of the mine manager</data>
+    </edge>
+    <edge source="SCOURERS" target="JACK MCGINTY">
+      <data key="d5">1.0</data>
+      <data key="d6">Jack McGinty is mentioned in connection with the Scowrers, which raises concerns among locals</data>
+    </edge>
+    <edge source="CROW HILL MINE" target="GILMERTON">
+      <data key="d5">6.0</data>
+      <data key="d6">The Crow Hill mine is located in Gilmerton, where tensions and actions against mine workers are taking place.</data>
+    </edge>
+  </graph>
+</graphml>

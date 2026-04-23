@@ -1,0 +1,189 @@
+{
+  "community": 301,
+  "level": 2,
+  "parent": 43,
+  "size": 13,
+  "title": "Lestrade and the Napoleon Bust Investigation Community",
+  "summary": "This community centers around Detective Inspector Lestrade and his involvement in the high-profile investigation of the Napoleon bust, which is pivotal to uncovering a murder. The community encapsulates key entities such as the Napoleon bust itself, supporting figures like the night constable, and other suspects interconnected through a network of investigative relationships, primarily led by Lestrade and Sherlock Holmes.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LESTRADE",
+      "label": "LESTRADE",
+      "type": "PERSON",
+      "degree": 44,
+      "frequency": 37,
+      "description": "Lestrade is a prominent detective inspector at Scotland Yard, known for his frequent collaborations with the famous detective Sherlock Holmes on various criminal investigations. He serves as a crucial figure in the narrative of many cases, often relying on Holmes' unique expertise to unravel complex mysteries. \n\nThroughout his role, Lestrade provides valuable insights and perspectives that help to guide the investigations. He is often depicted as a lean and pragmatic officer, who, despite his c..."
+    },
+    {
+      "id": "THE RASCAL",
+      "label": "THE RASCAL",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The rascal is the unidentified criminal captured by Holmes, noted for his sallow face and violent demeanor."
+    },
+    {
+      "id": "NAPOLEON BUST",
+      "label": "NAPOLEON BUST",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The affair involving the bust of Napoleon led to the discovery of a murder and a series of investigative actions surrounding it."
+    },
+    {
+      "id": "MACPHERSON",
+      "label": "MACPHERSON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "MacPherson is a constable who was on duty at the crime scene and involved in the investigation."
+    },
+    {
+      "id": "GLOUCESTER ROAD STATION",
+      "label": "GLOUCESTER ROAD STATION",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Gloucester Road Station serves as a significant transport hub in the context of a planned operation involving notable characters from the world of detective fiction. It is the meeting point for Mycroft, Lestrade, and Sherlock Holmes, where they coordinate their efforts regarding an ongoing investigation. This station not only functions as a meeting location but also marks the commencement of Holmes's operations related to the case at hand. As such, Gloucester Road Station plays a crucial role i..."
+    },
+    {
+      "id": "YOUNG WOMAN",
+      "label": "YOUNG WOMAN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The young woman is an unidentified character who mistakenly visited the crime scene and fainted upon seeing it."
+    },
+    {
+      "id": "NIGHT CONSTABLE",
+      "label": "NIGHT CONSTABLE",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The night constable is a police officer who was on guard at the scene where the crime was committed."
+    },
+    {
+      "id": "CAMPDEN HOUSE ROAD",
+      "label": "CAMPDEN HOUSE ROAD",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The location where the broken bust of Napoleon was found in the front garden of an empty house."
+    },
+    {
+      "id": "HIGH STREET STATION",
+      "label": "HIGH STREET STATION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The nearby location where Harding Brothers, the seller of the bust, is situated."
+    },
+    {
+      "id": "IVY PLANT",
+      "label": "IVY PLANT",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Ivy Plant is likely a local establishment where MacPherson went to get brandy."
+    },
+    {
+      "id": "YOUNG CHARPENTIER",
+      "label": "YOUNG CHARPENTIER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Young Charpentier is mentioned as a potential suspect but ultimately ruled out in the context of the case."
+    },
+    {
+      "id": "THE UNDERGROUND",
+      "label": "THE UNDERGROUND",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Underground refers to the London Underground railway system that plays a role in the investigation."
+    },
+    {
+      "id": "HEREFORD ARMS",
+      "label": "HEREFORD ARMS",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Hereford Arms is a hotel where Lestrade has arranged accommodations for the characters"
+    }
+  ],
+  "edges": [
+    {
+      "source": "NAPOLEON BUST",
+      "target": "LESTRADE",
+      "weight": 8.0,
+      "description": "The murder case centers around the Napoleon bust, which is key to the investigation that Lestrade is handling"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "HEREFORD ARMS",
+      "weight": 7.0,
+      "description": "Lestrade arranged for the characters to stay at the Hereford Arms during their investigation"
+    },
+    {
+      "source": "CAMPDEN HOUSE ROAD",
+      "target": "NAPOLEON BUST",
+      "weight": 6.0,
+      "description": "The Napoleon bust was discovered in fragments in the front garden of a house located on Campden House Road"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "THE RASCAL",
+      "weight": 6.0,
+      "description": "Lestrade assists in taking the rascal into custody after Holmes captures him"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "MACPHERSON",
+      "weight": 6.0,
+      "description": "Lestrade interrogates MacPherson regarding his actions during the investigation"
+    },
+    {
+      "source": "GLOUCESTER ROAD STATION",
+      "target": "THE UNDERGROUND",
+      "weight": 6.0,
+      "description": "Gloucester Road Station is part of the Underground system, relevant to underlining the investigation activities of Holmes."
+    },
+    {
+      "source": "MACPHERSON",
+      "target": "YOUNG WOMAN",
+      "weight": 5.0,
+      "description": "MacPherson encountered the young woman at the house when she fainted after seeing the crime scene"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "GLOUCESTER ROAD STATION",
+      "weight": 5.0,
+      "description": "Lestrade meets Sherlock and Mycroft at Gloucester Road Station for an operation"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "NIGHT CONSTABLE",
+      "weight": 5.0,
+      "description": "The night constable was assigned to guard the crime scene, indicating a connection to Lestrade’s investigation efforts"
+    },
+    {
+      "source": "IVY PLANT",
+      "target": "MACPHERSON",
+      "weight": 4.0,
+      "description": "MacPherson went to the Ivy Plant to fetch brandy for the young woman after she fainted"
+    },
+    {
+      "source": "LESTRADE",
+      "target": "YOUNG CHARPENTIER",
+      "weight": 3.0,
+      "description": "Lestrade investigates Young Charpentier but concludes he is not involved in the current affair"
+    },
+    {
+      "source": "HIGH STREET STATION",
+      "target": "NAPOLEON BUST",
+      "weight": 1.0,
+      "description": "The seller of the Napoleon bust, Harding Brothers, is located two doors from High Street Station"
+    }
+  ]
+}

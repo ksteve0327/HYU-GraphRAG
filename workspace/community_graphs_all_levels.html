@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GraphRAG Community Graphs - Levels 1 to 4</title>
+  <style>
+    body {
+      margin: 36px;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: #f8fafc;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    h1 { margin-bottom: 8px; }
+    p { color: #cbd5e1; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 26px;
+      max-width: 1100px;
+    }
+    a.card {
+      display: block;
+      padding: 22px;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 18px;
+      background: rgba(15,23,42,0.78);
+      color: #f8fafc;
+      text-decoration: none;
+      box-shadow: 0 18px 70px rgba(0,0,0,0.25);
+    }
+    a.card:hover { border-color: #67e8f9; }
+    .count { color: #67e8f9; font-size: 30px; margin: 6px 0; }
+    .hint { font-size: 14px; color: #aeb8c9; }
+  </style>
+</head>
+<body>
+  <h1>GraphRAG Community Graphs</h1>
+  <p>Sherlock Holmes corpus community graphs, exported by hierarchy level.</p>
+  <div class="grid">
+    <a class="card" href="community_graphs_level_1/index.html">
+      <h2>Level 1</h2>
+      <div class="count">256</div>
+      <div class="hint">Large sub-communities</div>
+    </a>
+    <a class="card" href="community_graphs_level_2/index.html">
+      <h2>Level 2</h2>
+      <div class="count">367</div>
+      <div class="hint">More granular communities</div>
+    </a>
+    <a class="card" href="community_graphs_level_3/index.html">
+      <h2>Level 3</h2>
+      <div class="count">58</div>
+      <div class="hint">Small, specific clusters</div>
+    </a>
+    <a class="card" href="community_graphs_level_4/index.html">
+      <h2>Level 4</h2>
+      <div class="count">5</div>
+      <div class="hint">Deep hierarchy clusters</div>
+    </a>
+  </div>
+</body>
+</html>

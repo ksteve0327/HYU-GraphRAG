@@ -1,0 +1,111 @@
+{
+  "community": 416,
+  "level": 2,
+  "parent": 132,
+  "size": 7,
+  "title": "Lord St. Simon and the Disappearance Mystery",
+  "summary": "The community centers around Lord St. Simon and his connections with other notable figures, including Lord Backwater and a lady intertwined in a wedding scandal and a mysterious disappearance. The intertwining of personal relationships, social expectations, and investigative efforts presents a complex web of intrigue with significant implications for the involved entities.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LORD ST. SIMON",
+      "label": "LORD ST. SIMON",
+      "type": "PERSON",
+      "degree": 20,
+      "frequency": 7,
+      "description": "Lord St. Simon is a nobleman in England and a client of the renowned detective Sherlock Holmes. He is primarily concerned about the mysterious disappearance of his wife, which has prompted him to seek Holmes' expertise in resolving this troubling situation. As a gentleman caught in a scandalous marriage, Lord St. Simon finds himself at the center of an investigation that not only threatens his personal life but also his family's reputation.\n\nDespite his noble status, Lord St. Simon is portrayed..."
+    },
+    {
+      "id": "LORD BACKWATER",
+      "label": "LORD BACKWATER",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Lord Backwater is a distinguished nobleman known for his connections to various notable events and individuals. He is referenced in correspondence with Lord St. Simon, where he cites the reliability and discretion of the famed detective Sherlock Holmes, indicating a trust in Holmes’ abilities to manage sensitive matters.\n\nIn addition to his noble pursuits, Lord Backwater is the proprietor of the Mapleton training establishment, a facility that serves as a competitor to the renowned King's Pylan..."
+    },
+    {
+      "id": "LADY",
+      "label": "LADY",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "The entity referred to as \"LADY\" is a significant character within the narrative, characterized by her captivating beauty and emotional complexity. She is described as a proud woman with striking physical attributes, suggesting a strong presence that influences those around her. The narrative portrays her as a central figure whose actions and decisions have considerable implications for the storyline.\n\nImportantly, the lady has never set foot in America, yet she is suspected of harboring a conn..."
+    },
+    {
+      "id": "WEDDING CEREMONY",
+      "label": "WEDDING CEREMONY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The wedding ceremony is the formal event that the lady is willing to undergo but later repents, causing confusion in the narrative."
+    },
+    {
+      "id": "CONFIDENTIAL MAID",
+      "label": "CONFIDENTIAL MAID",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The confidential maid is mentioned as someone consulted by the lady, indicating her role in the storyline surrounding the wedding."
+    },
+    {
+      "id": "GROSVENOR MANSIONS",
+      "label": "GROSVENOR MANSIONS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Grosvenor Mansions is the residence from which Lord St. Simon wrote to Sherlock Holmes about his case concerning a painful event related to his wedding.\""
+    },
+    {
+      "id": "MANUSCRIPT",
+      "label": "MANUSCRIPT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The manuscript is an object of contention that is mentioned in the context of the criminal activities being discussed by Holmes and the lady."
+    }
+  ],
+  "edges": [
+    {
+      "source": "LORD ST. SIMON",
+      "target": "LADY",
+      "weight": 8.0,
+      "description": "Lord St. Simon's relationship with the lady is critical, as it involves personal affairs at the center of the narrative."
+    },
+    {
+      "source": "LADY",
+      "target": "CONFIDENTIAL MAID",
+      "weight": 7.0,
+      "description": "The lady consulted her confidential maid regarding her feelings and decisions about the wedding, indicating a close relationship."
+    },
+    {
+      "source": "LORD ST. SIMON",
+      "target": "WEDDING CEREMONY",
+      "weight": 6.0,
+      "description": "Lord St. Simon's rigid attitude plays a significant role in the events surrounding the wedding ceremony."
+    },
+    {
+      "source": "GROSVENOR MANSIONS",
+      "target": "LORD ST. SIMON",
+      "weight": 5.0,
+      "description": "Lord St. Simon wrote his letter to Sherlock Holmes from Grosvenor Mansions"
+    },
+    {
+      "source": "LORD BACKWATER",
+      "target": "LORD ST. SIMON",
+      "weight": 5.0,
+      "description": "Lord Backwater refers Lord St. Simon to Sherlock Holmes, thus facilitating the connection between them"
+    },
+    {
+      "source": "CONFIDENTIAL MAID",
+      "target": "LORD ST. SIMON",
+      "weight": 5.0,
+      "description": "The maid's role may intersect with Lord St. Simon's relationship with the lady, indirectly affecting his actions."
+    },
+    {
+      "source": "MANUSCRIPT",
+      "target": "LADY",
+      "weight": 1.0,
+      "description": "The manuscript is significant to the lady's actions and deceptions, suggesting a relationship of possession and conflict"
+    }
+  ]
+}

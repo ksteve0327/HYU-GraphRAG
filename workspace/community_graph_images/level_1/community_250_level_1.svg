@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Investigation of The Crime at The House</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 250 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">The community centers around an incident involving a young woman who fainted at the crime scene, primarily taking place in The House. The House is deeply intertwined with the investigation, which also includes significant elements such as The Old Elm and The ...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1012.58" y1="470.90" x2="792.65" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1012.58" y1="470.90" x2="1710.00" y2="416.89" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="534.21" y1="855.54" x2="1012.58" y2="470.90" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="534.21" y1="855.54" x2="90.00" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /></g>
+  <g><g><title>THE HOUSE | GEO | degree 5 | The House is the central location of the crime and the focal point of the ongoing investigation. It serves as the residence where the significant events described in the text unfold. Notably, the House once featured an old elm tree, which has been mentioned in relation to its historical significance within the context of the narrative. The presence of this tree adds a layer of depth to the House’s background, suggesting that it has been a longstanding site of interest, potentially influencing t...</title><circle cx="1012.58" cy="470.90" r="14.82" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE OLD ELM | GEO | degree 4 | The old elm tree was struck by lightning and recently cut down, which the conversation revolves around.</title><circle cx="534.21" cy="855.54" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE CRIME | EVENT | degree 3 | The crime refers to the incident under investigation, involving a young woman who fainted at the crime scene.</title><circle cx="792.65" cy="180.00" r="13.40" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE OAK | GEO | degree 1 | The oak is a tree referenced in relation to the old elm, which was measured for height in the investigation.</title><circle cx="90.00" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE CELLAR | GEO | degree 1 | The cellar is located under the house and is mentioned as being as old as the house itself.</title><circle cx="1710.00" cy="416.89" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="1032.40" y="474.90" class="label">THE HOUSE</text><text x="553.13" y="859.54" class="label">THE OLD ELM</text><text x="811.05" y="184.00" class="label">THE CRIME</text></g>
+</svg>

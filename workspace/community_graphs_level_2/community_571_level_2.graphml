@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LAFTER HALL">
+      <data key="d0">LAFTER HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Lafter Hall is a significant location referenced in the narrative concerning an ongoing investigation. It is the residence of Mr. Frankland, a local figure with notable connections to the area where Sir Charles Baskerville lived. This residence is situated approximately four miles south of the primary characters involved in the story. Mr. Frankland's role in the case is deemed crucial, as he is described as an unknown factor whose potential influence or insights might shed light on the unfoldin...</data>
+    </node>
+    <node id="MR. FRANKLAND">
+      <data key="d0">MR. FRANKLAND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Frankland is a litigious individual residing at Lafter Hall. He is characterized as elderly and choleric, displaying a passionate interest in British law. Known for his tendency to engage in legal disputes, Mr. Frankland's litigious nature has earned him a reputation in the vicinity. He is also a neighbor of Sir Henry Baskerville and is regarded as an unpredictable element in the ongoing investigation. His familiarity with legal matters and his propensity for conflict may influence the dyna...</data>
+    </node>
+    <edge source="LAFTER HALL" target="MR. FRANKLAND">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Frankland lives at Lafter Hall, a location described in the narrative</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,69 @@
+{
+  "community": 303,
+  "level": 2,
+  "parent": 43,
+  "size": 4,
+  "title": "Jonas Oldacre's Legacy and the Inheritance Conflict",
+  "summary": "The community revolves around the complex narrative linked to Jonas Oldacre, whose will serves as the core document affecting multiple key entities. The relationships among Jonas Oldacre, the will, the narrator, and the mother of the son highlight themes of legacy, suspicion, and emotional turmoil resulting from his death.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "JONAS OLDARE",
+      "label": "JONAS OLDARE",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Jonas Oldacre is a pivotal figure in a narrative involving themes of legacy and suspicion. He is depicted as a bachelor and a benefactor who had connections to the narrator's parents, indicating a historical presence in their lives. His involvement in a will and associated documents underscores his significance in the matters pertaining to his estate.\n\nIn addition to these personal attributes, Jonas Oldacre is also characterized as a deceased individual. His death has catalyzed a complex situat..."
+    },
+    {
+      "id": "WILL",
+      "label": "WILL",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The will details the distribution of Jonas Oldacre's estate and is significant to the narrator who is set to inherit."
+    },
+    {
+      "id": "ANERLEY ARMS",
+      "label": "ANERLEY ARMS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Anerley Arms is an inn where the narrator spent the night after failing to return home to Blackheath."
+    },
+    {
+      "id": "MOTHER OF THE SON",
+      "label": "MOTHER OF THE SON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The mother of Jonas Oldacre’s heir expresses strong feelings about Oldacre and reveals her history with him."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JONAS OLDARE",
+      "target": "WILL",
+      "weight": 8.0,
+      "description": "Jonas Oldacre created a will which is central to the story and involves the narrator as a beneficiary."
+    },
+    {
+      "source": "JONAS OLDARE",
+      "target": "ANERLEY ARMS",
+      "weight": 7.0,
+      "description": "Jonas Oldacre invited the narrator to discuss the terms of the will, which led the narrator to spend the night at the Anerley Arms instead of returning home."
+    },
+    {
+      "source": "JONAS OLDARE",
+      "target": "MOTHER OF THE SON",
+      "weight": 7.0,
+      "description": "The mother has a personal history with Jonas Oldacre and her emotional responses give insight into her view on his character posthumously."
+    },
+    {
+      "source": "MOTHER OF THE SON",
+      "target": "JONAS OLDARE",
+      "weight": 6.0,
+      "description": "The mother expresses deep bitterness and resentment towards Jonas Oldacre, indicative of their complicated relationship prior to his death."
+    }
+  ]
+}

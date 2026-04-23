@@ -1,0 +1,442 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="WATSON">
+      <data key="d0">WATSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">157</data>
+      <data key="d3">135</data>
+      <data key="d4">Dr. John Watson is a pivotal character in the stories featuring Sherlock Holmes, serving as his close friend, companion, and chronicler. Watson is deeply integrated into Holmes’s investigative endeavors, often providing support, insights, and narration throughout their adventures. He accompanies Holmes on a multitude of cases, assisting in investigations and offering moral reflections on the events that unfold.
+
+As a loyal confidant, Watson often engages with Holmes on various matters, expressi...</data>
+    </node>
+    <node id="FORBES">
+      <data key="d0">FORBES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">4</data>
+      <data key="d4">Forbes is a key figure in the investigation surrounding a treaty theft that Sherlock Holmes is tasked with solving. He is identified as an individual associated with Scotland Yard, likely serving in a detective capacity. Holmes intends to interview Forbes to gather more details pertinent to the case, indicating that Forbes possesses valuable information that may assist in unraveling the complexities of the investigation.
+
+Throughout the narrative, Forbes is depicted as a credible source within ...</data>
+    </node>
+    <node id="RUSSIAN EMBASSY">
+      <data key="d0">RUSSIAN EMBASSY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The Russian Embassy in London serves as a significant institution for diplomatic activities, highlighting its role in official governmental interactions. This embassy is involved in crucial discussions, particularly in relation to treaty details that pertain to naval strategies, indicating its interest in international relations and military alignments. Additionally, the Russian Embassy plays a critical role in a narrative involving a woman who seeks to deliver a vital packet to the embassy, wh...</data>
+    </node>
+    <node id="HAUNTED HOUND">
+      <data key="d0">HAUNTED HOUND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The haunted hound is a terrifying apparition that emerges from the fog, described as a coal-black creature with fire and glowing eyes, evoking horror</data>
+    </node>
+    <node id="INN">
+      <data key="d0">INN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">The "INN" serves as a pivotal setting in the unfolding of the murder case narrative. It is characterized as a modest accommodation that provides lodging for the narrator during the investigation. This establishment is not just a mere place to stay; it plays a crucial role in the story by serving as the hub for significant discussions and analyses surrounding the murder case. 
+
+The inn is specifically marked by the sign of a game-cock and serves as a meeting point for two of the story's central ...</data>
+    </node>
+    <node id="BRITISH JURY">
+      <data key="d0">BRITISH JURY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The British jury is referenced in the context of determining the legality of Captain Croker's actions after the confrontation with the villain.</data>
+    </node>
+    <node id="CHARING CROSS">
+      <data key="d0">CHARING CROSS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Charing Cross is a central area in London that plays a significant role in the context of an ongoing investigation. It is referenced multiple times as a key location where various hotels are being examined by the investigator, Holmes. The area holds particular importance due to its connections to the case, especially concerning a potential hotel from which a crucial message was allegedly dispatched. 
+
+As a notable landmark in London, Charing Cross not only serves as a point of interest in the i...</data>
+    </node>
+    <node id="FRANCE">
+      <data key="d0">FRANCE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">France is a country located in Europe, known for its rich history and cultural significance. Recently, there has been speculation concerning France's standing in military treaties, with discussions suggesting that it may potentially be abandoned to its fate. This highlights a current political sentiment about France's role and security within the European landscape.
+
+In addition to its contemporary issues, France has been the backdrop for several pivotal events linked to the fictional detective...</data>
+    </node>
+    <node id="APPLEDORE TOWERS">
+      <data key="d0">APPLEDORE TOWERS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Appledore Towers is a notable location situated in Hamstead, London, serving as the residence of Charles Augustus Milverton. It is specifically recognized as the site where a burglary is planned to occur. This house is prominently associated with Milverton's character, suggesting its significance in the context of the planned criminal activity. The descriptions emphasize both the physical location of Appledore Towers and its relevance to Milverton’s activities, illustrating its role in the unfo...</data>
+    </node>
+    <node id="MARTHA">
+      <data key="d0">MARTHA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Martha is portrayed as an older lady who serves as a dedicated servant in the household of the Baron. She is characterized by her motherly demeanor, which suggests a nurturing and compassionate personality. Martha plays a multifaceted role within the household, assisting Holmes and being attuned to various affairs and activities that occur around her.
+
+In addition to her responsibilities as a servant, Martha is noted for her self-absorption, often seen knitting and caring for a cat, which indic...</data>
+    </node>
+    <node id="LAMBERELEY">
+      <data key="d0">LAMBERELEY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lamberley is a location that is mentioned in the context of where Ferguson seeks help from Holmes.</data>
+    </node>
+    <node id="PAVEMENT">
+      <data key="d0">PAVEMENT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The pavement is part of the street where Holmes investigates, highlighting the setting of the urban environment in London.</data>
+    </node>
+    <node id="CLARIDGE'S HOTEL">
+      <data key="d0">CLARIDGE'S HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Claridge's Hotel is a renowned luxury hotel situated in London, known for its opulence and historical significance. It frequently hosts high-profile guests, including celebrities and dignitaries, making it a prestigious venue for meetings and events. The hotel is synonymous with elegance and exceptional service, which contributes to its reputation as one of the premier accommodations in the city.
+
+In addition to its status as a luxury destination, Claridge's Hotel has also gained attention in a...</data>
+    </node>
+    <node id="THURSTON">
+      <data key="d0">THURSTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Thurston is a character mentioned in the conversation between Holmes and Watson, associated with billiards and South African investments.</data>
+    </node>
+    <node id="CONTINENTAL EXPRESS">
+      <data key="d0">CONTINENTAL EXPRESS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Continental Express refers to the train service that Holmes and Watson are taking as part of their journey.</data>
+    </node>
+    <node id="VICTORIA STATION">
+      <data key="d0">VICTORIA STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Victoria Station is the railway station where significant events in the story unfold, including the embarkation on the Continental express.</data>
+    </node>
+    <node id="DR. FERRIER">
+      <data key="d0">DR. FERRIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Ferrier is a doctor who assists the main character during his illness after the traumatic event.</data>
+    </node>
+    <node id="WESTMINSTER">
+      <data key="d0">WESTMINSTER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Westminster is an area in London renowned for its historical significance and as a key location in the United Kingdom. It is often specifically associated with the UK Parliament, making it a focal point for political activity and governance in the country. This district not only holds parliamentary buildings but also encompasses various landmarks, contributing to its rich cultural and historical tapestry.
+
+Recently, Westminster has been highlighted in the context of a tragic event, specifically...</data>
+    </node>
+    <node id="THE ADVENTURE OF THE SUSSEX VAMPIRE">
+      <data key="d0">THE ADVENTURE OF THE SUSSEX VAMPIRE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Adventure of the Sussex Vampire is a story involving Holmes and Watson dealing with a case related to vampires.</data>
+    </node>
+    <node id="DR. AINSTREE">
+      <data key="d0">DR. AINSTREE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Dr. Ainstree is recognized as the greatest living authority on tropical diseases and is sought by Watson to help Holmes.</data>
+    </node>
+    <node id="BRITISH MEDICAL JOURNAL">
+      <data key="d0">BRITISH MEDICAL JOURNAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A professional journal for medical professionals that Watson is reading in the story.</data>
+    </node>
+    <node id="SIGN OF FOUR">
+      <data key="d0">SIGN OF FOUR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Sign of Four is an earlier adventure involving Holmes and Watson, referenced in their conversation, relating to a previous case they solved.</data>
+    </node>
+    <node id="TELESCOPIC OBSERVER">
+      <data key="d0">TELESCOPIC OBSERVER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The old gentleman with the telescope is an observer that plays a role in guiding Watson to the hut location through his sightings.</data>
+    </node>
+    <node id="BRADLEY">
+      <data key="d0">BRADLEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Bradley is mentioned as the person to whom Watson should send a request for tobacco.</data>
+    </node>
+    <node id="VILLAGE INN">
+      <data key="d0">VILLAGE INN</data>
+      <data key="d1">ORG</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Village Inn is where Holmes and Watson stay during the investigation and reflect on the events surrounding the Thor Bridge case.</data>
+    </node>
+    <node id="ANSTRUTHER">
+      <data key="d0">ANSTRUTHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Anstruther is a character mentioned as someone who would cover for Watson at work while he is away.</data>
+    </node>
+    <node id="CHEQUE-BOOK">
+      <data key="d0">CHEQUE-BOOK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The cheque-book mentioned is related to Watson's financial dealings, specifically regarding investments that involve Thurston.</data>
+    </node>
+    <node id="CHURCH ROW">
+      <data key="d0">CHURCH ROW</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Church Row is a location near Appledore Towers where Holmes and Watson plan to start their walk.</data>
+    </node>
+    <node id="CHURCH STREET">
+      <data key="d0">CHURCH STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Church Street is a street where the narrator's neighbor has a bookshop.</data>
+    </node>
+    <node id="GOLDINI'S RESTAURANT">
+      <data key="d0">GOLDINI'S RESTAURANT</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Goldini's Restaurant is an Italian restaurant located on Gloucester Road in Kensington, where Sherlock Holmes arranges to meet Dr. Watson.</data>
+    </node>
+    <node id="RUBBER-SOLED TENNIS SHOES">
+      <data key="d0">RUBBER-SOLED TENNIS SHOES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Rubber-soled tennis shoes are brought by Watson to ensure silent movement during the burglary.</data>
+    </node>
+    <node id="SERVICE-REVOLVER">
+      <data key="d0">SERVICE-REVOLVER</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The service-revolver is a firearm owned by Watson.</data>
+    </node>
+    <node id="GRASS PLOT">
+      <data key="d0">GRASS PLOT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The grass plot is the location where Holmes and Watson recover from the effects of the experiment.</data>
+    </node>
+    <node id="CHISLEHURST">
+      <data key="d0">CHISLEHURST</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Chislehurst is the location where the characters plan to catch a train.</data>
+    </node>
+    <node id="BLACKHEATH STATION">
+      <data key="d0">BLACKHEATH STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Blackheath Station is a railway station where Watson caught his train, significant in his movement throughout the narrative.</data>
+    </node>
+    <node id="HEAD-QUARTERS">
+      <data key="d0">HEAD-QUARTERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The head-quarters represents an authority location related to the investigation, possibly where official proceedings take place.</data>
+    </node>
+    <node id="HILL">
+      <data key="d0">HILL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">HILL is a significant geographical location that serves multiple purposes in different contexts. In a historical and cultural perspective, the hill is noted for its importance to the Mormon community, as it represents a pivotal viewpoint for the pioneers as they journeyed towards what they considered their promised land. This vantage point signifies hope and determination as the Mormons approached their destination, embodying a critical moment in their westward expansion and settlement efforts....</data>
+    </node>
+    <node id="PENROSE FISHER">
+      <data key="d0">PENROSE FISHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Penrose Fisher is another esteemed physician in London mentioned by Watson as a potential doctor for Holmes.</data>
+    </node>
+    <edge source="WATSON" target="GOLDINI'S RESTAURANT">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. Watson is summoned by Sherlock Holmes to join him at Goldini's Restaurant for a meeting regarding the ongoing investigation</data>
+    </edge>
+    <edge source="WATSON" target="THE ADVENTURE OF THE SUSSEX VAMPIRE">
+      <data key="d5">8.0</data>
+      <data key="d6">Watson narrates The Adventure of the Sussex Vampire, providing a perspective on the events</data>
+    </edge>
+    <edge source="WATSON" target="DR. AINSTREE">
+      <data key="d5">7.0</data>
+      <data key="d6">Watson seeks Dr. Ainstree's help to address Holmes's sickness, believing he is the best option available</data>
+    </edge>
+    <edge source="WATSON" target="RUBBER-SOLED TENNIS SHOES">
+      <data key="d5">7.0</data>
+      <data key="d6">Watson brings silent shoes to help in covert actions during the burglary</data>
+    </edge>
+    <edge source="WATSON" target="BRITISH JURY">
+      <data key="d5">7.0</data>
+      <data key="d6">Watson represents the British jury, taking on the role of determining Captain Croker's fate in the courtroom setting</data>
+    </edge>
+    <edge source="WATSON" target="HILL">
+      <data key="d5">7.0</data>
+      <data key="d6">Watson climbs the hill to watch over Sir Henry and Miss Stapleton, indicating his protective instincts</data>
+    </edge>
+    <edge source="WATSON" target="INN">
+      <data key="d5">7.0</data>
+      <data key="d6">Watson is conducting observations and discussions at the inn related to the murder case, contributing to the investigation.</data>
+    </edge>
+    <edge source="WATSON" target="HAUNTED HOUND">
+      <data key="d5">6.0</data>
+      <data key="d6">Watson reacts in fear to the appearance of the haunted hound, indicating a shared experience of terror</data>
+    </edge>
+    <edge source="WATSON" target="RUSSIAN EMBASSY">
+      <data key="d5">6.0</data>
+      <data key="d6">Watson and the narrator are presumably heading to the Russian Embassy for further proceedings related to their case</data>
+    </edge>
+    <edge source="WATSON" target="GRASS PLOT">
+      <data key="d5">6.0</data>
+      <data key="d6">Watson and Holmes lie on the grass plot after escaping from the toxic atmosphere created by the experiment</data>
+    </edge>
+    <edge source="WATSON" target="DR. FERRIER">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Ferrier and Watson are both characters concerned with the health and recovery of the narrator.</data>
+    </edge>
+    <edge source="WATSON" target="THURSTON">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson has a connection with Thurston through billiards and past conversations regarding investments in South Africa.</data>
+    </edge>
+    <edge source="WATSON" target="MARTHA">
+      <data key="d5">5.0</data>
+      <data key="d6">Martha communicates with Watson regarding the situation at home and shares insights about her employer, Holmes</data>
+    </edge>
+    <edge source="WATSON" target="CONTINENTAL EXPRESS">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson is taking the Continental Express as part of his journey set by Holmes.</data>
+    </edge>
+    <edge source="WATSON" target="VICTORIA STATION">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson embarks on a journey from Victoria Station, making it an important location in the narrative.</data>
+    </edge>
+    <edge source="WATSON" target="FRANCE">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Watson accompanies Sherlock Holmes during investigations that take place in France</data>
+    </edge>
+    <edge source="WATSON" target="WESTMINSTER">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson mentions walking down to Westminster with Holmes to investigate the scene of the crime.</data>
+    </edge>
+    <edge source="WATSON" target="FORBES">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson is present during the investigation and likely provides insights or support during the case led by Forbes.</data>
+    </edge>
+    <edge source="WATSON" target="CHARING CROSS">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson and the narrator conclude their case at Charing Cross, indicating a physical relationship to this location</data>
+    </edge>
+    <edge source="WATSON" target="APPLEDORE TOWERS">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson accompanies Holmes to Appledore Towers for the burglary</data>
+    </edge>
+    <edge source="WATSON" target="CLARIDGE'S HOTEL">
+      <data key="d5">5.0</data>
+      <data key="d6">Watson will be meeting Holmes at Claridge's Hotel, demonstrating the significance of this location in their ongoing collaboration</data>
+    </edge>
+    <edge source="WATSON" target="BLACKHEATH STATION">
+      <data key="d5">4.0</data>
+      <data key="d6">Watson traveled to Blackheath Station before noticing the tall dark man</data>
+    </edge>
+    <edge source="WATSON" target="PAVEMENT">
+      <data key="d5">4.0</data>
+      <data key="d6">Watson observes Holmes's actions on the pavement, indicating their collaborative dynamic in solving mysteries.</data>
+    </edge>
+    <edge source="WATSON" target="LAMBERELEY">
+      <data key="d5">4.0</data>
+      <data key="d6">Watson is involved in Ferguson's case, which relates to the investigation that will take place in Lamberley.</data>
+    </edge>
+    <edge source="WATSON" target="CHURCH ROW">
+      <data key="d5">4.0</data>
+      <data key="d6">Watson along with Holmes plans to walk from Church Row to Appledore Towers</data>
+    </edge>
+    <edge source="WATSON" target="BRADLEY">
+      <data key="d5">3.0</data>
+      <data key="d6">Bradley is a contact for Watson inquiring about tobacco, indicating their association in the context of Watson’s needs.</data>
+    </edge>
+    <edge source="WATSON" target="TELESCOPIC OBSERVER">
+      <data key="d5">1.0</data>
+      <data key="d6">The old gentleman with the telescope indirectly leads Watson to the hut where he waits, creating a connection through observation</data>
+    </edge>
+    <edge source="WATSON" target="ANSTRUTHER">
+      <data key="d5">1.0</data>
+      <data key="d6">Anstruther is someone whom Watson trusts to take over his work responsibilities</data>
+    </edge>
+    <edge source="WATSON" target="VILLAGE INN">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson reflects on the events of the Thor Bridge case while staying at the Village Inn with Holmes</data>
+    </edge>
+    <edge source="WATSON" target="BRITISH MEDICAL JOURNAL">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson was reading the British Medical Journal in the narrative, which connects him to the medical profession</data>
+    </edge>
+    <edge source="WATSON" target="CHEQUE-BOOK">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson's cheque-book is referenced in the context of his financial decisions and discussions about investments.</data>
+    </edge>
+    <edge source="WATSON" target="CHISLEHURST">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson is waiting for a train to Chislehurst, where further inquiries may take place</data>
+    </edge>
+    <edge source="WATSON" target="SIGN OF FOUR">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson mentions the adventure of the Sign of Four, showing a continued relationship between past cases and ongoing narratives in their lives</data>
+    </edge>
+    <edge source="WATSON" target="PENROSE FISHER">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson considers bringing Penrose Fisher, another reputable doctor, to assist Holmes with his health issues</data>
+    </edge>
+    <edge source="WATSON" target="SERVICE-REVOLVER">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson carries his service-revolver, indicating preparation for potential danger during their investigation.</data>
+    </edge>
+    <edge source="WATSON" target="CHURCH STREET">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson learns about his neighbor's bookshop located on Church Street, where the visit originated.</data>
+    </edge>
+    <edge source="WATSON" target="HEAD-QUARTERS">
+      <data key="d5">1.0</data>
+      <data key="d6">Watson is likely headed to head-quarters for addressing the conclusions of their case, especially as an official liaison</data>
+    </edge>
+  </graph>
+</graphml>

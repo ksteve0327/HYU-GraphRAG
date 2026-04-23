@@ -1,0 +1,49 @@
+{
+  "community": 375,
+  "level": 2,
+  "parent": 108,
+  "size": 3,
+  "title": "Jack Prendergast and the Gloria Scott Community",
+  "summary": "The community centers around Jack Prendergast, a notable prisoner aboard the convict ship Gloria Scott, which operated during the Crimean War. This community is defined by the relationships among Prendergast, the Gloria Scott's crew, and the broader historical context of the Crimean War, highlighting the complexities of crime and punishment during this tumultuous period.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "JACK PRENDERGAST",
+      "label": "JACK PRENDERGAST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Jack Prendergast is a notorious criminal with a history of fraud, known for his charming demeanor and extraordinary height."
+    },
+    {
+      "id": "CREW",
+      "label": "CREW",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The crew of the Gloria Scott consists of twenty-six members, including the captain, mates, doctor, chaplain, and warders who are responsible for managing the ship and its prisoners."
+    },
+    {
+      "id": "CRIMEAN WAR",
+      "label": "CRIMEAN WAR",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Crimean War was an international conflict that took place from 1853 to 1856, during which time convict ships like the Gloria Scott were utilized to transport prisoners."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JACK PRENDERGAST",
+      "target": "CREW",
+      "weight": 5.0,
+      "description": "Jack Prendergast's plot to gain command of the Gloria Scott involves the crew and the chaplain, indicating his influence over them."
+    },
+    {
+      "source": "JACK PRENDERGAST",
+      "target": "CRIMEAN WAR",
+      "weight": 1.0,
+      "description": "Jack Prendergast's imprisonment occurs during the time of the Crimean War, which affects the conditions and operations of convict transport."
+    }
+  ]
+}

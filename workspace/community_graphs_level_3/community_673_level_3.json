@@ -1,0 +1,35 @@
+{
+  "community": 673,
+  "level": 3,
+  "parent": 298,
+  "size": 2,
+  "title": "Unknown Gentleman and the Initials H. B.",
+  "summary": "This community centers around the mystery of the Unknown Gentleman whose lost hat holds clues to his identity, particularly the initials 'H. B.' that may identify the hat's owner, suggesting a deeper connection that needs further investigation.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "UNKNOWN GENTLEMAN",
+      "label": "UNKNOWN GENTLEMAN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The unknown gentleman is a man whose lost hat is being examined for clues regarding his identity and circumstances."
+    },
+    {
+      "id": "H. B.",
+      "label": "H. B.",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "H. B. are the initials found scrawled on the hat, possibly identifying the owner of the hat but not enough information is provided to ascertain his full identity."
+    }
+  ],
+  "edges": [
+    {
+      "source": "UNKNOWN GENTLEMAN",
+      "target": "H. B.",
+      "weight": 1.0,
+      "description": "The initials \"H. B.\" found on the hat suggest a connection to the unknown gentleman as the potential owner"
+    }
+  ]
+}

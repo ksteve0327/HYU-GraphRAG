@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 324 - Mycroft Holmes and the Diogenes Club Community</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 324 - Mycroft Holmes and the Diogenes Club Community</h1>
+    <div class="meta">Level 2 · Community 324 · Original size 5 · Rendered nodes 5 · Rendered edges 4 · Rank 8.50</div>
+    <p class="summary">The community revolves around Mycroft Holmes, his connections within high society, and the Diogenes Club. This unique group of entities showcases the interplay between familial ties, intelligence work, and social dynamics in Sherlock Holmes&#x27;s universe.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 324, "level": 2, "parent": 54, "size": 5, "title": "Mycroft Holmes and the Diogenes Club Community", "summary": "The community revolves around Mycroft Holmes, his connections within high society, and the Diogenes Club. This unique group of entities showcases the interplay between familial ties, intelligence work, and social dynamics in Sherlock Holmes's universe.", "rank": 8.5, "nodes": [{"id": "MYCROFT HOLMES", "label": "MYCROFT HOLMES", "type": "PERSON", "degree": 18, "frequency": 10, "description": "Mycroft Holmes is the elder brother of the renowned detective Sherlock Holmes, recognized for his extraordinary intellect and keen deductive abilities that are often said to surpass even those of Sherlock. He plays a significant role in various investigations, including notable cases such as that of Sophy Kratides. Mycroft's physical presence is described as larger and stouter, which complements his stature as a high-ranking official within the British government.\n\nMycroft Holmes is not just a ..."}, {"id": "DIOGENES CLUB", "label": "DIOGENES CLUB", "type": "ORGANIZATION", "degree": 3, "frequency": 4, "description": "The Diogenes Club is a fictional gentlemen's club created by Arthur Conan Doyle, prominently featured in the Sherlock Holmes stories. Located in London, it serves as a favored retreat for Mycroft Holmes, Sherlock's older brother, and is known for attracting a clientele of high society and intellectuals. The club is characterized by its unusual membership, comprising predominantly unsociable men who value solitude and tranquility. \n\nOne of the defining features of the Diogenes Club is its strict..."}, {"id": "PALL MALL", "label": "PALL MALL", "type": "GEO", "degree": 3, "frequency": 4, "description": "Pall Mall is a significant street in London that serves as a backdrop for various events involving notable characters such as Sherlock Holmes, Mycroft Holmes, and others. It is where Mr. Latimer and Mr. Melas commenced their journey toward an undisclosed location, indicating its role as a starting point for critical narratives. Furthermore, Pall Mall is recognized as the residence of Mycroft Holmes, Sherlock's brother, making it a central location in their daily lives and interactions. Followin..."}, {"id": "GREEK LEGATION", "label": "GREEK LEGATION", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Greek Legation is a diplomatic entity inquiring about the missing Paul Kratides and Sophy."}, {"id": "HANSOM", "label": "HANSOM", "type": "EVENT", "degree": 1, "frequency": 2, "description": "HANSOM refers to a type of carriage that was commonly used for transportation during the period in which the Sherlock Holmes stories are set. Specifically, a hansom cab, which is a lightweight, two-wheeled vehicle drawn by a horse, is depicted as a mode of transport utilized by characters such as Dr. John Watson on busy days. The carriage is also noted in the context of Mycroft Holmes, who is mentioned passing Sherlock Holmes in one of these cabs. The hansom serves as a representation of the tr..."}], "edges": [{"source": "MYCROFT HOLMES", "target": "DIOGENES CLUB", "weight": 21.0, "description": "Mycroft Holmes is a prominent figure in high society, well-known for his keen intelligence and extensive involvement in intelligence gathering. He is a regular member of the Diogenes Club, a gentleman's club characterized by its strict rules of silence and a preference for solitude among its members. This establishment serves as a haven for those who value privacy, making it an ideal venue for Mycroft, who often engages in discreet conversations and meetings. \n\nAt the Diogenes Club, Mycroft Hol..."}, {"source": "MYCROFT HOLMES", "target": "PALL MALL", "weight": 6.0, "description": "Mycroft Holmes lodges in Pall Mall, signifying his residence and connection to the area"}, {"source": "GREEK LEGATION", "target": "MYCROFT HOLMES", "weight": 1.0, "description": "The Greek Legation is involved in inquiries that Mycroft Holmes has made regarding the missing individuals"}, {"source": "MYCROFT HOLMES", "target": "HANSOM", "weight": 1.0, "description": "Mycroft Holmes used a hansom to travel to and meet Sherlock Holmes"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

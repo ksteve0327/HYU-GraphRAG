@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SOCIETY OF FREEMEN">
+      <data key="d0">SOCIETY OF FREEMEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">13</data>
+      <data key="d3">2</data>
+      <data key="d4">The Society of Freemen is a clandestine organization recognized for its involvement in violent actions directed towards individuals, driven by a strong sense of loyalty and a pursuit of revenge. This group exerts considerable influence in the district of Vermissa, where it is known for employing fear and intimidation as primary methods of control. The Society engages in various violent criminal activities, which serve to reinforce its governance and dominance within the region. Through these al...</data>
+    </node>
+    <node id="POLICEMAN HUNT">
+      <data key="d0">POLICEMAN HUNT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Policeman Hunt was a victim of violence perpetrated by the Society of Freemen while attempting to uphold the law.</data>
+    </node>
+    <node id="POLICEMAN EVANS">
+      <data key="d0">POLICEMAN EVANS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Policeman Evans was similarly a victim of the Society of Freemen's violent actions against law enforcement.</data>
+    </node>
+    <node id="MRS. LARBEY">
+      <data key="d0">MRS. LARBEY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mrs. Larbey was shot by members of the Society of Freemen while caring for her injured husband.</data>
+    </node>
+    <node id="ELDER JENKINS">
+      <data key="d0">ELDER JENKINS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Elder Jenkins was murdered by the Society of Freemen as part of their campaign of terror.</data>
+    </node>
+    <node id="JAMES MURDOCH">
+      <data key="d0">JAMES MURDOCH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">James Murdoch was mutilated during the violent acts committed by the Society of Freemen.</data>
+    </node>
+    <node id="STAPHOUSE FAMILY">
+      <data key="d0">STAPHOUSE FAMILY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Staphouse family was targeted and blown up by the Society of Freemen in their terror campaign.</data>
+    </node>
+    <node id="STENDALS">
+      <data key="d0">STENDALS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Stendals were murdered as part of the violent actions associated with the Society of Freemen.</data>
+    </node>
+    <edge source="SOCIETY OF FREEMEN" target="POLICEMAN HUNT">
+      <data key="d5">8.0</data>
+      <data key="d6">Policeman Hunt was shot due to his efforts to arrest members of the Society of Freemen, showing their violent response to law enforcement.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="POLICEMAN EVANS">
+      <data key="d5">8.0</data>
+      <data key="d6">Policeman Evans was also targeted and killed by the Society of Freemen while enforcing the law.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="ELDER JENKINS">
+      <data key="d5">8.0</data>
+      <data key="d6">Elder Jenkins was murdered by the Society of Freemen, highlighting their violent reign of terror.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="JAMES MURDOCH">
+      <data key="d5">8.0</data>
+      <data key="d6">James Murdoch was mutilated during violent acts by the Society of Freemen.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="STAPHOUSE FAMILY">
+      <data key="d5">8.0</data>
+      <data key="d6">The Staphouse family was blown up by members of the Society of Freemen, exemplifying their brutal methods.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="MRS. LARBEY">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. Larbey was a victim of the Society of Freemen, showing the indiscriminate violence of the organization against community members.</data>
+    </edge>
+    <edge source="SOCIETY OF FREEMEN" target="STENDALS">
+      <data key="d5">1.0</data>
+      <data key="d6">The Stendals were murdered in the campaign of violence perpetrated by the Society of Freemen.</data>
+    </edge>
+  </graph>
+</graphml>

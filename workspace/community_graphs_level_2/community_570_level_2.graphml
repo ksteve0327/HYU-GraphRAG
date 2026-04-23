@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BASKERVILLE">
+      <data key="d0">BASKERVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">1</data>
+      <data key="d4">Baskerville is an individual who is being closely followed and is central to the plot, hinting at mystery surrounding his character.</data>
+    </node>
+    <node id="NORTHUMBERLAND HOTEL">
+      <data key="d0">NORTHUMBERLAND HOTEL</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">6</data>
+      <data key="d3">3</data>
+      <data key="d4">The Northumberland Hotel is a lodging establishment prominently associated with Sir Henry Baskerville, who is currently staying there during his time in London. This hotel serves as a significant location in the narrative concerning Sir Henry, particularly in the context of an investigation where it is highlighted as a site of interest. Prior to his journey to Devonshire, Sir Henry has chosen the Northumberland Hotel as his temporary residence, indicating its role not only as a place for accomm...</data>
+    </node>
+    <node id="MRS. OLDMORE">
+      <data key="d0">MRS. OLDMORE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Mrs. Oldmore is an invalid lady who resides at the Northumberland Hotel. She is notably mentioned in connection with her husband, who was a former mayor, highlighting her ties to local history and stature. Although she primarily stays at the hotel when she is in town, her circumstances as an invalid indicate she may require assistance and support during her visits. Despite her health challenges, Mrs. Oldmore's presence at the hotel suggests she maintains a level of engagement with the community...</data>
+    </node>
+    <node id="THEOPHILUS JOHNSON">
+      <data key="d0">THEOPHILUS JOHNSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Theophilus Johnson is a coal-owner and guest at the Northumberland Hotel.</data>
+    </node>
+    <edge source="BASKERVILLE" target="NORTHUMBERLAND HOTEL">
+      <data key="d5">8.0</data>
+      <data key="d6">Baskerville is staying at the Northumberland Hotel, which makes it a key location in the investigation surrounding him.</data>
+    </edge>
+    <edge source="NORTHUMBERLAND HOTEL" target="THEOPHILUS JOHNSON">
+      <data key="d5">5.0</data>
+      <data key="d6">Theophilus Johnson is a guest at the Northumberland Hotel</data>
+    </edge>
+    <edge source="NORTHUMBERLAND HOTEL" target="MRS. OLDMORE">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. Oldmore is also a guest at the Northumberland Hotel</data>
+    </edge>
+  </graph>
+</graphml>

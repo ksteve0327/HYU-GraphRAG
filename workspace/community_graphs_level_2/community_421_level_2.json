@@ -1,0 +1,35 @@
+{
+  "community": 421,
+  "level": 2,
+  "parent": 133,
+  "size": 2,
+  "title": "Investigative Inquest into James McCarthy's Father",
+  "summary": "This report focuses on the legal proceedings related to the inquest into the death of James McCarthy's father, which involve formal investigations aimed at clarifying the circumstances surrounding his death. It connects key entities such as the deceased and the inquest itself, highlighting their relationships and the implications of ongoing legal inquiries.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "INQUEST",
+      "label": "INQUEST",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 5,
+      "description": "The entity \"INQUEST\" refers to a series of formal investigations into various deaths, highlighting the legal procedures in place to assess the circumstances surrounding these events. One inquest is particularly focused on the death of Mr. McPherson, which has been adjourned pending further evidence, indicating that the investigation is ongoing and that there are still unanswered questions. \n\nAdditionally, the inquest acts as a critical legal proceeding where a coroner's jury evaluated the circu..."
+    },
+    {
+      "id": "DECEASED",
+      "label": "DECEASED",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The deceased is James McCarthy's father, whose death is the central subject of the investigation and testimonies."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DECEASED",
+      "target": "INQUEST",
+      "weight": 8.0,
+      "description": "The inquest was held to examine the circumstances of the deceased's death"
+    }
+  ]
+}

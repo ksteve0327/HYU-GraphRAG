@@ -1,0 +1,153 @@
+{
+  "community": 139,
+  "level": 1,
+  "parent": 10,
+  "size": 10,
+  "title": "Cornwall and the Cornish Horror",
+  "summary": "The community is centered around Cornwall, significantly impacted by the events known as The Cornish Horror and the financial scandal related to Dawson and Neligan. Key entities include John Hopley Neligan, who faces accusations regarding the death of Captain Peter Carey, and several locations such as Tredannick Wartha and Tredannick Wollas, linked to crucial incidents in the narrative. This interrelation emphasizes the mystery surrounding these events and their implications for the local community.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "CORNWALL",
+      "label": "CORNWALL",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Cornwall is a county located in the southwest of England, celebrated for its spectacular coastal scenery, picturesque villages, and distinctive moor landscapes. This region is not only known for its natural beauty but also for its rich historical significance, having been a notable location in various historical narratives, including those tied to significant events and figures.\n\nIn recent history, Cornwall faced substantial economic challenges, particularly highlighted by the financial failure..."
+    },
+    {
+      "id": "JOHN HOPLEY NELIGAN",
+      "label": "JOHN HOPLEY NELIGAN",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "John Hopley Neligan is a young man, the son of the absconding banker Neligan, who is currently facing accusations related to the death of Captain Peter Carey."
+    },
+    {
+      "id": "TREDANNICK WARTHA",
+      "label": "TREDANNICK WARTHA",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Tredannick Wartha is a notable location that became the focal point of investigation for Holmes and his companion due to its association with a peculiar case. It is also identified as the site of a tragic incident involving Mr. Tregennis's family, underscoring its significance in the narrative. The events surrounding Tredannick Wartha are steeped in mystery and marked by sorrow, providing a compelling backdrop for the investigation led by Holmes. Through their exploration of this location, they..."
+    },
+    {
+      "id": "THE CORNISH HORROR",
+      "label": "THE CORNISH HORROR",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Cornish Horror refers to a series of mysterious and intense events occurring in Cornwall, drawing significant public attention."
+    },
+    {
+      "id": "TREDANNICK WOLLAS",
+      "label": "TREDANNICK WOLLAS",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Tredannick Wollas is a hamlet located in Cornwall, England. It is notably associated with the significant events of \"The Cornish Horror,\" a term that refers to a series of unsettling occurrences that unfolded in the area. Its geographical and cultural context contributes to the eerie reputation of the hamlet, making it a focal point for those interested in local folklore and narratives surrounding the supernatural. The events that transpired in Tredannick Wollas have drawn attention, shaping it..."
+    },
+    {
+      "id": "MR. ROUNDHAY",
+      "label": "MR. ROUNDHAY",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Mr. Roundhay is the vicar of Tredannick Wollas, known for his affable demeanor and extensive knowledge of local lore. His approachable nature and familiarity with the community make him a respected figure among the residents. In addition to his role as a cleric, Mr. Roundhay played a significant part in a critical investigation involving the Tregennis family. He was the one who sent a telegram to Dr. Sterndale, urging him to return and assist in the inquiry regarding the family's issues. This a..."
+    },
+    {
+      "id": "DAWSON AND NELIGAN",
+      "label": "DAWSON AND NELIGAN",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dawson and Neligan were West-country bankers whose failure led to a large financial scandal, resulting in Neligan's disappearance."
+    },
+    {
+      "id": "NORWAY",
+      "label": "NORWAY",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Norway is a significant location connected to John Hopley Neligan's father, who embarked on a journey there on his yacht, leading to his mysterious disappearance. This event has left a notable mark on Neligan's life and storytelling. Additionally, the narrative suggests that Norway is a place of further intrigue, as Holmes plans to send additional particulars there later in the story. This duality positions Norway not only as a backdrop for a personal family tragedy but also as a site of potent..."
+    },
+    {
+      "id": "DR. RICHARDS",
+      "label": "DR. RICHARDS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Dr. Richards is a medical professional who was called urgently to Tredannick Wartha to investigate the incident."
+    },
+    {
+      "id": "YACHT",
+      "label": "YACHT",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The yacht is the vessel used by John Hopley Neligan's father to attempt to escape to Norway before his disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE CORNISH HORROR",
+      "target": "TREDANNICK WARTHA",
+      "weight": 10.0,
+      "description": "The Cornish Horror event took place at Tredannick Wartha, marking it as a site of tragedy"
+    },
+    {
+      "source": "CORNWALL",
+      "target": "THE CORNISH HORROR",
+      "weight": 9.0,
+      "description": "The events of the Cornish Horror take place in Cornwall"
+    },
+    {
+      "source": "TREDANNICK WOLLAS",
+      "target": "CORNWALL",
+      "weight": 8.0,
+      "description": "Tredannick Wollas is a hamlet located within Cornwall, contributing to its cultural and historical significance"
+    },
+    {
+      "source": "DR. RICHARDS",
+      "target": "TREDANNICK WARTHA",
+      "weight": 8.0,
+      "description": "Dr. Richards was called to Tredannick Wartha to assess the situation after the incident occurred"
+    },
+    {
+      "source": "JOHN HOPLEY NELIGAN",
+      "target": "DAWSON AND NELIGAN",
+      "weight": 8.0,
+      "description": "John Hopley Neligan is the son of Neligan, who was part of the banking scandal involving Dawson and Neligan"
+    },
+    {
+      "source": "MR. ROUNDHAY",
+      "target": "TREDANNICK WOLLAS",
+      "weight": 7.0,
+      "description": "Mr. Roundhay serves as the vicar of Tredannick Wollas and is involved in local affairs"
+    },
+    {
+      "source": "DAWSON AND NELIGAN",
+      "target": "CORNWALL",
+      "weight": 6.0,
+      "description": "The financial failure of Dawson and Neligan ruined half the families of Cornwall"
+    },
+    {
+      "source": "JOHN HOPLEY NELIGAN",
+      "target": "CORNWALL",
+      "weight": 5.0,
+      "description": "The scandal involving John Hopley Neligan's father significantly impacted families in Cornwall"
+    },
+    {
+      "source": "JOHN HOPLEY NELIGAN",
+      "target": "NORWAY",
+      "weight": 1.0,
+      "description": "John Hopley Neligan's father disappeared while trying to reach Norway with securities"
+    },
+    {
+      "source": "YACHT",
+      "target": "NORWAY",
+      "weight": 1.0,
+      "description": "The yacht was used by John Hopley Neligan's father to travel to Norway before he ultimately disappeared"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COLONEL EMSWORTH">
+      <data key="d0">COLONEL EMSWORTH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">5</data>
+      <data key="d4">Colonel Emsworth is a notable character characterized by his military background and his authoritative demeanor. He is recognized as a martinet, demonstrating a strict and somewhat rigid approach to both his personal and professional affairs. Colonel Emsworth is the father of Godfrey Emsworth, which places him at the center of familial concerns, particularly regarding Godfrey's treatment and the surrounding circumstances that involve medical attention.
+
+In the context of the narrative, Colonel ...</data>
+    </node>
+    <node id="MR. KENT">
+      <data key="d0">MR. KENT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Mr. Kent is a multifaceted individual known for his roles as both a hospitable host and a skilled surgeon. In one context, he serves as a welcoming host, particularly in a situation where Colonel Emsworth and other guests are invited into his home to meet a patient named Godfrey. This denotes Mr. Kent's role as an engaging and accommodating figure who facilitates social interactions and gatherings.
+
+In another important aspect of his character, Mr. Kent is also a dedicated surgeon. He has provi...</data>
+    </node>
+    <node id="MYSTERY HOUSE">
+      <data key="d0">MYSTERY HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The mystery house is the setting where the characters gather to discuss critical matters related to Godfrey.</data>
+    </node>
+    <node id="SIR JAMES SAUNDERS">
+      <data key="d0">SIR JAMES SAUNDERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Sir James Saunders is a medical professional brought in to provide a second opinion on a patient believed to have leprosy.</data>
+    </node>
+    <edge source="COLONEL EMSWORTH" target="MR. KENT">
+      <data key="d5">11.0</data>
+      <data key="d6">Colonel Emsworth is engaged in discussions regarding a patient's treatment, which he conducts with Mr. Kent, who plays a vital role in the case. Mr. Kent not only communicates critical treatment details but also acts as a mediator between Colonel Emsworth and other parties involved. This positions Mr. Kent as a key figure in facilitating negotiations, highlighting his significance in ensuring that the necessary information flows smoothly between Colonel Emsworth and others involved in the patie...</data>
+    </edge>
+    <edge source="COLONEL EMSWORTH" target="MYSTERY HOUSE">
+      <data key="d5">9.0</data>
+      <data key="d6">Colonel Emsworth is the owner of the mystery house, illustrating his authority and control over the environment.</data>
+    </edge>
+    <edge source="COLONEL EMSWORTH" target="SIR JAMES SAUNDERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Sir James is consulted by Colonel Emsworth for a second opinion regarding the patient's condition.</data>
+    </edge>
+  </graph>
+</graphml>

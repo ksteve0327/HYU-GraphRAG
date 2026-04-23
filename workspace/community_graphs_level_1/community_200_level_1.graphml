@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CHICAGO">
+      <data key="d0">CHICAGO</data>
+      <data key="d1">GEO</data>
+      <data key="d2">10</data>
+      <data key="d3">14</data>
+      <data key="d4">Chicago is a major city in Illinois, United States, known for its vast urban landscape and varied socioeconomic environment. It is a city deeply interconnected with the lives of several individuals, including John McMurdo, who originally worked there before embarking on broader travels. McMurdo's experiences in Chicago are marked by both achievement and conflict; he made connections to the local Freemen’s Society, a secret society in which he was initiated at Lodge 29, and contributed to activi...</data>
+    </node>
+    <node id="JACK MCMURDO">
+      <data key="d0">JACK MCMURDO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">Jack McMurdo is a complex character from "The Valley of Fear," who plays a prominent role within the narrative. He is a member of the Eminent Order of Freemen, a secretive and possibly contentious society, which highlights his connection to deeper themes of loyalty and honor. Jack experiences intense emotions, particularly regarding his affection for Ettie, showcasing his capacity for love amid a backdrop of societal stigma, particularly the prejudices linked to the Scowrers, a group he is asso...</data>
+    </node>
+    <node id="THE SCOWRERS">
+      <data key="d0">THE SCOWRERS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">The Scowrers are described as a murder society associated with the Eminent Order of Freemen, known for its violent reputation and involvement in numerous murders.</data>
+    </node>
+    <node id="ETTIE">
+      <data key="d0">ETTIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">7</data>
+      <data key="d4">Ettie is a significant character associated with Jack McMurdo in the narrative, representing both love and internal conflict. She is depicted as McMurdo's sweetheart, deeply concerned for his safety, particularly given his involvement in criminal activities and the dangers posed by Baldwin and his associates. Ettie's affection for McMurdo is evident as she not only fears for his well-being but also expresses a strong willingness to accompany him during perilous times, highlighting her loyalty a...</data>
+    </node>
+    <node id="YOUNG TRAVELER">
+      <data key="d0">YOUNG TRAVELER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The young traveler is a fresh-complexioned Irishman, sociable in nature and recently arrived from Chicago, involved in mining.</data>
+    </node>
+    <node id="EMINENT ORDER OF FREEMEN">
+      <data key="d0">EMINENT ORDER OF FREEMEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The Eminent Order of Freemen is a fraternal organization that offers a sense of community and support for its members across various locations. The organization is marked by its rituals and interactions, which hint at a level of secrecy and seriousness. A notable character, McMurdo, is a member of this society, which is known for promoting charity and good fellowship among its members. However, in the context involving McMurdo, the reputation of the Eminent Order of Freemen is somewhat tarnishe...</data>
+    </node>
+    <node id="MINER">
+      <data key="d0">MINER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">A worker in the coal and iron sector, identified by their grimed faces and safety lanterns, representing the local laboring class.</data>
+    </node>
+    <node id="WORKMEN">
+      <data key="d0">WORKMEN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The workmen are hired to perform tasks related to the investigation, specifically diverting the stream of the moat.</data>
+    </node>
+    <node id="TEDDY BALDWIN">
+      <data key="d0">TEDDY BALDWIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Teddy Baldwin is a rival for Ettie's affections and associated with the Scowrers, creating tension in the narrative.</data>
+    </node>
+    <node id="POLICEMEN">
+      <data key="d0">POLICEMEN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Uniformed officers appearing in the passenger car, likely responsible for maintaining order in the mining town.</data>
+    </node>
+    <node id="COLLIERIES">
+      <data key="d0">COLLIERIES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Collieries are mining sites where coal is extracted, playing a central role in the economy of the Vermissa district.</data>
+    </node>
+    <node id="PLANNING MILL">
+      <data key="d0">PLANNING MILL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The planing mill in Chicago is where McMurdo worked, representing his past industrial experience and the urban lifestyle he was part of.</data>
+    </node>
+    <node id="VAN SHORST">
+      <data key="d0">VAN SHORST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Van Shorst is referenced as another individual allegedly murdered by the Scowrers, contributing to the group's sinister reputation.</data>
+    </node>
+    <node id="NICHOLSON FAMILY">
+      <data key="d0">NICHOLSON FAMILY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Nicholson family is referred to as victims of the Scowrers, highlighting the organization’s violent history.</data>
+    </node>
+    <node id="OLD MR. HYAM">
+      <data key="d0">OLD MR. HYAM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Mr. Hyam is named among those who were allegedly murdered by the Scowrers, further emphasizing the group's violent past.</data>
+    </node>
+    <node id="LITTLE BILLY JAMES">
+      <data key="d0">LITTLE BILLY JAMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Little Billy James is mentioned as a victim of the Scowrers, indicating that the organization has harmed members of the community.</data>
+    </node>
+    <edge source="CHICAGO" target="YOUNG TRAVELER">
+      <data key="d5">7.0</data>
+      <data key="d6">The young traveler is from Chicago, indicating his origin and potential experiences prior to his arrival in Vermissa district.</data>
+    </edge>
+    <edge source="CHICAGO" target="PLANNING MILL">
+      <data key="d5">6.0</data>
+      <data key="d6">The planing mill is a significant workplace in Chicago, highlighting the industrial aspect of the city where McMurdo had employment.</data>
+    </edge>
+    <edge source="JACK MCMURDO" target="ETTIE">
+      <data key="d5">9.0</data>
+      <data key="d6">Jack McMurdo loves Ettie and wishes to be with her despite the challenges posed by her father's disapproval</data>
+    </edge>
+    <edge source="JACK MCMURDO" target="EMINENT ORDER OF FREEMEN">
+      <data key="d5">8.0</data>
+      <data key="d6">Jack McMurdo is a member of the Eminent Order of Freemen, which is part of his identity and the societal conflict he faces</data>
+    </edge>
+    <edge source="JACK MCMURDO" target="THE SCOWRERS">
+      <data key="d5">7.0</data>
+      <data key="d6">Jack McMurdo is cautioned about the dangerous reputation of the Scowrers, which poses a threat to his safety and relationship</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="VAN SHORST">
+      <data key="d5">8.0</data>
+      <data key="d6">Van Shorst is also cited as a victim of the murders linked to the Scowrers, indicating their violent actions</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="NICHOLSON FAMILY">
+      <data key="d5">8.0</data>
+      <data key="d6">The Nicholson family is noted as another victim of the Scowrers, illustrating the organization’s ruthless reputation</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="OLD MR. HYAM">
+      <data key="d5">8.0</data>
+      <data key="d6">Old Mr. Hyam is recognized as a victim associated with the violent actions of the Scowrers</data>
+    </edge>
+    <edge source="THE SCOWRERS" target="LITTLE BILLY JAMES">
+      <data key="d5">1.0</data>
+      <data key="d6">Little Billy James is identified as a victim of the Scowrers, adding to the narrative of fear surrounding the organization</data>
+    </edge>
+    <edge source="ETTIE" target="TEDDY BALDWIN">
+      <data key="d5">7.0</data>
+      <data key="d6">Teddy Baldwin is a rival for Ettie's affections, creating conflict in McMurdo's pursuit of her.</data>
+    </edge>
+    <edge source="YOUNG TRAVELER" target="EMINENT ORDER OF FREEMEN">
+      <data key="d5">6.0</data>
+      <data key="d6">The young traveler is a member of the Eminent Order of Freemen, suggesting a network for making friends and connections in new areas.</data>
+    </edge>
+    <edge source="YOUNG TRAVELER" target="MINER">
+      <data key="d5">5.0</data>
+      <data key="d6">The miner engages with the young traveler, indicating a direct interaction between workers in Vermissa district.</data>
+    </edge>
+    <edge source="YOUNG TRAVELER" target="WORKMEN">
+      <data key="d5">5.0</data>
+      <data key="d6">Workmen interact with the young traveler during his journey, indicating a social atmosphere within the passenger car.</data>
+    </edge>
+    <edge source="MINER" target="POLICEMEN">
+      <data key="d5">1.0</data>
+      <data key="d6">The policemen are monitoring the miners, showing a presence of law enforcement in the coal and iron mining area.</data>
+    </edge>
+    <edge source="MINER" target="COLLIERIES">
+      <data key="d5">1.0</data>
+      <data key="d6">Miners work in the collieries of the Vermissa district, demonstrating the labor force's connection to mining operations.</data>
+    </edge>
+  </graph>
+</graphml>

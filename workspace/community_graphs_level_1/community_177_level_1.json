@@ -1,0 +1,173 @@
+{
+  "community": 177,
+  "level": 1,
+  "parent": 17,
+  "size": 11,
+  "title": "Mormon Church and Utah Community",
+  "summary": "The Mormon Church is a religious community founded by Joseph Smith, with a pivotal historical connection to Utah, which they identified as their promised land. Key figures such as Brigham Young and significant locations like Nauvoo and Salt Lake City shape the complex relationships within this community, driving its historical narrative and cultural significance.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MORMONS",
+      "label": "MORMONS",
+      "type": "ORGANIZATION",
+      "degree": 11,
+      "frequency": 3,
+      "description": "The Mormons, officially known as the Church of Jesus Christ of Latter-day Saints, are a religious group founded by Joseph Smith in the early 19th century. This community is recognized for its distinctive beliefs and practices, which include a strong emphasis on family, community living, and adherence to their customs, particularly regarding marriage. \n\nOne notable figure associated with the Mormons is John Ferrier, who, along with his companions, is part of this religious group. The Mormons pla..."
+    },
+    {
+      "id": "SALT LAKE CITY",
+      "label": "SALT LAKE CITY",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 7,
+      "description": "Salt Lake City is a significant location in the narrative connected to key figures such as John Ferrier and Jefferson Hope. Situated in Utah, it is recognized as a major city from which various pursuits and events unfold.\n\nHistorically, Salt Lake City serves as the backdrop for John Ferrier, who rose to prominence as the richest farmer in the area, contributing to the city’s settlement and development. It is here that his wealth and influence were established, marking Salt Lake City as a pivota..."
+    },
+    {
+      "id": "BRIGHAM YOUNG",
+      "label": "BRIGHAM YOUNG",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "Brigham Young was a prominent leader of the Mormon Church, often referred to as the chief of the Mormons. He succeeded Joseph Smith, the founder of the church, following Smith's assassination in 1844. Young is best known for his significant role in the migration of the Mormon community to Utah, where he played a crucial part in establishing Salt Lake City and promoting settlement in the region. His leadership not only provided a sense of direction for the nascent church after a tumultuous perio..."
+    },
+    {
+      "id": "UTAH",
+      "label": "UTAH",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 5,
+      "description": "Utah is a state located in the western United States, recognized for its significant historical and cultural connections to the Mormon Church, also known as the LDS Church. The state is often referred to as the \"Land of the Saints,\" highlighting its role as a promised land for Mormons who migrated there in search of religious freedom. This migration reflects the broader narrative of the church’s history, including its establishment in the region following strife and societal pressures experienc..."
+    },
+    {
+      "id": "ILLINOIS",
+      "label": "ILLINOIS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Illinois is a state located in the United States, known for its diverse geography and rich history. It is home to the city of Nauvoo, which holds significance in various contexts, particularly within religious communities. The state is often considered a place where a sense of well-being and divine creation is appreciated, as illustrated by a belief expressed by a little girl who thinks God made the country well. This sentiment reflects a broader perspective on Illinois being a land of opportun..."
+    },
+    {
+      "id": "NAUVOO",
+      "label": "NAUVOO",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Nauvoo is a city in Illinois where the Mormons founded their temple and sought refuge from violence."
+    },
+    {
+      "id": "JOSEPH SMITH",
+      "label": "JOSEPH SMITH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Joseph Smith is the founder of the Mormon religion, known for receiving revelations and establishing the church."
+    },
+    {
+      "id": "DANITE BAND",
+      "label": "DANITE BAND",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Danite Band, also known as the Avenging Angels, is a secretive and feared organization within Utah associated with violence and retribution under the guise of religion."
+    },
+    {
+      "id": "MISSOURI",
+      "label": "MISSOURI",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Missouri is a state in the United States mentioned by the little girl as another place made by God."
+    },
+    {
+      "id": "ZION",
+      "label": "ZION",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Zion is a term used by Mormons to refer to the ideal, promised land where they planned to settle."
+    },
+    {
+      "id": "WILDERNESS",
+      "label": "WILDERNESS",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wilderness signifies the challenging environment the Mormons had to traverse during their journey to Zion."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOSEPH SMITH",
+      "target": "MORMONS",
+      "weight": 9.0,
+      "description": "Joseph Smith is the founder and prophet of the Mormon Church, leading its formation"
+    },
+    {
+      "source": "BRIGHAM YOUNG",
+      "target": "MORMONS",
+      "weight": 8.0,
+      "description": "Brigham Young is a leader of the Mormons who led them to the settlement in Utah"
+    },
+    {
+      "source": "BRIGHAM YOUNG",
+      "target": "JOSEPH SMITH",
+      "weight": 8.0,
+      "description": "Brigham Young succeeded Joseph Smith as the leader of the Mormons after Smith's death"
+    },
+    {
+      "source": "WILDERNESS",
+      "target": "MORMONS",
+      "weight": 8.0,
+      "description": "The Mormons traversed the wilderness as part of their difficult journey to reach Zion"
+    },
+    {
+      "source": "DANITE BAND",
+      "target": "UTAH",
+      "weight": 8.0,
+      "description": "The Danite Band operates within Utah, striking fear into its residents through violent acts performed in the name of religion"
+    },
+    {
+      "source": "MORMONS",
+      "target": "NAUVOO",
+      "weight": 7.0,
+      "description": "The Mormons were originally formed in Nauvoo, where they founded their temple and community"
+    },
+    {
+      "source": "MORMONS",
+      "target": "SALT LAKE CITY",
+      "weight": 7.0,
+      "description": "The Mormons established the settlement in and around Salt Lake City, contributing to its development"
+    },
+    {
+      "source": "UTAH",
+      "target": "MORMONS",
+      "weight": 6.0,
+      "description": "Utah is the destination where the Mormons settled, considered their promised land"
+    },
+    {
+      "source": "NAUVOO",
+      "target": "ILLINOIS",
+      "weight": 5.0,
+      "description": "Nauvoo is a city located in Illinois"
+    },
+    {
+      "source": "ILLINOIS",
+      "target": "MISSOURI",
+      "weight": 4.0,
+      "description": "Both Illinois and Missouri are mentioned by the little girl as states made by God, indicating her perception of them as nearby significant places."
+    },
+    {
+      "source": "ZION",
+      "target": "MORMONS",
+      "weight": 1.0,
+      "description": "Zion represents the ultimate goal for Mormons, where they envisioned their community flourishing"
+    },
+    {
+      "source": "BRIGHAM YOUNG",
+      "target": "DANITE BAND",
+      "weight": 1.0,
+      "description": "Brigham Young, being the chief of the Mormons, is indirectly connected to the activities of the Danite Band, as they operate under the same religious context"
+    }
+  ]
+}

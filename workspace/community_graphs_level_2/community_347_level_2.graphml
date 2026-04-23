@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="REICHENBACH FALL">
+      <data key="d0">REICHENBACH FALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Reichenbach Fall is a renowned waterfall situated in Switzerland, celebrated not only for its breathtaking scenic beauty but also for its perilous and dramatic landscape. The site holds significant cultural and literary importance, particularly related to the iconic rivalry between the fictional detective Sherlock Holmes and his arch-nemesis, Professor Moriarty.
+
+The backdrop of Reichenbach Fall became famous in the Sherlock Holmes stories as the site of a crucial confrontation between Holmes a...</data>
+    </node>
+    <node id="MEIRINGEN">
+      <data key="d0">MEIRINGEN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Meiringen is a picturesque village located in Switzerland, notably situated near the famous Reichenbach Falls, a popular tourist destination. The village serves as a significant point for visitors exploring the natural beauty of the falls. Additionally, Meiringen is linked to the fictional world of Sherlock Holmes, as it is mentioned in connection with Holmes's case in a letter that was later deemed a hoax. This adds a layer of intrigue to the village's appeal, attracting both mystery enthusias...</data>
+    </node>
+    <node id="ENGLISCHER HOF">
+      <data key="d0">ENGLISCHER HOF</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Englischer Hof is a prominent hotel located in Baden, renowned for its historical significance and role in various narratives. Notably, it is the establishment where Lady Frances Carfax resided for two weeks following her departure from Lausanne. This aspect underscores the hotel's association with notable characters and events. Additionally, the Englischer Hof is referenced in the search for information regarding the Rev. Dr. Shlessinger, highlighting its function as a hub for inquiries and co...</data>
+    </node>
+    <edge source="REICHENBACH FALL" target="MEIRINGEN">
+      <data key="d5">6.0</data>
+      <data key="d6">Meiringen is located near the Reichenbach Fall, making it an important location for tourists visiting the fall.</data>
+    </edge>
+    <edge source="MEIRINGEN" target="ENGLISCHER HOF">
+      <data key="d5">5.0</data>
+      <data key="d6">The Englischer Hof is located in Meiringen, where Holmes and Watson have accommodations.</data>
+    </edge>
+  </graph>
+</graphml>

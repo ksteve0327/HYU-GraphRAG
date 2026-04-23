@@ -1,0 +1,105 @@
+{
+  "community": 572,
+  "level": 2,
+  "parent": 222,
+  "size": 7,
+  "title": "Dr. Mortimer and the Investigative Network Around Baskerville Hall",
+  "summary": "The community centers around Dr. Mortimer and his connections to significant locations and events related to the investigations at Baskerville Hall. Key entities, including Foulmire, Long Down, and the Neolithic skull, highlight the intertwining of archaeology, medicine, and criminal investigation, showcasing the multifaceted nature of Dr. Mortimer's role.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "DR. MORTIMER",
+      "label": "DR. MORTIMER",
+      "type": "PERSON",
+      "degree": 28,
+      "frequency": 24,
+      "description": "Dr. Mortimer is a prominent character in the narrative surrounding the mysterious events at Baskerville Hall, assisting Mr. Holmes and Sir Henry Baskerville in their investigation. He is introduced as a learned man and a local physician in Grimpen, Dartmoor, who was previously a house-surgeon at Charing Cross Hospital. Dr. Mortimer has a close relationship with the Baskerville family, having been a friend and medical attendant to Sir Charles Baskerville. His medical insight is invaluable, provi..."
+    },
+    {
+      "id": "LONG DOWN",
+      "label": "LONG DOWN",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Long Down is a significant archaeological site where Dr. Mortimer is conducting excavations of a prehistoric barrow. This location has garnered attention due to the discovery of Neolithic remains, which hold considerable importance in understanding the historical context and events surrounding the area. The excavations being carried out by Dr. Mortimer aim to uncover valuable insights about the prehistoric era, making Long Down a key site for both research and historical relevance."
+    },
+    {
+      "id": "FOULMIRE",
+      "label": "FOULMIRE",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Foulmire is a moorland farmhouse situated in the vicinity of significant investigation activities. This farmhouse is characterized by its rugged location along a rough moorland track, which serves as a route for Dr. Mortimer as he travels to the nearby Baskerville Hall. The farmhouse's setting within the moorland contributes to its distinctive rural appeal, situated amidst the dramatic landscape that is typical of the region. This location not only provides a backdrop for investigations but als..."
+    },
+    {
+      "id": "JACKSON PRIZE",
+      "label": "JACKSON PRIZE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Jackson Prize is an award for Comparative Pathology won by Dr. Mortimer for his essay."
+    },
+    {
+      "id": "SOME FREAKS OF ATAVISM",
+      "label": "SOME FREAKS OF ATAVISM",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Some Freaks of Atavism is an essay authored by Dr. Mortimer published in the Lancet in 1882."
+    },
+    {
+      "id": "DO WE PROGRESS?",
+      "label": "DO WE PROGRESS?",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Do We Progress? is an essay authored by Dr. Mortimer published in the Journal of Psychology in March 1883."
+    },
+    {
+      "id": "NEOLITHIC SKULL",
+      "label": "NEOLITHIC SKULL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Neolithic skull is an ancient artifact discovered by Dr. Mortimer during his excavation at Long Down."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DR. MORTIMER",
+      "target": "LONG DOWN",
+      "weight": 8.0,
+      "description": "Dr. Mortimer is excavating a barrow located at Long Down, leading to his discovery of a prehistoric skull"
+    },
+    {
+      "source": "DR. MORTIMER",
+      "target": "NEOLITHIC SKULL",
+      "weight": 6.0,
+      "description": "Dr. Mortimer discovered the Neolithic skull during his excavation, which brings him great joy"
+    },
+    {
+      "source": "DR. MORTIMER",
+      "target": "FOULMIRE",
+      "weight": 6.0,
+      "description": "Dr. Mortimer drives through the rough moorland track leading to Foulmire, indicating proximity and connection."
+    },
+    {
+      "source": "DR. MORTIMER",
+      "target": "JACKSON PRIZE",
+      "weight": 5.0,
+      "description": "Dr. Mortimer has won the Jackson Prize for Comparative Pathology"
+    },
+    {
+      "source": "DR. MORTIMER",
+      "target": "SOME FREAKS OF ATAVISM",
+      "weight": 5.0,
+      "description": "Dr. Mortimer authored the essay titled Some Freaks of Atavism"
+    },
+    {
+      "source": "DR. MORTIMER",
+      "target": "DO WE PROGRESS?",
+      "weight": 1.0,
+      "description": "Dr. Mortimer authored the essay titled Do We Progress?"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "community": 260,
+  "level": 1,
+  "parent": 29,
+  "size": 7,
+  "title": "Prague and the Secrets of Rejuvenescence",
+  "summary": "The community centers around key entities in Prague, particularly focusing on the mysterious activities of Professor Presbury, H. Lowenstein's secret serum for rejuvenescence, and the intertwining relationships of the royal House of Ormstein. These elements create a complex narrative involving intrigue, royal scandals, and scientific mysteries.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "PRAGUE",
+      "label": "PRAGUE",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 7,
+      "description": "Prague is a significant city located in the Czech Republic, known for its rich history and cultural heritage. It serves as a pivotal setting in conjunction with the case concerning Professor Presbury. The city is notably connected to multiple elements surrounding the professor's mysterious activities. A crucial piece of evidence, a letter postmarked from Prague, has been linked to the professor's case, highlighting the city’s relevance to the ongoing investigation. \n\nDuring a recent enigmatic t..."
+    },
+    {
+      "id": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "label": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Wilhelm Gottsreich Sigismond von Ormstein is the Grand Duke of Cassel-Felstein and the hereditary King of Bohemia, who is seeking help from Sherlock Holmes to recover compromising letters from Irene Adler."
+    },
+    {
+      "id": "H. LOWENSTEIN",
+      "label": "H. LOWENSTEIN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "H. Lowenstein is an obscure scientist based in Prague known for his strength-giving serum and striving for the secret of rejuvenescence and the elixir of life."
+    },
+    {
+      "id": "UNKNOWN SECRET PROCESS",
+      "label": "UNKNOWN SECRET PROCESS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The event involves a secret process related to rejuvenescence using a serum."
+    },
+    {
+      "id": "CLOTTILDE LOTHEMAN VON SAXE-MENINGEN",
+      "label": "CLOTTILDE LOTHEMAN VON SAXE-MENINGEN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Clotilde Lotheman von Saxe-Meningen is the second daughter of the King of Scandinavia and the King's intended bride, known for her strict family principles and delicacy."
+    },
+    {
+      "id": "HOUSE OF ORMSTEIN",
+      "label": "HOUSE OF ORMSTEIN",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The House of Ormstein is a royal family in Europe, specifically the hereditary kings of Bohemia, linked to royal matters and scandals."
+    },
+    {
+      "id": "WARSAW",
+      "label": "WARSAW",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Warsaw is a city where the King made the acquaintance of Irene Adler during a lengthy visit."
+    }
+  ],
+  "edges": [
+    {
+      "source": "H. LOWENSTEIN",
+      "target": "UNKNOWN SECRET PROCESS",
+      "weight": 9.0,
+      "description": "Lowenstein is responsible for the secret process involving the serum related to rejuvenescence"
+    },
+    {
+      "source": "H. LOWENSTEIN",
+      "target": "PRAGUE",
+      "weight": 8.0,
+      "description": "H. Lowenstein resides and works in Prague as an obscure scientist"
+    },
+    {
+      "source": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "target": "HOUSE OF ORMSTEIN",
+      "weight": 8.0,
+      "description": "Wilhelm is the representative of the House of Ormstein, acting in his capacity as King to resolve delicate issues related to his royal status."
+    },
+    {
+      "source": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "target": "CLOTTILDE LOTHEMAN VON SAXE-MENINGEN",
+      "weight": 7.0,
+      "description": "The King is about to marry Clotilde, which adds urgency to recovering his letters from Irene Adler."
+    },
+    {
+      "source": "CLOTTILDE LOTHEMAN VON SAXE-MENINGEN",
+      "target": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "weight": 7.0,
+      "description": "Clotilde is set to marry Wilhelm, which complicates his situation involving Irene Adler."
+    },
+    {
+      "source": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "target": "PRAGUE",
+      "weight": 5.0,
+      "description": "Wilhelm travelled from Prague to seek assistance from Holmes in resolving his predicament."
+    },
+    {
+      "source": "WILHELM GOTTSREICH SIGISMOND VON ORMSTEIN",
+      "target": "WARSAW",
+      "weight": 1.0,
+      "description": "The King first met Irene Adler in Warsaw, where their relationship began."
+    }
+  ]
+}

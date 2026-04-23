@@ -1,0 +1,75 @@
+{
+  "community": 371,
+  "level": 2,
+  "parent": 106,
+  "size": 4,
+  "title": "The Red-Headed League Community",
+  "summary": "The community revolves around the enigmatic Red-Headed League, which plays a central role in the narrative featuring key entities Jabez Wilson, Duncan Ross, and Vincent Spaulding. These individuals have intertwining relationships that depict themes of deception and curiosity within their professional endeavors associated with the League.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JABEZ WILSON",
+      "label": "JABEZ WILSON",
+      "type": "PERSON",
+      "degree": 11,
+      "frequency": 6,
+      "description": "Jabez Wilson is a notable character who plays a central role in the narrative surrounding the enigmatic Red-Headed League. He is depicted as a stout, florid-faced individual with distinctive red hair, which adds to his unique character profile. Wilson operates a small pawnbroking business in Coburg Square, where he finds himself drawn into an unusual predicament after responding to an advertisement for a vacancy with the Red-Headed League.\n\nSeeking assistance from the renowned detective Sherloc..."
+    },
+    {
+      "id": "DUNCAN ROSS",
+      "label": "DUNCAN ROSS",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Duncan Ross is a central figure associated with the enigmatic Red-headed League, an organization featured in Sir Arthur Conan Doyle's Sherlock Holmes stories. Within this context, Duncan Ross serves multiple roles. He is mentioned as a name that is unfamiliar to Mr. Wilson when he consults others about the League, suggesting that his identity and the organization itself evoke curiosity and intrigue among those not well-acquainted with their operations.\n\nAdditionally, Duncan Ross is identified a..."
+    },
+    {
+      "id": "VINCENT SPAULDING",
+      "label": "VINCENT SPAULDING",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Vincent Spaulding serves as the assistant to Jabez Wilson, a key character who supports Wilson's endeavors, particularly in relation to a job vacancy. He actively aids in the application process for a position with the League of the Red-headed Men. Demonstrating both initiative and ambition, Spaulding expresses his willingness to work for half wages, driven by a desire to learn the business and gain valuable experience. \n\nIn addition, Spaulding shows interest in the unique opportunity presented..."
+    },
+    {
+      "id": "THE LEAGUE",
+      "label": "THE LEAGUE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The League is the organization for which Jabez Wilson is applying for a vacancy, involved in the propagation and spread of red-haired individuals."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JABEZ WILSON",
+      "target": "VINCENT SPAULDING",
+      "weight": 26.0,
+      "description": "Vincent Spaulding serves as the assistant to Jabez Wilson, playing a significant role in his professional endeavors. He highlighted an advertisement related to the Red-headed League to Jabez, which ultimately led to Wilson securing a position there. Throughout Wilson's involvement with the Red-headed League, Spaulding provided encouragement and support, fostering Wilson's confidence during this period.\n\nDespite the inherent challenges that accompany their working relationship, Jabez Wilson hold..."
+    },
+    {
+      "source": "JABEZ WILSON",
+      "target": "DUNCAN ROSS",
+      "weight": 21.0,
+      "description": "Jabez Wilson, a man known for his distinctive red hair, was evaluated by Duncan Ross for a job vacancy. This opportunity arose from an advertisement concerning the establishment known as the Red-headed League. The League, seemingly a peculiar organization, had posted an offer that attracted Jabez's attention due to its association with his unique hair color. Following his evaluation, Duncan Ross ultimately hired Jabez Wilson to work at the Red-headed League. The selection process highlighted Wi..."
+    },
+    {
+      "source": "JABEZ WILSON",
+      "target": "THE LEAGUE",
+      "weight": 8.0,
+      "description": "Jabez Wilson is applying for a vacancy in The League and is considered a suitable candidate due to his red hair."
+    },
+    {
+      "source": "DUNCAN ROSS",
+      "target": "VINCENT SPAULDING",
+      "weight": 5.0,
+      "description": "Duncan Ross interacts with Vincent Spaulding while filling the vacancy and seeking applicants."
+    },
+    {
+      "source": "DUNCAN ROSS",
+      "target": "THE LEAGUE",
+      "weight": 1.0,
+      "description": "Duncan Ross is associated with The League, managing the hiring process to fill the vacancy."
+    }
+  ]
+}

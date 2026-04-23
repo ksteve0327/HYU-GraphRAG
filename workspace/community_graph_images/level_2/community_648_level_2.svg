@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Criminal Activity in London: The Crime Web</text>
+  <text x="82" y="128" class="subtitle">Level 2 · Community 648 · Original size 5 · Nodes 5 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community involves key entities entangled in a network of criminal activities in London, notably the infamous figures associated with various serious offenses including robbery, murder, and disappearances. Crime as a central theme connects individuals suc...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="90.00" y1="1210.00" x2="425.77" y2="860.75" stroke="rgba(148,163,184,0.42)" stroke-width="3.16" /><line x1="425.77" y1="860.75" x2="887.08" y2="491.60" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="887.08" y1="491.60" x2="461.35" y2="200.06" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1710.00" y1="180.00" x2="887.08" y2="491.60" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="425.77" y1="860.75" x2="461.35" y2="200.06" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /><line x1="461.35" y1="200.06" x2="1710.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>CRIME | EVENT | degree 18 | The entity &quot;CRIME&quot; encompasses a multitude of illicit activities, each presenting unique challenges and concerns for law enforcement in London. Central to these activities is a desperate robbery attempt that tragically resulted in the murder of a watchman and subsequently led to the capture of a suspect named Beddington. This event is a part of ongoing investigations that underscore the broader issue of crime involving significant wrongdoing, which detectives Holmes and Lestrade are diligently ...</title><circle cx="425.77" cy="860.75" r="20.85" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HUGH BOONE | PERSON | degree 6 | Hugh Boone is a pivotal figure in a narrative that revolves around themes of disguise and deception. He is characterized as a professional beggar, notable for his disfigured face, which adds a layer of complexity to his role in the storyline. His connection to the investigation is significant, particularly concerning Neville St. Clair, a character whose disguise factors importantly into the unfolding events. Boone&#x27;s status as a beggar positions him in a unique social context, one that is both ....</title><circle cx="461.35" cy="200.06" r="15.22" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. ST. CLAIR | PERSON | degree 5 | Mr. St. Clair is the individual who was last seen before his mysterious disappearance, prompting a police investigation.</title><circle cx="887.08" cy="491.60" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>BEDDINGTON | PERSON | degree 2 | Beddington is the infamous forger and cracksman who pretended to be Hall Pycroft to commit robbery.</title><circle cx="90.00" cy="1210.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CRIPPLED WRETCH | PERSON | degree 2 | The crippled wretch is a resident of the location where Mr. St. Clair was last seen and is a potential witness in the investigation.</title><circle cx="1710.00" cy="180.00" r="12.81" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="451.61" y="864.75" class="label">CRIME</text><text x="481.57" y="204.06" class="label">HUGH BOONE</text><text x="906.47" y="495.60" class="label">MR. ST. CLAIR</text></g>
+</svg>

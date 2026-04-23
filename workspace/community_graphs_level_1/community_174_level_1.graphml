@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE GABLES">
+      <data key="d0">THE GABLES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">The Gables is a notable establishment associated with Harold Stackhurst, serving as a coaching facility where young men receive preparation for various professions. This place is not only an educational institution but also plays a crucial role in the narrative, connecting to various events and characters within the story.
+
+Ian Murdoch is one of the individuals linked to The Gables, as he is noted to have come directly from this location to the beach, suggesting it bears significance in relatio...</data>
+    </node>
+    <node id="FITZROY MCPHERSON">
+      <data key="d0">FITZROY MCPHERSON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Fitzroy McPherson is a prominent figure who experienced a tragic demise at the beach, marked by a peculiar death-mark pattern of inflamed lines on his shoulder. This unusual mark is a significant detail associated with his untimely end, suggesting that there may have been underlying factors related to his death.
+
+In addition to his unfortunate fate, Fitzroy McPherson is also recognized as a highly regarded science master. He is noted for his exceptional athletic abilities, which he maintained d...</data>
+    </node>
+    <node id="HAROLD STACKHURST">
+      <data key="d0">HAROLD STACKHURST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">2</data>
+      <data key="d4">Harold Stackhurst is a prominent character characterized by his strong emotions and authoritative demeanor, notably in his dealings with Ian Murdoch. He is portrayed as an influential figure within the narrative, embodying traits of both empathy and decisiveness. In addition to his emotional depth, Harold is also recognized as the owner of a well-known coaching establishment, indicating his success and importance within the community. Furthermore, he is a friend of the narrator, suggesting a cl...</data>
+    </node>
+    <node id="AIREDALE TERRIER">
+      <data key="d0">AIREDALE TERRIER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">An Airedale terrier is the dog that was found dead on the beach, pivotal to unraveling the mystery surrounding its master’s death.</data>
+    </node>
+    <node id="THE CLIFFS">
+      <data key="d0">THE CLIFFS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The chalk cliffs mentioned in the text are notable geological features along the Sussex coast, accessible by a steep path from the top.</data>
+    </node>
+    <node id="LION'S MANE">
+      <data key="d0">LION'S MANE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Lion's Mane refers to the mysterious element central to the story, associated with the death of Fitzroy McPherson and the ensuing investigations.</data>
+    </node>
+    <edge source="THE GABLES" target="HAROLD STACKHURST">
+      <data key="d5">8.0</data>
+      <data key="d6">Harold Stackhurst owns The Gables, a coaching establishment where he mentors young men.</data>
+    </edge>
+    <edge source="THE GABLES" target="FITZROY MCPHERSON">
+      <data key="d5">6.0</data>
+      <data key="d6">Fitzroy McPherson is associated with The Gables as a science master preparing students for their professions.</data>
+    </edge>
+    <edge source="THE GABLES" target="AIREDALE TERRIER">
+      <data key="d5">6.0</data>
+      <data key="d6">The Airedale terrier’s death at The Gables raises questions related to its master, connecting it to the mysteries investigated by the characters</data>
+    </edge>
+    <edge source="FITZROY MCPHERSON" target="LION'S MANE">
+      <data key="d5">9.0</data>
+      <data key="d6">Fitzroy McPherson's last words were about the Lion's Mane, linking him to the central mystery of the narrative.</data>
+    </edge>
+    <edge source="FITZROY MCPHERSON" target="THE CLIFFS">
+      <data key="d5">8.0</data>
+      <data key="d6">Fitzroy McPherson was found at the cliffs after his fall, establishing a direct relationship to the geographic feature.</data>
+    </edge>
+    <edge source="FITZROY MCPHERSON" target="HAROLD STACKHURST">
+      <data key="d5">6.0</data>
+      <data key="d6">Harold Stackhurst is acquainted with Fitzroy McPherson, who was a master at The Gables, thus they share a relationship through the coaching establishment.</data>
+    </edge>
+  </graph>
+</graphml>

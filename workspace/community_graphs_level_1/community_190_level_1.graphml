@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MARIE DEVINE">
+      <data key="d0">MARIE DEVINE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Marie Devine is the maid of Lady Frances Carfax and was popular at the hotel; she is engaged to one of the head waiters.</data>
+    </node>
+    <node id="MONTPELLIER">
+      <data key="d0">MONTPELLIER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Montpellier is a city notable for its historical significance and intriguing connections to criminal cases. It serves as a pivotal location where a check was cashed, specifically linked to Marie Devine, the maid of Lady Frances. This incident underscores the city's role in personal and social narratives of the past. Additionally, Montpellier has been referenced in accounts of criminal history, particularly in relation to poison cases, marking its place in the annals of crime. These elements con...</data>
+    </node>
+    <node id="CREDIT LYONNAIS">
+      <data key="d0">CREDIT LYONNAIS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Credit Lyonnais is a financial institution associated with various banking activities. Notably, it was involved in a transaction where a check from Miss Marie Devine was cashed in Montpellier. This indicates the bank's operations in facilitating personal banking services and handling customer transactions. Additionally, there are implications that Credit Lyonnais could be a location where Moriarty, a character typically associated with maintaining a low profile regarding his finances, might be ...</data>
+    </node>
+    <node id="JULES VIBART">
+      <data key="d0">JULES VIBART</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jules Vibart is the fiancé of Marie Devine, the maid of Lady Frances Carfax, and he has insights about her sudden departure.</data>
+    </node>
+    <edge source="MARIE DEVINE" target="MONTPELLIER">
+      <data key="d5">6.0</data>
+      <data key="d6">Montpellier is where Marie Devine's address is located and where her check was cashed.</data>
+    </edge>
+    <edge source="MARIE DEVINE" target="CREDIT LYONNAIS">
+      <data key="d5">5.0</data>
+      <data key="d6">A check from Marie Devine was cashed at Credit Lyonnais in Montpellier.</data>
+    </edge>
+    <edge source="MARIE DEVINE" target="JULES VIBART">
+      <data key="d5">4.0</data>
+      <data key="d6">Marie Devine is engaged to Jules Vibart, who has knowledge about her relationship with Lady Frances.</data>
+    </edge>
+  </graph>
+</graphml>

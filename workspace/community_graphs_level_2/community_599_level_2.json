@@ -1,0 +1,35 @@
+{
+  "community": 599,
+  "level": 2,
+  "parent": 241,
+  "size": 2,
+  "title": "Cambridge Rugger Team and Godfrey Staunton's Disappearance",
+  "summary": "The community centers around Cyril Overton, a significant figure in the Cambridge Rugger team, who is deeply concerned about his friend Godfrey Staunton's mysterious disappearance. Overton's proactive efforts to seek help from detective Sherlock Holmes highlight the urgency and personal implications of this situation for the team.",
+  "rank": 7.0,
+  "nodes": [
+    {
+      "id": "CYRIL OVERTON",
+      "label": "CYRIL OVERTON",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 4,
+      "description": "Cyril Overton is a prominent character deeply entwined in the mystery of his friend, Godfrey Staunton's disappearance. As a young athlete and the skipper of the Cambridge Rugger team, he bears the dual responsibility of leading his team while also being personally affected by Godfrey's actions, which have led to concern and confusion. Overton’s commitment to his role as a captain is seen in his efforts to keep his team fit and well-prepared for their matches.\n\nIn light of Godfrey's unsettling s..."
+    },
+    {
+      "id": "TRINITY COLLEGE, CAMBRIDGE",
+      "label": "TRINITY COLLEGE, CAMBRIDGE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Trinity College, Cambridge is a prestigious university in England where Cyril Overton is a student."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TRINITY COLLEGE, CAMBRIDGE",
+      "target": "CYRIL OVERTON",
+      "weight": 5.0,
+      "description": "Cyril Overton is associated with Trinity College, Cambridge, indicating his background and status as an athlete."
+    }
+  ]
+}

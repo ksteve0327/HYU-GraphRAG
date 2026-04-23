@@ -1,0 +1,119 @@
+{
+  "community": 502,
+  "level": 2,
+  "parent": 191,
+  "size": 8,
+  "title": "Society of Freemen in Vermissa",
+  "summary": "The community is primarily structured around the Society of Freemen, a clandestine organization known for its violent actions in Vermissa. Several individuals, including law enforcement and civilians, have become victims of the Society’s reign of terror, highlighting its impactful and destructive influence in the region.",
+  "rank": 9.5,
+  "nodes": [
+    {
+      "id": "SOCIETY OF FREEMEN",
+      "label": "SOCIETY OF FREEMEN",
+      "type": "ORGANIZATION",
+      "degree": 13,
+      "frequency": 2,
+      "description": "The Society of Freemen is a clandestine organization recognized for its involvement in violent actions directed towards individuals, driven by a strong sense of loyalty and a pursuit of revenge. This group exerts considerable influence in the district of Vermissa, where it is known for employing fear and intimidation as primary methods of control. The Society engages in various violent criminal activities, which serve to reinforce its governance and dominance within the region. Through these al..."
+    },
+    {
+      "id": "POLICEMAN HUNT",
+      "label": "POLICEMAN HUNT",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Policeman Hunt was a victim of violence perpetrated by the Society of Freemen while attempting to uphold the law."
+    },
+    {
+      "id": "POLICEMAN EVANS",
+      "label": "POLICEMAN EVANS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Policeman Evans was similarly a victim of the Society of Freemen's violent actions against law enforcement."
+    },
+    {
+      "id": "MRS. LARBEY",
+      "label": "MRS. LARBEY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mrs. Larbey was shot by members of the Society of Freemen while caring for her injured husband."
+    },
+    {
+      "id": "ELDER JENKINS",
+      "label": "ELDER JENKINS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Elder Jenkins was murdered by the Society of Freemen as part of their campaign of terror."
+    },
+    {
+      "id": "JAMES MURDOCH",
+      "label": "JAMES MURDOCH",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "James Murdoch was mutilated during the violent acts committed by the Society of Freemen."
+    },
+    {
+      "id": "STAPHOUSE FAMILY",
+      "label": "STAPHOUSE FAMILY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Staphouse family was targeted and blown up by the Society of Freemen in their terror campaign."
+    },
+    {
+      "id": "STENDALS",
+      "label": "STENDALS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Stendals were murdered as part of the violent actions associated with the Society of Freemen."
+    }
+  ],
+  "edges": [
+    {
+      "source": "POLICEMAN HUNT",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "Policeman Hunt was shot due to his efforts to arrest members of the Society of Freemen, showing their violent response to law enforcement."
+    },
+    {
+      "source": "POLICEMAN EVANS",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "Policeman Evans was also targeted and killed by the Society of Freemen while enforcing the law."
+    },
+    {
+      "source": "ELDER JENKINS",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "Elder Jenkins was murdered by the Society of Freemen, highlighting their violent reign of terror."
+    },
+    {
+      "source": "JAMES MURDOCH",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "James Murdoch was mutilated during violent acts by the Society of Freemen."
+    },
+    {
+      "source": "STAPHOUSE FAMILY",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 8.0,
+      "description": "The Staphouse family was blown up by members of the Society of Freemen, exemplifying their brutal methods."
+    },
+    {
+      "source": "MRS. LARBEY",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 7.0,
+      "description": "Mrs. Larbey was a victim of the Society of Freemen, showing the indiscriminate violence of the organization against community members."
+    },
+    {
+      "source": "STENDALS",
+      "target": "SOCIETY OF FREEMEN",
+      "weight": 1.0,
+      "description": "The Stendals were murdered in the campaign of violence perpetrated by the Society of Freemen."
+    }
+  ]
+}

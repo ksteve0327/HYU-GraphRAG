@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NEVILLE ST. CLAIR">
+      <data key="d0">NEVILLE ST. CLAIR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">16</data>
+      <data key="d3">6</data>
+      <data key="d4">Neville St. Clair is a character intricately linked to a series of mysterious and criminal events, primarily revolving around his puzzling disappearance. He hails from Lee in Kent, where he is portrayed as a gentleman of considerable means who forged connections within the local community. Married to the daughter of a local brewer, Neville is described as a devoted husband and an affectionate father to his two children, known for his temperate habits.
+
+However, the façade of a respectable life ...</data>
+    </node>
+    <node id="MRS. ST. CLAIR">
+      <data key="d0">MRS. ST. CLAIR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">14</data>
+      <data key="d3">5</data>
+      <data key="d4">Mrs. St. Clair is the wife of Neville St. Clair and is portrayed as a deeply anxious woman who is profoundly concerned about her husband's mysterious disappearance. Her distress is heightened by the receipt of a telegram indicating that a parcel had arrived for her on the same day her husband went missing. This event is significant as it suggests a possible connection to his disappearance.
+
+During the investigation led by Sherlock Holmes and Dr. Watson, Mrs. St. Clair plays an integral role, ho...</data>
+    </node>
+    <node id="LASCAR">
+      <data key="d0">LASCAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">4</data>
+      <data key="d4">LASCAR is a significant figure connected to the case of Neville St. Clair's disappearance. As a confidant of St. Clair, the Lascar plays a dual role; he assists St. Clair by delivering messages and providing support, illustrating a level of trust and partnership. However, his character is marked by complexity and ambiguity, revealing a darker side. He is described as a scoundrel who actively obstructed Mrs. St. Clair from ascending the stairs of the opium den where her husband was last seen. Th...</data>
+    </node>
+    <node id="NEVILLE">
+      <data key="d0">NEVILLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Neville is a missing person whose case has become a focal point in the investigation conducted by the renowned detective Sherlock Holmes. His disappearance has raised significant concerns, primarily due to the circumstances that suggest he may be in danger. In particular, Neville is identified as the husband of Mrs. St. Clair, who has taken the initiative to communicate her distress through a letter. This correspondence indicates her fear for Neville's safety, further amplifying the urgency of ...</data>
+    </node>
+    <node id="BOONE">
+      <data key="d0">BOONE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Boone is a professional beggar who has been charged in connection with the disappearance of Neville St. Clair. His involvement in this case has led to inquiries suggesting potential criminal activity. The circumstances surrounding St. Clair's disappearance have brought Boone under scrutiny, as he has been linked to the incident through various investigative efforts. The nature of Boone's profession as a beggar adds complexity to the case, raising questions about his motives and actions. Overall...</data>
+    </node>
+    <node id="GRAVESEND">
+      <data key="d0">GRAVESEND</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Gravesend is a significant town in England, recognized for its historical context and relevance in postal services, particularly noted for its postmarks. The town serves as a potential location of interest in various narratives connected to individuals such as Mr. Smith, who is contemplating using a steam launch to travel there for work. Additionally, Gravesend is identified as a possible escape route for Small, who may wish to flee to America or the Colonies, highlighting its strategic positio...</data>
+    </node>
+    <node id="INSPECTOR BARTON">
+      <data key="d0">INSPECTOR BARTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Barton is the police officer who led the investigation into the disappearance of Neville St. Clair</data>
+    </node>
+    <node id="CONSTABLES">
+      <data key="d0">CONSTABLES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Constables are police officers who rush up the stairs during the investigation of Neville St. Clair's alleged murder.</data>
+    </node>
+    <node id="SWANDAM LANE">
+      <data key="d0">SWANDAM LANE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Swandam Lane is a significant location closely tied to the mysterious circumstances surrounding the disappearance of Mrs. St. Clair's husband. This street serves as the backdrop for several pivotal events in their story. It is where Mrs. St. Clair first observed her husband, who appeared to be in distress. Specifically, she saw him signal for help from a window, indicating that he was potentially in a dire situation. 
+
+Furthermore, Swandam Lane is noted for its association with a low den where ...</data>
+    </node>
+    <node id="LEE">
+      <data key="d0">LEE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">4</data>
+      <data key="d4">Lee is a geographical location situated in Kent, England. It is notably referenced in connection with Neville St. Clair, a key figure in a mystery investigation. This town is where Neville St. Clair lived and where the incidents surrounding his disappearance unfolded. In the context of this investigation, Sherlock Holmes conducts inquiries in Lee, highlighting its significance in the case.
+
+Moreover, Lee is home to The Cedars, a notable location within this town. The Cedars not only serves as a...</data>
+    </node>
+    <node id="CAPITAL AND COUNTIES BANK">
+      <data key="d0">CAPITAL AND COUNTIES BANK</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Capital and Counties Bank is a financial institution recognized for its role as an agent for the Duke in matters pertaining to payment discussions. Additionally, this bank is associated with an individual named Neville St. Clair, who holds an account there with a credit balance of £220. This dual role as both an agent of the Duke and a banking institution for personal accounts highlights its significance in financial transactions and connections within the context it operates.</data>
+    </node>
+    <node id="SHELLOCK HOLMES">
+      <data key="d0">SHELLOCK HOLMES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Sherlock Holmes is a fictional detective known for his keen observation and logical reasoning, assisting Mrs. St. Clair regarding her husband.</data>
+    </node>
+    <node id="FRESNO STREET">
+      <data key="d0">FRESNO STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Fresno Street is a significant location associated with the troubling events surrounding Mr. St. Clair's disappearance. It serves as the site where a distressed woman, identified as Mrs. St. Clair, engaged with local authorities. Mrs. St. Clair was on her way to seek assistance after witnessing her husband in a state of distress, highlighting the urgency and gravity of the situation. During her encounter, she met with constables and an inspector who were present to respond to her plea for help ...</data>
+    </node>
+    <node id="DANE">
+      <data key="d0">DANE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Dane is an assistant at the opium den who aided the Lascar in preventing Mrs. St. Clair from going upstairs to find her husband.</data>
+    </node>
+    <node id="ABERDEEN SHIPPING COMPANY">
+      <data key="d0">ABERDEEN SHIPPING COMPANY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Aberdeen Shipping Company is the organization where Mrs. St. Clair received a telegram indicating a parcel of considerable value was waiting for her.</data>
+    </node>
+    <node id="CLOTHES">
+      <data key="d0">CLOTHES</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Clothes are mentioned as a possible investigative detail, but they do not fit the specified entity types and thus are not included.</data>
+    </node>
+    <node id="COLD SUPPER">
+      <data key="d0">COLD SUPPER</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A cold supper laid out in the dining-room where Holmes and Watson meet Mrs. St. Clair, indicating hospitality amidst distress regarding Neville's disappearance.</data>
+    </node>
+    <node id="OPIUM">
+      <data key="d0">OPIUM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Opium is a substance mentioned in the context of possible influence on Neville's state during his encounter in Swandam Lane.</data>
+    </node>
+    <node id="BOW STREET CELLS">
+      <data key="d0">BOW STREET CELLS</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Bow Street Cells is a detention center where prisoners are held, including Neville St. Clair and Boone.</data>
+    </node>
+    <node id="VILLA">
+      <data key="d0">VILLA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The transformation of John Ferrier's log-house into a spacious villa represents the prosperity achieved through hard work and farming.</data>
+    </node>
+    <edge source="NEVILLE ST. CLAIR" target="MRS. ST. CLAIR">
+      <data key="d5">17.0</data>
+      <data key="d6">Mrs. St. Clair is deeply concerned about the disappearance of her husband, Neville St. Clair. She last saw him at the window, where he appeared to be in distress. As his wife, Mrs. St. Clair's observations and emotional turmoil illustrate the gravity of the situation surrounding Neville's sudden absence. Her position as a witness to his last moments before vanishing highlights the immediate concern for his well-being and the uncertainty regarding his fate.</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="BOONE">
+      <data key="d5">7.0</data>
+      <data key="d6">Boone is involved in the investigation regarding Neville St. Clair's disappearance</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="BOW STREET CELLS">
+      <data key="d5">8.0</data>
+      <data key="d6">Neville St. Clair was found detained in the Bow Street Cells</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="INSPECTOR BARTON">
+      <data key="d5">8.0</data>
+      <data key="d6">Inspector Barton is investigating the case related to Neville St. Clair's disappearance</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="CONSTABLES">
+      <data key="d5">8.0</data>
+      <data key="d6">Constables rush to apprehend Neville St. Clair, mistaking him for a murderer</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="LEE">
+      <data key="d5">7.0</data>
+      <data key="d6">Neville St. Clair resides in Lee, where significant events related to his disappearance occurred</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="LASCAR">
+      <data key="d5">6.0</data>
+      <data key="d6">The Lascar assists Neville St. Clair by delivering messages and supporting him during his disguise</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="CAPITAL AND COUNTIES BANK">
+      <data key="d5">5.0</data>
+      <data key="d6">Neville St. Clair has a bank account at the Capital and Counties Bank with a significant balance.</data>
+    </edge>
+    <edge source="NEVILLE ST. CLAIR" target="CLOTHES">
+      <data key="d5">1.0</data>
+      <data key="d6">Neville St. Clair's clothing is relevant to the circumstances of his disappearance and disguise</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="NEVILLE">
+      <data key="d5">19.0</data>
+      <data key="d6">Mrs. St. Clair is the wife of Neville, highlighting their familial and emotional bond. She is portrayed as deeply concerned about his mysterious disappearance, which underscores the significance of her feelings and the impact of his absence on her life. Mrs. St. Clair's worry reveals her affection for Neville and indicates that their relationship is grounded in care and commitment. This dynamic suggests that Neville's disappearance not only affects him but also profoundly influences the well-be...</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="SHELLOCK HOLMES">
+      <data key="d5">9.0</data>
+      <data key="d6">Mrs. St. Clair sought the help of Sherlock Holmes in finding her husband, indicating a collaborative relationship</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="SWANDAM LANE">
+      <data key="d5">8.0</data>
+      <data key="d6">Mrs. St. Clair is depicted as a concerned individual who walked through Swandam Lane on her way home after receiving a telegram. This telegram likely contained important news, prompting her hasty return. During her walk through Swandam Lane, Mrs. St. Clair encountered her husband, which heightened her concern for his safety at that location. The circumstances surrounding her presence on Swandam Lane suggest a narrative filled with urgency and emotional tension, emphasizing her protective instin...</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="VILLA">
+      <data key="d5">7.0</data>
+      <data key="d6">Mrs. St. Clair resides in the villa where she has welcomed Sherlock Holmes and Dr. Watson for the investigation</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="LASCAR">
+      <data key="d5">6.0</data>
+      <data key="d6">The Lascar prevented Mrs. St. Clair from entering the room where her husband was last seen in the opium den.</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="ABERDEEN SHIPPING COMPANY">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. St. Clair visited the Aberdeen Shipping Company to pick up a parcel on the same day her husband disappeared</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="COLD SUPPER">
+      <data key="d5">6.0</data>
+      <data key="d6">Mrs. St. Clair has prepared a cold supper for her guests, showcasing her hospitality during a distressing time</data>
+    </edge>
+    <edge source="MRS. ST. CLAIR" target="FRESNO STREET">
+      <data key="d5">5.0</data>
+      <data key="d6">Mrs. St. Clair was walking through Fresno Street when she encountered police after observing her husband in distress.</data>
+    </edge>
+    <edge source="LASCAR" target="SWANDAM LANE">
+      <data key="d5">5.0</data>
+      <data key="d6">The Lascar operated the low den located in Swandam Lane</data>
+    </edge>
+    <edge source="LASCAR" target="DANE">
+      <data key="d5">1.0</data>
+      <data key="d6">The Dane assisted the Lascar in stopping Mrs. St. Clair from going upstairs in the opium den.</data>
+    </edge>
+    <edge source="NEVILLE" target="GRAVESEND">
+      <data key="d5">13.0</data>
+      <data key="d6">Neville has recently communicated through a letter that he posted from Gravesend. The postmark on the letter confirms the location of Gravesend as the source of this correspondence, suggesting a recent activity in the area. The contents of the letter are noted to provide significant information regarding Neville's whereabouts, indicating that he is currently in Gravesend. This communication could imply his plans, intentions, or any developments in his life that he wishes to share or signify thr...</data>
+    </edge>
+    <edge source="NEVILLE" target="OPIUM">
+      <data key="d5">4.0</data>
+      <data key="d6">Neville's character is questioned regarding possible use of opium, affecting perceptions of his disappearance</data>
+    </edge>
+    <edge source="NEVILLE" target="SHELLOCK HOLMES">
+      <data key="d5">1.0</data>
+      <data key="d6">Sherlock Holmes is investigating the case of Neville's disappearance, showing a professional relationship</data>
+    </edge>
+    <edge source="BOONE" target="INSPECTOR BARTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Inspector Barton had Boone arrested for questioning about Neville St. Clair</data>
+    </edge>
+  </graph>
+</graphml>

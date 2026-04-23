@@ -1,0 +1,35 @@
+{
+  "community": 559,
+  "level": 2,
+  "parent": 219,
+  "size": 2,
+  "title": "Yoxley Old Place Community and Investigative Dynamics",
+  "summary": "The community surrounding Yoxley Old Place involves key entities like the local police and Dr. Mortimer. The local police are implicated in investigating serious incidents, including a burglary and a murder, while Dr. Mortimer plays a crucial role in connecting various narratives within the community.",
+  "rank": 6.8,
+  "nodes": [
+    {
+      "id": "MORTIMER",
+      "label": "MORTIMER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 4,
+      "description": "Dr. Mortimer is a multifaceted character linked to the narrative of Sir Arthur Conan Doyle's \"The Hound of the Baskervilles.\" He is depicted as a practical and resourceful individual actively engaged in the investigation alongside Sherlock Holmes and Sir Henry Baskerville. His involvement indicates a significant role in uncovering the enigmatic events surrounding the Baskerville estate.\n\nIn his professional capacity, Mortimer is also the gardener at Yoxley Old Place and is characterized as an A..."
+    },
+    {
+      "id": "LOCAL POLICE",
+      "label": "LOCAL POLICE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The local police play a critical role in maintaining safety and order within the community. Recently, they were called to investigate a burglary that occurred at Abbey Grange, where the incident had been reported, prompting a swift response to assess the situation and gather evidence. In addition to this burglary case, the local police were also summoned to look into the circumstances surrounding the death of Willoughby Smith, indicating their involvement in diverse investigative activities wit..."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MORTIMER",
+      "target": "LOCAL POLICE",
+      "weight": 5.0,
+      "description": "Mortimer was sent to fetch the local police to report the incident involving Willoughby Smith."
+    }
+  ]
+}

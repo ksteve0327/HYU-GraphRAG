@@ -1,0 +1,89 @@
+{
+  "community": 648,
+  "level": 2,
+  "parent": 287,
+  "size": 5,
+  "title": "Criminal Activity in London: The Crime Web",
+  "summary": "The community involves key entities entangled in a network of criminal activities in London, notably the infamous figures associated with various serious offenses including robbery, murder, and disappearances. Crime as a central theme connects individuals such as Beddington and Moriarty, creating a complex landscape of illicit actions and investigations.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "CRIME",
+      "label": "CRIME",
+      "type": "EVENT",
+      "degree": 18,
+      "frequency": 11,
+      "description": "The entity \"CRIME\" encompasses a multitude of illicit activities, each presenting unique challenges and concerns for law enforcement in London. Central to these activities is a desperate robbery attempt that tragically resulted in the murder of a watchman and subsequently led to the capture of a suspect named Beddington. This event is a part of ongoing investigations that underscore the broader issue of crime involving significant wrongdoing, which detectives Holmes and Lestrade are diligently ..."
+    },
+    {
+      "id": "HUGH BOONE",
+      "label": "HUGH BOONE",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 2,
+      "description": "Hugh Boone is a pivotal figure in a narrative that revolves around themes of disguise and deception. He is characterized as a professional beggar, notable for his disfigured face, which adds a layer of complexity to his role in the storyline. His connection to the investigation is significant, particularly concerning Neville St. Clair, a character whose disguise factors importantly into the unfolding events.\n\nBoone's status as a beggar positions him in a unique social context, one that is both ..."
+    },
+    {
+      "id": "MR. ST. CLAIR",
+      "label": "MR. ST. CLAIR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 1,
+      "description": "Mr. St. Clair is the individual who was last seen before his mysterious disappearance, prompting a police investigation."
+    },
+    {
+      "id": "BEDDINGTON",
+      "label": "BEDDINGTON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Beddington is the infamous forger and cracksman who pretended to be Hall Pycroft to commit robbery."
+    },
+    {
+      "id": "CRIPPLED WRETCH",
+      "label": "CRIPPLED WRETCH",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The crippled wretch is a resident of the location where Mr. St. Clair was last seen and is a potential witness in the investigation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BEDDINGTON",
+      "target": "CRIME",
+      "weight": 10.0,
+      "description": "Beddington committed the robbery attempt, resulting in murder and theft."
+    },
+    {
+      "source": "CRIME",
+      "target": "MR. ST. CLAIR",
+      "weight": 9.0,
+      "description": "The crime is directly related to Mr. St. Clair as he is the victim whose disappearance is under investigation."
+    },
+    {
+      "source": "MR. ST. CLAIR",
+      "target": "HUGH BOONE",
+      "weight": 8.0,
+      "description": "Hugh Boone was the last person to see Mr. St. Clair, making him a significant suspect in the investigation of St. Clair's disappearance."
+    },
+    {
+      "source": "CRIPPLED WRETCH",
+      "target": "MR. ST. CLAIR",
+      "weight": 5.0,
+      "description": "The crippled wretch was present at the location associated with Mr. St. Clair’s disappearance, potentially providing information about the event."
+    },
+    {
+      "source": "CRIME",
+      "target": "HUGH BOONE",
+      "weight": 1.0,
+      "description": "Hugh Boone's connection to the crime arises from him being the last person to see Mr. St. Clair before his disappearance."
+    },
+    {
+      "source": "HUGH BOONE",
+      "target": "CRIPPLED WRETCH",
+      "weight": 1.0,
+      "description": "Hugh Boone and the crippled wretch were both residents of the opium den, making it likely they had interactions relevant to the investigation."
+    }
+  ]
+}

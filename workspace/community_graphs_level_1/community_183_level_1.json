@@ -1,0 +1,77 @@
+{
+  "community": 183,
+  "level": 1,
+  "parent": 17,
+  "size": 5,
+  "title": "City of the Elect and California Gold Fever",
+  "summary": "The community centers around the City of the Elect, a busy location influenced by the California Gold Fever, attracting a mix of miners and immigrants. Cattle and herdsmen also play vital roles in shaping the atmosphere of the city during this bustling period of opportunity.",
+  "rank": 6.2,
+  "nodes": [
+    {
+      "id": "CITY OF THE ELECT",
+      "label": "CITY OF THE ELECT",
+      "type": "GEO",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The City of the Elect is a bustling location where various people converge, including miners and immigrants."
+    },
+    {
+      "id": "CATTLE",
+      "label": "CATTLE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 2,
+      "description": "Cattle are integral to various aspects of rural life and have deep historical significance. They are depicted in a scenario where a drove of cattle obstructs the path of Lucy Ferrier during her journey, illustrating the lively and bustling nature of rural activities. This vivid imagery highlights the role cattle play in the everyday life of rural communities, serving as both a source of livelihood and an emblem of pastoral life.\n\nFurthermore, cattle have been a central part of agriculture for m..."
+    },
+    {
+      "id": "CALIFORNIA GOLD FEVER",
+      "label": "CALIFORNIA GOLD FEVER",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The California Gold Fever is an event that drives many individuals to travel through the City of the Elect in search of fortune."
+    },
+    {
+      "id": "IMMIGRANTS",
+      "label": "IMMIGRANTS",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Immigrants are individuals who are weary from their long journey and are seen traveling through the City of the Elect, drawn by the opportunities presented by the California Gold Fever."
+    },
+    {
+      "id": "HERDSMEN",
+      "label": "HERDSMEN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Herdsmen are wild-looking individuals driving cattle through the streets of the City of the Elect."
+    }
+  ],
+  "edges": [
+    {
+      "source": "HERDSMEN",
+      "target": "CATTLE",
+      "weight": 7.0,
+      "description": "Herdsmen are responsible for driving the cattle through the streets of the City of the Elect"
+    },
+    {
+      "source": "CATTLE",
+      "target": "CITY OF THE ELECT",
+      "weight": 6.0,
+      "description": "Cattle contribute to the busy atmosphere of the City of the Elect during the California Gold Fever"
+    },
+    {
+      "source": "IMMIGRANTS",
+      "target": "CITY OF THE ELECT",
+      "weight": 5.0,
+      "description": "Immigrants are part of the bustling crowd in the City of the Elect seeking fortunes during the California Gold Fever"
+    },
+    {
+      "source": "CITY OF THE ELECT",
+      "target": "CALIFORNIA GOLD FEVER",
+      "weight": 1.0,
+      "description": "The California Gold Fever is a driving force that influences the activities in the City of the Elect, as many individuals seek to partake in it"
+    }
+  ]
+}

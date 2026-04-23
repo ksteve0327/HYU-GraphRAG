@@ -1,0 +1,49 @@
+{
+  "community": 609,
+  "level": 2,
+  "parent": 256,
+  "size": 3,
+  "title": "The Poison Murder Investigation Community",
+  "summary": "This community revolves around a murder investigation linked to the use of poison, which is the central element connecting several key entities: the poison itself, the investigator analyzing the crime, and a dog that serves as critical evidence. The interplay of these entities illuminates themes of morality, justice, and the darker nature of human intentions.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "POISON",
+      "label": "POISON",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 6,
+      "description": "In the context of the case, \"POISON\" refers to a toxic substance intricately linked to several pivotal events leading to a murder investigation. The poison was discovered in the pills associated with the death of Stangerson and was also used on a dog, indicating its lethal nature and potential as a deliberate instrument of harm. Moreover, the stable-boy has reportedly been poisoned, further tying the substance to broader implications about the culpability of individuals involved, particularly F..."
+    },
+    {
+      "id": "THE DOG",
+      "label": "THE DOG",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The dog represented as a victim in the case, providing critical evidence of poison being used in the situation."
+    },
+    {
+      "id": "INVESTIGATOR",
+      "label": "INVESTIGATOR",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The investigator analyzes the scene of a crime, deducing information from physical evidence and behavior of others."
+    }
+  ],
+  "edges": [
+    {
+      "source": "POISON",
+      "target": "INVESTIGATOR",
+      "weight": 7.0,
+      "description": "The investigator deduces that poison was involved in the murder, leading to a deeper examination of the evidence"
+    },
+    {
+      "source": "THE DOG",
+      "target": "POISON",
+      "weight": 1.0,
+      "description": "The dog was poisoned, indicating the use of poison in the murder investigation"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 656,
+  "level": 2,
+  "parent": 291,
+  "size": 5,
+  "title": "Miss Dunbar and the Thor Bridge Investigation",
+  "summary": "This community centers around Miss Dunbar, who is accused of murder yet maintained to be innocent by supporters. The investigation involves prominent figures such as J. Neil Gibson and Sherlock Holmes, along with key locations including Thor Mere and the Grand Old Manor House, making this case one of significant legal and emotional complexity.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "MISS DUNBAR",
+      "label": "MISS DUNBAR",
+      "type": "PERSON",
+      "degree": 22,
+      "frequency": 9,
+      "description": "Miss Dunbar is a beautiful young woman intricately tied to a serious criminal case involving Mr. Neil Gibson and the alleged murder of Mrs. Gibson. She is portrayed with a noble character and exerts a powerful influence over Mr. Gibson, which complicates the dynamics of the investigation. While some may question her relationships and their relevance to the case, her innocence is steadfastly asserted by her supporters, and she is viewed as an innocent victim ensnared in the tragic circumstances ..."
+    },
+    {
+      "id": "J. NEIL GIBSON",
+      "label": "J. NEIL GIBSON",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "J. Neil Gibson is a powerful financial figure and the client of Sherlock Holmes, pleading for help regarding the wrongful accusations against Miss Dunbar."
+    },
+    {
+      "id": "MR. JOYCE CUMMINGS",
+      "label": "MR. JOYCE CUMMINGS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Mr. Joyce Cummings is a barrister entrusted with the defense of Miss Dunbar."
+    },
+    {
+      "id": "THOR MERE",
+      "label": "THOR MERE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Thor Mere is the body of water adjacent to Thor Bridge, where the deceased was found, making it significant to the investigation."
+    },
+    {
+      "id": "GRAND OLD MANOR HOUSE",
+      "label": "GRAND OLD MANOR HOUSE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The grand old manor house serves as the primary setting for the tragic events surrounding Miss Dunbar's case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "J. NEIL GIBSON",
+      "target": "MISS DUNBAR",
+      "weight": 8.0,
+      "description": "J. Neil Gibson is advocating for Miss Dunbar's innocence to Sherlock Holmes, thus showing his concern and involvement with her case."
+    },
+    {
+      "source": "GRAND OLD MANOR HOUSE",
+      "target": "MISS DUNBAR",
+      "weight": 7.0,
+      "description": "The grand old manor house is where the events leading to Miss Dunbar's accusations and eventual tragedy took place."
+    },
+    {
+      "source": "MISS DUNBAR",
+      "target": "MR. JOYCE CUMMINGS",
+      "weight": 7.0,
+      "description": "Mr. Joyce Cummings is the barrister working to defend Miss Dunbar in her legal challenges"
+    },
+    {
+      "source": "THOR MERE",
+      "target": "MISS DUNBAR",
+      "weight": 6.0,
+      "description": "Thor Mere is closely associated with the circumstances of Miss Dunbar’s case, as it is where the body was located."
+    }
+  ]
+}

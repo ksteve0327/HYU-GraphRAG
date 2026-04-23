@@ -1,0 +1,119 @@
+{
+  "community": 431,
+  "level": 2,
+  "parent": 136,
+  "size": 8,
+  "title": "Frank's Journey and Connections",
+  "summary": "This community focuses on the character Frank, his impactful relationships, and significant locations relevant to his life story. Key entities such as McQuire's Camp, the Apache Indians, and his travels through Montana, Arizona, and New Mexico highlight a narrative of adventure, peril, and reunion, forming a complex historical context.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "FRANK",
+      "label": "FRANK",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Frank is a character intricately woven into the backstory of Mrs. Moulton, as he was once engaged to her. Following their engagement, Frank embarked on a journey to seek his fortune in various locations, demonstrating a spirit of adventure and ambition. However, his life took a dire turn when he was believed to have perished in an attack by Apache Indians at a miners' camp, leaving those who knew him to mourn his loss and speculate about his fate.\n\nDespite the uncertainty surrounding Frank, he ..."
+    },
+    {
+      "id": "MCGUIRE'S CAMP",
+      "label": "MCGUIRE'S CAMP",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "McQuire's camp is the location where Mrs. Moulton and Frank met in '84, situated near the Rockies."
+    },
+    {
+      "id": "APACHE INDIANS",
+      "label": "APACHE INDIANS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Apache Indians are mentioned in the context of a newspaper story that affected Frank, indicating a past event involving danger to miners."
+    },
+    {
+      "id": "MONTANA",
+      "label": "MONTANA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Montana is a U.S. state where Frank was reported to have been before moving on prospecting to Arizona and then New Mexico."
+    },
+    {
+      "id": "ARIZONA",
+      "label": "ARIZONA",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Arizona is a U.S. state where Frank went prospecting after being in Montana."
+    },
+    {
+      "id": "NEW MEXICO",
+      "label": "NEW MEXICO",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "New Mexico is a U.S. state where Frank was reported to have been after Arizona."
+    },
+    {
+      "id": "GORDON SQUARE",
+      "label": "GORDON SQUARE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Gordon Square is the location where Frank had taken lodgings, marking the place of his reunion with the protagonist."
+    },
+    {
+      "id": "PRISONER AMONG APACHES",
+      "label": "PRISONER AMONG APACHES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Frank was a prisoner among the Apaches before escaping and traveling to find the protagonist."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FRANK",
+      "target": "APACHE INDIANS",
+      "weight": 8.0,
+      "description": "Frank's journey is closely tied to significant events involving the Apache Indians, a matter serious enough to warrant media coverage. During these tumultuous events, Frank's name was unfortunately mentioned among those who were killed in an attack attributed to the Apache Indians. This tragic incident highlights the intense and often violent interactions between Frank and the Apache, reflecting a broader historical context of conflict. The news reports surrounding these events illustrate the g..."
+    },
+    {
+      "source": "FRANK",
+      "target": "GORDON SQUARE",
+      "weight": 8.0,
+      "description": "Frank took lodgings in Gordon Square where he reunited with the protagonist"
+    },
+    {
+      "source": "FRANK",
+      "target": "MCGUIRE'S CAMP",
+      "weight": 7.0,
+      "description": "Frank is tied to McQuire's camp as the place where he and Mrs. Moulton initially met"
+    },
+    {
+      "source": "FRANK",
+      "target": "MONTANA",
+      "weight": 5.0,
+      "description": "Frank was in Montana at one point in his life while seeking his fortune"
+    },
+    {
+      "source": "FRANK",
+      "target": "ARIZONA",
+      "weight": 5.0,
+      "description": "Frank went prospecting in Arizona after being in Montana"
+    },
+    {
+      "source": "FRANK",
+      "target": "NEW MEXICO",
+      "weight": 5.0,
+      "description": "Frank was reported to have traveled to New Mexico after Arizona"
+    },
+    {
+      "source": "FRANK",
+      "target": "PRISONER AMONG APACHES",
+      "weight": 1.0,
+      "description": "Frank was once a prisoner among the Apaches before escaping and returning to the protagonist"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "community": 350,
+  "level": 2,
+  "parent": 87,
+  "size": 6,
+  "title": "The Mystery of the Unknown Lodger",
+  "summary": "This community revolves around the enigmatic figure of the Unknown Lodger, whose profile is constructed through several key entities that suggest a complex identity with possible secrets and discrepancies. The interactions among the lodger, his belongings, and the manner in which he communicates hint at a deeper narrative that could impact the safety and security of the environment he inhabits.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "UNKNOWN LODGER",
+      "label": "UNKNOWN LODGER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "The lodger is an unidentified man living in Mrs. Warren's rooms, who communicates via notes and is described as dark, bearded, and smartly dressed."
+    },
+    {
+      "id": "CIGARETTE STUB",
+      "label": "CIGARETTE STUB",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The cigarette stub is a key piece of evidence that suggests the lodger may not be who he claims, as it contrasts with the description provided by Mrs. Warren."
+    },
+    {
+      "id": "BROWN BAG",
+      "label": "BROWN BAG",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The brown bag is the only luggage associated with the unknown lodger, indicating he may be transient or hiding his true identity."
+    },
+    {
+      "id": "PRINTED MESSAGES",
+      "label": "PRINTED MESSAGES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The printed messages are slips of paper used by the unknown lodger to communicate his needs, suggesting an effort to conceal his identity."
+    },
+    {
+      "id": "DARK CLOTHES",
+      "label": "DARK CLOTHES",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The dark clothes indicate the lodger's fashion style, presenting him as a potentially wealthy or well-dressed individual."
+    },
+    {
+      "id": "FOREIGN ACCENT",
+      "label": "FOREIGN ACCENT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The foreign accent suggests that the unknown lodger may not be a native English speaker, hinting at his background or origin."
+    }
+  ],
+  "edges": [
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "CIGARETTE STUB",
+      "weight": 7.0,
+      "description": "The cigarette stub serves as a clue against the lodger's claimed identity as it contradicts his description as bearded and moustached"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "DARK CLOTHES",
+      "weight": 6.0,
+      "description": "The dark clothes worn by the unknown lodger contribute to his mysterious and perhaps deceptive appearance"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "FOREIGN ACCENT",
+      "weight": 5.0,
+      "description": "The unknown lodger speaks with a foreign accent, highlighting the possible incongruence between his appearance and manner of speaking"
+    },
+    {
+      "source": "UNKNOWN LODGER",
+      "target": "BROWN BAG",
+      "weight": 1.0,
+      "description": "The brown bag is the only piece of luggage that the unknown lodger possesses, indicating his transient nature or potential secrets"
+    },
+    {
+      "source": "PRINTED MESSAGES",
+      "target": "UNKNOWN LODGER",
+      "weight": 1.0,
+      "description": "The printed messages are the means by which the unknown lodger communicates his daily needs to Mrs. Warren"
+    }
+  ]
+}

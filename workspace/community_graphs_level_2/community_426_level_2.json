@@ -1,0 +1,49 @@
+{
+  "community": 426,
+  "level": 2,
+  "parent": 134,
+  "size": 3,
+  "title": "John Turner and the Boscombe Valley Investigation",
+  "summary": "The community revolves around John Turner, a significant figure linked to a murder case and also noted as the largest landowner in Boscombe Valley. The entities are interconnected through relationships that highlight Turner's role as a landlord and the pivotal evidence associated with him in the case, such as the cloak and the Indian cigar.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "JOHN TURNER",
+      "label": "JOHN TURNER",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "John Turner is a significant figure in the murder case mentioned in the discussions led by Sherlock Holmes. He is identified as the suspected culprit, which positions him at the center of the investigation. In addition to his involvement in this criminal case, John Turner is also known as the largest landowner in Boscombe Valley. His wealth was initially acquired during his time in Australia, highlighting his background as a successful expatriate. Moreover, he has a daughter, which adds a perso..."
+    },
+    {
+      "id": "CIGAR",
+      "label": "CIGAR",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 2,
+      "description": "The entity \"CIGAR\" pertains to a significant element in an investigative narrative, serving both as physical evidence and as a representation of character behavior. An Indian cigar found at the crime scene serves a crucial role by linking the suspect directly to the incident, indicating his presence at a pivotal moment in the investigation. This piece of evidence not only suggests the suspect's involvement but also confirms that he was present during key interactions crucial to the case.\n\nAddit..."
+    },
+    {
+      "id": "CLOAK",
+      "label": "CLOAK",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The cloak was an object that Old Turner dropped during his escape after an encounter with McCarthy."
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN TURNER",
+      "target": "CLOAK",
+      "weight": 7.0,
+      "description": "The grey cloak is identified as a crucial piece of evidence potentially connecting John Turner to the murder case"
+    },
+    {
+      "source": "CIGAR",
+      "target": "JOHN TURNER",
+      "weight": 7.0,
+      "description": "The Indian cigar links John Turner to the scene of the crime, implying his involvement"
+    }
+  ]
+}

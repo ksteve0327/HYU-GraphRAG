@@ -1,0 +1,105 @@
+{
+  "community": 612,
+  "level": 2,
+  "parent": 258,
+  "size": 7,
+  "title": "The Study and the Death of Willoughby Smith",
+  "summary": "This community centers around the study, a pivotal location connected to the mysterious death of Willoughby Smith. The relationships between the study, the key entities involved in the investigation such as Inspector Martin and the village policeman, and the significant evidence from the crime scene, paint a complex narrative filled with intrigue and violence.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "STUDY",
+      "label": "STUDY",
+      "type": "GEO",
+      "degree": 12,
+      "frequency": 5,
+      "description": "The study serves as a pivotal location within the narrative, encompassing several significant events and details that contribute to its importance to the storyline. This room is situated in the character's house and features a large writing-table, indicative of its sparse furnishings. It is where a bloodstained figure emerges during a crucial event, hinting at the drama that unfolds within its confines.\n\nNotably, the study is the scene of a confrontation with Ted Baldwin, suggesting it is a set..."
+    },
+    {
+      "id": "DEATH OF WILLOUGHBY SMITH",
+      "label": "DEATH OF WILLOUGHBY SMITH",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 1,
+      "description": "The incident involving the death of Willoughby Smith, characterized by a deep wound in his neck and subsequent investigation."
+    },
+    {
+      "id": "MARTIN",
+      "label": "MARTIN",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Inspector Martin is an investigator involved in the case concerning a deadly incident in a study."
+    },
+    {
+      "id": "BULLET",
+      "label": "BULLET",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The entity \"BULLET\" is central to the narrative surrounding a tragic shooting incident. A bullet was utilized in the event that led to the death of the squire and injuries sustained by his wife. This incident marks a significant turning point within the story, emphasizing the seriousness of the violence depicted. Furthermore, the bullets fired by a woman into Milverton are pivotal as they signify the climactic moment of his murder, reinforcing the narrative's tension and highlighting the emotio..."
+    },
+    {
+      "id": "GARDEN PATH",
+      "label": "GARDEN PATH",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The \"GARDEN PATH\" refers to a specific location that plays a crucial role in the investigation surrounding the death of Willoughby Smith. It is described as a potential route utilized by the murderer for both entering and exiting the crime scene. Investigators are particularly focused on this garden path while seeking any traces that may provide insights relating to the presence of a woman, believed to be connected to the case. The significance of the garden path in the investigation is undersc..."
+    },
+    {
+      "id": "IVORY HANDLE KNIFE",
+      "label": "IVORY HANDLE KNIFE",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The ivory handle knife is the instrument that inflicted the fatal wound on Willoughby Smith."
+    },
+    {
+      "id": "VILLAGE POLICEMAN",
+      "label": "VILLAGE POLICEMAN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The village policeman is a member of law enforcement who is present at the scene of the incident."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DEATH OF WILLOUGHBY SMITH",
+      "target": "STUDY",
+      "weight": 9.0,
+      "description": "The study is the location where the death of Willoughby Smith occurred."
+    },
+    {
+      "source": "MARTIN",
+      "target": "STUDY",
+      "weight": 9.0,
+      "description": "Inspector Martin is examining the study where the crime took place, looking for clues regarding the shooting"
+    },
+    {
+      "source": "GARDEN PATH",
+      "target": "DEATH OF WILLOUGHBY SMITH",
+      "weight": 7.0,
+      "description": "The garden path is identified as the likely pathway used by the murderer in the case of Willoughby Smith's death."
+    },
+    {
+      "source": "VILLAGE POLICEMAN",
+      "target": "MARTIN",
+      "weight": 6.0,
+      "description": "The village policeman is assisting Inspector Martin in the investigation of the suspicious circumstances surrounding the squire's death"
+    },
+    {
+      "source": "IVORY HANDLE KNIFE",
+      "target": "DEATH OF WILLOUGHBY SMITH",
+      "weight": 1.0,
+      "description": "The ivory handle knife is the tool used to inflict the wound that resulted in the death of Willoughby Smith."
+    },
+    {
+      "source": "MARTIN",
+      "target": "BULLET",
+      "weight": 1.0,
+      "description": "Inspector Martin is analyzing the evidence, including the bullet found in the case of the squire's death"
+    }
+  ]
+}

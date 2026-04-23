@@ -1,0 +1,35 @@
+{
+  "community": 233,
+  "level": 1,
+  "parent": 25,
+  "size": 2,
+  "title": "Mummy and Cryptology Community",
+  "summary": "The community is centered around the discovery of a mummy within the crypt, which is described as a dark and damp location under a park. The mummy and crypt are intricately linked through their relationship, highlighting suspicious activities associated with the location of the finding.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MUMMY",
+      "label": "MUMMY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The term refers to a human body discovered in the crypt, specifically the remains of a mummy that was found stowed away and covered."
+    },
+    {
+      "id": "CRYPTOLOGY",
+      "label": "CRYPTOLOGY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The crypt is a dark, damp place under a park where suspicious activities take place and a body has been found."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MUMMY",
+      "target": "CRYPTOLOGY",
+      "weight": 9.0,
+      "description": "The mummy was found in the crypt, linking it to the location where the mysterious body was stored"
+    }
+  ]
+}

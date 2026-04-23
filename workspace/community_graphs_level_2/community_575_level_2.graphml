@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="THE MAID">
+      <data key="d0">THE MAID</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">The Maid is a character who plays a significant yet brief role in the narrative. She is depicted as part of the household staff and is notably responsible for delivering a telegram, which suggests her position within the domestic environment of the story. However, her narrative arc takes a darker turn, as she becomes a victim of the ferocious rage of Hugo Baskerville. In a tense and harrowing sequence, she is pursued across the moors, underscoring the peril and terror she experiences. Ultimatel...</data>
+    </node>
+    <node id="HOUND OF HELL">
+      <data key="d0">HOUND OF HELL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Hound of Hell is a supernatural entity associated with Hugo Baskerville, which is said to pursue the maid and causes great fear among the revellers.</data>
+    </node>
+    <node id="GREAT STONES">
+      <data key="d0">GREAT STONES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The great stones are ancient markers located on the moor where the maid is found dead and are remnants of a forgotten civilization.</data>
+    </node>
+    <edge source="THE MAID" target="HOUND OF HELL">
+      <data key="d5">9.0</data>
+      <data key="d6">The Hound of Hell is said to have pursued the maid, causing her fear and eventual demise.</data>
+    </edge>
+    <edge source="THE MAID" target="GREAT STONES">
+      <data key="d5">8.0</data>
+      <data key="d6">The maid was found dead near the great stones after the chase and the supernatural confrontation.</data>
+    </edge>
+  </graph>
+</graphml>

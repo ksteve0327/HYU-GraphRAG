@@ -1,0 +1,63 @@
+{
+  "community": 423,
+  "level": 2,
+  "parent": 133,
+  "size": 4,
+  "title": "McCarthy and the Ballarat Gang Investigation",
+  "summary": "This community centers around the legacy of McCarthy, both a consequential historical figure and a young individual embroiled in a serious investigation following the death of his father. The primary entities include McCarthy, Ruby Lodge, and the Ballarat Gang, with significant implications for their relationships and the associated criminal and familial contexts.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "MC CARTHY",
+      "label": "MC CARTHY",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "McCarthy is a deceased individual characterized by Turner as a \"devil incarnate,\" suggesting he had a profoundly negative impact on Turner's life. This description implies that McCarthy's actions or influence during his lifetime may have been detrimental, contributing to a lasting negative perception from Turner, who appears to carry significant emotional weight regarding this relationship.\n\nIn a separate context, a young McCarthy is involved in a troubling case concerning his father's death. A..."
+    },
+    {
+      "id": "BALLARAT GANG",
+      "label": "BALLARAT GANG",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Ballarat Gang is a notorious group of highway robbers that Turner was a part of in the past, known for robbing gold convoys."
+    },
+    {
+      "id": "GOLD CONVOY",
+      "label": "GOLD CONVOY",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The gold convoy was an event where gold was being transported and was ambushed by Turner and the Ballarat Gang, leading to violence and theft."
+    },
+    {
+      "id": "RUBY LODGE",
+      "label": "RUBY LODGE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lodge is where the investigation takes place and is pertinent to the case as it may provide insights into the events that unfolded."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BALLARAT GANG",
+      "target": "GOLD CONVOY",
+      "weight": 9.0,
+      "description": "The Ballarat Gang was responsible for robbing the gold convoy, directly linking the organization to the criminal event."
+    },
+    {
+      "source": "MC CARTHY",
+      "target": "GOLD CONVOY",
+      "weight": 8.0,
+      "description": "McCarthy was involved as the wagon-driver during the robbery of the gold convoy by the Ballarat Gang."
+    },
+    {
+      "source": "MC CARTHY",
+      "target": "RUBY LODGE",
+      "weight": 1.0,
+      "description": "The events surrounding McCarthy's father took place in and near the Ruby Lodge, linking the two entities directly to the case's context."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 302 - Murder Investigation in Lower Norwood</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 302 - Murder Investigation in Lower Norwood</h1>
+    <div class="meta">Level 2 · Community 302 · Original size 9 · Rendered nodes 9 · Rendered edges 12 · Rank 7.50</div>
+    <p class="summary">This community centers around key entities involved in the investigation of the murder of Jonas Oldacre, including John Hector McFarlane, The Daily Telegraph, and Sherlock Holmes. The complex interrelationships highlight a mix of journalistic inquiry, legal challenges, and detective work, all tied to the troubling events that transpired in Lower Norwood.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 302, "level": 2, "parent": 43, "size": 9, "title": "Murder Investigation in Lower Norwood", "summary": "This community centers around key entities involved in the investigation of the murder of Jonas Oldacre, including John Hector McFarlane, The Daily Telegraph, and Sherlock Holmes. The complex interrelationships highlight a mix of journalistic inquiry, legal challenges, and detective work, all tied to the troubling events that transpired in Lower Norwood.", "rank": 7.5, "nodes": [{"id": "JONAS OLDACRE", "label": "JONAS OLDACRE", "type": "PERSON", "degree": 15, "frequency": 6, "description": "Jonas Oldacre is a significant figure entangled in a complex narrative surrounding his murder in Lower Norwood. At fifty-two years old, he is portrayed as a well-known builder who has accumulated considerable wealth throughout his life. Known for his eccentric and secretive nature, Oldacre was also involved in a suspicious fire incident, adding layers to his character and circumstances.\n\nAs a bachelor, Jonas Oldacre had recently visited John Hector McFarlane to discuss the important matter of h..."}, {"id": "MCFARLANE", "label": "MCFARLANE", "type": "PERSON", "degree": 9, "frequency": 3, "description": "John Hector McFarlane is a central figure embroiled in a complex narrative surrounding his involvement in the murder of Jonas Oldacre. Previously, McFarlane had a business relationship with Oldacre, which adds layers of intrigue and personal stakes to the case against him. His arrest has not only cast a shadow over his life but has also established him as a suspected perpetrator whose fate appears intricately linked to the manipulations and schemes of an antagonist within the storyline.\n\nThe ch..."}, {"id": "DAILY TELEGRAPH", "label": "DAILY TELEGRAPH", "type": "ORGANIZATION", "degree": 5, "frequency": 5, "description": "The Daily Telegraph is a prominent British newspaper known for its multifaceted role in various narrative developments and historical reporting. It is particularly noted for its involvement in publishing personal advertisements, which are integral to plot advancements in certain contexts. This role as a platform for personal communication is exemplified by its use in the storyline featuring Pierrot, who utilized the newspaper to communicate vital messages.\n\nIn addition to its function as a comm..."}, {"id": "JOHN HECTOR MCFARLANE", "label": "JOHN HECTOR MCFARLANE", "type": "PERSON", "degree": 4, "frequency": 2, "description": "John Hector McFarlane is depicted as a frantic young man who is navigating a precarious situation involving a potential murder charge. He is a young solicitor based in London, serving as a junior partner at the law firm Graham and McFarlane. McFarlane finds himself implicated in the murder of Jonas Oldacre, which drives him to seek the assistance of the renowned detective Sherlock Holmes. His desperation underscores the gravity of his predicament, as he endeavors to prove his innocence in a mur..."}, {"id": "PIERROT", "label": "PIERROT", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Pierrot is a character involved in covert communication, indicating important rendezvous through coded messages and advertisements."}, {"id": "LOWER NORWOOD", "label": "LOWER NORWOOD", "type": "GEO", "degree": 2, "frequency": 3, "description": "Lower Norwood is a suburb notable for being the residence of Jonas Oldacre and the site of the unsettling events surrounding his disappearance. This locality is intricately linked to the murder of Jonas Oldacre, which has drawn significant attention due to the mysterious circumstances surrounding the case. The incident of his murder specifically took place in Lower Norwood, marking the area as a focal point in the investigation into his disappearance and the subsequent events that unfolded. As ..."}, {"id": "THE ADVENTURE OF THE NORWOOD BUILDER", "label": "THE ADVENTURE OF THE NORWOOD BUILDER", "type": "EVENT", "degree": 2, "frequency": 1, "description": "The Adventure of the Norwood Builder is a short story featuring Sherlock Holmes, centered around an alleged murder case."}, {"id": "GRAHAM AND MCFARLANE", "label": "GRAHAM AND MCFARLANE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Graham and McFarlane is a law firm based in London where John Hector McFarlane works."}, {"id": "SOLICITOR", "label": "SOLICITOR", "type": "PERSON", "degree": 1, "frequency": 1, "description": "A solicitor is a legal professional mentioned in the narrative who was likely involved in the processes surrounding the will and legal documents."}], "edges": [{"source": "LOWER NORWOOD", "target": "JONAS OLDACRE", "weight": 15.0, "description": "Jonas Oldacre was murdered in Lower Norwood, establishing a direct link between the victim and the location of the crime. The circumstances surrounding his death in Lower Norwood have drawn significant attention, emphasizing the area’s association with this tragic incident. This connection between Jonas Oldacre and Lower Norwood highlights not only the event itself but also potentially sets the stage for further investigation into the backdrop of the murder and its implications for the communit..."}, {"source": "JONAS OLDACRE", "target": "JOHN HECTOR MCFARLANE", "weight": 9.0, "description": "John Hector McFarlane is accused of murdering Jonas Oldacre"}, {"source": "MCFARLANE", "target": "JONAS OLDACRE", "weight": 9.0, "description": "Jonas Oldacre aims to frame McFarlane for a crime, creating conflict between the two"}, {"source": "JOHN HECTOR MCFARLANE", "target": "JONAS OLDACRE", "weight": 8.0, "description": "John Hector McFarlane is implicated in the murder of Jonas Oldacre, as evidenced by the discovery of the walking-stick at the crime scene."}, {"source": "JONAS OLDACRE", "target": "DAILY TELEGRAPH", "weight": 8.0, "description": "The Daily Telegraph published an article detailing the events and allegations surrounding Jonas Oldacre's disappearance and murder."}, {"source": "JONAS OLDACRE", "target": "MCFARLANE", "weight": 8.0, "description": "Jonas Oldacre visited McFarlane to discuss his will, which tied their fates together before his murder"}, {"source": "JONAS OLDACRE", "target": "LOWER NORWOOD", "weight": 7.0, "description": "Jonas Oldacre is a prominent resident of Lower Norwood, where significant events in his life are taking place."}, {"source": "DAILY TELEGRAPH", "target": "PIERROT", "weight": 6.0, "description": "Pierrot uses the Daily Telegraph to place advertisements that are crucial for the operations and communications in the story"}, {"source": "THE ADVENTURE OF THE NORWOOD BUILDER", "target": "JONAS OLDACRE", "weight": 6.0, "description": "The Adventure of the Norwood Builder revolves around the murder case of Jonas Oldacre"}, {"source": "MCFARLANE", "target": "LOWER NORWOOD", "weight": 6.0, "description": "McFarlane is connected to the case as he is accused of the murder that took place in Lower Norwood"}, {"source": "JOHN HECTOR MCFARLANE", "target": "GRAHAM AND MCFARLANE", "weight": 5.0, "description": "John Hector McFarlane works at Graham and McFarlane, which associates him with the legal implications of the murder case."}, {"source": "SOLICITOR", "target": "JONAS OLDACRE", "weight": 4.0, "description": "The solicitor is involved in legal matters concerning Jonas Oldacre, including the drafting of his will and potential implications after his death."}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "community": 486,
+  "level": 2,
+  "parent": 181,
+  "size": 4,
+  "title": "The Murder Investigation of Enoch J. Drebber",
+  "summary": "This community revolves around the murder of Enoch J. Drebber, his connections to significant characters like Jefferson Hope and Lucy Ferrier, and the pivotal role of Cleveland as both a crime scene and investigation hub. The interplay between personal rivalries, societal themes, and geographical significance plays a critical part in shaping the narrative surrounding Drebber's murder.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "ENOCH DREBBER",
+      "label": "ENOCH DREBBER",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 2,
+      "description": "Enoch Drebber is a pivotal character who embodies themes of accountability and consequence. He is confronted by the speaker, who attributes significant responsibility for the tragic fate of Lucy Ferrier to Drebber. This confrontation highlights Drebber's central role in the events that led to Lucy's demise, indicating a deep moral implication associated with his actions.\n\nAdditionally, Enoch Drebber is noted as a murder victim, which adds an intricate layer to his character. Prior to his death,..."
+    },
+    {
+      "id": "CLEVELAND",
+      "label": "CLEVELAND",
+      "type": "GEO",
+      "degree": 6,
+      "frequency": 5,
+      "description": "Cleveland is a city that plays a significant role in a series of events surrounding a murder investigation. It is the location where inquiries related to the murder of Enoch J. Drebber were directed, highlighting its importance in the criminal narrative. Cleveland is mentioned in a telegram that contains a message pertaining to Joseph Stangerson, suggesting a connection between these individuals and events unfolding within the city.\n\nAdditionally, Cleveland serves as the backdrop where Jefferso..."
+    },
+    {
+      "id": "ENOC J. DREBBER",
+      "label": "ENOC J. DREBBER",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Enoch J. Drebber was a murdered man whose features bespoke vice of a malignant type, sparking investigation and discussion among the characters."
+    },
+    {
+      "id": "ROMANTIC FEUD",
+      "label": "ROMANTIC FEUD",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The romantic feud refers to the longstanding rivalry related to love, which is associated with the murders of Drebber and Stangerson involving Jefferson Hope."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CLEVELAND",
+      "target": "ENOC J. DREBBER",
+      "weight": 8.0,
+      "description": "Cleveland is noted as the place associated with the murdered man Enoch J. Drebber"
+    },
+    {
+      "source": "ROMANTIC FEUD",
+      "target": "ENOCH DREBBER",
+      "weight": 8.0,
+      "description": "Enoch Drebber is involved in a romantic feud that led to his murder, connected with Jefferson Hope"
+    },
+    {
+      "source": "ENOCH DREBBER",
+      "target": "CLEVELAND",
+      "weight": 7.0,
+      "description": "An enquiry about Enoch Drebber was communicated to the police in Cleveland"
+    }
+  ]
+}

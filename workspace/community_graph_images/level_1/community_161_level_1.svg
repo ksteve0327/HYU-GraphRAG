@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">Conflict Around Kitty Winter and Adelbert Gruner</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 161 · Original size 7 · Nodes 7 · Edges 6</text>
+  <text x="82" y="160" class="summary">The community centers around Kitty Winter, who is embroiled in legal troubles stemming from a vitriol attack on the Baron, a character connected to a violent incident. Key players include Adelbert Gruner, a dangerous individual with a violent history, and Shi...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="600.45" y1="777.48" x2="258.00" y2="517.31" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="1252.38" y1="860.40" x2="1710.00" y2="924.69" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="600.45" y1="777.48" x2="607.75" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="1252.38" y1="860.40" x2="600.45" y2="777.48" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="600.45" y1="777.48" x2="90.00" y2="998.58" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="600.45" y1="777.48" x2="711.89" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.00" /></g>
+  <g><g><title>KITTY WINTER | PERSON | degree 10 | Kitty Winter is a young woman entangled in a significant and tumultuous conflict involving Adelbert Gruner. She has a complex history with him, marked by strong emotions and a desire for retribution, as she expresses a compelling wish to see him punished for his past actions. In a dramatic turn of events, Kitty Winter is involved in a vitriol attack against the Baron, an act that has led her to be characterized with intense descriptors such as &quot;hell-cat&quot; and &quot;she-devil.&quot; These terms highlight ....</title><circle cx="600.45" cy="777.48" r="17.23" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>SHINWELL JOHNSON | PERSON | degree 4 | Shinwell Johnson is a multifaceted character known for his intricate involvement in the world of crime and law enforcement. He serves as an informant and assistant to the famous detective Sherlock Holmes, utilizing his background as a former criminal to navigate the criminal underworld effectively. Johnson&#x27;s knowledge and experiences offer him unique insights into criminal activities, making him a valuable ally in investigations. In his interactions, Johnson plays a crucial role in introducing....</title><circle cx="1252.38" cy="860.40" r="14.82" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>THE BARON | PERSON | degree 3 | The Baron is a character described in a distressed state, associated with a violent confrontation and a vitriol attack.&lt;/entity_description&gt;</title><circle cx="258.00" cy="517.31" r="13.40" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MORNING POST | ORGANIZATION | degree 3 | The Morning Post is a prominent newspaper known for its coverage of significant events and announcements. Notably, it published the announcement of the marriage between Lord Robert St. Simon and Miss Hatty Doran, providing its readership with details of this social event. In addition to its coverage of marriages, The Morning Post also reported on more controversial issues, such as the cancellation of the marriage involving Lord St. Simon and the subsequent legal proceedings that involved Kitty ...</title><circle cx="90.00" cy="998.58" r="13.92" fill="#38bdf8" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PARKHURST | GEO | degree 1 | Parkhurst is a prison where Shinwell Johnson served time.</title><circle cx="1710.00" cy="924.69" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ADELBERT GRUNER | PERSON | degree 1 | Adelbert Gruner is portrayed as a dangerous man with a history of murder and manipulation of women.</title><circle cx="607.75" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>PORKY SHINWELL | PERSON | degree 1 | Porky Shinwell is referenced as an acquaintance of Kitty Winter and a figure involved in discussions regarding Adelbert Gruner.</title><circle cx="711.89" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="622.68" y="781.48" class="label">KITTY WINTER</text><text x="1272.21" y="864.40" class="label">SHINWELL JOHNSON</text><text x="276.40" y="521.31" class="label">THE BARON</text><text x="108.92" y="1002.58" class="label">MORNING POST</text></g>
+</svg>

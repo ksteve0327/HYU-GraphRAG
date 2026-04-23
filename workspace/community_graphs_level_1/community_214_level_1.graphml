@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="AGRA TREASURE">
+      <data key="d0">AGRA TREASURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">9</data>
+      <data key="d3">4</data>
+      <data key="d4">The "Agra Treasure" is a multifaceted collection of valuable items with a complex history, as depicted in the narrative surrounding the characters associated with it. Initially claimed by an ex-convict, the treasure represents the fruits of his labor and hardship endured during his time in a convict camp. This backstory emphasizes themes of redemption and the moral ambiguities associated with the acquisition of wealth.
+
+The Agra treasure is not only a physical collection but also a significant ...</data>
+    </node>
+    <node id="3D BUFFS">
+      <data key="d0">3D BUFFS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The 3rd Buffs is a regiment that the ex-convict joined for military service, heading to India.</data>
+    </node>
+    <node id="JOHN HOLDER">
+      <data key="d0">JOHN HOLDER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">John Holder is a company sergeant in the 3rd Buffs who saved the ex-convict from drowning after a crocodile attack.</data>
+    </node>
+    <node id="WORCESTERSHIRE">
+      <data key="d0">WORCESTERSHIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Worcestershire is a region recognized for its contrasting perceptions of life, especially when compared to more tumultuous environments such as battle zones. This area is depicted as a place where life holds a different, perhaps more stable and peaceful value. Some describe Worcestershire through the lens of an ex-convict who identifies it as his birthplace. He speaks of his family residing there, characterizing them as steady, chapel-going individuals who uphold traditional values. This portra...</data>
+    </node>
+    <node id="ABELWHITE">
+      <data key="d0">ABELWHITE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Abelwhite is an indigo-planter who hired the ex-convict after his military service and injury, offering him a job as an overseer on his plantation.</data>
+    </node>
+    <node id="GANGES">
+      <data key="d0">GANGES</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Ganges is the river in India where the ex-convict went swimming and suffered the crocodile attack, which resulted in his injury.</data>
+    </node>
+    <node id="INDIGO-PLANTING">
+      <data key="d0">INDIGO-PLANTING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Indigo-planting refers to the agricultural work that the ex-convict engaged in after his military service, marking a significant transition in his life.</data>
+    </node>
+    <edge source="AGRA TREASURE" target="JOHN HOLDER">
+      <data key="d5">5.0</data>
+      <data key="d6">The traumatic experience involving John Holder and the crocodile relates to the ex-convict's subsequent life choices and his claim to the Agra treasure.</data>
+    </edge>
+    <edge source="AGRA TREASURE" target="WORCESTERSHIRE">
+      <data key="d5">3.0</data>
+      <data key="d6">The ex-convict's claim to the Agra treasure is tied to his roots in Worcestershire, highlighting a personal narrative of lost justice and entitlement relating to his family background.</data>
+    </edge>
+    <edge source="3D BUFFS" target="JOHN HOLDER">
+      <data key="d5">8.0</data>
+      <data key="d6">John Holder's actions saved the ex-convict's life during his military service in the 3D Buffs, forming a bond between the two men.</data>
+    </edge>
+    <edge source="3D BUFFS" target="GANGES">
+      <data key="d5">6.0</data>
+      <data key="d6">The experience in the Ganges and its consequences were significant enough to lead to the ex-convict's invalidation from the 3rd Buffs, altering his life path.</data>
+    </edge>
+    <edge source="3D BUFFS" target="ABELWHITE">
+      <data key="d5">1.0</data>
+      <data key="d6">Abelwhite was connected to the ex-convict's life post-military service, providing him with employment after his injury, which was influenced by his military background with the 3D Buffs.</data>
+    </edge>
+    <edge source="JOHN HOLDER" target="GANGES">
+      <data key="d5">7.0</data>
+      <data key="d6">The event of the crocodile attack in the Ganges is directly related to John Holder's act of bravery that saved the ex-convict's life.</data>
+    </edge>
+    <edge source="ABELWHITE" target="INDIGO-PLANTING">
+      <data key="d5">1.0</data>
+      <data key="d6">Abelwhite provided the ex-convict with the opportunity to work in indigo-planting, representing a key turning point in his life after the military.</data>
+    </edge>
+  </graph>
+</graphml>

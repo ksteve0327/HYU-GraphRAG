@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community 469 - Violet Smith and Her Associated Network</title>
+  <style>
+    :root {
+      --bg: #111827;
+      --panel: #172033;
+      --text: #f8fafc;
+      --muted: #aeb8c9;
+      --edge: rgba(148, 163, 184, 0.42);
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 10%, #243b55 0, #111827 38%, #090c14 100%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      padding: 28px 34px 14px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 44px); }
+    .meta { color: var(--muted); font-size: 14px; }
+    .summary {
+      margin-top: 14px;
+      line-height: 1.55;
+      color: #e5e7eb;
+      max-width: 980px;
+    }
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px 32px;
+    }
+    #graph {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      background: rgba(8, 13, 24, 0.72);
+      box-shadow: 0 18px 70px rgba(0,0,0,0.35);
+    }
+    .edge { stroke: var(--edge); }
+    .node { stroke: rgba(255,255,255,0.72); stroke-width: 1; cursor: grab; }
+    .label {
+      fill: #f8fafc;
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: rgba(8,13,24,0.82);
+      stroke-width: 4px;
+      pointer-events: none;
+    }
+    #tip {
+      position: fixed;
+      display: none;
+      max-width: 380px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(15,23,42,0.96);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.35);
+      font-size: 13px;
+      line-height: 1.45;
+      z-index: 3;
+    }
+    #tip b { display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community 469 - Violet Smith and Her Associated Network</h1>
+    <div class="meta">Level 2 · Community 469 · Original size 8 · Rendered nodes 8 · Rendered edges 7 · Rank 7.00</div>
+    <p class="summary">The community revolves around Violet Smith, a prominent musician embroiled in a precarious situation involving her abduction. Key entities include her husband Cyril Morton, the detective Sherlock Holmes, and various locations that play critical roles in her narrative. Their interconnections highlight a web of intrigue linked to Violet&#x27;s vulnerabilities, her inheritance, and the societal expectations she faces.</p>
+  </header>
+  <main>
+    <svg id="graph" role="img" aria-label="Community graph"></svg>
+  </main>
+  <div id="tip"></div>
+  <script id="graph-data" type="application/json">{"community": 469, "level": 2, "parent": 169, "size": 8, "title": "Violet Smith and Her Associated Network", "summary": "The community revolves around Violet Smith, a prominent musician embroiled in a precarious situation involving her abduction. Key entities include her husband Cyril Morton, the detective Sherlock Holmes, and various locations that play critical roles in her narrative. Their interconnections highlight a web of intrigue linked to Violet's vulnerabilities, her inheritance, and the societal expectations she faces.", "rank": 7.0, "nodes": [{"id": "VIOLET SMITH", "label": "VIOLET SMITH", "type": "PERSON", "degree": 13, "frequency": 3, "description": "Violet Smith is a prominent character depicted in various circumstances that highlight her vulnerability and strength. Initially described as a young and beautiful musician, she captures attention not only for her physical appearance but also for her musical talents. Despite her artistic pursuits, Violet finds herself in a perilous situation, which is underscored by her mention of being abducted while in a dog-cart driven by another individual. This aspect of her story suggests that she is in s..."}, {"id": "CYRIL MORTON", "label": "CYRIL MORTON", "type": "PERSON", "degree": 3, "frequency": 1, "description": "Cyril Morton is the senior partner of Morton & Kennedy, a well-known firm of electricians in Westminster and the husband of Violet Smith."}, {"id": "JAMES SMITH", "label": "JAMES SMITH", "type": "PERSON", "degree": 2, "frequency": 1, "description": "James Smith is Violet Smith's deceased father who conducted the orchestra at the old Imperial Theatre."}, {"id": "PETER", "label": "PETER", "type": "PERSON", "degree": 2, "frequency": 1, "description": "Peter is the groom who drove Violet Smith and was assaulted during her abduction; he is described as insensible but alive."}, {"id": "IMPERIAL THEATRE", "label": "IMPERIAL THEATRE", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "The Imperial Theatre is the place where Violet's father, James Smith, conducted the orchestra before his death."}, {"id": "CHARLINGTON", "label": "CHARLINGTON", "type": "GEO", "degree": 1, "frequency": 3, "description": "Charlington is a significant location referenced in the context of the events surrounding the abduction of Violet Smith. It serves as a geographical point that the client may pass before arriving at their meeting destination. The relevance of Charlington is further underscored by its connection to Miss Violet Smith's case, indicating that it plays a critical role in understanding the circumstances and backdrop of her abduction. This location is integral to the narrative and highlights the route..."}, {"id": "BOWLING ALLEY", "label": "BOWLING ALLEY", "type": "GEO", "degree": 1, "frequency": 1, "description": "The bowling alley is a location where a scream is heard, suggesting a place of urgency and potential danger connected to Violet Smith's situation."}, {"id": "MORTON & KENNEDY", "label": "MORTON & KENNEDY", "type": "ORGANIZATION", "degree": 1, "frequency": 1, "description": "Morton & Kennedy is a renowned electrical company based in Westminster, associated with Cyril Morton."}], "edges": [{"source": "VIOLET SMITH", "target": "CHARLINGTON", "weight": 10.0, "description": "Violet Smith is currently embroiled in a case that is closely linked to Charlington, suggesting significant challenges and troubles that she is facing as a result of this association. The nature of her difficulties appears to be compounded by her geographical proximity to Charlington, which is directly connected to her abduction. This connection indicates that the events surrounding her situation are not isolated but rather rooted in the dynamics of Charlington, making it a pivotal element in u..."}, {"source": "VIOLET SMITH", "target": "CYRIL MORTON", "weight": 9.0, "description": "Violet Smith is married to Cyril Morton, who is a significant figure in her life as her husband and as the senior partner at Morton & Kennedy."}, {"source": "CYRIL MORTON", "target": "MORTON & KENNEDY", "weight": 8.0, "description": "Cyril Morton is the senior partner at Morton & Kennedy, linking him to the organization’s operations and reputation."}, {"source": "JAMES SMITH", "target": "IMPERIAL THEATRE", "weight": 7.0, "description": "James Smith worked as an orchestra conductor at the Imperial Theatre before his death."}, {"source": "VIOLET SMITH", "target": "JAMES SMITH", "weight": 7.0, "description": "Violet is the daughter of James Smith, highlighting the personal connection to her father's legacy and struggles."}, {"source": "PETER", "target": "VIOLET SMITH", "weight": 7.0, "description": "Peter was driving the dog-cart that Violet Smith was last seen in before her abduction"}, {"source": "VIOLET SMITH", "target": "BOWLING ALLEY", "weight": 1.0, "description": "Violet's situation escalates to a location near the bowling alley where a scream is heard, indicating immediate danger"}]}</script>
+  <script>
+    const data = JSON.parse(document.getElementById("graph-data").textContent);
+    const svg = document.getElementById("graph");
+    const tip = document.getElementById("tip");
+    const width = svg.clientWidth || 1100;
+    const height = svg.clientHeight || 760;
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+    const palette = {
+      PERSON: "#f59e0b",
+      ORGANIZATION: "#38bdf8",
+      GEO: "#34d399",
+      EVENT: "#f472b6",
+      LOCATION: "#34d399",
+    };
+    const colorFor = type => palette[type] || "#c4b5fd";
+    const radiusFor = node => Math.max(5, Math.min(22, 5 + Math.sqrt(node.degree + node.frequency)));
+
+    const nodes = data.nodes.map((node, index) => ({
+      ...node,
+      x: width / 2 + Math.cos(index) * 180,
+      y: height / 2 + Math.sin(index) * 180,
+      vx: 0,
+      vy: 0,
+      r: radiusFor(node),
+    }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const edges = data.edges
+      .map(edge => ({...edge, sourceNode: nodeById.get(edge.source), targetNode: nodeById.get(edge.target)}))
+      .filter(edge => edge.sourceNode && edge.targetNode);
+
+    const edgeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const nodeLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const labelLayer = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    svg.append(edgeLayer, nodeLayer, labelLayer);
+
+    const edgeEls = edges.map(edge => {
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.classList.add("edge");
+      line.setAttribute("stroke-width", String(Math.max(0.8, Math.min(5, Math.sqrt(edge.weight)))));
+      edgeLayer.appendChild(line);
+      return line;
+    });
+
+    const nodeEls = nodes.map(node => {
+      const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      circle.classList.add("node");
+      circle.setAttribute("r", node.r);
+      circle.setAttribute("fill", colorFor(node.type));
+      circle.addEventListener("mousemove", event => showTip(event, node));
+      circle.addEventListener("mouseleave", hideTip);
+      nodeLayer.appendChild(circle);
+      return circle;
+    });
+
+    const labelEls = nodes.map(node => {
+      const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      text.classList.add("label");
+      text.textContent = node.label.length > 28 ? node.label.slice(0, 27) + "..." : node.label;
+      labelLayer.appendChild(text);
+      return text;
+    });
+
+    function showTip(event, node) {
+      tip.style.display = "block";
+      tip.style.left = `${event.clientX + 14}px`;
+      tip.style.top = `${event.clientY + 14}px`;
+      tip.innerHTML = `<b>${escapeHtml(node.label)}</b>${escapeHtml(node.type)} · degree ${node.degree} · frequency ${node.frequency}<br>${escapeHtml(node.description)}`;
+    }
+    function hideTip() { tip.style.display = "none"; }
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[char]));
+    }
+
+    function tick() {
+      for (const edge of edges) {
+        const dx = edge.targetNode.x - edge.sourceNode.x;
+        const dy = edge.targetNode.y - edge.sourceNode.y;
+        const distance = Math.sqrt(dx * dx + dy * dy) || 1;
+        const force = (distance - 115) * 0.004;
+        const fx = dx / distance * force;
+        const fy = dy / distance * force;
+        edge.sourceNode.vx += fx;
+        edge.sourceNode.vy += fy;
+        edge.targetNode.vx -= fx;
+        edge.targetNode.vy -= fy;
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const distanceSq = Math.max(50, dx * dx + dy * dy);
+          const distance = Math.sqrt(distanceSq);
+          const force = 120 / distanceSq;
+          const fx = dx / distance * force;
+          const fy = dy / distance * force;
+          a.vx -= fx; a.vy -= fy;
+          b.vx += fx; b.vy += fy;
+        }
+      }
+      for (const node of nodes) {
+        node.vx += (width / 2 - node.x) * 0.0008;
+        node.vy += (height / 2 - node.y) * 0.0008;
+        node.vx *= 0.86;
+        node.vy *= 0.86;
+        node.x = Math.max(node.r + 4, Math.min(width - node.r - 4, node.x + node.vx));
+        node.y = Math.max(node.r + 4, Math.min(height - node.r - 4, node.y + node.vy));
+      }
+    }
+
+    function render() {
+      edges.forEach((edge, index) => {
+        const line = edgeEls[index];
+        line.setAttribute("x1", edge.sourceNode.x);
+        line.setAttribute("y1", edge.sourceNode.y);
+        line.setAttribute("x2", edge.targetNode.x);
+        line.setAttribute("y2", edge.targetNode.y);
+      });
+      nodes.forEach((node, index) => {
+        nodeEls[index].setAttribute("cx", node.x);
+        nodeEls[index].setAttribute("cy", node.y);
+        labelEls[index].setAttribute("x", node.x + node.r + 3);
+        labelEls[index].setAttribute("y", node.y + 4);
+      });
+    }
+
+    let frames = 0;
+    function animate() {
+      for (let i = 0; i < 4; i++) tick();
+      render();
+      frames += 1;
+      if (frames < 420) requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>

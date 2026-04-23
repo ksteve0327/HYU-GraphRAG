@@ -1,0 +1,105 @@
+{
+  "community": 112,
+  "level": 1,
+  "parent": 7,
+  "size": 7,
+  "title": "Captain Croker's Dilemma and the Community of Sydenham",
+  "summary": "This community revolves around the complex relationships between Captain Croker, Mary Fraser, the villain who abuses her, and the notable location of Sydenham, which is tied to criminal events and maritime activities. The interconnected narratives highlight themes of protection, moral dilemmas, and the implications of past actions on individuals' lives.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "CAPTAIN CROKER",
+      "label": "CAPTAIN CROKER",
+      "type": "PERSON",
+      "degree": 8,
+      "frequency": 3,
+      "description": "Captain Croker is characterized as a tall young man and a sailor who finds himself in a troubling emotional state. He is portrayed as a complex figure, seeking to articulate the events that led him to a critical juncture in his life to the famed detective Sherlock Holmes. In the narrative, Captain Croker serves not only as a sailor but also as a prisoner who is grappling with the significant legal and moral implications of his actions. \n\nCentral to his story is the incident in which he killed a..."
+    },
+    {
+      "id": "VILLAIN",
+      "label": "VILLAIN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The villain is an abusive person who mistreats Mary and is involved in the confrontations described in the narrative."
+    },
+    {
+      "id": "ADELAIDE-SOUTHAMPTON LINE",
+      "label": "ADELAIDE-SOUTHAMPTON LINE",
+      "type": "ORGANIZATION",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The Adelaide-Southampton line is a shipping company that connects Australia with England."
+    },
+    {
+      "id": "SYDENHAM",
+      "label": "SYDENHAM",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "Sydenham is a notable location associated with several significant events. It is recognized for being the site of a previous burglary committed by the Randalls, which adds to its notoriety in local crime history. Additionally, Sydenham was the scene of another burglary that occurred weeks prior to a notable incident at Abbey Grange, further highlighting its connection to criminal activities.\n\nBeyond its association with crime, Sydenham also has personal significance for individuals connected to..."
+    },
+    {
+      "id": "MISS FRASER",
+      "label": "MISS FRASER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Miss Fraser is a character who traveled from Adelaide and was listed on a passenger manifest of a ship."
+    },
+    {
+      "id": "ROCK OF GIBRALTAR",
+      "label": "ROCK OF GIBRALTAR",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Rock of Gibraltar is the name of a ship that was a part of the Adelaide-Southampton line and had effectively returned to port in June of '95."
+    },
+    {
+      "id": "MARY FRASER",
+      "label": "MARY FRASER",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Mary Fraser is a character loved by Captain Croker, whom he feels protective of and is deeply impacted by her life decisions."
+    }
+  ],
+  "edges": [
+    {
+      "source": "CAPTAIN CROKER",
+      "target": "ROCK OF GIBRALTAR",
+      "weight": 10.0,
+      "description": "Captain Croker met Mary Fraser on the Rock of Gibraltar, where he began to love her"
+    },
+    {
+      "source": "CAPTAIN CROKER",
+      "target": "VILLAIN",
+      "weight": 10.0,
+      "description": "Captain Croker kills the villain to protect Mary from further harm"
+    },
+    {
+      "source": "CAPTAIN CROKER",
+      "target": "MARY FRASER",
+      "weight": 8.0,
+      "description": "Captain Croker has deep feelings for Mary Fraser and expresses a desire to protect her from trouble"
+    },
+    {
+      "source": "ROCK OF GIBRALTAR",
+      "target": "ADELAIDE-SOUTHAMPTON LINE",
+      "weight": 6.0,
+      "description": "The Rock of Gibraltar is a significant ship belonging to the Adelaide-Southampton line, having made a voyage back to its home port"
+    },
+    {
+      "source": "MISS FRASER",
+      "target": "ADELAIDE-SOUTHAMPTON LINE",
+      "weight": 4.0,
+      "description": "Miss Fraser's journey is related to the operations of the Adelaide-Southampton line, as she traveled on one of their ships"
+    },
+    {
+      "source": "CAPTAIN CROKER",
+      "target": "SYDENHAM",
+      "weight": 1.0,
+      "description": "Captain Croker stayed in Sydenham while waiting for his new ship"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "community": 71,
+  "level": 1,
+  "parent": 1,
+  "size": 2,
+  "title": "Talc Shelf and Sitting-Room Lamp Investigation",
+  "summary": "This report focuses on two key entities, the Talc Shelf and the Sitting-Room Lamp, which are interconnected through their role in an investigation concerning potential exposure to poisonous substances. The relationship between these entities highlights the significance of their components in determining the source of toxins.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "SITTING-ROOM LAMP",
+      "label": "SITTING-ROOM LAMP",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The sitting-room lamp is a critical piece of evidence in the investigation, as it may produce poisonous fumes based on its usage and type of oil."
+    },
+    {
+      "id": "TALC SHELF",
+      "label": "TALC SHELF",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The talc shelf is part of the lamp in the Tregennis room that may collect ashes and remains of burned substances related to poison."
+    }
+  ],
+  "edges": [
+    {
+      "source": "TALC SHELF",
+      "target": "SITTING-ROOM LAMP",
+      "weight": 6.0,
+      "description": "The talc shelf is a component of the sitting-room lamp where evidence of nicotine-related toxins was detected"
+    }
+  ]
+}

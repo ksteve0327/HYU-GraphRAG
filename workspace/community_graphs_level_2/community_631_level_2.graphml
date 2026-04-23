@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HORSHAM">
+      <data key="d0">HORSHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">7</data>
+      <data key="d4">Horsham is a significant location in England, particularly noted in the context of a narrative surrounding various characters and events. It is a town situated near Lamberley in Sussex, which provides geographical context relevant to the developments in the story. Among the important figures associated with Horsham is John Openshaw, who resides there and was described as having lived happily until recent troubling events disrupted his peace. 
+
+Horsham is also linked to Elias Openshaw, who took ...</data>
+    </node>
+    <node id="ELIAS OPENSHAW">
+      <data key="d0">ELIAS OPENSHAW</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Elias Openshaw is John's uncle who emigrated to America and became a planter in Florida before returning to England.</data>
+    </node>
+    <node id="FLORIDA">
+      <data key="d0">FLORIDA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Florida is a U.S. state where Elias Openshaw became a planter.</data>
+    </node>
+    <node id="JACKSON'S ARMY">
+      <data key="d0">JACKSON'S ARMY</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jackson's army was a military force during the American Civil War where Elias Openshaw served.</data>
+    </node>
+    <node id="HOOD">
+      <data key="d0">HOOD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hood was a Confederate general during the American Civil War who commanded Elias Openshaw in battle.</data>
+    </node>
+    <edge source="HORSHAM" target="ELIAS OPENSHAW">
+      <data key="d5">6.0</data>
+      <data key="d6">Elias Openshaw returned to England and purchased an estate in Horsham</data>
+    </edge>
+    <edge source="ELIAS OPENSHAW" target="JACKSON'S ARMY">
+      <data key="d5">7.0</data>
+      <data key="d6">Elias Openshaw served in Jackson's army, showcasing his involvement in the American Civil War</data>
+    </edge>
+    <edge source="ELIAS OPENSHAW" target="FLORIDA">
+      <data key="d5">5.0</data>
+      <data key="d6">Elias Openshaw emigrated to Florida and became a planter</data>
+    </edge>
+    <edge source="ELIAS OPENSHAW" target="HOOD">
+      <data key="d5">1.0</data>
+      <data key="d6">Elias Openshaw served under General Hood during the American Civil War</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="DR. MORTIMER">
+      <data key="d0">DR. MORTIMER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">28</data>
+      <data key="d3">24</data>
+      <data key="d4">Dr. Mortimer is a prominent character in the narrative surrounding the mysterious events at Baskerville Hall, assisting Mr. Holmes and Sir Henry Baskerville in their investigation. He is introduced as a learned man and a local physician in Grimpen, Dartmoor, who was previously a house-surgeon at Charing Cross Hospital. Dr. Mortimer has a close relationship with the Baskerville family, having been a friend and medical attendant to Sir Charles Baskerville. His medical insight is invaluable, provi...</data>
+    </node>
+    <node id="LONG DOWN">
+      <data key="d0">LONG DOWN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Long Down is a significant archaeological site where Dr. Mortimer is conducting excavations of a prehistoric barrow. This location has garnered attention due to the discovery of Neolithic remains, which hold considerable importance in understanding the historical context and events surrounding the area. The excavations being carried out by Dr. Mortimer aim to uncover valuable insights about the prehistoric era, making Long Down a key site for both research and historical relevance.</data>
+    </node>
+    <node id="FOULMIRE">
+      <data key="d0">FOULMIRE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Foulmire is a moorland farmhouse situated in the vicinity of significant investigation activities. This farmhouse is characterized by its rugged location along a rough moorland track, which serves as a route for Dr. Mortimer as he travels to the nearby Baskerville Hall. The farmhouse's setting within the moorland contributes to its distinctive rural appeal, situated amidst the dramatic landscape that is typical of the region. This location not only provides a backdrop for investigations but als...</data>
+    </node>
+    <node id="JACKSON PRIZE">
+      <data key="d0">JACKSON PRIZE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Jackson Prize is an award for Comparative Pathology won by Dr. Mortimer for his essay.</data>
+    </node>
+    <node id="SOME FREAKS OF ATAVISM">
+      <data key="d0">SOME FREAKS OF ATAVISM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Some Freaks of Atavism is an essay authored by Dr. Mortimer published in the Lancet in 1882.</data>
+    </node>
+    <node id="DO WE PROGRESS?">
+      <data key="d0">DO WE PROGRESS?</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Do We Progress? is an essay authored by Dr. Mortimer published in the Journal of Psychology in March 1883.</data>
+    </node>
+    <node id="NEOLITHIC SKULL">
+      <data key="d0">NEOLITHIC SKULL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Neolithic skull is an ancient artifact discovered by Dr. Mortimer during his excavation at Long Down.</data>
+    </node>
+    <edge source="DR. MORTIMER" target="LONG DOWN">
+      <data key="d5">8.0</data>
+      <data key="d6">Dr. Mortimer is excavating a barrow located at Long Down, leading to his discovery of a prehistoric skull</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="NEOLITHIC SKULL">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Mortimer discovered the Neolithic skull during his excavation, which brings him great joy</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="FOULMIRE">
+      <data key="d5">6.0</data>
+      <data key="d6">Dr. Mortimer drives through the rough moorland track leading to Foulmire, indicating proximity and connection.</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="JACKSON PRIZE">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Mortimer has won the Jackson Prize for Comparative Pathology</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="SOME FREAKS OF ATAVISM">
+      <data key="d5">5.0</data>
+      <data key="d6">Dr. Mortimer authored the essay titled Some Freaks of Atavism</data>
+    </edge>
+    <edge source="DR. MORTIMER" target="DO WE PROGRESS?">
+      <data key="d5">1.0</data>
+      <data key="d6">Dr. Mortimer authored the essay titled Do We Progress?</data>
+    </edge>
+  </graph>
+</graphml>

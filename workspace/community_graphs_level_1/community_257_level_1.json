@@ -1,0 +1,63 @@
+{
+  "community": 257,
+  "level": 1,
+  "parent": 29,
+  "size": 4,
+  "title": "Murder Investigation Community: Evidence Insights",
+  "summary": "This report outlines the critical entities involved in a murder investigation, featuring evidence such as a blood stain, the suspect Young McFarlane, and important objects like a hat. These entities are interlinked through a series of relationships that highlight their roles in the investigation process.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "YOUNG MCFARLANE",
+      "label": "YOUNG MCFARLANE",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Young McFarlane is a suspect in a case under investigation, believed to have left a thumbprint at the crime scene."
+    },
+    {
+      "id": "BLOOD STAIN",
+      "label": "BLOOD STAIN",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The blood stain is a critical piece of evidence that Holmes examines, indicating violent events associated with the murder case."
+    },
+    {
+      "id": "HAT",
+      "label": "HAT",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The examination of the hat serves as an event where Holmes deduces various aspects of the unknown gentleman's life and character based on its condition and attributes."
+    },
+    {
+      "id": "WALL",
+      "label": "WALL",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The wall is the location where the blood stain was discovered, playing a significant role in the evidence presented in the investigation"
+    }
+  ],
+  "edges": [
+    {
+      "source": "YOUNG MCFARLANE",
+      "target": "BLOOD STAIN",
+      "weight": 8.0,
+      "description": "The blood stain is connected to Young McFarlane as it contains his thumbprint, suggesting his presence at the crime scene"
+    },
+    {
+      "source": "BLOOD STAIN",
+      "target": "WALL",
+      "weight": 7.0,
+      "description": "The blood stain found on the wall is the indicator of the crime scene that is under investigation"
+    },
+    {
+      "source": "YOUNG MCFARLANE",
+      "target": "HAT",
+      "weight": 1.0,
+      "description": "Young McFarlane's interaction with the hat led to the imprint found on the wall, connecting him to the crime"
+    }
+  ]
+}

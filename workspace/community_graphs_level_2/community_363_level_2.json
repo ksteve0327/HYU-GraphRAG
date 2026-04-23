@@ -1,0 +1,91 @@
+{
+  "community": 363,
+  "level": 2,
+  "parent": 100,
+  "size": 6,
+  "title": "The Uprising Aboard the Ship",
+  "summary": "This community centers around the conflict aboard a ship involving the crew, the captain, and the events surrounding a pivotal uprising. The crew, led by Wilson, conspired against the captain, resulting in a fatal confrontation within the cabin, which has broader implications based on its hierarchical structure and the use of weapons.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "THE CREW",
+      "label": "THE CREW",
+      "type": "ORGANIZATION",
+      "degree": 8,
+      "frequency": 1,
+      "description": "The crew aboard the ship were a set of ruffians specially picked for the job, and they were involved in the conspiracy."
+    },
+    {
+      "id": "THE CABIN",
+      "label": "THE CABIN",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The captain's cabin is where the final confrontation occurred leading to the captain's death."
+    },
+    {
+      "id": "LIEUTENANT MARTIN",
+      "label": "LIEUTENANT MARTIN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lieutenant Martin is one of the soldiers present during the uprising aboard the ship."
+    },
+    {
+      "id": "THE CAPTAIN",
+      "label": "THE CAPTAIN",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The captain of the ship was one of the individuals who opposed the conspiracy but ultimately fell victim to it."
+    },
+    {
+      "id": "THE STATE-ROOM",
+      "label": "THE STATE-ROOM",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The state-room is the area adjacent to the captain's cabin where the prisoners gathered after taking control of the ship."
+    },
+    {
+      "id": "MUSKETS",
+      "label": "MUSKETS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The muskets were used during the uprising, representing a critical moment of conflict when the crew took action against the soldiers."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE CABIN",
+      "target": "THE CREW",
+      "weight": 9.0,
+      "description": "The cabin is where the final confrontation happened, resulting in the captain's death at the hands of the crew."
+    },
+    {
+      "source": "THE CAPTAIN",
+      "target": "THE CREW",
+      "weight": 7.0,
+      "description": "The captain is in direct opposition to the crew's uprising, representing authority against rebellion."
+    },
+    {
+      "source": "MUSKETS",
+      "target": "THE CREW",
+      "weight": 7.0,
+      "description": "The crew used muskets in their uprising against the captain and the soldiers."
+    },
+    {
+      "source": "THE STATE-ROOM",
+      "target": "THE CABIN",
+      "weight": 4.0,
+      "description": "The state-room is adjacent to the captain's cabin where significant events occurred during the uprising."
+    },
+    {
+      "source": "LIEUTENANT MARTIN",
+      "target": "THE CREW",
+      "weight": 3.0,
+      "description": "Lieutenant Martin is one of the soldiers facing off against the crew during the uprising, indicating a conflict relationship."
+    }
+  ]
+}

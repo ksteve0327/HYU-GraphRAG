@@ -1,0 +1,77 @@
+{
+  "community": 349,
+  "level": 2,
+  "parent": 87,
+  "size": 5,
+  "title": "Mrs. Warren and the London Enigma",
+  "summary": "The community is centered around Mrs. Warren, a landlady who enlists the help of Sherlock Holmes to investigate her lodger's suspicious behavior. Key entities include the British Museum, which contains relevant information, the Daily Gazette, which provides daily news and clues, and the Agony Columns that may hold vital insights. Their interconnected roles create a complex narrative of mystery and investigation within London's cultural backdrop.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MRS. WARREN",
+      "label": "MRS. WARREN",
+      "type": "PERSON",
+      "degree": 10,
+      "frequency": 5,
+      "description": "Mrs. Warren is a landlady who plays a key role in a mystery involving one of her lodgers. She initially seeks assistance from the famous detective Sherlock Holmes concerning her lodger's suspicious behavior. Despite her role as a landlady who provides food, Mrs. Warren is largely unaware of the full extent of her lodger's situation and activities. \n\nThroughout her interactions, she supplies valuable information to Holmes and his companion, Dr. Watson, regarding her lodger's unusual habits. Her ..."
+    },
+    {
+      "id": "BRITISH MUSEUM",
+      "label": "BRITISH MUSEUM",
+      "type": "GEO",
+      "degree": 7,
+      "frequency": 2,
+      "description": "The British Museum is a renowned historical and cultural institution located in London. Positioned near Montague Street, a notable reference point in literature where Sherlock Holmes had his fictional rooms, the museum is also in close proximity to Mrs. Warren's house, another significant location in cultural narratives. As one of the world's oldest and most comprehensive museums, the British Museum houses a vast collection of art and antiquities, reflecting the rich history of civilizations ac..."
+    },
+    {
+      "id": "DAILY GAZETTE",
+      "label": "DAILY GAZETTE",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 2,
+      "description": "The Daily Gazette is a significant newspaper featured in the narrative, particularly requested by a new lodger who wishes to receive it every morning. This detail underscores its relevance within the story, suggesting that the Daily Gazette plays a role in the daily routine or activities of the lodger. \n\nFurthermore, the Daily Gazette serves as the source from which agony columns are extracted, indicating its function as a communication channel for a character known as G. This connection to the..."
+    },
+    {
+      "id": "AGONY COLUMNS",
+      "label": "AGONY COLUMNS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Agony columns are the sections in newspapers where individuals seek help or express personal situations, relevant to the mysterious communication tied to Mr. Warren's case."
+    },
+    {
+      "id": "GREAT ORME STREET",
+      "label": "GREAT ORME STREET",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Great Orme Street is the location of Mrs. Warren's house, described as a high, thin, yellow-brick edifice."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MRS. WARREN",
+      "target": "DAILY GAZETTE",
+      "weight": 5.0,
+      "description": "Mrs. Warren is concerned with the contents of the Daily Gazette for information regarding her lodger, making the newspaper significant to her situation"
+    },
+    {
+      "source": "GREAT ORME STREET",
+      "target": "BRITISH MUSEUM",
+      "weight": 5.0,
+      "description": "Great Orme Street is described as being in proximity to the British Museum"
+    },
+    {
+      "source": "MRS. WARREN",
+      "target": "BRITISH MUSEUM",
+      "weight": 4.0,
+      "description": "Mrs. Warren's house is located near the British Museum, which is relevant to the investigation"
+    },
+    {
+      "source": "AGONY COLUMNS",
+      "target": "MRS. WARREN",
+      "weight": 1.0,
+      "description": "Mrs. Warren's investigation into her lodger may involve referencing the agony columns for clues"
+    }
+  ]
+}

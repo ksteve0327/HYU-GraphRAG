@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TOLLER">
+      <data key="d0">TOLLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Toller is a rough man characterized by his grizzled hair and whiskers, working as a servant in the household of Mr. Rucastle. His demeanor suggests a ruggedness that aligns with his role as a servant. In addition to his physical appearance, Toller displays a level of concern regarding the situation involving Mr. Rucastle and a dog, indicating that he is not only attentive to the household's dynamics but also aware of potential issues that may arise within it. His dual attributes of being a roug...</data>
+    </node>
+    <node id="MRS. TOLLER">
+      <data key="d0">MRS. TOLLER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Mrs. Toller is a character associated with the Copper Beeches, a location that may be linked to a kidnapping incident. She claims to possess important information concerning Miss Alice and her circumstances, suggesting that she plays a crucial role in unraveling the mystery surrounding this situation. Furthermore, Mrs. Toller offers insights about Mr. Rucastle, characterizing him as a kind-spoken gentleman, which adds complexity to her involvement and perspective on the individuals tied to the ...</data>
+    </node>
+    <node id="CARLO">
+      <data key="d0">CARLO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Carlo is a spaniel belonging to Mr. Ferguson, who is suffering from a sort of paralysis.</data>
+    </node>
+    <edge source="TOLLER" target="MRS. TOLLER">
+      <data key="d5">11.0</data>
+      <data key="d6">Mrs. Toller and Toller are a married couple, both deeply involved in the events concerning Mr. Rucastle and a dog at the Copper Beeches. Their familial bond underscores their shared concerns and stakes in the situation, highlighting the dynamics and challenges they face as they navigate this troubling matter together. Mrs. Toller plays a significant role alongside her husband, Toller, as they address the complexities that arise from the scenario involving Mr. Rucastle. Together, they reflect a ...</data>
+    </edge>
+    <edge source="TOLLER" target="CARLO">
+      <data key="d5">6.0</data>
+      <data key="d6">Toller is the only person who can control Carlo, highlighting the unique relationship between a person and the dog</data>
+    </edge>
+  </graph>
+</graphml>

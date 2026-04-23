@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GODFREY">
+      <data key="d0">GODFREY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">22</data>
+      <data key="d3">7</data>
+      <data key="d4">Godfrey is a multifaceted character central to the narrative involving an inquiry connected to a patient and Colonel Emsworth. He is depicted as a young man of significant background and character, having served in the army and sustained injuries during battle, which eventually led to his hospitalization in a leper facility after he fainted due to his wounds. This ordeal apparently affected him deeply, as he is later found in a state of frenzy upon learning distressing news about a girl's suffe...</data>
+    </node>
+    <node id="TUXBURY OLD HALL">
+      <data key="d0">TUXBURY OLD HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Tuxbury Old Hall is an old house with a mixture of architectural styles, located in Tuxbury, and serves as the residence of Godfrey's family.</data>
+    </node>
+    <node id="MR. DODD">
+      <data key="d0">MR. DODD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Dodd is a client who seeks to meet Godfrey and is portrayed as firm in his intentions.</data>
+    </node>
+    <node id="GODFREY'S MOTHER">
+      <data key="d0">GODFREY'S MOTHER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Godfrey's mother is described as a gentle woman, likened to a white mouse, and is a kind figure in his life, contrasting with the Colonel.</data>
+    </node>
+    <node id="DIAMOND HILL">
+      <data key="d0">DIAMOND HILL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Diamond Hill is the location of an action where Godfrey was injured during battle.</data>
+    </node>
+    <node id="SPECTATOR">
+      <data key="d0">SPECTATOR</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Spectator is a publication that could have been read by one of the men observed in the lodge, suggesting a link to current affairs or opinions.</data>
+    </node>
+    <node id="JIMMIE">
+      <data key="d0">JIMMIE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+      <data key="d4">Jimmie is a character who demonstrates a deep concern for Godfrey's well-being, as evidenced by his visit to Godfrey after seeing him at night. This indicates that Jimmie is attentive and caring towards Godfrey, highlighting a sense of friendship or camaraderie between them. Additionally, it is revealed that Jimmie is also another name used by Godfrey, suggesting an intimate and familiar relationship with the other characters involved. This dual identity may imply that Jimmie exists not only as...</data>
+    </node>
+    <node id="SIMSPON">
+      <data key="d0">SIMSPON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Simpson, nicknamed Baldy, is a soldier who fought alongside Godfrey and was killed in battle.</data>
+    </node>
+    <node id="BUFFELSSPRUIT">
+      <data key="d0">BUFFELSSPRUIT</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Buffelsspruit is the location outside Pretoria where Godfrey was injured in battle.</data>
+    </node>
+    <edge source="GODFREY" target="JIMMIE">
+      <data key="d5">15.0</data>
+      <data key="d6">Godfrey and Jimmie share a relationship characterized by a long-standing acquaintance marked by personal history and camaraderie. In their recent interaction, Jimmie displays concern for Godfrey's well-being, particularly after noticing an injury that Godfrey has sustained. This check-in reflects the depth of their friendship, as Jimmie reaches out to ensure that Godfrey is coping well following their prior encounter. The exchange between them highlights a sense of care and support, indicative ...</data>
+    </edge>
+    <edge source="GODFREY" target="BUFFELSSPRUIT">
+      <data key="d5">8.0</data>
+      <data key="d6">Godfrey was injured during a fight at Buffelsspruit in the battle</data>
+    </edge>
+    <edge source="GODFREY" target="GODFREY'S MOTHER">
+      <data key="d5">7.0</data>
+      <data key="d6">Godfrey has a fond connection with his mother, who he cares for deeply, being kind and gentle toward him.</data>
+    </edge>
+    <edge source="GODFREY" target="TUXBURY OLD HALL">
+      <data key="d5">6.0</data>
+      <data key="d6">Godfrey is associated with Tuxbury Old Hall as it is his family's residence.</data>
+    </edge>
+    <edge source="GODFREY" target="DIAMOND HILL">
+      <data key="d5">6.0</data>
+      <data key="d6">Godfrey was wounded near Diamond Hill while serving in the army, directly linking him to this geographical location.</data>
+    </edge>
+    <edge source="GODFREY" target="SIMSPON">
+      <data key="d5">6.0</data>
+      <data key="d6">Simpson fought alongside Godfrey but was killed during the battle, related through their shared military experience</data>
+    </edge>
+    <edge source="GODFREY" target="MR. DODD">
+      <data key="d5">5.0</data>
+      <data key="d6">Mr. Dodd's desire to see Godfrey indicates a personal stake in the interactions and the unfolding drama.</data>
+    </edge>
+    <edge source="GODFREY" target="SPECTATOR">
+      <data key="d5">3.0</data>
+      <data key="d6">Godfrey may read the Spectator while in the lodge, indicating his engagement with current events</data>
+    </edge>
+  </graph>
+</graphml>

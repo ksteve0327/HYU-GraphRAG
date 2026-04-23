@@ -1,0 +1,77 @@
+{
+  "community": 510,
+  "level": 2,
+  "parent": 194,
+  "size": 5,
+  "title": "Vermissa Herald Community Insights",
+  "summary": "The community surrounding the Vermissa Herald involves significant events linked to an attack on an editor, meeting at the Union Bar, and media coverage from the Daily Herald. The interconnected relationships among various entities illustrate a tense environment marked by violent encounters and its subsequent reporting.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "VERMISSA HERALD",
+      "label": "VERMISSA HERALD",
+      "type": "ORGANIZATION",
+      "degree": 6,
+      "frequency": 1,
+      "description": "The Vermissa Herald is a newspaper office where an editor was attacked during the events described."
+    },
+    {
+      "id": "UNION BAR",
+      "label": "UNION BAR",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Union Bar is a location where Baldwin and others gather before executing their plan."
+    },
+    {
+      "id": "DAILY HERALD",
+      "label": "DAILY HERALD",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Daily Herald publishes news that includes the report of the attack on the editor of the Vermissa Herald."
+    },
+    {
+      "id": "COLD NIGHT",
+      "label": "COLD NIGHT",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A bitterly cold night when the events at the Vermissa Herald occurred, including the attack on the editor."
+    },
+    {
+      "id": "ARTHUR WILLABY",
+      "label": "ARTHUR WILLABY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Arthur Willaby is a character who was present during the encounter at the Vermissa Herald office."
+    }
+  ],
+  "edges": [
+    {
+      "source": "UNION BAR",
+      "target": "VERMISSA HERALD",
+      "weight": 4.0,
+      "description": "The Union Bar was where Ted Baldwin and others met before they attacked the Vermissa Herald."
+    },
+    {
+      "source": "ARTHUR WILLABY",
+      "target": "VERMISSA HERALD",
+      "weight": 3.0,
+      "description": "Arthur Willaby was present during the tumultuous events at the Vermissa Herald."
+    },
+    {
+      "source": "DAILY HERALD",
+      "target": "VERMISSA HERALD",
+      "weight": 1.0,
+      "description": "The Daily Herald reported the incident that took place at the Vermissa Herald."
+    },
+    {
+      "source": "COLD NIGHT",
+      "target": "VERMISSA HERALD",
+      "weight": 1.0,
+      "description": "The attack on the Vermissa Herald occurred on a cold night, influencing the atmosphere and urgency of the events."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="REUBEN HAYES">
+      <data key="d0">REUBEN HAYES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Reuben Hayes is a multifaceted individual with a complex background, who has recently gained notoriety due to his involvement in a crime. He has been arrested in connection with a kidnapping plot, highlighting a significant turn in his life and character. This criminal association paints a picture of Hayes as someone engaged in serious wrongdoing, raising questions about his motivations and past decisions.
+
+In addition to his criminal involvement, Reuben Hayes serves as the landlord associated ...</data>
+    </node>
+    <node id="HOLDERNESSE HALL">
+      <data key="d0">HOLDERNESSE HALL</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+      <data key="d4">Holdernesse Hall is a notable stately structure that serves as the residence of the Duke of Holdernesse. Positioned not far from the Priory School, it is significant both as a residence and as a location tied to local history and legends. 
+
+The hall has also gained historical interest due to an intriguing incident where shoes were reportedly discovered in the moat surrounding the estate. These artifacts are believed to have been used by marauding Barons, which contributes to the site's mystique...</data>
+    </node>
+    <node id="DOOK">
+      <data key="d0">DOOK</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Dook is a young lord whose lost son Holmes and Watson are trying to find.</data>
+    </node>
+    <node id="MIDDLE AGES">
+      <data key="d0">MIDDLE AGES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Middle Ages is referred to as the historical period from which the marauding Barons of Holdernesse are said to originate.</data>
+    </node>
+    <edge source="REUBEN HAYES" target="HOLDERNESSE HALL">
+      <data key="d5">7.0</data>
+      <data key="d6">Reuben Hayes offers assistance to Holmes for delivering news to the Dook at Holdernesse Hall</data>
+    </edge>
+    <edge source="REUBEN HAYES" target="DOOK">
+      <data key="d5">7.0</data>
+      <data key="d6">Reuben Hayes has a past with the Dook, as he was sacked by him</data>
+    </edge>
+    <edge source="HOLDERNESSE HALL" target="DOOK">
+      <data key="d5">8.0</data>
+      <data key="d6">The Dook lives in Holdernesse Hall, and Holmes is bringing news related to him there</data>
+    </edge>
+    <edge source="HOLDERNESSE HALL" target="MIDDLE AGES">
+      <data key="d5">1.0</data>
+      <data key="d6">Holdernesse Hall is associated with the marauding Barons from the Middle Ages, linked through the historical context of the shoes found in the moat.</data>
+    </edge>
+  </graph>
+</graphml>

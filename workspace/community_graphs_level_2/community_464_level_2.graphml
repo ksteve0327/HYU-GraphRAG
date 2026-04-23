@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="PATRICK CAIRNS">
+      <data key="d0">PATRICK CAIRNS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">Patrick Cairns is a seasoned harpooner known for his remarkable appearance and extensive maritime experience. He was part of the crew of the Sea Unicorn in 1883, a significant year in his career, contributing to the ship's whaling expeditions. Over the years, Cairns undertook a total of twenty-six voyages, showcasing not only his expertise in the field but also his dedication to the demanding lifestyle of a seaman. 
+
+In addition to his impressive experience, Cairns is linked to Peter Carey, sug...</data>
+    </node>
+    <node id="YOUNG NELIGAN">
+      <data key="d0">YOUNG NELIGAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">Young Neligan is a character whose release is desired in the narrative.</data>
+    </node>
+    <edge source="PATRICK CAIRNS" target="YOUNG NELIGAN">
+      <data key="d5">4.0</data>
+      <data key="d6">Young Neligan's release is urged by Holmes, indicating a connection to Patrick Cairns's circumstances</data>
+    </edge>
+  </graph>
+</graphml>

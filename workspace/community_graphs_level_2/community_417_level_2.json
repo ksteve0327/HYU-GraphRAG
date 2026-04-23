@@ -1,0 +1,91 @@
+{
+  "community": 417,
+  "level": 2,
+  "parent": 132,
+  "size": 6,
+  "title": "Flora Millar and the St. Simon Family Dynamics",
+  "summary": "The community encompasses key figures surrounding Flora Millar, who has become a focal point due to her controversial behavior and connections to Lord Robert St. Simon and Lady St. Simon's mysterious disappearance. Relationships between the entities indicate underlying tensions and emotional complexities that could influence ongoing investigations.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "LORD ROBERT ST. SIMON",
+      "label": "LORD ROBERT ST. SIMON",
+      "type": "PERSON",
+      "degree": 7,
+      "frequency": 1,
+      "description": "Lord Robert St. Simon is the bridegroom who is mentioned throughout the text."
+    },
+    {
+      "id": "FLORA MILLAR",
+      "label": "FLORA MILLAR",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 3,
+      "description": "Flora Millar is a notable figure who has recently garnered attention due to several troubling incidents surrounding her, particularly at a wedding event where she caused a significant disturbance that led to her arrest. Her behavior at this occasion has raised questions about her character and complicity in other more serious matters.\n\nIn addition to her disruptive actions, Flora Millar has also been implicated in the mysterious disappearance of Lady St. Simon. This connection is primarily base..."
+    },
+    {
+      "id": "DUCHESS OF BALMORAL",
+      "label": "DUCHESS OF BALMORAL",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Duchess of Balmoral was one of the few attendees at the wedding ceremony."
+    },
+    {
+      "id": "LORD EUSTACE",
+      "label": "LORD EUSTACE",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lord Eustace attended the wedding ceremony as a family member of the bridegroom."
+    },
+    {
+      "id": "LADY CLARA ST. SIMON",
+      "label": "LADY CLARA ST. SIMON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lady Clara St. Simon is the sister of the bridegroom who attended the wedding."
+    },
+    {
+      "id": "LADY ALICIA WHITTINGTON",
+      "label": "LADY ALICIA WHITTINGTON",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Lady Alicia Whittington was present at the wedding ceremony."
+    }
+  ],
+  "edges": [
+    {
+      "source": "FLORA MILLAR",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 6.0,
+      "description": "Flora Millar has a past with Lord Robert St. Simon, causing tension at the wedding"
+    },
+    {
+      "source": "LADY ALICIA WHITTINGTON",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Lady Alicia is related by marriage to Lord Robert St. Simon and attended the wedding"
+    },
+    {
+      "source": "DUCHESS OF BALMORAL",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Duchess of Balmoral also attended the wedding, being part of the social circle surrounding Lord Robert"
+    },
+    {
+      "source": "LORD EUSTACE",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 4.0,
+      "description": "Lord Eustace is a brother of the bridegroom linking him to Lord Robert St. Simon"
+    },
+    {
+      "source": "LADY CLARA ST. SIMON",
+      "target": "LORD ROBERT ST. SIMON",
+      "weight": 1.0,
+      "description": "Lady Clara is the sibling of Lord Robert St. Simon, connected by family relations"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SIR HENRY">
+      <data key="d0">SIR HENRY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">47</data>
+      <data key="d3">33</data>
+      <data key="d4">Sir Henry is a prominent character and the new baronet of the Baskerville family, deeply embroiled in a complex web of mystery and danger associated with his ancestral home, Baskerville Hall. He returns to his estate filled with unease and a sense of foreboding, largely due to the infamous legend of the Hound of the Baskervilles, which has been intertwined with his family's legacy. Concerned for his safety, Sir Henry grapples with both supernatural fears and tangible threats from dangerous indi...</data>
+    </node>
+    <node id="THE MOOR">
+      <data key="d0">THE MOOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">7</data>
+      <data key="d3">4</data>
+      <data key="d4">The Moor is a pivotal geographical area central to the narrative, particularly regarding the character Selden, who is believed to be in hiding there. This region is marked by its bleak, cold, and shelterless landscape, which adds an atmosphere of desolation and intrigue to the story. The harsh environment of the moor serves as both a physical setting and a metaphorical backdrop for significant thoughts and imaginings that arise during the investigation.
+
+The danger posed by Selden's presence in...</data>
+    </node>
+    <node id="CONVICT">
+      <data key="d0">CONVICT</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The convict is a pivotal character within the narrative, playing a crucial role in the unfolding events. Initially, he is depicted as a figure being pursued by Sir Henry and another character, navigating through the expansive moor landscape in an attempt to escape. This pursuit establishes a tense atmosphere, heightening the stakes surrounding the convict's fate.
+
+However, the convict's significance extends beyond the immediate chase. He is also described as a deceased character whose death has...</data>
+    </node>
+    <node id="STAPLETONS">
+      <data key="d0">STAPLETONS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Stapletons are individuals referenced in the narrative, potentially linked to the unfolding events surrounding the mysteries and tensions present.</data>
+    </node>
+    <node id="TOR">
+      <data key="d0">TOR</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The tor is the jagged granite pinnacle mentioned in the text, playing a mysterious role in the narrative."</data>
+    </node>
+    <node id="SOUTH AFRICAN GOLD">
+      <data key="d0">SOUTH AFRICAN GOLD</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">South African gold refers to the wealth that Sir Charles Baskerville received from South Africa, influencing the current state of Baskerville Hall.</data>
+    </node>
+    <node id="FAMILY">
+      <data key="d0">FAMILY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The family referred to is the Baskerville family who has lived in Baskerville Hall for five hundred years</data>
+    </node>
+    <node id="CHAPTER XIII">
+      <data key="d0">CHAPTER XIII</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Chapter XIII captures the ongoing investigation led by Holmes and Watson as they confront the details around Selden's death.</data>
+    </node>
+    <node id="LES HUGUENOTS">
+      <data key="d0">LES HUGUENOTS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Les Huguenots is an opera for which Watson and Henry plan to attend, signaling a desire to unwind after their stressful experiences.</data>
+    </node>
+    <edge source="SIR HENRY" target="CONVICT">
+      <data key="d5">14.0</data>
+      <data key="d6">Sir Henry is engaged in the pursuit of a convict, demonstrating his active role in the narrative alongside his companion, Watson. This pursuit signifies a direct relationship between Sir Henry's actions and the convict's character, indicating an intense focus on capturing or confronting the convict in their journey. Both Sir Henry and Watson's relentless chase highlights the significance of their actions within the storyline, driving the plot forward through their determination and commitment t...</data>
+    </edge>
+    <edge source="SIR HENRY" target="FAMILY">
+      <data key="d5">9.0</data>
+      <data key="d6">Sir Henry is a member of the Baskerville family who has a long-standing history with Baskerville Hall</data>
+    </edge>
+    <edge source="SIR HENRY" target="THE MOOR">
+      <data key="d5">9.0</data>
+      <data key="d6">Sir Henry decides to search the Moor to capture Selden, indicating his intent to address the threat posed by the convict.</data>
+    </edge>
+    <edge source="SIR HENRY" target="STAPLETONS">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir Henry is familiar with the Stapletons, indicating a relationship based on shared knowledge of the events occurring in the story.</data>
+    </edge>
+    <edge source="SIR HENRY" target="TOR">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir Henry observes the figure on the tor while chasing the convict, highlighting the tor's significance in the narrative</data>
+    </edge>
+    <edge source="SIR HENRY" target="LES HUGUENOTS">
+      <data key="d5">5.0</data>
+      <data key="d6">Sir Henry plans to attend the opera Les Huguenots with Dr. Watson, indicating a desire to engage in more normal and pleasant activities.</data>
+    </edge>
+    <edge source="SIR HENRY" target="SOUTH AFRICAN GOLD">
+      <data key="d5">1.0</data>
+      <data key="d6">Sir Henry’s renovation efforts at Baskerville Hall have been financially supported by the wealth obtained from South African gold.</data>
+    </edge>
+    <edge source="SIR HENRY" target="CHAPTER XIII">
+      <data key="d5">1.0</data>
+      <data key="d6">Chapter XIII provides key insights into Sir Henry's circumstances and ongoing investigation.</data>
+    </edge>
+    <edge source="CONVICT" target="TOR">
+      <data key="d5">1.0</data>
+      <data key="d6">The convict's escape takes him away from the tor, indicating the area is a part of his flight</data>
+    </edge>
+  </graph>
+</graphml>

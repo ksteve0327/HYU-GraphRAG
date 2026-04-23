@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="JAMES BROWNER">
+      <data key="d0">JAMES BROWNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">James Browner is a steward on the S.S. May Day who displayed unusual behavior during the voyage, leading to his arrest and statement to the police.</data>
+    </node>
+    <node id="G. LESTRADE">
+      <data key="d0">G. LESTRADE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">G. Lestrade is a detective involved in an investigation concerning James Browner and plays a role in uncovering the details of the case.</data>
+    </node>
+    <node id="SHADWELL POLICE STATION">
+      <data key="d0">SHADWELL POLICE STATION</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Shadwell Police Station is where James Browner gave his verbal statement to Inspector Montgomery, significantly contributing to the investigation.</data>
+    </node>
+    <node id="INSPECTOR MONTGOMERY">
+      <data key="d0">INSPECTOR MONTGOMERY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Montgomery is the officer at the Shadwell Police Station who received James Browner's statement during the investigation.</data>
+    </node>
+    <edge source="JAMES BROWNER" target="SHADWELL POLICE STATION">
+      <data key="d5">8.0</data>
+      <data key="d6">James Browner provided a statement at the Shadwell Police Station explaining his actions during the incident</data>
+    </edge>
+    <edge source="JAMES BROWNER" target="G. LESTRADE">
+      <data key="d5">7.0</data>
+      <data key="d6">G. Lestrade is investigating James Browner's case and received a statement from him concerning the events on the May Day</data>
+    </edge>
+    <edge source="G. LESTRADE" target="SHADWELL POLICE STATION">
+      <data key="d5">6.0</data>
+      <data key="d6">G. Lestrade coordinated the investigation of James Browner at the Shadwell Police Station, indicating a link between the officer and the location</data>
+    </edge>
+    <edge source="G. LESTRADE" target="INSPECTOR MONTGOMERY">
+      <data key="d5">1.0</data>
+      <data key="d6">G. Lestrade worked with Inspector Montgomery to address the details of the case involving James Browner</data>
+    </edge>
+  </graph>
+</graphml>

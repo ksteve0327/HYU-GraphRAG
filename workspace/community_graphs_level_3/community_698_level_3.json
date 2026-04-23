@@ -1,0 +1,35 @@
+{
+  "community": 698,
+  "level": 3,
+  "parent": 478,
+  "size": 2,
+  "title": "Governance in the Settlement: The Elders and Council of Four",
+  "summary": "The community is governed by The Elders and the Council of Four, with both entities having intertwined authority over the residents. The Elders enforce strict obedience, while the Council of Four helps maintain religious and social order. Their shared decision-making powers create a complex governance structure that is pivotal to understanding the social dynamics of the settlement.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "THE ELDERS",
+      "label": "THE ELDERS",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The Elders are the governing authority in the settlement, enforcing strict obedience among residents."
+    },
+    {
+      "id": "COUNCIL OF FOUR",
+      "label": "COUNCIL OF FOUR",
+      "type": "ORGANIZATION",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Council of Four is a governing body in the settlement that helps enforce religious and social order, holding significant power over the community."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE ELDERS",
+      "target": "COUNCIL OF FOUR",
+      "weight": 1.0,
+      "description": "The Elders are part of the governing Council of Four, sharing authority and decision-making powers regarding the community and its members"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "community": 249,
+  "level": 1,
+  "parent": 28,
+  "size": 5,
+  "title": "Rachel Howells' Disappearance Investigation Community",
+  "summary": "The community centers around the investigation of Rachel Howells' mysterious disappearance, involving several key entities including Rachel herself, Hurlstone (the location of her employment), and significant sites such as the mere and the lawn where evidence was found. Each entity's relationships provide crucial insights into the circumstances surrounding her vanishing.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "RACHEL HOWELLS",
+      "label": "RACHEL HOWELLS",
+      "type": "PERSON",
+      "degree": 9,
+      "frequency": 3,
+      "description": "Rachel Howells is a second house-maid at Hurlstone, who has recently been through a challenging period. She notably recovered from an illness, which had caused her considerable distress, especially in light of the mysterious disappearance of the butler, Brunton, with whom she is believed to have had a romantic past. This connection adds a layer of complexity to Rachel’s current emotional state, as her concerns about Brunton's fate are intertwined with her own health issues and the atmosphere of..."
+    },
+    {
+      "id": "THE MERE",
+      "label": "THE MERE",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The mere is the lake near the house where Rachel Howells' footprints lead, and is central to the investigation of her disappearance."
+    },
+    {
+      "id": "OLD RUSTED METAL",
+      "label": "OLD RUSTED METAL",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "An unexpected find during the search for Rachel Howells' body in the mere, indicating potential clues to the mystery."
+    },
+    {
+      "id": "THE LAWN",
+      "label": "THE LAWN",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The lawn outside the house is where the footmarks of Rachel Howells were found, leading to the mere."
+    },
+    {
+      "id": "THE ARMCHAIR",
+      "label": "THE ARMCHAIR",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The armchair is where the nurse fell asleep while keeping watch over Rachel Howells before her disappearance."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RACHEL HOWELLS",
+      "target": "THE MERE",
+      "weight": 8.0,
+      "description": "Rachel Howells' footprints were found leading to the mere, suggesting its significance in her disappearance."
+    },
+    {
+      "source": "THE LAWN",
+      "target": "RACHEL HOWELLS",
+      "weight": 8.0,
+      "description": "Rachel Howells' footprints were traced across the lawn, leading to the mere and indicating her direction after her disappearance."
+    },
+    {
+      "source": "OLD RUSTED METAL",
+      "target": "THE MERE",
+      "weight": 1.0,
+      "description": "The findings at the mere during the search for Rachel were unexpected and suggest a potential lead in the investigation."
+    },
+    {
+      "source": "THE ARMCHAIR",
+      "target": "RACHEL HOWELLS",
+      "weight": 1.0,
+      "description": "The armchair is significant as it was where the nurse fell asleep while caring for Rachel, indicating a dramatic change when Rachel subsequently vanished."
+    }
+  ]
+}

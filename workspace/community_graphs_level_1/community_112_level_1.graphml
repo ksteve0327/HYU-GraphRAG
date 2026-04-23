@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="CAPTAIN CROKER">
+      <data key="d0">CAPTAIN CROKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">8</data>
+      <data key="d3">3</data>
+      <data key="d4">Captain Croker is characterized as a tall young man and a sailor who finds himself in a troubling emotional state. He is portrayed as a complex figure, seeking to articulate the events that led him to a critical juncture in his life to the famed detective Sherlock Holmes. In the narrative, Captain Croker serves not only as a sailor but also as a prisoner who is grappling with the significant legal and moral implications of his actions. 
+
+Central to his story is the incident in which he killed a...</data>
+    </node>
+    <node id="VILLAIN">
+      <data key="d0">VILLAIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The villain is an abusive person who mistreats Mary and is involved in the confrontations described in the narrative.</data>
+    </node>
+    <node id="ADELAIDE-SOUTHAMPTON LINE">
+      <data key="d0">ADELAIDE-SOUTHAMPTON LINE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Adelaide-Southampton line is a shipping company that connects Australia with England.</data>
+    </node>
+    <node id="SYDENHAM">
+      <data key="d0">SYDENHAM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">4</data>
+      <data key="d4">Sydenham is a notable location associated with several significant events. It is recognized for being the site of a previous burglary committed by the Randalls, which adds to its notoriety in local crime history. Additionally, Sydenham was the scene of another burglary that occurred weeks prior to a notable incident at Abbey Grange, further highlighting its connection to criminal activities.
+
+Beyond its association with crime, Sydenham also has personal significance for individuals connected to...</data>
+    </node>
+    <node id="MISS FRASER">
+      <data key="d0">MISS FRASER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Fraser is a character who traveled from Adelaide and was listed on a passenger manifest of a ship.</data>
+    </node>
+    <node id="ROCK OF GIBRALTAR">
+      <data key="d0">ROCK OF GIBRALTAR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Rock of Gibraltar is the name of a ship that was a part of the Adelaide-Southampton line and had effectively returned to port in June of '95.</data>
+    </node>
+    <node id="MARY FRASER">
+      <data key="d0">MARY FRASER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mary Fraser is a character loved by Captain Croker, whom he feels protective of and is deeply impacted by her life decisions.</data>
+    </node>
+    <edge source="CAPTAIN CROKER" target="ROCK OF GIBRALTAR">
+      <data key="d5">10.0</data>
+      <data key="d6">Captain Croker met Mary Fraser on the Rock of Gibraltar, where he began to love her</data>
+    </edge>
+    <edge source="CAPTAIN CROKER" target="VILLAIN">
+      <data key="d5">10.0</data>
+      <data key="d6">Captain Croker kills the villain to protect Mary from further harm</data>
+    </edge>
+    <edge source="CAPTAIN CROKER" target="MARY FRASER">
+      <data key="d5">8.0</data>
+      <data key="d6">Captain Croker has deep feelings for Mary Fraser and expresses a desire to protect her from trouble</data>
+    </edge>
+    <edge source="CAPTAIN CROKER" target="SYDENHAM">
+      <data key="d5">1.0</data>
+      <data key="d6">Captain Croker stayed in Sydenham while waiting for his new ship</data>
+    </edge>
+    <edge source="ADELAIDE-SOUTHAMPTON LINE" target="ROCK OF GIBRALTAR">
+      <data key="d5">6.0</data>
+      <data key="d6">The Rock of Gibraltar is a significant ship belonging to the Adelaide-Southampton line, having made a voyage back to its home port</data>
+    </edge>
+    <edge source="ADELAIDE-SOUTHAMPTON LINE" target="MISS FRASER">
+      <data key="d5">4.0</data>
+      <data key="d6">Miss Fraser's journey is related to the operations of the Adelaide-Southampton line, as she traveled on one of their ships</data>
+    </edge>
+  </graph>
+</graphml>

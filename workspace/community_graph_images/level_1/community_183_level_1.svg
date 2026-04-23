@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">City of the Elect and California Gold Fever</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 183 · Original size 5 · Nodes 5 · Edges 4</text>
+  <text x="82" y="160" class="summary">The community centers around the City of the Elect, a busy location influenced by the California Gold Fever, attracting a mix of miners and immigrants. Cattle and herdsmen also play vital roles in shaping the atmosphere of the city during this bustling period...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="1710.00" y1="978.14" x2="1262.60" y2="936.17" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="1262.60" y1="936.17" x2="717.88" y2="894.18" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="340.13" y1="1210.00" x2="717.88" y2="894.18" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="717.88" y1="894.18" x2="90.00" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>CITY OF THE ELECT | GEO | degree 4 | The City of the Elect is a bustling location where various people converge, including miners and immigrants.</title><circle cx="717.88" cy="894.18" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CATTLE | GEO | degree 3 | Cattle are integral to various aspects of rural life and have deep historical significance. They are depicted in a scenario where a drove of cattle obstructs the path of Lucy Ferrier during her journey, illustrating the lively and bustling nature of rural activities. This vivid imagery highlights the role cattle play in the everyday life of rural communities, serving as both a source of livelihood and an emblem of pastoral life. Furthermore, cattle have been a central part of agriculture for m....</title><circle cx="1262.60" cy="936.17" r="13.92" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>CALIFORNIA GOLD FEVER | EVENT | degree 1 | The California Gold Fever is an event that drives many individuals to travel through the City of the Elect in search of fortune.</title><circle cx="90.00" cy="180.00" r="12.11" fill="#f472b6" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>IMMIGRANTS | PERSON | degree 1 | Immigrants are individuals who are weary from their long journey and are seen traveling through the City of the Elect, drawn by the opportunities presented by the California Gold Fever.</title><circle cx="340.13" cy="1210.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>HERDSMEN | PERSON | degree 1 | Herdsmen are wild-looking individuals driving cattle through the streets of the City of the Elect.</title><circle cx="1710.00" cy="978.14" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="736.80" y="898.18" class="label">CITY OF THE ELECT</text><text x="1281.52" y="940.17" class="label">CATTLE</text></g>
+</svg>

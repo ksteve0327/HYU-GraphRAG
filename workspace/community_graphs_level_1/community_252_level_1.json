@@ -1,0 +1,83 @@
+{
+  "community": 252,
+  "level": 1,
+  "parent": 28,
+  "size": 5,
+  "title": "The Royal Legacy of Charles I and II",
+  "summary": "This community centers on the historical and ceremonial significance of Charles I and II, encapsulated in the Ritual that connects various relics and coins to their narratives. The key entities include the Ritual, Charles I, Charles II, the Royal Relic, and the Coins, all of which offer insights into English monarchy history and royal traditions.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "RITUAL",
+      "label": "RITUAL",
+      "type": "EVENT",
+      "degree": 4,
+      "frequency": 1,
+      "description": "The Ritual refers to the ceremonial context in which the significance of the coins and the crown are discussed."
+    },
+    {
+      "id": "CHARLES THE FIRST",
+      "label": "CHARLES THE FIRST",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Charles the First was the king of England, from whose coins and relics the characters derive significance in their mystery."
+    },
+    {
+      "id": "CHARLES THE SECOND",
+      "label": "CHARLES THE SECOND",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Charles the Second is the king who lived after the execution of Charles the First, with historical ties to the relic in the story."
+    },
+    {
+      "id": "RELIC",
+      "label": "RELIC",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The relic refers to the ancient crown of the kings of England, which holds historical significance and connection to Charles the First and Second."
+    },
+    {
+      "id": "COINS",
+      "label": "COINS",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The coins of Charles the First discovered in the box symbolize the connection to historical events and the Ritual discussed."
+    }
+  ],
+  "edges": [
+    {
+      "source": "RELIC",
+      "target": "CHARLES THE FIRST",
+      "weight": 7.0,
+      "description": "The relic is directly connected to the historical legacy of Charles the First, whose possessions were buried and referenced in the narrative"
+    },
+    {
+      "source": "RELIC",
+      "target": "CHARLES THE SECOND",
+      "weight": 7.0,
+      "description": "The relic holds significance in relation to Charles the Second, indicating continuity of royal lineage and history"
+    },
+    {
+      "source": "CHARLES THE FIRST",
+      "target": "RITUAL",
+      "weight": 5.0,
+      "description": "The Ritual references the significance of Charles the First's coins indicating historical events"
+    },
+    {
+      "source": "CHARLES THE SECOND",
+      "target": "RITUAL",
+      "weight": 5.0,
+      "description": "The Ritual speaks of Charles the Second in relation to the significance of the royal crown and the broader historical narrative"
+    },
+    {
+      "source": "COINS",
+      "target": "RITUAL",
+      "weight": 1.0,
+      "description": "The coins are integral to the Ritual as they symbolize the historical connection to the events following the death of Charles the First"
+    }
+  ]
+}

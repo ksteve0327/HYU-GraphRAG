@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BLESSINGTON">
+      <data key="d0">BLESSINGTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">15</data>
+      <data key="d3">5</data>
+      <data key="d4">Blessington is a complex figure embroiled in a troubling narrative. He is described as a gentleman who initially approached Percy Trevelyan with a business proposition, aspiring to assist him in establishing his practice in Brook Street. Despite this seemingly benign beginnings, the situation surrounding Blessington takes a dark turn.
+
+He has become the central focus of an investigation following his reported suicide. However, the details surrounding his death raise significant questions. It ha...</data>
+    </node>
+    <node id="ROPE">
+      <data key="d0">ROPE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "ROPE" plays a crucial role in the context of an investigation. It is identified as a key item that could have been utilized by a character for climbing or for escaping the site related to the investigation. Moreover, this rope holds particular importance as it was employed in the hanging of an individual named Blessington, thus serving as significant physical evidence in the case. Its dual function as both a potential tool for escape and a critical piece of evidence underscores its ...</data>
+    </node>
+    <node id="HANGING">
+      <data key="d0">HANGING</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">The case surrounding "HANGING" revolves around the tragic discovery of Blessington, who was found hanging in his bedroom. This alarming scene prompted an immediate investigation led by both Holmes and the police, highlighting the gravity of the situation. The manner of Blessington's death, identified as suicide, holds substantial importance within the context of the investigation, as it raises various questions about the circumstances leading to this unfortunate event. The investigation aims to...</data>
+    </node>
+    <node id="SUICIDE">
+      <data key="d0">SUICIDE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">The concept of suicide plays a significant role in the narrative surrounding the entity of "SUICIDE," weaving together themes of tragedy and psychological complexity. The discussion of suicide arises particularly in relation to Willoughby Smith, whose fate may be interpreted through the lens of this somber act, reflecting the underlying psychological struggles faced by individuals in the story.
+
+Moreover, the narrative delves into the darker history attributed to a stone, where an event of suic...</data>
+    </node>
+    <node id="LANNER">
+      <data key="d0">LANNER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Inspector Lanner is a police officer who is investigating the death of Blessington and is present at the crime scene.</data>
+    </node>
+    <node id="UNKNOWN EVENT">
+      <data key="d0">UNKNOWN EVENT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The unspecified event refers to a burglar incident that caused Mr. Blessington considerable agitation and fear, impacting his usual patterns and eventually leading to a state of prostration.</data>
+    </node>
+    <node id="HOOK">
+      <data key="d0">HOOK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The hook is the physical object from which Blessington was found hanging, indicating the method of the incident.</data>
+    </node>
+    <edge source="BLESSINGTON" target="SUICIDE">
+      <data key="d5">10.0</data>
+      <data key="d6">Blessington's death is ruled a suicide which is the key event that Holmes and Watson are investigating</data>
+    </edge>
+    <edge source="BLESSINGTON" target="HANGING">
+      <data key="d5">10.0</data>
+      <data key="d6">Blessington committed suicide by hanging, the specific event that authorities are dealing with</data>
+    </edge>
+    <edge source="BLESSINGTON" target="HOOK">
+      <data key="d5">9.0</data>
+      <data key="d6">Blessington was found hanging from the hook, pointing to the method of his death</data>
+    </edge>
+    <edge source="BLESSINGTON" target="ROPE">
+      <data key="d5">9.0</data>
+      <data key="d6">The rope was used in Blessington's hanging, which is central to understanding the circumstances of his death</data>
+    </edge>
+    <edge source="BLESSINGTON" target="LANNER">
+      <data key="d5">7.0</data>
+      <data key="d6">Blessington's death is being investigated by Inspector Lanner, who is taking notes and assessing the scene</data>
+    </edge>
+    <edge source="BLESSINGTON" target="UNKNOWN EVENT">
+      <data key="d5">1.0</data>
+      <data key="d6">Mr. Blessington's agitation about the burglary event indicates a psychological impact that is linked to his health and behavior</data>
+    </edge>
+    <edge source="HANGING" target="LANNER">
+      <data key="d5">7.0</data>
+      <data key="d6">Inspector Lanner is actively investigating the hanging incident involving Blessington</data>
+    </edge>
+  </graph>
+</graphml>

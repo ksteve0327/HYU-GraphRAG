@@ -1,0 +1,63 @@
+{
+  "community": 517,
+  "level": 2,
+  "parent": 196,
+  "size": 4,
+  "title": "Vermissa District: The Scowrers and Their Impact",
+  "summary": "This report focuses on the Scowrers, a notorious faction within the Society of Freemen operating in the Vermissa district. Known for their violent conduct and organized crime, the Scowrers have a detrimental impact on the local community, as evidenced by their aggression against figures such as Old man Stanger and Dunn, highlighting their oppressive strategies. Their connection to the Eminent Order of Freemen further complicates the power dynamics in the area. The community's health and safety are at risk as long as this faction's influence persists.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "SCOWRERS",
+      "label": "SCOWRERS",
+      "type": "ORGANIZATION",
+      "degree": 13,
+      "frequency": 5,
+      "description": "The Scowrers are a notorious faction within the Society of Freemen, primarily recognized for their violent deeds and oppressive dominance in the Vermissa district. This group has earned a reputation as a vindictive criminal gang, particularly motivated by a desire for retribution against John Douglas, an individual who has become a focal point of their animosity.\n\nIn addition to their personal vendettas, the Scowrers engage in a range of illicit activities tied to the railroad money, indicating..."
+    },
+    {
+      "id": "STANGER",
+      "label": "STANGER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Old man Stanger is a figure mentioned in the context of being targeted by the Scowrers"
+    },
+    {
+      "id": "DUNN",
+      "label": "DUNN",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Dunn is a character referenced as one of the victims of the Scowrers' actions"
+    },
+    {
+      "id": "JOHN MCGINTY",
+      "label": "JOHN MCGINTY",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "John McGinty is a member of the Scowrers who is ultimately executed for his crimes"
+    }
+  ],
+  "edges": [
+    {
+      "source": "JOHN MCGINTY",
+      "target": "SCOWRERS",
+      "weight": 8.0,
+      "description": "John McGinty is a prominent member of the Scowrers who meets his fate at the scaffold"
+    },
+    {
+      "source": "STANGER",
+      "target": "SCOWRERS",
+      "weight": 8.0,
+      "description": "Old man Stanger was targeted by the Scowrers, highlighting their violent actions"
+    },
+    {
+      "source": "DUNN",
+      "target": "SCOWRERS",
+      "weight": 8.0,
+      "description": "Dunn was a victim of the Scowrers, illustrating their criminal behavior"
+    }
+  ]
+}

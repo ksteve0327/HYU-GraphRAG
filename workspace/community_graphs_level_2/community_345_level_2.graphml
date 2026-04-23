@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BANISTER">
+      <data key="d0">BANISTER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">7</data>
+      <data key="d3">2</data>
+      <data key="d4">Bannister is a significant character portrayed as a butler with deep ties to the family of Gilchrist. He becomes notably distressed due to the tampering of important papers, which contributes to a situation of turmoil around him. As a result of the stress and the unfolding events, he is described as having collapsed in a chair, a moment that highlights his emotional state during this critical time. Bannister's prior connections to the Gilchrist family position him as an integral figure who inte...</data>
+    </node>
+    <node id="PAPERS">
+      <data key="d0">PAPERS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">6</data>
+      <data key="d3">5</data>
+      <data key="d4">The "PAPERS" serve as crucial evidence in an ongoing investigation concerning the circumstances surrounding Mr. Oldacre's disappearance. These documents are central to the inquiry being conducted by Holmes, as they may contain vital information that could shed light on Mr. Oldacre's affairs and the events leading to his mysterious vanishing.
+
+During the investigation, significant scrutiny has been focused on the papers found in Mr. Soames's room, which are believed to be essential in uncovering...</data>
+    </node>
+    <node id="OLD SIR JABEZ GILCHRIST">
+      <data key="d0">OLD SIR JABEZ GILCHRIST</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Old Sir Jabez Gilchrist is the father of the student Gilchrist, who was once wealthy but ended up ruined, influencing Bannister's actions.</data>
+    </node>
+    <node id="CLASSROOM">
+      <data key="d0">CLASSROOM</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The classroom is where the incident of cheating occurred and where Bannister was responsible for the students.</data>
+    </node>
+    <edge source="BANISTER" target="PAPERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Bannister was deeply affected by the tampering of the papers, leading to his significant distress.</data>
+    </edge>
+    <edge source="BANISTER" target="CLASSROOM">
+      <data key="d5">6.0</data>
+      <data key="d6">Bannister serves in the classroom where he is responsible for managing students, including Gilchrist</data>
+    </edge>
+    <edge source="BANISTER" target="OLD SIR JABEZ GILCHRIST">
+      <data key="d5">5.0</data>
+      <data key="d6">Bannister had once served Old Sir Jabez Gilchrist as a butler, creating a personal connection</data>
+    </edge>
+  </graph>
+</graphml>

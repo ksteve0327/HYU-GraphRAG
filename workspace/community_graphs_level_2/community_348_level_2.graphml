@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BAYNES">
+      <data key="d0">BAYNES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">Baynes is a character who plays a significant role alongside the detective during a visit to Wisteria Lodge. He is portrayed as an inspector who closely collaborates with Holmes, showcasing notable skill and intuition in his profession. As a local inspector, Baynes is dedicated to solving criminal cases, and he is eager to establish his reputation within the investigative community. His desire to make a name for himself drives him to engage actively in the pursuit of justice, indicating a blend...</data>
+    </node>
+    <node id="A HOUSE">
+      <data key="d0">A HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The house described is suspected to have been a scene of a crime, featuring unusual remnants like charred bones and a sink with blood.</data>
+    </node>
+    <node id="LAMB">
+      <data key="d0">LAMB</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The lamb, or kid, is identified as an animal that was killed, playing a critical role in the investigations led by Holmes and Baynes.</data>
+    </node>
+    <node id="WHITE COCK">
+      <data key="d0">WHITE COCK</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The white cock is another animal involved in the peculiar activities observed in the house, noted for its severed head.</data>
+    </node>
+    <node id="THE NOTE">
+      <data key="d0">THE NOTE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The note referenced in the story is linked to the colors of San Pedro and is a clue in the investigation involving Henderson.</data>
+    </node>
+    <edge source="BAYNES" target="A HOUSE">
+      <data key="d5">7.0</data>
+      <data key="d6">Inspector Baynes investigates the house which is central to the case, highlighting the presence of unusual evidence</data>
+    </edge>
+    <edge source="BAYNES" target="THE NOTE">
+      <data key="d5">1.0</data>
+      <data key="d6">Baynes refers to the note in connection with the colors of San Pedro, which is part of the evidence needed to solve the case</data>
+    </edge>
+    <edge source="A HOUSE" target="LAMB">
+      <data key="d5">8.0</data>
+      <data key="d6">The remains of the lamb are found in the house as a central piece of evidence in the investigation</data>
+    </edge>
+    <edge source="A HOUSE" target="WHITE COCK">
+      <data key="d5">1.0</data>
+      <data key="d6">The severed head of the white cock is discovered in the house, contributing to the unraveling mystery</data>
+    </edge>
+  </graph>
+</graphml>

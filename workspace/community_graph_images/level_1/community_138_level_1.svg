@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <radialGradient id="bg" cx="20%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#243b55"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080b13"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { fill: #f8fafc; font: 700 44px Georgia, serif; }
+      .subtitle { fill: #cbd5e1; font: 22px Georgia, serif; }
+      .summary { fill: #dbe4f0; font: 20px Georgia, serif; }
+      .label {
+        fill: #f8fafc;
+        font: 18px Georgia, serif;
+        paint-order: stroke;
+        stroke: rgba(8,13,24,0.9);
+        stroke-width: 6px;
+        stroke-linejoin: round;
+      }
+      .legend { fill: #dbe4f0; font: 18px Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect x="48" y="40" width="1704" height="1220" rx="30" fill="rgba(15,23,42,0.42)" stroke="rgba(255,255,255,0.11)" filter="url(#shadow)"/>
+  <text x="82" y="92" class="title">The Tragedy of the Tregennis Family</text>
+  <text x="82" y="128" class="subtitle">Level 1 · Community 138 · Original size 8 · Nodes 8 · Edges 8</text>
+  <text x="82" y="160" class="summary">The community centers around the Tregennis family, particularly the tragic events involving Brenda Tregennis, who was found dead under mysterious circumstances closely linked to her family members. The relationships within the family are marked by tension and...</text>
+  <g><circle cx="1410" cy="72" r="7" fill="#f59e0b" /><text x="1424" y="77" class="legend">PERSON</text><circle cx="1590" cy="72" r="7" fill="#38bdf8" /><text x="1604" y="77" class="legend">ORGANIZATION</text><circle cx="1410" cy="102" r="7" fill="#34d399" /><text x="1424" y="107" class="legend">GEO</text><circle cx="1590" cy="102" r="7" fill="#34d399" /><text x="1604" y="107" class="legend">LOCATION</text><circle cx="1410" cy="132" r="7" fill="#f472b6" /><text x="1424" y="137" class="legend">EVENT</text></g>
+  <g><line x1="532.21" y1="429.55" x2="503.37" y2="692.29" stroke="rgba(148,163,184,0.42)" stroke-width="3.00" /><line x1="532.21" y1="429.55" x2="285.70" y2="515.42" stroke="rgba(148,163,184,0.42)" stroke-width="2.83" /><line x1="285.70" y1="515.42" x2="503.37" y2="692.29" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="851.97" y1="950.26" x2="503.37" y2="692.29" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="532.21" y1="429.55" x2="593.07" y2="180.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.65" /><line x1="503.37" y1="692.29" x2="90.00" y2="819.65" stroke="rgba(148,163,184,0.42)" stroke-width="2.45" /><line x1="851.97" y1="950.26" x2="914.68" y2="1210.00" stroke="rgba(148,163,184,0.42)" stroke-width="2.24" /><line x1="851.97" y1="950.26" x2="1710.00" y2="1209.70" stroke="rgba(148,163,184,0.42)" stroke-width="1.00" /></g>
+  <g><g><title>BRENDA TREGENNIS | PERSON | degree 10 | Brenda Tregennis is a strikingly beautiful woman who elicits deep emotions from those around her, including Dr. Sterndale, who loves her and whose actions are significantly influenced by his feelings for her. Tragically, Brenda&#x27;s life comes to a harrowing end when she is found dead in the sitting-room, her facial expression reflecting a look of horror. In addition to her beauty, Brenda&#x27;s familial ties are noteworthy; she is the sister of Mortimer Tregennis. Mortimer is enveloped in a cloud of...</title><circle cx="503.37" cy="692.29" r="17.23" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MR. MORTIMER TREGENNIS | PERSON | degree 7 | Mr. Mortimer Tregennis is a deceased individual whose passing is notable due to the shared symptoms observed among several family members, which has significant implications for the ongoing investigation into the circumstances surrounding his death. Prior to his demise, Mr. Tregennis was characterized as an independent gentleman residing as a lodger at the vicarage. He was known for his reticent demeanor and an underlying sense of sadness that marked his interactions. These personal traits, com...</title><circle cx="532.21" cy="429.55" r="15.60" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>GEORGE TREGENNIS | PERSON | degree 4 | George Tregennis is the elder brother of Mortimer Tregennis, and he played a significant role in the events surrounding a particular incident at Tredannick Wartha. On the night of the incident, George proposed a game of whist, which indicates his involvement in the activities taking place at the time. In addition to being Mortimer&#x27;s elder brother, George is noted as the other brother in the Tregennis family, reinforcing the close familial ties that characterize their relationship. His presence ...</title><circle cx="285.70" cy="515.42" r="14.39" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. PORTER | PERSON | degree 4 | Mrs. Porter is the elderly Cornish housekeeper who looked after the family and was present during the tragic event.</title><circle cx="851.97" cy="950.26" r="13.92" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>ST. IVES | GEO | degree 1 | St. Ives is where Mrs. Porter intended to rejoin her family after the incident.</title><circle cx="914.68" cy="1210.00" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>OWEN | PERSON | degree 1 | Owen is another brother of Brenda Tregennis who was among those affected by the traumatic event.</title><circle cx="90.00" cy="819.65" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>DREADFUL ROOM | GEO | degree 1 | The dreadful room refers to the location where Brenda Tregennis was found dead, marked by a sense of horror and tragedy.</title><circle cx="1710.00" cy="1209.70" r="12.11" fill="#34d399" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g><g><title>MRS. TREGENNIS | PERSON | degree 1 | Mrs. Tregennis is the deceased sister of Mr. Mortimer Tregennis, who suffered a similar fate, appearing in the investigation.</title><circle cx="593.07" cy="180.00" r="12.11" fill="#f59e0b" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" /></g></g>
+  <g><text x="525.60" y="696.29" class="label">BRENDA TREGENNIS</text><text x="552.81" y="433.55" class="label">MR. MORTIMER TREGENNIS</text><text x="305.09" y="519.42" class="label">GEORGE TREGENNIS</text><text x="870.89" y="954.26" class="label">MRS. PORTER</text></g>
+</svg>

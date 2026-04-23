@@ -1,0 +1,35 @@
+{
+  "community": 685,
+  "level": 3,
+  "parent": 335,
+  "size": 2,
+  "title": "Brussels and Strasburg in Sherlock Holmes' Journey",
+  "summary": "The community focuses on the relationship between Brussels and Strasburg, two key locations in the travels of Holmes and Watson. Their journey emphasizes the significance of these cities as strategic stopover points during their adventure, highlighting their connectivity in the narrative.",
+  "rank": 4.0,
+  "nodes": [
+    {
+      "id": "BRUSSELS",
+      "label": "BRUSSELS",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Brussels is a city where Holmes and Watson spend two days before continuing their journey."
+    },
+    {
+      "id": "STRASBURG",
+      "label": "STRASBURG",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 2,
+      "description": "Strasburg is a city that Holmes and Watson travel to after departing from Brussels. During their time in Strasburg, the famous detective and his companion spend two days exploring the area before resuming their journey. The city's significance in their travels highlights its role as a stopover point in their larger adventure."
+    }
+  ],
+  "edges": [
+    {
+      "source": "BRUSSELS",
+      "target": "STRASBURG",
+      "weight": 1.0,
+      "description": "Holmes and Watson move from Brussels to Strasburg"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="VIOLET SMITH">
+      <data key="d0">VIOLET SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">3</data>
+      <data key="d4">Violet Smith is a prominent character depicted in various circumstances that highlight her vulnerability and strength. Initially described as a young and beautiful musician, she captures attention not only for her physical appearance but also for her musical talents. Despite her artistic pursuits, Violet finds herself in a perilous situation, which is underscored by her mention of being abducted while in a dog-cart driven by another individual. This aspect of her story suggests that she is in s...</data>
+    </node>
+    <node id="CYRIL MORTON">
+      <data key="d0">CYRIL MORTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Cyril Morton is the senior partner of Morton &amp; Kennedy, a well-known firm of electricians in Westminster and the husband of Violet Smith.</data>
+    </node>
+    <node id="JAMES SMITH">
+      <data key="d0">JAMES SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">James Smith is Violet Smith's deceased father who conducted the orchestra at the old Imperial Theatre.</data>
+    </node>
+    <node id="PETER">
+      <data key="d0">PETER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Peter is the groom who drove Violet Smith and was assaulted during her abduction; he is described as insensible but alive.</data>
+    </node>
+    <node id="IMPERIAL THEATRE">
+      <data key="d0">IMPERIAL THEATRE</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Imperial Theatre is the place where Violet's father, James Smith, conducted the orchestra before his death.</data>
+    </node>
+    <node id="CHARLINGTON">
+      <data key="d0">CHARLINGTON</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">3</data>
+      <data key="d4">Charlington is a significant location referenced in the context of the events surrounding the abduction of Violet Smith. It serves as a geographical point that the client may pass before arriving at their meeting destination. The relevance of Charlington is further underscored by its connection to Miss Violet Smith's case, indicating that it plays a critical role in understanding the circumstances and backdrop of her abduction. This location is integral to the narrative and highlights the route...</data>
+    </node>
+    <node id="BOWLING ALLEY">
+      <data key="d0">BOWLING ALLEY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The bowling alley is a location where a scream is heard, suggesting a place of urgency and potential danger connected to Violet Smith's situation.</data>
+    </node>
+    <node id="MORTON &amp; KENNEDY">
+      <data key="d0">MORTON &amp; KENNEDY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Morton &amp; Kennedy is a renowned electrical company based in Westminster, associated with Cyril Morton.</data>
+    </node>
+    <edge source="VIOLET SMITH" target="CHARLINGTON">
+      <data key="d5">10.0</data>
+      <data key="d6">Violet Smith is currently embroiled in a case that is closely linked to Charlington, suggesting significant challenges and troubles that she is facing as a result of this association. The nature of her difficulties appears to be compounded by her geographical proximity to Charlington, which is directly connected to her abduction. This connection indicates that the events surrounding her situation are not isolated but rather rooted in the dynamics of Charlington, making it a pivotal element in u...</data>
+    </edge>
+    <edge source="VIOLET SMITH" target="CYRIL MORTON">
+      <data key="d5">9.0</data>
+      <data key="d6">Violet Smith is married to Cyril Morton, who is a significant figure in her life as her husband and as the senior partner at Morton &amp; Kennedy.</data>
+    </edge>
+    <edge source="VIOLET SMITH" target="JAMES SMITH">
+      <data key="d5">7.0</data>
+      <data key="d6">Violet is the daughter of James Smith, highlighting the personal connection to her father's legacy and struggles.</data>
+    </edge>
+    <edge source="VIOLET SMITH" target="PETER">
+      <data key="d5">7.0</data>
+      <data key="d6">Peter was driving the dog-cart that Violet Smith was last seen in before her abduction</data>
+    </edge>
+    <edge source="VIOLET SMITH" target="BOWLING ALLEY">
+      <data key="d5">1.0</data>
+      <data key="d6">Violet's situation escalates to a location near the bowling alley where a scream is heard, indicating immediate danger</data>
+    </edge>
+    <edge source="CYRIL MORTON" target="MORTON &amp; KENNEDY">
+      <data key="d5">8.0</data>
+      <data key="d6">Cyril Morton is the senior partner at Morton &amp; Kennedy, linking him to the organization’s operations and reputation.</data>
+    </edge>
+    <edge source="JAMES SMITH" target="IMPERIAL THEATRE">
+      <data key="d5">7.0</data>
+      <data key="d6">James Smith worked as an orchestra conductor at the Imperial Theatre before his death.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="HENRY BAKER">
+      <data key="d0">HENRY BAKER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">3</data>
+      <data key="d4">Henry Baker is a notable figure associated with the Alpha Inn, where he is not only a regular customer but also an active member of the establishment's goose club. This exclusive club entitles its members to a goose during the Christmas season, highlighting a festive tradition that Baker participates in. 
+
+In addition to his involvement with the goose club, Henry Baker is recognized for possessing a valuable bird, which has notably sparked the attention of law enforcement. This significant bird...</data>
+    </node>
+    <node id="MURDERS">
+      <data key="d0">MURDERS</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The entity "MURDERS" refers to a series of violent crimes that are believed to be connected to a specific stone. This connection has sparked concern and intrigue due to the nature of the crimes and their implications. Holmes and Lestrade engage in discussions regarding these undetected murders, emphasizing the urgent need for thorough investigation. The implications of these events pose a challenge for the authorities, as the linkage to the stone adds an element of mystery that requires careful...</data>
+    </node>
+    <node id="HOLBORN">
+      <data key="d0">HOLBORN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Holborn is a district located in the City of London, known for its blend of historical significance and modern urban life. This area serves as the site of the Alpha Inn, a notable establishment within Holborn. The district is characterized by its vibrant atmosphere and diverse range of amenities, making it a popular destination for both locals and visitors.
+
+Additionally, Holborn is a key setting in literary contexts, as it is where the character John Watson invites Stamford to lunch. This inte...</data>
+    </node>
+    <node id="DIAMOND">
+      <data key="d0">DIAMOND</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">The description of the entity "DIAMOND" encompasses two key aspects: the diadem and the blue carbuncle. 
+
+Firstly, the diadem is characterized by its composition of multiple stones, indicating a complex design and suggesting its importance in a specific investigation. This highlights the diadem's multifaceted role, both as a decorative item and as a potential piece of evidence or a focal point in an inquiry.
+
+Secondly, the diamond referred to as the blue carbuncle is a particularly notable gem,...</data>
+    </node>
+    <node id="STONE">
+      <data key="d0">STONE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">The stone is a key object within the plot that the characters are trying to deceive others about and it has significant value.</data>
+    </node>
+    <node id="HARLEY STREET">
+      <data key="d0">HARLEY STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">Harley Street is a prestigious and well-known area in London, particularly recognized for its concentration of medical specialists. This location has gained a reputation for housing a variety of healthcare professionals, including distinguished doctors and specialists across multiple disciplines. Among the notable figures associated with Harley Street is Dr. Moore Agar, who conducted an examination of Sherlock Holmes, further solidifying the street's connection to famous literary characters and...</data>
+    </node>
+    <node id="AMOY RIVER">
+      <data key="d0">AMOY RIVER</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Amoy River is a river located in southern China, known for its historical and geographical significance.</data>
+    </node>
+    <node id="ALPHA INN">
+      <data key="d0">ALPHA INN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">The Alpha Inn is a small public-house at the corner of a street that runs down into Holborn, where patrons gather for socializing and activities like a goose club.</data>
+    </node>
+    <node id="GOODGE STREET">
+      <data key="d0">GOODGE STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Goodge Street is a location in London where a significant incident took place involving Peterson and a man carrying a goose.</data>
+    </node>
+    <node id="GOOSE">
+      <data key="d0">GOOSE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The "GOOSE" is a notable bird featured in the context of a Christmas story. It was discovered by the character Peterson, along with a hat that had originally been intended for a man named Mrs. Henry Baker. This particular goose gains additional significance due to its connection to a valuable blue carbuncle, a precious gemstone that was unearthed from within the bird's crop. The narrative surrounding the goose intertwines elements of mystery and the holiday spirit, illustrating its role in the ...</data>
+    </node>
+    <node id="ROBBERIES">
+      <data key="d0">ROBBERIES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Robberies that occurred for the sake of the valuable stone reflect the criminal activities connected to it.</data>
+    </node>
+    <node id="COUNTESS">
+      <data key="d0">COUNTESS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A noblewoman referred to as the Countess, who is mentioned in the context of owning a valuable stone.</data>
+    </node>
+    <node id="VIOLENT CRIMES">
+      <data key="d0">VIOLENT CRIMES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The term refers to the series of violent incidents, including murders and robberies, associated with the stone.</data>
+    </node>
+    <node id="WIMPLOLE STREET">
+      <data key="d0">WIMPLOLE STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Wimpole Street is a street in London's doctors' quarter that Holmes and Watson pass through.</data>
+    </node>
+    <node id="WIGMORE STREET">
+      <data key="d0">WIGMORE STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Wigmore Street is a street in the City of Westminster that Holmes and Watson walk through.</data>
+    </node>
+    <edge source="HENRY BAKER" target="GOOSE">
+      <data key="d5">8.0</data>
+      <data key="d6">Henry Baker is the intended owner of the Christmas goose that was tied with a card addressed to him</data>
+    </edge>
+    <edge source="HENRY BAKER" target="STONE">
+      <data key="d5">8.0</data>
+      <data key="d6">Henry Baker is involved with the stone, as it is tied to his situation and the investigation he is part of</data>
+    </edge>
+    <edge source="HENRY BAKER" target="ALPHA INN">
+      <data key="d5">8.0</data>
+      <data key="d6">Henry Baker is a member of the goose club at the Alpha Inn, where he receives his Christmas goose</data>
+    </edge>
+    <edge source="HENRY BAKER" target="MURDERS">
+      <data key="d5">7.0</data>
+      <data key="d6">Henry Baker's situation is directly affected by the murders associated with the stone, indicating a connection</data>
+    </edge>
+    <edge source="HENRY BAKER" target="GOODGE STREET">
+      <data key="d5">5.0</data>
+      <data key="d6">The advertisement regarding the found goose and hat was to be placed at the corner of Goodge Street for Mr. Henry Baker to see</data>
+    </edge>
+    <edge source="HENRY BAKER" target="COUNTESS">
+      <data key="d5">3.0</data>
+      <data key="d6">The Countess is mentioned in relation to the stone that Henry Baker is concerned about, suggesting a connection to valuable items</data>
+    </edge>
+    <edge source="HENRY BAKER" target="VIOLENT CRIMES">
+      <data key="d5">1.0</data>
+      <data key="d6">Henry Baker is central to the narrative surrounding the violent crimes related to the stone, implicating him further</data>
+    </edge>
+    <edge source="MURDERS" target="AMOY RIVER">
+      <data key="d5">6.0</data>
+      <data key="d6">The Amoy River is the location where the stone, associated with two murders and other crimes, was found</data>
+    </edge>
+    <edge source="MURDERS" target="ROBBERIES">
+      <data key="d5">5.0</data>
+      <data key="d6">Both murders and robberies are events associated with the sinister history of a valuable stone</data>
+    </edge>
+    <edge source="HOLBORN" target="ALPHA INN">
+      <data key="d5">7.0</data>
+      <data key="d6">The Alpha Inn is located in the Holborn district of London, making them geographically related</data>
+    </edge>
+    <edge source="HOLBORN" target="WIMPLOLE STREET">
+      <data key="d5">6.0</data>
+      <data key="d6">Wimpole Street is located in Holborn, establishing a relationship based on their geographic proximity</data>
+    </edge>
+    <edge source="HOLBORN" target="HARLEY STREET">
+      <data key="d5">6.0</data>
+      <data key="d6">Harley Street is also situated in Holborn, linking it geographically as part of the same area</data>
+    </edge>
+    <edge source="HOLBORN" target="WIGMORE STREET">
+      <data key="d5">1.0</data>
+      <data key="d6">Wigmore Street runs into Holborn, showing their proximity in the City of Westminster</data>
+    </edge>
+    <edge source="DIAMOND" target="GOOSE">
+      <data key="d5">9.0</data>
+      <data key="d6">The goose is directly related to the diamond discovery, as the diamond was found in its crop, leading to its significance.</data>
+    </edge>
+    <edge source="STONE" target="AMOY RIVER">
+      <data key="d5">9.0</data>
+      <data key="d6">The stone was found in the banks of the Amoy River, linking its existence to this geographical location</data>
+    </edge>
+    <edge source="AMOY RIVER" target="ROBBERIES">
+      <data key="d5">1.0</data>
+      <data key="d6">The Amoy River serves as a significant location connected to the robberies associated with the pursuit of the stone</data>
+    </edge>
+  </graph>
+</graphml>

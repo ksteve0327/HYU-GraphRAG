@@ -1,0 +1,35 @@
+{
+  "community": 327,
+  "level": 2,
+  "parent": 66,
+  "size": 2,
+  "title": "Rival Showmen Community: Ronder, Sanger, and Wombwell",
+  "summary": "This community comprises three prominent figures in the wild beast show industry: Ronder, Sanger, and Wombwell. Ronder serves as a notable rival to Sanger, while Wombwell’s rivalry with Sanger indicates the competitive dynamics in their professional relationships and the impact they have had on each other’s careers.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "WOMBWELL",
+      "label": "WOMBWELL",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Wombwell was one of the greatest showmen of his day and a rival to Ronder."
+    },
+    {
+      "id": "SANGER",
+      "label": "SANGER",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Sanger was also one of the greatest showmen and a rival to Ronder."
+    }
+  ],
+  "edges": [
+    {
+      "source": "WOMBWELL",
+      "target": "SANGER",
+      "weight": 5.0,
+      "description": "Wombwell and Sanger were both rivals to Ronder in the wild beast show industry"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="FRANKLAND">
+      <data key="d0">FRANKLAND</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">13</data>
+      <data key="d3">5</data>
+      <data key="d4">Frankland is a prominent character associated with Lafter Hall, playing a significant role in the personal and plot dynamics of the narrative. He is depicted as an old man with a cranky demeanor, notably characterized by his strained relationship with his daughter, Laura Lyons, whom he refuses to support. This complex father-daughter relationship adds depth to his character and highlights themes of familial obligation and conflict within the story.
+
+Interestingly, Frankland believes he possesse...</data>
+    </node>
+    <node id="LAURA LYONS">
+      <data key="d0">LAURA LYONS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">10</data>
+      <data key="d3">6</data>
+      <data key="d4">Laura Lyons is a significant character in the investigation surrounding the mystery of Sir Charles Baskerville's death. She resides in Coombe Tracey and is believed to have a close connection with Stapleton, which makes her a potentially valuable source of information for Watson and Sherlock Holmes during their inquiry. As the daughter of Frankland, Laura has faced several personal challenges, particularly following her marriage to an artist, which led to a estrangement from her father who has ...</data>
+    </node>
+    <node id="CONVICT ON THE MOOR">
+      <data key="d0">CONVICT ON THE MOOR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The convict is a person of interest being discussed, suspected to be receiving food from a messenger.</data>
+    </node>
+    <node id="BOY WITH A BUNDLE">
+      <data key="d0">BOY WITH A BUNDLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A small urchin who is suspected of bringing food to the convict on the moor.</data>
+    </node>
+    <node id="MIDDLETON'S PARK">
+      <data key="d0">MIDDLETON'S PARK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Middleton's park is a location where Frankland established a right of way.</data>
+    </node>
+    <node id="COURT OF QUEEN'S BENCH">
+      <data key="d0">COURT OF QUEEN'S BENCH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The Court of Queen's Bench is a legal institution where Frankland had previously won a case against Sir John Morland.</data>
+    </node>
+    <node id="FERNWOORTHY">
+      <data key="d0">FERNWOORTHY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Fernworthy is a locality where people used to picnic, referenced in the context of Frankland's establishment of rights.</data>
+    </node>
+    <node id="REGINA">
+      <data key="d0">REGINA</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Regina represents the legal authority or monarchy in the context of the case Frankland v. Regina.</data>
+    </node>
+    <node id="MR. VANDELEUR">
+      <data key="d0">MR. VANDELEUR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Mr. Vandeleur is identified as a person connected to Laura Lyons and suspected of deceiving her.</data>
+    </node>
+    <edge source="FRANKLAND" target="LAURA LYONS">
+      <data key="d5">8.0</data>
+      <data key="d6">Frankland's refusal to support his daughter has significantly impacted her life, showcasing an adversarial relationship.</data>
+    </edge>
+    <edge source="FRANKLAND" target="MIDDLETON'S PARK">
+      <data key="d5">8.0</data>
+      <data key="d6">Frankland established a right of way through Middleton's park</data>
+    </edge>
+    <edge source="FRANKLAND" target="REGINA">
+      <data key="d5">8.0</data>
+      <data key="d6">Frankland v. Regina represents a legal case involving the location of Frankland and the legal authority of Regina</data>
+    </edge>
+    <edge source="FRANKLAND" target="CONVICT ON THE MOOR">
+      <data key="d5">7.0</data>
+      <data key="d6">Frankland claims to know secrets about the convict's whereabouts and refuses to assist the police in capturing him.</data>
+    </edge>
+    <edge source="FRANKLAND" target="BOY WITH A BUNDLE">
+      <data key="d5">6.0</data>
+      <data key="d6">Frankland observes the boy, thinking he has vital information about the convict and the boy's errand.</data>
+    </edge>
+    <edge source="FRANKLAND" target="COURT OF QUEEN'S BENCH">
+      <data key="d5">5.0</data>
+      <data key="d6">Frankland won a legal case at the Court of Queen's Bench</data>
+    </edge>
+    <edge source="FRANKLAND" target="FERNWOORTHY">
+      <data key="d5">1.0</data>
+      <data key="d6">Frankland's legal actions affected the rights of picnickers from Fernworthy</data>
+    </edge>
+    <edge source="LAURA LYONS" target="MR. VANDELEUR">
+      <data key="d5">7.0</data>
+      <data key="d6">Mr. Vandeleur is involved with Laura Lyons, having offered her marriage under false pretenses.</data>
+    </edge>
+    <edge source="CONVICT ON THE MOOR" target="BOY WITH A BUNDLE">
+      <data key="d5">8.0</data>
+      <data key="d6">The boy with a bundle is believed to be delivering food to the convict, indicating a connection between them.</data>
+    </edge>
+  </graph>
+</graphml>

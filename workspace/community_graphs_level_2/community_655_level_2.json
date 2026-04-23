@@ -1,0 +1,61 @@
+{
+  "community": 655,
+  "level": 2,
+  "parent": 291,
+  "size": 3,
+  "title": "Gold King Community",
+  "summary": "The Gold King Community is centered around the influential figure known as the Gold King, his wife Maria Pinto, and his governess Miss Grace Dunbar. Their relationships explore the interplay of personal dynamics and business affairs impacting broader communities and nations.",
+  "rank": 8.0,
+  "nodes": [
+    {
+      "id": "GOLD KING",
+      "label": "GOLD KING",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 2,
+      "description": "The Gold King is a wealthy individual deeply engaged in large-scale business affairs that significantly impact both communities and nations. Recognizing the influence of others on his actions, he navigates a complex landscape of relationships, balancing various interests and responsibilities inherent in his position. \n\nAdditionally, the Gold King's personal life is characterized by intricate dynamics, particularly concerning his interactions with family members. He has a wife and a governess, s..."
+    },
+    {
+      "id": "MARIA PINTO",
+      "label": "MARIA PINTO",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Maria Pinto is the wife of the Gold King, originally from Brazil and the daughter of a government official in Manaos."
+    },
+    {
+      "id": "MISS GRACE DUNBAR",
+      "label": "MISS GRACE DUNBAR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "Miss Grace Dunbar is the governess to the Gold King's two children who becomes the object of the Gold King's affection."
+    }
+  ],
+  "edges": [
+    {
+      "source": "GOLD KING",
+      "target": "MARIA PINTO",
+      "weight": 8.0,
+      "description": "The Gold King was in love with Maria Pinto, whom he married while gold-hunting in Brazil"
+    },
+    {
+      "source": "GOLD KING",
+      "target": "MISS GRACE DUNBAR",
+      "weight": 7.0,
+      "description": "The Gold King developed passionate feelings for Miss Grace Dunbar, his children's governess"
+    },
+    {
+      "source": "MARIA PINTO",
+      "target": "GOLD KING",
+      "weight": 7.0,
+      "description": "Maria Pinto remains devoted to the Gold King despite their differences"
+    },
+    {
+      "source": "MISS GRACE DUNBAR",
+      "target": "GOLD KING",
+      "weight": 1.0,
+      "description": "Miss Grace Dunbar is a significant figure in the Gold King's life as he expresses a desire to marry her"
+    }
+  ]
+}

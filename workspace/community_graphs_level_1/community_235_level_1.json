@@ -1,0 +1,35 @@
+{
+  "community": 235,
+  "level": 1,
+  "parent": 25,
+  "size": 2,
+  "title": "Investigation into Sir Robert's Behavior",
+  "summary": "The community is primarily centered around Mr. Mason and his associate Stephens, who are investigating unsettling behaviors associated with Sir Robert. This investigation involves a strong collaboration between Mason and Stephens, reflecting their deep engagement with the issue at hand.",
+  "rank": 6.0,
+  "nodes": [
+    {
+      "id": "MR. MASON",
+      "label": "MR. MASON",
+      "type": "PERSON",
+      "degree": 3,
+      "frequency": 1,
+      "description": "Mr. Mason is a character who brings concerns about Sir Robert's behavior and seeks Mr. Holmes' help to investigate."
+    },
+    {
+      "id": "STEPHENS",
+      "label": "STEPHENS",
+      "type": "PERSON",
+      "degree": 2,
+      "frequency": 1,
+      "description": "Stephens is mentioned as Mr. Mason's associate who was present during the discovery of the mummy in the crypt."
+    }
+  ],
+  "edges": [
+    {
+      "source": "STEPHENS",
+      "target": "MR. MASON",
+      "weight": 5.0,
+      "description": "Stephens collaborated with Mr. Mason in uncovering details about Sir Robert’s activities, indicating a strong partnership"
+    }
+  ]
+}

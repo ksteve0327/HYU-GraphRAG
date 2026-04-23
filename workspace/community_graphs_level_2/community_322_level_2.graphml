@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BRIXTON ROAD">
+      <data key="d0">BRIXTON ROAD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">10</data>
+      <data key="d3">9</data>
+      <data key="d4">Brixton Road is a notable location in London, intricately connected to various events and investigations, particularly relating to criminal activity. It is the street where significant moments in a mysterious case unfolded, including the death of Mr. Drebber, whose body was discovered there, many miles away from Euston Station. Furthermore, Brixton Road is associated with another tragic event, as it is where the body of Joseph Stangerson was also found.
+
+The setting is portrayed as somewhat ble...</data>
+    </node>
+    <node id="POLICE CONSTABLE">
+      <data key="d0">POLICE CONSTABLE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">A police constable is a member of the police force observing the scene and managing the inquiries related to the case in progress.</data>
+    </node>
+    <node id="WHITE HART TAVERN">
+      <data key="d0">WHITE HART TAVERN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The White Hart Tavern is a landmark mentioned in relation to the location of the found wedding ring on Brixton Road.</data>
+    </node>
+    <edge source="BRIXTON ROAD" target="WHITE HART TAVERN">
+      <data key="d5">7.0</data>
+      <data key="d6">The White Hart Tavern is located on Brixton Road, which is relevant to the case involving the found wedding ring</data>
+    </edge>
+    <edge source="BRIXTON ROAD" target="POLICE CONSTABLE">
+      <data key="d5">6.0</data>
+      <data key="d6">The police constable is present on Brixton Road, overseeing the events of the investigation</data>
+    </edge>
+  </graph>
+</graphml>

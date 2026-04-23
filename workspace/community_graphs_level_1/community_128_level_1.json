@@ -1,0 +1,91 @@
+{
+  "community": 128,
+  "level": 1,
+  "parent": 8,
+  "size": 6,
+  "title": "Criminal Investigation at Manor House and Surrounding Entities",
+  "summary": "The community centers around the Manor House, with key entities including the moat, a knife, dumb-bell, American boots, and a bundle of clothing. These entities are interconnected through evidence linked to a murder investigation involving Willoughby Smith, highlighting the complexities and challenges faced by law enforcement in unraveling the circumstances of the case.",
+  "rank": 8.5,
+  "nodes": [
+    {
+      "id": "DUMB-BELL",
+      "label": "DUMB-BELL",
+      "type": "EVENT",
+      "degree": 5,
+      "frequency": 2,
+      "description": "The dumb-bell is a significant piece of evidence in a murder investigation, linked to potential foul play. It was raised from the moat, highlighting its relevance to the case. In the context of this investigation, according to the detective Sherlock Holmes, the missing dumb-bell is considered crucial and needs to be meticulously traced to uncover its connections to the crime. The presence and disappearance of the dumb-bell underscore its importance in piecing together the circumstances surround..."
+    },
+    {
+      "id": "KNIFE",
+      "label": "KNIFE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 2,
+      "description": "The entity in focus is the \"KNIFE,\" which plays a crucial role in the investigation surrounding the murder of Willoughby Smith. A long, deadly knife was discovered at a location some distance away from the victim's body. This find is significant as it contributes to the examination of whether the fatal injuries might have been self-inflicted. The presence of the knife not only raises questions about the possibility of suicide but also indicates a higher level of violence and severity in the cir..."
+    },
+    {
+      "id": "MOAT",
+      "label": "MOAT",
+      "type": "GEO",
+      "degree": 3,
+      "frequency": 3,
+      "description": "The \"MOAT\" refers to the water body that encircles the Manor House, serving multiple significant roles in the context of a criminal investigation. It acts as a physical barrier that complicates any potential escape routes, particularly in relation to a murder that has occurred in the vicinity. The moat is not merely a decorative feature; it is integral to understanding the suspicious activities that have been observed around the old house. \n\nSeveral reports have indicated that the area surround..."
+    },
+    {
+      "id": "BUNDLE",
+      "label": "BUNDLE",
+      "type": "EVENT",
+      "degree": 3,
+      "frequency": 1,
+      "description": "The bundle extracted from the moat contains crucial evidence tied to the ongoing investigation and was intentionally hidden."
+    },
+    {
+      "id": "AMERICAN BOOTS",
+      "label": "AMERICAN BOOTS",
+      "type": "EVENT",
+      "degree": 2,
+      "frequency": 1,
+      "description": "A pair of American boots found among the evidence retrieved from the moat, suggesting the presence of an unknown individual."
+    },
+    {
+      "id": "CLOTHING",
+      "label": "CLOTHING",
+      "type": "EVENT",
+      "degree": 1,
+      "frequency": 1,
+      "description": "A set of clothing retrieved from the bundle serves as key evidence, with particular features that suggest its significance to the case."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DUMB-BELL",
+      "target": "MOAT",
+      "weight": 9.0,
+      "description": "The dumb-bell was hidden in the moat, indicating it is a significant piece of evidence related to the investigation"
+    },
+    {
+      "source": "DUMB-BELL",
+      "target": "BUNDLE",
+      "weight": 8.0,
+      "description": "The dumb-bell is part of the bundle of evidence that was hidden, indicating it is significant for the case"
+    },
+    {
+      "source": "BUNDLE",
+      "target": "CLOTHING",
+      "weight": 7.0,
+      "description": "The clothing found in the bundle is integral to the investigation, suggesting connections to the case"
+    },
+    {
+      "source": "AMERICAN BOOTS",
+      "target": "DUMB-BELL",
+      "weight": 6.0,
+      "description": "American boots were found alongside the dumb-bell, suggesting they belong to an individual relevant to the investigation"
+    },
+    {
+      "source": "BUNDLE",
+      "target": "KNIFE",
+      "weight": 1.0,
+      "description": "The knife was displayed alongside other items in the bundle, indicating it is related to the outcomes of the investigation"
+    }
+  ]
+}

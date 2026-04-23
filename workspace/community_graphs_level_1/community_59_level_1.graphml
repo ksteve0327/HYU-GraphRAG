@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="TOBY">
+      <data key="d0">TOBY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">5</data>
+      <data key="d4">Toby is a notable canine character who aids the famous detective Sherlock Holmes in his investigative pursuits. Described as a half spaniel and half lurcher, Toby possesses an exceptional sense of smell that makes him invaluable in tracking down scents and leads. His intelligence and determination are reflected in the way he assists Holmes in solving complex cases.
+
+Toby is particularly recognized for his role in helping Holmes locate men being pursued, showcasing his tracking abilities. He fol...</data>
+    </node>
+    <node id="KENNINGTON LANE">
+      <data key="d0">KENNINGTON LANE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">Kennington Lane is a specific location in London where the pursuit occurs.</data>
+    </node>
+    <node id="BOND STREET">
+      <data key="d0">BOND STREET</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Bond Street is a notable location situated in London, recognized for its historical and contemporary significance. It is specifically referenced in connection with a milliner’s account for Mrs. Straker, indicating that this street has been a hub for fashion and luxury, often associated with high-end retail and bespoke services. Furthermore, Bond Street plays a role as part of the route taken by pursued individuals in a narrative context, suggesting its importance as a thoroughfare within the ci...</data>
+    </node>
+    <node id="MORNING AIR">
+      <data key="d0">MORNING AIR</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The morning air is referenced as a metaphorical element, indicative of the ambiance during the search for the pursued individuals.</data>
+    </node>
+    <edge source="TOBY" target="KENNINGTON LANE">
+      <data key="d5">8.0</data>
+      <data key="d6">Toby, the dog, is tracking the scent of the pursued individuals along Kennington Lane during the search.</data>
+    </edge>
+    <edge source="KENNINGTON LANE" target="BOND STREET">
+      <data key="d5">4.0</data>
+      <data key="d6">Kennington Lane is part of the zigzag journey taken by the pursued individuals, connecting it to Bond Street.</data>
+    </edge>
+    <edge source="KENNINGTON LANE" target="MORNING AIR">
+      <data key="d5">1.0</data>
+      <data key="d6">The reference to the morning air portrays the setting of the events as they unfold on Kennington Lane.</data>
+    </edge>
+  </graph>
+</graphml>

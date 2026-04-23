@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="LADY FRANCES">
+      <data key="d0">LADY FRANCES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">2</data>
+      <data key="d4">Lady Frances is a central character embroiled in a critical and alarming mystery investigated by Sherlock Holmes and Dr. Watson. She finds herself in a perilous situation, suspected of being buried alive after having been incapacitated by chloroform. This dangerous predicament raises significant concerns about her well-being and highlights the urgency of the investigation. The involvement of Holmes and Watson underscores her importance in the narrative, as they work to unravel the circumstances...</data>
+    </node>
+    <node id="COFFIN">
+      <data key="d0">COFFIN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">The coffin is an ancestral resting place from which Lady Beatrice's body was temporarily removed for concealment.</data>
+    </node>
+    <node id="REV. DR. SHLESSINGER">
+      <data key="d0">REV. DR. SHLESSINGER</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">Rev. Dr. Shlessinger is a missionary characterized as a dangerous man under the alias Holy Peters, involved in morally dubious activities.</data>
+    </node>
+    <node id="PETERS">
+      <data key="d0">PETERS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">Peters is a pivotal character entwined in the mystery surrounding the case of Lady Frances Carfax. He displays a notable sense of authority and frustration, particularly during the confrontation with the renowned detective Holmes. His involvement in the incident regarding the coffin suggests that he plays a significant role in the unfolding drama, hinting at deeper complexities in his character and motivations. As someone closely associated with the investigation of Lady Frances Carfax's disapp...</data>
+    </node>
+    <node id="MISSING LADY">
+      <data key="d0">MISSING LADY</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">The "MISSING LADY" refers to a crucial figure in the ongoing investigation led by Holmes and Watson. This unidentified woman is believed to be connected to a specific house that plays a significant role in the case they are pursuing. Additionally, she was notably present at a wedding party, where she attempted to enter by claiming to be a relation of Lord St. Simon. Her actions at the party have raised suspicions and added intrigue to her circumstances, as she is not only missing but also direc...</data>
+    </node>
+    <node id="BRIXTON WORKHOUSE INFIRMARY">
+      <data key="d0">BRIXTON WORKHOUSE INFIRMARY</data>
+      <data key="d1">GEO</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The Brixton Workhouse Infirmary is the place where the body of an old nurse, believed to be related to Peters, was found.</data>
+    </node>
+    <node id="THE FUNERAL">
+      <data key="d0">THE FUNERAL</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">The funeral of Lady Frances is scheduled to take place, which creates urgency to uncover the truth about her situation.</data>
+    </node>
+    <node id="BOVINGTON'S">
+      <data key="d0">BOVINGTON'S</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Bovington's is a pawnbroker located in Westminster Road where relevant items, potentially related to the investigation, were pawned.</data>
+    </node>
+    <node id="PENDANT">
+      <data key="d0">PENDANT</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The silver-and-brilliant pendant mentioned is an item of interest linked to the case, suggesting potential clues about Lady Frances's whereabouts.</data>
+    </node>
+    <node id="STIMSON AND CO.">
+      <data key="d0">STIMSON AND CO.</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Stimson and Co. is a funeral service responsible for carrying out the burial of the old nurse found in the workhouse infirmary.</data>
+    </node>
+    <node id="BRIXTON WORKHOUSE INN">
+      <data key="d0">BRIXTON WORKHOUSE INN</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Brixton Workhouse Infirmary is a facility where elderly and ailing individuals are cared for, located in Brixton, London.</data>
+    </node>
+    <node id="THE UNDERTAKER'S WIFE">
+      <data key="d0">THE UNDERTAKER'S WIFE</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The undertaker's wife provides a critical remark that becomes a clue in the case about the coffin and the burial of Lady Frances.</data>
+    </node>
+    <node id="CHLOROFORM">
+      <data key="d0">CHLOROFORM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Chloroform is the substance used to incapacitate Lady Frances, complicating the situation surrounding her potential burial.</data>
+    </node>
+    <edge source="LADY FRANCES" target="COFFIN">
+      <data key="d5">9.0</data>
+      <data key="d6">Lady Frances is threatened with burial premature to her death in the coffin, making it central to her fate</data>
+    </edge>
+    <edge source="LADY FRANCES" target="REV. DR. SHLESSINGER">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Frances is in danger due to her association with the Rev. Dr. Shlessinger, suggesting a criminal relationship</data>
+    </edge>
+    <edge source="LADY FRANCES" target="THE FUNERAL">
+      <data key="d5">8.0</data>
+      <data key="d6">Lady Frances's scheduled funeral emphasizes the dire situation she is in, as it may be premature if she is still alive</data>
+    </edge>
+    <edge source="LADY FRANCES" target="THE UNDERTAKER'S WIFE">
+      <data key="d5">7.0</data>
+      <data key="d6">The remark made by the undertaker's wife about the coffin pertains directly to the situation of Lady Frances, linking her to the investigation</data>
+    </edge>
+    <edge source="LADY FRANCES" target="CHLOROFORM">
+      <data key="d5">1.0</data>
+      <data key="d6">The use of chloroform is directly related to the circumstances that put Lady Frances's life in jeopardy, making it critical in her case</data>
+    </edge>
+    <edge source="COFFIN" target="MISSING LADY">
+      <data key="d5">7.0</data>
+      <data key="d6">The missing lady's fate is connected to the coffin, which is believed to contain her body or relate to her disappearance</data>
+    </edge>
+    <edge source="COFFIN" target="PETERS">
+      <data key="d5">6.0</data>
+      <data key="d6">Peters describes the coffin as being in use and containing a body, specifically that of Rose Spender.</data>
+    </edge>
+    <edge source="COFFIN" target="BRIXTON WORKHOUSE INN">
+      <data key="d5">6.0</data>
+      <data key="d6">The coffin seems to be linked to an event involving someone from Brixton Workhouse Infirmary, related to the investigation of a missing lady</data>
+    </edge>
+    <edge source="REV. DR. SHLESSINGER" target="BOVINGTON'S">
+      <data key="d5">6.0</data>
+      <data key="d6">The pawning of the pendant at Bovington’s is directly related to Rev. Dr. Shlessinger's actions in the investigation</data>
+    </edge>
+    <edge source="REV. DR. SHLESSINGER" target="PENDANT">
+      <data key="d5">1.0</data>
+      <data key="d6">The pendant is tied to the investigation of Rev. Dr. Shlessinger, indicating a connection to his criminal activity</data>
+    </edge>
+    <edge source="PETERS" target="BRIXTON WORKHOUSE INFIRMARY">
+      <data key="d5">4.0</data>
+      <data key="d6">Peters mentioned the Brixton Workhouse Infirmary, which is where the body of an old nurse, closely related to Peters, was found.</data>
+    </edge>
+    <edge source="BRIXTON WORKHOUSE INFIRMARY" target="STIMSON AND CO.">
+      <data key="d5">1.0</data>
+      <data key="d6">Stimson and Co. is handling the funeral of the old nurse who was discovered in the Brixton Workhouse Infirmary.</data>
+    </edge>
+  </graph>
+</graphml>

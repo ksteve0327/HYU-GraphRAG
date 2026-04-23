@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MORDECAI SMITH">
+      <data key="d0">MORDECAI SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">11</data>
+      <data key="d3">5</data>
+      <data key="d4">Mordecai Smith is a boatman and the owner of the steam launch named Aurora, which plays a central role in an ongoing investigation led by Sherlock Holmes. He operates a boat rental service adjacent to a wooden wharf, indicating his deep involvement in local maritime activities. 
+
+Recently, Smith went missing alongside his son, Jim, shortly after they launched the Aurora. Their disappearance has drawn significant attention, and the circumstances surrounding it are being actively investigated. Re...</data>
+    </node>
+    <node id="SMALL BRICK HOUSE">
+      <data key="d0">SMALL BRICK HOUSE</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">A small brick house located close to the wooden wharf where boats are rented.</data>
+    </node>
+    <node id="MILLBANK">
+      <data key="d0">MILLBANK</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Millbank is the location mentioned where the launch Aurora is thought to dock, opposite to Mordecai Smith's landing-stage</data>
+    </node>
+    <node id="SMITH'S WHARF">
+      <data key="d0">SMITH'S WHARF</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Smith's Wharf is the location from which Mordecai Smith and his son Jim departed in the steam launch Aurora.</data>
+    </node>
+    <node id="JIM SMITH">
+      <data key="d0">JIM SMITH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Jim Smith is the son of Mordecai Smith, who also went missing with his father in the steam launch Aurora.</data>
+    </node>
+    <edge source="MORDECAI SMITH" target="JIM SMITH">
+      <data key="d5">9.0</data>
+      <data key="d6">Jim Smith is the son of Mordecai Smith, accompanying him on the Aurora at the time of their disappearance</data>
+    </edge>
+    <edge source="MORDECAI SMITH" target="SMALL BRICK HOUSE">
+      <data key="d5">1.0</data>
+      <data key="d6">The small brick house is the residence of Mordecai Smith, who operates the boat rental service</data>
+    </edge>
+    <edge source="MORDECAI SMITH" target="MILLBANK">
+      <data key="d5">1.0</data>
+      <data key="d6">Mordecai Smith's landing-stage is located at Millbank, where the Aurora is to be watched</data>
+    </edge>
+    <edge source="MORDECAI SMITH" target="SMITH'S WHARF">
+      <data key="d5">1.0</data>
+      <data key="d6">Mordecai Smith departed from Smith's Wharf with his son in the steam launch Aurora</data>
+    </edge>
+  </graph>
+</graphml>

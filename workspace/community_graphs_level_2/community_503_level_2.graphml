@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MURDER JOB">
+      <data key="d0">MURDER JOB</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">The murder job refers to the premeditated attack on the mine manager and the engineer at Crow Hill, marked by violence and chaos.</data>
+    </node>
+    <node id="ANDREWS">
+      <data key="d0">ANDREWS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">Andrews is a young man characterized by his involvement in a murder job, where he exhibits aggressive behavior, particularly against the mine manager during</data>
+    </node>
+    <edge source="MURDER JOB" target="ANDREWS">
+      <data key="d5">9.0</data>
+      <data key="d6">Andrews played a key role in the murder job by actively participating in the shooting of the mine manager</data>
+    </edge>
+  </graph>
+</graphml>

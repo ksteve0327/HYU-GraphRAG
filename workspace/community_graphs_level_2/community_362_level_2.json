@@ -1,0 +1,35 @@
+{
+  "community": 362,
+  "level": 2,
+  "parent": 100,
+  "size": 2,
+  "title": "The Ship and The Bay",
+  "summary": "This community is centered around 'The Ship', which serves as the platform for a conspiracy and uprising among its crew. The 'Bay' is a significant geographic feature that contextualizes the events that unfold during the ship's journey. The relationship between the ship and the bay highlights a pivotal backdrop for the unfolding narrative.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "THE SHIP",
+      "label": "THE SHIP",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The ship serves as the setting for the events described, particularly the conspiracy and uprising."
+    },
+    {
+      "id": "THE BAY",
+      "label": "THE BAY",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Bay is the body of water that the ship crossed during their journey prior to the uprising."
+    }
+  ],
+  "edges": [
+    {
+      "source": "THE BAY",
+      "target": "THE SHIP",
+      "weight": 4.0,
+      "description": "The ship traversed the Bay, providing geographic context to the narrative of the uprising."
+    }
+  ]
+}

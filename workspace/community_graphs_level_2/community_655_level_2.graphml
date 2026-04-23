@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GOLD KING">
+      <data key="d0">GOLD KING</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">The Gold King is a wealthy individual deeply engaged in large-scale business affairs that significantly impact both communities and nations. Recognizing the influence of others on his actions, he navigates a complex landscape of relationships, balancing various interests and responsibilities inherent in his position. 
+
+Additionally, the Gold King's personal life is characterized by intricate dynamics, particularly concerning his interactions with family members. He has a wife and a governess, s...</data>
+    </node>
+    <node id="MARIA PINTO">
+      <data key="d0">MARIA PINTO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Maria Pinto is the wife of the Gold King, originally from Brazil and the daughter of a government official in Manaos.</data>
+    </node>
+    <node id="MISS GRACE DUNBAR">
+      <data key="d0">MISS GRACE DUNBAR</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Miss Grace Dunbar is the governess to the Gold King's two children who becomes the object of the Gold King's affection.</data>
+    </node>
+    <edge source="GOLD KING" target="MARIA PINTO">
+      <data key="d5">7.0</data>
+      <data key="d6">Maria Pinto remains devoted to the Gold King despite their differences</data>
+    </edge>
+    <edge source="GOLD KING" target="MISS GRACE DUNBAR">
+      <data key="d5">1.0</data>
+      <data key="d6">Miss Grace Dunbar is a significant figure in the Gold King's life as he expresses a desire to marry her</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,49 @@
+{
+  "community": 418,
+  "level": 2,
+  "parent": 132,
+  "size": 3,
+  "title": "Miss Hatty Doran and San Francisco Context",
+  "summary": "The community centers around Miss Hatty Doran, her relationships with Lord St. Simon, and the role of San Francisco in their story. Each entity is interconnected through personal and familial ties, particularly focusing on the significance of their backgrounds and the dynamics of their interactions.",
+  "rank": 6.5,
+  "nodes": [
+    {
+      "id": "MISS HATTY DORAN",
+      "label": "MISS HATTY DORAN",
+      "type": "PERSON",
+      "degree": 6,
+      "frequency": 1,
+      "description": "Miss Hatty Doran is described as the bride of Lord St. Simon who disappeared, and whose character and background are being investigated by Holmes."
+    },
+    {
+      "id": "SAN FRANCISCO",
+      "label": "SAN FRANCISCO",
+      "type": "GEO",
+      "degree": 2,
+      "frequency": 4,
+      "description": "San Francisco is a vibrant city in California that serves as a significant backdrop for various personal relationships and events involving key characters. Notably, it is the location where Lord St. Simon and Miss Hatty Doran first met, marking the beginning of their relationship. Additionally, San Francisco is the residence of Aloysius Doran, further connecting the Doran family to the city's social fabric.\n\nThe city also plays a pivotal role in the life of Mrs. Moulton. It is here that her fat..."
+    },
+    {
+      "id": "PACIFIC SLOPE",
+      "label": "PACIFIC SLOPE",
+      "type": "GEO",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The Pacific Slope refers to a region associated with significant wealth and mining, where Miss Hatty Doran’s father made his fortune."
+    }
+  ],
+  "edges": [
+    {
+      "source": "MISS HATTY DORAN",
+      "target": "SAN FRANCISCO",
+      "weight": 5.0,
+      "description": "Miss Hatty Doran met Lord St. Simon in San Francisco, which is pivotal to their romantic storyline"
+    },
+    {
+      "source": "MISS HATTY DORAN",
+      "target": "PACIFIC SLOPE",
+      "weight": 4.0,
+      "description": "Miss Hatty Doran's family wealth came from mining on the Pacific Slope, which shaped her background and her father's significance"
+    }
+  ]
+}

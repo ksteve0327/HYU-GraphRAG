@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="MAJOR SHOLTO">
+      <data key="d0">MAJOR SHOLTO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">21</data>
+      <data key="d3">6</data>
+      <data key="d4">Major Sholto is a significant character intertwined with the plot surrounding the treasure associated with Captain Morstan's demise. He holds a crucial role in the story, as his actions and past experiences are deeply linked to the central themes of treasure and tragedy. Sholto, a military officer, is depicted as having a troubled history, particularly involving Jonathan Small, who emerges as a key player in the narrative surrounding the hidden treasure.
+
+Having traveled to India with the inten...</data>
+    </node>
+    <node id="34TH BOMBAY INFANTRY">
+      <data key="d0">34TH BOMBAY INFANTRY</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The 34th Bombay Infantry is a historical military unit associated with key figures such as Major Sholto and Captain Morstan. Major Sholto, a significant leader within the regiment, has a notable connection to the unit's history. The regiment is also linked to Captain Morstan, suggesting a shared service background between the two men. This connection implies that the 34th Bombay Infantry may play a critical role in the context of Morstan's mysterious disappearance. Both Major Sholto and Captain...</data>
+    </node>
+    <node id="LA RAO">
+      <data key="d0">LA RAO</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">Lal Rao is a butler associated with Major Sholto's household and has a questionable character according to Mrs. Bernstone.</data>
+    </node>
+    <node id="DR. SOMERTON">
+      <data key="d0">DR. SOMERTON</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">Dr. Somerton is a notable character, primarily recognized as the surgeon in the Andaman settlement. He is distinguished for his medical expertise and his role within the community. Recently, Dr. Somerton encountered a significant health concern, as he fell ill with a fever, which prompted an important interaction with the narrator of the story. This episode highlights not only his vulnerabilities but also the depth of his character. Additionally, he is known for engaging in card games, suggesti...</data>
+    </node>
+    <node id="UPPER NORWORD">
+      <data key="d0">UPPER NORWORD</data>
+      <data key="d1">GEO</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Upper Norword is a location mentioned in relation to Major Sholto.</data>
+    </node>
+    <node id="APRIL 28, 1882">
+      <data key="d0">APRIL 28, 1882</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The date Major Sholto died, which is significant in the investigation of Captain Morstan's disappearance.</data>
+    </node>
+    <node id="FOUR ASSOCIATES">
+      <data key="d0">FOUR ASSOCIATES</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The four associates refer to Jonathan Small's accomplices in the treasure plot, whose identities are not detailed but are integral to the story.</data>
+    </node>
+    <node id="DEATH-BED">
+      <data key="d0">DEATH-BED</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">The death-bed refers to the critical moment when Major Sholto is nearing death, creating urgency for Jonathan Small regarding the treasure.</data>
+    </node>
+    <node id="PRISON-OFFICIALS">
+      <data key="d0">PRISON-OFFICIALS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Prison-officials are responsible for overseeing the operations and management of the penal settlement.</data>
+    </node>
+    <node id="HIDDEN TREASURE">
+      <data key="d0">HIDDEN TREASURE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">Hidden treasure refers to a significant amount of wealth in jewels and pearls that is mentioned by the narrator.</data>
+    </node>
+    <edge source="MAJOR SHOLTO" target="34TH BOMBAY INFANTRY">
+      <data key="d5">7.0</data>
+      <data key="d6">Major Sholto served in the 34th Bombay Infantry, indicating his military background</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="FOUR ASSOCIATES">
+      <data key="d5">7.0</data>
+      <data key="d6">Major Sholto's actions and decisions are influenced by the threat posed by Jonathan Small and his four associates, reflecting the tension between them.</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="DR. SOMERTON">
+      <data key="d5">7.0</data>
+      <data key="d6">Dr. Somerton and Major Sholto are both involved in social activities such as card games in the Andamans</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="UPPER NORWORD">
+      <data key="d5">5.0</data>
+      <data key="d6">Major Sholto is linked to Upper Norword as a resident and was a notable figure there</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="LA RAO">
+      <data key="d5">5.0</data>
+      <data key="d6">Lal Rao serves as the butler in Major Sholto’s household, indicating a relationship of employment and service.</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="PRISON-OFFICIALS">
+      <data key="d5">4.0</data>
+      <data key="d6">Major Sholto interacts with prison officials, discussing matters related to the life in the settlement</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="APRIL 28, 1882">
+      <data key="d5">1.0</data>
+      <data key="d6">Major Sholto died on this date, a key event in the mystery</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="DEATH-BED">
+      <data key="d5">1.0</data>
+      <data key="d6">The concept of the death-bed is significant as it represents a turning point for Major Sholto in his dealings with Jonathan Small.</data>
+    </edge>
+    <edge source="MAJOR SHOLTO" target="HIDDEN TREASURE">
+      <data key="d5">1.0</data>
+      <data key="d6">The narrator discusses the hidden treasure with Major Sholto, seeking advice on its rightful ownership</data>
+    </edge>
+  </graph>
+</graphml>

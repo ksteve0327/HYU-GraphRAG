@@ -1,0 +1,115 @@
+{
+  "community": 342,
+  "level": 2,
+  "parent": 80,
+  "size": 6,
+  "title": "University Examination Scandal Community",
+  "summary": "This community centers around the University and the critical Examination event tainted by allegations of tampering. It illustrates the connections between students, faculty, and the institution's reputation, alongside the ongoing tensions caused by the scandal.",
+  "rank": 7.5,
+  "nodes": [
+    {
+      "id": "UNIVERSITY",
+      "label": "UNIVERSITY",
+      "type": "ORGANIZATION",
+      "degree": 10,
+      "frequency": 4,
+      "description": "The University is an academic institution characterized by its role in facilitating education and examinations for its students. It serves as the educational foundation for individuals like Gilchrist, Daulat Ras, and Miles McLaren, who engage in learning and preparation for their examinations within its environment. The institution is recognized as a broader entity that encompasses various colleges, indicating that its influence and operations extend beyond individual departments or faculties.\n..."
+    },
+    {
+      "id": "EXAMINATION",
+      "label": "EXAMINATION",
+      "type": "EVENT",
+      "degree": 8,
+      "frequency": 5,
+      "description": "The upcoming examination, an important academic event at the University, is currently under serious threat due to allegations of paper tampering. This situation is causing significant distress among both students and staff, as concerns mount over the integrity of the assessment process. The examination in question is critical, not only as a measure of students' academic abilities but also because it is central to an ongoing investigation into potential misconduct.\n\nThree students, specifically ..."
+    },
+    {
+      "id": "DAULAT RAS",
+      "label": "DAULAT RAS",
+      "type": "PERSON",
+      "degree": 5,
+      "frequency": 2,
+      "description": "Daulat Ras is an Indian student who shares a living space on the same stair as the speaker. He is characterized as a quiet and methodical individual, suggesting that he approaches his studies and daily activities with careful attention and organization. Recently, Daulat sought to inquire about the examination, indicating his proactive attitude towards his academic responsibilities and his willingness to engage with others about important school matters. Overall, Daulat Ras embodies the traits o..."
+    },
+    {
+      "id": "MILES MCLAREN",
+      "label": "MILES MCLAREN",
+      "type": "PERSON",
+      "degree": 4,
+      "frequency": 1,
+      "description": "Miles McLaren is the third floor resident who is bright but has a reputation for being dissipated and unprincipled."
+    },
+    {
+      "id": "COLLEGE",
+      "label": "COLLEGE",
+      "type": "ORGANIZATION",
+      "degree": 2,
+      "frequency": 1,
+      "description": "The college is the educational institution connected to Holmes and Soames, where the papers were tampered with."
+    },
+    {
+      "id": "TUTOR",
+      "label": "TUTOR",
+      "type": "PERSON",
+      "degree": 1,
+      "frequency": 1,
+      "description": "The tutor is a character involved in the examination situation, concerned with maintaining its integrity."
+    }
+  ],
+  "edges": [
+    {
+      "source": "DAULAT RAS",
+      "target": "UNIVERSITY",
+      "weight": 6.0,
+      "description": "Daulat Ras is also a student at the University, continuing his academic work."
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "UNIVERSITY",
+      "weight": 6.0,
+      "description": "Miles McLaren studies at the University, where he is well-regarded for his intelligence, albeit with a questionable reputation."
+    },
+    {
+      "source": "DAULAT RAS",
+      "target": "EXAMINATION",
+      "weight": 6.0,
+      "description": "Daulat Ras is also preparing for the same examination, creating a shared connection with Gilchrist."
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "EXAMINATION",
+      "weight": 6.0,
+      "description": "Miles McLaren faces pressure from the upcoming examination which contributes to the narrative of the story."
+    },
+    {
+      "source": "COLLEGE",
+      "target": "EXAMINATION",
+      "weight": 5.0,
+      "description": "The college is associated with the examination being conducted, which is related to the papers in question."
+    },
+    {
+      "source": "COLLEGE",
+      "target": "UNIVERSITY",
+      "weight": 1.0,
+      "description": "The college is part of the university, and the scandal involving the tampered papers poses a risk to the university's reputation."
+    },
+    {
+      "source": "UNIVERSITY",
+      "target": "EXAMINATION",
+      "weight": 1.0,
+      "description": "The university oversees the examination process at the college, making it an institution involved in the situation surrounding the papers."
+    },
+    {
+      "source": "MILES MCLAREN",
+      "target": "DAULAT RAS",
+      "weight": 1.0,
+      "description": "Miles McLaren and Daulat Ras are also fellow students living together and are all under scrutiny from Holmes."
+    },
+    {
+      "source": "TUTOR",
+      "target": "EXAMINATION",
+      "weight": 1.0,
+      "description": "The tutor is responsible for overseeing the examination and ensuring it is conducted fairly"
+    }
+  ]
+}

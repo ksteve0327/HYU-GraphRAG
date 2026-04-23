@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="description" attr.type="string" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="description" attr.type="string" />
+  <key id="d3" for="node" attr.name="frequency" attr.type="long" />
+  <key id="d2" for="node" attr.name="degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="COUNT NEGRETT0 SYLVIUS">
+      <data key="d0">COUNT NEGRETT0 SYLVIUS</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">Count Negretto Sylvius is a suspected murderer associated with significant criminal activities, likely involved in the theft of the Mazarin stone. He is known for his charm but also for his dangerous nature, described as a "devil incarnate" when in a bad mood.</data>
+    </node>
+    <node id="MAZARIN STONE">
+      <data key="d0">MAZARIN STONE</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">The Mazarin stone is a significant and precious gem that plays a central role in the dramatic narrative involving the character Mr. Holmes and Lord Cantlemere. Esteemed for its value, the Mazarin stone is identified as the missing crown jewel, intricately linked to a theft orchestrated by Count Sylvius. This captivating jewel serves not only as a focal point for the ongoing investigation led by Holmes but also intertwines with themes of crime and intrigue, underscoring its importance within the...</data>
+    </node>
+    <edge source="COUNT NEGRETT0 SYLVIUS" target="MAZARIN STONE">
+      <data key="d5">9.0</data>
+      <data key="d6">Count Sylvius is suspected of being involved in the theft of the Mazarin stone, thus making it a key event related to him.</data>
+    </edge>
+  </graph>
+</graphml>
