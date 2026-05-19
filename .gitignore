@@ -1,0 +1,105 @@
+# Python Artifacts
+python/*/lib/
+dist/
+build/
+*.egg-info/
+
+# Test Output
+.coverage
+coverage/
+licenses.txt
+examples_notebooks/*/data
+tests/fixtures/cache
+tests/fixtures/*/cache
+tests/fixtures/*/output
+output/lancedb
+
+
+# Random
+.DS_Store
+*.log*
+.venv
+venv/
+.conda
+.tmp
+packages/graphrag-llm/notebooks/metrics
+packages/graphrag-llm/notebooks/cache
+
+.env
+build.zip
+
+.turbo
+
+__pycache__
+
+.pipeline
+
+# Local credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Portfolio data exclusion: raw/derived patent datasets and heavy GraphRAG runtime artifacts
+workspace/
+workspace_sherlock/
+workspace_kbo_v*/
+workspace_patent_v2/
+workspace_newdata*/
+outputs/manual-*/
+workspace/input/
+workspace/output/
+workspace/cache/
+workspace/logs/
+workspace/csv_readable_visualizations/
+workspace_patent_v*/input/
+workspace_patent_v*/output/
+workspace_patent_v*/cache/
+workspace_patent_v*/logs/
+workspace_patent_v*/report_visualizations/graphrag_*_network_data.json
+workspace_patent_v*/report_visualizations/graphrag_*_network_dashboard.html
+workspace_patent_v*/experiments/**/answers.jsonl
+workspace_patent_v*/experiments/**/map_outputs.jsonl
+workspace_patent_v*/experiments/**/judgements.jsonl
+workspace_patent_v*/experiments/**/claims.jsonl
+workspace_patent_v*/experiments/**/call_logs.jsonl
+workspace_patent_v*/experiments/**/errors.jsonl
+workspace_patent_v*/experiments/**/progress_status.json
+workspace_patent_v*/experiments/**/logs/
+workspace_patent_v*/experiments/**/__pycache__/
+
+# Azurite
+temp_azurite/
+__azurite*.json
+__blobstorage*.json
+__blobstorage__/
+
+# Getting started example
+ragtest/
+.ragtest/
+.pipelines
+.pipeline
+
+
+# mkdocs
+site/
+
+# Docs migration
+docsite/
+.yarn/
+.pnp*
+
+# PyCharm
+.idea/
+
+# Jupyter notebook
+.ipynb_checkpoints/
+
+# Root build assets
+packages/*/LICENSE
+
+# Notebooks outputs
+packages/graphrag-*/example_notebooks/**/output
+packages/graphrag-*/example_notebooks/**/cache

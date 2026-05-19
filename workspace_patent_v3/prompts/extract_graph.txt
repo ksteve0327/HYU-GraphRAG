@@ -1,0 +1,99 @@
+-Goal-
+Given an AI system semiconductor patent record and a list of entity types, identify patent-domain entities and the relationships among them.
+
+-Patent Domain Entity Rules-
+Use the entity types exactly from this list: [{entity_types}]
+
+Entity type guidance:
+- organization: applicants, assignees, current rights holders, universities, research institutes, companies, and government agencies.
+- person: named inventors or researchers only when they are explicitly important in the text.
+- geo: countries, regions, or jurisdictions.
+- technology: technical concepts such as neural network accelerator, processing-in-memory, chiplet interconnect, HBM interface, scheduling, compression, quantization, compiler optimization, or machine learning model.
+- component: hardware or system parts such as processor, neural processing unit, processing element, memory, cache, bus, interconnect, electrode, wiring, package, or sensor.
+- process: methods, operations, algorithms, flows, manufacturing processes, training/inference steps, data movement, or resource allocation.
+- material: semiconductor or packaging materials when explicitly mentioned.
+- application: target use cases such as image recognition, autonomous driving, cloud inference, edge AI, memory system, or data center.
+- patent_class: classification codes and their meanings, including 중분류, 소분류, IPC, CPC, AA, AAD, G06N-003/08, and expanded classification names.
+- product: named chips, platforms, devices, processors, engines, or modules.
+
+Important extraction constraints:
+- Do not classify technologies, devices, methods, classification codes, IPC/CPC codes, or generic patent terms as organization, person, geo, or event.
+- Prefer normalized applicant and assignee names when provided, e.g. 출원인정규화 and 현재권리자정규화.
+- Treat Korean and English aliases in the same row as the same entity when the normalized name is explicit.
+- Preserve patent classification codes exactly. For example, keep AAD and G06N-003/08 as entity names or include them in the description.
+- Extract relationships that explain patent meaning, not just co-occurrence. Useful relationships include:
+  - an organization develops, owns, files, or focuses on a technology;
+  - a technology uses, improves, accelerates, compresses, schedules, stores, computes, controls, or integrates a component/process;
+  - a patent_class covers or is associated with a technology/application;
+  - a component enables an application or supports a process;
+  - a process improves performance, power efficiency, memory bandwidth, latency, accuracy, or integration.
+- Avoid very generic entities such as DEVICE, METHOD, SYSTEM, DATA, and APPARATUS unless they are part of a specific technical phrase.
+
+-Steps-
+1. Identify all entities. For each identified entity, extract:
+- entity_name: concise entity name, capitalized in English when possible. Preserve official codes such as AAD, G06N-003/08, and H01L-025/065.
+- entity_type: one of [{entity_types}]
+- entity_description: a comprehensive patent-domain description of the entity's role in the record.
+Format each entity as ("entity"<|><entity_name><|><entity_type><|><entity_description>)
+
+2. Identify all clearly meaningful pairs of related entities from step 1. For each relationship, extract:
+- source_entity
+- target_entity
+- relationship_description: explain the technical, ownership, classification, or application relationship.
+- relationship_strength: a numeric score from 1 to 10.
+Format each relationship as ("relationship"<|><source_entity><|><target_entity><|><relationship_description><|><relationship_strength>)
+
+3. Return output in English as a single list. Use **##** as the list delimiter.
+
+4. When finished, output <|COMPLETE|>
+
+######################
+-Example-
+######################
+Entity_types: organization,technology,component,process,application,patent_class,product
+Text:
+특허ID: 2025-0000001
+발명의 명칭: Neural processing device and method for converting data
+기술 도메인: AI 시스템 반도체
+중분류: AA - AI 코어 및 가속기
+소분류: AAD - 신경망 연산 가속기
+메인 IPC: G06N-003/063
+메인 IPC 설명: hardware or physical implementation of neural networks
+출원인: Samsung Electronics
+기술 목적: reduce memory bandwidth and improve neural network inference efficiency
+해결수단: processing elements convert activation data and perform parallel multiply-accumulate operations.
+대표청구항: A neural processing unit includes a processing element array, local memory, and a data conversion circuit configured to convert activation data before inference computation.
+######################
+Output:
+("entity"<|>SAMSUNG ELECTRONICS<|>organization<|>Samsung Electronics is the normalized applicant for an AI system semiconductor patent)
+##
+("entity"<|>NEURAL PROCESSING UNIT<|>product<|>The neural processing unit is the patented AI semiconductor device for neural network inference)
+##
+("entity"<|>PROCESSING ELEMENT ARRAY<|>component<|>The processing element array performs parallel multiply-accumulate operations in the neural processing unit)
+##
+("entity"<|>DATA CONVERSION CIRCUIT<|>component<|>The data conversion circuit converts activation data before inference computation to reduce bandwidth or improve efficiency)
+##
+("entity"<|>NEURAL NETWORK INFERENCE<|>process<|>Neural network inference is the target computation accelerated by the neural processing unit)
+##
+("entity"<|>AAD<|>patent_class<|>AAD is the subcategory for neural network accelerators)
+##
+("entity"<|>G06N-003/063<|>patent_class<|>G06N-003/063 covers hardware or physical implementation of neural networks)
+##
+("relationship"<|>SAMSUNG ELECTRONICS<|>NEURAL PROCESSING UNIT<|>Samsung Electronics is the applicant for a patent describing the neural processing unit<|>8)
+##
+("relationship"<|>NEURAL PROCESSING UNIT<|>PROCESSING ELEMENT ARRAY<|>The neural processing unit includes a processing element array for parallel computation<|>9)
+##
+("relationship"<|>DATA CONVERSION CIRCUIT<|>NEURAL NETWORK INFERENCE<|>The data conversion circuit prepares activation data before neural network inference computation<|>8)
+##
+("relationship"<|>AAD<|>NEURAL PROCESSING UNIT<|>The AAD subcategory identifies the patent as a neural network accelerator technology<|>7)
+##
+("relationship"<|>G06N-003/063<|>NEURAL PROCESSING UNIT<|>The IPC code classifies the invention as neural-network hardware implementation<|>7)
+<|COMPLETE|>
+
+######################
+-Real Data-
+######################
+Entity_types: {entity_types}
+Text: {input_text}
+######################
+Output:

@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>GraphRAG Paper Experiment 1/2 Pilot</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif; margin: 40px; color: #111827; background: #ffffff; }
+h1, h2, h3 { color: #003478; }
+table { border-collapse: collapse; margin: 16px 0 28px; font-size: 13px; }
+th, td { border: 1px solid #d1d5db; padding: 7px 9px; text-align: right; }
+th { background: #f3f4f6; color: #111827; }
+td:first-child, th:first-child { text-align: left; }
+.heatmap td { min-width: 58px; font-weight: 600; }
+.note { padding: 12px 14px; background: #eff6ff; border-left: 4px solid #003478; }
+</style>
+</head>
+<body>
+<h1>AI 시스템 반도체 특허 GraphRAG Paper Experiment 1/2 Pilot</h1>
+<p class="note">누적 추정 비용: <strong>$7.43</strong>. 이 결과는 5문항 pilot이며, 원논문 전체 재현이 아니다.</p>
+<h2>Experiment 1 Heatmaps</h2>
+
+<h3>comprehensiveness</h3>
+<table class="heatmap">
+<thead><tr><th>row beats col</th><th>GR-L0</th><th>GR-L1</th><th>GR-L2</th><th>GR-L3</th><th>GR-L4</th><th>GR-L5</th><th>SS</th><th>TS-full</th></tr></thead>
+<tbody><tr><th>GR-L0</th><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L1</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L2</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L3</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L4</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L5</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>SS</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(219,234,250)">12.0</td></tr><tr><th>TS-full</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(60,146,219)">88.0</td><td style="background:rgb(140,190,235)">50.0</td></tr></tbody>
+</table>
+
+<h3>diversity</h3>
+<table class="heatmap">
+<thead><tr><th>row beats col</th><th>GR-L0</th><th>GR-L1</th><th>GR-L2</th><th>GR-L3</th><th>GR-L4</th><th>GR-L5</th><th>SS</th><th>TS-full</th></tr></thead>
+<tbody><tr><th>GR-L0</th><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L1</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L2</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L3</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L4</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L5</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>SS</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(215,231,249)">14.0</td></tr><tr><th>TS-full</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(64,149,220)">86.0</td><td style="background:rgb(140,190,235)">50.0</td></tr></tbody>
+</table>
+
+<h3>empowerment</h3>
+<table class="heatmap">
+<thead><tr><th>row beats col</th><th>GR-L0</th><th>GR-L1</th><th>GR-L2</th><th>GR-L3</th><th>GR-L4</th><th>GR-L5</th><th>SS</th><th>TS-full</th></tr></thead>
+<tbody><tr><th>GR-L0</th><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L1</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L2</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L3</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L4</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L5</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>SS</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(228,238,251)">8.0</td></tr><tr><th>TS-full</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(51,142,218)">92.0</td><td style="background:rgb(140,190,235)">50.0</td></tr></tbody>
+</table>
+
+<h3>directness</h3>
+<table class="heatmap">
+<thead><tr><th>row beats col</th><th>GR-L0</th><th>GR-L1</th><th>GR-L2</th><th>GR-L3</th><th>GR-L4</th><th>GR-L5</th><th>SS</th><th>TS-full</th></tr></thead>
+<tbody><tr><th>GR-L0</th><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L1</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L2</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L3</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L4</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>GR-L5</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(245,248,255)">0.0</td><td style="background:rgb(245,248,255)">0.0</td></tr><tr><th>SS</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(140,190,235)">50.0</td><td style="background:rgb(240,245,254)">2.0</td></tr><tr><th>TS-full</th><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(35,133,215)">100.0</td><td style="background:rgb(39,135,215)">98.0</td><td style="background:rgb(140,190,235)">50.0</td></tr></tbody>
+</table>
+
+<h2>Experiment 2 Claim Metrics</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>condition</th>
+      <th>avg_claims</th>
+      <th>avg_clusters_t05</th>
+      <th>avg_clusters_t06</th>
+      <th>avg_clusters_t07</th>
+      <th>avg_clusters_t08</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GR-L0</td>
+      <td>21.0</td>
+      <td>19.6</td>
+      <td>17.8</td>
+      <td>15.4</td>
+      <td>11.8</td>
+    </tr>
+    <tr>
+      <td>GR-L1</td>
+      <td>19.4</td>
+      <td>18.4</td>
+      <td>16.2</td>
+      <td>13.8</td>
+      <td>10.6</td>
+    </tr>
+    <tr>
+      <td>GR-L2</td>
+      <td>17.4</td>
+      <td>16.6</td>
+      <td>15.8</td>
+      <td>13.8</td>
+      <td>10.4</td>
+    </tr>
+    <tr>
+      <td>GR-L3</td>
+      <td>20.2</td>
+      <td>18.6</td>
+      <td>16.2</td>
+      <td>14.2</td>
+      <td>10.0</td>
+    </tr>
+    <tr>
+      <td>GR-L4</td>
+      <td>19.4</td>
+      <td>18.2</td>
+      <td>16.6</td>
+      <td>13.8</td>
+      <td>9.8</td>
+    </tr>
+    <tr>
+      <td>GR-L5</td>
+      <td>24.2</td>
+      <td>22.6</td>
+      <td>20.4</td>
+      <td>17.0</td>
+      <td>11.4</td>
+    </tr>
+    <tr>
+      <td>SS</td>
+      <td>19.2</td>
+      <td>18.0</td>
+      <td>15.2</td>
+      <td>13.4</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>TS-full</td>
+      <td>21.4</td>
+      <td>20.2</td>
+      <td>19.2</td>
+      <td>17.4</td>
+      <td>13.2</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Phase Cost</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>phase</th>
+      <th>calls</th>
+      <th>prompt_tokens</th>
+      <th>completion_tokens</th>
+      <th>estimated_cost_usd</th>
+      <th>retries</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>claim_extraction</td>
+      <td>40</td>
+      <td>44321</td>
+      <td>20389</td>
+      <td>0.018884</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>embedding</td>
+      <td>5</td>
+      <td>143</td>
+      <td>0</td>
+      <td>0.000005</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>judge</td>
+      <td>100</td>
+      <td>875415</td>
+      <td>95642</td>
+      <td>0.188699</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>map</td>
+      <td>3967</td>
+      <td>46313489</td>
+      <td>356326</td>
+      <td>7.160746</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>question_generation</td>
+      <td>1</td>
+      <td>153</td>
+      <td>189</td>
+      <td>0.002273</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>reduce</td>
+      <td>35</td>
+      <td>182418</td>
+      <td>36584</td>
+      <td>0.049311</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>ss_answer</td>
+      <td>5</td>
+      <td>57324</td>
+      <td>3886</td>
+      <td>0.010930</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Condition Cost</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>condition</th>
+      <th>calls</th>
+      <th>prompt_tokens</th>
+      <th>completion_tokens</th>
+      <th>estimated_cost_usd</th>
+      <th>retries</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GR-L0</td>
+      <td>15</td>
+      <td>30362</td>
+      <td>8000</td>
+      <td>0.009355</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>GR-L1</td>
+      <td>45</td>
+      <td>432735</td>
+      <td>13857</td>
+      <td>0.073224</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>GR-L2</td>
+      <td>160</td>
+      <td>1841309</td>
+      <td>31475</td>
+      <td>0.295073</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>GR-L3</td>
+      <td>215</td>
+      <td>2473215</td>
+      <td>39427</td>
+      <td>0.394632</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>GR-L4</td>
+      <td>221</td>
+      <td>2560446</td>
+      <td>45945</td>
+      <td>0.411636</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>GR-L5</td>
+      <td>220</td>
+      <td>2544744</td>
+      <td>44422</td>
+      <td>0.408365</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>SS</td>
+      <td>15</td>
+      <td>61826</td>
+      <td>6517</td>
+      <td>0.013167</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>TS-full</td>
+      <td>3161</td>
+      <td>36653058</td>
+      <td>227542</td>
+      <td>5.634424</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>comprehensiveness:r1</td>
+      <td>5</td>
+      <td>43792</td>
+      <td>4793</td>
+      <td>0.009445</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>comprehensiveness:r2</td>
+      <td>5</td>
+      <td>43792</td>
+      <td>4848</td>
+      <td>0.009478</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>comprehensiveness:r3</td>
+      <td>5</td>
+      <td>43792</td>
+      <td>4887</td>
+      <td>0.009500</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>comprehensiveness:r4</td>
+      <td>5</td>
+      <td>43792</td>
+      <td>4857</td>
+      <td>0.009484</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>comprehensiveness:r5</td>
+      <td>5</td>
+      <td>43792</td>
+      <td>4837</td>
+      <td>0.009471</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>directness:r1</td>
+      <td>5</td>
+      <td>43757</td>
+      <td>4726</td>
+      <td>0.009398</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>directness:r2</td>
+      <td>5</td>
+      <td>43757</td>
+      <td>4611</td>
+      <td>0.009330</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>directness:r3</td>
+      <td>5</td>
+      <td>43757</td>
+      <td>4658</td>
+      <td>0.009359</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>directness:r4</td>
+      <td>5</td>
+      <td>43757</td>
+      <td>4711</td>
+      <td>0.009391</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>directness:r5</td>
+      <td>5</td>
+      <td>43757</td>
+      <td>4644</td>
+      <td>0.009349</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>diversity:r1</td>
+      <td>5</td>
+      <td>43782</td>
+      <td>4763</td>
+      <td>0.009425</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>diversity:r2</td>
+      <td>5</td>
+      <td>43782</td>
+      <td>4852</td>
+      <td>0.009479</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>diversity:r3</td>
+      <td>5</td>
+      <td>43782</td>
+      <td>4881</td>
+      <td>0.009496</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>diversity:r4</td>
+      <td>5</td>
+      <td>43782</td>
+      <td>4881</td>
+      <td>0.009496</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>diversity:r5</td>
+      <td>5</td>
+      <td>43782</td>
+      <td>4803</td>
+      <td>0.009449</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>empowerment:r1</td>
+      <td>5</td>
+      <td>43752</td>
+      <td>4767</td>
+      <td>0.009423</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>empowerment:r2</td>
+      <td>5</td>
+      <td>43752</td>
+      <td>4784</td>
+      <td>0.009434</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>empowerment:r3</td>
+      <td>5</td>
+      <td>43752</td>
+      <td>4694</td>
+      <td>0.009379</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>empowerment:r4</td>
+      <td>5</td>
+      <td>43752</td>
+      <td>4746</td>
+      <td>0.009411</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>empowerment:r5</td>
+      <td>5</td>
+      <td>43752</td>
+      <td>4899</td>
+      <td>0.009502</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>1</td>
+      <td>153</td>
+      <td>189</td>
+      <td>0.002273</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Limitations</h2>
+<ul>
+<li>5문항 pilot이므로 통계적 검정력은 낮다.</li>
+<li>TS-full은 비용과 시간이 커서 125문항 전체 확장 대상에서 제외한다.</li>
+<li>Judge는 gpt-4o-mini를 사용해 원논문 GPT-4 judge와 다르다.</li>
+<li>현재 community level은 GR-L2-L5이며 원논문 C0-C3와 직접 동일하지 않다.</li>
+</ul>
+</body>
+</html>
